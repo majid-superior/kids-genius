@@ -21,7 +21,7 @@
 - Added accessible `<progress>` loading states, retry error UI, quiz progress bar, and `@container` responsive wrong-answers table.
 - Added `"Quiz"` link with `aria-current="page"` indicator in `Navigation.jsx` and retired static `data.js`.
 
-## Phase 5: Full-Stack Deployment (Next)
-- Run local PostgreSQL migration & seed (`npm run db:migrate && npm run db:seed` in `backend/`).
-- Deploy Frontend + Backend + PostgreSQL to production (Netlify + Render/Railway/Neon, or full Netlify stack).
+## Phase 5: Full-Stack Deployment (Completed)
+- Deployed PostgreSQL + Node.js/Express API (`backend/`) on **Railway** (`https://kids-genius-api-production.up.railway.app`) with automated Prisma migrations and 100-question seed.
+- Deployed React 19 + Vite frontend (`frontend/`) on **Netlify** (`https://kids-genius-majid-superior.netlify.app`) wired via `VITE_API_URL` and `CORS_ORIGIN`.
 - Optional future add-ons: admin question manager, local best-score badges, and sound effects.
