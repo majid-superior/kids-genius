@@ -1,5 +1,12 @@
 import { useState, useEffect, useCallback, useRef } from "react";
-import { fetchCategories, fetchQuestions } from "../services/api";
+import { Link } from "react-router-dom";
+import {
+  fetchCategories,
+  fetchQuestions,
+  recordQuizAttempt,
+} from "../services/api";
+import { useAuth } from "../context/authContextStore";
+import ShareResultModal from "../components/Share/ShareResultModal";
 
 const ALL_TOPICS = {
   slug: "all",
@@ -8,6 +15,8 @@ const ALL_TOPICS = {
 };
 
 const Quiz = () => {
+  const { user } = useAuth();
+
   const [stage, setStage] = useState("select"); // "select" | "playing" | "result"
   const [categories, setCategories] = useState([]);
   const [categoriesLoading, setCategoriesLoading] = useState(true);
@@ -22,7 +31,12 @@ const Quiz = () => {
   const [score, setScore] = useState(0);
   const [wrongAnswers, setWrongAnswers] = useState([]);
 
+  const [savedRankInfo, setSavedRankInfo] = useState(null);
+  const [savingScore, setSavingScore] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
+
   const quizAbortRef = useRef(null);
+  const startedAtRef = useRef(null);
 
   const loadCategories = useCallback(async (signal) => {
     setCategoriesLoading(true);
@@ -64,6 +78,7 @@ const Quiz = () => {
     setCurrentQuestion(0);
     setScore(0);
     setWrongAnswers([]);
+    setSavedRankInfo(null);
 
     try {
       const questions = await fetchQuestions({
@@ -72,6 +87,7 @@ const Quiz = () => {
         signal: controller.signal,
       });
       setQuizQuestions(Array.isArray(questions) ? questions : []);
+      startedAtRef.current = Date.now();
     } catch (err) {
       if (err.name === "AbortError") return;
       setQuestionsError(
@@ -94,8 +110,11 @@ const Quiz = () => {
     const active = quizQuestions[currentQuestion];
     if (!active) return;
 
-    if (selected === active.ans) {
-      setScore((prev) => prev + 1);
+    const isCorrect = selected === active.ans;
+    const nextScore = isCorrect ? score + 1 : score;
+
+    if (isCorrect) {
+      setScore(nextScore);
     } else {
       setWrongAnswers((prev) => [
         ...prev,
@@ -113,6 +132,28 @@ const Quiz = () => {
       setCurrentQuestion(next);
     } else {
       setStage("result");
+      const elapsedSec = startedAtRef.current
+        ? Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000))
+        : null;
+
+      if (user) {
+        setSavingScore(true);
+        recordQuizAttempt({
+          categorySlug: selectedCategory.slug,
+          score: nextScore,
+          totalQuestions: quizQuestions.length,
+          durationSec: elapsedSec,
+        })
+          .then((res) => {
+            setSavedRankInfo(res);
+          })
+          .catch(() => {
+            // Non-blocking if network drops after quiz completion
+          })
+          .finally(() => {
+            setSavingScore(false);
+          });
+      }
     }
   };
 
@@ -208,7 +249,7 @@ const Quiz = () => {
     );
   }
 
-  // 2. PLAYING VIEW (LOADING / ERROR / EMPTY / ACTIVE QUESTION)
+  // 2. PLAYING VIEW
   if (stage === "playing") {
     if (questionsLoading) {
       return (
@@ -262,7 +303,7 @@ const Quiz = () => {
         <div className="flex justify-center px-4 pt-14 pb-24">
           <div className="w-full max-w-2xl bg-white shadow-lg rounded-2xl p-8 text-center">
             <h2 className="text-2xl xl:text-4xl font-bold text-gray-800 mb-4">
-              No questions found for {selectedCategory.name} yet!
+              No active questions found for {selectedCategory.name} right now!
             </h2>
             <button
               type="button"
@@ -302,7 +343,6 @@ const Quiz = () => {
             Question {currentQuestion + 1} of {quizQuestions.length}
           </h2>
 
-          {/* Determinate quiz progress bar */}
           <div
             className="w-full bg-gray-200 rounded-full h-3 mb-6 overflow-hidden"
             aria-hidden="true"
@@ -343,6 +383,11 @@ const Quiz = () => {
   }
 
   // 3. RESULTS VIEW
+  const pct =
+    quizQuestions.length > 0
+      ? Math.round((score / quizQuestions.length) * 100)
+      : 0;
+
   return (
     <div className="flex justify-center px-4 pt-10 pb-24">
       <div className="flex flex-col text-center bg-white shadow-lg rounded-2xl p-6 xl:p-10 w-full max-w-5xl">
@@ -353,14 +398,42 @@ const Quiz = () => {
           </span>
         </div>
 
-        <h2 className="text-3xl xl:text-6xl font-bold mb-4">
+        <h2 className="text-3xl xl:text-6xl font-bold mb-3">
           Quiz Completed 🎉
         </h2>
 
-        <p className="text-2xl xl:text-4xl mb-8">
+        <p className="text-2xl xl:text-4xl mb-4">
           Your Score: <span className="font-bold">{score}</span> /{" "}
-          {quizQuestions.length}
+          {quizQuestions.length} ({pct}%)
         </p>
+
+        {user ? (
+          <div
+            role="status"
+            className="mb-6 mx-auto max-w-xl rounded-xl bg-green-50 border border-green-300 px-5 py-3 text-green-900 font-semibold text-lg"
+          >
+            {savingScore
+              ? "Saving your score to your dashboard..."
+              : savedRankInfo?.rank
+                ? `🏆 Saved to your Quiz History! Your Leaderboard Rank: #${savedRankInfo.rank} of ${savedRankInfo.totalRankedPlayers}`
+                : "✅ Saved to your Quiz Participation History!"}
+          </div>
+        ) : (
+          <div className="mb-6 mx-auto max-w-xl rounded-xl bg-blue-50 border border-blue-200 px-5 py-3 text-gray-800 text-lg">
+            Want to track your quiz history and climb the Leaderboard?{" "}
+            <Link to="/login" className="text-blue-700 font-bold hover:underline">
+              Sign In
+            </Link>{" "}
+            or{" "}
+            <Link
+              to="/register"
+              className="text-blue-700 font-bold hover:underline"
+            >
+              Register
+            </Link>
+            !
+          </div>
+        )}
 
         {wrongAnswers.length === 0 ? (
           <p className="text-2xl xl:text-4xl mb-10 text-green-600 font-bold">
@@ -439,20 +512,46 @@ const Quiz = () => {
         <div className="flex flex-wrap justify-center gap-4 mb-4">
           <button
             type="button"
+            onClick={() => setShareOpen(true)}
+            className="px-7 py-4 bg-indigo-600 text-white text-xl xl:text-2xl font-semibold rounded-2xl hover:bg-indigo-700 shadow-md transition cursor-pointer"
+          >
+            📣 Share Result
+          </button>
+          <button
+            type="button"
             onClick={() => startQuiz(selectedCategory)}
-            className="px-8 py-4 bg-green-500 text-white text-2xl xl:text-3xl font-semibold rounded-2xl hover:bg-green-600 shadow-md transition cursor-pointer"
+            className="px-7 py-4 bg-green-500 text-white text-xl xl:text-2xl font-semibold rounded-2xl hover:bg-green-600 shadow-md transition cursor-pointer"
           >
             Restart Quiz
           </button>
           <button
             type="button"
             onClick={handleBackToTopics}
-            className="px-8 py-4 bg-yellow-400 text-black text-2xl xl:text-3xl font-semibold rounded-2xl hover:bg-yellow-300 shadow-md transition cursor-pointer"
+            className="px-7 py-4 bg-yellow-400 text-black text-xl xl:text-2xl font-semibold rounded-2xl hover:bg-yellow-300 shadow-md transition cursor-pointer"
           >
             Choose Topic
           </button>
+          {user && (
+            <Link
+              to={user.role === "ADMIN" ? "/admin" : "/dashboard"}
+              className="px-7 py-4 bg-blue-100 text-blue-900 text-xl xl:text-2xl font-semibold rounded-2xl hover:bg-blue-200 transition"
+            >
+              My Dashboard
+            </Link>
+          )}
         </div>
       </div>
+
+      <ShareResultModal
+        open={shareOpen}
+        onClose={() => setShareOpen(false)}
+        shareData={{
+          headline: `${selectedCategory.icon || "📚"} ${selectedCategory.name} Quiz`,
+          text: `🎉 I scored ${score}/${quizQuestions.length} (${pct}%) in ${selectedCategory.name} on Kids Genius!${
+            savedRankInfo?.rank ? ` I'm ranked #${savedRankInfo.rank} on the Leaderboard!` : ""
+          } Think you can beat my score?`,
+        }}
+      />
     </div>
   );
 };

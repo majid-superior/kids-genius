@@ -2,14 +2,72 @@ const API_BASE_URL = (
   import.meta.env.VITE_API_URL || "http://localhost:5000/api"
 ).replace(/\/+$/, "");
 
-async function request(endpoint, { signal } = {}) {
+const TOKEN_KEY = "kids_genius_token";
+const USER_KEY = "kids_genius_user";
+
+export function getStoredToken() {
+  try {
+    return localStorage.getItem(TOKEN_KEY) || "";
+  } catch {
+    return "";
+  }
+}
+
+export function getStoredUser() {
+  try {
+    const raw = localStorage.getItem(USER_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function saveAuthSession(token, user) {
+  try {
+    if (token) localStorage.setItem(TOKEN_KEY, token);
+    if (user) localStorage.setItem(USER_KEY, JSON.stringify(user));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export function clearAuthSession() {
+  try {
+    localStorage.removeItem(TOKEN_KEY);
+    localStorage.removeItem(USER_KEY);
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+async function request(
+  endpoint,
+  { method = "GET", body, signal, auth = false } = {}
+) {
+  const headers = {};
+  if (body !== undefined) {
+    headers["Content-Type"] = "application/json";
+  }
+
+  if (auth) {
+    const token = getStoredToken();
+    if (token) {
+      headers.Authorization = `Bearer ${token}`;
+    }
+  }
+
   let response;
   try {
-    response = await fetch(`${API_BASE_URL}${endpoint}`, { signal });
+    response = await fetch(`${API_BASE_URL}${endpoint}`, {
+      method,
+      headers,
+      body: body !== undefined ? JSON.stringify(body) : undefined,
+      signal,
+    });
   } catch (error) {
     if (error.name === "AbortError") throw error;
     throw new Error(
-      "Could not connect to the quiz server. Please make sure the backend is running."
+      "Could not connect to the quiz server. Please check your connection and try again."
     );
   }
 
@@ -21,6 +79,9 @@ async function request(endpoint, { signal } = {}) {
   }
 
   if (!response.ok || !payload?.success) {
+    if (auth && response.status === 401) {
+      window.dispatchEvent(new CustomEvent("kids-genius-auth-expired"));
+    }
     throw new Error(
       payload?.message || `Request failed with status ${response.status}.`
     );
@@ -29,11 +90,16 @@ async function request(endpoint, { signal } = {}) {
   return payload.data;
 }
 
+// Public Quiz APIs
 export async function fetchCategories({ signal } = {}) {
   return request("/categories", { signal });
 }
 
-export async function fetchQuestions({ category = "all", limit = 10, signal } = {}) {
+export async function fetchQuestions({
+  category = "all",
+  limit = 10,
+  signal,
+} = {}) {
   const params = new URLSearchParams();
   if (category && category !== "all") {
     params.set("category", category);
@@ -43,4 +109,174 @@ export async function fetchQuestions({ category = "all", limit = 10, signal } = 
   }
   const query = params.toString();
   return request(`/questions${query ? `?${query}` : ""}`, { signal });
+}
+
+// Auth APIs
+export async function loginApi({ email, password }) {
+  return request("/auth/login", {
+    method: "POST",
+    body: { email, password },
+  });
+}
+
+export async function registerApi({ name, email, password }) {
+  return request("/auth/register", {
+    method: "POST",
+    body: { name, email, password },
+  });
+}
+
+export async function fetchMeApi({ signal } = {}) {
+  return request("/auth/me", { auth: true, signal });
+}
+
+// User Portal APIs
+export async function fetchUserDashboard({ signal } = {}) {
+  return request("/user/dashboard", { auth: true, signal });
+}
+
+export async function recordQuizAttempt({
+  categorySlug,
+  score,
+  totalQuestions,
+  durationSec,
+}) {
+  return request("/user/attempts", {
+    method: "POST",
+    auth: true,
+    body: { categorySlug, score, totalQuestions, durationSec },
+  });
+}
+
+export async function updateUserProfile({ name }) {
+  return request("/user/profile", {
+    method: "PUT",
+    auth: true,
+    body: { name },
+  });
+}
+
+export async function changeUserPassword({ currentPassword, newPassword }) {
+  return request("/user/password", {
+    method: "PUT",
+    auth: true,
+    body: { currentPassword, newPassword },
+  });
+}
+
+// Admin APIs
+export async function fetchAdminAnalytics({ signal } = {}) {
+  return request("/admin/analytics", { auth: true, signal });
+}
+
+export async function fetchAdminUsers({
+  search = "",
+  status = "all",
+  signal,
+} = {}) {
+  const params = new URLSearchParams();
+  if (search) params.set("search", search);
+  if (status && status !== "all") params.set("status", status);
+  const query = params.toString();
+  return request(`/admin/users${query ? `?${query}` : ""}`, {
+    auth: true,
+    signal,
+  });
+}
+
+export async function updateAdminUser(email, { name }) {
+  return request(`/admin/users/${encodeURIComponent(email)}`, {
+    method: "PUT",
+    auth: true,
+    body: { name },
+  });
+}
+
+export async function setAdminUserStatus(email, isActive) {
+  return request(`/admin/users/${encodeURIComponent(email)}/status`, {
+    method: "PATCH",
+    auth: true,
+    body: { isActive },
+  });
+}
+
+export async function resetAdminUserPassword(email, newPassword) {
+  return request(`/admin/users/${encodeURIComponent(email)}/reset-password`, {
+    method: "POST",
+    auth: true,
+    body: { newPassword },
+  });
+}
+
+export async function fetchAdminCategories({ signal } = {}) {
+  return request("/admin/categories", { auth: true, signal });
+}
+
+export async function createAdminCategory({ name, slug, icon }) {
+  return request("/admin/categories", {
+    method: "POST",
+    auth: true,
+    body: { name, slug, icon },
+  });
+}
+
+export async function updateAdminCategory(id, { name, slug, icon }) {
+  return request(`/admin/categories/${id}`, {
+    method: "PUT",
+    auth: true,
+    body: { name, slug, icon },
+  });
+}
+
+export async function setAdminCategoryStatus(id, isActive) {
+  return request(`/admin/categories/${id}/status`, {
+    method: "PATCH",
+    auth: true,
+    body: { isActive },
+  });
+}
+
+export async function fetchAdminQuestions({
+  search = "",
+  categoryId = "all",
+  status = "all",
+  page = 1,
+  pageSize = 15,
+  signal,
+} = {}) {
+  const params = new URLSearchParams();
+  if (search) params.set("search", search);
+  if (categoryId && categoryId !== "all")
+    params.set("categoryId", String(categoryId));
+  if (status && status !== "all") params.set("status", status);
+  params.set("page", String(page));
+  params.set("pageSize", String(pageSize));
+  return request(`/admin/questions?${params.toString()}`, {
+    auth: true,
+    signal,
+  });
+}
+
+export async function createAdminQuestion(payload) {
+  return request("/admin/questions", {
+    method: "POST",
+    auth: true,
+    body: payload,
+  });
+}
+
+export async function updateAdminQuestion(id, payload) {
+  return request(`/admin/questions/${id}`, {
+    method: "PUT",
+    auth: true,
+    body: payload,
+  });
+}
+
+export async function setAdminQuestionStatus(id, isActive) {
+  return request(`/admin/questions/${id}/status`, {
+    method: "PATCH",
+    auth: true,
+    body: { isActive },
+  });
 }

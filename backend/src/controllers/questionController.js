@@ -26,7 +26,11 @@ export const getQuestions = async (req, res, next) => {
       limit = parsed;
     }
 
-    const where = {};
+    const where = {
+      isActive: true,
+      category: { isActive: true },
+    };
+
     if (rawCategory && rawCategory !== "all") {
       if (!/^[a-z0-9-]+$/.test(rawCategory)) {
         return res.status(400).json({
@@ -39,10 +43,10 @@ export const getQuestions = async (req, res, next) => {
         where: { slug: rawCategory },
       });
 
-      if (!category) {
+      if (!category || !category.isActive) {
         return res.status(404).json({
           success: false,
-          message: `Category '${rawCategory}' not found.`,
+          message: `Category '${rawCategory}' not found or inactive.`,
         });
       }
 

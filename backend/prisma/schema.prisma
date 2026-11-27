@@ -7,13 +7,32 @@ generator client {
   provider = "prisma-client-js"
 }
 
+enum Role {
+  USER
+  ADMIN
+}
+
+model User {
+  email        String        @id
+  name         String
+  passwordHash String
+  role         Role          @default(USER)
+  isActive     Boolean       @default(true)
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  attempts     QuizAttempt[]
+}
+
 model Category {
-  id        Int        @id @default(autoincrement())
-  name      String     @unique
-  slug      String     @unique
+  id        Int           @id @default(autoincrement())
+  name      String        @unique
+  slug      String        @unique
   icon      String?
+  isActive  Boolean       @default(true)
   questions Question[]
-  createdAt DateTime   @default(now())
+  attempts  QuizAttempt[]
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @default(now()) @updatedAt
 }
 
 model Question {
@@ -25,10 +44,31 @@ model Question {
   option4    String
   ans        Int
   definition String
+  isActive   Boolean  @default(true)
   categoryId Int
-  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Restrict)
   createdAt  DateTime @default(now())
   updatedAt  DateTime @updatedAt
 
   @@index([categoryId])
+  @@index([isActive, categoryId])
+}
+
+model QuizAttempt {
+  id             Int       @id @default(autoincrement())
+  userEmail      String
+  user           User      @relation(fields: [userEmail], references: [email], onDelete: Restrict)
+  categoryId     Int?
+  category       Category? @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  topicName      String
+  topicIcon      String?
+  score          Int
+  totalQuestions Int
+  percentage     Float
+  durationSec    Int?
+  createdAt      DateTime  @default(now())
+
+  @@index([userEmail, createdAt])
+  @@index([categoryId])
+  @@index([score])
 }

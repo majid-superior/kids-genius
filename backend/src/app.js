@@ -3,6 +3,9 @@ import cors from "cors";
 import prisma from "./lib/prisma.js";
 import categoryRoutes from "./routes/categoryRoutes.js";
 import questionRoutes from "./routes/questionRoutes.js";
+import authRoutes from "./routes/authRoutes.js";
+import userRoutes from "./routes/userRoutes.js";
+import adminRoutes from "./routes/adminRoutes.js";
 import { notFoundHandler, errorHandler } from "./middleware/errorHandler.js";
 
 const app = express();
@@ -34,7 +37,7 @@ app.get("/api/health", async (_req, res) => {
       success: true,
       data: { status: "ok", database: "connected" },
     });
-  } catch (error) {
+  } catch {
     return res.status(503).json({
       success: false,
       message: "Database connection unavailable.",
@@ -43,6 +46,9 @@ app.get("/api/health", async (_req, res) => {
   }
 });
 
+app.use("/api/auth", authRoutes);
+app.use("/api/user", userRoutes);
+app.use("/api/admin", adminRoutes);
 app.use("/api/categories", categoryRoutes);
 app.use("/api/questions", questionRoutes);
 

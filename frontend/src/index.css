@@ -200,3 +200,53 @@ progress.loading-spinner:indeterminate {
   text-decoration-thickness: 3px;
   text-underline-offset: 6px;
 }
+
+/* Visually hidden utility kept in accessibility tree (modern-web-guidance: forms / validate-input-after-interaction) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Post-interaction form validation (modern-web-guidance: validate-input-after-interaction) */
+.form-control {
+  font: inherit;
+  font-size: max(1rem, 1em);
+  min-height: 48px;
+}
+
+.form-control:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.field-error-msg {
+  display: none;
+  color: #b91c1c;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 0.35rem;
+}
+
+.form-control:is(:user-invalid, .user-invalid-fallback) ~ .field-error-msg,
+.password-input-wrap:has(.form-control:is(:user-invalid, .user-invalid-fallback)) + .field-error-msg {
+  display: block;
+}
+
+/* Native modal <dialog> scroll containment (modern-web-guidance: dialog) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgb(15 23 42 / 0.55);
+  backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}

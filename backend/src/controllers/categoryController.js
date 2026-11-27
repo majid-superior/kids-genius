@@ -3,10 +3,12 @@ import prisma from "../lib/prisma.js";
 export const getCategories = async (_req, res, next) => {
   try {
     const categories = await prisma.category.findMany({
+      where: { isActive: true },
       orderBy: { id: "asc" },
       include: {
-        _count: {
-          select: { questions: true },
+        questions: {
+          where: { isActive: true },
+          select: { id: true },
         },
       },
     });
@@ -16,7 +18,7 @@ export const getCategories = async (_req, res, next) => {
       name: cat.name,
       slug: cat.slug,
       icon: cat.icon,
-      questionCount: cat._count.questions,
+      questionCount: cat.questions.length,
     }));
 
     return res.status(200).json({
