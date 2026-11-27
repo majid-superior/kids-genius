@@ -48,7 +48,7 @@ const ShareResultModal = ({ open, onClose, shareData }) => {
   return (
     <ModalDialog open={open} onClose={onClose} title="Share Your Achievement 🎉">
       <div className="space-y-5">
-        <div className="rounded-xl bg-gradient-to-r from-blue-500 to-indigo-600 p-5 text-white text-center shadow-md">
+        <div className="rounded-xl bg-linear-to-r from-blue-500 to-indigo-600 p-5 text-white text-center shadow-md">
           <p className="text-lg font-semibold opacity-95 mb-1">{headline}</p>
           <p className="text-xl font-bold">{summaryText}</p>
         </div>

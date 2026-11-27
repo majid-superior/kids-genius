@@ -164,7 +164,7 @@ const UserDashboard = () => {
   return (
     <div className="max-w-6xl mx-auto px-4 pt-8 pb-28 space-y-6">
       {/* Welcome & Rank Banner */}
-      <section className="rounded-3xl bg-gradient-to-r from-blue-600 to-indigo-700 text-white p-6 sm:p-8 shadow-lg">
+      <section className="rounded-3xl bg-linear-to-r from-blue-600 to-indigo-700 text-white p-6 sm:p-8 shadow-lg">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
           <div>
             <p className="text-blue-100 text-base font-semibold uppercase tracking-wide">
@@ -254,7 +254,7 @@ const UserDashboard = () => {
             key={tab.id}
             type="button"
             onClick={() => setActiveTab(tab.id)}
-            className={`flex-1 min-w-[160px] py-3 px-4 rounded-xl text-lg font-bold transition cursor-pointer ${
+            className={`flex-1 min-w-40 py-3 px-4 rounded-xl text-lg font-bold transition cursor-pointer ${
               activeTab === tab.id
                 ? "bg-blue-600 text-white shadow"
                 : "text-gray-700 hover:bg-gray-100"

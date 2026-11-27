@@ -13,7 +13,7 @@ const AdminLayout = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 pt-6 pb-28 space-y-6">
-      <section className="rounded-3xl bg-gradient-to-r from-indigo-700 to-blue-700 text-white p-6 sm:p-7 shadow-lg">
+      <section className="rounded-3xl bg-linear-to-r from-indigo-700 to-blue-700 text-white p-6 sm:p-7 shadow-lg">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <span className="inline-block bg-yellow-400 text-black text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
