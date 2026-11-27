@@ -1,111 +1,183 @@
-import React, { useState, useEffect } from "react";
-import { data } from "../assets/data";
+import { useCallback, useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import { data as fallbackData } from "../assets/data";
+import { useAuth } from "../context/AuthContext";
+
+function pickRandomFallback() {
+  const copy = [...fallbackData];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, 10);
+}
 
 const Quiz = () => {
+  const { user } = useAuth();
+
+  const [categories, setCategories] = useState([]);
+  const [selectedCategory, setSelectedCategory] = useState("All");
   const [quizQuestions, setQuizQuestions] = useState([]);
+  const [loadingQuestions, setLoadingQuestions] = useState(true);
+
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [score, setScore] = useState(0);
   const [showResult, setShowResult] = useState(false);
   const [wrongAnswers, setWrongAnswers] = useState([]);
+  const [saveStatus, setSaveStatus] = useState("idle"); // idle | saving | saved | error
 
-  // Generate random questions on component mount
-  useEffect(() => {
-    const getRandomQuestions = () => {
-      const questionsCopy = [...data];
-      // Shuffle using Fisher-Yates algorithm
-      for (let i = questionsCopy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [questionsCopy[i], questionsCopy[j]] = [
-          questionsCopy[j],
-          questionsCopy[i],
-        ];
-      }
-      return questionsCopy.slice(0, 10);
-    };
-
-    setQuizQuestions(getRandomQuestions());
-  }, []);
-
-  const handleAnswer = (selected) => {
-    if (!quizQuestions[currentQuestion]) return;
-
-    if (selected === quizQuestions[currentQuestion].ans) {
-      setScore(score + 1);
-    } else {
-      // const correctOption =
-      //   quizQuestions[currentQuestion][
-      //     `option${quizQuestions[currentQuestion].ans}`
-      //   ];
-      // alert(`Wrong answer! The correct answer is: ${correctOption}`);
-      // Add wrong answer to the table
-      const wrongAnswer = {
-        question: quizQuestions[currentQuestion].question,
-        yourAnswer: quizQuestions[currentQuestion][`option${selected}`],
-        correctAnswer:
-          quizQuestions[currentQuestion][
-            `option${quizQuestions[currentQuestion].ans}`
-          ],
-        explanation: quizQuestions[currentQuestion].definition,
-      };
-      setWrongAnswers((prev) => [...prev, wrongAnswer]);
-    }
-
-    const next = currentQuestion + 1;
-    if (next < quizQuestions.length) {
-      setCurrentQuestion(next);
-    } else {
-      setShowResult(true);
-    }
-  };
-
-  const restartQuiz = () => {
-    // Regenerate new random questions
-    const getRandomQuestions = () => {
-      const questionsCopy = [...data];
-      for (let i = questionsCopy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [questionsCopy[i], questionsCopy[j]] = [
-          questionsCopy[j],
-          questionsCopy[i],
-        ];
-      }
-      return questionsCopy.slice(0, 10);
-    };
-
-    setQuizQuestions(getRandomQuestions());
+  const loadQuizQuestions = useCallback(async (category = "All") => {
+    setLoadingQuestions(true);
     setCurrentQuestion(0);
     setScore(0);
     setShowResult(false);
     setWrongAnswers([]);
+    setSaveStatus("idle");
+
+    try {
+      const res = await fetch(
+        `/api/quiz/questions?category=${encodeURIComponent(category)}&limit=10`,
+        { credentials: "same-origin" }
+      );
+      if (!res.ok) throw new Error("API unavailable");
+      const payload = await res.json();
+      if (Array.isArray(payload.categories) && payload.categories.length > 0) {
+        setCategories(payload.categories);
+      }
+      if (Array.isArray(payload.questions) && payload.questions.length > 0) {
+        setQuizQuestions(payload.questions);
+      } else {
+        setQuizQuestions(pickRandomFallback());
+      }
+    } catch {
+      setQuizQuestions(pickRandomFallback());
+    } finally {
+      setLoadingQuestions(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    loadQuizQuestions(selectedCategory);
+  }, [loadQuizQuestions, selectedCategory]);
+
+  const saveAttempt = async (finalScore, total, missed) => {
+    if (!user) return;
+    setSaveStatus("saving");
+    try {
+      const res = await fetch("/api/quiz/attempts", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "same-origin",
+        body: JSON.stringify({
+          category: selectedCategory,
+          score: finalScore,
+          totalQuestions: total,
+          wrongAnswers: missed,
+        }),
+      });
+      setSaveStatus(res.ok ? "saved" : "error");
+    } catch {
+      setSaveStatus("error");
+    }
   };
 
-  // Loading state
-  if (quizQuestions.length === 0) {
-    return (
-      <div className="flex justify-center p-4 mt-20 xl:mt-30">
-        <div className="flex flex-col text-center w-full bg-white shadow-lg rounded-xl p-4">
-          <h2 className="text-2xl xl:text-4xl font-bold">
-            Loading questions...
-          </h2>
-        </div>
-      </div>
-    );
-  }
+  const handleAnswer = (selected) => {
+    const activeQ = quizQuestions[currentQuestion];
+    if (!activeQ) return;
+
+    let nextScore = score;
+    let nextWrong = wrongAnswers;
+
+    if (selected === Number(activeQ.ans)) {
+      nextScore = score + 1;
+      setScore(nextScore);
+    } else {
+      const wrongEntry = {
+        question: activeQ.question,
+        yourAnswer: activeQ[`option${selected}`],
+        correctAnswer: activeQ[`option${activeQ.ans}`],
+        explanation: activeQ.definition,
+      };
+      nextWrong = [...wrongAnswers, wrongEntry];
+      setWrongAnswers(nextWrong);
+    }
+
+    const nextIndex = currentQuestion + 1;
+    if (nextIndex < quizQuestions.length) {
+      setCurrentQuestion(nextIndex);
+    } else {
+      setShowResult(true);
+      saveAttempt(nextScore, quizQuestions.length, nextWrong);
+    }
+  };
+
+  const handleCategoryChange = (cat) => {
+    if (cat === selectedCategory) {
+      loadQuizQuestions(cat);
+    } else {
+      setSelectedCategory(cat);
+    }
+  };
+
+  const progressPercent =
+    quizQuestions.length > 0
+      ? Math.round(((currentQuestion + 1) / quizQuestions.length) * 100)
+      : 0;
 
   return (
-    <div className="flex justify-center p-4 mt-20 xl:mt-30">
-      <div className="flex flex-col text-center bg-white shadow-lg rounded-xl p-4">
-        {!showResult ? (
-          <div className="w-full xl:w-2xl">
-            <h2 className="text-2xl xl:text-4xl font-bold mb-4 xl:mb-8">
-              Question {currentQuestion + 1} of {quizQuestions.length}
+    <div className="max-w-4xl mx-auto px-4 py-8">
+      {/* Category Selector */}
+      {categories.length > 0 && !showResult && (
+        <div className="flex flex-wrap justify-center gap-2 mb-6">
+          {["All", ...categories].map((cat) => (
+            <button
+              key={cat}
+              type="button"
+              onClick={() => handleCategoryChange(cat)}
+              className={`px-4 py-1.5 rounded-full text-sm md:text-base font-semibold transition cursor-pointer ${
+                selectedCategory === cat
+                  ? "bg-indigo-600 text-white shadow"
+                  : "bg-white text-gray-700 border border-gray-300 hover:bg-gray-100"
+              }`}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+      )}
+
+      <div className="bg-white shadow-lg rounded-2xl border border-slate-200 p-6 md:p-8 text-center">
+        {loadingQuestions ? (
+          <div className="py-12">
+            <h2 className="text-2xl xl:text-4xl font-bold text-gray-800">
+              Loading questions...
             </h2>
-            <p className="text-2xl xl:text-4xl mb-6 xl:mb-10">
+          </div>
+        ) : !showResult ? (
+          <div className="w-full max-w-2xl mx-auto">
+            {/* Progress Header */}
+            <div className="flex items-center justify-between text-sm md:text-base font-semibold text-gray-600 mb-2">
+              <span>
+                Question {currentQuestion + 1} of {quizQuestions.length}
+              </span>
+              {quizQuestions[currentQuestion]?.category && (
+                <span className="px-3 py-0.5 rounded-full bg-blue-100 text-blue-800">
+                  {quizQuestions[currentQuestion].category}
+                </span>
+              )}
+            </div>
+            <div className="w-full h-3 bg-gray-200 rounded-full overflow-hidden mb-6">
+              <div
+                className="h-full bg-blue-500 transition-all duration-300"
+                style={{ width: `${progressPercent}%` }}
+              />
+            </div>
+
+            <p className="text-2xl xl:text-4xl font-semibold text-gray-900 mb-6 xl:mb-10">
               {quizQuestions[currentQuestion]?.question}
             </p>
 
-            <div className="grid gap-4 xl:gap-6">
-              {/* Render options dynamically */}
+            <div className="grid gap-4">
               {[
                 quizQuestions[currentQuestion]?.option1,
                 quizQuestions[currentQuestion]?.option2,
@@ -116,8 +188,9 @@ const Quiz = () => {
                   option && (
                     <button
                       key={index}
+                      type="button"
                       onClick={() => handleAnswer(index + 1)}
-                      className="w-full px-4 py-2 bg-blue-500 text-white text-2xl xl:text-4xl rounded-lg hover:bg-blue-600 transition"
+                      className="w-full px-5 py-3.5 bg-blue-500 text-white text-xl xl:text-3xl font-medium rounded-xl hover:bg-blue-600 transition cursor-pointer"
                     >
                       {option}
                     </button>
@@ -127,52 +200,99 @@ const Quiz = () => {
           </div>
         ) : (
           <div className="w-full">
-            <h2 className="text-3xl xl:text-6xl font-bold mb-4 xl:mb-10  -mt-20 xl:-mt-30">
-              Quiz Completed 🎉
+            <h2 className="text-3xl xl:text-5xl font-bold text-gray-900 mb-3">
+              Quiz Completed!
             </h2>
-            <p className="text-2xl xl:text-4xl mb-6 xl:mb-12">
-              Your Score: <span className="font-bold">{score}</span> /{" "}
+            <p className="text-2xl xl:text-4xl mb-4">
+              Your Score: <span className="font-bold text-blue-600">{score}</span> /{" "}
               {quizQuestions.length}
             </p>
-            {/* Wrong Answers Table */}
-            {wrongAnswers.length > 0 && (
-              <div className="mb-10">
-                <h3 className="text-2xl xl:text-4xl font-bold mb-4 text-red-600">
-                  Questions You Got Wrong:
-                </h3>
 
-                {/* Desktop Table (hidden on mobile) */}
-                <div className="hidden xl:block overflow-x-auto">
-                  <table className="w-full bg-white border border-gray-300">
+            {/* Score Save Banner */}
+            {user ? (
+              <div className="mb-6 text-sm md:text-base">
+                {saveStatus === "saving" && (
+                  <span className="text-gray-600">Saving your score...</span>
+                )}
+                {saveStatus === "saved" && (
+                  <span className="inline-block px-4 py-1.5 rounded-full bg-green-100 text-green-800 font-semibold">
+                    Score saved!{" "}
+                    <Link to="/dashboard" className="underline ml-1">
+                      View My Scores
+                    </Link>
+                  </span>
+                )}
+                {saveStatus === "error" && (
+                  <span className="text-red-600">Could not save score right now.</span>
+                )}
+              </div>
+            ) : (
+              <div className="mb-6 p-3 rounded-xl bg-yellow-50 border border-yellow-200 text-gray-800 text-sm md:text-base">
+                Want to save your scores and track your best records?{" "}
+                <Link to="/login" className="font-bold text-blue-600 underline">
+                  Sign In
+                </Link>{" "}
+                or{" "}
+                <Link to="/register" className="font-bold text-blue-600 underline">
+                  Create an Account
+                </Link>
+                !
+              </div>
+            )}
+
+            {wrongAnswers.length === 0 ? (
+              <p className="text-2xl xl:text-3xl mb-8 text-green-600 font-bold">
+                Perfect! You got every single answer right!
+              </p>
+            ) : (
+              <div className="mb-8 text-left">
+                <h3
+                  id="missed-questions-heading"
+                  className="text-xl xl:text-2xl font-bold mb-3 text-red-600 text-center"
+                >
+                  Questions to Review ({wrongAnswers.length})
+                </h3>
+                <div
+                  tabIndex={0}
+                  role="region"
+                  aria-labelledby="missed-questions-heading"
+                  className="kg-table-wrapper border border-slate-200 rounded-xl"
+                >
+                  <table>
+                    <caption className="sr-only">Questions answered incorrectly</caption>
                     <thead>
-                      <tr className="bg-gray-100">
-                        <th className="py-2 px-3 border-b text-2xl text-left">
-                          Question
-                        </th>
-                        <th className="py-2 px-3 border-b text-2xl text-left">
-                          Your Answer
-                        </th>
-                        <th className="py-2 px-3 border-b text-2xl text-left">
-                          Correct Answer
-                        </th>
-                        <th className="py-2 px-3 border-b text-2xl text-left">
-                          Explanation
-                        </th>
+                      <tr className="bg-slate-100 text-slate-800 text-left">
+                        <th className="py-3 px-4 border-b font-semibold">Question</th>
+                        <th className="py-3 px-4 border-b font-semibold">Your Answer</th>
+                        <th className="py-3 px-4 border-b font-semibold">Correct Answer</th>
+                        <th className="py-3 px-4 border-b font-semibold">Explanation</th>
                       </tr>
                     </thead>
                     <tbody>
-                      {wrongAnswers.map((item, index) => (
-                        <tr key={index} className="border-b">
-                          <td className="py-3 px-2 text-xl text-left align-top">
+                      {wrongAnswers.map((item, idx) => (
+                        <tr key={idx} className="border-b border-slate-200">
+                          <th
+                            scope="row"
+                            className="py-3 px-4 text-left font-semibold text-gray-900 align-top"
+                          >
                             {item.question}
-                          </td>
-                          <td className="py-3 px-2 text-xl text-red-600 align-top">
+                          </th>
+                          <td
+                            data-label="Your Answer"
+                            className="py-3 px-4 text-red-600 font-medium align-top"
+                          >
                             {item.yourAnswer}
                           </td>
-                          <td className="py-3 px-2 text-xl text-green-600 align-top">
+                          <td
+                            data-label="Correct Answer"
+                            className="py-3 px-4 text-green-700 font-semibold align-top"
+                          >
                             {item.correctAnswer}
                           </td>
-                          <td className="py-3 px-2 text-xl text-left align-top">
+                          <td
+                            data-label="Explanation"
+                            className="py-3 px-4 text-gray-700 align-top"
+                          >
                             {item.explanation}
                           </td>
                         </tr>
@@ -180,65 +300,15 @@ const Quiz = () => {
                     </tbody>
                   </table>
                 </div>
-
-                {/* Mobile Cards (visible only on mobile) */}
-                <div className="xl:hidden space-y-6">
-                  {wrongAnswers.map((item, index) => (
-                    <div
-                      key={index}
-                      className="bg-white border border-red-300 rounded-lg p-4 shadow-md"
-                    >
-                      {/* Question Row */}
-                      <div className="">
-                        <div className="text-xl text-gray-900">
-                          {item.question}
-                        </div>
-                        <div className="border-t border-gray-300"></div>
-                      </div>
-
-                      {/* Your Answer Row */}
-                      <div className="">
-                        <div className="text-lg font-semibold text-gray-700 mb-1">
-                          Your Answer:{" "}
-                          <span className="text-xl text-red-600 font-medium">
-                            {item.yourAnswer}
-                          </span>
-                        </div>
-                      </div>
-
-                      {/* Correct Answer Row */}
-                      <div className="">
-                        <div className="text-lg font-semibold text-gray-700 mb-1">
-                          Correct Answer:
-                          <span className="text-xl text-green-600 font-medium">
-                            {item.correctAnswer}
-                          </span>
-                        </div>
-                      </div>
-
-                      {/* Explanation Row */}
-                      <div>
-                        <div className="border-t border-gray-300"></div>
-                        <div className="text-lg text-gray-800">
-                          {item.explanation}
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
               </div>
             )}
 
-            {wrongAnswers.length === 0 && (
-              <p className="text-2xl xl:text-4xl mb-6 xl:mb-12 text-green-600 font-bold">
-                Perfect! You got all answers correct! 🎉
-              </p>
-            )}
             <button
-              onClick={restartQuiz}
-              className="px-6 py-3 bg-green-500 text-white text-2xl xl:text-4xl mb-10 rounded-lg hover:bg-green-600 transition"
+              type="button"
+              onClick={() => loadQuizQuestions(selectedCategory)}
+              className="px-8 py-3.5 bg-green-500 text-white text-xl xl:text-2xl font-bold rounded-xl hover:bg-green-600 shadow-md transition cursor-pointer"
             >
-              Restart Quiz
+              Play Again
             </button>
           </div>
         )}

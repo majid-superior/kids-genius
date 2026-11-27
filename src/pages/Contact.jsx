@@ -6,7 +6,7 @@ const Contact = () => {
   const handleSendWhatsApp = () => {
     if (!message.trim()) return;
 
-    const phoneNumber = "923324737650";
+    const phoneNumber = "923224726890";
     const encodedMessage = encodeURIComponent(message);
 
     // // Create WhatsApp URL

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 const Home = () => {
   return (
-    <div className="h-[80hv]">
+    <div className="h-[80vh]">
       {/* Hero Section */}
       <section className="flex flex-col items-center justify-center text-center px-6 py-10 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
         <h1 className="text-4xl xl:text-8xl font-bold mb-6 xl:mb-10">
