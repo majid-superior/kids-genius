@@ -7,7 +7,7 @@
     "dev": "node --watch src/index.js",
     "build": "prisma generate",
     "start": "node src/index.js",
-    "db:deploy": "prisma migrate deploy && node prisma/seed.js",
+    "db:deploy": "node prisma/deploy.js",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:push": "prisma db push",
