@@ -1,38 +1,74 @@
-# Data Schema
+# Database & API Schema
 
-Kids Genius currently runs client-side using static data in `src/assets/data.js` and React component state.
+Kids Genius uses **PostgreSQL** managed via **Prisma ORM** to store quiz categories and questions.
 
-## 1. Question Schema (`src/assets/data.js`)
-```json
-{
-  "question": "What is the national animal of Pakistan?",
-  "option1": "Lion",
-  "option2": "Markhor",
-  "option3": "Tiger",
-  "option4": "Elephant",
-  "ans": 2,
-  "definition": "The Markhor is Pakistan’s national animal, known for its spiral horns..."
+## 1. Prisma Schema (`backend/prisma/schema.prisma`)
+```prisma
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Category {
+  id        Int        @id @default(autoincrement())
+  name      String     @unique          // e.g. "Science"
+  slug      String     @unique          // e.g. "science"
+  icon      String?                     // e.g. "🚀"
+  questions Question[]
+  createdAt DateTime   @default(now())
+}
+
+model Question {
+  id         Int      @id @default(autoincrement())
+  question   String   @unique
+  option1    String
+  option2    String
+  option3    String
+  option4    String
+  ans        Int                        // 1 to 4 (matches option1..option4)
+  definition String                     // Kid-friendly explanation
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([categoryId])
 }
 ```
 
-| Field | Type | Required | Description |
-| :--- | :--- | :--- | :--- |
-| `question` | `string` | Yes | The quiz question text shown to the child. |
-| `option1` | `string` | Yes | First answer choice (`ans: 1`). |
-| `option2` | `string` | Yes | Second answer choice (`ans: 2`). |
-| `option3` | `string` | Yes | Third answer choice (`ans: 3`). |
-| `option4` | `string` | Yes | Fourth answer choice (`ans: 4`). |
-| `ans` | `number` | Yes | 1-based index (`1`–`4`) of the correct option. |
-| `definition` | `string` | Yes | Kid-friendly explanation shown when answered wrong. |
+## 2. API Response Shapes
 
-## 2. Quiz Runtime State (`src/pages/Quiz.jsx`)
-- `quizQuestions`: `Question[]` — 10 randomly shuffled questions for the active session.
-- `currentQuestion`: `number` — 0-based index (`0`–`9`) of the active question.
-- `score`: `number` — Total correct answers in the current round.
-- `showResult`: `boolean` — Toggles between active question view and final score view.
-- `wrongAnswers`: `WrongAnswer[]` — List of missed questions (`question`, `yourAnswer`, `correctAnswer`, `explanation`).
+### `GET /api/categories`
+```json
+{
+  "success": true,
+  "data": [
+    { "id": 1, "name": "Science", "slug": "science", "icon": "🚀", "questionCount": 22 },
+    { "id": 2, "name": "Animals", "slug": "animals", "icon": "🐾", "questionCount": 18 }
+  ]
+}
+```
 
-## 3. Planned Future Fields (Phase 4+)
-- `category`: `"science" | "animals" | "geography" | "math" | "general"`
-- `difficulty`: `"easy" | "medium" | "hard"`
-- `localStorage["kids_genius_high_score"]`: `{ bestScore: number, gamesPlayed: number }`
+### `GET /api/questions?category=science&limit=10`
+```json
+{
+  "success": true,
+  "data": [
+    {
+      "id": 7,
+      "question": "Which is the smallest planet in our solar system?",
+      "option1": "Mars",
+      "option2": "Mercury",
+      "option3": "Venus",
+      "option4": "Earth",
+      "ans": 2,
+      "definition": "Mercury is the smallest planet in our solar system and closest to the Sun.",
+      "category": { "name": "Science", "slug": "science" }
+    }
+  ]
+}
+```

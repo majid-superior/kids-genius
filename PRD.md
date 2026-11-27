@@ -1,28 +1,33 @@
 # Product Requirements Document (PRD)
 
 ## 1. Overview
-**Kids Genius** is a simple, colorful, and interactive general-knowledge quiz web app built for children aged **6–12**. Kids learn while playing through randomized multiple-choice quizzes and clear explanations.
+**Kids Genius** is a full-stack, interactive quiz web application for children aged **6–12**. It delivers colorful, multiple-choice quizzes across fun topics, backed by a central database of questions and categories.
 
 ## 2. Target Audience
 - **Primary:** Children aged 6–12 years.
-- **Secondary:** Parents and classroom teachers looking for safe, ad-free learning activities.
+- **Secondary:** Parents and teachers looking for safe, engaging classroom or home learning.
 
 ## 3. Goals
-- Make general-knowledge learning fun and stress-free.
-- Provide clear explanations for wrong answers so kids learn from mistakes.
-- Keep navigation effortless with large buttons and readable text on both mobile and desktop.
+- Make general-knowledge learning fun and effortless.
+- Organize quizzes by **categories** (Science, Animals, Geography, Math, Pakistan GK, or Mixed).
+- Serve dynamic, randomized questions from a central database so content can grow without rebuilding the frontend.
+- Teach through instant score summaries and kid-friendly explanations for missed questions.
 
 ## 4. Core Features
-- **Home Page (`/`):** Welcoming hero section, "Start Quiz" call-to-action, and key value highlights.
-- **Interactive Quiz (`/quiz`):**
-  - Randomly selects **10 questions** per round from a 100-question bank.
-  - Multiple-choice answers (4 options per question).
-  - Final score summary + detailed review of wrong answers with explanations.
-  - One-click **Restart Quiz** with a fresh set of random questions.
-- **About Page (`/about`):** Short overview of the platform's mission.
-- **Contact Page (`/contact`):** Quick feedback form that sends messages directly via WhatsApp.
-- **404 Page (`*`):** Kid-friendly "Page Not Found" screen with a button back home.
+### Frontend
+- **Home (`/`):** Welcoming hero banner, "Start Quiz" CTA, and feature highlights.
+- **Category Picker & Quiz (`/quiz`):**
+  - Choose "All Topics" or a specific category.
+  - Answer **10 randomized multiple-choice questions** fetched from the backend API.
+  - View final score, review wrong answers with explanations, and restart anytime.
+- **About (`/about`) & Contact (`/contact`):** Mission overview and direct WhatsApp feedback sender.
+- **Friendly UI States:** Clear loading and retry screens when fetching data from the server, plus a custom 404 page.
+
+### Backend & Database
+- **Question & Category Store:** PostgreSQL database storing structured categories and quiz questions.
+- **Quiz REST API:** Express endpoints serving categories and randomized question sets filtered by topic.
+- **Data Seeding:** Automated seed script migrating the initial 100+ questions into PostgreSQL.
 
 ## 5. Out of Scope (Current Version)
-- User accounts / login (safe, zero-data-collection experience for kids).
-- Backend database or paid subscriptions.
+- Child user accounts, passwords, or personal data collection.
+- Paid subscriptions or advertisements.

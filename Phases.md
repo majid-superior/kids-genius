@@ -1,24 +1,27 @@
 # Project Phases
 
-## Phase 1: Foundation & Layout (Completed)
-- Initialize Vite + React + Tailwind CSS v4 project.
-- Build shared `Layout`, `Logo`, desktop navigation, and mobile drawer menu.
-- Set up React Router pages (`Home`, `About`, `Contact`, `Quiz`, `NotFound`).
+## Phase 1: Static Frontend MVP (Completed)
+- Built Vite + React 19 + Tailwind CSS v4 app with responsive `Layout` and `Navigation`.
+- Created `Home`, `Quiz`, `About`, `Contact` (WhatsApp), and `NotFound` pages.
+- Added initial 100-question bank and Netlify SPA routing.
 
-## Phase 2: Core Quiz & Question Bank (Completed)
-- Create 100-question bank (`src/assets/data.js`) with simple definitions.
-- Implement Fisher-Yates random 10-question selection per quiz round.
-- Build score calculation, wrong-answer review (mobile cards + desktop table), and quiz restart.
+## Phase 2: Workspace Split & PostgreSQL Database (Completed)
+- Reorganized workspace into `frontend/` and `backend/` folders.
+- Configured Prisma 6 + PostgreSQL (`backend/prisma/schema.prisma`, initial SQL migration, and `backend/src/lib/prisma.js`).
+- Built `backend/prisma/seed.js` & `questionsData.js` categorizing 100 unique questions across 5 topics (`Science`, `Animals`, `Geography`, `Pakistan GK`, `Math & General`).
 
-## Phase 3: Contact & Deployment (Completed)
-- Add direct WhatsApp feedback form on `Contact` page.
-- Add Netlify SPA routing rules (`public/_redirects`) and deploy live build.
+## Phase 3: Node.js + Express Backend API (Completed)
+- Set up Express 5 server (`backend/src/app.js` & `index.js`) with CORS allowlist and `/api/health`.
+- Built `GET /api/categories` (returns categories with question counts) and `GET /api/questions` (returns randomized questions with `category` and `limit` validation).
+- Added 404 route handler and centralized error middleware (`backend/src/middleware/errorHandler.js`).
 
-## Phase 4: Categories & Progress (Planned)
-- Add topic categories (Science, Animals, Geography, Math, Pakistan GK).
-- Add visual progress bar during the quiz.
-- Save best scores locally using `localStorage`.
+## Phase 4: Frontend + API Integration (Completed)
+- Created `frontend/.env`, `frontend/.env.example`, and centralized API client (`frontend/src/services/api.js`).
+- Added Category Picker screen ("All Topics" + database categories) and connected `Quiz.jsx` to the Express API.
+- Added accessible `<progress>` loading states, retry error UI, quiz progress bar, and `@container` responsive wrong-answers table.
+- Added `"Quiz"` link with `aria-current="page"` indicator in `Navigation.jsx` and retired static `data.js`.
 
-## Phase 5: Gamification & Audio (Future)
-- Add optional sound effects for right/wrong answers and quiz completion.
-- Add difficulty levels (Easy / Medium / Hard) and achievement badges.
+## Phase 5: Full-Stack Deployment (Next)
+- Run local PostgreSQL migration & seed (`npm run db:migrate && npm run db:seed` in `backend/`).
+- Deploy Frontend + Backend + PostgreSQL to production (Netlify + Render/Railway/Neon, or full Netlify stack).
+- Optional future add-ons: admin question manager, local best-score badges, and sound effects.

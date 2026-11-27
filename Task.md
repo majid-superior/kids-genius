@@ -1,18 +1,29 @@
 # Project Tasks
 
-## Completed
-- [x] Set up Vite + React 19 + Tailwind CSS v4 project
-- [x] Create `Layout`, `Logo`, and responsive `Navigation` (mobile drawer + desktop menu)
-- [x] Build `Home`, `About`, `Contact` (WhatsApp), and `NotFound` (404) pages
-- [x] Add 100 kid-friendly questions with explanations in `src/assets/data.js`
-- [x] Build `Quiz` engine (10 random questions, score counter, restart button)
-- [x] Add responsive wrong-answers review (mobile cards & desktop table)
-- [x] Configure Netlify SPA redirects (`public/_redirects`)
+## Completed (Phase 1 — Static Frontend)
+- [x] Set up Vite + React 19 + Tailwind CSS v4 frontend
+- [x] Build `Layout`, `Logo`, and responsive `Navigation`
+- [x] Create `Home`, `About`, `Contact` (WhatsApp), and `NotFound` pages
+- [x] Build initial `Quiz` flow and 100 static questions
+- [x] Configure Netlify SPA redirects (`frontend/public/_redirects`)
 
-## To Do (Next Up)
-- [ ] Add "Quiz" link directly inside the top `Navigation` menu
-- [ ] Extract duplicate `getRandomQuestions` helper in `Quiz.jsx` into a single reusable function
-- [ ] Clean up unused empty CSS files (`Layout.css`, `Logo.css`, `Navigation.css`, `App.jsx`)
-- [ ] Add a visual question progress bar (`Question X / 10`)
-- [ ] Add category tags (`Science`, `Animals`, `Geography`, `Math`) to `data.js`
-- [ ] Save best score in `localStorage`
+## Database Tasks (Phase 2 — PostgreSQL + Prisma)
+- [x] Restructure project into `frontend/` and `backend/` folders
+- [x] Initialize Prisma (`backend/prisma/schema.prisma`) with PostgreSQL connection & generate Prisma Client
+- [x] Define `Category` and `Question` models and generate initial SQL migration (`20261127000000_init`)
+- [x] Write `prisma/seed.js` & `prisma/questionsData.js` categorizing 100 unique questions
+- [ ] Set PostgreSQL credentials in `backend/.env` and run `npm run db:migrate` + `npm run db:seed`
+
+## Backend Tasks (Phase 3 — Node.js + Express)
+- [x] Install Express dependencies (`express`, `cors`) in `backend/`
+- [x] Create `/api/health` endpoint (`backend/src/app.js`)
+- [x] Create `GET /api/categories` endpoint with question counts (`categoryController.js`)
+- [x] Create `GET /api/questions` endpoint with random shuffle + `category` & `limit` validation (`questionController.js`)
+- [x] Add query validation, 404 handler, and central error middleware (`errorHandler.js`)
+
+## Frontend Tasks (Phase 4 — React Integration)
+- [x] Add `frontend/.env` (`VITE_API_URL`) and `frontend/src/services/api.js`
+- [x] Add Category Picker UI on `/quiz` before starting a round
+- [x] Update `Quiz.jsx` to fetch questions from `GET /api/questions`
+- [x] Add loading state and "Try Again" error state in `Quiz.jsx`
+- [x] Add "Quiz" link to top `Navigation` and remove retired static `data.js`
