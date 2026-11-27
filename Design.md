@@ -1,19 +1,24 @@
 # Design Guide
 
-## 1. Visual Identity
-- **Playful & Clear for Kids:** Public and student views (`Home`, `Quiz`, `Dashboard`) keep large typography, bright yellow CTAs, and friendly blue/green accents.
-- **Clean & Structured for Admins:** The Admin Dashboard (`/admin`) uses clean white cards, status badges, category pills, search/filter bars, and native modal dialogs (`<dialog>`) for editing and confirming deletions.
+## 1. Design Philosophy
+- **Bright & Playful:** Cheerful colors that keep kids engaged without visual clutter.
+- **Big & Readable:** Extra-large text and wide buttons designed for young readers.
+- **Mobile-First:** Works smoothly on phones, tablets, and classroom desktops.
 
-## 2. Color System
-- **Brand Hero:** `bg-gradient-to-r from-blue-500 to-indigo-600` (`text-white`)
-- **Header & Footer:** `bg-green-100`
-- **Primary CTA:** `bg-yellow-400 hover:bg-yellow-300 text-black`
-- **Quiz Buttons / Primary Links:** `bg-blue-500 hover:bg-blue-600 text-white`
-- **Semantic Badges:**
-  - Active / Correct / Admin Success: `bg-green-100 text-green-800` / `bg-green-500`
-  - Wrong / Delete / Inactive: `bg-red-100 text-red-700` / `bg-red-500`
+## 2. Color Palette
+- **Hero Surface:** Blue-to-Indigo gradient (`from-blue-500 to-indigo-600`) with white text.
+- **Header & Footer:** Soft green (`bg-green-100`) with crisp borders.
+- **Primary Action (CTA):** Bright yellow (`bg-yellow-400`, hover `bg-yellow-300`) with black bold text.
+- **Quiz Option Buttons:** Friendly blue (`bg-blue-500`, hover `bg-blue-600`) with white text.
+- **Feedback Colors:**
+  - Correct / Success / Restart: Green (`text-green-600`, `bg-green-500`)
+  - Wrong Answer: Red (`text-red-600`, `border-red-300`)
 
-## 3. Forms, Modals & Tables
-- **Auth Forms (`/login`, `/register`):** Centered white cards with explicit `<label>` elements, proper `autocomplete` attributes (`email`, `current-password`, `new-password`), and clear inline error banners.
-- **Admin Modals:** Native `<dialog>` elements opened via `.showModal()` for keyboard accessibility (`Esc` to close) and focus trapping.
-- **Responsive Data Display:** Horizontally scrollable tables (`overflow-x-auto`) on desktop paired with stacked summary cards on mobile where needed.
+## 3. Typography & Spacing
+- **Headings:** Bold, `text-3xl` / `text-4xl` on mobile scaling up to `xl:text-6xl` / `xl:text-8xl`.
+- **Body & Options:** `text-xl` / `text-2xl` scaling up to `xl:text-4xl`.
+- **Cards & Buttons:** Rounded corners (`rounded-lg`, `rounded-2xl`) with soft shadows (`shadow-md`, `shadow-lg`).
+
+## 4. Responsive Patterns
+- **Navigation:** Hamburger slide-out drawer below `md`; horizontal links on `md+`.
+- **Wrong Answers Review:** Stacked bordered cards below `xl`; full 4-column table on `xl+`.

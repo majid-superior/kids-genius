@@ -1,18 +1,24 @@
 # Project Phases
 
-## Phase 1–3: Static Quiz App Foundation (Completed)
-- Vite + React 19 + Tailwind CSS v4 + React Router setup.
-- 100 general-knowledge questions, Fisher-Yates quiz flow, WhatsApp contact, and Netlify SPA setup.
+## Phase 1: Foundation & Layout (Completed)
+- Initialize Vite + React + Tailwind CSS v4 project.
+- Build shared `Layout`, `Logo`, desktop navigation, and mobile drawer menu.
+- Set up React Router pages (`Home`, `About`, `Contact`, `Quiz`, `NotFound`).
 
-## Phase 4: All-in-One Netlify Backend & PostgreSQL (Current)
-- Add `@netlify/database`, `@netlify/functions`, and `@netlify/vite-plugin`.
-- Create PostgreSQL schema (`users`, `questions`, `quiz_attempts`) and seed all 100 questions via SQL migrations.
-- Build serverless API endpoints for authentication, quiz rounds, score saving, and admin management.
+## Phase 2: Core Quiz & Question Bank (Completed)
+- Create 100-question bank (`src/assets/data.js`) with simple definitions.
+- Implement Fisher-Yates random 10-question selection per quiz round.
+- Build score calculation, wrong-answer review (mobile cards + desktop table), and quiz restart.
 
-## Phase 5: User Login, Student History & Admin Dashboard (Current)
-- Add Login & Register pages with `AuthContext` and protected routes.
-- Build Student Dashboard (`/dashboard`) for personal high scores and past quiz attempts.
-- Build Admin Dashboard (`/admin`) with platform stats, question CRUD + category filters, and user role management.
+## Phase 3: Contact & Deployment (Completed)
+- Add direct WhatsApp feedback form on `Contact` page.
+- Add Netlify SPA routing rules (`public/_redirects`) and deploy live build.
 
-## Phase 6: Future Enhancements (Next)
-- Timed challenge mode, sound effects, and printable classroom progress reports.
+## Phase 4: Categories & Progress (Planned)
+- Add topic categories (Science, Animals, Geography, Math, Pakistan GK).
+- Add visual progress bar during the quiz.
+- Save best scores locally using `localStorage`.
+
+## Phase 5: Gamification & Audio (Future)
+- Add optional sound effects for right/wrong answers and quiz completion.
+- Add difficulty levels (Easy / Medium / Hard) and achievement badges.

@@ -1,28 +1,27 @@
-import { Outlet } from "react-router-dom";
+import { Link, Outlet } from "react-router-dom";
 import "./Layout.css";
 import Navigation from "../Navigation/Navigation";
 import Logo from "../Logo/Logo";
 
 const Layout = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50">
+    <div>
       {/* Header */}
-      <header className="flex items-center justify-between px-4 md:px-8 py-2 bg-green-100 border-b-2 border-green-200">
-        <div className="flex items-center">
+      <div className="flex justify-center p-2 bg-green-100 border-b-2">
+        <div className="flex items-center w-1/2 justify-start ml-2">
           <Logo />
         </div>
-        <div className="flex items-center">
+        <div className="flex items-center w-1/2 justify-end mr-10">
           <Navigation />
         </div>
-      </header>
+      </div>
 
       {/* Main Content Area */}
-      <main className="flex-1 pb-16">
+      <main>
         <Outlet />
       </main>
-
       {/* Footer */}
-      <footer className="flex justify-center p-2 bg-green-100 border-t-2 border-green-200 fixed bottom-0 w-full z-10 text-sm md:text-base">
+      <footer className="flex justify-center p-2 bg-green-100 border-t-2 fixed bottom-0 w-full">
         <p>© {new Date().getFullYear()} Kids Genius. All rights reserved.</p>
       </footer>
     </div>

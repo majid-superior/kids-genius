@@ -1,25 +1,28 @@
 # Product Requirements Document (PRD)
 
 ## 1. Overview
-**Kids Genius** is a colorful, full-stack general-knowledge quiz web application for children aged **6–12**, built on the **All-in-One Netlify Stack** (Vite + React, Netlify Functions, and Netlify Database PostgreSQL).
+**Kids Genius** is a simple, colorful, and interactive general-knowledge quiz web app built for children aged **6–12**. Kids learn while playing through randomized multiple-choice quizzes and clear explanations.
 
 ## 2. Target Audience
-- **Students (Ages 6–12):** Play randomized quizzes, review explanations, and track personal scores.
-- **Guests:** Can jump straight into quizzes without signing up.
-- **Admins / Teachers:** Manage the question bank, view platform statistics, and manage user roles.
+- **Primary:** Children aged 6–12 years.
+- **Secondary:** Parents and classroom teachers looking for safe, ad-free learning activities.
 
-## 3. Core Features
+## 3. Goals
+- Make general-knowledge learning fun and stress-free.
+- Provide clear explanations for wrong answers so kids learn from mistakes.
+- Keep navigation effortless with large buttons and readable text on both mobile and desktop.
+
+## 4. Core Features
+- **Home Page (`/`):** Welcoming hero section, "Start Quiz" call-to-action, and key value highlights.
 - **Interactive Quiz (`/quiz`):**
-  - Serves **10 random active questions** from PostgreSQL (optionally filtered by category).
-  - Instant score calculation and wrong-answer explanations.
-  - Automatically saves completed quiz attempts for logged-in users.
-- **User Authentication (`/login`, `/register`):**
-  - Simple email + password signup and login.
-  - First registered user becomes the initial `admin`; subsequent signups default to `student`.
-- **Student Dashboard (`/dashboard`):**
-  - Displays personal best score, total quizzes played, average score, and recent quiz history.
-- **Admin Dashboard (`/admin`):**
-  - **Stats Overview:** Total users, active questions, total quizzes played, and average score.
-  - **Question Manager:** Add, edit, activate/deactivate, and delete quiz questions & categories.
-  - **User Manager:** View registered users and toggle `student` / `admin` roles.
-- **Static & Support Pages:** Home (`/`), About (`/about`), WhatsApp Contact (`/contact`), and 404 (`*`).
+  - Randomly selects **10 questions** per round from a 100-question bank.
+  - Multiple-choice answers (4 options per question).
+  - Final score summary + detailed review of wrong answers with explanations.
+  - One-click **Restart Quiz** with a fresh set of random questions.
+- **About Page (`/about`):** Short overview of the platform's mission.
+- **Contact Page (`/contact`):** Quick feedback form that sends messages directly via WhatsApp.
+- **404 Page (`*`):** Kid-friendly "Page Not Found" screen with a button back home.
+
+## 5. Out of Scope (Current Version)
+- User accounts / login (safe, zero-data-collection experience for kids).
+- Backend database or paid subscriptions.
