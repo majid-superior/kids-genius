@@ -1,3 +1,5 @@
+import { getOrCreateVisitorId } from "./guestStorage";
+
 const API_BASE_URL = (
   import.meta.env.VITE_API_URL || "http://localhost:5000/api"
 ).replace(/\/+$/, "");
@@ -42,28 +44,40 @@ export function clearAuthSession() {
 
 async function request(
   endpoint,
-  { method = "GET", body, signal, auth = false } = {}
+  {
+    method = "GET",
+    body,
+    signal,
+    auth = false,
+    optionalAuth = false,
+    priority,
+  } = {}
 ) {
   const headers = {};
   if (body !== undefined) {
     headers["Content-Type"] = "application/json";
   }
 
-  if (auth) {
+  if (auth || optionalAuth) {
     const token = getStoredToken();
     if (token) {
       headers.Authorization = `Bearer ${token}`;
     }
   }
 
+  const fetchOptions = {
+    method,
+    headers,
+    body: body !== undefined ? JSON.stringify(body) : undefined,
+    signal,
+  };
+  if (priority) {
+    fetchOptions.priority = priority;
+  }
+
   let response;
   try {
-    response = await fetch(`${API_BASE_URL}${endpoint}`, {
-      method,
-      headers,
-      body: body !== undefined ? JSON.stringify(body) : undefined,
-      signal,
-    });
+    response = await fetch(`${API_BASE_URL}${endpoint}`, fetchOptions);
   } catch (error) {
     if (error.name === "AbortError") throw error;
     throw new Error(
@@ -144,7 +158,58 @@ export async function recordQuizAttempt({
   return request("/user/attempts", {
     method: "POST",
     auth: true,
-    body: { categorySlug, score, totalQuestions, durationSec },
+    body: {
+      visitorId: getOrCreateVisitorId(),
+      categorySlug,
+      score,
+      totalQuestions,
+      durationSec,
+    },
+  });
+}
+
+export async function syncGuestProgressApi({
+  visitorId = getOrCreateVisitorId(),
+  localAttempts = [],
+} = {}) {
+  return request("/user/sync-guest", {
+    method: "POST",
+    auth: true,
+    priority: "low",
+    body: { visitorId, localAttempts },
+  });
+}
+
+// Public Visitor & Guest Progress Analytics APIs
+export async function trackVisitApi({
+  visitorId = getOrCreateVisitorId(),
+  path = "/",
+} = {}) {
+  return request("/analytics/visit", {
+    method: "POST",
+    optionalAuth: true,
+    priority: "low",
+    body: { visitorId, path },
+  });
+}
+
+export async function recordGuestQuizAttemptApi({
+  visitorId = getOrCreateVisitorId(),
+  categorySlug,
+  score,
+  totalQuestions,
+  durationSec,
+}) {
+  return request("/analytics/guest-attempt", {
+    method: "POST",
+    priority: "low",
+    body: {
+      visitorId,
+      categorySlug,
+      score,
+      totalQuestions,
+      durationSec,
+    },
   });
 }
 

@@ -8,7 +8,37 @@ import {
   loginApi,
   registerApi,
   fetchMeApi,
+  syncGuestProgressApi,
 } from "../services/api";
+import {
+  getOrCreateVisitorId,
+  getGuestAttempts,
+  clearGuestAttempts,
+  setJustSyncedCount,
+} from "../services/guestStorage";
+
+async function syncGuestForUser(userObj) {
+  if (!userObj || userObj.role !== "USER") return 0;
+  const localAttempts = getGuestAttempts();
+  const visitorId = getOrCreateVisitorId();
+  try {
+    const res = await syncGuestProgressApi({
+      visitorId,
+      localAttempts,
+    });
+    const synced = Number(res?.syncedCount) || 0;
+    if (localAttempts.length > 0 || synced > 0) {
+      clearGuestAttempts();
+    }
+    if (synced > 0) {
+      setJustSyncedCount(synced);
+    }
+    return synced;
+  } catch {
+    // Keep local guest attempts intact if network fails so next sign-in retries
+    return 0;
+  }
+}
 
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(() => getStoredUser());
@@ -60,6 +90,7 @@ const AuthProvider = ({ children }) => {
   const login = useCallback(async ({ email, password }) => {
     const data = await loginApi({ email, password });
     saveAuthSession(data.token, data.user);
+    await syncGuestForUser(data.user);
     setUser(data.user);
     return data.user;
   }, []);
@@ -67,6 +98,7 @@ const AuthProvider = ({ children }) => {
   const register = useCallback(async ({ name, email, password }) => {
     const data = await registerApi({ name, email, password });
     saveAuthSession(data.token, data.user);
+    await syncGuestForUser(data.user);
     setUser(data.user);
     return data.user;
   }, []);

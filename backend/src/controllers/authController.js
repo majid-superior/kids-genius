@@ -66,12 +66,14 @@ export const register = async (req, res, next) => {
         passwordHash: hashPassword(password),
         role: "USER",
         isActive: true,
+        lastLoginAt: new Date(),
       },
       select: {
         email: true,
         name: true,
         role: true,
         isActive: true,
+        lastLoginAt: true,
         createdAt: true,
       },
     });
@@ -118,11 +120,18 @@ export const login = async (req, res, next) => {
       });
     }
 
+    const now = new Date();
+    await prisma.user.update({
+      where: { email: userRecord.email },
+      data: { lastLoginAt: now },
+    });
+
     const user = {
       email: userRecord.email,
       name: userRecord.name,
       role: userRecord.role,
       isActive: userRecord.isActive,
+      lastLoginAt: now,
       createdAt: userRecord.createdAt,
     };
 

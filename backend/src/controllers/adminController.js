@@ -5,6 +5,7 @@ import {
   SOLE_ADMIN_EMAIL,
 } from "../lib/auth.js";
 import { buildLeaderboard } from "../lib/leaderboard.js";
+import { getUtcDateKey } from "../lib/visitor.js";
 
 function slugify(value) {
   return String(value || "")
@@ -17,9 +18,18 @@ function slugify(value) {
 // 1. ANALYTICS & LEADERBOARD
 export const getAdminAnalytics = async (_req, res, next) => {
   try {
-    const sevenDaysAgo = new Date();
+    const now = new Date();
+    const todayKey = getUtcDateKey(now);
+
+    const sevenDaysAgo = new Date(now);
     sevenDaysAgo.setUTCHours(0, 0, 0, 0);
     sevenDaysAgo.setUTCDate(sevenDaysAgo.getUTCDate() - 6);
+    const sevenDaysStartKey = getUtcDateKey(sevenDaysAgo);
+
+    const thirtyDaysAgo = new Date(now);
+    thirtyDaysAgo.setUTCHours(0, 0, 0, 0);
+    thirtyDaysAgo.setUTCDate(thirtyDaysAgo.getUTCDate() - 29);
+    const thirtyDaysStartKey = getUtcDateKey(thirtyDaysAgo);
 
     const [
       totalUsers,
@@ -29,12 +39,18 @@ export const getAdminAnalytics = async (_req, res, next) => {
       totalQuestions,
       activeQuestions,
       attemptAgg,
+      registeredAttempts,
+      guestAttempts,
       allCategories,
       attemptsByCategory,
       mixedAgg,
       allAttemptsScores,
       recentAttemptsRaw,
       last7DaysAttempts,
+      last7DaysVisits,
+      mauVisitorGroups,
+      allTimeVisitorGroups,
+      allTimeVisitsAgg,
       leaderboardData,
     ] = await Promise.all([
       prisma.user.count({ where: { role: "USER" } }),
@@ -46,8 +62,10 @@ export const getAdminAnalytics = async (_req, res, next) => {
       prisma.quizAttempt.aggregate({
         _count: { id: true },
         _sum: { score: true, totalQuestions: true },
-        _avg: { percentage: true },
+        _avg: { percentage: true, durationSec: true },
       }),
+      prisma.quizAttempt.count({ where: { userEmail: { not: null } } }),
+      prisma.quizAttempt.count({ where: { userEmail: null } }),
       prisma.category.findMany({
         orderBy: { id: "asc" },
         include: {
@@ -81,7 +99,26 @@ export const getAdminAnalytics = async (_req, res, next) => {
       }),
       prisma.quizAttempt.findMany({
         where: { createdAt: { gte: sevenDaysAgo } },
-        select: { createdAt: true, percentage: true },
+        select: { createdAt: true, percentage: true, userEmail: true },
+      }),
+      prisma.dailyVisitor.findMany({
+        where: { visitDate: { gte: sevenDaysStartKey } },
+        select: {
+          visitDate: true,
+          visitorId: true,
+          userEmail: true,
+          pageViews: true,
+        },
+      }),
+      prisma.dailyVisitor.groupBy({
+        by: ["visitorId"],
+        where: { visitDate: { gte: thirtyDaysStartKey } },
+      }),
+      prisma.dailyVisitor.groupBy({
+        by: ["visitorId"],
+      }),
+      prisma.dailyVisitor.aggregate({
+        _sum: { pageViews: true },
       }),
       buildLeaderboard(),
     ]);
@@ -126,26 +163,66 @@ export const getAdminAnalytics = async (_req, res, next) => {
       }),
     ];
 
-    // 7-day trend
+    // 7-day trend (DAU + Quiz Attempts)
     const dayBuckets = new Map();
     for (let i = 0; i < 7; i++) {
       const d = new Date(sevenDaysAgo);
       d.setUTCDate(sevenDaysAgo.getUTCDate() + i);
-      const key = d.toISOString().slice(0, 10);
+      const key = getUtcDateKey(d);
       const label = d.toLocaleDateString("en-US", {
         weekday: "short",
         month: "short",
         day: "numeric",
         timeZone: "UTC",
       });
-      dayBuckets.set(key, { date: key, label, attempts: 0, sumPct: 0 });
+      dayBuckets.set(key, {
+        date: key,
+        label,
+        dau: 0,
+        registeredDau: 0,
+        guestDau: 0,
+        pageViews: 0,
+        attempts: 0,
+        registeredAttempts: 0,
+        guestAttempts: 0,
+        sumPct: 0,
+      });
+    }
+
+    const wauVisitorSet = new Set();
+    let todayDAU = 0;
+    let todayRegisteredDAU = 0;
+    let todayGuestDAU = 0;
+    let todayPageViews = 0;
+
+    for (const visit of last7DaysVisits) {
+      wauVisitorSet.add(visit.visitorId);
+      const views = visit.pageViews || 0;
+      const isReg = Boolean(visit.userEmail);
+
+      if (visit.visitDate === todayKey) {
+        todayDAU += 1;
+        if (isReg) todayRegisteredDAU += 1;
+        else todayGuestDAU += 1;
+        todayPageViews += views;
+      }
+
+      const bucket = dayBuckets.get(visit.visitDate);
+      if (bucket) {
+        bucket.dau += 1;
+        if (isReg) bucket.registeredDau += 1;
+        else bucket.guestDau += 1;
+        bucket.pageViews += views;
+      }
     }
 
     for (const row of last7DaysAttempts) {
-      const key = row.createdAt.toISOString().slice(0, 10);
+      const key = getUtcDateKey(row.createdAt);
       const bucket = dayBuckets.get(key);
       if (bucket) {
         bucket.attempts += 1;
+        if (row.userEmail) bucket.registeredAttempts += 1;
+        else bucket.guestAttempts += 1;
         bucket.sumPct += row.percentage;
       }
     }
@@ -153,7 +230,13 @@ export const getAdminAnalytics = async (_req, res, next) => {
     const dailyActivity = Array.from(dayBuckets.values()).map((b) => ({
       date: b.date,
       label: b.label,
+      dau: b.dau,
+      registeredDau: b.registeredDau,
+      guestDau: b.guestDau,
+      pageViews: b.pageViews,
       attempts: b.attempts,
+      registeredAttempts: b.registeredAttempts,
+      guestAttempts: b.guestAttempts,
       avgPercentage:
         b.attempts > 0 ? Math.round((b.sumPct / b.attempts) * 10) / 10 : 0,
     }));
@@ -207,7 +290,8 @@ export const getAdminAnalytics = async (_req, res, next) => {
 
     const recentAttempts = recentAttemptsRaw.map((item) => ({
       id: item.id,
-      userName: item.user?.name || item.userEmail,
+      isGuest: !item.userEmail,
+      userName: item.user?.name || item.userEmail || "Guest Learner",
       userEmail: item.userEmail,
       topicName: item.topicName,
       topicIcon: item.topicIcon || "📚",
@@ -217,6 +301,14 @@ export const getAdminAnalytics = async (_req, res, next) => {
       durationSec: item.durationSec,
       createdAt: item.createdAt,
     }));
+
+    const wau = wauVisitorSet.size;
+    const mau = mauVisitorGroups.length;
+    const totalUniqueVisitors = allTimeVisitorGroups.length;
+    const totalPageViews = allTimeVisitsAgg._sum.pageViews || 0;
+    const avgDurationSec = attemptAgg._avg.durationSec
+      ? Math.round(attemptAgg._avg.durationSec)
+      : 0;
 
     return res.status(200).json({
       success: true,
@@ -230,9 +322,20 @@ export const getAdminAnalytics = async (_req, res, next) => {
           totalQuestions,
           activeQuestions,
           totalAttempts,
+          registeredAttempts,
+          guestAttempts,
+          avgDurationSec,
           totalPointsEarned: attemptAgg._sum.score || 0,
           overallAvgPercentage:
             Math.round((attemptAgg._avg.percentage || 0) * 10) / 10,
+          todayDAU,
+          todayRegisteredDAU,
+          todayGuestDAU,
+          todayPageViews,
+          wau,
+          mau,
+          totalUniqueVisitors,
+          totalPageViews,
         },
         leaderboard: leaderboardData.entries.slice(0, 25),
         topicPerformance,
@@ -274,12 +377,14 @@ export const listUsers = async (req, res, next) => {
           name: true,
           role: true,
           isActive: true,
+          lastLoginAt: true,
           createdAt: true,
           updatedAt: true,
         },
       }),
       prisma.quizAttempt.groupBy({
         by: ["userEmail"],
+        where: { userEmail: { not: null } },
         _count: { id: true },
         _sum: { score: true, totalQuestions: true },
         _avg: { percentage: true },

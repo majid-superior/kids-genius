@@ -27,3 +27,12 @@
 - [x] Update `Quiz.jsx` to fetch questions from `GET /api/questions`
 - [x] Add loading state and "Try Again" error state in `Quiz.jsx`
 - [x] Add "Quiz" link to top `Navigation` and remove retired static `data.js`
+
+## Guest Progress Tracking & Visitor / DAU Analytics (`Task/`)
+- [x] Task 01: Prisma schema (`DailyVisitor`, nullable `QuizAttempt.userEmail` + `visitorId`, `User.lastLoginAt`) & SQL migration (`Task/01-database-schema-and-migration.md`)
+- [x] Task 02: Backend visitor, DAU & guest attempt endpoints (`Task/02-backend-visitor-and-guest-attempt-api.md`)
+- [x] Task 03: Backend guest-to-user progress sync API (`Task/03-backend-guest-to-user-sync-api.md`)
+- [x] Task 04: Backend Admin analytics DAU, WAU, MAU & guest breakdown (`Task/04-backend-admin-analytics-dau-metrics.md`)
+- [x] Task 05: Frontend visitor tracker & guest storage service (`Task/05-frontend-visitor-tracker-and-guest-storage.md`)
+- [x] Task 06: Frontend guest quiz UI, mid-quiz resume & automatic account sync (`Task/06-frontend-guest-quiz-ui-and-account-sync.md`)
+- [x] Task 07: Frontend Admin DAU / Visitor dashboard, duration display & full verification (`Task/07-frontend-admin-dau-dashboard-and-verification.md`)

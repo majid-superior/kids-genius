@@ -7,6 +7,8 @@ import {
   changeUserPassword,
 } from "../services/api";
 import { useAuth } from "../context/authContextStore";
+import { consumeJustSyncedCount } from "../services/guestStorage";
+import { formatDurationSec } from "../utils/formatDuration";
 import ShareResultModal from "../components/Share/ShareResultModal";
 
 function rankBadge(rank) {
@@ -38,6 +40,9 @@ const UserDashboard = () => {
 
   // Social share modal state
   const [sharePayload, setSharePayload] = useState(null);
+  const [syncedCountBanner, setSyncedCountBanner] = useState(() =>
+    consumeJustSyncedCount()
+  );
 
   const loadDashboard = useCallback(async (signal) => {
     setLoading(true);
@@ -163,6 +168,26 @@ const UserDashboard = () => {
 
   return (
     <div className="max-w-6xl mx-auto px-4 pt-8 pb-28 space-y-6">
+      {syncedCountBanner > 0 && (
+        <div
+          role="status"
+          className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-green-50 border-2 border-green-400 px-5 py-4 text-green-900 shadow-sm"
+        >
+          <p className="text-lg font-bold">
+            🎉 Awesome! We synced {syncedCountBanner} guest quiz round
+            {syncedCountBanner === 1 ? "" : "s"} from this device to your
+            account and Leaderboard score!
+          </p>
+          <button
+            type="button"
+            onClick={() => setSyncedCountBanner(0)}
+            className="px-4 py-1.5 rounded-xl bg-green-700 hover:bg-green-800 text-white text-sm font-bold transition cursor-pointer"
+          >
+            Got it
+          </button>
+        </div>
+      )}
+
       {/* Welcome & Rank Banner */}
       <section className="rounded-3xl bg-linear-to-r from-blue-600 to-indigo-700 text-white p-6 sm:p-8 shadow-lg">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
@@ -268,7 +293,10 @@ const UserDashboard = () => {
       {/* TAB 1: QUIZ PARTICIPATION HISTORY */}
       {activeTab === "history" && (
         <section className="bg-white rounded-2xl shadow-md border border-gray-200 p-6">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
+          <h2
+            id="user-history-heading"
+            className="text-2xl font-bold text-gray-900 mb-4"
+          >
             Quiz Participation History
           </h2>
 
@@ -285,7 +313,12 @@ const UserDashboard = () => {
               </Link>
             </div>
           ) : (
-            <div className="overflow-x-auto">
+            <div
+              tabIndex={0}
+              role="region"
+              aria-labelledby="user-history-heading"
+              className="overflow-x-auto"
+            >
               <table className="w-full text-left border-collapse">
                 <thead>
                   <tr className="border-b-2 border-gray-200 text-gray-700 text-base">
@@ -297,6 +330,9 @@ const UserDashboard = () => {
                     </th>
                     <th scope="col" className="py-3 px-4 font-bold">
                       Accuracy
+                    </th>
+                    <th scope="col" className="py-3 px-4 font-bold">
+                      Time
                     </th>
                     <th scope="col" className="py-3 px-4 font-bold">
                       Date Played
@@ -334,6 +370,9 @@ const UserDashboard = () => {
                           {item.percentage}%
                         </span>
                       </td>
+                      <td className="py-3.5 px-4 text-gray-700 font-medium">
+                        {formatDurationSec(item.durationSec)}
+                      </td>
                       <td className="py-3.5 px-4 text-gray-600">
                         {new Date(item.createdAt).toLocaleString()}
                       </td>
@@ -364,7 +403,10 @@ const UserDashboard = () => {
       {activeTab === "leaderboard" && (
         <section className="bg-white rounded-2xl shadow-md border border-gray-200 p-6">
           <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-            <h2 className="text-2xl font-bold text-gray-900">
+            <h2
+              id="user-leaderboard-heading"
+              className="text-2xl font-bold text-gray-900"
+            >
               Kids Genius Leaderboard 🏆
             </h2>
             {stats.rank && (
@@ -379,7 +421,12 @@ const UserDashboard = () => {
               No scores on the leaderboard yet—be the first #1 champion!
             </p>
           ) : (
-            <div className="overflow-x-auto">
+            <div
+              tabIndex={0}
+              role="region"
+              aria-labelledby="user-leaderboard-heading"
+              className="overflow-x-auto"
+            >
               <table className="w-full text-left border-collapse">
                 <thead>
                   <tr className="border-b-2 border-gray-200 text-gray-700">

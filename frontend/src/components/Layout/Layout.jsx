@@ -1,8 +1,24 @@
-import { Outlet } from "react-router-dom";
+import { useEffect, useRef } from "react";
+import { Outlet, useLocation } from "react-router-dom";
 import Navigation from "../Navigation/Navigation";
 import Logo from "../Logo/Logo";
+import { trackVisitApi } from "../../services/api";
 
 const Layout = () => {
+  const location = useLocation();
+  const lastTrackedPathRef = useRef("");
+
+  useEffect(() => {
+    const path = location.pathname || "/";
+    if (path === "/admin" || path.startsWith("/admin/")) return;
+    if (lastTrackedPathRef.current === path) return;
+    lastTrackedPathRef.current = path;
+
+    trackVisitApi({ path }).catch(() => {
+      // Non-blocking background visit tracking
+    });
+  }, [location.pathname]);
+
   return (
     <div>
       {/* Header */}

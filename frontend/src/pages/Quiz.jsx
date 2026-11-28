@@ -4,7 +4,18 @@ import {
   fetchCategories,
   fetchQuestions,
   recordQuizAttempt,
+  recordGuestQuizAttemptApi,
 } from "../services/api";
+import {
+  getGuestAttempts,
+  addGuestAttempt,
+  markGuestAttemptServerSaved,
+  clearGuestAttempts,
+  getGuestStats,
+  saveActiveQuizSession,
+  loadActiveQuizSession,
+  clearActiveQuizSession,
+} from "../services/guestStorage";
 import { useAuth } from "../context/authContextStore";
 import ShareResultModal from "../components/Share/ShareResultModal";
 
@@ -35,8 +46,16 @@ const Quiz = () => {
   const [savingScore, setSavingScore] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
 
+  const [resumableSession, setResumableSession] = useState(() =>
+    loadActiveQuizSession()
+  );
+  const [guestAttempts, setGuestAttempts] = useState(() => getGuestAttempts());
+  const [guestSavedBanner, setGuestSavedBanner] = useState(false);
+
   const quizAbortRef = useRef(null);
   const startedAtRef = useRef(null);
+
+  const guestStats = getGuestStats(guestAttempts);
 
   const loadCategories = useCallback(async (signal) => {
     setCategoriesLoading(true);
@@ -65,11 +84,38 @@ const Quiz = () => {
     };
   }, [loadCategories]);
 
+  useEffect(() => {
+    if (
+      stage === "playing" &&
+      quizQuestions.length > 0 &&
+      currentQuestion < quizQuestions.length
+    ) {
+      saveActiveQuizSession({
+        selectedCategory,
+        quizQuestions,
+        currentQuestion,
+        score,
+        wrongAnswers,
+        startedAt: startedAtRef.current || Date.now(),
+      });
+    }
+  }, [
+    stage,
+    selectedCategory,
+    quizQuestions,
+    currentQuestion,
+    score,
+    wrongAnswers,
+  ]);
+
   const startQuiz = useCallback(async (categoryObj) => {
     quizAbortRef.current?.abort();
     const controller = new AbortController();
     quizAbortRef.current = controller;
 
+    clearActiveQuizSession();
+    setResumableSession(null);
+    setGuestSavedBanner(false);
     setSelectedCategory(categoryObj);
     setStage("playing");
     setQuestionsLoading(true);
@@ -100,8 +146,36 @@ const Quiz = () => {
     }
   }, []);
 
+  const handleResumeSession = () => {
+    if (!resumableSession) return;
+    setSelectedCategory(resumableSession.selectedCategory || ALL_TOPICS);
+    setQuizQuestions(resumableSession.quizQuestions || []);
+    setCurrentQuestion(resumableSession.currentQuestion || 0);
+    setScore(resumableSession.score || 0);
+    setWrongAnswers(resumableSession.wrongAnswers || []);
+    setQuestionsError("");
+    setQuestionsLoading(false);
+    setSavedRankInfo(null);
+    setGuestSavedBanner(false);
+    startedAtRef.current = resumableSession.startedAt || Date.now();
+    setResumableSession(null);
+    setStage("playing");
+  };
+
+  const handleDiscardResumeSession = () => {
+    clearActiveQuizSession();
+    setResumableSession(null);
+  };
+
+  const handleClearGuestHistory = () => {
+    clearGuestAttempts();
+    setGuestAttempts([]);
+  };
+
   const handleBackToTopics = () => {
     quizAbortRef.current?.abort();
+    clearActiveQuizSession();
+    setResumableSession(null);
     setStage("select");
     setQuestionsError("");
   };
@@ -131,6 +205,8 @@ const Quiz = () => {
     if (next < quizQuestions.length) {
       setCurrentQuestion(next);
     } else {
+      clearActiveQuizSession();
+      setResumableSession(null);
       setStage("result");
       const elapsedSec = startedAtRef.current
         ? Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000))
@@ -153,6 +229,32 @@ const Quiz = () => {
           .finally(() => {
             setSavingScore(false);
           });
+      } else {
+        const localEntry = addGuestAttempt({
+          categorySlug: selectedCategory.slug,
+          topicName: selectedCategory.name,
+          topicIcon: selectedCategory.icon || "📚",
+          score: nextScore,
+          totalQuestions: quizQuestions.length,
+          durationSec: elapsedSec,
+          serverSaved: false,
+        });
+        setGuestAttempts(getGuestAttempts());
+        setGuestSavedBanner(true);
+
+        recordGuestQuizAttemptApi({
+          categorySlug: selectedCategory.slug,
+          score: nextScore,
+          totalQuestions: quizQuestions.length,
+          durationSec: elapsedSec,
+        })
+          .then(() => {
+            markGuestAttemptServerSaved(localEntry.localId);
+            setGuestAttempts(getGuestAttempts());
+          })
+          .catch(() => {
+            // Kept locally so it still syncs when the guest creates an account
+          });
       }
     }
   };
@@ -173,6 +275,155 @@ const Quiz = () => {
           <p className="text-xl xl:text-3xl text-gray-600 mb-8">
             Pick a topic below to play a fun 10-question round!
           </p>
+
+          {resumableSession && (
+            <section
+              aria-label="Unfinished quiz round"
+              className="mb-8 rounded-2xl bg-amber-50 border-2 border-amber-400 p-5 text-left flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"
+            >
+              <div>
+                <h2 className="text-xl xl:text-2xl font-bold text-gray-900">
+                  ⏸️ Unfinished Round:{" "}
+                  {resumableSession.selectedCategory?.icon || "📚"}{" "}
+                  {resumableSession.selectedCategory?.name || "Quiz"}
+                </h2>
+                <p className="text-lg text-gray-700 mt-1">
+                  You were on Question{" "}
+                  <strong>{resumableSession.currentQuestion + 1}</strong> of{" "}
+                  <strong>{resumableSession.quizQuestions.length}</strong>{" "}
+                  (Current score: <strong>{resumableSession.score}</strong>).
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3 shrink-0">
+                <button
+                  type="button"
+                  onClick={handleResumeSession}
+                  className="px-6 py-3 rounded-xl bg-green-600 hover:bg-green-700 text-white text-lg font-bold shadow transition cursor-pointer"
+                >
+                  ▶ Resume Quiz
+                </button>
+                <button
+                  type="button"
+                  onClick={handleDiscardResumeSession}
+                  className="px-5 py-3 rounded-xl bg-white hover:bg-gray-100 border border-gray-300 text-gray-800 text-lg font-semibold transition cursor-pointer"
+                >
+                  Discard
+                </button>
+              </div>
+            </section>
+          )}
+
+          {!user && guestStats.quizzesPlayed > 0 && (
+            <section
+              aria-labelledby="guest-progress-heading"
+              className="mb-8 rounded-2xl bg-indigo-50 border-2 border-indigo-200 p-5 sm:p-6 text-left space-y-4"
+            >
+              <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <div>
+                  <h2
+                    id="guest-progress-heading"
+                    className="text-2xl font-bold text-indigo-950"
+                  >
+                    🌟 Your Guest Progress (This Device)
+                  </h2>
+                  <p className="text-base sm:text-lg text-gray-700 mt-0.5">
+                    Create a free account or sign in anytime to transfer these
+                    rounds to your permanent Dashboard &amp; Leaderboard!
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-2.5 shrink-0">
+                  <Link
+                    to="/register"
+                    className="px-5 py-2.5 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-black font-bold text-base sm:text-lg shadow transition"
+                  >
+                    Save Forever (Register)
+                  </Link>
+                  <Link
+                    to="/login"
+                    className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base sm:text-lg shadow transition"
+                  >
+                    Sign In
+                  </Link>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <div className="bg-white rounded-xl p-3 border border-indigo-100">
+                  <p className="text-xs font-semibold text-gray-500 uppercase">
+                    Quizzes Played
+                  </p>
+                  <p className="text-2xl font-extrabold text-gray-900 mt-0.5">
+                    {guestStats.quizzesPlayed}
+                  </p>
+                </div>
+                <div className="bg-white rounded-xl p-3 border border-indigo-100">
+                  <p className="text-xs font-semibold text-gray-500 uppercase">
+                    Total Points
+                  </p>
+                  <p className="text-2xl font-extrabold text-blue-700 mt-0.5">
+                    {guestStats.totalScore} / {guestStats.totalQuestions}
+                  </p>
+                </div>
+                <div className="bg-white rounded-xl p-3 border border-indigo-100">
+                  <p className="text-xs font-semibold text-gray-500 uppercase">
+                    Best Score
+                  </p>
+                  <p className="text-2xl font-extrabold text-green-700 mt-0.5">
+                    {guestStats.bestScore} pts
+                  </p>
+                </div>
+                <div className="bg-white rounded-xl p-3 border border-indigo-100">
+                  <p className="text-xs font-semibold text-gray-500 uppercase">
+                    Avg Accuracy
+                  </p>
+                  <p className="text-2xl font-extrabold text-indigo-700 mt-0.5">
+                    {guestStats.avgPercentage}%
+                  </p>
+                </div>
+              </div>
+
+              <details className="bg-white rounded-xl border border-indigo-200 px-4 py-3">
+                <summary className="font-bold text-indigo-900 text-lg cursor-pointer">
+                  View Recent Guest Rounds ({guestAttempts.length})
+                </summary>
+                <div className="mt-3 space-y-2 border-t border-gray-100 pt-3">
+                  <ul className="divide-y divide-gray-100">
+                    {guestAttempts.slice(0, 10).map((item) => (
+                      <li
+                        key={item.localId}
+                        className="py-2 flex flex-wrap items-center justify-between gap-2 text-base"
+                      >
+                        <span className="font-semibold text-gray-900">
+                          <span aria-hidden="true" className="mr-1.5">
+                            {item.topicIcon || "📚"}
+                          </span>
+                          {item.topicName}
+                        </span>
+                        <span className="text-gray-700">
+                          <strong>
+                            {item.score}/{item.totalQuestions}
+                          </strong>{" "}
+                          ({item.percentage}%) ·{" "}
+                          <span className="text-sm text-gray-500">
+                            {new Date(item.createdAt).toLocaleDateString()}
+                          </span>
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="pt-2 flex justify-end">
+                    <button
+                      type="button"
+                      onClick={handleClearGuestHistory}
+                      className="text-sm font-semibold text-red-700 hover:underline cursor-pointer"
+                    >
+                      Clear Local Guest History
+                    </button>
+                  </div>
+                </div>
+              </details>
+            </section>
+          )}
 
           {categoriesLoading && (
             <div className="py-12 flex flex-col items-center justify-center gap-4">
@@ -419,19 +670,37 @@ const Quiz = () => {
                 : "✅ Saved to your Quiz Participation History!"}
           </div>
         ) : (
-          <div className="mb-6 mx-auto max-w-xl rounded-xl bg-blue-50 border border-blue-200 px-5 py-3 text-gray-800 text-lg">
-            Want to track your quiz history and climb the Leaderboard?{" "}
-            <Link to="/login" className="text-blue-700 font-bold hover:underline">
-              Sign In
-            </Link>{" "}
-            or{" "}
-            <Link
-              to="/register"
-              className="text-blue-700 font-bold hover:underline"
-            >
-              Register
-            </Link>
-            !
+          <div
+            role="status"
+            className="mb-6 mx-auto max-w-2xl rounded-xl bg-blue-50 border border-blue-200 px-5 py-4 text-gray-800 text-lg space-y-1.5"
+          >
+            {guestSavedBanner && (
+              <p className="font-bold text-green-800">
+                ✅ Saved to Guest Progress on this device! (
+                {guestStats.quizzesPlayed} quiz
+                {guestStats.quizzesPlayed === 1 ? "" : "zes"} played · Best:{" "}
+                {guestStats.bestScore} pts · Avg: {guestStats.avgPercentage}%)
+              </p>
+            )}
+            <p>
+              Want to save your {guestStats.quizzesPlayed || ""} round
+              {guestStats.quizzesPlayed === 1 ? "" : "s"} forever and climb the
+              Leaderboard?{" "}
+              <Link
+                to="/register"
+                className="text-blue-700 font-bold hover:underline"
+              >
+                Register Free
+              </Link>{" "}
+              or{" "}
+              <Link
+                to="/login"
+                className="text-blue-700 font-bold hover:underline"
+              >
+                Sign In
+              </Link>{" "}
+              — your guest scores sync automatically!
+            </p>
           </div>
         )}
 

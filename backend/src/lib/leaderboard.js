@@ -3,6 +3,7 @@ import prisma from "./prisma.js";
 export async function buildLeaderboard() {
   const grouped = await prisma.quizAttempt.groupBy({
     by: ["userEmail"],
+    where: { userEmail: { not: null } },
     _count: { id: true },
     _sum: { score: true, totalQuestions: true },
     _avg: { percentage: true },

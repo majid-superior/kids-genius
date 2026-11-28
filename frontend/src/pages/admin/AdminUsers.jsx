@@ -145,7 +145,10 @@ const AdminUsers = () => {
     <section className="bg-white rounded-2xl shadow border border-gray-200 p-6 space-y-5">
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-gray-900">
+          <h2
+            id="admin-users-heading"
+            className="text-2xl font-bold text-gray-900"
+          >
             Registered Users ({users.length})
           </h2>
           <p className="text-sm text-gray-600">
@@ -229,7 +232,12 @@ const AdminUsers = () => {
           No users match your current filter.
         </p>
       ) : (
-        <div className="overflow-x-auto">
+        <div
+          tabIndex={0}
+          role="region"
+          aria-labelledby="admin-users-heading"
+          className="overflow-x-auto"
+        >
           <table className="w-full text-left border-collapse">
             <thead>
               <tr className="border-b-2 border-gray-200 text-sm text-gray-700">
@@ -244,6 +252,9 @@ const AdminUsers = () => {
                 </th>
                 <th scope="col" className="py-3 px-3 font-bold">
                   Quiz Stats
+                </th>
+                <th scope="col" className="py-3 px-3 font-bold">
+                  Last Active
                 </th>
                 <th scope="col" className="py-3 px-3 font-bold">
                   Joined
@@ -290,6 +301,11 @@ const AdminUsers = () => {
                     <td className="py-3.5 px-3 text-sm text-gray-700">
                       <strong>{u.quizzesPlayed}</strong> plays ·{" "}
                       <strong>{u.totalScore}</strong> pts ({u.avgPercentage}%)
+                    </td>
+                    <td className="py-3.5 px-3 text-sm text-gray-600">
+                      {u.lastLoginAt
+                        ? new Date(u.lastLoginAt).toLocaleDateString()
+                        : "Never"}
                     </td>
                     <td className="py-3.5 px-3 text-sm text-gray-600">
                       {new Date(u.createdAt).toLocaleDateString()}

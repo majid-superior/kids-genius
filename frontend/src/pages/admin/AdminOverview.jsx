@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import { fetchAdminAnalytics } from "../../services/api";
+import { formatDurationSec } from "../../utils/formatDuration";
 
 const AdminOverview = () => {
   const [data, setData] = useState(null);
@@ -65,9 +66,9 @@ const AdminOverview = () => {
   const scoreDistribution = data?.scoreDistribution || [];
   const recentAttempts = data?.recentAttempts || [];
 
-  const maxDailyAttempts = Math.max(
+  const maxDailyMetric = Math.max(
     1,
-    ...dailyActivity.map((d) => d.attempts || 0)
+    ...dailyActivity.map((d) => Math.max(d.dau || 0, d.attempts || 0))
   );
   const maxTopicAttempts = Math.max(
     1,
@@ -76,93 +77,209 @@ const AdminOverview = () => {
 
   return (
     <div className="space-y-6">
-      {/* KPI Cards */}
-      <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4">
-        <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
-          <p className="text-sm font-semibold text-gray-500">Registered Users</p>
-          <p className="text-3xl font-extrabold text-gray-900 mt-1">
-            {kpis.totalUsers ?? 0}
-          </p>
-          <p className="text-xs text-gray-600 mt-1">
-            {kpis.activeUsers ?? 0} active · {kpis.inactiveUsers ?? 0} inactive
-          </p>
-        </div>
+      {/* Live Visitor & DAU KPI Cards */}
+      <section aria-label="Visitor and active user metrics">
+        <h2 className="text-lg font-bold text-gray-800 mb-3">
+          📈 Visitor &amp; Active User Analytics (UTC)
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+          <div className="bg-white rounded-2xl shadow border-2 border-emerald-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">
+              Today&apos;s DAU (Unique Visitors)
+            </p>
+            <p className="text-3xl font-extrabold text-emerald-700 mt-1">
+              {kpis.todayDAU ?? 0}
+            </p>
+            <p className="text-xs text-gray-600 mt-1">
+              {kpis.todayRegisteredDAU ?? 0} signed-in ·{" "}
+              {kpis.todayGuestDAU ?? 0} guest
+            </p>
+          </div>
 
-        <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
-          <p className="text-sm font-semibold text-gray-500">Quiz Attempts</p>
-          <p className="text-3xl font-extrabold text-blue-700 mt-1">
-            {kpis.totalAttempts ?? 0}
-          </p>
-          <p className="text-xs text-gray-600 mt-1">Total rounds completed</p>
-        </div>
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">
+              7-Day WAU / 30-Day MAU
+            </p>
+            <p className="text-3xl font-extrabold text-teal-700 mt-1">
+              {kpis.wau ?? 0}{" "}
+              <span className="text-lg font-bold text-gray-400">/</span>{" "}
+              {kpis.mau ?? 0}
+            </p>
+            <p className="text-xs text-gray-600 mt-1">
+              Weekly &amp; monthly unique visitors
+            </p>
+          </div>
 
-        <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
-          <p className="text-sm font-semibold text-gray-500">Avg Score %</p>
-          <p className="text-3xl font-extrabold text-green-700 mt-1">
-            {kpis.overallAvgPercentage ?? 0}%
-          </p>
-          <p className="text-xs text-gray-600 mt-1">Platform-wide accuracy</p>
-        </div>
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">
+              Site Visits (Page Views)
+            </p>
+            <p className="text-3xl font-extrabold text-blue-700 mt-1">
+              {kpis.todayPageViews ?? 0}{" "}
+              <span className="text-sm font-semibold text-gray-500">today</span>
+            </p>
+            <p className="text-xs text-gray-600 mt-1">
+              {kpis.totalPageViews ?? 0} total views ·{" "}
+              {kpis.totalUniqueVisitors ?? 0} all-time visitors
+            </p>
+          </div>
 
-        <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
-          <p className="text-sm font-semibold text-gray-500">Points Earned</p>
-          <p className="text-3xl font-extrabold text-indigo-700 mt-1">
-            {kpis.totalPointsEarned ?? 0}
-          </p>
-          <p className="text-xs text-gray-600 mt-1">Correct answers total</p>
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">
+              Avg Quiz Duration
+            </p>
+            <p className="text-3xl font-extrabold text-indigo-700 mt-1">
+              {formatDurationSec(kpis.avgDurationSec)}
+            </p>
+            <p className="text-xs text-gray-600 mt-1">
+              Average completion time per round
+            </p>
+          </div>
         </div>
+      </section>
 
-        <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
-          <p className="text-sm font-semibold text-gray-500">Quiz Topics</p>
-          <p className="text-3xl font-extrabold text-gray-900 mt-1">
-            {kpis.activeCategories ?? 0}/{kpis.totalCategories ?? 0}
-          </p>
-          <p className="text-xs text-gray-600 mt-1">Active / Total topics</p>
+      {/* Platform & Quiz Bank KPI Cards */}
+      <section aria-label="Platform and question bank metrics">
+        <h2 className="text-lg font-bold text-gray-800 mb-3">
+          🎓 Accounts, Quiz Attempts &amp; Question Bank
+        </h2>
+        <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4">
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">
+              Registered Accounts
+            </p>
+            <p className="text-3xl font-extrabold text-gray-900 mt-1">
+              {kpis.totalUsers ?? 0}
+            </p>
+            <p className="text-xs text-gray-600 mt-1">
+              {kpis.activeUsers ?? 0} enabled · {kpis.inactiveUsers ?? 0}{" "}
+              deactivated
+            </p>
+          </div>
+
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">Quiz Attempts</p>
+            <p className="text-3xl font-extrabold text-blue-700 mt-1">
+              {kpis.totalAttempts ?? 0}
+            </p>
+            <p className="text-xs text-gray-600 mt-1">
+              {kpis.registeredAttempts ?? 0} user · {kpis.guestAttempts ?? 0}{" "}
+              guest
+            </p>
+          </div>
+
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">Avg Score %</p>
+            <p className="text-3xl font-extrabold text-green-700 mt-1">
+              {kpis.overallAvgPercentage ?? 0}%
+            </p>
+            <p className="text-xs text-gray-600 mt-1">Platform-wide accuracy</p>
+          </div>
+
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">Points Earned</p>
+            <p className="text-3xl font-extrabold text-indigo-700 mt-1">
+              {kpis.totalPointsEarned ?? 0}
+            </p>
+            <p className="text-xs text-gray-600 mt-1">Correct answers total</p>
+          </div>
+
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">Quiz Topics</p>
+            <p className="text-3xl font-extrabold text-gray-900 mt-1">
+              {kpis.activeCategories ?? 0}/{kpis.totalCategories ?? 0}
+            </p>
+            <p className="text-xs text-gray-600 mt-1">Active / Total topics</p>
+          </div>
+
+          <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
+            <p className="text-sm font-semibold text-gray-500">Question Bank</p>
+            <p className="text-3xl font-extrabold text-gray-900 mt-1">
+              {kpis.activeQuestions ?? 0}/{kpis.totalQuestions ?? 0}
+            </p>
+            <p className="text-xs text-gray-600 mt-1">
+              Active / Total questions
+            </p>
+          </div>
         </div>
+      </section>
 
-        <div className="bg-white rounded-2xl shadow border border-gray-200 p-4">
-          <p className="text-sm font-semibold text-gray-500">Question Bank</p>
-          <p className="text-3xl font-extrabold text-gray-900 mt-1">
-            {kpis.activeQuestions ?? 0}/{kpis.totalQuestions ?? 0}
-          </p>
-          <p className="text-xs text-gray-600 mt-1">Active / Total questions</p>
-        </div>
-      </div>
-
-      {/* Analytics Row: 7-Day Activity & Score Distribution */}
+      {/* Analytics Row: 7-Day DAU + Quiz Activity & Score Distribution */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <section className="bg-white rounded-2xl shadow border border-gray-200 p-6">
-          <h2 className="text-xl font-bold text-gray-900 mb-4">
-            📅 7-Day Quiz Activity
-          </h2>
-          <div className="grid grid-cols-7 gap-2 items-end h-44 pt-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h2 className="text-xl font-bold text-gray-900">
+              📅 7-Day DAU &amp; Quiz Activity
+            </h2>
+            <div
+              className="flex items-center gap-4 text-xs font-bold text-gray-700"
+              aria-hidden="true"
+            >
+              <span className="inline-flex items-center gap-1.5">
+                <span className="inline-block w-3 h-3 rounded-sm bg-emerald-500" />
+                DAU (Visitors)
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="inline-block w-3 h-3 rounded-sm bg-blue-600" />
+                Quiz Rounds
+              </span>
+            </div>
+          </div>
+
+          <ul className="grid grid-cols-7 gap-2 items-end h-48 pt-4">
             {dailyActivity.map((day) => {
-              const barPct = Math.max(
+              const dauVal = day.dau || 0;
+              const attVal = day.attempts || 0;
+              const dauPct = Math.max(
                 6,
-                Math.round((day.attempts / maxDailyAttempts) * 100)
+                Math.round((dauVal / maxDailyMetric) * 100)
+              );
+              const attPct = Math.max(
+                6,
+                Math.round((attVal / maxDailyMetric) * 100)
               );
               return (
-                <div
+                <li
                   key={day.date}
                   className="flex flex-col items-center justify-end h-full"
                 >
-                  <span className="text-xs font-bold text-gray-700 mb-1">
-                    {day.attempts}
+                  <span className="visually-hidden">
+                    {day.label}: {dauVal} unique visitors ({day.registeredDau || 0}{" "}
+                    signed-in, {day.guestDau || 0} guest), {day.pageViews || 0}{" "}
+                    page views, {attVal} quiz rounds ({day.avgPercentage || 0}%
+                    average accuracy).
                   </span>
-                  <div className="w-full bg-blue-50 rounded-t-lg h-28 flex items-end overflow-hidden">
+                  <div
+                    aria-hidden="true"
+                    className="text-[11px] font-bold text-gray-700 mb-1 leading-tight text-center"
+                  >
+                    <span className="text-emerald-700">{dauVal}</span>
+                    <span className="text-gray-400 mx-0.5">/</span>
+                    <span className="text-blue-700">{attVal}</span>
+                  </div>
+                  <div
+                    aria-hidden="true"
+                    className="w-full bg-gray-50 rounded-t-lg h-28 px-1 flex items-end gap-1 overflow-hidden"
+                  >
                     <div
-                      className="w-full bg-blue-600 rounded-t-lg transition-all"
-                      style={{ height: `${day.attempts > 0 ? barPct : 4}%` }}
-                      title={`${day.label}: ${day.attempts} quiz(zes), ${day.avgPercentage}% avg`}
+                      className="flex-1 bg-emerald-500 rounded-t transition-all"
+                      style={{ height: `${dauVal > 0 ? dauPct : 4}%` }}
+                    />
+                    <div
+                      className="flex-1 bg-blue-600 rounded-t transition-all"
+                      style={{ height: `${attVal > 0 ? attPct : 4}%` }}
                     />
                   </div>
-                  <span className="text-xs text-gray-600 mt-1.5 text-center leading-tight">
+                  <span
+                    aria-hidden="true"
+                    className="text-xs text-gray-600 mt-1.5 text-center leading-tight"
+                  >
                     {day.label.split(",")[0]}
                   </span>
-                </div>
+                </li>
               );
             })}
-          </div>
+          </ul>
         </section>
 
         <section className="bg-white rounded-2xl shadow border border-gray-200 p-6">
@@ -181,7 +298,9 @@ const AdminOverview = () => {
                 <div className="w-full bg-gray-100 rounded-full h-3 overflow-hidden">
                   <div
                     className="bg-indigo-600 h-full rounded-full"
-                    style={{ width: `${Math.max(bucket.count > 0 ? 4 : 0, bucket.share)}%` }}
+                    style={{
+                      width: `${Math.max(bucket.count > 0 ? 4 : 0, bucket.share)}%`,
+                    }}
                   />
                 </div>
               </div>
@@ -235,7 +354,9 @@ const AdminOverview = () => {
                 <div className="w-full bg-gray-100 rounded-full h-2.5 overflow-hidden">
                   <div
                     className="bg-blue-500 h-full rounded-full"
-                    style={{ width: `${topic.attemptsCount > 0 ? Math.max(6, widthPct) : 0}%` }}
+                    style={{
+                      width: `${topic.attemptsCount > 0 ? Math.max(6, widthPct) : 0}%`,
+                    }}
                   />
                 </div>
               </div>
@@ -247,7 +368,10 @@ const AdminOverview = () => {
       {/* User Scores Leaderboard & Recent Activity */}
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
         <section className="xl:col-span-2 bg-white rounded-2xl shadow border border-gray-200 p-6">
-          <h2 className="text-xl font-bold text-gray-900 mb-4">
+          <h2
+            id="admin-leaderboard-heading"
+            className="text-xl font-bold text-gray-900 mb-4"
+          >
             🏆 User Scores Leaderboard
           </h2>
           {leaderboard.length === 0 ? (
@@ -255,7 +379,12 @@ const AdminOverview = () => {
               No quiz attempts recorded by registered users yet.
             </p>
           ) : (
-            <div className="overflow-x-auto">
+            <div
+              tabIndex={0}
+              role="region"
+              aria-labelledby="admin-leaderboard-heading"
+              className="overflow-x-auto"
+            >
               <table className="w-full text-left border-collapse">
                 <thead>
                   <tr className="border-b-2 border-gray-200 text-sm text-gray-700">
@@ -327,8 +456,15 @@ const AdminOverview = () => {
                   key={item.id}
                   className="rounded-xl border border-gray-100 bg-gray-50 p-3 text-sm"
                 >
-                  <div className="flex justify-between font-bold text-gray-900">
-                    <span>{item.userName}</span>
+                  <div className="flex items-center justify-between gap-2 font-bold text-gray-900">
+                    <span className="inline-flex items-center gap-1.5">
+                      <span>{item.userName}</span>
+                      {item.isGuest && (
+                        <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-900">
+                          Guest
+                        </span>
+                      )}
+                    </span>
                     <span className="text-blue-700">
                       {item.score}/{item.totalQuestions} ({item.percentage}%)
                     </span>
@@ -336,6 +472,9 @@ const AdminOverview = () => {
                   <div className="flex justify-between text-xs text-gray-600 mt-1">
                     <span>
                       {item.topicIcon} {item.topicName}
+                      {item.durationSec ? (
+                        <> · ⏱ {formatDurationSec(item.durationSec)}</>
+                      ) : null}
                     </span>
                     <span>{new Date(item.createdAt).toLocaleDateString()}</span>
                   </div>
