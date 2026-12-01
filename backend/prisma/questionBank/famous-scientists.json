@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which famous scientist formulated the laws of motion and universal gravitation after studying falling apples and planets?",
+    "option1": "Mary Anning",
+    "option2": "Isaac Newton",
+    "option3": "Gregor Mendel",
+    "option4": "Subrahmanyan Chandrasekhar",
+    "ans": 2,
+    "definition": "Isaac Newton also built a reflecting telescope and showed that white sunlight splits into a rainbow through a prism."
+  },
+  {
+    "question": "What is the main scientific field of Isaac Newton?",
+    "option1": "Physics and Mathematics",
+    "option2": "Biophysics and Chemistry",
+    "option3": "Agricultural Science",
+    "option4": "Astronomy",
+    "ans": 1,
+    "definition": "Isaac Newton made major contributions to Physics and Mathematics. Isaac Newton also built a reflecting telescope and showed that white sunlight splits into a rainbow through a prism."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Isaac Newton?",
+    "option1": "Principia Mathematica",
+    "option2": "Silent Spring",
+    "option3": "the three laws of planetary motion",
+    "option4": "the Turing Test for artificial intelligence",
+    "ans": 1,
+    "definition": "Isaac Newton is remembered for Principia Mathematica. Isaac Newton also built a reflecting telescope and showed that white sunlight splits into a rainbow through a prism."
+  },
+  {
+    "question": "Where was famous scientist Isaac Newton from or primarily based?",
+    "option1": "Syracuse in ancient Greece",
+    "option2": "Poland",
+    "option3": "Al-Andalus (Spain)",
+    "option4": "England",
+    "ans": 4,
+    "definition": "Isaac Newton was from England and worked in Physics and Mathematics."
+  },
+  {
+    "question": "Which famous scientist developed the theory of relativity and the famous equation E = mc^2?",
+    "option1": "Archimedes",
+    "option2": "Wangari Maathai",
+    "option3": "Benjamin Franklin",
+    "option4": "Albert Einstein",
+    "ans": 4,
+    "definition": "Albert Einstein won the 1921 Nobel Prize in Physics for explaining the photoelectric effect, which helps solar panels work."
+  },
+  {
+    "question": "What is the main scientific field of Albert Einstein?",
+    "option1": "Theoretical Physics",
+    "option2": "Nuclear Physics",
+    "option3": "Planetary Science and Astronomy",
+    "option4": "Astronomy and Physics",
+    "ans": 1,
+    "definition": "Albert Einstein made major contributions to Theoretical Physics. Albert Einstein won the 1921 Nobel Prize in Physics for explaining the photoelectric effect, which helps solar panels work."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Albert Einstein?",
+    "option1": "the Law of Conservation of Mass",
+    "option2": "the Turing Test for artificial intelligence",
+    "option3": "the world's first computer program notes",
+    "option4": "the Theory of Relativity",
+    "ans": 4,
+    "definition": "Albert Einstein is remembered for the Theory of Relativity. Albert Einstein won the 1921 Nobel Prize in Physics for explaining the photoelectric effect, which helps solar panels work."
+  },
+  {
+    "question": "Where was famous scientist Albert Einstein from or primarily based?",
+    "option1": "Germany and the United States",
+    "option2": "Kenya",
+    "option3": "Poland and France",
+    "option4": "China",
+    "ans": 1,
+    "definition": "Albert Einstein was from Germany and the United States and worked in Theoretical Physics."
+  },
+  {
+    "question": "Which famous scientist discovered the radioactive elements polonium and radium and pioneered research on radioactivity?",
+    "option1": "Al-Khwarizmi",
+    "option2": "Marie Curie",
+    "option3": "George Washington Carver",
+    "option4": "Mae Jemison",
+    "ans": 2,
+    "definition": "Marie Curie was the first woman to win a Nobel Prize and the only person to win Nobel Prizes in both Physics and Chemistry."
+  },
+  {
+    "question": "What is the main scientific field of Marie Curie?",
+    "option1": "Marine Biology and Ecology",
+    "option2": "Paleontology",
+    "option3": "Physics and Chemistry",
+    "option4": "Nuclear Physics",
+    "ans": 3,
+    "definition": "Marie Curie made major contributions to Physics and Chemistry. Marie Curie was the first woman to win a Nobel Prize and the only person to win Nobel Prizes in both Physics and Chemistry."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Marie Curie?",
+    "option1": "Nobel Prizes in two different sciences",
+    "option2": "pea plant inheritance experiments",
+    "option3": "the World Wide Web",
+    "option4": "lightning rod and electricity experiments",
+    "ans": 1,
+    "definition": "Marie Curie is remembered for Nobel Prizes in two different sciences. Marie Curie was the first woman to win a Nobel Prize and the only person to win Nobel Prizes in both Physics and Chemistry."
+  },
+  {
+    "question": "Where was famous scientist Marie Curie from or primarily based?",
+    "option1": "Italy",
+    "option2": "Poland and France",
+    "option3": "Kufa and Baghdad (Islamic Golden Age)",
+    "option4": "Poland",
+    "ans": 2,
+    "definition": "Marie Curie was from Poland and France and worked in Physics and Chemistry."
+  },
+  {
+    "question": "Which famous scientist improved the telescope to discover four large moons of Jupiter and craters on our Moon?",
+    "option1": "Galileo Galilei",
+    "option2": "Subrahmanyan Chandrasekhar",
+    "option3": "Katherine Johnson",
+    "option4": "Mary Anning",
+    "ans": 1,
+    "definition": "Galileo's telescope observations supported Copernicus's idea that Earth orbits the Sun."
+  },
+  {
+    "question": "What is the main scientific field of Galileo Galilei?",
+    "option1": "Earth Science and Astronomy",
+    "option2": "Computer Science",
+    "option3": "Early Chemistry",
+    "option4": "Astronomy and Physics",
+    "ans": 4,
+    "definition": "Galileo Galilei made major contributions to Astronomy and Physics. Galileo's telescope observations supported Copernicus's idea that Earth orbits the Sun."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Galileo Galilei?",
+    "option1": "Nobel Prizes in two different sciences",
+    "option2": "beta decay physics experiments",
+    "option3": "Jurassic Coast fossil discoveries",
+    "option4": "observations of Jupiter's moons",
+    "ans": 4,
+    "definition": "Galileo Galilei is remembered for observations of Jupiter's moons. Galileo's telescope observations supported Copernicus's idea that Earth orbits the Sun."
+  },
+  {
+    "question": "Where was famous scientist Galileo Galilei from or primarily based?",
+    "option1": "Kufa and Baghdad (Islamic Golden Age)",
+    "option2": "Pakistan",
+    "option3": "Scotland and Canada/USA",
+    "option4": "Italy",
+    "ans": 4,
+    "definition": "Galileo Galilei was from Italy and worked in Astronomy and Physics."
+  },
+  {
+    "question": "Which famous scientist proposed the theory of evolution by natural selection after studying finches and tortoises in the Galapagos Islands?",
+    "option1": "Mae Jemison",
+    "option2": "George Washington Carver",
+    "option3": "Charles Darwin",
+    "option4": "Al-Khwarizmi",
+    "ans": 3,
+    "definition": "Charles Darwin sailed around the world for five years aboard the ship HMS Beagle to collect plant and animal specimens."
+  },
+  {
+    "question": "What is the main scientific field of Charles Darwin?",
+    "option1": "Marine Biology and Ecology",
+    "option2": "Invention and Electrical Engineering",
+    "option3": "Biology and Natural History",
+    "option4": "Electrical Engineering",
+    "ans": 3,
+    "definition": "Charles Darwin made major contributions to Biology and Natural History. Charles Darwin sailed around the world for five years aboard the ship HMS Beagle to collect plant and animal specimens."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Charles Darwin?",
+    "option1": "the Book of Optics (Kitab al-Manazir)",
+    "option2": "the six-dot Braille alphabet",
+    "option3": "On the Origin of Species",
+    "option4": "the World Wide Web",
+    "ans": 3,
+    "definition": "Charles Darwin is remembered for On the Origin of Species. Charles Darwin sailed around the world for five years aboard the ship HMS Beagle to collect plant and animal specimens."
+  },
+  {
+    "question": "Where was famous scientist Charles Darwin from or primarily based?",
+    "option1": "Poland",
+    "option2": "England",
+    "option3": "Italy",
+    "option4": "Russia",
+    "ans": 2,
+    "definition": "Charles Darwin was from England and worked in Biology and Natural History."
+  },
+  {
+    "question": "Which famous scientist helped design the alternating current (AC) electrical system that powers homes and cities worldwide?",
+    "option1": "Carl Sagan",
+    "option2": "Ada Lovelace",
+    "option3": "Katherine Johnson",
+    "option4": "Nikola Tesla",
+    "ans": 4,
+    "definition": "The unit of magnetic field strength, the tesla, is named in honor of Nikola Tesla."
+  },
+  {
+    "question": "What is the main scientific field of Nikola Tesla?",
+    "option1": "Paleontology",
+    "option2": "Electrical Engineering",
+    "option3": "Astronomy",
+    "option4": "Microbiology and Medicine",
+    "ans": 2,
+    "definition": "Nikola Tesla made major contributions to Electrical Engineering. The unit of magnetic field strength, the tesla, is named in honor of Nikola Tesla."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Nikola Tesla?",
+    "option1": "X-ray diffraction images of DNA",
+    "option2": "the Tesla coil and AC motor",
+    "option3": "the discovery of the expanding universe",
+    "option4": "NASA spacecraft trajectory calculations",
+    "ans": 2,
+    "definition": "Nikola Tesla is remembered for the Tesla coil and AC motor. The unit of magnetic field strength, the tesla, is named in honor of Nikola Tesla."
+  },
+  {
+    "question": "Where was famous scientist Nikola Tesla from or primarily based?",
+    "option1": "England",
+    "option2": "Central Asia (Islamic Golden Age)",
+    "option3": "Serbia and the United States",
+    "option4": "Kenya",
+    "ans": 3,
+    "definition": "Nikola Tesla was from Serbia and the United States and worked in Electrical Engineering."
+  },
+  {
+    "question": "Which famous scientist created a long-lasting practical incandescent light bulb, the phonograph, and early movie cameras?",
+    "option1": "Ibn Sina",
+    "option2": "Thomas Edison",
+    "option3": "George Washington Carver",
+    "option4": "Isaac Newton",
+    "ans": 2,
+    "definition": "Thomas Edison held over 1,000 U.S. patents and famously said genius is 1% inspiration and 99% perspiration."
+  },
+  {
+    "question": "What is the main scientific field of Thomas Edison?",
+    "option1": "Paleontology",
+    "option2": "Invention and Electrical Engineering",
+    "option3": "Acoustics and Invention",
+    "option4": "Physics and Mathematics",
+    "ans": 2,
+    "definition": "Thomas Edison made major contributions to Invention and Electrical Engineering. Thomas Edison held over 1,000 U.S. patents and famously said genius is 1% inspiration and 99% perspiration."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Thomas Edison?",
+    "option1": "the telephone",
+    "option2": "Space Shuttle Endeavour science mission",
+    "option3": "Jurassic Coast fossil discoveries",
+    "option4": "the Menlo Park invention laboratory",
+    "ans": 4,
+    "definition": "Thomas Edison is remembered for the Menlo Park invention laboratory. Thomas Edison held over 1,000 U.S. patents and famously said genius is 1% inspiration and 99% perspiration."
+  },
+  {
+    "question": "Where was famous scientist Thomas Edison from or primarily based?",
+    "option1": "Pakistan",
+    "option2": "Persia and Central Asia",
+    "option3": "the United States",
+    "option4": "Russia",
+    "ans": 3,
+    "definition": "Thomas Edison was from the United States and worked in Invention and Electrical Engineering."
+  },
+  {
+    "question": "Which famous scientist discovered penicillin, the world's first widely used antibiotic, from mold in 1928?",
+    "option1": "Marie Curie",
+    "option2": "Nikola Tesla",
+    "option3": "Alexander Fleming",
+    "option4": "Antoine Lavoisier",
+    "ans": 3,
+    "definition": "Penicillin has saved hundreds of millions of lives by fighting harmful bacterial infections."
+  },
+  {
+    "question": "What is the main scientific field of Alexander Fleming?",
+    "option1": "Genetics and Botany",
+    "option2": "Medicine and Philosophy",
+    "option3": "Microbiology and Medicine",
+    "option4": "Surgery and Medicine",
+    "ans": 3,
+    "definition": "Alexander Fleming made major contributions to Microbiology and Medicine. Penicillin has saved hundreds of millions of lives by fighting harmful bacterial infections."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Alexander Fleming?",
+    "option1": "the discovery of the expanding universe",
+    "option2": "the Law of Conservation of Mass",
+    "option3": "early chemical laboratory equipment",
+    "option4": "the discovery of penicillin",
+    "ans": 4,
+    "definition": "Alexander Fleming is remembered for the discovery of penicillin. Penicillin has saved hundreds of millions of lives by fighting harmful bacterial infections."
+  },
+  {
+    "question": "Where was famous scientist Alexander Fleming from or primarily based?",
+    "option1": "Al-Andalus (Spain)",
+    "option2": "Serbia and the United States",
+    "option3": "Kufa and Baghdad (Islamic Golden Age)",
+    "option4": "Scotland",
+    "ans": 4,
+    "definition": "Alexander Fleming was from Scotland and worked in Microbiology and Medicine."
+  },
+  {
+    "question": "Which famous scientist proved that tiny germs cause disease and invented pasteurization to keep milk safe to drink?",
+    "option1": "Ibn Sina",
+    "option2": "Louis Pasteur",
+    "option3": "Ada Lovelace",
+    "option4": "Alan Turing",
+    "ans": 2,
+    "definition": "Pasteurization gently heats milk or juice to kill harmful bacteria without ruining the taste."
+  },
+  {
+    "question": "What is the main scientific field of Louis Pasteur?",
+    "option1": "Microbiology and Chemistry",
+    "option2": "Primatology and Conservation",
+    "option3": "Cosmology and Astrophysics",
+    "option4": "Nuclear Physics",
+    "ans": 1,
+    "definition": "Louis Pasteur made major contributions to Microbiology and Chemistry. Pasteurization gently heats milk or juice to kill harmful bacteria without ruining the taste."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Louis Pasteur?",
+    "option1": "beta decay physics experiments",
+    "option2": "electroweak unification theory",
+    "option3": "the rabies vaccine and pasteurization",
+    "option4": "Gombe Stream chimpanzee research",
+    "ans": 3,
+    "definition": "Louis Pasteur is remembered for the rabies vaccine and pasteurization. Pasteurization gently heats milk or juice to kill harmful bacteria without ruining the taste."
+  },
+  {
+    "question": "Where was famous scientist Louis Pasteur from or primarily based?",
+    "option1": "Serbia and the United States",
+    "option2": "France",
+    "option3": "Syracuse in ancient Greece",
+    "option4": "China",
+    "ans": 2,
+    "definition": "Louis Pasteur was from France and worked in Microbiology and Chemistry."
+  },
+  {
+    "question": "Which famous scientist proved that we see when light enters our eyes and pioneered testing ideas with careful experiments?",
+    "option1": "Ibn al-Haytham",
+    "option2": "Jabir ibn Hayyan",
+    "option3": "Johannes Kepler",
+    "option4": "George Washington Carver",
+    "ans": 1,
+    "definition": "Known in Europe as Alhazen, Ibn al-Haytham used dark camera obscura rooms to study how light travels in straight lines."
+  },
+  {
+    "question": "What is the main scientific field of Ibn al-Haytham?",
+    "option1": "Biophysics and Chemistry",
+    "option2": "Microbiology and Medicine",
+    "option3": "Optics and Scientific Method",
+    "option4": "Early Chemistry",
+    "ans": 3,
+    "definition": "Ibn al-Haytham made major contributions to Optics and Scientific Method. Known in Europe as Alhazen, Ibn al-Haytham used dark camera obscura rooms to study how light travels in straight lines."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Ibn al-Haytham?",
+    "option1": "the Book of Optics (Kitab al-Manazir)",
+    "option2": "beta decay physics experiments",
+    "option3": "the rabies vaccine and pasteurization",
+    "option4": "the Sun-centered model of the solar system",
+    "ans": 1,
+    "definition": "Ibn al-Haytham is remembered for the Book of Optics (Kitab al-Manazir). Known in Europe as Alhazen, Ibn al-Haytham used dark camera obscura rooms to study how light travels in straight lines."
+  },
+  {
+    "question": "Where was famous scientist Ibn al-Haytham from or primarily based?",
+    "option1": "Basra and Cairo (Islamic Golden Age)",
+    "option2": "China and the United States",
+    "option3": "China",
+    "option4": "England",
+    "ans": 1,
+    "definition": "Ibn al-Haytham was from Basra and Cairo (Islamic Golden Age) and worked in Optics and Scientific Method."
+  },
+  {
+    "question": "Which famous scientist wrote the foundational book on algebra and helped spread Hindu-Arabic numerals (0 to 9) around the world?",
+    "option1": "Jane Goodall",
+    "option2": "Al-Khwarizmi",
+    "option3": "Wangari Maathai",
+    "option4": "Mae Jemison",
+    "ans": 2,
+    "definition": "The word 'algorithm' comes from the Latin version of Al-Khwarizmi's name, and 'algebra' comes from his book's title al-jabr."
+  },
+  {
+    "question": "What is the main scientific field of Al-Khwarizmi?",
+    "option1": "Computer Science and Mathematics",
+    "option2": "Mathematics and Astronomy",
+    "option3": "Electrical Engineering",
+    "option4": "Nuclear Physics",
+    "ans": 2,
+    "definition": "Al-Khwarizmi made major contributions to Mathematics and Astronomy. The word 'algorithm' comes from the Latin version of Al-Khwarizmi's name, and 'algebra' comes from his book's title al-jabr."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Al-Khwarizmi?",
+    "option1": "Nobel Prizes in two different sciences",
+    "option2": "Gombe Stream chimpanzee research",
+    "option3": "NASA spacecraft trajectory calculations",
+    "option4": "foundational algebra texts",
+    "ans": 4,
+    "definition": "Al-Khwarizmi is remembered for foundational algebra texts. The word 'algorithm' comes from the Latin version of Al-Khwarizmi's name, and 'algebra' comes from his book's title al-jabr."
+  },
+  {
+    "question": "Where was famous scientist Al-Khwarizmi from or primarily based?",
+    "option1": "Baghdad (Islamic Golden Age)",
+    "option2": "Scotland and Canada/USA",
+    "option3": "Poland and France",
+    "option4": "India and the United States",
+    "ans": 1,
+    "definition": "Al-Khwarizmi was from Baghdad (Islamic Golden Age) and worked in Mathematics and Astronomy."
+  },
+  {
+    "question": "Which famous scientist wrote the Canon of Medicine, a medical encyclopedia used in universities across the world for centuries?",
+    "option1": "Guglielmo Marconi",
+    "option2": "Katherine Johnson",
+    "option3": "Ibn Sina",
+    "option4": "Antoine Lavoisier",
+    "ans": 3,
+    "definition": "Known in Europe as Avicenna, Ibn Sina studied medicine as a teenager and wrote about healthy food, exercise, and quarantine."
+  },
+  {
+    "question": "What is the main scientific field of Ibn Sina?",
+    "option1": "Surgery and Medicine",
+    "option2": "Astronomy and Physics",
+    "option3": "Medicine and Philosophy",
+    "option4": "Mathematics and Engineering",
+    "ans": 3,
+    "definition": "Ibn Sina made major contributions to Medicine and Philosophy. Known in Europe as Avicenna, Ibn Sina studied medicine as a teenager and wrote about healthy food, exercise, and quarantine."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Ibn Sina?",
+    "option1": "Nobel Prizes in two different sciences",
+    "option2": "the six-dot Braille alphabet",
+    "option3": "The Canon of Medicine",
+    "option4": "the discovery of the expanding universe",
+    "ans": 3,
+    "definition": "Ibn Sina is remembered for The Canon of Medicine. Known in Europe as Avicenna, Ibn Sina studied medicine as a teenager and wrote about healthy food, exercise, and quarantine."
+  },
+  {
+    "question": "Where was famous scientist Ibn Sina from or primarily based?",
+    "option1": "Persia and Central Asia",
+    "option2": "Germany",
+    "option3": "Baghdad (Islamic Golden Age)",
+    "option4": "Scotland and Canada/USA",
+    "ans": 1,
+    "definition": "Ibn Sina was from Persia and Central Asia and worked in Medicine and Philosophy."
+  },
+  {
+    "question": "Which famous scientist wrote the first published computer algorithm for Charles Babbage's mechanical Analytical Engine in 1843?",
+    "option1": "Tu Youyou",
+    "option2": "Ada Lovelace",
+    "option3": "Archimedes",
+    "option4": "Carl Sagan",
+    "ans": 2,
+    "definition": "Ada Lovelace imagined that computers could someday create music and art, not just crunch numbers."
+  },
+  {
+    "question": "What is the main scientific field of Ada Lovelace?",
+    "option1": "Computer Science and Mathematics",
+    "option2": "Genetics and Botany",
+    "option3": "Astronomy and Mathematics",
+    "option4": "Environmental Science",
+    "ans": 1,
+    "definition": "Ada Lovelace made major contributions to Computer Science and Mathematics. Ada Lovelace imagined that computers could someday create music and art, not just crunch numbers."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Ada Lovelace?",
+    "option1": "the Cosmos series and Voyager Golden Record",
+    "option2": "the discovery of the expanding universe",
+    "option3": "the world's first computer program notes",
+    "option4": "NASA spacecraft trajectory calculations",
+    "ans": 3,
+    "definition": "Ada Lovelace is remembered for the world's first computer program notes. Ada Lovelace imagined that computers could someday create music and art, not just crunch numbers."
+  },
+  {
+    "question": "Where was famous scientist Ada Lovelace from or primarily based?",
+    "option1": "England",
+    "option2": "Kufa and Baghdad (Islamic Golden Age)",
+    "option3": "Moravia (Central Europe)",
+    "option4": "France",
+    "ans": 1,
+    "definition": "Ada Lovelace was from England and worked in Computer Science and Mathematics."
+  },
+  {
+    "question": "Which famous scientist created the idea of the Turing machine, a foundation of modern computers, and helped crack secret codes in World War II?",
+    "option1": "Chien-Shiung Wu",
+    "option2": "Al-Biruni",
+    "option3": "Carl Sagan",
+    "option4": "Alan Turing",
+    "ans": 4,
+    "definition": "Alan Turing's codebreaking work at Bletchley Park helped shorten World War II by years."
+  },
+  {
+    "question": "What is the main scientific field of Alan Turing?",
+    "option1": "Physics and Mathematics",
+    "option2": "Assistive Technology",
+    "option3": "Computer Science and Mathematics",
+    "option4": "Biology and Natural History",
+    "ans": 3,
+    "definition": "Alan Turing made major contributions to Computer Science and Mathematics. Alan Turing's codebreaking work at Bletchley Park helped shorten World War II by years."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Alan Turing?",
+    "option1": "the Book of Optics (Kitab al-Manazir)",
+    "option2": "soil conservation and peanut research",
+    "option3": "the Sun-centered model of the solar system",
+    "option4": "the Turing Test for artificial intelligence",
+    "ans": 4,
+    "definition": "Alan Turing is remembered for the Turing Test for artificial intelligence. Alan Turing's codebreaking work at Bletchley Park helped shorten World War II by years."
+  },
+  {
+    "question": "Where was famous scientist Alan Turing from or primarily based?",
+    "option1": "China",
+    "option2": "Poland",
+    "option3": "Scotland and Canada/USA",
+    "option4": "England",
+    "ans": 4,
+    "definition": "Alan Turing was from England and worked in Computer Science and Mathematics."
+  },
+  {
+    "question": "Which famous scientist calculated precise orbital flight paths for NASA astronauts, including John Glenn and the Apollo 11 Moon landing?",
+    "option1": "Katherine Johnson",
+    "option2": "Charles Darwin",
+    "option3": "Ibn al-Haytham",
+    "option4": "Marie Curie",
+    "ans": 1,
+    "definition": "Astronaut John Glenn trusted Katherine Johnson so much that he asked her to double-check the electronic computer's numbers before his flight."
+  },
+  {
+    "question": "What is the main scientific field of Katherine Johnson?",
+    "option1": "Microbiology and Medicine",
+    "option2": "Nuclear Physics",
+    "option3": "Aerospace Mathematics",
+    "option4": "Earth Science and Astronomy",
+    "ans": 3,
+    "definition": "Katherine Johnson made major contributions to Aerospace Mathematics. Astronaut John Glenn trusted Katherine Johnson so much that he asked her to double-check the electronic computer's numbers before his flight."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Katherine Johnson?",
+    "option1": "Gombe Stream chimpanzee research",
+    "option2": "NASA spacecraft trajectory calculations",
+    "option3": "Silent Spring",
+    "option4": "the telephone",
+    "ans": 2,
+    "definition": "Katherine Johnson is remembered for NASA spacecraft trajectory calculations. Astronaut John Glenn trusted Katherine Johnson so much that he asked her to double-check the electronic computer's numbers before his flight."
+  },
+  {
+    "question": "Where was famous scientist Katherine Johnson from or primarily based?",
+    "option1": "Scotland and Canada/USA",
+    "option2": "the United States",
+    "option3": "Kufa and Baghdad (Islamic Golden Age)",
+    "option4": "China and the United States",
+    "ans": 2,
+    "definition": "Katherine Johnson was from the United States and worked in Aerospace Mathematics."
+  },
+  {
+    "question": "Which famous scientist captured Photo 51, an X-ray image that revealed the twisted double-helix shape of DNA?",
+    "option1": "Gregor Mendel",
+    "option2": "Rosalind Franklin",
+    "option3": "Al-Zahrawi",
+    "option4": "Stephen Hawking",
+    "ans": 2,
+    "definition": "Rosalind Franklin's careful X-ray photographs gave scientists the key clue to how genetic information is stored."
+  },
+  {
+    "question": "What is the main scientific field of Rosalind Franklin?",
+    "option1": "Medicine and Philosophy",
+    "option2": "Agricultural Science",
+    "option3": "Computer Science and Mathematics",
+    "option4": "Biophysics and Chemistry",
+    "ans": 4,
+    "definition": "Rosalind Franklin made major contributions to Biophysics and Chemistry. Rosalind Franklin's careful X-ray photographs gave scientists the key clue to how genetic information is stored."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Rosalind Franklin?",
+    "option1": "X-ray diffraction images of DNA",
+    "option2": "early chemical laboratory equipment",
+    "option3": "NASA spacecraft trajectory calculations",
+    "option4": "pea plant inheritance experiments",
+    "ans": 1,
+    "definition": "Rosalind Franklin is remembered for X-ray diffraction images of DNA. Rosalind Franklin's careful X-ray photographs gave scientists the key clue to how genetic information is stored."
+  },
+  {
+    "question": "Where was famous scientist Rosalind Franklin from or primarily based?",
+    "option1": "Poland",
+    "option2": "Scotland",
+    "option3": "England",
+    "option4": "Serbia and the United States",
+    "ans": 3,
+    "definition": "Rosalind Franklin was from England and worked in Biophysics and Chemistry."
+  },
+  {
+    "question": "Which famous scientist helped unify two of nature's fundamental forces into the electroweak force, winning the 1979 Nobel Prize in Physics?",
+    "option1": "Stephen Hawking",
+    "option2": "Louis Braille",
+    "option3": "Al-Zahrawi",
+    "option4": "Abdus Salam",
+    "ans": 4,
+    "definition": "Dr. Abdus Salam was the first Pakistani and first scientist from the Muslim world to win a Nobel Prize in science."
+  },
+  {
+    "question": "What is the main scientific field of Abdus Salam?",
+    "option1": "Theoretical Physics",
+    "option2": "Pharmaceutical Chemistry",
+    "option3": "Environmental Science",
+    "option4": "Acoustics and Invention",
+    "ans": 1,
+    "definition": "Abdus Salam made major contributions to Theoretical Physics. Dr. Abdus Salam was the first Pakistani and first scientist from the Muslim world to win a Nobel Prize in science."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Abdus Salam?",
+    "option1": "electroweak unification theory",
+    "option2": "Silent Spring",
+    "option3": "observations of Jupiter's moons",
+    "option4": "the discovery of penicillin",
+    "ans": 1,
+    "definition": "Abdus Salam is remembered for electroweak unification theory. Dr. Abdus Salam was the first Pakistani and first scientist from the Muslim world to win a Nobel Prize in science."
+  },
+  {
+    "question": "Where was famous scientist Abdus Salam from or primarily based?",
+    "option1": "Central Asia (Islamic Golden Age)",
+    "option2": "Moravia (Central Europe)",
+    "option3": "Kufa and Baghdad (Islamic Golden Age)",
+    "option4": "Pakistan",
+    "ans": 4,
+    "definition": "Abdus Salam was from Pakistan and worked in Theoretical Physics."
+  },
+  {
+    "question": "Which famous scientist discovered the principle of buoyancy (why boats float) and designed clever levers, pulleys, and water screws?",
+    "option1": "Jane Goodall",
+    "option2": "Alexander Fleming",
+    "option3": "Archimedes",
+    "option4": "Johannes Kepler",
+    "ans": 3,
+    "definition": "Legend says Archimedes shouted 'Eureka!' ('I found it!') when he noticed bathwater rising as he stepped in."
+  },
+  {
+    "question": "What is the main scientific field of Archimedes?",
+    "option1": "Mathematics and Engineering",
+    "option2": "Nuclear Physics",
+    "option3": "Computer Science",
+    "option4": "Agricultural Science",
+    "ans": 1,
+    "definition": "Archimedes made major contributions to Mathematics and Engineering. Legend says Archimedes shouted 'Eureka!' ('I found it!') when he noticed bathwater rising as he stepped in."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Archimedes?",
+    "option1": "the three laws of planetary motion",
+    "option2": "On the Origin of Species",
+    "option3": "the Archimedes screw and buoyancy law",
+    "option4": "the electric generator and transformer principles",
+    "ans": 3,
+    "definition": "Archimedes is remembered for the Archimedes screw and buoyancy law. Legend says Archimedes shouted 'Eureka!' ('I found it!') when he noticed bathwater rising as he stepped in."
+  },
+  {
+    "question": "Where was famous scientist Archimedes from or primarily based?",
+    "option1": "the United States",
+    "option2": "Syracuse in ancient Greece",
+    "option3": "China",
+    "option4": "China and the United States",
+    "ans": 2,
+    "definition": "Archimedes was from Syracuse in ancient Greece and worked in Mathematics and Engineering."
+  },
+  {
+    "question": "Which famous scientist discovered the basic laws of heredity by growing and cross-breeding thousands of pea plants?",
+    "option1": "Rachel Carson",
+    "option2": "Chien-Shiung Wu",
+    "option3": "Al-Khwarizmi",
+    "option4": "Gregor Mendel",
+    "ans": 4,
+    "definition": "Gregor Mendel showed how traits like flower color and seed shape pass from parents to offspring."
+  },
+  {
+    "question": "What is the main scientific field of Gregor Mendel?",
+    "option1": "Genetics and Botany",
+    "option2": "Optics and Scientific Method",
+    "option3": "Nuclear Physics",
+    "option4": "Primatology and Conservation",
+    "ans": 1,
+    "definition": "Gregor Mendel made major contributions to Genetics and Botany. Gregor Mendel showed how traits like flower color and seed shape pass from parents to offspring."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Gregor Mendel?",
+    "option1": "pea plant inheritance experiments",
+    "option2": "the World Wide Web",
+    "option3": "NASA spacecraft trajectory calculations",
+    "option4": "the Cosmos series and Voyager Golden Record",
+    "ans": 1,
+    "definition": "Gregor Mendel is remembered for pea plant inheritance experiments. Gregor Mendel showed how traits like flower color and seed shape pass from parents to offspring."
+  },
+  {
+    "question": "Where was famous scientist Gregor Mendel from or primarily based?",
+    "option1": "Basra and Cairo (Islamic Golden Age)",
+    "option2": "the United States",
+    "option3": "Central Asia (Islamic Golden Age)",
+    "option4": "Moravia (Central Europe)",
+    "ans": 4,
+    "definition": "Gregor Mendel was from Moravia (Central Europe) and worked in Genetics and Botany."
+  },
+  {
+    "question": "Which famous scientist studied wild chimpanzees in Tanzania for decades and discovered that chimps make and use tools?",
+    "option1": "Benjamin Franklin",
+    "option2": "Subrahmanyan Chandrasekhar",
+    "option3": "Marie Curie",
+    "option4": "Jane Goodall",
+    "ans": 4,
+    "definition": "Jane Goodall started her Roots & Shoots program to help kids protect animals, habitats, and communities."
+  },
+  {
+    "question": "What is the main scientific field of Jane Goodall?",
+    "option1": "Marine Biology and Ecology",
+    "option2": "Acoustics and Invention",
+    "option3": "Primatology and Conservation",
+    "option4": "Paleontology",
+    "ans": 3,
+    "definition": "Jane Goodall made major contributions to Primatology and Conservation. Jane Goodall started her Roots & Shoots program to help kids protect animals, habitats, and communities."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Jane Goodall?",
+    "option1": "the World Wide Web",
+    "option2": "Gombe Stream chimpanzee research",
+    "option3": "the Archimedes screw and buoyancy law",
+    "option4": "the Sun-centered model of the solar system",
+    "ans": 2,
+    "definition": "Jane Goodall is remembered for Gombe Stream chimpanzee research. Jane Goodall started her Roots & Shoots program to help kids protect animals, habitats, and communities."
+  },
+  {
+    "question": "Where was famous scientist Jane Goodall from or primarily based?",
+    "option1": "France",
+    "option2": "Germany and the United States",
+    "option3": "Poland and France",
+    "option4": "England",
+    "ans": 4,
+    "definition": "Jane Goodall was from England and worked in Primatology and Conservation."
+  },
+  {
+    "question": "Which famous scientist discovered that black holes slowly emit energy, now called Hawking radiation, and explained space science to millions?",
+    "option1": "Louis Pasteur",
+    "option2": "Charles Darwin",
+    "option3": "Tu Youyou",
+    "option4": "Stephen Hawking",
+    "ans": 4,
+    "definition": "Even while living with ALS and speaking through a computer, Stephen Hawking became one of the world's most inspiring physicists."
+  },
+  {
+    "question": "What is the main scientific field of Stephen Hawking?",
+    "option1": "Chemistry",
+    "option2": "Cosmology and Astrophysics",
+    "option3": "Nuclear Physics",
+    "option4": "Theoretical Physics",
+    "ans": 2,
+    "definition": "Stephen Hawking made major contributions to Cosmology and Astrophysics. Even while living with ALS and speaking through a computer, Stephen Hawking became one of the world's most inspiring physicists."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Stephen Hawking?",
+    "option1": "Nobel Prizes in two different sciences",
+    "option2": "the discovery of penicillin",
+    "option3": "Silent Spring",
+    "option4": "A Brief History of Time",
+    "ans": 4,
+    "definition": "Stephen Hawking is remembered for A Brief History of Time. Even while living with ALS and speaking through a computer, Stephen Hawking became one of the world's most inspiring physicists."
+  },
+  {
+    "question": "Where was famous scientist Stephen Hawking from or primarily based?",
+    "option1": "Italy",
+    "option2": "England",
+    "option3": "Persia and Central Asia",
+    "option4": "France",
+    "ans": 2,
+    "definition": "Stephen Hawking was from England and worked in Cosmology and Astrophysics."
+  },
+  {
+    "question": "Which famous scientist organized the chemical elements into the Periodic Table in 1869 and predicted undiscovered elements?",
+    "option1": "Dmitri Mendeleev",
+    "option2": "George Washington Carver",
+    "option3": "Albert Einstein",
+    "option4": "Guglielmo Marconi",
+    "ans": 1,
+    "definition": "Mendeleev left blank spaces in his table where he accurately predicted elements like gallium would later be found."
+  },
+  {
+    "question": "What is the main scientific field of Dmitri Mendeleev?",
+    "option1": "Medicine and Philosophy",
+    "option2": "Agricultural Science",
+    "option3": "Chemistry",
+    "option4": "Electrical Engineering",
+    "ans": 3,
+    "definition": "Dmitri Mendeleev made major contributions to Chemistry. Mendeleev left blank spaces in his table where he accurately predicted elements like gallium would later be found."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Dmitri Mendeleev?",
+    "option1": "the Sun-centered model of the solar system",
+    "option2": "the Periodic Table of Elements",
+    "option3": "the Tesla coil and AC motor",
+    "option4": "artemisinin malaria treatment",
+    "ans": 2,
+    "definition": "Dmitri Mendeleev is remembered for the Periodic Table of Elements. Mendeleev left blank spaces in his table where he accurately predicted elements like gallium would later be found."
+  },
+  {
+    "question": "Where was famous scientist Dmitri Mendeleev from or primarily based?",
+    "option1": "Kenya",
+    "option2": "Pakistan",
+    "option3": "Russia",
+    "option4": "Persia and Central Asia",
+    "ans": 3,
+    "definition": "Dmitri Mendeleev was from Russia and worked in Chemistry."
+  },
+  {
+    "question": "Which famous scientist discovered electromagnetic induction, showing how moving magnets can generate electricity?",
+    "option1": "Michael Faraday",
+    "option2": "Charles Darwin",
+    "option3": "Johannes Kepler",
+    "option4": "Nikola Tesla",
+    "ans": 1,
+    "definition": "Michael Faraday grew up poor and taught himself science while working as a bookbinder's apprentice."
+  },
+  {
+    "question": "What is the main scientific field of Michael Faraday?",
+    "option1": "Mathematics and Astronomy",
+    "option2": "Physics and Electromagnetism",
+    "option3": "Mathematics and Engineering",
+    "option4": "Microbiology and Chemistry",
+    "ans": 2,
+    "definition": "Michael Faraday made major contributions to Physics and Electromagnetism. Michael Faraday grew up poor and taught himself science while working as a bookbinder's apprentice."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Michael Faraday?",
+    "option1": "the Cosmos series and Voyager Golden Record",
+    "option2": "the electric generator and transformer principles",
+    "option3": "Jurassic Coast fossil discoveries",
+    "option4": "the Archimedes screw and buoyancy law",
+    "ans": 2,
+    "definition": "Michael Faraday is remembered for the electric generator and transformer principles. Michael Faraday grew up poor and taught himself science while working as a bookbinder's apprentice."
+  },
+  {
+    "question": "Where was famous scientist Michael Faraday from or primarily based?",
+    "option1": "Italy",
+    "option2": "England",
+    "option3": "Kufa and Baghdad (Islamic Golden Age)",
+    "option4": "India and the United States",
+    "ans": 2,
+    "definition": "Michael Faraday was from England and worked in Physics and Electromagnetism."
+  },
+  {
+    "question": "Which famous scientist proposed the heliocentric model showing that Earth and the other planets revolve around the Sun?",
+    "option1": "Michael Faraday",
+    "option2": "Nicolaus Copernicus",
+    "option3": "Nikola Tesla",
+    "option4": "Chien-Shiung Wu",
+    "ans": 2,
+    "definition": "Before Copernicus, most people believed Earth sat still at the center of the entire universe."
+  },
+  {
+    "question": "What is the main scientific field of Nicolaus Copernicus?",
+    "option1": "Biology and Natural History",
+    "option2": "Astronomy",
+    "option3": "Paleontology",
+    "option4": "Mathematics and Engineering",
+    "ans": 2,
+    "definition": "Nicolaus Copernicus made major contributions to Astronomy. Before Copernicus, most people believed Earth sat still at the center of the entire universe."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Nicolaus Copernicus?",
+    "option1": "On the Origin of Species",
+    "option2": "Kitab al-Tasrif surgical encyclopedia",
+    "option3": "Silent Spring",
+    "option4": "the Sun-centered model of the solar system",
+    "ans": 4,
+    "definition": "Nicolaus Copernicus is remembered for the Sun-centered model of the solar system. Before Copernicus, most people believed Earth sat still at the center of the entire universe."
+  },
+  {
+    "question": "Where was famous scientist Nicolaus Copernicus from or primarily based?",
+    "option1": "India and the United States",
+    "option2": "Poland",
+    "option3": "China and the United States",
+    "option4": "France",
+    "ans": 2,
+    "definition": "Nicolaus Copernicus was from Poland and worked in Astronomy."
+  },
+  {
+    "question": "Which famous scientist discovered that planets orbit the Sun in slightly stretched oval paths called ellipses?",
+    "option1": "Johannes Kepler",
+    "option2": "Subrahmanyan Chandrasekhar",
+    "option3": "Abdus Salam",
+    "option4": "Charles Darwin",
+    "ans": 1,
+    "definition": "Johannes Kepler's laws help NASA calculate how fast spacecraft and planets move around the Sun."
+  },
+  {
+    "question": "What is the main scientific field of Johannes Kepler?",
+    "option1": "Astronomy and Mathematics",
+    "option2": "Computer Science",
+    "option3": "Microbiology and Chemistry",
+    "option4": "Environmental Science",
+    "ans": 1,
+    "definition": "Johannes Kepler made major contributions to Astronomy and Mathematics. Johannes Kepler's laws help NASA calculate how fast spacecraft and planets move around the Sun."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Johannes Kepler?",
+    "option1": "early computer compilers and COBOL",
+    "option2": "the three laws of planetary motion",
+    "option3": "A Brief History of Time",
+    "option4": "the Periodic Table of Elements",
+    "ans": 2,
+    "definition": "Johannes Kepler is remembered for the three laws of planetary motion. Johannes Kepler's laws help NASA calculate how fast spacecraft and planets move around the Sun."
+  },
+  {
+    "question": "Where was famous scientist Johannes Kepler from or primarily based?",
+    "option1": "China and the United States",
+    "option2": "Germany and the United States",
+    "option3": "Germany",
+    "option4": "Baghdad (Islamic Golden Age)",
+    "ans": 3,
+    "definition": "Johannes Kepler was from Germany and worked in Astronomy and Mathematics."
+  },
+  {
+    "question": "Which famous scientist proved that other galaxies exist far beyond the Milky Way and that the universe is expanding?",
+    "option1": "Al-Zahrawi",
+    "option2": "Chien-Shiung Wu",
+    "option3": "Edwin Hubble",
+    "option4": "Guglielmo Marconi",
+    "ans": 3,
+    "definition": "NASA's famous Hubble Space Telescope, launched in 1990, was named in Edwin Hubble's honor."
+  },
+  {
+    "question": "What is the main scientific field of Edwin Hubble?",
+    "option1": "Early Chemistry",
+    "option2": "Astronomy",
+    "option3": "Physics and Mathematics",
+    "option4": "Acoustics and Invention",
+    "ans": 2,
+    "definition": "Edwin Hubble made major contributions to Astronomy. NASA's famous Hubble Space Telescope, launched in 1990, was named in Edwin Hubble's honor."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Edwin Hubble?",
+    "option1": "the discovery of the expanding universe",
+    "option2": "observations of Jupiter's moons",
+    "option3": "pea plant inheritance experiments",
+    "option4": "Gombe Stream chimpanzee research",
+    "ans": 1,
+    "definition": "Edwin Hubble is remembered for the discovery of the expanding universe. NASA's famous Hubble Space Telescope, launched in 1990, was named in Edwin Hubble's honor."
+  },
+  {
+    "question": "Where was famous scientist Edwin Hubble from or primarily based?",
+    "option1": "the United States",
+    "option2": "India and the United States",
+    "option3": "Kenya",
+    "option4": "China and the United States",
+    "ans": 1,
+    "definition": "Edwin Hubble was from the United States and worked in Astronomy."
+  },
+  {
+    "question": "Which famous scientist warned the world about how harmful chemical pesticides hurt birds, rivers, and ecosystems?",
+    "option1": "Galileo Galilei",
+    "option2": "Jabir ibn Hayyan",
+    "option3": "Charles Darwin",
+    "option4": "Rachel Carson",
+    "ans": 4,
+    "definition": "Rachel Carson's 1962 book Silent Spring helped spark the modern environmental movement and cleaner air and water laws."
+  },
+  {
+    "question": "What is the main scientific field of Rachel Carson?",
+    "option1": "Physics and Invention",
+    "option2": "Physics and Electromagnetism",
+    "option3": "Marine Biology and Ecology",
+    "option4": "Astrophysics",
+    "ans": 3,
+    "definition": "Rachel Carson made major contributions to Marine Biology and Ecology. Rachel Carson's 1962 book Silent Spring helped spark the modern environmental movement and cleaner air and water laws."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Rachel Carson?",
+    "option1": "X-ray diffraction images of DNA",
+    "option2": "the Green Belt Movement",
+    "option3": "Silent Spring",
+    "option4": "early chemical laboratory equipment",
+    "ans": 3,
+    "definition": "Rachel Carson is remembered for Silent Spring. Rachel Carson's 1962 book Silent Spring helped spark the modern environmental movement and cleaner air and water laws."
+  },
+  {
+    "question": "Where was famous scientist Rachel Carson from or primarily based?",
+    "option1": "Basra and Cairo (Islamic Golden Age)",
+    "option2": "the United States",
+    "option3": "Italy",
+    "option4": "Serbia and the United States",
+    "ans": 2,
+    "definition": "Rachel Carson was from the United States and worked in Marine Biology and Ecology."
+  },
+  {
+    "question": "Which famous scientist founded the Green Belt Movement, helping communities plant tens of millions of trees across Africa?",
+    "option1": "Guglielmo Marconi",
+    "option2": "Al-Khwarizmi",
+    "option3": "Subrahmanyan Chandrasekhar",
+    "option4": "Wangari Maathai",
+    "ans": 4,
+    "definition": "Wangari Maathai became the first African woman to win the Nobel Peace Prize in 2004 for environmental conservation."
+  },
+  {
+    "question": "What is the main scientific field of Wangari Maathai?",
+    "option1": "Optics and Scientific Method",
+    "option2": "Computer Science and Mathematics",
+    "option3": "Theoretical Physics",
+    "option4": "Environmental Science",
+    "ans": 4,
+    "definition": "Wangari Maathai made major contributions to Environmental Science. Wangari Maathai became the first African woman to win the Nobel Peace Prize in 2004 for environmental conservation."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Wangari Maathai?",
+    "option1": "the telephone",
+    "option2": "A Brief History of Time",
+    "option3": "the Green Belt Movement",
+    "option4": "the Cosmos series and Voyager Golden Record",
+    "ans": 3,
+    "definition": "Wangari Maathai is remembered for the Green Belt Movement. Wangari Maathai became the first African woman to win the Nobel Peace Prize in 2004 for environmental conservation."
+  },
+  {
+    "question": "Where was famous scientist Wangari Maathai from or primarily based?",
+    "option1": "Baghdad (Islamic Golden Age)",
+    "option2": "the United States",
+    "option3": "Kenya",
+    "option4": "Basra and Cairo (Islamic Golden Age)",
+    "ans": 3,
+    "definition": "Wangari Maathai was from Kenya and worked in Environmental Science."
+  },
+  {
+    "question": "Which famous scientist built the first compiler that turned English-like words into computer code and helped create COBOL?",
+    "option1": "Johannes Kepler",
+    "option2": "Grace Hopper",
+    "option3": "Jane Goodall",
+    "option4": "Chien-Shiung Wu",
+    "ans": 2,
+    "definition": "Grace Hopper helped popularize the term 'debugging' after a real moth was found stuck inside an early computer relay."
+  },
+  {
+    "question": "What is the main scientific field of Grace Hopper?",
+    "option1": "Marine Biology and Ecology",
+    "option2": "Computer Science",
+    "option3": "Surgery and Medicine",
+    "option4": "Cosmology and Astrophysics",
+    "ans": 2,
+    "definition": "Grace Hopper made major contributions to Computer Science. Grace Hopper helped popularize the term 'debugging' after a real moth was found stuck inside an early computer relay."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Grace Hopper?",
+    "option1": "Jurassic Coast fossil discoveries",
+    "option2": "the telephone",
+    "option3": "the world's first computer program notes",
+    "option4": "early computer compilers and COBOL",
+    "ans": 4,
+    "definition": "Grace Hopper is remembered for early computer compilers and COBOL. Grace Hopper helped popularize the term 'debugging' after a real moth was found stuck inside an early computer relay."
+  },
+  {
+    "question": "Where was famous scientist Grace Hopper from or primarily based?",
+    "option1": "Scotland and Canada/USA",
+    "option2": "Poland",
+    "option3": "India and the United States",
+    "option4": "the United States",
+    "ans": 4,
+    "definition": "Grace Hopper was from the United States and worked in Computer Science."
+  },
+  {
+    "question": "Which famous scientist invented the World Wide Web in 1989, including HTTP, HTML, and the first web browser?",
+    "option1": "Jabir ibn Hayyan",
+    "option2": "Isaac Newton",
+    "option3": "Thomas Edison",
+    "option4": "Tim Berners-Lee",
+    "ans": 4,
+    "definition": "Tim Berners-Lee gave the World Wide Web to the public for free so anyone on Earth could share knowledge."
+  },
+  {
+    "question": "What is the main scientific field of Tim Berners-Lee?",
+    "option1": "Genetics and Botany",
+    "option2": "Computer Science",
+    "option3": "Astronomy and Physics",
+    "option4": "Cosmology and Astrophysics",
+    "ans": 2,
+    "definition": "Tim Berners-Lee made major contributions to Computer Science. Tim Berners-Lee gave the World Wide Web to the public for free so anyone on Earth could share knowledge."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Tim Berners-Lee?",
+    "option1": "artemisinin malaria treatment",
+    "option2": "Kitab al-Tasrif surgical encyclopedia",
+    "option3": "the World Wide Web",
+    "option4": "Nobel Prizes in two different sciences",
+    "ans": 3,
+    "definition": "Tim Berners-Lee is remembered for the World Wide Web. Tim Berners-Lee gave the World Wide Web to the public for free so anyone on Earth could share knowledge."
+  },
+  {
+    "question": "Where was famous scientist Tim Berners-Lee from or primarily based?",
+    "option1": "Italy",
+    "option2": "Basra and Cairo (Islamic Golden Age)",
+    "option3": "Germany",
+    "option4": "England",
+    "ans": 4,
+    "definition": "Tim Berners-Lee was from England and worked in Computer Science."
+  },
+  {
+    "question": "Which famous scientist taught farmers crop rotation to heal tired soil and invented hundreds of products from peanuts and sweet potatoes?",
+    "option1": "George Washington Carver",
+    "option2": "Stephen Hawking",
+    "option3": "Marie Curie",
+    "option4": "Alan Turing",
+    "ans": 1,
+    "definition": "George Washington Carver showed southern farmers how planting peanuts and soybeans adds nitrogen back into soil."
+  },
+  {
+    "question": "What is the main scientific field of George Washington Carver?",
+    "option1": "Cosmology and Astrophysics",
+    "option2": "Physics and Electromagnetism",
+    "option3": "Invention and Electrical Engineering",
+    "option4": "Agricultural Science",
+    "ans": 4,
+    "definition": "George Washington Carver made major contributions to Agricultural Science. George Washington Carver showed southern farmers how planting peanuts and soybeans adds nitrogen back into soil."
+  },
+  {
+    "question": "Which achievement or famous work is associated with George Washington Carver?",
+    "option1": "soil conservation and peanut research",
+    "option2": "the Theory of Relativity",
+    "option3": "Gombe Stream chimpanzee research",
+    "option4": "pea plant inheritance experiments",
+    "ans": 1,
+    "definition": "George Washington Carver is remembered for soil conservation and peanut research. George Washington Carver showed southern farmers how planting peanuts and soybeans adds nitrogen back into soil."
+  },
+  {
+    "question": "Where was famous scientist George Washington Carver from or primarily based?",
+    "option1": "Poland",
+    "option2": "France",
+    "option3": "the United States",
+    "option4": "Germany and the United States",
+    "ans": 3,
+    "definition": "George Washington Carver was from the United States and worked in Agricultural Science."
+  },
+  {
+    "question": "Which famous scientist uncovered some of the first complete fossil skeletons of ancient marine reptiles like Ichthyosaurus and Plesiosaurus?",
+    "option1": "Archimedes",
+    "option2": "Mary Anning",
+    "option3": "Subrahmanyan Chandrasekhar",
+    "option4": "Alexander Graham Bell",
+    "ans": 2,
+    "definition": "As a young girl searching seaside cliffs in Lyme Regis, Mary Anning helped prove that extinct creatures once lived on Earth."
+  },
+  {
+    "question": "What is the main scientific field of Mary Anning?",
+    "option1": "Paleontology",
+    "option2": "Optics and Scientific Method",
+    "option3": "Mathematics and Astronomy",
+    "option4": "Physics and Electromagnetism",
+    "ans": 1,
+    "definition": "Mary Anning made major contributions to Paleontology. As a young girl searching seaside cliffs in Lyme Regis, Mary Anning helped prove that extinct creatures once lived on Earth."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Mary Anning?",
+    "option1": "Jurassic Coast fossil discoveries",
+    "option2": "A Brief History of Time",
+    "option3": "lightning rod and electricity experiments",
+    "option4": "the Book of Optics (Kitab al-Manazir)",
+    "ans": 1,
+    "definition": "Mary Anning is remembered for Jurassic Coast fossil discoveries. As a young girl searching seaside cliffs in Lyme Regis, Mary Anning helped prove that extinct creatures once lived on Earth."
+  },
+  {
+    "question": "Where was famous scientist Mary Anning from or primarily based?",
+    "option1": "England",
+    "option2": "Persia and Central Asia",
+    "option3": "the United States",
+    "option4": "Baghdad (Islamic Golden Age)",
+    "ans": 1,
+    "definition": "Mary Anning was from England and worked in Paleontology."
+  },
+  {
+    "question": "Which famous scientist discovered artemisinin from sweet wormwood plants, saving millions of lives from malaria?",
+    "option1": "Ibn al-Haytham",
+    "option2": "Jabir ibn Hayyan",
+    "option3": "Thomas Edison",
+    "option4": "Tu Youyou",
+    "ans": 4,
+    "definition": "Tu Youyou studied ancient Chinese herbal books to find the clue that led to her 2015 Nobel Prize in Medicine."
+  },
+  {
+    "question": "What is the main scientific field of Tu Youyou?",
+    "option1": "Astronomy",
+    "option2": "Microbiology and Medicine",
+    "option3": "Pharmaceutical Chemistry",
+    "option4": "Physics and Invention",
+    "ans": 3,
+    "definition": "Tu Youyou made major contributions to Pharmaceutical Chemistry. Tu Youyou studied ancient Chinese herbal books to find the clue that led to her 2015 Nobel Prize in Medicine."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Tu Youyou?",
+    "option1": "the six-dot Braille alphabet",
+    "option2": "artemisinin malaria treatment",
+    "option3": "beta decay physics experiments",
+    "option4": "pea plant inheritance experiments",
+    "ans": 2,
+    "definition": "Tu Youyou is remembered for artemisinin malaria treatment. Tu Youyou studied ancient Chinese herbal books to find the clue that led to her 2015 Nobel Prize in Medicine."
+  },
+  {
+    "question": "Where was famous scientist Tu Youyou from or primarily based?",
+    "option1": "China and the United States",
+    "option2": "India and the United States",
+    "option3": "Persia and Central Asia",
+    "option4": "China",
+    "ans": 4,
+    "definition": "Tu Youyou was from China and worked in Pharmaceutical Chemistry."
+  },
+  {
+    "question": "Which famous scientist trained as a physician and engineer before becoming the first African American woman in space in 1992?",
+    "option1": "Mae Jemison",
+    "option2": "Ibn Sina",
+    "option3": "Charles Darwin",
+    "option4": "Thomas Edison",
+    "ans": 1,
+    "definition": "Mae Jemison also loved dancing and brought a poster from a dance school aboard the space shuttle."
+  },
+  {
+    "question": "What is the main scientific field of Mae Jemison?",
+    "option1": "Physics and Chemistry",
+    "option2": "Medicine and Space Exploration",
+    "option3": "Physics and Electromagnetism",
+    "option4": "Theoretical Physics",
+    "ans": 2,
+    "definition": "Mae Jemison made major contributions to Medicine and Space Exploration. Mae Jemison also loved dancing and brought a poster from a dance school aboard the space shuttle."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Mae Jemison?",
+    "option1": "Space Shuttle Endeavour science mission",
+    "option2": "foundational algebra texts",
+    "option3": "the three laws of planetary motion",
+    "option4": "The Canon of Medicine",
+    "ans": 1,
+    "definition": "Mae Jemison is remembered for Space Shuttle Endeavour science mission. Mae Jemison also loved dancing and brought a poster from a dance school aboard the space shuttle."
+  },
+  {
+    "question": "Where was famous scientist Mae Jemison from or primarily based?",
+    "option1": "the United States",
+    "option2": "Scotland",
+    "option3": "Germany and the United States",
+    "option4": "Kufa and Baghdad (Islamic Golden Age)",
+    "ans": 1,
+    "definition": "Mae Jemison was from the United States and worked in Medicine and Space Exploration."
+  },
+  {
+    "question": "Which famous scientist proved lightning is electricity and invented the lightning rod and bifocal eyeglasses?",
+    "option1": "Alexander Fleming",
+    "option2": "Wangari Maathai",
+    "option3": "Benjamin Franklin",
+    "option4": "Gregor Mendel",
+    "ans": 3,
+    "definition": "Benjamin Franklin also founded public libraries and fire companies to help everyday citizens."
+  },
+  {
+    "question": "What is the main scientific field of Benjamin Franklin?",
+    "option1": "Computer Science",
+    "option2": "Electrical Engineering",
+    "option3": "Physics and Invention",
+    "option4": "Mathematics and Engineering",
+    "ans": 3,
+    "definition": "Benjamin Franklin made major contributions to Physics and Invention. Benjamin Franklin also founded public libraries and fire companies to help everyday citizens."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Benjamin Franklin?",
+    "option1": "lightning rod and electricity experiments",
+    "option2": "the electric generator and transformer principles",
+    "option3": "the discovery of the expanding universe",
+    "option4": "the discovery of penicillin",
+    "ans": 1,
+    "definition": "Benjamin Franklin is remembered for lightning rod and electricity experiments. Benjamin Franklin also founded public libraries and fire companies to help everyday citizens."
+  },
+  {
+    "question": "Where was famous scientist Benjamin Franklin from or primarily based?",
+    "option1": "Pakistan",
+    "option2": "Poland and France",
+    "option3": "the United States",
+    "option4": "Baghdad (Islamic Golden Age)",
+    "ans": 3,
+    "definition": "Benjamin Franklin was from the United States and worked in Physics and Invention."
+  },
+  {
+    "question": "Which famous scientist invented the first practical telephone in 1876, allowing voices to travel over wires?",
+    "option1": "Alexander Graham Bell",
+    "option2": "Grace Hopper",
+    "option3": "Alexander Fleming",
+    "option4": "Mary Anning",
+    "ans": 1,
+    "definition": "Alexander Graham Bell worked closely with deaf students, including Helen Keller, and always cared about speech and hearing."
+  },
+  {
+    "question": "What is the main scientific field of Alexander Graham Bell?",
+    "option1": "Theoretical Physics",
+    "option2": "Paleontology",
+    "option3": "Acoustics and Invention",
+    "option4": "Physics and Mathematics",
+    "ans": 3,
+    "definition": "Alexander Graham Bell made major contributions to Acoustics and Invention. Alexander Graham Bell worked closely with deaf students, including Helen Keller, and always cared about speech and hearing."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Alexander Graham Bell?",
+    "option1": "the Menlo Park invention laboratory",
+    "option2": "the telephone",
+    "option3": "pea plant inheritance experiments",
+    "option4": "the world's first computer program notes",
+    "ans": 2,
+    "definition": "Alexander Graham Bell is remembered for the telephone. Alexander Graham Bell worked closely with deaf students, including Helen Keller, and always cared about speech and hearing."
+  },
+  {
+    "question": "Where was famous scientist Alexander Graham Bell from or primarily based?",
+    "option1": "Scotland and Canada/USA",
+    "option2": "Moravia (Central Europe)",
+    "option3": "England",
+    "option4": "Italy",
+    "ans": 1,
+    "definition": "Alexander Graham Bell was from Scotland and Canada/USA and worked in Acoustics and Invention."
+  },
+  {
+    "question": "Which famous scientist pioneered long-distance wireless radio communication across the Atlantic Ocean?",
+    "option1": "Alan Turing",
+    "option2": "Jabir ibn Hayyan",
+    "option3": "Guglielmo Marconi",
+    "option4": "Tim Berners-Lee",
+    "ans": 3,
+    "definition": "Marconi's radio system saved hundreds of lives at sea by letting ships send SOS distress calls."
+  },
+  {
+    "question": "What is the main scientific field of Guglielmo Marconi?",
+    "option1": "Paleontology",
+    "option2": "Agricultural Science",
+    "option3": "Planetary Science and Astronomy",
+    "option4": "Electrical Engineering",
+    "ans": 4,
+    "definition": "Guglielmo Marconi made major contributions to Electrical Engineering. Marconi's radio system saved hundreds of lives at sea by letting ships send SOS distress calls."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Guglielmo Marconi?",
+    "option1": "the Turing Test for artificial intelligence",
+    "option2": "long-distance wireless telegraphy",
+    "option3": "Nobel Prizes in two different sciences",
+    "option4": "the electric generator and transformer principles",
+    "ans": 2,
+    "definition": "Guglielmo Marconi is remembered for long-distance wireless telegraphy. Marconi's radio system saved hundreds of lives at sea by letting ships send SOS distress calls."
+  },
+  {
+    "question": "Where was famous scientist Guglielmo Marconi from or primarily based?",
+    "option1": "China",
+    "option2": "Al-Andalus (Spain)",
+    "option3": "Italy",
+    "option4": "England",
+    "ans": 3,
+    "definition": "Guglielmo Marconi was from Italy and worked in Electrical Engineering."
+  },
+  {
+    "question": "Which famous scientist calculated the radius of the Earth with remarkable accuracy using a mountain and trigonometry?",
+    "option1": "Stephen Hawking",
+    "option2": "Al-Biruni",
+    "option3": "Michael Faraday",
+    "option4": "Subrahmanyan Chandrasekhar",
+    "ans": 2,
+    "definition": "Al-Biruni also studied rocks, minerals, tides, and languages, writing over 140 books."
+  },
+  {
+    "question": "What is the main scientific field of Al-Biruni?",
+    "option1": "Earth Science and Astronomy",
+    "option2": "Planetary Science and Astronomy",
+    "option3": "Computer Science and Mathematics",
+    "option4": "Paleontology",
+    "ans": 1,
+    "definition": "Al-Biruni made major contributions to Earth Science and Astronomy. Al-Biruni also studied rocks, minerals, tides, and languages, writing over 140 books."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Al-Biruni?",
+    "option1": "the six-dot Braille alphabet",
+    "option2": "the World Wide Web",
+    "option3": "measuring Earth's circumference",
+    "option4": "Gombe Stream chimpanzee research",
+    "ans": 3,
+    "definition": "Al-Biruni is remembered for measuring Earth's circumference. Al-Biruni also studied rocks, minerals, tides, and languages, writing over 140 books."
+  },
+  {
+    "question": "Where was famous scientist Al-Biruni from or primarily based?",
+    "option1": "England",
+    "option2": "Central Asia (Islamic Golden Age)",
+    "option3": "Scotland and Canada/USA",
+    "option4": "Syracuse in ancient Greece",
+    "ans": 2,
+    "definition": "Al-Biruni was from Central Asia (Islamic Golden Age) and worked in Earth Science and Astronomy."
+  },
+  {
+    "question": "Which famous scientist wrote a 30-volume medical encyclopedia and designed over 200 surgical tools, including dissolving stitches?",
+    "option1": "Antoine Lavoisier",
+    "option2": "Al-Zahrawi",
+    "option3": "Isaac Newton",
+    "option4": "Gregor Mendel",
+    "ans": 2,
+    "definition": "Known in Europe as Abulcasis, Al-Zahrawi is honored as one of the founders of modern surgery."
+  },
+  {
+    "question": "What is the main scientific field of Al-Zahrawi?",
+    "option1": "Medicine and Space Exploration",
+    "option2": "Surgery and Medicine",
+    "option3": "Computer Science and Mathematics",
+    "option4": "Marine Biology and Ecology",
+    "ans": 2,
+    "definition": "Al-Zahrawi made major contributions to Surgery and Medicine. Known in Europe as Abulcasis, Al-Zahrawi is honored as one of the founders of modern surgery."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Al-Zahrawi?",
+    "option1": "foundational algebra texts",
+    "option2": "the Chandrasekhar limit for stars",
+    "option3": "Kitab al-Tasrif surgical encyclopedia",
+    "option4": "measuring Earth's circumference",
+    "ans": 3,
+    "definition": "Al-Zahrawi is remembered for Kitab al-Tasrif surgical encyclopedia. Known in Europe as Abulcasis, Al-Zahrawi is honored as one of the founders of modern surgery."
+  },
+  {
+    "question": "Where was famous scientist Al-Zahrawi from or primarily based?",
+    "option1": "Germany",
+    "option2": "Al-Andalus (Spain)",
+    "option3": "England",
+    "option4": "India and the United States",
+    "ans": 2,
+    "definition": "Al-Zahrawi was from Al-Andalus (Spain) and worked in Surgery and Medicine."
+  },
+  {
+    "question": "Which famous scientist described laboratory methods like distillation and crystallization and helped turn alchemy into experimental chemistry?",
+    "option1": "George Washington Carver",
+    "option2": "Rosalind Franklin",
+    "option3": "Jabir ibn Hayyan",
+    "option4": "Johannes Kepler",
+    "ans": 3,
+    "definition": "Jabir ibn Hayyan emphasized careful experiments and measurements in the laboratory."
+  },
+  {
+    "question": "What is the main scientific field of Jabir ibn Hayyan?",
+    "option1": "Earth Science and Astronomy",
+    "option2": "Computer Science",
+    "option3": "Paleontology",
+    "option4": "Early Chemistry",
+    "ans": 4,
+    "definition": "Jabir ibn Hayyan made major contributions to Early Chemistry. Jabir ibn Hayyan emphasized careful experiments and measurements in the laboratory."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Jabir ibn Hayyan?",
+    "option1": "the Law of Conservation of Mass",
+    "option2": "electroweak unification theory",
+    "option3": "early chemical laboratory equipment",
+    "option4": "Principia Mathematica",
+    "ans": 3,
+    "definition": "Jabir ibn Hayyan is remembered for early chemical laboratory equipment. Jabir ibn Hayyan emphasized careful experiments and measurements in the laboratory."
+  },
+  {
+    "question": "Where was famous scientist Jabir ibn Hayyan from or primarily based?",
+    "option1": "Germany and the United States",
+    "option2": "China",
+    "option3": "Poland",
+    "option4": "Kufa and Baghdad (Islamic Golden Age)",
+    "ans": 4,
+    "definition": "Jabir ibn Hayyan was from Kufa and Baghdad (Islamic Golden Age) and worked in Early Chemistry."
+  },
+  {
+    "question": "Which famous scientist showed that matter is conserved in chemical reactions and named oxygen and hydrogen?",
+    "option1": "Johannes Kepler",
+    "option2": "Abdus Salam",
+    "option3": "Antoine Lavoisier",
+    "option4": "Ibn al-Haytham",
+    "ans": 3,
+    "definition": "Antoine Lavoisier proved that burning uses oxygen from the air rather than an imaginary substance."
+  },
+  {
+    "question": "What is the main scientific field of Antoine Lavoisier?",
+    "option1": "Aerospace Mathematics",
+    "option2": "Mathematics and Engineering",
+    "option3": "Chemistry",
+    "option4": "Physics and Chemistry",
+    "ans": 3,
+    "definition": "Antoine Lavoisier made major contributions to Chemistry. Antoine Lavoisier proved that burning uses oxygen from the air rather than an imaginary substance."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Antoine Lavoisier?",
+    "option1": "early computer compilers and COBOL",
+    "option2": "the telephone",
+    "option3": "NASA spacecraft trajectory calculations",
+    "option4": "the Law of Conservation of Mass",
+    "ans": 4,
+    "definition": "Antoine Lavoisier is remembered for the Law of Conservation of Mass. Antoine Lavoisier proved that burning uses oxygen from the air rather than an imaginary substance."
+  },
+  {
+    "question": "Where was famous scientist Antoine Lavoisier from or primarily based?",
+    "option1": "Pakistan",
+    "option2": "Kenya",
+    "option3": "France",
+    "option4": "Basra and Cairo (Islamic Golden Age)",
+    "ans": 3,
+    "definition": "Antoine Lavoisier was from France and worked in Chemistry."
+  },
+  {
+    "question": "Which famous scientist studied the atmospheres of Venus and Mars and created the Cosmos TV series to inspire curiosity about space?",
+    "option1": "Carl Sagan",
+    "option2": "Dmitri Mendeleev",
+    "option3": "Edwin Hubble",
+    "option4": "Rosalind Franklin",
+    "ans": 1,
+    "definition": "Carl Sagan helped put the Golden Record aboard the Voyager spacecraft carrying Earth's music and greetings into deep space."
+  },
+  {
+    "question": "What is the main scientific field of Carl Sagan?",
+    "option1": "Planetary Science and Astronomy",
+    "option2": "Agricultural Science",
+    "option3": "Electrical Engineering",
+    "option4": "Microbiology and Medicine",
+    "ans": 1,
+    "definition": "Carl Sagan made major contributions to Planetary Science and Astronomy. Carl Sagan helped put the Golden Record aboard the Voyager spacecraft carrying Earth's music and greetings into deep space."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Carl Sagan?",
+    "option1": "pea plant inheritance experiments",
+    "option2": "long-distance wireless telegraphy",
+    "option3": "the Cosmos series and Voyager Golden Record",
+    "option4": "the Periodic Table of Elements",
+    "ans": 3,
+    "definition": "Carl Sagan is remembered for the Cosmos series and Voyager Golden Record. Carl Sagan helped put the Golden Record aboard the Voyager spacecraft carrying Earth's music and greetings into deep space."
+  },
+  {
+    "question": "Where was famous scientist Carl Sagan from or primarily based?",
+    "option1": "Poland",
+    "option2": "the United States",
+    "option3": "Kufa and Baghdad (Islamic Golden Age)",
+    "option4": "Scotland",
+    "ans": 2,
+    "definition": "Carl Sagan was from the United States and worked in Planetary Science and Astronomy."
+  },
+  {
+    "question": "Which famous scientist calculated the maximum mass a white dwarf star can have before collapsing into a neutron star or black hole?",
+    "option1": "Isaac Newton",
+    "option2": "Subrahmanyan Chandrasekhar",
+    "option3": "Al-Biruni",
+    "option4": "Alan Turing",
+    "ans": 2,
+    "definition": "NASA's Chandra X-ray Observatory space telescope is named after Subrahmanyan Chandrasekhar."
+  },
+  {
+    "question": "What is the main scientific field of Subrahmanyan Chandrasekhar?",
+    "option1": "Astronomy",
+    "option2": "Astrophysics",
+    "option3": "Marine Biology and Ecology",
+    "option4": "Medicine and Space Exploration",
+    "ans": 2,
+    "definition": "Subrahmanyan Chandrasekhar made major contributions to Astrophysics. NASA's Chandra X-ray Observatory space telescope is named after Subrahmanyan Chandrasekhar."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Subrahmanyan Chandrasekhar?",
+    "option1": "the world's first computer program notes",
+    "option2": "the Chandrasekhar limit for stars",
+    "option3": "artemisinin malaria treatment",
+    "option4": "the rabies vaccine and pasteurization",
+    "ans": 2,
+    "definition": "Subrahmanyan Chandrasekhar is remembered for the Chandrasekhar limit for stars. NASA's Chandra X-ray Observatory space telescope is named after Subrahmanyan Chandrasekhar."
+  },
+  {
+    "question": "Where was famous scientist Subrahmanyan Chandrasekhar from or primarily based?",
+    "option1": "Germany",
+    "option2": "Russia",
+    "option3": "Poland",
+    "option4": "India and the United States",
+    "ans": 4,
+    "definition": "Subrahmanyan Chandrasekhar was from India and the United States and worked in Astrophysics."
+  },
+  {
+    "question": "Which famous scientist performed the famous Wu experiment showing that subatomic particles do not always follow mirror symmetry?",
+    "option1": "Louis Pasteur",
+    "option2": "Alan Turing",
+    "option3": "Chien-Shiung Wu",
+    "option4": "Abdus Salam",
+    "ans": 3,
+    "definition": "Chien-Shiung Wu was nicknamed the 'First Lady of Physics' for her razor-sharp experimental precision."
+  },
+  {
+    "question": "What is the main scientific field of Chien-Shiung Wu?",
+    "option1": "Astronomy",
+    "option2": "Nuclear Physics",
+    "option3": "Acoustics and Invention",
+    "option4": "Paleontology",
+    "ans": 2,
+    "definition": "Chien-Shiung Wu made major contributions to Nuclear Physics. Chien-Shiung Wu was nicknamed the 'First Lady of Physics' for her razor-sharp experimental precision."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Chien-Shiung Wu?",
+    "option1": "the six-dot Braille alphabet",
+    "option2": "beta decay physics experiments",
+    "option3": "On the Origin of Species",
+    "option4": "lightning rod and electricity experiments",
+    "ans": 2,
+    "definition": "Chien-Shiung Wu is remembered for beta decay physics experiments. Chien-Shiung Wu was nicknamed the 'First Lady of Physics' for her razor-sharp experimental precision."
+  },
+  {
+    "question": "Where was famous scientist Chien-Shiung Wu from or primarily based?",
+    "option1": "the United States",
+    "option2": "Germany",
+    "option3": "Central Asia (Islamic Golden Age)",
+    "option4": "China and the United States",
+    "ans": 4,
+    "definition": "Chien-Shiung Wu was from China and the United States and worked in Nuclear Physics."
+  },
+  {
+    "question": "Which famous scientist invented the Braille raised-dot reading and writing system at age 15 so blind people can read by touch?",
+    "option1": "Al-Zahrawi",
+    "option2": "Subrahmanyan Chandrasekhar",
+    "option3": "Louis Braille",
+    "option4": "Ibn Sina",
+    "ans": 3,
+    "definition": "Braille dots appear today on books, elevator buttons, and medicine boxes around the world."
+  },
+  {
+    "question": "What is the main scientific field of Louis Braille?",
+    "option1": "Genetics and Botany",
+    "option2": "Cosmology and Astrophysics",
+    "option3": "Assistive Technology",
+    "option4": "Optics and Scientific Method",
+    "ans": 3,
+    "definition": "Louis Braille made major contributions to Assistive Technology. Braille dots appear today on books, elevator buttons, and medicine boxes around the world."
+  },
+  {
+    "question": "Which achievement or famous work is associated with Louis Braille?",
+    "option1": "the six-dot Braille alphabet",
+    "option2": "Gombe Stream chimpanzee research",
+    "option3": "the Sun-centered model of the solar system",
+    "option4": "the three laws of planetary motion",
+    "ans": 1,
+    "definition": "Louis Braille is remembered for the six-dot Braille alphabet. Braille dots appear today on books, elevator buttons, and medicine boxes around the world."
+  },
+  {
+    "question": "Where was famous scientist Louis Braille from or primarily based?",
+    "option1": "France",
+    "option2": "Kufa and Baghdad (Islamic Golden Age)",
+    "option3": "Central Asia (Islamic Golden Age)",
+    "option4": "China",
+    "ans": 1,
+    "definition": "Louis Braille was from France and worked in Assistive Technology."
+  },
+  {
+    "question": "Who shouted 'Eureka!' after discovering how water displacement measures volume and buoyancy?",
+    "option1": "Archimedes",
+    "option2": "Albert Einstein",
+    "option3": "Louis Pasteur",
+    "option4": "Isaac Newton",
+    "ans": 1,
+    "definition": "Archimedes figured out that an object pushes aside a volume of water equal to the submerged part."
+  },
+  {
+    "question": "Which scientist was born on March 14 (Pi Day) and became famous for his wild hair and relativity theory?",
+    "option1": "Gregor Mendel",
+    "option2": "Albert Einstein",
+    "option3": "Nikola Tesla",
+    "option4": "Galileo Galilei",
+    "ans": 2,
+    "definition": "Albert Einstein was born on March 14, 1879, and loved asking simple thought-experiment questions about light and gravity."
+  },
+  {
+    "question": "Which scientist dropped or tested objects to show that heavy and light balls fall at the same speed without air resistance?",
+    "option1": "Galileo Galilei",
+    "option2": "Charles Darwin",
+    "option3": "Carl Sagan",
+    "option4": "Alexander Fleming",
+    "ans": 1,
+    "definition": "Galileo used ramps and timing experiments to prove how gravity speeds up falling objects equally."
+  },
+  {
+    "question": "What colorful mold helped Alexander Fleming discover penicillin in 1928?",
+    "option1": "Penicillium mold",
+    "option2": "Green algae",
+    "option3": "Bread yeast",
+    "option4": "Red moss",
+    "ans": 1,
+    "definition": "Fleming noticed that bacteria could not grow near a speck of Penicillium mold on a petri dish."
+  },
+  {
+    "question": "Which two elements did Marie and Pierre Curie discover in 1898?",
+    "option1": "Helium and neon",
+    "option2": "Gold and silver",
+    "option3": "Oxygen and nitrogen",
+    "option4": "Polonium and radium",
+    "ans": 4,
+    "definition": "Marie Curie named polonium after her homeland, Poland, and radium because of its glowing radiation."
+  },
+  {
+    "question": "What did Marie Curie arrange during World War I to help injured soldiers on the battlefield?",
+    "option1": "Submarine hospitals",
+    "option2": "Hot-air ambulance balloons",
+    "option3": "Mobile X-ray vans called 'Little Curies'",
+    "option4": "Telegraph trains",
+    "ans": 3,
+    "definition": "Marie Curie drove X-ray trucks near the front lines so doctors could spot bullets and broken bones."
+  },
+  {
+    "question": "What kind of animals did Charles Darwin study in the Galapagos Islands whose beaks matched their food?",
+    "option1": "Finches",
+    "option2": "Penguins",
+    "option3": "Flamingos",
+    "option4": "Eagles",
+    "ans": 1,
+    "definition": "Different island finches had thick beaks for cracking seeds or thin beaks for catching insects."
+  },
+  {
+    "question": "What tool did Ibn al-Haytham use to prove light travels in straight lines?",
+    "option1": "A darkened room with a pinhole (camera obscura)",
+    "option2": "A battery",
+    "option3": "A radio dish",
+    "option4": "A steam engine",
+    "ans": 1,
+    "definition": "Ibn al-Haytham observed upside-down light images projected through a tiny hole onto a wall."
+  },
+  {
+    "question": "Which two words in math and computer science come from Al-Khwarizmi's name and book?",
+    "option1": "Magnet and volt",
+    "option2": "Gravity and atom",
+    "option3": "Fraction and angle",
+    "option4": "Algorithm and algebra",
+    "ans": 4,
+    "definition": "Scholars translated Al-Khwarizmi's Arabic works into Latin, gifting the words 'algorithm' and 'algebra' to the world."
+  },
+  {
+    "question": "How did Ada Lovelace earn the nickname 'the first computer programmer'?",
+    "option1": "She invented the keyboard",
+    "option2": "She built the first smartphone",
+    "option3": "She wrote step-by-step instructions for Charles Babbage's Analytical Engine",
+    "option4": "She wired the first power plant",
+    "ans": 3,
+    "definition": "Ada Lovelace published an algorithm to calculate Bernoulli numbers in 1843."
+  },
+  {
+    "question": "Which NASA mathematician's life story was featured in the book and movie 'Hidden Figures'?",
+    "option1": "Mary Anning",
+    "option2": "Katherine Johnson",
+    "option3": "Rachel Carson",
+    "option4": "Rosalind Franklin",
+    "ans": 2,
+    "definition": "Katherine Johnson worked alongside Dorothy Vaughan and Mary Jackson at NASA's Langley Research Center."
+  },
+  {
+    "question": "What famous X-ray image taken by Rosalind Franklin revealed DNA's spiral structure?",
+    "option1": "Sputnik 1",
+    "option2": "Apollo 11",
+    "option3": "Photo 51",
+    "option4": "Vostok 6",
+    "ans": 3,
+    "definition": "Photo 51 showed a clear 'X' pattern that proved DNA molecules twist in a double helix."
+  },
+  {
+    "question": "Which plant did Gregor Mendel use for over 28,000 genetics experiments?",
+    "option1": "Oak trees",
+    "option2": "Watermelons",
+    "option3": "Cactus plants",
+    "option4": "Pea plants",
+    "ans": 4,
+    "definition": "Pea plants grow quickly and show clear traits like tall vs. short stems and yellow vs. green pods."
+  },
+  {
+    "question": "Which country did Jane Goodall travel to at age 26 to observe wild chimpanzees?",
+    "option1": "Tanzania",
+    "option2": "Australia",
+    "option3": "Brazil",
+    "option4": "Japan",
+    "ans": 1,
+    "definition": "Jane Goodall lived at Gombe Stream National Park in Tanzania and gave chimps names like David Greybeard."
+  },
+  {
+    "question": "What surprising behavior did Jane Goodall see David Greybeard the chimp do in 1960?",
+    "option1": "Bake bread",
+    "option2": "Paint pictures",
+    "option3": "Drive a jeep",
+    "option4": "Strip leaves off a twig to fish termites out of a mound",
+    "ans": 4,
+    "definition": "Before Jane Goodall's discovery, many scientists thought only humans could make and use tools."
+  },
+  {
+    "question": "What cosmic objects did Stephen Hawking study most famously, showing they aren't completely black?",
+    "option1": "Rainbows",
+    "option2": "Coral reefs",
+    "option3": "Comets",
+    "option4": "Black holes",
+    "ans": 4,
+    "definition": "Hawking combined quantum physics and gravity to predict Hawking radiation from black holes."
+  },
+  {
+    "question": "How did Dmitri Mendeleev organize the elements on his Periodic Table?",
+    "option1": "By country of discovery",
+    "option2": "In rows and columns by atomic weight and repeating chemical properties",
+    "option3": "By color of the rock",
+    "option4": "Alphabetically by English name",
+    "ans": 2,
+    "definition": "Elements in the same vertical column of the Periodic Table behave in similar ways."
+  },
+  {
+    "question": "What happens when you move a magnet quickly inside a coil of wire, as Michael Faraday discovered?",
+    "option1": "An electric current flows through the wire",
+    "option2": "The magnet melts",
+    "option3": "The wire turns into gold",
+    "option4": "Sound disappears",
+    "ans": 1,
+    "definition": "Faraday's discovery powers almost every electric generator at power plants and wind turbines today."
+  },
+  {
+    "question": "Which astronomer placed the Sun at the center of the solar system in his 1543 book?",
+    "option1": "Nicolaus Copernicus",
+    "option2": "Archimedes",
+    "option3": "Aristotle",
+    "option4": "Louis Pasteur",
+    "ans": 1,
+    "definition": "The shift from an Earth-centered to a Sun-centered view is called the Copernican Revolution."
+  },
+  {
+    "question": "What shape are planetary orbits around the Sun according to Johannes Kepler?",
+    "option1": "Squares",
+    "option2": "Zigzags",
+    "option3": "Ellipses (ovals)",
+    "option4": "Triangles",
+    "ans": 3,
+    "definition": "Kepler proved that planets move faster when they are closer to the Sun along their elliptical orbits."
+  },
+  {
+    "question": "What big discovery did Edwin Hubble make using the 100-inch telescope at Mount Wilson?",
+    "option1": "The Moon has oceans of water",
+    "option2": "Distant galaxies are moving away from us, meaning the universe is expanding",
+    "option3": "The Sun orbits Jupiter",
+    "option4": "Mars is made of cheese",
+    "ans": 2,
+    "definition": "Hubble's discovery laid the groundwork for the Big Bang model of the universe."
+  },
+  {
+    "question": "Which 1962 book by Rachel Carson warned about the dangers of spraying toxic pesticides like DDT?",
+    "option1": "A Brief History of Time",
+    "option2": "On the Origin of Species",
+    "option3": "The Book of Optics",
+    "option4": "Silent Spring",
+    "ans": 4,
+    "definition": "The title 'Silent Spring' imagined a springtime with no birds singing if ecosystems were harmed."
+  },
+  {
+    "question": "What nickname did people give Wangari Maathai for planting millions of trees in Kenya?",
+    "option1": "The Rocket Lady",
+    "option2": "The Star Gazer",
+    "option3": "The Ice Queen",
+    "option4": "The Tree Woman (or Mama Miti)",
+    "ans": 4,
+    "definition": "Planting trees stops soil erosion, provides shade and firewood, and protects clean water."
+  },
+  {
+    "question": "What tiny creature caused Grace Hopper's team to tape the 'first actual case of bug being found' in a logbook?",
+    "option1": "A butterfly",
+    "option2": "A moth",
+    "option3": "A beetle",
+    "option4": "An ant",
+    "ans": 2,
+    "definition": "Engineers removed the moth from the Harvard Mark II computer relay and taped it into their notebook."
+  },
+  {
+    "question": "At which European physics lab did Tim Berners-Lee invent the World Wide Web?",
+    "option1": "Greenwich in London",
+    "option2": "NASA in Florida",
+    "option3": "CERN in Switzerland",
+    "option4": "Baghdad House of Wisdom",
+    "ans": 3,
+    "definition": "Tim Berners-Lee created the Web so scientists at CERN could easily link and share research documents."
+  },
+  {
+    "question": "Which famous scientist from Pakistan shared the 1979 Nobel Prize in Physics with Sheldon Glashow and Steven Weinberg?",
+    "option1": "Abdus Salam",
+    "option2": "Subrahmanyan Chandrasekhar",
+    "option3": "Ibn Sina",
+    "option4": "Al-Biruni",
+    "ans": 1,
+    "definition": "Abdus Salam founded the International Centre for Theoretical Physics (ICTP) in Italy to support young scientists worldwide."
+  },
+  {
+    "question": "Which fossilized sea reptile with a long neck did Mary Anning discover in England?",
+    "option1": "Woolly mammoth",
+    "option2": "Tyrannosaurus rex",
+    "option3": "Triceratops",
+    "option4": "Plesiosaurus",
+    "ans": 4,
+    "definition": "Mary Anning's discoveries along England's Jurassic Coast amazed scientists in London and around the world."
+  },
+  {
+    "question": "Which ancient Greek mathematician and engineer worked out an accurate estimate for the number Pi?",
+    "option1": "Galileo",
+    "option2": "Darwin",
+    "option3": "Archimedes",
+    "option4": "Pasteur",
+    "ans": 3,
+    "definition": "Archimedes drew polygons inside and outside circles to narrow down the value of Pi."
+  },
+  {
+    "question": "Which famous inventor had a fierce rivalry with Thomas Edison called the 'War of the Currents'?",
+    "option1": "Alexander Fleming",
+    "option2": "Nikola Tesla",
+    "option3": "Gregor Mendel",
+    "option4": "Isaac Newton",
+    "ans": 2,
+    "definition": "Tesla's alternating current (AC) won out for long-distance power lines because transformers can easily change its voltage."
+  },
+  {
+    "question": "What does Louis Pasteur's process of pasteurization do?",
+    "option1": "Turns water into metal",
+    "option2": "Adds artificial colors to juice",
+    "option3": "Freezes fruit solid forever",
+    "option4": "Heats liquids like milk briefly to kill harmful microbes",
+    "ans": 4,
+    "definition": "Pasteurization keeps milk, juice, and other foods safer and fresher without changing their nutrients."
+  },
+  {
+    "question": "What did Alexander Graham Bell famously say into the telephone during its first successful test in 1876?",
+    "option1": "Eureka",
+    "option2": "One small step for man",
+    "option3": "Mr. Watson, come here, I want to see you",
+    "option4": "Hello World",
+    "ans": 3,
+    "definition": "Bell spoke to his assistant Thomas Watson in the next room, who heard him clearly through the wire."
+  },
+  {
+    "question": "Which scientist is famous for studying plants and discovering over 300 uses for peanuts, including ink, soap, and flour?",
+    "option1": "Louis Pasteur",
+    "option2": "Charles Darwin",
+    "option3": "Gregor Mendel",
+    "option4": "George Washington Carver",
+    "ans": 4,
+    "definition": "Carver helped poor farmers restore depleted cotton fields using crop rotation."
+  },
+  {
+    "question": "How many dots are in a single basic Braille cell invented by Louis Braille?",
+    "option1": "12 raised dots",
+    "option2": "20 raised dots",
+    "option3": "2 raised dots",
+    "option4": "6 raised dots",
+    "ans": 4,
+    "definition": "Different combinations of the 6 raised dots represent every letter, number, and punctuation mark."
+  },
+  {
+    "question": "Which American astronaut and physician carried out bone and motion-sickness experiments aboard Space Shuttle Endeavour?",
+    "option1": "Mae Jemison",
+    "option2": "Sally Ride",
+    "option3": "Katherine Johnson",
+    "option4": "Valentina Tereshkova",
+    "ans": 1,
+    "definition": "Mae Jemison earned a chemical engineering degree and a medical degree before joining NASA."
+  },
+  {
+    "question": "Why did Benjamin Franklin fly a kite during a stormy sky experiment in 1752?",
+    "option1": "To send radio messages",
+    "option2": "To prove that lightning is a form of electricity",
+    "option3": "To measure wind speed for airplanes",
+    "option4": "To catch raindrops for drinking",
+    "ans": 2,
+    "definition": "Note: kids should NEVER fly kites in storms—Franklin used insulated silk and later invented safe lightning rods for buildings!"
+  },
+  {
+    "question": "Which scientist used a mountain peak in Pakistan (Nandana Fort) to calculate the size of the Earth around 1000 CE?",
+    "option1": "Galileo Galilei",
+    "option2": "Edwin Hubble",
+    "option3": "Al-Biruni",
+    "option4": "Ibn Battuta",
+    "ans": 3,
+    "definition": "Using simple angle measurements and geometry, Al-Biruni estimated Earth's radius within about 1% of today's value."
+  },
+  {
+    "question": "Which ancient doctor and scientist wrote 'The Canon of Medicine' around the year 1025?",
+    "option1": "Ibn Sina",
+    "option2": "Edward Jenner",
+    "option3": "Hippocrates",
+    "option4": "Alexander Fleming",
+    "ans": 1,
+    "definition": "Ibn Sina's Canon of Medicine organized medical knowledge into five clear volumes."
+  },
+  {
+    "question": "What honor did Marie Curie achieve in 1903 and again in 1911?",
+    "option1": "She won Nobel Prizes in both Physics (1903) and Chemistry (1911)",
+    "option2": "She invented the internet twice",
+    "option3": "She sailed around the world twice",
+    "option4": "She walked on the Moon twice",
+    "ans": 1,
+    "definition": "Her daughter Irene Joliot-Curie later won a Nobel Prize in Chemistry too!"
+  },
+  {
+    "question": "Which scientist built an improved telescope in 1609 to look at Saturn's rings and Jupiter's moons?",
+    "option1": "Isaac Newton",
+    "option2": "Stephen Hawking",
+    "option3": "Galileo Galilei",
+    "option4": "Johannes Kepler",
+    "ans": 3,
+    "definition": "In 1609, Galileo turned his handmade telescope toward the night sky and changed astronomy forever."
+  },
+  {
+    "question": "Which female scientist wrote the 1962 book that led to banning the harmful pesticide DDT?",
+    "option1": "Rachel Carson",
+    "option2": "Jane Goodall",
+    "option3": "Rosalind Franklin",
+    "option4": "Ada Lovelace",
+    "ans": 1,
+    "definition": "Rachel Carson had loved nature since childhood, writing stories about ocean creatures and forests."
+  },
+  {
+    "question": "Which pioneer of computer programming noticed a real moth trapped inside a giant computer in 1947?",
+    "option1": "Ada Lovelace",
+    "option2": "Grace Hopper",
+    "option3": "Katherine Johnson",
+    "option4": "Tim Berners-Lee",
+    "ans": 2,
+    "definition": "Rear Admiral Grace Hopper also believed in teaching young people to build clear, user-friendly software."
+  },
+  {
+    "question": "What huge prize did Tu Youyou win in 2015 for discovering the anti-malaria medicine artemisinin?",
+    "option1": "The World Cup",
+    "option2": "The Nobel Prize in Physiology or Medicine",
+    "option3": "The Academy Award",
+    "option4": "The Olympic Gold Medal",
+    "ans": 2,
+    "definition": "Artemisinin has saved millions of children and adults around the world from malaria."
+  },
+  {
+    "question": "Which scientist discovered that a falling apple and the orbiting Moon follow the exact same law of gravity?",
+    "option1": "Albert Einstein",
+    "option2": "Archimedes",
+    "option3": "Nikola Tesla",
+    "option4": "Isaac Newton",
+    "ans": 4,
+    "definition": "Newton realized Earth pulls on the apple and the Moon with the same invisible force: gravity."
+  },
+  {
+    "question": "What did Antoine Lavoisier prove when he weighed closed jars before and after burning things inside?",
+    "option1": "Fire weighs more than iron",
+    "option2": "Heavy metals turn into water",
+    "option3": "Mass disappears into thin air",
+    "option4": "Total mass stays the same before and after a chemical reaction",
+    "ans": 4,
+    "definition": "This rule is called the Law of Conservation of Mass."
+  },
+  {
+    "question": "Which Scottish engineer's name is honored in the metric unit of electrical power?",
+    "option1": "Nikola Tesla",
+    "option2": "Michael Faraday",
+    "option3": "Thomas Edison",
+    "option4": "James Watt",
+    "ans": 4,
+    "definition": "Light bulbs and appliances show their power in watts (W), named after steam-engine pioneer James Watt."
+  },
+  {
+    "question": "Which scientist's name is honored in the unit of magnetic field strength?",
+    "option1": "Isaac Newton",
+    "option2": "Thomas Edison",
+    "option3": "Albert Einstein",
+    "option4": "Nikola Tesla",
+    "ans": 4,
+    "definition": "MRI medical scanners use strong magnetic fields measured in units called teslas (T)."
+  },
+  {
+    "question": "Which scientist's name is honored in the metric unit of force?",
+    "option1": "Archimedes",
+    "option2": "Isaac Newton",
+    "option3": "Galileo Galilei",
+    "option4": "Stephen Hawking",
+    "ans": 2,
+    "definition": "Force is measured in newtons (N)—about the weight of a small apple in your hand!"
+  },
+  {
+    "question": "Which scientist created the Golden Record message sent beyond our solar system on Voyager 1 and 2?",
+    "option1": "Al-Biruni",
+    "option2": "Edwin Hubble",
+    "option3": "Carl Sagan",
+    "option4": "Nicolaus Copernicus",
+    "ans": 3,
+    "definition": "The Voyager Golden Record includes greetings in 55 languages, whale songs, and music from around the world."
+  },
+  {
+    "question": "Which medieval scientist in Cairo was nicknamed the 'Father of Modern Optics' for studying lenses, mirrors, and vision?",
+    "option1": "Ibn al-Haytham",
+    "option2": "Al-Khwarizmi",
+    "option3": "Jabir ibn Hayyan",
+    "option4": "Ibn Sina",
+    "ans": 1,
+    "definition": "Ibn al-Haytham tested hypotheses carefully and wrote down steps so others could repeat his experiments."
+  },
+  {
+    "question": "What did Chien-Shiung Wu help prove in nuclear physics that earned her the nickname 'First Lady of Physics'?",
+    "option1": "That dinosaurs lived on Mars",
+    "option2": "That sound travels faster than light",
+    "option3": "That nature can tell left from right in certain radioactive decays",
+    "option4": "That water boils at 0 degrees",
+    "ans": 3,
+    "definition": "Chien-Shiung Wu's careful experiment shocked physicists around the world in 1956."
+  },
+  {
+    "question": "Which Indian-American astrophysicist won the 1983 Nobel Prize for studying how massive stars age and collapse?",
+    "option1": "Abdus Salam",
+    "option2": "Edwin Hubble",
+    "option3": "C.V. Raman",
+    "option4": "Subrahmanyan Chandrasekhar",
+    "ans": 4,
+    "definition": "Chandrasekhar worked out his famous star-mass calculation while traveling by ship from India to England at age 19!"
+  },
+  {
+    "question": "Which scientist proved that maggots and bacteria do not just appear out of nowhere in food, disproving 'spontaneous generation'?",
+    "option1": "Charles Darwin",
+    "option2": "Louis Pasteur",
+    "option3": "Gregor Mendel",
+    "option4": "Alexander Fleming",
+    "ans": 2,
+    "definition": "Using swan-necked flasks, Pasteur showed microbes enter food from the air unless sterilized."
+  },
+  {
+    "question": "Which German-born physicist developed the formula E = mc^2 showing mass and energy are connected?",
+    "option1": "Michael Faraday",
+    "option2": "Stephen Hawking",
+    "option3": "Isaac Newton",
+    "option4": "Albert Einstein",
+    "ans": 4,
+    "definition": "In E = mc^2, E stands for energy, m stands for mass, and c is the speed of light."
+  },
+  {
+    "question": "Who was the Muslim woman in 9th-century Morocco who founded Al-Qarawiyyin, recognized by UNESCO as the oldest continually operating university?",
+    "option1": "Fatima al-Fihri",
+    "option2": "Ada Lovelace",
+    "option3": "Marie Curie",
+    "option4": "Mary Anning",
+    "ans": 1,
+    "definition": "Fatima al-Fihri used her inheritance to build a center of learning in Fez where scholars studied astronomy, medicine, and math."
+  },
+  {
+    "question": "Who was the 10th-century woman scientist in Syria famous for handcrafting precision brass astrolabes?",
+    "option1": "Rosalind Franklin",
+    "option2": "Mae Jemison",
+    "option3": "Mariam al-Asturlabi",
+    "option4": "Jane Goodall",
+    "ans": 3,
+    "definition": "Astrolabes crafted by Mariam al-Asturlabi helped astronomers and travelers tell time and navigate by the stars."
+  },
+  {
+    "question": "Who was the German-born mathematician whose theorem connected symmetry in physics to conservation laws?",
+    "option1": "Emmy Noether",
+    "option2": "Grace Hopper",
+    "option3": "Tu Youyou",
+    "option4": "Katherine Johnson",
+    "ans": 1,
+    "definition": "Albert Einstein called Emmy Noether one of the most important mathematical minds of her time."
+  },
+  {
+    "question": "Which scientist used X-rays to capture images of viruses and DNA molecules in London in the 1950s?",
+    "option1": "Rosalind Franklin",
+    "option2": "Chien-Shiung Wu",
+    "option3": "Rachel Carson",
+    "option4": "Marie Curie",
+    "ans": 1,
+    "definition": "Rosalind Franklin also made groundbreaking discoveries about the structure of plant viruses before passing away at age 37."
+  },
+  {
+    "question": "Which inventor created a glowing carbon-filament light bulb in 1879 that could burn for hundreds of hours?",
+    "option1": "Thomas Edison",
+    "option2": "Alexander Graham Bell",
+    "option3": "Louis Braille",
+    "option4": "Guglielmo Marconi",
+    "ans": 1,
+    "definition": "Edison and his team tested thousands of materials before finding carbonized bamboo thread worked best."
+  },
+  {
+    "question": "Which scientist used a prism in a dark room to prove sunlight is made of all the colors of the rainbow?",
+    "option1": "Nicolaus Copernicus",
+    "option2": "Isaac Newton",
+    "option3": "Galileo Galilei",
+    "option4": "Johannes Kepler",
+    "ans": 2,
+    "definition": "Newton passed white light through a glass prism to reveal red, orange, yellow, green, blue, indigo, and violet."
+  },
+  {
+    "question": "Which young English fossil hunter sold seashells by the seashore and found giant prehistoric skeletons?",
+    "option1": "Florence Nightingale",
+    "option2": "Mary Anning",
+    "option3": "Jane Goodall",
+    "option4": "Ada Lovelace",
+    "ans": 2,
+    "definition": "Mary Anning's discoveries helped launch the science of paleontology in the early 1800s."
+  },
+  {
+    "question": "Which scientist won the 1930 Nobel Prize in Physics for discovering how light scatters when passing through clear materials (the Raman Effect)?",
+    "option1": "Subrahmanyan Chandrasekhar",
+    "option2": "Albert Einstein",
+    "option3": "Abdus Salam",
+    "option4": "C.V. Raman",
+    "ans": 4,
+    "definition": "C.V. Raman was inspired to study light scattering while wondering why the Mediterranean Sea looked so deeply blue."
+  },
+  {
+    "question": "Who invented the first electric battery (voltaic pile) around 1800, giving us the unit 'volt'?",
+    "option1": "Alessandro Volta",
+    "option2": "Michael Faraday",
+    "option3": "Nikola Tesla",
+    "option4": "Thomas Edison",
+    "ans": 1,
+    "definition": "Alessandro Volta stacked zinc and copper discs separated by saltwater-soaked cardboard to create steady electricity."
+  },
+  {
+    "question": "Which English doctor tested the first smallpox vaccine on a boy named James Phipps in 1796?",
+    "option1": "Louis Pasteur",
+    "option2": "Ibn Sina",
+    "option3": "Edward Jenner",
+    "option4": "Alexander Fleming",
+    "ans": 3,
+    "definition": "Edward Jenner noticed milkmaids who caught mild cowpox did not catch deadly smallpox."
+  },
+  {
+    "question": "Which scientist invented the lightning rod to safely guide lightning bolts into the ground instead of burning houses?",
+    "option1": "Guglielmo Marconi",
+    "option2": "Nikola Tesla",
+    "option3": "Benjamin Franklin",
+    "option4": "Michael Faraday",
+    "ans": 3,
+    "definition": "Franklin's lightning rods protected tall church steeples and buildings across America and Europe."
+  },
+  {
+    "question": "Which computer scientist created the World Wide Web's first website at CERN in 1991?",
+    "option1": "Tim Berners-Lee",
+    "option2": "Grace Hopper",
+    "option3": "Alan Turing",
+    "option4": "Ada Lovelace",
+    "ans": 1,
+    "definition": "Tim Berners-Lee's very first webpage explained what the World Wide Web was and how people could use it."
+  },
+  {
+    "question": "Which famous scientist could read and write mathematics easily in childhood and designed a famous codebreaking machine called the Bombe?",
+    "option1": "Tim Berners-Lee",
+    "option2": "Alan Turing",
+    "option3": "Albert Einstein",
+    "option4": "Isaac Newton",
+    "ans": 2,
+    "definition": "Alan Turing is widely honored as a founder of theoretical computer science and artificial intelligence."
+  },
+  {
+    "question": "Which astronomer studied Mars's path carefully and discovered his three laws of planetary motion?",
+    "option1": "Galileo Galilei",
+    "option2": "Johannes Kepler",
+    "option3": "Edwin Hubble",
+    "option4": "Carl Sagan",
+    "ans": 2,
+    "definition": "Kepler used detailed star charts recorded by astronomer Tycho Brahe."
+  },
+  {
+    "question": "Which medieval surgeon wrote about using catgut for internal stitches that naturally dissolve inside the body?",
+    "option1": "Al-Zahrawi",
+    "option2": "Ibn al-Haytham",
+    "option3": "Al-Khwarizmi",
+    "option4": "Jabir ibn Hayyan",
+    "ans": 1,
+    "definition": "Al-Zahrawi's illustrated surgical textbook was translated into Latin and taught across Europe for 500 years."
+  },
+  {
+    "question": "Which scientist first used the word 'cell' after looking at thin slices of cork through a microscope in 1665?",
+    "option1": "Gregor Mendel",
+    "option2": "Robert Hooke",
+    "option3": "Antonie van Leeuwenhoek",
+    "option4": "Louis Pasteur",
+    "ans": 2,
+    "definition": "The tiny boxy spaces in cork reminded Robert Hooke of small rooms, so he called them 'cells.'"
+  },
+  {
+    "question": "Which Dutch lensmaker was the first person to see tiny single-celled microbes swimming in pond water under a microscope?",
+    "option1": "Alexander Fleming",
+    "option2": "Charles Darwin",
+    "option3": "Robert Hooke",
+    "option4": "Antonie van Leeuwenhoek",
+    "ans": 4,
+    "definition": "Leeuwenhoek ground tiny glass lenses by hand and called the wiggly microbes 'animalcules.'"
+  },
+  {
+    "question": "Which chemist developed the first periodic table and predicted the properties of gallium and germanium before anyone found them?",
+    "option1": "Marie Curie",
+    "option2": "Dmitri Mendeleev",
+    "option3": "Antoine Lavoisier",
+    "option4": "Jabir ibn Hayyan",
+    "ans": 2,
+    "definition": "Mendeleev's Periodic Table hangs on science classroom walls all around the world today."
+  },
+  {
+    "question": "Which Nobel Prize-winning physicist famously played the bongo drums and loved explaining science clearly to kids and students?",
+    "option1": "Stephen Hawking",
+    "option2": "Isaac Newton",
+    "option3": "Archimedes",
+    "option4": "Richard Feynman",
+    "ans": 4,
+    "definition": "Richard Feynman believed that if you truly understand something, you can explain it simply."
+  },
+  {
+    "question": "Which ancient Greek scientist known as the 'Father of Medicine' wrote an oath that doctors still honor today?",
+    "option1": "Aristotle",
+    "option2": "Galileo Galilei",
+    "option3": "Hippocrates",
+    "option4": "Archimedes",
+    "ans": 3,
+    "definition": "Hippocrates taught that illnesses have natural causes and doctors should carefully observe patients."
+  },
+  {
+    "question": "Which NASA pioneer became one of the first African American women aerospace engineers and helped test airplanes in wind tunnels?",
+    "option1": "Mary Jackson",
+    "option2": "Marie Curie",
+    "option3": "Rachel Carson",
+    "option4": "Jane Goodall",
+    "ans": 1,
+    "definition": "Mary Jackson earned special permission to take advanced engineering classes and helped design wind-tunnel tests."
+  },
+  {
+    "question": "Which NASA mathematician taught herself and her team the Fortran programming language when electronic IBM computers arrived?",
+    "option1": "Rosalind Franklin",
+    "option2": "Ada Lovelace",
+    "option3": "Tu Youyou",
+    "option4": "Dorothy Vaughan",
+    "ans": 4,
+    "definition": "Dorothy Vaughan became NASA's first Black supervisor and prepared her team for the computer age."
+  },
+  {
+    "question": "Which British chemist invented the miner's safety lamp and discovered sodium and potassium using electricity?",
+    "option1": "Dmitri Mendeleev",
+    "option2": "Michael Faraday",
+    "option3": "Humphry Davy",
+    "option4": "Robert Boyle",
+    "ans": 3,
+    "definition": "Humphry Davy also mentored young Michael Faraday when Faraday started as a lab assistant."
+  },
+  {
+    "question": "Which Irish-born scientist formulated Boyle's Law showing how gas pressure increases when squeezed into a smaller space?",
+    "option1": "Nikola Tesla",
+    "option2": "Antoine Lavoisier",
+    "option3": "Robert Boyle",
+    "option4": "Isaac Newton",
+    "ans": 3,
+    "definition": "Robert Boyle is often called the first modern chemist because he insisted on careful laboratory experiments."
+  },
+  {
+    "question": "Which German physicist discovered X-rays in 1895, letting doctors see bones inside the human body without surgery?",
+    "option1": "Louis Pasteur",
+    "option2": "Albert Einstein",
+    "option3": "Wilhelm Conrad Rontgen",
+    "option4": "Galileo Galilei",
+    "ans": 3,
+    "definition": "Wilhelm Rontgen won the very first Nobel Prize in Physics in 1901 for discovering X-rays."
+  }
+]

@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What is 2 × 9?",
+    "option1": "20",
+    "option2": "16",
+    "option3": "18",
+    "option4": "27",
+    "ans": 3,
+    "definition": "2 × 9 = 18. Multiplication is repeated addition: adding 2 together 9 times gives 18."
+  },
+  {
+    "question": "Multiply 3 by 7.",
+    "option1": "28",
+    "option2": "24",
+    "option3": "18",
+    "option4": "21",
+    "ans": 4,
+    "definition": "3 × 7 = 21. Multiplication is repeated addition: adding 3 together 7 times gives 21."
+  },
+  {
+    "question": "Find the product of 3 and 9.",
+    "option1": "24",
+    "option2": "36",
+    "option3": "27",
+    "option4": "30",
+    "ans": 3,
+    "definition": "3 × 9 = 27. Multiplication is repeated addition: adding 3 together 9 times gives 27."
+  },
+  {
+    "question": "What is 4 times 6?",
+    "option1": "30",
+    "option2": "20",
+    "option3": "28",
+    "option4": "24",
+    "ans": 4,
+    "definition": "4 × 6 = 24. Multiplication is repeated addition: adding 4 together 6 times gives 24."
+  },
+  {
+    "question": "What is 4 × 8?",
+    "option1": "40",
+    "option2": "36",
+    "option3": "32",
+    "option4": "28",
+    "ans": 3,
+    "definition": "4 × 8 = 32. Multiplication is repeated addition: adding 4 together 8 times gives 32."
+  },
+  {
+    "question": "Multiply 4 by 9.",
+    "option1": "45",
+    "option2": "40",
+    "option3": "32",
+    "option4": "36",
+    "ans": 4,
+    "definition": "4 × 9 = 36. Multiplication is repeated addition: adding 4 together 9 times gives 36."
+  },
+  {
+    "question": "Find the product of 5 and 7.",
+    "option1": "30",
+    "option2": "40",
+    "option3": "35",
+    "option4": "42",
+    "ans": 3,
+    "definition": "5 × 7 = 35. Multiplication is repeated addition: adding 5 together 7 times gives 35."
+  },
+  {
+    "question": "What is 5 times 9?",
+    "option1": "54",
+    "option2": "50",
+    "option3": "40",
+    "option4": "45",
+    "ans": 4,
+    "definition": "5 × 9 = 45. Multiplication is repeated addition: adding 5 together 9 times gives 45."
+  },
+  {
+    "question": "What is 6 × 6?",
+    "option1": "30",
+    "option2": "36",
+    "option3": "42",
+    "option4": "46",
+    "ans": 2,
+    "definition": "6 × 6 = 36. Multiplication is repeated addition: adding 6 together 6 times gives 36."
+  },
+  {
+    "question": "Multiply 6 by 7.",
+    "option1": "48",
+    "option2": "42",
+    "option3": "36",
+    "option4": "49",
+    "ans": 2,
+    "definition": "6 × 7 = 42. Multiplication is repeated addition: adding 6 together 7 times gives 42."
+  },
+  {
+    "question": "Find the product of 6 and 8.",
+    "option1": "42",
+    "option2": "48",
+    "option3": "54",
+    "option4": "56",
+    "ans": 2,
+    "definition": "6 × 8 = 48. Multiplication is repeated addition: adding 6 together 8 times gives 48."
+  },
+  {
+    "question": "What is 6 times 9?",
+    "option1": "54",
+    "option2": "60",
+    "option3": "63",
+    "option4": "48",
+    "ans": 1,
+    "definition": "6 × 9 = 54. Multiplication is repeated addition: adding 6 together 9 times gives 54."
+  },
+  {
+    "question": "What is 7 × 7?",
+    "option1": "42",
+    "option2": "56",
+    "option3": "49",
+    "option4": "59",
+    "ans": 3,
+    "definition": "7 × 7 = 49. Multiplication is repeated addition: adding 7 together 7 times gives 49."
+  },
+  {
+    "question": "Multiply 7 by 8.",
+    "option1": "63",
+    "option2": "64",
+    "option3": "49",
+    "option4": "56",
+    "ans": 4,
+    "definition": "7 × 8 = 56. Multiplication is repeated addition: adding 7 together 8 times gives 56."
+  },
+  {
+    "question": "Find the product of 7 and 9.",
+    "option1": "56",
+    "option2": "70",
+    "option3": "72",
+    "option4": "63",
+    "ans": 4,
+    "definition": "7 × 9 = 63. Multiplication is repeated addition: adding 7 together 9 times gives 63."
+  },
+  {
+    "question": "What is 8 times 8?",
+    "option1": "56",
+    "option2": "64",
+    "option3": "74",
+    "option4": "72",
+    "ans": 2,
+    "definition": "8 × 8 = 64. Multiplication is repeated addition: adding 8 together 8 times gives 64."
+  },
+  {
+    "question": "What is 8 × 9?",
+    "option1": "64",
+    "option2": "72",
+    "option3": "81",
+    "option4": "80",
+    "ans": 2,
+    "definition": "8 × 9 = 72. Multiplication is repeated addition: adding 8 together 9 times gives 72."
+  },
+  {
+    "question": "Multiply 9 by 9.",
+    "option1": "91",
+    "option2": "81",
+    "option3": "72",
+    "option4": "90",
+    "ans": 2,
+    "definition": "9 × 9 = 81. Multiplication is repeated addition: adding 9 together 9 times gives 81."
+  },
+  {
+    "question": "Find the product of 10 and 12.",
+    "option1": "132",
+    "option2": "110",
+    "option3": "130",
+    "option4": "120",
+    "ans": 4,
+    "definition": "10 × 12 = 120. Multiplication is repeated addition: adding 10 together 12 times gives 120."
+  },
+  {
+    "question": "What is 11 times 6?",
+    "option1": "66",
+    "option2": "72",
+    "option3": "55",
+    "option4": "77",
+    "ans": 1,
+    "definition": "11 × 6 = 66. Multiplication is repeated addition: adding 11 together 6 times gives 66."
+  },
+  {
+    "question": "What is 11 × 9?",
+    "option1": "110",
+    "option2": "108",
+    "option3": "88",
+    "option4": "99",
+    "ans": 4,
+    "definition": "11 × 9 = 99. Multiplication is repeated addition: adding 11 together 9 times gives 99."
+  },
+  {
+    "question": "Multiply 11 by 12.",
+    "option1": "132",
+    "option2": "143",
+    "option3": "144",
+    "option4": "121",
+    "ans": 1,
+    "definition": "11 × 12 = 132. Multiplication is repeated addition: adding 11 together 12 times gives 132."
+  },
+  {
+    "question": "Find the product of 12 and 4.",
+    "option1": "48",
+    "option2": "36",
+    "option3": "52",
+    "option4": "60",
+    "ans": 1,
+    "definition": "12 × 4 = 48. Multiplication is repeated addition: adding 12 together 4 times gives 48."
+  },
+  {
+    "question": "What is 12 times 5?",
+    "option1": "72",
+    "option2": "48",
+    "option3": "60",
+    "option4": "65",
+    "ans": 3,
+    "definition": "12 × 5 = 60. Multiplication is repeated addition: adding 12 together 5 times gives 60."
+  },
+  {
+    "question": "What is 12 × 6?",
+    "option1": "60",
+    "option2": "78",
+    "option3": "72",
+    "option4": "84",
+    "ans": 3,
+    "definition": "12 × 6 = 72. Multiplication is repeated addition: adding 12 together 6 times gives 72."
+  },
+  {
+    "question": "Multiply 12 by 7.",
+    "option1": "84",
+    "option2": "72",
+    "option3": "96",
+    "option4": "91",
+    "ans": 1,
+    "definition": "12 × 7 = 84. Multiplication is repeated addition: adding 12 together 7 times gives 84."
+  },
+  {
+    "question": "Find the product of 12 and 8.",
+    "option1": "104",
+    "option2": "84",
+    "option3": "108",
+    "option4": "96",
+    "ans": 4,
+    "definition": "12 × 8 = 96. Multiplication is repeated addition: adding 12 together 8 times gives 96."
+  },
+  {
+    "question": "What is 12 times 9?",
+    "option1": "120",
+    "option2": "117",
+    "option3": "96",
+    "option4": "108",
+    "ans": 4,
+    "definition": "12 × 9 = 108. Multiplication is repeated addition: adding 12 together 9 times gives 108."
+  },
+  {
+    "question": "What is 12 × 11?",
+    "option1": "143",
+    "option2": "144",
+    "option3": "120",
+    "option4": "132",
+    "ans": 4,
+    "definition": "12 × 11 = 132. Multiplication is repeated addition: adding 12 together 11 times gives 132."
+  },
+  {
+    "question": "Multiply 12 by 12.",
+    "option1": "132",
+    "option2": "156",
+    "option3": "144",
+    "option4": "154",
+    "ans": 3,
+    "definition": "12 × 12 = 144. Multiplication is repeated addition: adding 12 together 12 times gives 144."
+  },
+  {
+    "question": "Find the product of 13 and 3.",
+    "option1": "52",
+    "option2": "39",
+    "option3": "42",
+    "option4": "26",
+    "ans": 2,
+    "definition": "13 × 3 = 39. Multiplication is repeated addition: adding 13 together 3 times gives 39."
+  },
+  {
+    "question": "What is 13 times 4?",
+    "option1": "39",
+    "option2": "65",
+    "option3": "52",
+    "option4": "56",
+    "ans": 3,
+    "definition": "13 × 4 = 52. Multiplication is repeated addition: adding 13 together 4 times gives 52."
+  },
+  {
+    "question": "What is 13 × 5?",
+    "option1": "70",
+    "option2": "52",
+    "option3": "78",
+    "option4": "65",
+    "ans": 4,
+    "definition": "13 × 5 = 65. Multiplication is repeated addition: adding 13 together 5 times gives 65."
+  },
+  {
+    "question": "Multiply 13 by 6.",
+    "option1": "84",
+    "option2": "91",
+    "option3": "65",
+    "option4": "78",
+    "ans": 4,
+    "definition": "13 × 6 = 78. Multiplication is repeated addition: adding 13 together 6 times gives 78."
+  },
+  {
+    "question": "Find the product of 13 and 7.",
+    "option1": "104",
+    "option2": "91",
+    "option3": "78",
+    "option4": "98",
+    "ans": 2,
+    "definition": "13 × 7 = 91. Multiplication is repeated addition: adding 13 together 7 times gives 91."
+  },
+  {
+    "question": "What is 14 times 3?",
+    "option1": "56",
+    "option2": "42",
+    "option3": "28",
+    "option4": "45",
+    "ans": 2,
+    "definition": "14 × 3 = 42. Multiplication is repeated addition: adding 14 together 3 times gives 42."
+  },
+  {
+    "question": "What is 14 × 4?",
+    "option1": "60",
+    "option2": "56",
+    "option3": "70",
+    "option4": "42",
+    "ans": 2,
+    "definition": "14 × 4 = 56. Multiplication is repeated addition: adding 14 together 4 times gives 56."
+  },
+  {
+    "question": "Multiply 14 by 5.",
+    "option1": "84",
+    "option2": "56",
+    "option3": "70",
+    "option4": "75",
+    "ans": 3,
+    "definition": "14 × 5 = 70. Multiplication is repeated addition: adding 14 together 5 times gives 70."
+  },
+  {
+    "question": "Find the product of 14 and 6.",
+    "option1": "90",
+    "option2": "98",
+    "option3": "84",
+    "option4": "70",
+    "ans": 3,
+    "definition": "14 × 6 = 84. Multiplication is repeated addition: adding 14 together 6 times gives 84."
+  },
+  {
+    "question": "What is 14 times 7?",
+    "option1": "84",
+    "option2": "98",
+    "option3": "105",
+    "option4": "112",
+    "ans": 2,
+    "definition": "14 × 7 = 98. Multiplication is repeated addition: adding 14 together 7 times gives 98."
+  },
+  {
+    "question": "What is 15 × 2?",
+    "option1": "45",
+    "option2": "30",
+    "option3": "15",
+    "option4": "32",
+    "ans": 2,
+    "definition": "15 × 2 = 30. Multiplication is repeated addition: adding 15 together 2 times gives 30."
+  },
+  {
+    "question": "Multiply 15 by 3.",
+    "option1": "48",
+    "option2": "30",
+    "option3": "45",
+    "option4": "60",
+    "ans": 3,
+    "definition": "15 × 3 = 45. Multiplication is repeated addition: adding 15 together 3 times gives 45."
+  },
+  {
+    "question": "Find the product of 15 and 4.",
+    "option1": "45",
+    "option2": "64",
+    "option3": "75",
+    "option4": "60",
+    "ans": 4,
+    "definition": "15 × 4 = 60. Multiplication is repeated addition: adding 15 together 4 times gives 60."
+  },
+  {
+    "question": "What is 15 times 5?",
+    "option1": "80",
+    "option2": "90",
+    "option3": "60",
+    "option4": "75",
+    "ans": 4,
+    "definition": "15 × 5 = 75. Multiplication is repeated addition: adding 15 together 5 times gives 75."
+  },
+  {
+    "question": "What is 15 × 6?",
+    "option1": "105",
+    "option2": "96",
+    "option3": "75",
+    "option4": "90",
+    "ans": 4,
+    "definition": "15 × 6 = 90. Multiplication is repeated addition: adding 15 together 6 times gives 90."
+  },
+  {
+    "question": "Multiply 15 by 8.",
+    "option1": "105",
+    "option2": "120",
+    "option3": "135",
+    "option4": "128",
+    "ans": 2,
+    "definition": "15 × 8 = 120. Multiplication is repeated addition: adding 15 together 8 times gives 120."
+  },
+  {
+    "question": "Find the product of 7 and 11.",
+    "option1": "84",
+    "option2": "70",
+    "option3": "77",
+    "option4": "88",
+    "ans": 3,
+    "definition": "7 × 11 = 77. Multiplication is repeated addition: adding 7 together 11 times gives 77."
+  },
+  {
+    "question": "What is 8 times 13?",
+    "option1": "117",
+    "option2": "112",
+    "option3": "96",
+    "option4": "104",
+    "ans": 4,
+    "definition": "8 × 13 = 104. Multiplication is repeated addition: adding 8 together 13 times gives 104."
+  },
+  {
+    "question": "What is 9 × 14?",
+    "option1": "126",
+    "option2": "117",
+    "option3": "140",
+    "option4": "135",
+    "ans": 1,
+    "definition": "9 × 14 = 126. Multiplication is repeated addition: adding 9 together 14 times gives 126."
+  },
+  {
+    "question": "Multiply 6 by 15.",
+    "option1": "84",
+    "option2": "90",
+    "option3": "105",
+    "option4": "96",
+    "ans": 2,
+    "definition": "6 × 15 = 90. Multiplication is repeated addition: adding 6 together 15 times gives 90."
+  },
+  {
+    "question": "Find the product of 11 and 11.",
+    "option1": "132",
+    "option2": "110",
+    "option3": "121",
+    "option4": "131",
+    "ans": 3,
+    "definition": "11 × 11 = 121. Multiplication is repeated addition: adding 11 together 11 times gives 121."
+  },
+  {
+    "question": "What is 13 times 8?",
+    "option1": "112",
+    "option2": "104",
+    "option3": "117",
+    "option4": "91",
+    "ans": 2,
+    "definition": "13 × 8 = 104. Multiplication is repeated addition: adding 13 together 8 times gives 104."
+  },
+  {
+    "question": "What is 14 × 8?",
+    "option1": "126",
+    "option2": "112",
+    "option3": "120",
+    "option4": "98",
+    "ans": 2,
+    "definition": "14 × 8 = 112. Multiplication is repeated addition: adding 14 together 8 times gives 112."
+  },
+  {
+    "question": "Multiply 15 by 7.",
+    "option1": "105",
+    "option2": "112",
+    "option3": "120",
+    "option4": "90",
+    "ans": 1,
+    "definition": "15 × 7 = 105. Multiplication is repeated addition: adding 15 together 7 times gives 105."
+  },
+  {
+    "question": "Find the product of 9 and 13.",
+    "option1": "126",
+    "option2": "117",
+    "option3": "108",
+    "option4": "130",
+    "ans": 2,
+    "definition": "9 × 13 = 117. Multiplication is repeated addition: adding 9 together 13 times gives 117."
+  },
+  {
+    "question": "What is 18 ÷ 3?",
+    "option1": "5",
+    "option2": "8",
+    "option3": "6",
+    "option4": "7",
+    "ans": 3,
+    "definition": "18 ÷ 3 = 6, because 6 × 3 = 18."
+  },
+  {
+    "question": "Divide 24 by 4.",
+    "option1": "8",
+    "option2": "7",
+    "option3": "5",
+    "option4": "6",
+    "ans": 4,
+    "definition": "24 ÷ 4 = 6, because 6 × 4 = 24."
+  },
+  {
+    "question": "How many groups of 5 are in 35?",
+    "option1": "8",
+    "option2": "7",
+    "option3": "6",
+    "option4": "9",
+    "ans": 2,
+    "definition": "35 ÷ 5 = 7, because 7 × 5 = 35."
+  },
+  {
+    "question": "What is the quotient of 42 divided by 6?",
+    "option1": "8",
+    "option2": "9",
+    "option3": "7",
+    "option4": "6",
+    "ans": 3,
+    "definition": "42 ÷ 6 = 7, because 7 × 6 = 42."
+  },
+  {
+    "question": "What is 48 ÷ 8?",
+    "option1": "6",
+    "option2": "8",
+    "option3": "7",
+    "option4": "5",
+    "ans": 1,
+    "definition": "48 ÷ 8 = 6, because 6 × 8 = 48."
+  },
+  {
+    "question": "Divide 54 by 9.",
+    "option1": "5",
+    "option2": "6",
+    "option3": "8",
+    "option4": "7",
+    "ans": 2,
+    "definition": "54 ÷ 9 = 6, because 6 × 9 = 54."
+  },
+  {
+    "question": "How many groups of 7 are in 56?",
+    "option1": "8",
+    "option2": "10",
+    "option3": "9",
+    "option4": "7",
+    "ans": 1,
+    "definition": "56 ÷ 7 = 8, because 8 × 7 = 56."
+  },
+  {
+    "question": "What is the quotient of 63 divided by 9?",
+    "option1": "9",
+    "option2": "7",
+    "option3": "8",
+    "option4": "6",
+    "ans": 2,
+    "definition": "63 ÷ 9 = 7, because 7 × 9 = 63."
+  },
+  {
+    "question": "What is 64 ÷ 8?",
+    "option1": "8",
+    "option2": "9",
+    "option3": "10",
+    "option4": "7",
+    "ans": 1,
+    "definition": "64 ÷ 8 = 8, because 8 × 8 = 64."
+  },
+  {
+    "question": "Divide 72 by 8.",
+    "option1": "8",
+    "option2": "9",
+    "option3": "11",
+    "option4": "10",
+    "ans": 2,
+    "definition": "72 ÷ 8 = 9, because 9 × 8 = 72."
+  },
+  {
+    "question": "How many groups of 9 are in 72?",
+    "option1": "9",
+    "option2": "7",
+    "option3": "10",
+    "option4": "8",
+    "ans": 4,
+    "definition": "72 ÷ 9 = 8, because 8 × 9 = 72."
+  },
+  {
+    "question": "What is the quotient of 81 divided by 9?",
+    "option1": "9",
+    "option2": "10",
+    "option3": "8",
+    "option4": "11",
+    "ans": 1,
+    "definition": "81 ÷ 9 = 9, because 9 × 9 = 81."
+  },
+  {
+    "question": "What is 84 ÷ 7?",
+    "option1": "14",
+    "option2": "11",
+    "option3": "12",
+    "option4": "13",
+    "ans": 3,
+    "definition": "84 ÷ 7 = 12, because 12 × 7 = 84."
+  },
+  {
+    "question": "Divide 84 by 12.",
+    "option1": "7",
+    "option2": "6",
+    "option3": "8",
+    "option4": "9",
+    "ans": 1,
+    "definition": "84 ÷ 12 = 7, because 7 × 12 = 84."
+  },
+  {
+    "question": "How many groups of 8 are in 96?",
+    "option1": "11",
+    "option2": "13",
+    "option3": "12",
+    "option4": "14",
+    "ans": 3,
+    "definition": "96 ÷ 8 = 12, because 12 × 8 = 96."
+  },
+  {
+    "question": "What is the quotient of 96 divided by 12?",
+    "option1": "7",
+    "option2": "10",
+    "option3": "9",
+    "option4": "8",
+    "ans": 4,
+    "definition": "96 ÷ 12 = 8, because 8 × 12 = 96."
+  },
+  {
+    "question": "What is 108 ÷ 9?",
+    "option1": "13",
+    "option2": "14",
+    "option3": "12",
+    "option4": "11",
+    "ans": 3,
+    "definition": "108 ÷ 9 = 12, because 12 × 9 = 108."
+  },
+  {
+    "question": "Divide 108 by 12.",
+    "option1": "9",
+    "option2": "11",
+    "option3": "8",
+    "option4": "10",
+    "ans": 1,
+    "definition": "108 ÷ 12 = 9, because 9 × 12 = 108."
+  },
+  {
+    "question": "How many groups of 10 are in 120?",
+    "option1": "12",
+    "option2": "14",
+    "option3": "13",
+    "option4": "11",
+    "ans": 1,
+    "definition": "120 ÷ 10 = 12, because 12 × 10 = 120."
+  },
+  {
+    "question": "What is the quotient of 120 divided by 15?",
+    "option1": "7",
+    "option2": "10",
+    "option3": "8",
+    "option4": "9",
+    "ans": 3,
+    "definition": "120 ÷ 15 = 8, because 8 × 15 = 120."
+  },
+  {
+    "question": "What is 132 ÷ 11?",
+    "option1": "11",
+    "option2": "13",
+    "option3": "12",
+    "option4": "14",
+    "ans": 3,
+    "definition": "132 ÷ 11 = 12, because 12 × 11 = 132."
+  },
+  {
+    "question": "Divide 132 by 12.",
+    "option1": "10",
+    "option2": "12",
+    "option3": "13",
+    "option4": "11",
+    "ans": 4,
+    "definition": "132 ÷ 12 = 11, because 11 × 12 = 132."
+  },
+  {
+    "question": "How many groups of 12 are in 144?",
+    "option1": "12",
+    "option2": "13",
+    "option3": "14",
+    "option4": "11",
+    "ans": 1,
+    "definition": "144 ÷ 12 = 12, because 12 × 12 = 144."
+  },
+  {
+    "question": "What is the quotient of 45 divided by 5?",
+    "option1": "10",
+    "option2": "8",
+    "option3": "11",
+    "option4": "9",
+    "ans": 4,
+    "definition": "45 ÷ 5 = 9, because 9 × 5 = 45."
+  },
+  {
+    "question": "What is 49 ÷ 7?",
+    "option1": "9",
+    "option2": "6",
+    "option3": "7",
+    "option4": "8",
+    "ans": 3,
+    "definition": "49 ÷ 7 = 7, because 7 × 7 = 49."
+  },
+  {
+    "question": "Divide 36 by 4.",
+    "option1": "9",
+    "option2": "8",
+    "option3": "10",
+    "option4": "11",
+    "ans": 1,
+    "definition": "36 ÷ 4 = 9, because 9 × 4 = 36."
+  },
+  {
+    "question": "How many groups of 6 are in 36?",
+    "option1": "7",
+    "option2": "5",
+    "option3": "6",
+    "option4": "8",
+    "ans": 3,
+    "definition": "36 ÷ 6 = 6, because 6 × 6 = 36."
+  },
+  {
+    "question": "What is the quotient of 60 divided by 5?",
+    "option1": "12",
+    "option2": "13",
+    "option3": "11",
+    "option4": "14",
+    "ans": 1,
+    "definition": "60 ÷ 5 = 12, because 12 × 5 = 60."
+  },
+  {
+    "question": "What is 60 ÷ 12?",
+    "option1": "6",
+    "option2": "5",
+    "option3": "4",
+    "option4": "7",
+    "ans": 2,
+    "definition": "60 ÷ 12 = 5, because 5 × 12 = 60."
+  },
+  {
+    "question": "Divide 75 by 5.",
+    "option1": "14",
+    "option2": "16",
+    "option3": "17",
+    "option4": "15",
+    "ans": 4,
+    "definition": "75 ÷ 5 = 15, because 15 × 5 = 75."
+  },
+  {
+    "question": "How many groups of 6 are in 90?",
+    "option1": "16",
+    "option2": "17",
+    "option3": "14",
+    "option4": "15",
+    "ans": 4,
+    "definition": "90 ÷ 6 = 15, because 15 × 6 = 90."
+  },
+  {
+    "question": "What is the quotient of 90 divided by 15?",
+    "option1": "7",
+    "option2": "6",
+    "option3": "8",
+    "option4": "5",
+    "ans": 2,
+    "definition": "90 ÷ 15 = 6, because 6 × 15 = 90."
+  },
+  {
+    "question": "What is 105 ÷ 7?",
+    "option1": "14",
+    "option2": "15",
+    "option3": "16",
+    "option4": "17",
+    "ans": 2,
+    "definition": "105 ÷ 7 = 15, because 15 × 7 = 105."
+  },
+  {
+    "question": "Divide 112 by 8.",
+    "option1": "14",
+    "option2": "13",
+    "option3": "16",
+    "option4": "15",
+    "ans": 1,
+    "definition": "112 ÷ 8 = 14, because 14 × 8 = 112."
+  },
+  {
+    "question": "How many groups of 9 are in 126?",
+    "option1": "16",
+    "option2": "14",
+    "option3": "13",
+    "option4": "15",
+    "ans": 2,
+    "definition": "126 ÷ 9 = 14, because 14 × 9 = 126."
+  },
+  {
+    "question": "What is the quotient of 65 divided by 5?",
+    "option1": "15",
+    "option2": "12",
+    "option3": "14",
+    "option4": "13",
+    "ans": 4,
+    "definition": "65 ÷ 5 = 13, because 13 × 5 = 65."
+  },
+  {
+    "question": "What is 78 ÷ 6?",
+    "option1": "14",
+    "option2": "13",
+    "option3": "12",
+    "option4": "15",
+    "ans": 2,
+    "definition": "78 ÷ 6 = 13, because 13 × 6 = 78."
+  },
+  {
+    "question": "Divide 91 by 7.",
+    "option1": "13",
+    "option2": "14",
+    "option3": "12",
+    "option4": "15",
+    "ans": 1,
+    "definition": "91 ÷ 7 = 13, because 13 × 7 = 91."
+  },
+  {
+    "question": "How many groups of 8 are in 104?",
+    "option1": "14",
+    "option2": "13",
+    "option3": "15",
+    "option4": "12",
+    "ans": 2,
+    "definition": "104 ÷ 8 = 13, because 13 × 8 = 104."
+  },
+  {
+    "question": "What is the quotient of 117 divided by 9?",
+    "option1": "14",
+    "option2": "12",
+    "option3": "13",
+    "option4": "15",
+    "ans": 3,
+    "definition": "117 ÷ 9 = 13, because 13 × 9 = 117."
+  },
+  {
+    "question": "What is 52 ÷ 4?",
+    "option1": "13",
+    "option2": "12",
+    "option3": "14",
+    "option4": "15",
+    "ans": 1,
+    "definition": "52 ÷ 4 = 13, because 13 × 4 = 52."
+  },
+  {
+    "question": "Divide 68 by 4.",
+    "option1": "18",
+    "option2": "19",
+    "option3": "17",
+    "option4": "16",
+    "ans": 3,
+    "definition": "68 ÷ 4 = 17, because 17 × 4 = 68."
+  },
+  {
+    "question": "How many groups of 5 are in 85?",
+    "option1": "18",
+    "option2": "16",
+    "option3": "19",
+    "option4": "17",
+    "ans": 4,
+    "definition": "85 ÷ 5 = 17, because 17 × 5 = 85."
+  },
+  {
+    "question": "What is the quotient of 98 divided by 7?",
+    "option1": "14",
+    "option2": "13",
+    "option3": "15",
+    "option4": "16",
+    "ans": 1,
+    "definition": "98 ÷ 7 = 14, because 14 × 7 = 98."
+  },
+  {
+    "question": "What is 135 ÷ 9?",
+    "option1": "17",
+    "option2": "14",
+    "option3": "16",
+    "option4": "15",
+    "ans": 4,
+    "definition": "135 ÷ 9 = 15, because 15 × 9 = 135."
+  },
+  {
+    "question": "What is the remainder when 17 is divided by 5?",
+    "option1": "2",
+    "option2": "1",
+    "option3": "3",
+    "option4": "4",
+    "ans": 1,
+    "definition": "3 × 5 = 15, and 17 - 15 = 2, so the remainder is 2."
+  },
+  {
+    "question": "What is 23 ÷ 4 with a remainder?",
+    "option1": "4 R 3",
+    "option2": "6 R 3",
+    "option3": "5 R 3",
+    "option4": "5 R 4",
+    "ans": 3,
+    "definition": "4 goes into 23 5 times (5 × 4 = 20) with 3 left over, written as 5 R 3."
+  },
+  {
+    "question": "What is the remainder when 29 is divided by 6?",
+    "option1": "5",
+    "option2": "4",
+    "option3": "7",
+    "option4": "6",
+    "ans": 1,
+    "definition": "4 × 6 = 24, and 29 - 24 = 5, so the remainder is 5."
+  },
+  {
+    "question": "What is 31 ÷ 7 with a remainder?",
+    "option1": "3 R 3",
+    "option2": "5 R 3",
+    "option3": "4 R 3",
+    "option4": "4 R 4",
+    "ans": 3,
+    "definition": "7 goes into 31 4 times (4 × 7 = 28) with 3 left over, written as 4 R 3."
+  },
+  {
+    "question": "What is the remainder when 38 is divided by 5?",
+    "option1": "5",
+    "option2": "4",
+    "option3": "3",
+    "option4": "2",
+    "ans": 3,
+    "definition": "7 × 5 = 35, and 38 - 35 = 3, so the remainder is 3."
+  },
+  {
+    "question": "What is 41 ÷ 6 with a remainder?",
+    "option1": "7 R 5",
+    "option2": "6 R 6",
+    "option3": "5 R 5",
+    "option4": "6 R 5",
+    "ans": 4,
+    "definition": "6 goes into 41 6 times (6 × 6 = 36) with 5 left over, written as 6 R 5."
+  },
+  {
+    "question": "What is the remainder when 47 is divided by 8?",
+    "option1": "9",
+    "option2": "6",
+    "option3": "7",
+    "option4": "8",
+    "ans": 3,
+    "definition": "5 × 8 = 40, and 47 - 40 = 7, so the remainder is 7."
+  },
+  {
+    "question": "What is 50 ÷ 7 with a remainder?",
+    "option1": "7 R 1",
+    "option2": "6 R 1",
+    "option3": "7 R 2",
+    "option4": "8 R 1",
+    "ans": 1,
+    "definition": "7 goes into 50 7 times (7 × 7 = 49) with 1 left over, written as 7 R 1."
+  },
+  {
+    "question": "What is the remainder when 53 is divided by 6?",
+    "option1": "5",
+    "option2": "4",
+    "option3": "6",
+    "option4": "7",
+    "ans": 1,
+    "definition": "8 × 6 = 48, and 53 - 48 = 5, so the remainder is 5."
+  },
+  {
+    "question": "What is 59 ÷ 8 with a remainder?",
+    "option1": "6 R 3",
+    "option2": "8 R 3",
+    "option3": "7 R 4",
+    "option4": "7 R 3",
+    "ans": 4,
+    "definition": "8 goes into 59 7 times (7 × 8 = 56) with 3 left over, written as 7 R 3."
+  },
+  {
+    "question": "What is the remainder when 62 is divided by 9?",
+    "option1": "7",
+    "option2": "8",
+    "option3": "10",
+    "option4": "9",
+    "ans": 2,
+    "definition": "6 × 9 = 54, and 62 - 54 = 8, so the remainder is 8."
+  },
+  {
+    "question": "What is 67 ÷ 7 with a remainder?",
+    "option1": "10 R 4",
+    "option2": "9 R 5",
+    "option3": "9 R 4",
+    "option4": "8 R 4",
+    "ans": 3,
+    "definition": "7 goes into 67 9 times (9 × 7 = 63) with 4 left over, written as 9 R 4."
+  },
+  {
+    "question": "What is the remainder when 73 is divided by 8?",
+    "option1": "2",
+    "option2": "0",
+    "option3": "1",
+    "option4": "3",
+    "ans": 3,
+    "definition": "9 × 8 = 72, and 73 - 72 = 1, so the remainder is 1."
+  },
+  {
+    "question": "What is 79 ÷ 9 with a remainder?",
+    "option1": "9 R 7",
+    "option2": "8 R 8",
+    "option3": "7 R 7",
+    "option4": "8 R 7",
+    "ans": 4,
+    "definition": "9 goes into 79 8 times (8 × 9 = 72) with 7 left over, written as 8 R 7."
+  },
+  {
+    "question": "What is the remainder when 85 is divided by 6?",
+    "option1": "3",
+    "option2": "2",
+    "option3": "0",
+    "option4": "1",
+    "ans": 4,
+    "definition": "14 × 6 = 84, and 85 - 84 = 1, so the remainder is 1."
+  },
+  {
+    "question": "What is 89 ÷ 10 with a remainder?",
+    "option1": "9 R 9",
+    "option2": "8 R 10",
+    "option3": "8 R 9",
+    "option4": "7 R 9",
+    "ans": 3,
+    "definition": "10 goes into 89 8 times (8 × 10 = 80) with 9 left over, written as 8 R 9."
+  },
+  {
+    "question": "What is the remainder when 94 is divided by 9?",
+    "option1": "4",
+    "option2": "3",
+    "option3": "6",
+    "option4": "5",
+    "ans": 1,
+    "definition": "10 × 9 = 90, and 94 - 90 = 4, so the remainder is 4."
+  },
+  {
+    "question": "What is 100 ÷ 7 with a remainder?",
+    "option1": "14 R 2",
+    "option2": "15 R 2",
+    "option3": "14 R 3",
+    "option4": "13 R 2",
+    "ans": 1,
+    "definition": "7 goes into 100 14 times (14 × 7 = 98) with 2 left over, written as 14 R 2."
+  },
+  {
+    "question": "What is the remainder when 25 is divided by 4?",
+    "option1": "2",
+    "option2": "0",
+    "option3": "1",
+    "option4": "3",
+    "ans": 3,
+    "definition": "6 × 4 = 24, and 25 - 24 = 1, so the remainder is 1."
+  },
+  {
+    "question": "What is 34 ÷ 5 with a remainder?",
+    "option1": "6 R 4",
+    "option2": "7 R 4",
+    "option3": "6 R 5",
+    "option4": "5 R 4",
+    "ans": 1,
+    "definition": "5 goes into 34 6 times (6 × 5 = 30) with 4 left over, written as 6 R 4."
+  },
+  {
+    "question": "What is the remainder when 43 is divided by 7?",
+    "option1": "0",
+    "option2": "3",
+    "option3": "2",
+    "option4": "1",
+    "ans": 4,
+    "definition": "6 × 7 = 42, and 43 - 42 = 1, so the remainder is 1."
+  },
+  {
+    "question": "What is 55 ÷ 8 with a remainder?",
+    "option1": "7 R 7",
+    "option2": "6 R 7",
+    "option3": "5 R 7",
+    "option4": "6 R 8",
+    "ans": 2,
+    "definition": "8 goes into 55 6 times (6 × 8 = 48) with 7 left over, written as 6 R 7."
+  },
+  {
+    "question": "What is the remainder when 68 is divided by 9?",
+    "option1": "7",
+    "option2": "5",
+    "option3": "6",
+    "option4": "4",
+    "ans": 2,
+    "definition": "7 × 9 = 63, and 68 - 63 = 5, so the remainder is 5."
+  },
+  {
+    "question": "What is 77 ÷ 12 with a remainder?",
+    "option1": "6 R 5",
+    "option2": "7 R 5",
+    "option3": "5 R 5",
+    "option4": "6 R 6",
+    "ans": 1,
+    "definition": "12 goes into 77 6 times (6 × 12 = 72) with 5 left over, written as 6 R 5."
+  },
+  {
+    "question": "What is the remainder when 39 is divided by 4?",
+    "option1": "4",
+    "option2": "5",
+    "option3": "3",
+    "option4": "2",
+    "ans": 3,
+    "definition": "9 × 4 = 36, and 39 - 36 = 3, so the remainder is 3."
+  },
+  {
+    "question": "What is 46 ÷ 5 with a remainder?",
+    "option1": "9 R 2",
+    "option2": "8 R 1",
+    "option3": "9 R 1",
+    "option4": "10 R 1",
+    "ans": 3,
+    "definition": "5 goes into 46 9 times (9 × 5 = 45) with 1 left over, written as 9 R 1."
+  },
+  {
+    "question": "What is the remainder when 58 is divided by 7?",
+    "option1": "1",
+    "option2": "3",
+    "option3": "4",
+    "option4": "2",
+    "ans": 4,
+    "definition": "8 × 7 = 56, and 58 - 56 = 2, so the remainder is 2."
+  },
+  {
+    "question": "What is 70 ÷ 8 with a remainder?",
+    "option1": "9 R 6",
+    "option2": "8 R 7",
+    "option3": "8 R 6",
+    "option4": "7 R 6",
+    "ans": 3,
+    "definition": "8 goes into 70 8 times (8 × 8 = 64) with 6 left over, written as 8 R 6."
+  },
+  {
+    "question": "What is double 14?",
+    "option1": "28",
+    "option2": "38",
+    "option3": "26",
+    "option4": "30",
+    "ans": 1,
+    "definition": "Doubling a number means multiplying by 2: 14 × 2 = 28."
+  },
+  {
+    "question": "What is double 18?",
+    "option1": "36",
+    "option2": "46",
+    "option3": "38",
+    "option4": "34",
+    "ans": 1,
+    "definition": "Doubling a number means multiplying by 2: 18 × 2 = 36."
+  },
+  {
+    "question": "What is double 23?",
+    "option1": "48",
+    "option2": "44",
+    "option3": "56",
+    "option4": "46",
+    "ans": 4,
+    "definition": "Doubling a number means multiplying by 2: 23 × 2 = 46."
+  },
+  {
+    "question": "What is double 27?",
+    "option1": "52",
+    "option2": "56",
+    "option3": "54",
+    "option4": "64",
+    "ans": 3,
+    "definition": "Doubling a number means multiplying by 2: 27 × 2 = 54."
+  },
+  {
+    "question": "What is double 34?",
+    "option1": "66",
+    "option2": "68",
+    "option3": "78",
+    "option4": "70",
+    "ans": 2,
+    "definition": "Doubling a number means multiplying by 2: 34 × 2 = 68."
+  },
+  {
+    "question": "What is double 38?",
+    "option1": "76",
+    "option2": "86",
+    "option3": "78",
+    "option4": "74",
+    "ans": 1,
+    "definition": "Doubling a number means multiplying by 2: 38 × 2 = 76."
+  },
+  {
+    "question": "What is double 45?",
+    "option1": "92",
+    "option2": "88",
+    "option3": "90",
+    "option4": "100",
+    "ans": 3,
+    "definition": "Doubling a number means multiplying by 2: 45 × 2 = 90."
+  },
+  {
+    "question": "What is double 56?",
+    "option1": "110",
+    "option2": "114",
+    "option3": "122",
+    "option4": "112",
+    "ans": 4,
+    "definition": "Doubling a number means multiplying by 2: 56 × 2 = 112."
+  },
+  {
+    "question": "What is double 65?",
+    "option1": "140",
+    "option2": "132",
+    "option3": "130",
+    "option4": "128",
+    "ans": 3,
+    "definition": "Doubling a number means multiplying by 2: 65 × 2 = 130."
+  },
+  {
+    "question": "What is double 75?",
+    "option1": "148",
+    "option2": "150",
+    "option3": "152",
+    "option4": "160",
+    "ans": 2,
+    "definition": "Doubling a number means multiplying by 2: 75 × 2 = 150."
+  },
+  {
+    "question": "What is triple 12?",
+    "option1": "39",
+    "option2": "36",
+    "option3": "33",
+    "option4": "46",
+    "ans": 2,
+    "definition": "Tripling a number means multiplying by 3: 12 × 3 = 36."
+  },
+  {
+    "question": "What is triple 15?",
+    "option1": "55",
+    "option2": "45",
+    "option3": "42",
+    "option4": "48",
+    "ans": 2,
+    "definition": "Tripling a number means multiplying by 3: 15 × 3 = 45."
+  },
+  {
+    "question": "What is triple 16?",
+    "option1": "48",
+    "option2": "58",
+    "option3": "51",
+    "option4": "45",
+    "ans": 1,
+    "definition": "Tripling a number means multiplying by 3: 16 × 3 = 48."
+  },
+  {
+    "question": "What is triple 18?",
+    "option1": "64",
+    "option2": "51",
+    "option3": "54",
+    "option4": "57",
+    "ans": 3,
+    "definition": "Tripling a number means multiplying by 3: 18 × 3 = 54."
+  },
+  {
+    "question": "What is triple 21?",
+    "option1": "63",
+    "option2": "66",
+    "option3": "60",
+    "option4": "73",
+    "ans": 1,
+    "definition": "Tripling a number means multiplying by 3: 21 × 3 = 63."
+  },
+  {
+    "question": "What is triple 24?",
+    "option1": "72",
+    "option2": "82",
+    "option3": "75",
+    "option4": "69",
+    "ans": 1,
+    "definition": "Tripling a number means multiplying by 3: 24 × 3 = 72."
+  },
+  {
+    "question": "What is triple 25?",
+    "option1": "85",
+    "option2": "78",
+    "option3": "72",
+    "option4": "75",
+    "ans": 4,
+    "definition": "Tripling a number means multiplying by 3: 25 × 3 = 75."
+  },
+  {
+    "question": "What is triple 30?",
+    "option1": "90",
+    "option2": "87",
+    "option3": "100",
+    "option4": "93",
+    "ans": 1,
+    "definition": "Tripling a number means multiplying by 3: 30 × 3 = 90."
+  },
+  {
+    "question": "What is half of 28?",
+    "option1": "18",
+    "option2": "14",
+    "option3": "16",
+    "option4": "12",
+    "ans": 2,
+    "definition": "Half of a number means dividing by 2: 28 ÷ 2 = 14."
+  },
+  {
+    "question": "What is half of 36?",
+    "option1": "20",
+    "option2": "22",
+    "option3": "16",
+    "option4": "18",
+    "ans": 4,
+    "definition": "Half of a number means dividing by 2: 36 ÷ 2 = 18."
+  },
+  {
+    "question": "What is half of 48?",
+    "option1": "28",
+    "option2": "26",
+    "option3": "22",
+    "option4": "24",
+    "ans": 4,
+    "definition": "Half of a number means dividing by 2: 48 ÷ 2 = 24."
+  },
+  {
+    "question": "What is half of 54?",
+    "option1": "29",
+    "option2": "25",
+    "option3": "27",
+    "option4": "31",
+    "ans": 3,
+    "definition": "Half of a number means dividing by 2: 54 ÷ 2 = 27."
+  },
+  {
+    "question": "What is half of 68?",
+    "option1": "38",
+    "option2": "32",
+    "option3": "36",
+    "option4": "34",
+    "ans": 4,
+    "definition": "Half of a number means dividing by 2: 68 ÷ 2 = 34."
+  },
+  {
+    "question": "What is half of 76?",
+    "option1": "38",
+    "option2": "36",
+    "option3": "42",
+    "option4": "40",
+    "ans": 1,
+    "definition": "Half of a number means dividing by 2: 76 ÷ 2 = 38."
+  },
+  {
+    "question": "What is half of 84?",
+    "option1": "46",
+    "option2": "44",
+    "option3": "42",
+    "option4": "40",
+    "ans": 3,
+    "definition": "Half of a number means dividing by 2: 84 ÷ 2 = 42."
+  },
+  {
+    "question": "What is half of 96?",
+    "option1": "46",
+    "option2": "50",
+    "option3": "48",
+    "option4": "52",
+    "ans": 3,
+    "definition": "Half of a number means dividing by 2: 96 ÷ 2 = 48."
+  },
+  {
+    "question": "What is half of 120?",
+    "option1": "60",
+    "option2": "58",
+    "option3": "62",
+    "option4": "64",
+    "ans": 1,
+    "definition": "Half of a number means dividing by 2: 120 ÷ 2 = 60."
+  },
+  {
+    "question": "What is half of 150?",
+    "option1": "77",
+    "option2": "79",
+    "option3": "75",
+    "option4": "73",
+    "ans": 3,
+    "definition": "Half of a number means dividing by 2: 150 ÷ 2 = 75."
+  },
+  {
+    "question": "What is 3 squared (3 × 3)?",
+    "option1": "9",
+    "option2": "6",
+    "option3": "12",
+    "option4": "11",
+    "ans": 1,
+    "definition": "3 squared means 3 multiplied by itself: 3 × 3 = 9."
+  },
+  {
+    "question": "Which number multiplied by itself equals 16?",
+    "option1": "4",
+    "option2": "5",
+    "option3": "3",
+    "option4": "6",
+    "ans": 1,
+    "definition": "4 × 4 = 16, so 4 is the square root of 16."
+  },
+  {
+    "question": "What is 5 squared (5 × 5)?",
+    "option1": "30",
+    "option2": "27",
+    "option3": "25",
+    "option4": "20",
+    "ans": 3,
+    "definition": "5 squared means 5 multiplied by itself: 5 × 5 = 25."
+  },
+  {
+    "question": "Which number multiplied by itself equals 36?",
+    "option1": "6",
+    "option2": "7",
+    "option3": "8",
+    "option4": "5",
+    "ans": 1,
+    "definition": "6 × 6 = 36, so 6 is the square root of 36."
+  },
+  {
+    "question": "What is 7 squared (7 × 7)?",
+    "option1": "56",
+    "option2": "42",
+    "option3": "51",
+    "option4": "49",
+    "ans": 4,
+    "definition": "7 squared means 7 multiplied by itself: 7 × 7 = 49."
+  },
+  {
+    "question": "Which number multiplied by itself equals 64?",
+    "option1": "9",
+    "option2": "7",
+    "option3": "10",
+    "option4": "8",
+    "ans": 4,
+    "definition": "8 × 8 = 64, so 8 is the square root of 64."
+  },
+  {
+    "question": "What is 9 squared (9 × 9)?",
+    "option1": "81",
+    "option2": "90",
+    "option3": "72",
+    "option4": "83",
+    "ans": 1,
+    "definition": "9 squared means 9 multiplied by itself: 9 × 9 = 81."
+  },
+  {
+    "question": "Which number multiplied by itself equals 100?",
+    "option1": "11",
+    "option2": "12",
+    "option3": "10",
+    "option4": "9",
+    "ans": 3,
+    "definition": "10 × 10 = 100, so 10 is the square root of 100."
+  },
+  {
+    "question": "What is 11 squared (11 × 11)?",
+    "option1": "121",
+    "option2": "110",
+    "option3": "123",
+    "option4": "132",
+    "ans": 1,
+    "definition": "11 squared means 11 multiplied by itself: 11 × 11 = 121."
+  },
+  {
+    "question": "Which number multiplied by itself equals 144?",
+    "option1": "14",
+    "option2": "12",
+    "option3": "13",
+    "option4": "11",
+    "ans": 2,
+    "definition": "12 × 12 = 144, so 12 is the square root of 144."
+  },
+  {
+    "question": "What is 13 squared (13 × 13)?",
+    "option1": "182",
+    "option2": "171",
+    "option3": "169",
+    "option4": "156",
+    "ans": 3,
+    "definition": "13 squared means 13 multiplied by itself: 13 × 13 = 169."
+  },
+  {
+    "question": "Which number multiplied by itself equals 225?",
+    "option1": "15",
+    "option2": "14",
+    "option3": "16",
+    "option4": "17",
+    "ans": 1,
+    "definition": "15 × 15 = 225, so 15 is the square root of 225."
+  },
+  {
+    "question": "Find the missing number: ___ × 6 = 42",
+    "option1": "6",
+    "option2": "8",
+    "option3": "7",
+    "option4": "9",
+    "ans": 3,
+    "definition": "42 ÷ 6 = 7, so 7 × 6 = 42."
+  },
+  {
+    "question": "Find the missing number: 8 × ___ = 56",
+    "option1": "6",
+    "option2": "7",
+    "option3": "8",
+    "option4": "9",
+    "ans": 2,
+    "definition": "56 ÷ 8 = 7, so 8 × 7 = 56."
+  },
+  {
+    "question": "Find the missing number: ___ × 9 = 72",
+    "option1": "8",
+    "option2": "10",
+    "option3": "9",
+    "option4": "7",
+    "ans": 1,
+    "definition": "72 ÷ 9 = 8, so 8 × 9 = 72."
+  },
+  {
+    "question": "Find the missing number: 7 × ___ = 63",
+    "option1": "9",
+    "option2": "11",
+    "option3": "8",
+    "option4": "10",
+    "ans": 1,
+    "definition": "63 ÷ 7 = 9, so 7 × 9 = 63."
+  },
+  {
+    "question": "Find the missing number: 12 × ___ = 84",
+    "option1": "6",
+    "option2": "9",
+    "option3": "8",
+    "option4": "7",
+    "ans": 4,
+    "definition": "84 ÷ 12 = 7, so 12 × 7 = 84."
+  },
+  {
+    "question": "Find the missing number: ___ × 11 = 99",
+    "option1": "9",
+    "option2": "10",
+    "option3": "11",
+    "option4": "8",
+    "ans": 1,
+    "definition": "99 ÷ 11 = 9, so 9 × 11 = 99."
+  },
+  {
+    "question": "Find the missing number: 15 × ___ = 90",
+    "option1": "6",
+    "option2": "5",
+    "option3": "8",
+    "option4": "7",
+    "ans": 1,
+    "definition": "90 ÷ 15 = 6, so 15 × 6 = 90."
+  },
+  {
+    "question": "Find the missing number: ___ × 8 = 96",
+    "option1": "11",
+    "option2": "14",
+    "option3": "13",
+    "option4": "12",
+    "ans": 4,
+    "definition": "96 ÷ 8 = 12, so 12 × 8 = 96."
+  },
+  {
+    "question": "Find the missing number: ___ ÷ 5 = 9",
+    "option1": "46",
+    "option2": "45",
+    "option3": "47",
+    "option4": "44",
+    "ans": 2,
+    "definition": "9 × 5 = 45, so 45 ÷ 5 = 9."
+  },
+  {
+    "question": "Find the missing number: ___ ÷ 7 = 8",
+    "option1": "57",
+    "option2": "55",
+    "option3": "58",
+    "option4": "56",
+    "ans": 4,
+    "definition": "8 × 7 = 56, so 56 ÷ 7 = 8."
+  },
+  {
+    "question": "Find the missing number: 64 ÷ ___ = 8",
+    "option1": "10",
+    "option2": "9",
+    "option3": "8",
+    "option4": "7",
+    "ans": 3,
+    "definition": "64 ÷ 8 = 8, because 8 × 8 = 64."
+  },
+  {
+    "question": "Find the missing number: 108 ÷ ___ = 9",
+    "option1": "12",
+    "option2": "11",
+    "option3": "13",
+    "option4": "14",
+    "ans": 1,
+    "definition": "108 ÷ 9 = 12, so 108 ÷ 12 = 9."
+  },
+  {
+    "question": "Find the missing number: ___ ÷ 6 = 11",
+    "option1": "66",
+    "option2": "67",
+    "option3": "68",
+    "option4": "65",
+    "ans": 1,
+    "definition": "11 × 6 = 66, so 66 ÷ 6 = 11."
+  },
+  {
+    "question": "Find the missing number: 81 ÷ ___ = 9",
+    "option1": "9",
+    "option2": "8",
+    "option3": "10",
+    "option4": "11",
+    "ans": 1,
+    "definition": "9 × 9 = 81, so 81 ÷ 9 = 9."
+  },
+  {
+    "question": "Find the missing number: ___ ÷ 4 = 15",
+    "option1": "62",
+    "option2": "60",
+    "option3": "61",
+    "option4": "59",
+    "ans": 2,
+    "definition": "15 × 4 = 60, so 60 ÷ 4 = 15."
+  },
+  {
+    "question": "Find the missing number: 13 × ___ = 65",
+    "option1": "4",
+    "option2": "7",
+    "option3": "6",
+    "option4": "5",
+    "ans": 4,
+    "definition": "65 ÷ 13 = 5, so 13 × 5 = 65."
+  },
+  {
+    "question": "Find the missing number: ___ × 14 = 56",
+    "option1": "3",
+    "option2": "5",
+    "option3": "4",
+    "option4": "6",
+    "ans": 3,
+    "definition": "56 ÷ 14 = 4, so 4 × 14 = 56."
+  },
+  {
+    "question": "Find the missing number: 120 ÷ ___ = 10",
+    "option1": "14",
+    "option2": "11",
+    "option3": "13",
+    "option4": "12",
+    "ans": 4,
+    "definition": "120 ÷ 10 = 12, so 120 ÷ 12 = 10."
+  },
+  {
+    "question": "What is (4 × 6) + 9?",
+    "option1": "33",
+    "option2": "31",
+    "option3": "38",
+    "option4": "35",
+    "ans": 1,
+    "definition": "Multiply first: 4 × 6 = 24, then add 9 to get 33."
+  },
+  {
+    "question": "What is (7 × 5) - 8?",
+    "option1": "27",
+    "option2": "29",
+    "option3": "32",
+    "option4": "25",
+    "ans": 1,
+    "definition": "Multiply first: 7 × 5 = 35, then subtract 8 to get 27."
+  },
+  {
+    "question": "What is (9 × 4) + 14?",
+    "option1": "48",
+    "option2": "55",
+    "option3": "50",
+    "option4": "52",
+    "ans": 3,
+    "definition": "9 × 4 = 36, and 36 + 14 = 50."
+  },
+  {
+    "question": "What is (8 × 6) - 12?",
+    "option1": "38",
+    "option2": "34",
+    "option3": "36",
+    "option4": "41",
+    "ans": 3,
+    "definition": "8 × 6 = 48, and 48 - 12 = 36."
+  },
+  {
+    "question": "What is (3 × 9) + (2 × 5)?",
+    "option1": "39",
+    "option2": "37",
+    "option3": "35",
+    "option4": "42",
+    "ans": 2,
+    "definition": "3 × 9 = 27 and 2 × 5 = 10; 27 + 10 = 37."
+  },
+  {
+    "question": "What is (6 × 7) - (4 × 3)?",
+    "option1": "28",
+    "option2": "35",
+    "option3": "32",
+    "option4": "30",
+    "ans": 4,
+    "definition": "6 × 7 = 42 and 4 × 3 = 12; 42 - 12 = 30."
+  },
+  {
+    "question": "What is (48 ÷ 6) + 15?",
+    "option1": "23",
+    "option2": "21",
+    "option3": "28",
+    "option4": "25",
+    "ans": 1,
+    "definition": "48 ÷ 6 = 8, and 8 + 15 = 23."
+  },
+  {
+    "question": "What is (63 ÷ 9) × 5?",
+    "option1": "37",
+    "option2": "35",
+    "option3": "33",
+    "option4": "40",
+    "ans": 2,
+    "definition": "63 ÷ 9 = 7, and 7 × 5 = 35."
+  },
+  {
+    "question": "What is (5 + 3) × 7?",
+    "option1": "61",
+    "option2": "58",
+    "option3": "54",
+    "option4": "56",
+    "ans": 4,
+    "definition": "Solve inside parentheses first: 5 + 3 = 8, and 8 × 7 = 56."
+  },
+  {
+    "question": "What is (18 - 6) ÷ 3?",
+    "option1": "2",
+    "option2": "4",
+    "option3": "6",
+    "option4": "9",
+    "ans": 2,
+    "definition": "18 - 6 = 12, and 12 ÷ 3 = 4."
+  },
+  {
+    "question": "What is 2 × 3 × 5?",
+    "option1": "30",
+    "option2": "35",
+    "option3": "32",
+    "option4": "28",
+    "ans": 1,
+    "definition": "2 × 3 = 6, and 6 × 5 = 30."
+  },
+  {
+    "question": "What is 3 × 4 × 6?",
+    "option1": "74",
+    "option2": "72",
+    "option3": "77",
+    "option4": "70",
+    "ans": 2,
+    "definition": "3 × 4 = 12, and 12 × 6 = 72."
+  },
+  {
+    "question": "What is 4 × 5 × 5?",
+    "option1": "100",
+    "option2": "102",
+    "option3": "98",
+    "option4": "105",
+    "ans": 1,
+    "definition": "4 × 5 = 20, and 20 × 5 = 100."
+  },
+  {
+    "question": "What is (72 ÷ 8) + (36 ÷ 6)?",
+    "option1": "13",
+    "option2": "17",
+    "option3": "15",
+    "option4": "20",
+    "ans": 3,
+    "definition": "72 ÷ 8 = 9 and 36 ÷ 6 = 6; 9 + 6 = 15."
+  },
+  {
+    "question": "What is 10 × 10 - 25?",
+    "option1": "80",
+    "option2": "73",
+    "option3": "77",
+    "option4": "75",
+    "ans": 4,
+    "definition": "Multiply first: 10 × 10 = 100, then 100 - 25 = 75."
+  },
+  {
+    "question": "What is 8 × 7 + 4?",
+    "option1": "65",
+    "option2": "58",
+    "option3": "62",
+    "option4": "60",
+    "ans": 4,
+    "definition": "Multiply first: 8 × 7 = 56, then 56 + 4 = 60."
+  },
+  {
+    "question": "What is 50 - 6 × 5?",
+    "option1": "18",
+    "option2": "20",
+    "option3": "22",
+    "option4": "25",
+    "ans": 2,
+    "definition": "Multiply first: 6 × 5 = 30, then 50 - 30 = 20."
+  },
+  {
+    "question": "A spider has 8 legs. How many legs do 6 spiders have altogether?",
+    "option1": "49",
+    "option2": "48",
+    "option3": "47",
+    "option4": "50",
+    "ans": 2,
+    "definition": "6 spiders × 8 legs each = 48 legs."
+  },
+  {
+    "question": "A tricycle has 3 wheels. How many wheels are on 9 tricycles?",
+    "option1": "28",
+    "option2": "26",
+    "option3": "29",
+    "option4": "27",
+    "ans": 4,
+    "definition": "9 tricycles × 3 wheels each = 27 wheels."
+  },
+  {
+    "question": "A car has 4 wheels. How many wheels do 12 cars have in total?",
+    "option1": "48",
+    "option2": "50",
+    "option3": "49",
+    "option4": "47",
+    "ans": 1,
+    "definition": "12 cars × 4 wheels = 48 wheels."
+  },
+  {
+    "question": "An ant has 6 legs. How many legs do 7 ants have?",
+    "option1": "43",
+    "option2": "42",
+    "option3": "41",
+    "option4": "44",
+    "ans": 2,
+    "definition": "7 ants × 6 legs = 42 legs."
+  },
+  {
+    "question": "A pack of pencils holds 8 pencils. How many pencils are in 9 packs?",
+    "option1": "72",
+    "option2": "71",
+    "option3": "74",
+    "option4": "73",
+    "ans": 1,
+    "definition": "9 × 8 = 72 pencils."
+  },
+  {
+    "question": "Maya shares 36 cookies equally among 4 friends. How many cookies does each friend get?",
+    "option1": "9",
+    "option2": "11",
+    "option3": "10",
+    "option4": "8",
+    "ans": 1,
+    "definition": "36 ÷ 4 = 9 cookies each."
+  },
+  {
+    "question": "There are 54 apples packed equally into 6 baskets. How many apples are in each basket?",
+    "option1": "10",
+    "option2": "8",
+    "option3": "9",
+    "option4": "11",
+    "ans": 3,
+    "definition": "54 ÷ 6 = 9 apples per basket."
+  },
+  {
+    "question": "A baker puts 6 muffins on each tray. How many muffins are on 11 trays?",
+    "option1": "68",
+    "option2": "65",
+    "option3": "66",
+    "option4": "67",
+    "ans": 3,
+    "definition": "11 × 6 = 66 muffins."
+  },
+  {
+    "question": "Omar arranges 45 toy soldiers into 5 equal rows. How many soldiers are in each row?",
+    "option1": "10",
+    "option2": "8",
+    "option3": "11",
+    "option4": "9",
+    "ans": 4,
+    "definition": "45 ÷ 5 = 9 toy soldiers per row."
+  },
+  {
+    "question": "A garden has 7 rows of carrots with 8 carrots in each row. How many carrots are there in all?",
+    "option1": "57",
+    "option2": "56",
+    "option3": "55",
+    "option4": "58",
+    "ans": 2,
+    "definition": "7 × 8 = 56 carrots."
+  },
+  {
+    "question": "48 students are divided into teams of 6 for a relay race. How many teams are there?",
+    "option1": "7",
+    "option2": "8",
+    "option3": "9",
+    "option4": "10",
+    "ans": 2,
+    "definition": "48 ÷ 6 = 8 teams."
+  },
+  {
+    "question": "Each box holds 12 crayons. How many crayons are in 7 boxes?",
+    "option1": "86",
+    "option2": "83",
+    "option3": "85",
+    "option4": "84",
+    "ans": 4,
+    "definition": "7 × 12 = 84 crayons."
+  },
+  {
+    "question": "Sara reads 9 pages every day. How many pages will she read in 8 days?",
+    "option1": "71",
+    "option2": "72",
+    "option3": "73",
+    "option4": "74",
+    "ans": 2,
+    "definition": "9 × 8 = 72 pages."
+  },
+  {
+    "question": "A farmer has 63 eggs and puts 9 eggs into each carton. How many cartons does he fill?",
+    "option1": "8",
+    "option2": "9",
+    "option3": "7",
+    "option4": "6",
+    "ans": 3,
+    "definition": "63 ÷ 9 = 7 cartons."
+  },
+  {
+    "question": "There are 7 days in a week. How many days are in 6 weeks?",
+    "option1": "44",
+    "option2": "41",
+    "option3": "42",
+    "option4": "43",
+    "ans": 3,
+    "definition": "6 × 7 = 42 days."
+  },
+  {
+    "question": "There are 7 days in a week. How many weeks are in 56 days?",
+    "option1": "10",
+    "option2": "7",
+    "option3": "8",
+    "option4": "9",
+    "ans": 3,
+    "definition": "56 ÷ 7 = 8 weeks."
+  },
+  {
+    "question": "Each pizza is cut into 8 slices. How many slices are in 5 pizzas?",
+    "option1": "42",
+    "option2": "41",
+    "option3": "39",
+    "option4": "40",
+    "ans": 4,
+    "definition": "5 × 8 = 40 slices."
+  },
+  {
+    "question": "Leo has 72 marbles and puts 8 marbles in each bag. How many bags does he need?",
+    "option1": "11",
+    "option2": "9",
+    "option3": "10",
+    "option4": "8",
+    "ans": 2,
+    "definition": "72 ÷ 8 = 9 bags."
+  },
+  {
+    "question": "A classroom has 6 tables with 5 chairs at each table. How many chairs are there?",
+    "option1": "31",
+    "option2": "32",
+    "option3": "29",
+    "option4": "30",
+    "ans": 4,
+    "definition": "6 × 5 = 30 chairs."
+  },
+  {
+    "question": "A sticker sheet has 4 rows of 9 stickers. How many stickers are on the sheet?",
+    "option1": "35",
+    "option2": "38",
+    "option3": "36",
+    "option4": "37",
+    "ans": 3,
+    "definition": "4 × 9 = 36 stickers."
+  },
+  {
+    "question": "84 books are placed equally on 7 shelves. How many books are on each shelf?",
+    "option1": "13",
+    "option2": "11",
+    "option3": "14",
+    "option4": "12",
+    "ans": 4,
+    "definition": "84 ÷ 7 = 12 books per shelf."
+  },
+  {
+    "question": "A frog jumps 4 meters in one leap. How far will it travel in 13 leaps?",
+    "option1": "52",
+    "option2": "54",
+    "option3": "51",
+    "option4": "53",
+    "ans": 1,
+    "definition": "13 × 4 = 52 meters."
+  },
+  {
+    "question": "96 campers sleep in tents that hold 8 campers each. How many tents are needed?",
+    "option1": "13",
+    "option2": "14",
+    "option3": "11",
+    "option4": "12",
+    "ans": 4,
+    "definition": "96 ÷ 8 = 12 tents."
+  },
+  {
+    "question": "A soccer team needs 11 players. How many players are in 6 teams?",
+    "option1": "67",
+    "option2": "68",
+    "option3": "65",
+    "option4": "66",
+    "ans": 4,
+    "definition": "6 × 11 = 66 players."
+  },
+  {
+    "question": "A bus holds 15 passengers per trip. How many passengers can it carry in 4 trips?",
+    "option1": "59",
+    "option2": "60",
+    "option3": "62",
+    "option4": "61",
+    "ans": 2,
+    "definition": "15 × 4 = 60 passengers."
+  },
+  {
+    "question": "75 candies are shared equally among 5 kids. How many candies does each kid get?",
+    "option1": "16",
+    "option2": "15",
+    "option3": "14",
+    "option4": "17",
+    "ans": 2,
+    "definition": "75 ÷ 5 = 15 candies each."
+  },
+  {
+    "question": "An octopus has 8 arms. How many arms do 9 octopuses have?",
+    "option1": "73",
+    "option2": "72",
+    "option3": "74",
+    "option4": "71",
+    "ans": 2,
+    "definition": "9 × 8 = 72 arms."
+  },
+  {
+    "question": "A bicycle has 2 wheels. How many bicycles can be made from 38 wheels?",
+    "option1": "20",
+    "option2": "18",
+    "option3": "21",
+    "option4": "19",
+    "ans": 4,
+    "definition": "38 ÷ 2 = 19 bicycles."
+  },
+  {
+    "question": "A train has 9 cars, and each car seats 12 people. How many people can ride the train?",
+    "option1": "108",
+    "option2": "110",
+    "option3": "109",
+    "option4": "107",
+    "ans": 1,
+    "definition": "9 × 12 = 108 people."
+  },
+  {
+    "question": "60 flowers are tied into bouquets of 5 flowers each. How many bouquets are made?",
+    "option1": "11",
+    "option2": "12",
+    "option3": "14",
+    "option4": "13",
+    "ans": 2,
+    "definition": "60 ÷ 5 = 12 bouquets."
+  },
+  {
+    "question": "Zara saves 14 stickers every week. How many stickers will she save in 5 weeks?",
+    "option1": "69",
+    "option2": "72",
+    "option3": "70",
+    "option4": "71",
+    "ans": 3,
+    "definition": "14 × 5 = 70 stickers."
+  },
+  {
+    "question": "A baker has 30 cupcakes and packs 4 in each box. How many cupcakes are left over?",
+    "option1": "4",
+    "option2": "3",
+    "option3": "2",
+    "option4": "1",
+    "ans": 3,
+    "definition": "30 ÷ 4 = 7 boxes (28 cupcakes) with 2 left over."
+  },
+  {
+    "question": "50 kids line up in groups of 6. How many kids are left without a full group of 6?",
+    "option1": "3",
+    "option2": "1",
+    "option3": "4",
+    "option4": "2",
+    "ans": 4,
+    "definition": "6 × 8 = 48, and 50 - 48 = 2 kids left over."
+  },
+  {
+    "question": "A box of chocolates has 5 rows and 7 columns. How many chocolates are in the box?",
+    "option1": "37",
+    "option2": "35",
+    "option3": "34",
+    "option4": "36",
+    "ans": 2,
+    "definition": "5 × 7 = 35 chocolates."
+  },
+  {
+    "question": "Noah swims 8 laps every morning. How many laps does he swim in 14 days?",
+    "option1": "113",
+    "option2": "112",
+    "option3": "111",
+    "option4": "114",
+    "ans": 2,
+    "definition": "14 × 8 = 112 laps."
+  },
+  {
+    "question": "132 pencils are divided equally among 11 classrooms. How many pencils does each classroom get?",
+    "option1": "12",
+    "option2": "14",
+    "option3": "13",
+    "option4": "11",
+    "ans": 1,
+    "definition": "132 ÷ 11 = 12 pencils."
+  },
+  {
+    "question": "A squirrel collects 9 acorns a day. How many days will it take to collect 81 acorns?",
+    "option1": "10",
+    "option2": "11",
+    "option3": "8",
+    "option4": "9",
+    "ans": 4,
+    "definition": "81 ÷ 9 = 9 days."
+  },
+  {
+    "question": "Each birdhouse needs 6 nails. How many nails are needed for 15 birdhouses?",
+    "option1": "91",
+    "option2": "90",
+    "option3": "92",
+    "option4": "89",
+    "ans": 2,
+    "definition": "15 × 6 = 90 nails."
+  },
+  {
+    "question": "A ribbon is 91 cm long and is cut into 7 equal pieces. How long is each piece in cm?",
+    "option1": "15",
+    "option2": "12",
+    "option3": "14",
+    "option4": "13",
+    "ans": 4,
+    "definition": "91 ÷ 7 = 13 cm."
+  },
+  {
+    "question": "Every table at a café seats 4 guests. How many tables are needed for 52 guests?",
+    "option1": "12",
+    "option2": "13",
+    "option3": "15",
+    "option4": "14",
+    "ans": 2,
+    "definition": "52 ÷ 4 = 13 tables."
+  },
+  {
+    "question": "A pet store keeps 7 goldfish in each tank. How many goldfish are in 12 tanks?",
+    "option1": "85",
+    "option2": "86",
+    "option3": "84",
+    "option4": "83",
+    "ans": 3,
+    "definition": "12 × 7 = 84 goldfish."
+  },
+  {
+    "question": "105 beads are used equally to make 5 necklaces. How many beads are on each necklace?",
+    "option1": "22",
+    "option2": "21",
+    "option3": "23",
+    "option4": "20",
+    "ans": 2,
+    "definition": "105 ÷ 5 = 21 beads."
+  },
+  {
+    "question": "A book club has 8 members, and each member reads 6 books a year. How many books do they read altogether?",
+    "option1": "48",
+    "option2": "49",
+    "option3": "47",
+    "option4": "50",
+    "ans": 1,
+    "definition": "8 × 6 = 48 books."
+  },
+  {
+    "question": "A carton holds 6 juice boxes. How many cartons are needed for 78 juice boxes?",
+    "option1": "14",
+    "option2": "12",
+    "option3": "13",
+    "option4": "15",
+    "ans": 3,
+    "definition": "78 ÷ 6 = 13 cartons."
+  },
+  {
+    "question": "If 1 dozen equals 12 items, how many eggs are in 8 dozen?",
+    "option1": "96",
+    "option2": "95",
+    "option3": "98",
+    "option4": "97",
+    "ans": 1,
+    "definition": "8 × 12 = 96 eggs."
+  },
+  {
+    "question": "If 1 dozen equals 12 items, how many dozen is 60 donuts?",
+    "option1": "5",
+    "option2": "6",
+    "option3": "7",
+    "option4": "4",
+    "ans": 1,
+    "definition": "60 ÷ 12 = 5 dozen."
+  },
+  {
+    "question": "A machine makes 13 toys every hour. How many toys does it make in 6 hours?",
+    "option1": "79",
+    "option2": "77",
+    "option3": "78",
+    "option4": "80",
+    "ans": 3,
+    "definition": "13 × 6 = 78 toys."
+  },
+  {
+    "question": "144 stickers are shared equally among 12 children. How many stickers does each child receive?",
+    "option1": "12",
+    "option2": "13",
+    "option3": "14",
+    "option4": "11",
+    "ans": 1,
+    "definition": "144 ÷ 12 = 12 stickers."
+  },
+  {
+    "question": "A checkerboard has 8 rows of 8 squares. How many squares are on the board?",
+    "option1": "65",
+    "option2": "63",
+    "option3": "64",
+    "option4": "66",
+    "ans": 3,
+    "definition": "8 × 8 = 64 squares."
+  },
+  {
+    "question": "Mia bought 4 packs of 6 markers and gave 5 markers away. How many markers does she have left?",
+    "option1": "19",
+    "option2": "18",
+    "option3": "20",
+    "option4": "21",
+    "ans": 1,
+    "definition": "4 × 6 = 24 markers, and 24 - 5 = 19 markers left."
+  },
+  {
+    "question": "Ali had 5 bags with 9 marbles each, plus 7 extra marbles. How many marbles does he have in total?",
+    "option1": "52",
+    "option2": "54",
+    "option3": "51",
+    "option4": "53",
+    "ans": 1,
+    "definition": "5 × 9 = 45, and 45 + 7 = 52 marbles."
+  },
+  {
+    "question": "A chef made 40 pancakes and stacked 5 on each plate. How many plates did the chef use?",
+    "option1": "7",
+    "option2": "8",
+    "option3": "9",
+    "option4": "10",
+    "ans": 2,
+    "definition": "40 ÷ 5 = 8 plates."
+  },
+  {
+    "question": "Each tent has 3 poles. How many poles are needed for 16 tents?",
+    "option1": "49",
+    "option2": "50",
+    "option3": "48",
+    "option4": "47",
+    "ans": 3,
+    "definition": "16 × 3 = 48 poles."
+  },
+  {
+    "question": "A farmer planted 15 rows of 6 apple trees. How many apple trees did he plant?",
+    "option1": "91",
+    "option2": "92",
+    "option3": "89",
+    "option4": "90",
+    "ans": 4,
+    "definition": "15 × 6 = 90 apple trees."
+  },
+  {
+    "question": "64 trading cards are split equally among 4 friends. How many cards does each friend get?",
+    "option1": "16",
+    "option2": "17",
+    "option3": "15",
+    "option4": "18",
+    "ans": 1,
+    "definition": "64 ÷ 4 = 16 trading cards."
+  }
+]

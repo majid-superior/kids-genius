@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "How does light travel through empty space or clear air?",
+    "option1": "In slow circles",
+    "option2": "In zigzag loops",
+    "option3": "In straight lines",
+    "option4": "Only around corners",
+    "ans": 3,
+    "definition": "Light rays travel in straight lines until they hit an object or pass into a different material like glass or water."
+  },
+  {
+    "question": "Which travels faster than anything else in the universe?",
+    "option1": "Sound",
+    "option2": "Light",
+    "option3": "Ocean waves",
+    "option4": "A jet airplane",
+    "ans": 2,
+    "definition": "Light moves at about 300,000 kilometers per second in a vacuum—far faster than sound or any vehicle."
+  },
+  {
+    "question": "Why can we see the Moon shining brightly at night?",
+    "option1": "The Moon burns fire like the Sun",
+    "option2": "The Moon has giant electric lamps",
+    "option3": "Stars hide behind the Moon and shine through",
+    "option4": "The Moon reflects sunlight toward Earth",
+    "ans": 4,
+    "definition": "The Moon does not make its own light; its rocky surface bounces sunlight toward our eyes."
+  },
+  {
+    "question": "Which of these is a NATURAL source of light?",
+    "option1": "A firefly",
+    "option2": "A wax candle",
+    "option3": "A flashlight",
+    "option4": "A desk lamp",
+    "ans": 1,
+    "definition": "Fireflies produce their own natural light using a chemical reaction called bioluminescence."
+  },
+  {
+    "question": "Which word describes a clear windowpane that lets almost all light pass right through so you see clearly?",
+    "option1": "Transparent",
+    "option2": "Reflective",
+    "option3": "Opaque",
+    "option4": "Translucent",
+    "ans": 1,
+    "definition": "Transparent materials, such as clear glass, clean air, and pure water, let light pass cleanly through them."
+  },
+  {
+    "question": "Which word describes frosted bathroom glass that lets some light through but blurs shapes?",
+    "option1": "Magnetic",
+    "option2": "Translucent",
+    "option3": "Opaque",
+    "option4": "Transparent",
+    "ans": 2,
+    "definition": "Translucent materials scatter light as it passes through, letting brightness in without a clear image."
+  },
+  {
+    "question": "Which word describes a wooden door that blocks all light from passing through?",
+    "option1": "Transparent",
+    "option2": "Refracting",
+    "option3": "Opaque",
+    "option4": "Translucent",
+    "ans": 3,
+    "definition": "Opaque objects absorb or reflect light and allow none to pass through, which creates dark shadows behind them."
+  },
+  {
+    "question": "How is a shadow formed?",
+    "option1": "Sound waves freeze in the air",
+    "option2": "Transparent glass collects darkness",
+    "option3": "Light bends around a mirror",
+    "option4": "An opaque object blocks the path of light",
+    "ans": 4,
+    "definition": "Because light travels in straight lines, when an opaque object blocks it, a dark shadow forms behind the object."
+  },
+  {
+    "question": "How can you make the shadow of your hand on a wall grow BIGGER?",
+    "option1": "Move your hand closer to the flashlight",
+    "option2": "Move your hand closer to the wall",
+    "option3": "Use a clear glass pane instead of your hand",
+    "option4": "Turn off the flashlight",
+    "ans": 1,
+    "definition": "Moving an object closer to the light source blocks a wider cone of light rays, making a larger shadow."
+  },
+  {
+    "question": "At what time of day is your outdoor shadow from the Sun usually the SHORTEST?",
+    "option1": "Just before sunset",
+    "option2": "At midnight",
+    "option3": "Right at sunrise",
+    "option4": "Around noon when the Sun is highest in the sky",
+    "ans": 4,
+    "definition": "When the Sun is high overhead around midday, sunlight shines steeply downward and casts short shadows."
+  },
+  {
+    "question": "Why are outdoor shadows very long in the early morning and late afternoon?",
+    "option1": "The Sun grows bigger in the afternoon",
+    "option2": "The Sun is low in the sky so sunlight hits objects at a low angle",
+    "option3": "Earth spins backward at dusk",
+    "option4": "Air stretches shadows like rubber",
+    "ans": 2,
+    "definition": "When the Sun is near the horizon, rays slant across the ground and cast long shadows."
+  },
+  {
+    "question": "What happens when light bounces off a smooth, shiny surface like a mirror?",
+    "option1": "Refraction",
+    "option2": "Evaporation",
+    "option3": "Reflection",
+    "option4": "Vibration",
+    "ans": 3,
+    "definition": "Reflection is the bouncing of light off a surface. Smooth mirrors reflect light cleanly so we see an image."
+  },
+  {
+    "question": "Why can you see your face clearly in a flat mirror, but NOT in a piece of white paper?",
+    "option1": "Paper bends light backward into space",
+    "option2": "Mirrors create their own electricity",
+    "option3": "A mirror is smooth and reflects light evenly, while paper is rough and scatters light",
+    "option4": "Paper absorbs 100% of all light",
+    "ans": 3,
+    "definition": "Smooth surfaces give regular reflection (clear image), whereas rough surfaces scatter light in many directions (diffuse reflection)."
+  },
+  {
+    "question": "When you raise your right hand in front of a flat mirror, what does your mirror image seem to do?",
+    "option1": "Shrink to ant size",
+    "option2": "Disappear completely",
+    "option3": "Turn upside down",
+    "option4": "Raise the hand on the right side, which looks like the image's left hand",
+    "ans": 4,
+    "definition": "Flat mirrors reverse front-to-back, which makes left and right appear swapped—called lateral inversion."
+  },
+  {
+    "question": "Which type of mirror curves INWARD like the inside of a spoon and can focus light or magnify your face up close?",
+    "option1": "Opaque mirror",
+    "option2": "Concave mirror",
+    "option3": "Plane mirror",
+    "option4": "Convex mirror",
+    "ans": 2,
+    "definition": "A concave mirror curves inward like a cave; it is used in flashlights, telescopes, makeup mirrors, and dentist mirrors."
+  },
+  {
+    "question": "Which type of mirror curves OUTWARD like the back of a spoon and gives a wider view in store corners or car side mirrors?",
+    "option1": "Convex mirror",
+    "option2": "Prism mirror",
+    "option3": "Plane mirror",
+    "option4": "Concave mirror",
+    "ans": 1,
+    "definition": "A convex mirror bulges outward, reflecting light from a wide area so drivers and storekeepers can see more around corners."
+  },
+  {
+    "question": "Which tool uses two slanted mirrors inside a tube so you can see over a wall or from a submarine?",
+    "option1": "Megaphone",
+    "option2": "Stethoscope",
+    "option3": "Thermometer",
+    "option4": "Periscope",
+    "ans": 4,
+    "definition": "A periscope bounces light off two mirrors angled at 45 degrees so you can peek over obstacles."
+  },
+  {
+    "question": "Why does a drinking straw look bent or broken when placed in a glass of water?",
+    "option1": "The glass acts like a magnet",
+    "option2": "Gravity pulls the bottom of the straw sideways",
+    "option3": "Refraction bends the light rays as they move from water into air",
+    "option4": "Water softens plastic instantly",
+    "ans": 3,
+    "definition": "Light changes speed and bends when passing between water and air—this bending of light is called refraction."
+  },
+  {
+    "question": "Why does a swimming pool often look shallower from the edge than it really is?",
+    "option1": "Light refracts (bends) when leaving the water and entering the air",
+    "option2": "Pool water shrinks at the bottom",
+    "option3": "The Sun pushes the tiles upward",
+    "option4": "Shadows make water thicker",
+    "ans": 1,
+    "definition": "Refraction bends light from the pool bottom toward our eyes, making the floor appear higher than its true depth."
+  },
+  {
+    "question": "Which transparent piece of glass bends parallel light rays together at a focal point, like in a magnifying glass?",
+    "option1": "Opaque brick",
+    "option2": "Convex lens",
+    "option3": "Concave lens",
+    "option4": "Flat windowpane",
+    "ans": 2,
+    "definition": "A convex lens is thicker in the middle than at the edges and converges light rays, magnifying close objects."
+  },
+  {
+    "question": "Which type of lens is thinner in the middle and spreads light rays apart, often used in glasses for nearsightedness?",
+    "option1": "Plane mirror",
+    "option2": "Concave lens",
+    "option3": "Convex lens",
+    "option4": "Triangular prism",
+    "ans": 2,
+    "definition": "A concave lens curves inward and diverges light rays, helping nearsighted eyes focus distant objects clearly."
+  },
+  {
+    "question": "What happens when white sunlight passes through a triangular glass prism?",
+    "option1": "It splits into the colors of the rainbow",
+    "option2": "It freezes the glass",
+    "option3": "It turns into loud music",
+    "option4": "It turns completely black",
+    "ans": 1,
+    "definition": "Different colors of light bend by slightly different amounts in a prism, spreading white light into a spectrum."
+  },
+  {
+    "question": "In order from top to bottom (or longest to shortest wavelength), what are the seven classic rainbow colors (ROYGBIV)?",
+    "option1": "Red, Pink, Brown, Green, Black, White, Gray",
+    "option2": "Violet, Red, Blue, Yellow, Green, Orange, Indigo",
+    "option3": "Red, Orange, Yellow, Green, Blue, Indigo, Violet",
+    "option4": "White, Yellow, Red, Blue, Green, Black, Violet",
+    "ans": 3,
+    "definition": "ROYGBIV helps us remember the seven spectrum colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet."
+  },
+  {
+    "question": "What acts like millions of tiny prisms in the sky to create a real rainbow after a rainstorm?",
+    "option1": "Dry dust particles",
+    "option2": "Magnetic clouds",
+    "option3": "Wind currents",
+    "option4": "Raindrops suspended in the air",
+    "ans": 4,
+    "definition": "Sunlight enters raindrops, refracts, reflects off the back of each drop, and refracts again to form a rainbow."
+  },
+  {
+    "question": "Why does a ripe red apple look red in white sunlight?",
+    "option1": "White light only contains red rays",
+    "option2": "It creates red paint inside the skin",
+    "option3": "It reflects red light to our eyes and absorbs the other colors",
+    "option4": "It absorbs only red light and glows blue",
+    "ans": 3,
+    "definition": "An object's color comes from the light wavelengths it reflects; the apple absorbs other colors and reflects red."
+  },
+  {
+    "question": "Why do white T-shirts keep you cooler on a sunny summer day than black T-shirts?",
+    "option1": "White reflects most sunlight, while black absorbs most sunlight and turns it into heat",
+    "option2": "White cloth blocks gravity",
+    "option3": "Black cloth weighs ten times more",
+    "option4": "White cloth blows cold wind",
+    "ans": 1,
+    "definition": "Light-colored surfaces reflect light energy away, while dark surfaces absorb almost all colors and warm up faster."
+  },
+  {
+    "question": "What are the three primary colors of LIGHT (additive colors) used in TV and phone screens?",
+    "option1": "Orange, purple, and brown",
+    "option2": "Red, green, and blue",
+    "option3": "Red, yellow, and blue",
+    "option4": "Black, white, and gray",
+    "ans": 2,
+    "definition": "TV and tablet pixels mix tiny red, green, and blue lights in different amounts to create millions of colors—all three together make white light."
+  },
+  {
+    "question": "Which part of the human eye controls how much light enters, like the shutter of a camera?",
+    "option1": "Eardrum",
+    "option2": "Fingernail",
+    "option3": "Tongue",
+    "option4": "Iris and pupil",
+    "ans": 4,
+    "definition": "The colored iris widens or narrows the black pupil opening to let in more light in the dark or less in bright sun."
+  },
+  {
+    "question": "Where at the back of the human eye do light rays focus to send signals to the brain?",
+    "option1": "Earlobe",
+    "option2": "Cornea",
+    "option3": "Eyebrow",
+    "option4": "Retina",
+    "ans": 4,
+    "definition": "The retina is lined with light-sensing cells that turn light images into electrical signals for the optic nerve and brain."
+  },
+  {
+    "question": "What causes ALL sounds?",
+    "option1": "Back-and-forth vibrations",
+    "option2": "Still, frozen air",
+    "option3": "Invisible magnets",
+    "option4": "Bright colors",
+    "ans": 1,
+    "definition": "Whenever an object vibrates—like a guitar string, drumhead, or your vocal cords—it pushes nearby particles to make sound waves."
+  },
+  {
+    "question": "Can sound travel through empty outer space where there is no air?",
+    "option1": "Yes, sound travels fastest in empty space",
+    "option2": "Only loud drum sounds travel in space",
+    "option3": "No, sound needs matter (solid, liquid, or gas) to travel",
+    "option4": "Sound turns into light in space",
+    "ans": 3,
+    "definition": "Sound travels by bumping particles into each other. Because outer space is a vacuum with almost no particles, space is silent."
+  },
+  {
+    "question": "Through which state of matter does sound generally travel the FASTEST?",
+    "option1": "Smoke clouds",
+    "option2": "Solids, such as steel or wood",
+    "option3": "Outer space vacuum",
+    "option4": "Gases, such as air",
+    "ans": 2,
+    "definition": "Particles in solids are packed closest together, so vibrations pass from one particle to the next very quickly."
+  },
+  {
+    "question": "Why can you hear a distant train coming sooner if you safely listen near a wooden fence or metal rail (without getting near tracks) than through the air?",
+    "option1": "Air stops sound after ten meters",
+    "option2": "Sound travels faster through solids than through air",
+    "option3": "Ears only hear solids",
+    "option4": "Trains only vibrate metal, not air",
+    "ans": 2,
+    "definition": "Vibrations travel several times faster through solid materials than through gases like air."
+  },
+  {
+    "question": "What do we call how HIGH or LOW a musical sound is (like a squeaky whistle vs. a deep tuba)?",
+    "option1": "Pitch",
+    "option2": "Echo",
+    "option3": "Shadow",
+    "option4": "Volume",
+    "ans": 1,
+    "definition": "Pitch describes whether a sound is high or low and depends on how fast the source is vibrating (frequency)."
+  },
+  {
+    "question": "What kind of vibration makes a HIGH-pitched sound like a bird chirp?",
+    "option1": "Zero vibrations",
+    "option2": "Dark vibrations",
+    "option3": "Very slow vibrations",
+    "option4": "Fast vibrations (high frequency)",
+    "ans": 4,
+    "definition": "Higher frequency—more vibrations per second—produces a higher-pitched sound."
+  },
+  {
+    "question": "What unit is used to measure frequency (how many sound vibrations happen each second)?",
+    "option1": "Volt",
+    "option2": "Meter",
+    "option3": "Hertz (Hz)",
+    "option4": "Gram",
+    "ans": 3,
+    "definition": "One Hertz equals one complete vibration per second. High-pitched notes have high frequencies in Hertz."
+  },
+  {
+    "question": "How can you make a guitar string produce a HIGHER pitch?",
+    "option1": "Pluck it gently in the dark",
+    "option2": "Press it down to make the vibrating part shorter, or tighten the string",
+    "option3": "Loosen the string completely",
+    "option4": "Make the string much thicker",
+    "ans": 2,
+    "definition": "Shorter, tighter, and thinner strings vibrate faster, creating higher-pitched notes."
+  },
+  {
+    "question": "Why does a big bass drum make a lower-pitched sound than a small bongo drum?",
+    "option1": "Big drums absorb all high air",
+    "option2": "Its drumhead never moves",
+    "option3": "Its larger drumhead vibrates more slowly",
+    "option4": "Small drums use electricity",
+    "ans": 3,
+    "definition": "Larger instruments vibrate more slowly (lower frequency), producing deeper, lower-pitched sounds."
+  },
+  {
+    "question": "What do we call how LOUD or SOFT a sound is?",
+    "option1": "Refraction",
+    "option2": "Spectrum",
+    "option3": "Pitch",
+    "option4": "Volume (loudness)",
+    "ans": 4,
+    "definition": "Volume depends on the size (amplitude) of the vibrations—bigger vibrations push air harder and sound louder."
+  },
+  {
+    "question": "What unit is used to measure the loudness (volume) of sounds?",
+    "option1": "Decibel (dB)",
+    "option2": "Newton",
+    "option3": "Kilogram",
+    "option4": "Celsius",
+    "ans": 1,
+    "definition": "Sound loudness is measured in decibels (dB). A whisper is around 30 dB, while a rock concert can top 110 dB."
+  },
+  {
+    "question": "What happens when you pluck a rubber band HARDER without changing its length?",
+    "option1": "The pitch jumps two octaves higher",
+    "option2": "The sound gets louder because the vibrations are bigger, while the pitch stays about the same",
+    "option3": "The sound stops completely",
+    "option4": "The rubber band stops vibrating",
+    "ans": 2,
+    "definition": "Plucking harder increases the amplitude (size) of the vibration, making it louder, without changing the vibration speed."
+  },
+  {
+    "question": "What is an echo?",
+    "option1": "A silent vibration inside water",
+    "option2": "A sound wave speeding through glass",
+    "option3": "A rainbow made of music",
+    "option4": "A reflected sound wave bouncing back to your ears",
+    "ans": 4,
+    "definition": "When sound waves hit a hard, flat surface like a cliff or gym wall and bounce back, you hear an echo."
+  },
+  {
+    "question": "Why do movie theaters and recording studios put thick curtains, carpets, and foam panels on their walls?",
+    "option1": "Soft walls make sound bounce louder",
+    "option2": "Foam turns sound into light",
+    "option3": "Soft materials absorb sound waves and prevent annoying echoes",
+    "option4": "Curtains attract electricity",
+    "ans": 3,
+    "definition": "Soft, bumpy materials trap sound vibrations instead of reflecting them, keeping sound clear."
+  },
+  {
+    "question": "How do bats and dolphins find food and objects in the dark using sound?",
+    "option1": "Echolocation—sending out sounds and listening to the returning echoes",
+    "option2": "Waiting for thunder",
+    "option3": "Using magnetic compasses in their wings",
+    "option4": "Shining laser beams from their ears",
+    "ans": 1,
+    "definition": "Bats and dolphins emit high-pitched clicks or calls and judge distance and shape from the echoes that bounce back."
+  },
+  {
+    "question": "What technology do ships and submarines use underwater to map the ocean floor with sound echoes?",
+    "option1": "Sonar",
+    "option2": "Telescope",
+    "option3": "Barometer",
+    "option4": "Prism",
+    "ans": 1,
+    "definition": "Sonar sends sound pulses through water and measures how long the echoes take to bounce back from the seafloor or objects."
+  },
+  {
+    "question": "Which thin membrane inside your ear vibrates first when sound waves travel down the ear canal?",
+    "option1": "Pupil",
+    "option2": "Retina",
+    "option3": "Kneecap",
+    "option4": "Eardrum",
+    "ans": 4,
+    "definition": "Sound waves hit the eardrum and make it vibrate, passing those tiny movements to three tiny ear bones."
+  },
+  {
+    "question": "What are the three tiny bones in the middle ear that pass vibrations along (hammer, anvil, stirrup)?",
+    "option1": "Ribs",
+    "option2": "Vertebrae",
+    "option3": "Ossicles",
+    "option4": "Tendons",
+    "ans": 3,
+    "definition": "The ossicles are the smallest bones in the human body, amplifying eardrum vibrations into the inner ear."
+  },
+  {
+    "question": "Which spiral-shaped part of the inner ear turns sound vibrations into nerve signals for the brain?",
+    "option1": "Lung",
+    "option2": "Cochlea",
+    "option3": "Cornea",
+    "option4": "Iris",
+    "ans": 2,
+    "definition": "The snail-shaped cochlea is filled with fluid and tiny hair cells that detect vibrations and signal the auditory nerve."
+  },
+  {
+    "question": "Why should kids avoid listening to headphones at maximum volume?",
+    "option1": "Loud music breaks the plastic wires",
+    "option2": "Very loud sounds can permanently damage the delicate hair cells inside the ear",
+    "option3": "Headphones attract lightning indoors",
+    "option4": "Loud sounds shrink your eyes",
+    "ans": 2,
+    "definition": "Protecting your ears by keeping volume moderate prevents permanent hearing loss."
+  },
+  {
+    "question": "Why do you hear a firework's boom a second or two AFTER you see the bright flash in the sky?",
+    "option1": "Sound waits for smoke to clear",
+    "option2": "Fireworks explode twice every time",
+    "option3": "Light starts before the fuse is lit",
+    "option4": "Light travels nearly a million times faster than sound in air",
+    "ans": 4,
+    "definition": "The flash of light reaches your eyes almost instantly, while the sound wave takes about 3 seconds per kilometer to reach your ears."
+  },
+  {
+    "question": "In a xylophone, which wooden or metal bar makes the HIGHEST-pitched note?",
+    "option1": "The shortest bar",
+    "option2": "The heaviest bar",
+    "option3": "The thickest bar",
+    "option4": "The longest bar",
+    "ans": 1,
+    "definition": "Shorter bars vibrate faster when struck, producing higher-pitched musical notes."
+  },
+  {
+    "question": "How can you make a half-full glass bottle play a different note when you blow across the top versus tap it with a spoon?",
+    "option1": "Water turns into air when tapped",
+    "option2": "Glass only makes noise on weekends",
+    "option3": "Blowing vibrates the air column above the water, while tapping vibrates the glass and water",
+    "option4": "Blowing freezes the glass",
+    "ans": 3,
+    "definition": "More water leaves a shorter air column (higher note when blown), but makes the bottle heavier to vibrate (lower note when tapped)!"
+  },
+  {
+    "question": "What part of your throat vibrates when you hum or speak?",
+    "option1": "Teeth",
+    "option2": "Eardrums",
+    "option3": "Vocal cords",
+    "option4": "Eyelashes",
+    "ans": 3,
+    "definition": "Air from your lungs passes between your vocal cords, making them vibrate to produce your voice."
+  },
+  {
+    "question": "Why does a spoon look slightly bigger when you see it behind a round jar of water?",
+    "option1": "The curved jar of water acts like a convex magnifying lens",
+    "option2": "Water stretches steel molecules",
+    "option3": "Air inside the spoon expands",
+    "option4": "Glass creates shadows on the spoon",
+    "ans": 1,
+    "definition": "A curved glass filled with water bends light rays inward just like a magnifying glass."
+  },
+  {
+    "question": "Which of these is an example of an object that BOTH makes light AND makes heat?",
+    "option1": "A flat mirror",
+    "option2": "A wooden ruler",
+    "option3": "A glass marble",
+    "option4": "A burning candle flame",
+    "ans": 4,
+    "definition": "A candle flame glows brightly with light and gives off warmth at the same time."
+  },
+  {
+    "question": "What kind of wave is a sound wave in air?",
+    "option1": "An electromagnetic wave like X-rays",
+    "option2": "A longitudinal (compression) wave that pushes particles back and forth",
+    "option3": "A solid rock wave",
+    "option4": "A magnetic field wave",
+    "ans": 2,
+    "definition": "Sound waves travel as alternating compressions (squished air) and rarefactions (spread-out air) moving forward."
+  },
+  {
+    "question": "What kind of wave is visible light?",
+    "option1": "A gravity rope",
+    "option2": "A sound vibration needing air",
+    "option3": "An electromagnetic wave that can travel even through empty space",
+    "option4": "A water splash wave",
+    "ans": 3,
+    "definition": "Light is an electromagnetic wave—just like radio waves and X-rays—so it needs no air to travel from the Sun to Earth."
+  },
+  {
+    "question": "Why are bicycle reflectors made with tiny angled mirrors inside plastic?",
+    "option1": "To bounce car headlight beams straight back toward drivers so cyclists are seen at night",
+    "option2": "To play warning music",
+    "option3": "To make the bicycle lighter",
+    "option4": "To absorb all car lights into darkness",
+    "ans": 1,
+    "definition": "Retroreflectors bounce incoming light back toward its source, helping keep riders safe in the dark."
+  },
+  {
+    "question": "What happens if you shine a flashlight straight at a black velvet cloth?",
+    "option1": "The cloth becomes transparent",
+    "option2": "All of the light bounces off like a mirror",
+    "option3": "A rainbow shoots out the back",
+    "option4": "Almost all of the light is absorbed by the cloth",
+    "ans": 4,
+    "definition": "Black, rough surfaces absorb nearly all visible wavelengths of light instead of reflecting them."
+  },
+  {
+    "question": "Why do astronauts on a spacewalk use radios built into their helmets to talk to each other?",
+    "option1": "Helmets make voices too loud without radios",
+    "option2": "Space is a vacuum with no air for sound waves, while radio waves travel through space",
+    "option3": "Astronauts cannot move their mouths in space",
+    "option4": "Radio waves are slower than walking",
+    "ans": 2,
+    "definition": "Helmets hold air inside, and radio equipment sends their voice signals across empty space as electromagnetic waves."
+  },
+  {
+    "question": "Which instrument can turn sound waves into visible wavy lines on a screen so scientists can study pitch and volume?",
+    "option1": "Magnifying glass",
+    "option2": "Compass",
+    "option3": "Oscilloscope",
+    "option4": "Barometer",
+    "ans": 3,
+    "definition": "An oscilloscope displays sound waves visually: tall waves show high volume, and closely packed waves show high pitch."
+  },
+  {
+    "question": "On a sound wave picture, what does the HEIGHT (amplitude) of the wave tell you?",
+    "option1": "Whether light is shining",
+    "option2": "What color the instrument is",
+    "option3": "How cold the air is",
+    "option4": "How loud the sound is",
+    "ans": 4,
+    "definition": "Larger wave amplitude means stronger vibrations and a louder sound."
+  },
+  {
+    "question": "On a sound wave picture, what does closely packed waves (high frequency) mean?",
+    "option1": "A high-pitched sound",
+    "option2": "A low-pitched bass sound",
+    "option3": "A very quiet sound",
+    "option4": "No sound at all",
+    "ans": 1,
+    "definition": "More wave crests passing each second means higher frequency, which our ears hear as a higher pitch."
+  },
+  {
+    "question": "What happens when two different light beams—red and green—shine onto the same white wall?",
+    "option1": "The red and green lights turn into blue",
+    "option2": "Our eyes see yellow light where they overlap",
+    "option3": "The beams bounce away in fear",
+    "option4": "The wall turns pitch black",
+    "ans": 2,
+    "definition": "Mixing red and green light (additive color mixing) stimulates our eye sensors to see bright yellow!"
+  },
+  {
+    "question": "Why can a green leaf look almost black when placed under pure red light in a dark room?",
+    "option1": "Eyes stop working in red light",
+    "option2": "A green leaf absorbs red light and has no green light to reflect",
+    "option3": "Leaves turn to charcoal in red rooms",
+    "option4": "Red light makes chlorophyll invisible",
+    "ans": 2,
+    "definition": "Green pigments reflect green light and absorb red light, so under pure red light almost nothing reflects back to your eye."
+  },
+  {
+    "question": "What are the tiny light-sensitive parts of a camera that act like the retina of the eye?",
+    "option1": "Carry strap",
+    "option2": "Tripod leg",
+    "option3": "Lens cap",
+    "option4": "Image sensor (or film)",
+    "ans": 4,
+    "definition": "Just as the retina captures light in your eye, a digital camera's sensor captures focused light to save a photo."
+  },
+  {
+    "question": "Which optical tool uses lenses or mirrors to make very distant stars and planets look closer and brighter?",
+    "option1": "Telescope",
+    "option2": "Megaphone",
+    "option3": "Microscope",
+    "option4": "Tuning fork",
+    "ans": 1,
+    "definition": "A telescope gathers faraway light using lenses or curved mirrors so astronomers can study planets, moons, and galaxies."
+  },
+  {
+    "question": "Which optical tool uses lenses to make tiny unseen cells and bacteria look hundreds of times bigger?",
+    "option1": "Periscope",
+    "option2": "Telescope",
+    "option3": "Microscope",
+    "option4": "Binoculars",
+    "ans": 3,
+    "definition": "A microscope uses convex lenses to magnify microscopic objects right on a glass slide."
+  },
+  {
+    "question": "Why do ambulances often have the word AMBULANCE printed backward across their front hood?",
+    "option1": "So drivers looking in their rear-view mirror can read the word the right way around",
+    "option2": "To make the siren louder",
+    "option3": "To confuse birds flying overhead",
+    "option4": "Because painters forgot how to spell",
+    "ans": 1,
+    "definition": "Mirrors reverse text horizontally, so backward lettering appears normal and easy to read in a car's rear-view mirror."
+  },
+  {
+    "question": "What does a tuning fork do when you gently tap it against a rubber pad?",
+    "option1": "It turns into a compass",
+    "option2": "Its prongs vibrate at one steady frequency to make a pure musical pitch",
+    "option3": "It flashes bright rainbow sparks",
+    "option4": "It sucks sound out of the room",
+    "ans": 2,
+    "definition": "A tuning fork is engineered to vibrate at an exact frequency (like 440 Hz for musical note A) to help tune instruments."
+  },
+  {
+    "question": "If you touch a ringing tuning fork lightly to the surface of a bowl of water, what do you see?",
+    "option1": "The water freezes solid instantly",
+    "option2": "The fork melts into liquid metal",
+    "option3": "Ripples and tiny splashes caused by the fork's rapid vibrations",
+    "option4": "The water turns bright green",
+    "ans": 3,
+    "definition": "Water makes the invisible vibrations of a sounding tuning fork easy to see with ripples and splashes."
+  },
+  {
+    "question": "What is ultrasound?",
+    "option1": "Thunder from distant planets",
+    "option2": "Sound waves that only travel through fire",
+    "option3": "Light beams inside X-rays",
+    "option4": "Sound waves with a pitch too high for human ears to hear",
+    "ans": 4,
+    "definition": "Humans hear roughly 20 to 20,000 Hz; sounds above 20,000 Hz are called ultrasound and are used by bats and medical scanners."
+  },
+  {
+    "question": "How do doctors use harmless ultrasound waves in hospitals?",
+    "option1": "To bake food in the cafeteria",
+    "option2": "To charge ambulance batteries",
+    "option3": "To change eye color",
+    "option4": "To create safe moving pictures of babies or organs inside the body using echoes",
+    "ans": 4,
+    "definition": "Medical ultrasound bounces high-frequency sound waves inside the body to build safe images without X-rays."
+  },
+  {
+    "question": "Why does a megaphone (cone-shaped horn) help someone's voice carry farther across a playground?",
+    "option1": "It freezes air molecules in a line",
+    "option2": "It funnels and aims the sound waves in one direction instead of letting them spread everywhere",
+    "option3": "It changes voice pitch into light",
+    "option4": "It uses batteries to double gravity",
+    "ans": 2,
+    "definition": "A megaphone directs sound waves forward in a narrower beam so more sound energy reaches distant listeners."
+  },
+  {
+    "question": "Why does a flat clear glass windowpane NOT spread sunlight into a rainbow on your floor like a triangular prism does?",
+    "option1": "Its two sides are parallel, so colors bend back together as they exit",
+    "option2": "Flat glass turns white light into sound",
+    "option3": "Window glass is opaque to rainbows",
+    "option4": "Sunlight loses all colors indoors",
+    "ans": 1,
+    "definition": "A flat pane bends light when entering and bends it right back by the opposite amount when exiting, keeping colors together."
+  },
+  {
+    "question": "Which of these animals can hear much HIGHER-pitched sounds than humans?",
+    "option1": "Only jellyfish",
+    "option2": "Only earthworms",
+    "option3": "Dogs and bats",
+    "option4": "Rocks and seashells",
+    "ans": 3,
+    "definition": "Dogs hear whistles above human range, and bats hear ultra-high echoes up to 100,000 Hz or more."
+  },
+  {
+    "question": "What happens when sound waves hit an open window and go outside?",
+    "option1": "They keep traveling through the outdoor air and spread out, getting quieter with distance",
+    "option2": "They turn into visible shadows",
+    "option3": "They bounce off the airless sky",
+    "option4": "They speed up to light speed",
+    "ans": 1,
+    "definition": "Sound energy spreads out over a larger area as it travels away from the source, so it sounds quieter farther away."
+  },
+  {
+    "question": "Why do firefighters and rescue workers wear bright fluorescent vests with shiny silver reflective strips?",
+    "option1": "To absorb all light and hide in shadows",
+    "option2": "To keep magnets from sticking",
+    "option3": "So headlights reflect brightly off the strips, making workers easy to see at night",
+    "option4": "To block radio signals",
+    "ans": 3,
+    "definition": "Reflective strips bounce car lights back to drivers, dramatically improving nighttime visibility and safety."
+  },
+  {
+    "question": "What is bioluminescence?",
+    "option1": "Light reflected off a bathroom mirror",
+    "option2": "Light produced naturally inside a living creature, like a firefly or deep-sea anglerfish",
+    "option3": "Electricity stored inside a battery",
+    "option4": "Rainbows formed over oceans",
+    "ans": 2,
+    "definition": "Bioluminescence is living light—chemical reactions inside creatures like glowworms, fireflies, and jellyfish give off cool light."
+  },
+  {
+    "question": "Why does a shadow have the same basic outline shape as the object blocking the light?",
+    "option1": "Objects leave magnetic footprints",
+    "option2": "Shadows copy paint colors from the object",
+    "option3": "Air carves out the wall behind objects",
+    "option4": "Light travels in straight lines past the edges of the object",
+    "ans": 4,
+    "definition": "Straight light rays blocked by the object create an outline matching the object's silhouette."
+  },
+  {
+    "question": "If two flashlights shine on one toy bear from two different angles, how many shadows does the bear cast?",
+    "option1": "One rainbow shadow",
+    "option2": "Always ten shadows",
+    "option3": "Zero shadows",
+    "option4": "Two shadows, one from each light source",
+    "ans": 4,
+    "definition": "Each light source sends straight rays from its own direction, so the toy blocks each beam and forms two shadows."
+  },
+  {
+    "question": "What do we call the darkest inner part of a shadow where ALL light from a source is blocked?",
+    "option1": "Umbra",
+    "option2": "Prism",
+    "option3": "Amplitude",
+    "option4": "Spectrum",
+    "ans": 1,
+    "definition": "The umbra is the completely dark center of a shadow, while the softer, lighter outer edge is called the penumbra."
+  },
+  {
+    "question": "Which sound is likely to be around 30 decibels—very soft and gentle?",
+    "option1": "A thunderclap right overhead",
+    "option2": "A quiet whisper in a library",
+    "option3": "A fire truck siren up close",
+    "option4": "A jet engine taking off",
+    "ans": 2,
+    "definition": "A soft whisper measures roughly 25–30 dB, whereas sirens and jet engines are well over 110 dB."
+  },
+  {
+    "question": "What happens to the pitch of a siren on a fast-moving ambulance as it zooms TOWARD you versus AWAY from you?",
+    "option1": "It changes into flashing light",
+    "option2": "It stays lower while coming closer",
+    "option3": "It sounds slightly higher as it approaches and lower after it passes",
+    "option4": "It becomes completely silent while moving",
+    "ans": 3,
+    "definition": "Called the Doppler effect, sound waves get bunched closer together in front of a moving siren (higher pitch) and stretched out behind it (lower pitch)."
+  },
+  {
+    "question": "Why do optical fibers (thin glass strands) carry internet data so fast across oceans?",
+    "option1": "They use shouting sound waves",
+    "option2": "They spin tiny copper magnets",
+    "option3": "They send pulses of laser light bouncing inside thin clear glass tubes",
+    "option4": "They pump water through wires",
+    "ans": 3,
+    "definition": "Fiber-optic cables trap pulses of light inside ultra-clear glass using total internal reflection, carrying huge data at near-light speed."
+  },
+  {
+    "question": "Which kind of invisible light from the Sun causes sunburn if you stay out without sunscreen or shade?",
+    "option1": "Ultraviolet (UV) light",
+    "option2": "Radio music waves",
+    "option3": "Sound waves",
+    "option4": "Echo waves",
+    "ans": 1,
+    "definition": "Ultraviolet (UV) rays have shorter wavelengths than violet light and can harm skin and eyes if unprotected."
+  },
+  {
+    "question": "Which kind of invisible light do TV remote controls usually send to change channels?",
+    "option1": "Ultraviolet rays",
+    "option2": "Infrared light",
+    "option3": "Thunder waves",
+    "option4": "X-rays",
+    "ans": 2,
+    "definition": "Most TV remotes blink invisible infrared light pulses to send commands to the TV sensor."
+  },
+  {
+    "question": "How does a kaleidoscope make pretty repeating patterns inside a tube?",
+    "option1": "Magnets paint the glass",
+    "option2": "Tiny screens play cartoons inside",
+    "option3": "Water boils colored dye",
+    "option4": "Mirrors angled inside reflect colorful beads over and over",
+    "ans": 4,
+    "definition": "Two or three mirrors inside a kaleidoscope reflect light from colored bits repeatedly to create symmetrical patterns."
+  },
+  {
+    "question": "Why does a diamond sparkle so brightly compared to plain window glass?",
+    "option1": "Diamonds are made of liquid water",
+    "option2": "Diamond bends and reflects light strongly inside its angled cut faces",
+    "option3": "Diamonds hold AA batteries inside",
+    "option4": "Diamonds glow in pitch darkness",
+    "ans": 2,
+    "definition": "Diamonds have a high refractive index, bending light strongly and bouncing rainbow sparkles back to your eyes."
+  },
+  {
+    "question": "When you speak into a cup-and-string telephone pulled tight, how does your voice reach your friend's cup?",
+    "option1": "Sound vibrations travel along the tight string from your cup to your friend's cup",
+    "option2": "Static lightning jumps across the yard",
+    "option3": "Echoes bounce off the clouds",
+    "option4": "Air blows inside the solid thread",
+    "ans": 1,
+    "definition": "Your voice vibrates the bottom of your cup, sending mechanical vibrations down the taut string to vibrate your friend's cup."
+  },
+  {
+    "question": "What happens if the string on a cup-and-string telephone goes loose and saggy?",
+    "option1": "The sound gets ten times louder",
+    "option2": "The pitch turns into music",
+    "option3": "The string glows bright orange",
+    "option4": "The sound becomes very faint or stops because vibrations do not travel well down a loose string",
+    "ans": 4,
+    "definition": "A string must be stretched tight so vibrations pass smoothly from one cup to the other."
+  },
+  {
+    "question": "Which part of a drum actually vibrates to produce sound when hit with a drumstick?",
+    "option1": "The floor under your shoes",
+    "option2": "Only the metal screws",
+    "option3": "The stretched drumhead (membrane) and the air inside",
+    "option4": "Only the paint on the outside",
+    "ans": 3,
+    "definition": "Striking the drumhead sets it vibrating rapidly, pushing the surrounding air into sound waves."
+  },
+  {
+    "question": "Why do astronauts wear dark gold-tinted visors on their spacewalk helmets?",
+    "option1": "To hear sounds in empty space",
+    "option2": "To help compasses point north",
+    "option3": "To reflect blinding sunlight and block harmful ultraviolet rays",
+    "option4": "To see through solid metal walls",
+    "ans": 3,
+    "definition": "Without Earth's atmosphere to filter sunlight, space sunlight is intensely bright, so reflective visors protect astronauts' eyes."
+  },
+  {
+    "question": "What do you call a material that lets almost NO light pass through, casting a crisp dark shadow?",
+    "option1": "Opaque material",
+    "option2": "Transparent material",
+    "option3": "Refracting material",
+    "option4": "Translucent material",
+    "ans": 1,
+    "definition": "Opaque materials block light completely, creating clear shadows behind them."
+  },
+  {
+    "question": "What happens when light hits a clear glass lens in a magnifying glass held under sunlight?",
+    "option1": "The lens splits light into freezing shadows",
+    "option2": "The lens bounces 100% of sunlight back to space",
+    "option3": "The glass turns black",
+    "option4": "The convex lens bends light rays together to one bright hot focal point",
+    "ans": 4,
+    "definition": "A convex magnifying lens converges sunlight onto a tiny focal spot—never aim it at eyes or dry leaves without adult supervision!"
+  },
+  {
+    "question": "Why does the sky usually look bright blue during a clear sunny day?",
+    "option1": "Outer space is filled with blue water",
+    "option2": "Air molecules scatter short blue light waves from sunlight in all directions",
+    "option3": "The Sun only shines blue rays at noon",
+    "option4": "Oceans reflect blue paint onto clouds",
+    "ans": 2,
+    "definition": "Sunlight contains all rainbow colors, and tiny nitrogen and oxygen molecules scatter blue wavelengths much more than red ones (Rayleigh scattering)."
+  },
+  {
+    "question": "Why do sunrises and sunsets often paint the sky orange, pink, and red?",
+    "option1": "The Sun cools down into a red coal every evening",
+    "option2": "Sunlight travels through thicker atmosphere near the horizon, scattering away blue light and leaving reds and oranges",
+    "option3": "Clouds catch fire at 6 PM",
+    "option4": "Moonlight mixes red paint into the sky",
+    "ans": 2,
+    "definition": "At low angles, blue light scatters away before reaching your eyes, letting longer red and orange wavelengths shine through."
+  },
+  {
+    "question": "Which color of visible light bends the MOST when passing through a glass prism?",
+    "option1": "Violet",
+    "option2": "Yellow",
+    "option3": "Red",
+    "option4": "Orange",
+    "ans": 1,
+    "definition": "Violet light has the shortest visible wavelength, so glass slows and bends it more sharply than red light."
+  },
+  {
+    "question": "Which color of visible light bends the LEAST when passing through a glass prism?",
+    "option1": "Indigo",
+    "option2": "Violet",
+    "option3": "Red",
+    "option4": "Blue",
+    "ans": 3,
+    "definition": "Red light has the longest visible wavelength, so it refracts slightly less than the other rainbow colors."
+  },
+  {
+    "question": "What is the speed of sound in ordinary room-temperature air (roughly)?",
+    "option1": "300,000 kilometers per second",
+    "option2": "10 meters per hour",
+    "option3": "1 million miles per minute",
+    "option4": "About 343 meters per second (around 1,235 km/h)",
+    "ans": 4,
+    "definition": "Sound travels roughly 343 meters each second in air—about one kilometer every three seconds!"
+  },
+  {
+    "question": "If a jet airplane flies FASTER than the speed of sound (Mach 1), what loud sound does it create?",
+    "option1": "A sonic boom",
+    "option2": "A silent rainbow",
+    "option3": "An ultrasonic whisper",
+    "option4": "A magnetic thunderbolt",
+    "ans": 1,
+    "definition": "Flying faster than sound piles air pressure waves into a shock wave that reaches people below as a loud sonic boom."
+  },
+  {
+    "question": "How can you estimate how many kilometers away a lightning strike happened after seeing the flash?",
+    "option1": "Look at a thermometer",
+    "option2": "Count the seconds until you hear thunder and divide by 3",
+    "option3": "Multiply the seconds by 100",
+    "option4": "Spin a compass three times",
+    "ans": 2,
+    "definition": "Because sound takes about 3 seconds to travel 1 kilometer through air, dividing the thunder delay by 3 gives the rough distance in km!"
+  },
+  {
+    "question": "Why do large empty gymnasiums echo loudly while bedrooms with rugs and curtains do not?",
+    "option1": "Gym air carries extra electricity",
+    "option2": "Bedrooms block gravity from sound",
+    "option3": "Hard flat gym walls reflect sound waves, whereas rugs and curtains absorb them",
+    "option4": "Gym floors vibrate faster than guitars",
+    "ans": 3,
+    "definition": "Smooth hard surfaces bounce sound waves back and forth as echoes; soft fabrics soak up vibrational energy."
+  },
+  {
+    "question": "Why does sound travel FASTER in ocean water than in open air?",
+    "option1": "Fish push sound waves forward",
+    "option2": "Water is warmer than summer air everywhere",
+    "option3": "Salt creates electrical sparks",
+    "option4": "Water molecules are packed much closer together than gas molecules in air, passing vibrations faster",
+    "ans": 4,
+    "definition": "Sound moves around 1,500 meters per second in seawater—over four times faster than in air!"
+  },
+  {
+    "question": "How do whales communicate across many kilometers of dark ocean?",
+    "option1": "By flashing neon lights from their tails",
+    "option2": "By sending radio waves through rocks",
+    "option3": "By singing loud, low-pitched sound waves that travel huge distances through water",
+    "option4": "By clapping rocks together on beaches",
+    "ans": 3,
+    "definition": "Low-frequency whale songs lose very little energy in ocean water, carrying messages across entire underwater basins."
+  },
+  {
+    "question": "What happens to a mirror image if you walk 2 steps CLOSER to a flat bathroom mirror?",
+    "option1": "Your reflection also appears 2 steps closer to the mirror",
+    "option2": "Your reflection turns upside down",
+    "option3": "Your reflection runs backward 4 steps",
+    "option4": "Your reflection disappears",
+    "ans": 1,
+    "definition": "In a plane mirror, the virtual image always sits the exact same distance behind the glass as you stand in front of it."
+  },
+  {
+    "question": "What kind of mirror do dentists hold inside your mouth on a tiny handle to see teeth clearly?",
+    "option1": "A black opaque disk",
+    "option2": "A wooden spoon",
+    "option3": "A glass prism",
+    "option4": "A small concave mirror (or plane mirror) that gives a clear magnified view around corners",
+    "ans": 4,
+    "definition": "Dentists use small mirrors to reflect light onto hidden back teeth and inspect cavities closely."
+  },
+  {
+    "question": "Why does a magnifying glass NOT magnify when held far across the room from an object—often making it look upside down instead?",
+    "option1": "Glass loses all power past ten centimeters",
+    "option2": "Beyond its focal length, a convex lens flips light rays to form an inverted real image",
+    "option3": "Magnifying glasses only work outdoors",
+    "option4": "Air turns lenses into prisms",
+    "ans": 2,
+    "definition": "Hold a convex lens close for magnification; hold it farther away and rays cross, projecting an upside-down image!"
+  },
+  {
+    "question": "What is a 'luminous' object?",
+    "option1": "Any smooth mirror",
+    "option2": "An object painted white that only bounces light",
+    "option3": "An object that creates and gives off its own light, like the Sun or a glowing lamp",
+    "option4": "A dark black rock",
+    "ans": 3,
+    "definition": "Luminous objects generate their own light, while non-luminous objects (like books and the Moon) are seen only by reflected light."
+  },
+  {
+    "question": "Why can we see a wooden chair in a brightly lit classroom even though wood makes no light of its own?",
+    "option1": "Chairs absorb darkness",
+    "option2": "Light from classroom lamps or windows bounces off the chair into our eyes",
+    "option3": "Wood glows softly in every room",
+    "option4": "Our eyes shoot invisible laser beams onto the chair",
+    "ans": 2,
+    "definition": "Vision happens when light reflects off objects and enters our eyes—in total darkness with zero light, we cannot see the chair."
+  },
+  {
+    "question": "What do you see if you spin a paper disk painted with all 7 rainbow colors very fast?",
+    "option1": "Bright neon purple only",
+    "option2": "Seven separate floating stripes",
+    "option3": "Pitch black",
+    "option4": "The colors blur together and look grayish-white",
+    "ans": 4,
+    "definition": "Isaac Newton's color wheel shows that combining all rainbow colors of light blends back into white!"
+  },
+  {
+    "question": "Why do shadows have slightly blurry edges (a penumbra) when cast by a big ceiling lamp instead of a tiny pinpoint LED?",
+    "option1": "Light comes from different sides of the wide bulb, partially lighting the shadow's edge",
+    "option2": "Air blows shadows sideways",
+    "option3": "Gravity bends shadow corners",
+    "option4": "Wide bulbs turn opaque objects translucent",
+    "ans": 1,
+    "definition": "A wide light source creates a dark center (umbra) surrounded by a softer half-shadow (penumbra)."
+  },
+  {
+    "question": "How does a sundial tell time using light and shadows?",
+    "option1": "As the Sun appears to move across the sky, the stick's shadow rotates across hour markings",
+    "option2": "Magnets inside the stone tick every minute",
+    "option3": "Wind spins the needle",
+    "option4": "Water drips onto sunlight",
+    "ans": 1,
+    "definition": "Ancient sundials tracked Earth's steady rotation using the changing angle of sunlight shadows."
+  },
+  {
+    "question": "Why is a laser beam different from the light of an ordinary flashlight?",
+    "option1": "Flashlights work without electricity",
+    "option2": "Laser light is one pure color traveling in a super-narrow beam that barely spreads out",
+    "option3": "Lasers are made of frozen water",
+    "option4": "Laser light is slower than sound",
+    "ans": 2,
+    "definition": "Flashlights spread mixed white light in a wide cone; lasers emit focused single-wavelength light waves moving in step."
+  },
+  {
+    "question": "What is 'noise pollution'?",
+    "option1": "Soft bird chirps in trees",
+    "option2": "Quiet rain tapping on windows",
+    "option3": "Bright city streetlights at night",
+    "option4": "Loud, unwanted human-made sounds—like heavy traffic, sirens, or jackhammers—that disturb people and wildlife",
+    "ans": 4,
+    "definition": "Excessive loud noise can stress human hearing and confuse birds, frogs, and whales that rely on sound to communicate."
+  },
+  {
+    "question": "What is 'light pollution'?",
+    "option1": "Shadows under tall trees",
+    "option2": "Sunlight shining at noon",
+    "option3": "Excessive outdoor artificial lighting brightening the night sky and hiding stars",
+    "option4": "Dark clouds during rainstorms",
+    "ans": 3,
+    "definition": "Shielding streetlights downward cuts light pollution, helping astronomers see stars and protecting nocturnal wildlife."
+  },
+  {
+    "question": "Why do construction workers operating loud jackhammers wear padded earmuffs?",
+    "option1": "To keep magnets out of their ears",
+    "option2": "To make the jackhammer louder",
+    "option3": "To hear ultrasonic bat calls better",
+    "option4": "To absorb dangerous sound energy and protect their eardrums and inner ears",
+    "ans": 4,
+    "definition": "Hearing protection lowers decibels reaching the inner ear so loud machinery does not cause hearing loss."
+  },
+  {
+    "question": "What happens to the pitch of a bottle organ when you blow across a bottle filled almost to the top vs. an almost empty bottle?",
+    "option1": "Water stops air from vibrating",
+    "option2": "The bottle with MORE water (shorter air space) makes a HIGHER pitch when blown across",
+    "option3": "Both bottles sound identical",
+    "option4": "The empty bottle makes the highest pitch when blown",
+    "ans": 2,
+    "definition": "Blowing across the neck vibrates the air column inside—less air space (more water) vibrates faster for a higher note!"
+  },
+  {
+    "question": "What happens when you tap a glass bottle with a spoon instead of blowing across it—more water vs. less water?",
+    "option1": "The bottle with MORE water vibrates more slowly and makes a LOWER pitch when tapped",
+    "option2": "Only empty bottles vibrate",
+    "option3": "Tapping never produces sound",
+    "option4": "The fuller bottle makes a higher pitch when tapped",
+    "ans": 1,
+    "definition": "Tapping vibrates the glass and water together—adding water adds mass, slowing vibrations for a deeper note!"
+  },
+  {
+    "question": "Why can dogs hear a 'silent' dog whistle that humans standing right next to them cannot hear?",
+    "option1": "Dogs see the whistle's glow with their ears",
+    "option2": "Humans only hear sounds below 5 Hz",
+    "option3": "The whistle produces high-frequency ultrasonic waves above human hearing range",
+    "option4": "The whistle sends radio signals",
+    "ans": 3,
+    "definition": "Dogs can hear pitches up to about 45,000 Hz, well past the ~20,000 Hz upper limit of human ears."
+  },
+  {
+    "question": "Which of these animals uses super-low-frequency 'infrasound' rumbles to talk across kilometers of savanna?",
+    "option1": "Goldfish",
+    "option2": "Butterflies",
+    "option3": "Ladybugs",
+    "option4": "Elephants",
+    "ans": 4,
+    "definition": "Elephants produce deep rumbles below 20 Hz that travel through both air and ground to alert distant herd members."
+  },
+  {
+    "question": "What is a 'acoustic' guitar compared to an electric guitar?",
+    "option1": "An acoustic guitar uses laser beams instead of strings",
+    "option2": "An acoustic guitar uses a hollow wooden soundbox to amplify string vibrations naturally",
+    "option3": "An acoustic guitar only works in space",
+    "option4": "An acoustic guitar makes zero vibrations",
+    "ans": 2,
+    "definition": "The hollow body and sound hole of an acoustic guitar trap and resonate air vibrations so everyone can hear the music clearly."
+  },
+  {
+    "question": "Why does a cello or violin have a hollow wooden body with curved f-shaped holes?",
+    "option1": "To store extra bows inside while playing",
+    "option2": "To make the instrument heavier",
+    "option3": "The hollow body vibrates with the strings and amplifies the sound through the air holes",
+    "option4": "To keep magnets cool",
+    "ans": 3,
+    "definition": "Without a resonating hollow soundbox, plucked strings alone would sound tiny and quiet."
+  },
+  {
+    "question": "What happens when light passes from air into a glass of water at an angle?",
+    "option1": "It slows down and bends slightly toward the normal line",
+    "option2": "It speeds up faster than in vacuum",
+    "option3": "It turns into sound waves",
+    "option4": "It stops permanently inside the glass",
+    "ans": 1,
+    "definition": "Light moves slower in denser transparent materials like water and glass than in air, which causes refraction."
+  },
+  {
+    "question": "What is 'total internal reflection' used inside diamonds and fiber-optic internet cables?",
+    "option1": "Light passes straight through wooden walls",
+    "option2": "Light gets absorbed 100% by black paint",
+    "option3": "Light hitting an inner glass boundary at a shallow angle bounces completely back inside instead of escaping",
+    "option4": "Mirrors melt under laser beams",
+    "ans": 3,
+    "definition": "Total internal reflection keeps laser pulses bouncing cleanly down miles of hair-thin glass fiber cables!"
+  },
+  {
+    "question": "Why do puddles on a hot asphalt highway sometimes look like shimmering water from far away (a desert or road mirage)?",
+    "option1": "Asphalt melts into real ocean lakes",
+    "option2": "Cars leak blue mirrors onto roads",
+    "option3": "Clouds fall onto highways",
+    "option4": "Hot air right above the road bends (refracts) blue sky light upward toward your eyes",
+    "ans": 4,
+    "definition": "Light bends upward when passing from cooler upper air into super-hot air near the pavement, tricking our brain into seeing sky reflection like water!"
+  },
+  {
+    "question": "Why do stars twinkle at night while planets usually shine with a steadier glow?",
+    "option1": "Birds fly past every star",
+    "option2": "Thin starlight bends repeatedly as it passes through shifting pockets of warm and cool air in our atmosphere",
+    "option3": "Stars turn their switches on and off every second",
+    "option4": "Planets glow using electricity",
+    "ans": 2,
+    "definition": "Astronomers put telescopes like Hubble and Webb in space to escape Earth's swirling air so stars stop twinkling!"
+  },
+  {
+    "question": "What does a camera shutter do when you take a photograph?",
+    "option1": "It opens briefly to let light hit the camera sensor and then closes again",
+    "option2": "It creates sound echoes inside the lens",
+    "option3": "It paints colors onto the glass",
+    "option4": "It measures battery voltage",
+    "ans": 1,
+    "definition": "Fast shutter speeds freeze fast-moving soccer balls; slower shutter speeds let in more dim evening light."
+  },
+  {
+    "question": "Why do owls have huge eyes with wide pupils compared to songbirds?",
+    "option1": "Wide pupils gather as much dim moonlight and starlight as possible for night hunting",
+    "option2": "To see behind wooden walls",
+    "option3": "To reflect lasers at mice",
+    "option4": "To block daytime air",
+    "ans": 1,
+    "definition": "Nocturnal animals have large eyes and wide pupils to capture scarce photons at night."
+  },
+  {
+    "question": "How do noise-canceling headphones make airplane engines seem much quieter?",
+    "option1": "They send sound into outer space",
+    "option2": "They listen to engine noise and play an exact 'opposite' sound wave that cancels it out",
+    "option3": "They freeze air molecules outside the plane",
+    "option4": "They block gravity on eardrums",
+    "ans": 2,
+    "definition": "Destructive interference happens when a wave crest meets an equal wave trough, flattening the unwanted noise!"
+  },
+  {
+    "question": "What happens when two identical sound waves meet perfectly in step (crest meeting crest)?",
+    "option1": "They reverse direction backward",
+    "option2": "They turn into visible light",
+    "option3": "They erase each other into silence",
+    "option4": "Constructive interference makes the combined sound louder",
+    "ans": 4,
+    "definition": "Waves adding together crest-to-crest build a taller wave amplitude—louder sound!"
+  },
+  {
+    "question": "Why do stained-glass church or museum windows cast colorful patterns on the floor when sunlight shines through?",
+    "option1": "Dust turns white light into metal",
+    "option2": "Glass adds electricity to sunlight",
+    "option3": "Colored glass transmits only its own color of light and absorbs the rest",
+    "option4": "The floor shoots color up to the window",
+    "ans": 3,
+    "definition": "Red stained glass acts as a color filter, letting red wavelengths pass through while blocking other rainbow colors."
+  },
+  {
+    "question": "If you look at a yellow banana through pure BLUE transparent plastic film, what color will the banana appear?",
+    "option1": "Neon orange",
+    "option2": "Bright glowing pink",
+    "option3": "Pure snowy white",
+    "option4": "Very dark or black, because yellow reflects red and green light which the blue film blocks",
+    "ans": 4,
+    "definition": "Color filters only let their own color pass; if an object reflects none of that color, it looks dark!"
+  },
+  {
+    "question": "Which part of the human eye is the clear curved front window that bends incoming light first?",
+    "option1": "Eardrum",
+    "option2": "Cornea",
+    "option3": "Cochlea",
+    "option4": "Iris",
+    "ans": 2,
+    "definition": "Light enters through the clear cornea, passes the pupil, focuses through the eye's lens, and lands on the retina."
+  },
+  {
+    "question": "What happens inside your ear if you hear a sharp sudden POP when riding up fast in an airplane or mountain cable car?",
+    "option1": "Your eardrum breaks permanently",
+    "option2": "Sound waves turn into magnets",
+    "option3": "Air pressure equalizes across your eardrum through a tiny tube connected to your throat",
+    "option4": "Air freezes inside the cochlea",
+    "ans": 3,
+    "definition": "Swallowing or yawning opens the Eustachian tube so air pressure matches on both sides of the eardrum!"
+  },
+  {
+    "question": "Why can a trained singer in cartoons—and occasionally in real physics labs—shatter a thin crystal wineglass with one loud pure note?",
+    "option1": "Resonance—matching the glass's exact natural vibration frequency makes it shake violently until it cracks",
+    "option2": "Mouth air blows like a hurricane",
+    "option3": "Sound turns glass into water",
+    "option4": "Singing heats the glass to 1,000°C",
+    "ans": 1,
+    "definition": "Every object has a natural frequency; matching it with strong sound waves builds bigger vibrations through resonance."
+  },
+  {
+    "question": "What does a microphone do when someone sings into it on stage?",
+    "option1": "It turns electricity into glowing light",
+    "option2": "It slows sound down to walking speed",
+    "option3": "It blocks all echoes in the room",
+    "option4": "It converts sound vibrations into tiny electrical signals",
+    "ans": 4,
+    "definition": "A microphone is the opposite of a speaker: sound waves vibrate a diaphragm to create matching electrical waves."
+  },
+  {
+    "question": "Why do theater spotlights often use curved mirrors behind the bulb AND convex lenses in front?",
+    "option1": "To turn light into thunder",
+    "option2": "To gather light going backward and aim it forward into a bright, sharp beam on stage",
+    "option3": "To absorb stage colors",
+    "option4": "To cool actors down with wind",
+    "ans": 2,
+    "definition": "Combining a concave reflector behind the lamp with a focusing lens in front wastes almost no light."
+  },
+  {
+    "question": "What happens if you shine a flashlight straight into a pond at 90 degrees (straight down) vs. at a low slant?",
+    "option1": "Straight down enters water without bending sideways, while slanted light bends (refracts)",
+    "option2": "Water stops light straight down",
+    "option3": "Straight-down light bounces 100% back into the sky",
+    "option4": "Only red rays go straight down",
+    "ans": 1,
+    "definition": "Refraction bends light only when it crosses a boundary at an angle; head-on rays slow down without turning."
+  },
+  {
+    "question": "Why do bats sometimes fly around streetlamps or dark caves safely without bumping into walls?",
+    "option1": "They wear night-vision glasses",
+    "option2": "They use magnetic feathers",
+    "option3": "They listen to echoes of their ultrasonic chirps bouncing off walls and insects",
+    "option4": "They smell shadows",
+    "ans": 3,
+    "definition": "Echolocation gives bats an astonishingly detailed 3D 'sound picture' of obstacles and tiny flying moths."
+  },
+  {
+    "question": "Which sense organ detects light energy so our brain can build pictures of the world?",
+    "option1": "The tongue",
+    "option2": "The eyes",
+    "option3": "The ears",
+    "option4": "The nose",
+    "ans": 2,
+    "definition": "Our eyes contain specialized photoreceptor cells (rods for dim light, cones for color) that turn light into nerve signals."
+  },
+  {
+    "question": "How would you classify a clear glass window based on how light passes through it?",
+    "option1": "Magnetic",
+    "option2": "Translucent",
+    "option3": "Transparent",
+    "option4": "Opaque",
+    "ans": 3,
+    "definition": "A clear glass window is transparent because it lets almost all light pass straight through clearly."
+  },
+  {
+    "question": "Why is a clear glass window described as transparent?",
+    "option1": "Because it lets light pass straight through so food stays clearly visible",
+    "option2": "Because it stops light rays completely from passing through",
+    "option3": "Because it absorbs and blocks all light",
+    "option4": "Because it lets almost all light pass straight through clearly",
+    "ans": 4,
+    "definition": "Clear glass window (Transparent) lets almost all light pass straight through clearly, such as seeing trees outside without blur."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a clear glass window handles light?",
+    "option1": "Seeing trees outside without blur",
+    "option2": "Gift wrap held over a flashlight",
+    "option3": "Casting a crisp outdoor shade",
+    "option4": "Morning haze over a park",
+    "ans": 1,
+    "definition": "Because a clear glass window is transparent, you notice it when seeing trees outside without blur."
+  },
+  {
+    "question": "How would you classify a wooden plank based on how light passes through it?",
+    "option1": "Translucent",
+    "option2": "Transparent",
+    "option3": "Magnetic",
+    "option4": "Opaque",
+    "ans": 4,
+    "definition": "A wooden plank is opaque because it blocks all light and casts a dark shadow."
+  },
+  {
+    "question": "Why is a wooden plank described as opaque?",
+    "option1": "Because it stops every ray of light from getting through",
+    "option2": "Because it blocks all light and casts a dark shadow",
+    "option3": "Because it stops light rays completely from passing through",
+    "option4": "Because it allows sunlight to travel miles to Earth's surface cleanly",
+    "ans": 2,
+    "definition": "Wooden plank (Opaque) blocks all light and casts a dark shadow, such as a door blocking hallway light."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a wooden plank handles light?",
+    "option1": "An aquarium tank wall and water",
+    "option2": "Covering a clear glass bowl",
+    "option3": "A door blocking hallway light",
+    "option4": "Seeing distant mountains on a clear day",
+    "ans": 3,
+    "definition": "Because a wooden plank is opaque, you notice it when a door blocking hallway light."
+  },
+  {
+    "question": "How would you classify a pane of frosted glass based on how light passes through it?",
+    "option1": "Translucent",
+    "option2": "Transparent",
+    "option3": "Opaque",
+    "option4": "Magnetic",
+    "ans": 1,
+    "definition": "A pane of frosted glass is translucent because it lets some light through while scattering shapes into a blur."
+  },
+  {
+    "question": "Why is a pane of frosted glass described as translucent?",
+    "option1": "Because it blocks all light and casts a dark shadow",
+    "option2": "Because it lets almost all light pass straight through clearly",
+    "option3": "Because it lets some light through while scattering shapes into a blur",
+    "option4": "Because it lets light pass straight through so food stays clearly visible",
+    "ans": 3,
+    "definition": "Pane of frosted glass (Translucent) lets some light through while scattering shapes into a blur, such as a bathroom privacy window."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a pane of frosted glass handles light?",
+    "option1": "A bathroom privacy window",
+    "option2": "Keeping a cave pitch dark inside",
+    "option3": "Morning haze over a park",
+    "option4": "Seeing distant mountains on a clear day",
+    "ans": 1,
+    "definition": "Because a pane of frosted glass is translucent, you notice it when a bathroom privacy window."
+  },
+  {
+    "question": "How would you classify a sheet of wax paper based on how light passes through it?",
+    "option1": "Transparent",
+    "option2": "Translucent",
+    "option3": "Opaque",
+    "option4": "Magnetic",
+    "ans": 2,
+    "definition": "A sheet of wax paper is translucent because it lets softened light pass through without clear details."
+  },
+  {
+    "question": "Why is a sheet of wax paper described as translucent?",
+    "option1": "Because it allows diffused glow through while hiding crisp outlines",
+    "option2": "Because it lets almost all light pass straight through clearly",
+    "option3": "Because it blocks 100% of sunlight",
+    "option4": "Because it lets softened light pass through without clear details",
+    "ans": 4,
+    "definition": "Sheet of wax paper (Translucent) lets softened light pass through without clear details, such as baking paper held up to a lamp."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a sheet of wax paper handles light?",
+    "option1": "Wrapping leftovers tightly",
+    "option2": "Keeping a cave pitch dark inside",
+    "option3": "Seeing trees outside without blur",
+    "option4": "Baking paper held up to a lamp",
+    "ans": 4,
+    "definition": "Because a sheet of wax paper is translucent, you notice it when baking paper held up to a lamp."
+  },
+  {
+    "question": "How would you classify a cardboard box based on how light passes through it?",
+    "option1": "Opaque",
+    "option2": "Transparent",
+    "option3": "Translucent",
+    "option4": "Magnetic",
+    "ans": 1,
+    "definition": "A cardboard box is opaque because it stops light rays completely from passing through."
+  },
+  {
+    "question": "Why is a cardboard box described as opaque?",
+    "option1": "Because it blocks light completely and reflects much of it off its shiny surface",
+    "option2": "Because it contains tiny water droplets that scatter light so headlights look glowing and blurry",
+    "option3": "Because it stops light rays completely from passing through",
+    "option4": "Because it allows sunlight to travel miles to Earth's surface cleanly",
+    "ans": 3,
+    "definition": "Cardboard box (Opaque) stops light rays completely from passing through, such as a puppet theater screen frame."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a cardboard box handles light?",
+    "option1": "A door blocking hallway light",
+    "option2": "A puppet theater screen frame",
+    "option3": "An aquarium tank wall and water",
+    "option4": "Casting a solid round shadow",
+    "ans": 2,
+    "definition": "Because a cardboard box is opaque, you notice it when a puppet theater screen frame."
+  },
+  {
+    "question": "How would you classify a glass of clean tap water based on how light passes through it?",
+    "option1": "Opaque",
+    "option2": "Magnetic",
+    "option3": "Translucent",
+    "option4": "Transparent",
+    "ans": 4,
+    "definition": "A glass of clean tap water is transparent because it lets light pass through so you can see coins at the bottom of a glass."
+  },
+  {
+    "question": "Why is a glass of clean tap water described as transparent?",
+    "option1": "Because it stops every ray of light from getting through",
+    "option2": "Because it lets light pass through so you can see coins at the bottom of a glass",
+    "option3": "Because it lets some light through while scattering shapes into a blur",
+    "option4": "Because it lets almost all light pass straight through clearly",
+    "ans": 2,
+    "definition": "Glass of clean tap water (Transparent) lets light pass through so you can see coins at the bottom of a glass, such as an aquarium tank wall and water."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a glass of clean tap water handles light?",
+    "option1": "Covering a clear glass bowl",
+    "option2": "Keeping a cave pitch dark inside",
+    "option3": "An aquarium tank wall and water",
+    "option4": "Casting a crisp outdoor shade",
+    "ans": 3,
+    "definition": "Because a glass of clean tap water is transparent, you notice it when an aquarium tank wall and water."
+  },
+  {
+    "question": "How would you classify a brick wall based on how light passes through it?",
+    "option1": "Opaque",
+    "option2": "Transparent",
+    "option3": "Magnetic",
+    "option4": "Translucent",
+    "ans": 1,
+    "definition": "A brick wall is opaque because it blocks 100% of sunlight."
+  },
+  {
+    "question": "Why is a brick wall described as opaque?",
+    "option1": "Because it allows diffused glow through while hiding crisp outlines",
+    "option2": "Because it absorbs and blocks all light",
+    "option3": "Because it blocks 100% of sunlight",
+    "option4": "Because it lets some light through while scattering shapes into a blur",
+    "ans": 3,
+    "definition": "Brick wall (Opaque) blocks 100% of sunlight, such as casting a crisp outdoor shade."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a brick wall handles light?",
+    "option1": "Wrapping leftovers tightly",
+    "option2": "Casting a crisp outdoor shade",
+    "option3": "Gift wrap held over a flashlight",
+    "option4": "Seeing distant mountains on a clear day",
+    "ans": 2,
+    "definition": "Because a brick wall is opaque, you notice it when casting a crisp outdoor shade."
+  },
+  {
+    "question": "How would you classify a sheet of tissue paper based on how light passes through it?",
+    "option1": "Magnetic",
+    "option2": "Opaque",
+    "option3": "Transparent",
+    "option4": "Translucent",
+    "ans": 4,
+    "definition": "A sheet of tissue paper is translucent because it allows diffused glow through while hiding crisp outlines."
+  },
+  {
+    "question": "Why is a sheet of tissue paper described as translucent?",
+    "option1": "Because it allows diffused glow through while hiding crisp outlines",
+    "option2": "Because it lets reduced, dimmer light pass through to protect eyes",
+    "option3": "Because it lets some light through while scattering shapes into a blur",
+    "option4": "Because it absorbs and blocks all light",
+    "ans": 1,
+    "definition": "Sheet of tissue paper (Translucent) allows diffused glow through while hiding crisp outlines, such as gift wrap held over a flashlight."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a sheet of tissue paper handles light?",
+    "option1": "A door blocking hallway light",
+    "option2": "Gift wrap held over a flashlight",
+    "option3": "A puppet theater screen frame",
+    "option4": "Seeing distant mountains on a clear day",
+    "ans": 2,
+    "definition": "Because a sheet of tissue paper is translucent, you notice it when gift wrap held over a flashlight."
+  },
+  {
+    "question": "How would you classify a sheet of clear plastic wrap based on how light passes through it?",
+    "option1": "Transparent",
+    "option2": "Magnetic",
+    "option3": "Translucent",
+    "option4": "Opaque",
+    "ans": 1,
+    "definition": "A sheet of clear plastic wrap is transparent because it lets light pass straight through so food stays clearly visible."
+  },
+  {
+    "question": "Why is a sheet of clear plastic wrap described as transparent?",
+    "option1": "Because it blocks light completely and reflects much of it off its shiny surface",
+    "option2": "Because it blocks 100% of sunlight",
+    "option3": "Because it lets light pass straight through so food stays clearly visible",
+    "option4": "Because it blocks all light and casts a dark shadow",
+    "ans": 3,
+    "definition": "Sheet of clear plastic wrap (Transparent) lets light pass straight through so food stays clearly visible, such as covering a clear glass bowl."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a sheet of clear plastic wrap handles light?",
+    "option1": "Seeing distant mountains on a clear day",
+    "option2": "Casting a solid round shadow",
+    "option3": "A puppet theater screen frame",
+    "option4": "Covering a clear glass bowl",
+    "ans": 4,
+    "definition": "Because a sheet of clear plastic wrap is transparent, you notice it when covering a clear glass bowl."
+  },
+  {
+    "question": "How would you classify a sheet of aluminum foil based on how light passes through it?",
+    "option1": "Magnetic",
+    "option2": "Transparent",
+    "option3": "Translucent",
+    "option4": "Opaque",
+    "ans": 4,
+    "definition": "A sheet of aluminum foil is opaque because it blocks light completely and reflects much of it off its shiny surface."
+  },
+  {
+    "question": "Why is a sheet of aluminum foil described as opaque?",
+    "option1": "Because it contains tiny water droplets that scatter light so headlights look glowing and blurry",
+    "option2": "Because it stops every ray of light from getting through",
+    "option3": "Because it blocks light completely and reflects much of it off its shiny surface",
+    "option4": "Because it stops light rays completely from passing through",
+    "ans": 3,
+    "definition": "Sheet of aluminum foil (Opaque) blocks light completely and reflects much of it off its shiny surface, such as wrapping leftovers tightly."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a sheet of aluminum foil handles light?",
+    "option1": "Morning haze over a park",
+    "option2": "Wrapping leftovers tightly",
+    "option3": "Casting a crisp outdoor shade",
+    "option4": "Seeing trees outside without blur",
+    "ans": 2,
+    "definition": "Because a sheet of aluminum foil is opaque, you notice it when wrapping leftovers tightly."
+  },
+  {
+    "question": "How would you classify a sunglasses lens based on how light passes through it?",
+    "option1": "Translucent",
+    "option2": "Transparent",
+    "option3": "Opaque",
+    "option4": "Magnetic",
+    "ans": 1,
+    "definition": "A sunglasses lens is translucent because it lets reduced, dimmer light pass through to protect eyes."
+  },
+  {
+    "question": "Why is a sunglasses lens described as translucent?",
+    "option1": "Because it lets reduced, dimmer light pass through to protect eyes",
+    "option2": "Because it blocks 100% of sunlight",
+    "option3": "Because it contains tiny water droplets that scatter light so headlights look glowing and blurry",
+    "option4": "Because it lets some light through while scattering shapes into a blur",
+    "ans": 1,
+    "definition": "Sunglasses lens (Translucent) lets reduced, dimmer light pass through to protect eyes, such as cutting bright glare outdoors."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a sunglasses lens handles light?",
+    "option1": "Casting a solid round shadow",
+    "option2": "Gift wrap held over a flashlight",
+    "option3": "Seeing trees outside without blur",
+    "option4": "Cutting bright glare outdoors",
+    "ans": 4,
+    "definition": "Because a sunglasses lens is translucent, you notice it when cutting bright glare outdoors."
+  },
+  {
+    "question": "How would you classify a metal frying pan based on how light passes through it?",
+    "option1": "Transparent",
+    "option2": "Magnetic",
+    "option3": "Opaque",
+    "option4": "Translucent",
+    "ans": 3,
+    "definition": "A metal frying pan is opaque because it stops every ray of light from getting through."
+  },
+  {
+    "question": "Why is a metal frying pan described as opaque?",
+    "option1": "Because it absorbs and blocks all light",
+    "option2": "Because it stops every ray of light from getting through",
+    "option3": "Because it allows sunlight to travel miles to Earth's surface cleanly",
+    "option4": "Because it contains tiny water droplets that scatter light so headlights look glowing and blurry",
+    "ans": 2,
+    "definition": "Metal frying pan (Opaque) stops every ray of light from getting through, such as casting a solid round shadow."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a metal frying pan handles light?",
+    "option1": "Casting a solid round shadow",
+    "option2": "Keeping a cave pitch dark inside",
+    "option3": "Wrapping leftovers tightly",
+    "option4": "A bathroom privacy window",
+    "ans": 1,
+    "definition": "Because a metal frying pan is opaque, you notice it when casting a solid round shadow."
+  },
+  {
+    "question": "How would you classify a pocket of clear air based on how light passes through it?",
+    "option1": "Translucent",
+    "option2": "Opaque",
+    "option3": "Magnetic",
+    "option4": "Transparent",
+    "ans": 4,
+    "definition": "A pocket of clear air is transparent because it allows sunlight to travel miles to Earth's surface cleanly."
+  },
+  {
+    "question": "Why is a pocket of clear air described as transparent?",
+    "option1": "Because it blocks 100% of sunlight",
+    "option2": "Because it allows sunlight to travel miles to Earth's surface cleanly",
+    "option3": "Because it lets almost all light pass straight through clearly",
+    "option4": "Because it absorbs and blocks all light",
+    "ans": 2,
+    "definition": "Pocket of clear air (Transparent) allows sunlight to travel miles to Earth's surface cleanly, such as seeing distant mountains on a clear day."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a pocket of clear air handles light?",
+    "option1": "A bathroom privacy window",
+    "option2": "Covering a clear glass bowl",
+    "option3": "Seeing distant mountains on a clear day",
+    "option4": "A door blocking hallway light",
+    "ans": 3,
+    "definition": "Because a pocket of clear air is transparent, you notice it when seeing distant mountains on a clear day."
+  },
+  {
+    "question": "How would you classify a cloud of fog or mist based on how light passes through it?",
+    "option1": "Opaque",
+    "option2": "Translucent",
+    "option3": "Transparent",
+    "option4": "Magnetic",
+    "ans": 2,
+    "definition": "A cloud of fog or mist is translucent because it contains tiny water droplets that scatter light so headlights look glowing and blurry."
+  },
+  {
+    "question": "Why is a cloud of fog or mist described as translucent?",
+    "option1": "Because it blocks all light and casts a dark shadow",
+    "option2": "Because it absorbs and blocks all light",
+    "option3": "Because it lets almost all light pass straight through clearly",
+    "option4": "Because it contains tiny water droplets that scatter light so headlights look glowing and blurry",
+    "ans": 4,
+    "definition": "Cloud of fog or mist (Translucent) contains tiny water droplets that scatter light so headlights look glowing and blurry, such as morning haze over a park."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a cloud of fog or mist handles light?",
+    "option1": "A puppet theater screen frame",
+    "option2": "Casting a crisp outdoor shade",
+    "option3": "Morning haze over a park",
+    "option4": "Baking paper held up to a lamp",
+    "ans": 3,
+    "definition": "Because a cloud of fog or mist is translucent, you notice it when morning haze over a park."
+  },
+  {
+    "question": "How would you classify a thick stone wall based on how light passes through it?",
+    "option1": "Opaque",
+    "option2": "Transparent",
+    "option3": "Magnetic",
+    "option4": "Translucent",
+    "ans": 1,
+    "definition": "A thick stone wall is opaque because it absorbs and blocks all light."
+  },
+  {
+    "question": "Why is a thick stone wall described as opaque?",
+    "option1": "Because it allows diffused glow through while hiding crisp outlines",
+    "option2": "Because it lets reduced, dimmer light pass through to protect eyes",
+    "option3": "Because it lets softened light pass through without clear details",
+    "option4": "Because it absorbs and blocks all light",
+    "ans": 4,
+    "definition": "Thick stone wall (Opaque) absorbs and blocks all light, such as keeping a cave pitch dark inside."
+  },
+  {
+    "question": "Which everyday sight best demonstrates how a thick stone wall handles light?",
+    "option1": "Gift wrap held over a flashlight",
+    "option2": "Covering a clear glass bowl",
+    "option3": "Keeping a cave pitch dark inside",
+    "option4": "Seeing trees outside without blur",
+    "ans": 3,
+    "definition": "Because a thick stone wall is opaque, you notice it when keeping a cave pitch dark inside."
+  },
+  {
+    "question": "Which musical instrument family does the flute belong to?",
+    "option1": "Woodwind",
+    "option2": "Brass",
+    "option3": "String",
+    "option4": "Percussion",
+    "ans": 1,
+    "definition": "The flute is part of the woodwind family and produces sound by vibrating a column of air blown across the mouthpiece."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a flute?",
+    "option1": "Wooden bars struck with mallets",
+    "option2": "A column of air blown across the mouthpiece",
+    "option3": "Many plucked strings of different lengths",
+    "option4": "Buzzing lips sending waves through a very long wide brass tube",
+    "ans": 2,
+    "definition": "Every sound starts with vibrations! On a flute, the sound comes from a column of air blown across the mouthpiece."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a flute?",
+    "option1": "By covering finger holes on the wooden or plastic tube along with breath speed",
+    "option2": "By using a smaller or larger metal triangle",
+    "option3": "By tightening the drumhead tension around the rim",
+    "option4": "By covering or uncovering finger holes to change air-column length",
+    "ans": 4,
+    "definition": "Musicians adjust a flute's pitch by covering or uncovering finger holes to change air-column length."
+  },
+  {
+    "question": "Which musical instrument family does the guitar belong to?",
+    "option1": "Percussion",
+    "option2": "Brass",
+    "option3": "String",
+    "option4": "Woodwind",
+    "ans": 3,
+    "definition": "The guitar is part of the string family and produces sound by vibrating plucked metal or nylon strings."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a guitar?",
+    "option1": "A thin wooden reed against the mouthpiece",
+    "option2": "Plucked metal or nylon strings",
+    "option3": "The bent steel bar hanging freely when tapped",
+    "option4": "Buzzing lips sending waves through a very long wide brass tube",
+    "ans": 2,
+    "definition": "Every sound starts with vibrations! On a guitar, the sound comes from plucked metal or nylon strings."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a guitar?",
+    "option1": "By pressing strings against frets to shorten the vibrating length",
+    "option2": "By covering or uncovering finger holes to change air-column length",
+    "option3": "By sliding fingers along its large fingerboard",
+    "option4": "By pressing silver keys and tone rings along its black tube",
+    "ans": 1,
+    "definition": "Musicians adjust a guitar's pitch by pressing strings against frets to shorten the vibrating length."
+  },
+  {
+    "question": "Which musical instrument family does the violin belong to?",
+    "option1": "Woodwind",
+    "option2": "String",
+    "option3": "Brass",
+    "option4": "Percussion",
+    "ans": 2,
+    "definition": "The violin is part of the string family and produces sound by vibrating strings bowed with horsehair."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a violin?",
+    "option1": "Many plucked strings of different lengths",
+    "option2": "Buzzing lips sending waves through a very long wide brass tube",
+    "option3": "Strings bowed with horsehair",
+    "option4": "A thin wooden reed against the mouthpiece",
+    "ans": 3,
+    "definition": "Every sound starts with vibrations! On a violin, the sound comes from strings bowed with horsehair."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a violin?",
+    "option1": "By placing fingers on the fingerboard and tuning pegs",
+    "option2": "By pressing silver keys and tone rings along its black tube",
+    "option3": "By hitting shorter bars for higher notes and longer bars for lower notes",
+    "option4": "By plucking shorter strings on one side for high notes and long strings for low notes",
+    "ans": 1,
+    "definition": "Musicians adjust a violin's pitch by placing fingers on the fingerboard and tuning pegs."
+  },
+  {
+    "question": "Which musical instrument family does the trumpet belong to?",
+    "option1": "Woodwind",
+    "option2": "String",
+    "option3": "Percussion",
+    "option4": "Brass",
+    "ans": 4,
+    "definition": "The trumpet is part of the brass family and produces sound by vibrating the player's buzzing lips inside the metal tube."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a trumpet?",
+    "option1": "The bent steel bar hanging freely when tapped",
+    "option2": "The player's buzzing lips inside the metal tube",
+    "option3": "A tight drumhead and coiled metal wires underneath",
+    "option4": "Long thick strings bowed or plucked",
+    "ans": 2,
+    "definition": "Every sound starts with vibrations! On a trumpet, the sound comes from the player's buzzing lips inside the metal tube."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a trumpet?",
+    "option1": "By shaking or tapping the rim and skin",
+    "option2": "By using a smaller or larger metal triangle",
+    "option3": "By pressing three valves and changing lip tension",
+    "option4": "By placing fingers on the fingerboard and tuning pegs",
+    "ans": 3,
+    "definition": "Musicians adjust a trumpet's pitch by pressing three valves and changing lip tension."
+  },
+  {
+    "question": "Which musical instrument family does the snare drum belong to?",
+    "option1": "Woodwind",
+    "option2": "String",
+    "option3": "Brass",
+    "option4": "Percussion",
+    "ans": 4,
+    "definition": "The snare drum is part of the percussion family and produces sound by vibrating a tight drumhead and coiled metal wires underneath."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a snare drum?",
+    "option1": "A tight drumhead and coiled metal wires underneath",
+    "option2": "Many plucked strings of different lengths",
+    "option3": "The bent steel bar hanging freely when tapped",
+    "option4": "A column of air blown across the mouthpiece",
+    "ans": 1,
+    "definition": "Every sound starts with vibrations! On a snare drum, the sound comes from a tight drumhead and coiled metal wires underneath."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a snare drum?",
+    "option1": "By pressing silver keys and tone rings along its black tube",
+    "option2": "By hitting shorter bars for higher notes and longer bars for lower notes",
+    "option3": "By tightening the drumhead tension around the rim",
+    "option4": "By pressing three valves and changing lip tension",
+    "ans": 3,
+    "definition": "Musicians adjust a snare drum's pitch by tightening the drumhead tension around the rim."
+  },
+  {
+    "question": "Which musical instrument family does the xylophone belong to?",
+    "option1": "String",
+    "option2": "Percussion",
+    "option3": "Woodwind",
+    "option4": "Brass",
+    "ans": 2,
+    "definition": "The xylophone is part of the percussion family and produces sound by vibrating wooden bars struck with mallets."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a xylophone?",
+    "option1": "Strings bowed with horsehair",
+    "option2": "A tight drumhead and coiled metal wires underneath",
+    "option3": "The player's buzzing lips inside the metal tube",
+    "option4": "Wooden bars struck with mallets",
+    "ans": 4,
+    "definition": "Every sound starts with vibrations! On a xylophone, the sound comes from wooden bars struck with mallets."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a xylophone?",
+    "option1": "By hitting shorter bars for higher notes and longer bars for lower notes",
+    "option2": "By pressing keys connected to shorter thin strings (high) or long thick strings (low)",
+    "option3": "By covering finger holes on the wooden or plastic tube along with breath speed",
+    "option4": "By pressing three valves and changing lip tension",
+    "ans": 1,
+    "definition": "Musicians adjust a xylophone's pitch by hitting shorter bars for higher notes and longer bars for lower notes."
+  },
+  {
+    "question": "Which musical instrument family does the piano belong to?",
+    "option1": "Woodwind",
+    "option2": "String",
+    "option3": "Keyboard / String",
+    "option4": "Brass",
+    "ans": 3,
+    "definition": "The piano is part of the keyboard / string family and produces sound by vibrating felt-covered hammers striking tight metal strings inside."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a piano?",
+    "option1": "Air split across a whistle edge at the top",
+    "option2": "Felt-covered hammers striking tight metal strings inside",
+    "option3": "The bent steel bar hanging freely when tapped",
+    "option4": "Many plucked strings of different lengths",
+    "ans": 2,
+    "definition": "Every sound starts with vibrations! On a piano, the sound comes from felt-covered hammers striking tight metal strings inside."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a piano?",
+    "option1": "By shaking or tapping the rim and skin",
+    "option2": "By placing fingers on the fingerboard and tuning pegs",
+    "option3": "By plucking shorter strings on one side for high notes and long strings for low notes",
+    "option4": "By pressing keys connected to shorter thin strings (high) or long thick strings (low)",
+    "ans": 4,
+    "definition": "Musicians adjust a piano's pitch by pressing keys connected to shorter thin strings (high) or long thick strings (low)."
+  },
+  {
+    "question": "Which musical instrument family does the clarinet belong to?",
+    "option1": "Woodwind",
+    "option2": "Brass",
+    "option3": "Percussion",
+    "option4": "String",
+    "ans": 1,
+    "definition": "The clarinet is part of the woodwind family and produces sound by vibrating a thin wooden reed against the mouthpiece."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a clarinet?",
+    "option1": "Plucked metal or nylon strings",
+    "option2": "Strings bowed with horsehair",
+    "option3": "A thin wooden reed against the mouthpiece",
+    "option4": "Felt-covered hammers striking tight metal strings inside",
+    "ans": 3,
+    "definition": "Every sound starts with vibrations! On a clarinet, the sound comes from a thin wooden reed against the mouthpiece."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a clarinet?",
+    "option1": "By tightening the drumhead tension around the rim",
+    "option2": "By pressing silver keys and tone rings along its black tube",
+    "option3": "By covering finger holes on the wooden or plastic tube along with breath speed",
+    "option4": "By pressing keys connected to shorter thin strings (high) or long thick strings (low)",
+    "ans": 2,
+    "definition": "Musicians adjust a clarinet's pitch by pressing silver keys and tone rings along its black tube."
+  },
+  {
+    "question": "Which musical instrument family does the tuba belong to?",
+    "option1": "Percussion",
+    "option2": "String",
+    "option3": "Woodwind",
+    "option4": "Brass",
+    "ans": 4,
+    "definition": "The tuba is part of the brass family and produces sound by vibrating buzzing lips sending waves through a very long wide brass tube."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a tuba?",
+    "option1": "Buzzing lips sending waves through a very long wide brass tube",
+    "option2": "The player's buzzing lips inside the metal tube",
+    "option3": "Many plucked strings of different lengths",
+    "option4": "Plucked metal or nylon strings",
+    "ans": 1,
+    "definition": "Every sound starts with vibrations! On a tuba, the sound comes from buzzing lips sending waves through a very long wide brass tube."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a tuba?",
+    "option1": "By sliding fingers along its large fingerboard",
+    "option2": "By placing fingers on the fingerboard and tuning pegs",
+    "option3": "By valves and lip buzz speed producing very deep low notes",
+    "option4": "By pressing strings against frets to shorten the vibrating length",
+    "ans": 3,
+    "definition": "Musicians adjust a tuba's pitch by valves and lip buzz speed producing very deep low notes."
+  },
+  {
+    "question": "Which musical instrument family does the tambourine belong to?",
+    "option1": "String",
+    "option2": "Percussion",
+    "option3": "Brass",
+    "option4": "Woodwind",
+    "ans": 2,
+    "definition": "The tambourine is part of the percussion family and produces sound by vibrating a small drumhead and metal jingles around the rim."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a tambourine?",
+    "option1": "A small drumhead and metal jingles around the rim",
+    "option2": "A tight drumhead and coiled metal wires underneath",
+    "option3": "Felt-covered hammers striking tight metal strings inside",
+    "option4": "Many plucked strings of different lengths",
+    "ans": 1,
+    "definition": "Every sound starts with vibrations! On a tambourine, the sound comes from a small drumhead and metal jingles around the rim."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a tambourine?",
+    "option1": "By using a smaller or larger metal triangle",
+    "option2": "By covering or uncovering finger holes to change air-column length",
+    "option3": "By placing fingers on the fingerboard and tuning pegs",
+    "option4": "By shaking or tapping the rim and skin",
+    "ans": 4,
+    "definition": "Musicians adjust a tambourine's pitch by shaking or tapping the rim and skin."
+  },
+  {
+    "question": "Which musical instrument family does the harp belong to?",
+    "option1": "Brass",
+    "option2": "Percussion",
+    "option3": "Woodwind",
+    "option4": "String",
+    "ans": 4,
+    "definition": "The harp is part of the string family and produces sound by vibrating many plucked strings of different lengths."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a harp?",
+    "option1": "Many plucked strings of different lengths",
+    "option2": "Wooden bars struck with mallets",
+    "option3": "A thin wooden reed against the mouthpiece",
+    "option4": "Buzzing lips sending waves through a very long wide brass tube",
+    "ans": 1,
+    "definition": "Every sound starts with vibrations! On a harp, the sound comes from many plucked strings of different lengths."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a harp?",
+    "option1": "By covering finger holes on the wooden or plastic tube along with breath speed",
+    "option2": "By sliding fingers along its large fingerboard",
+    "option3": "By plucking shorter strings on one side for high notes and long strings for low notes",
+    "option4": "By pressing three valves and changing lip tension",
+    "ans": 3,
+    "definition": "Musicians adjust a harp's pitch by plucking shorter strings on one side for high notes and long strings for low notes."
+  },
+  {
+    "question": "Which musical instrument family does the recorder belong to?",
+    "option1": "String",
+    "option2": "Woodwind",
+    "option3": "Brass",
+    "option4": "Percussion",
+    "ans": 2,
+    "definition": "The recorder is part of the woodwind family and produces sound by vibrating air split across a whistle edge at the top."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a recorder?",
+    "option1": "Air split across a whistle edge at the top",
+    "option2": "The player's buzzing lips inside the metal tube",
+    "option3": "Plucked metal or nylon strings",
+    "option4": "Wooden bars struck with mallets",
+    "ans": 1,
+    "definition": "Every sound starts with vibrations! On a recorder, the sound comes from air split across a whistle edge at the top."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a recorder?",
+    "option1": "By hitting shorter bars for higher notes and longer bars for lower notes",
+    "option2": "By covering finger holes on the wooden or plastic tube along with breath speed",
+    "option3": "By pressing three valves and changing lip tension",
+    "option4": "By tightening the drumhead tension around the rim",
+    "ans": 2,
+    "definition": "Musicians adjust a recorder's pitch by covering finger holes on the wooden or plastic tube along with breath speed."
+  },
+  {
+    "question": "Which musical instrument family does the cello belong to?",
+    "option1": "Percussion",
+    "option2": "Woodwind",
+    "option3": "String",
+    "option4": "Brass",
+    "ans": 3,
+    "definition": "The cello is part of the string family and produces sound by vibrating long thick strings bowed or plucked."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a cello?",
+    "option1": "Strings bowed with horsehair",
+    "option2": "Many plucked strings of different lengths",
+    "option3": "Plucked metal or nylon strings",
+    "option4": "Long thick strings bowed or plucked",
+    "ans": 4,
+    "definition": "Every sound starts with vibrations! On a cello, the sound comes from long thick strings bowed or plucked."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a cello?",
+    "option1": "By pressing strings against frets to shorten the vibrating length",
+    "option2": "By covering or uncovering finger holes to change air-column length",
+    "option3": "By pressing silver keys and tone rings along its black tube",
+    "option4": "By sliding fingers along its large fingerboard",
+    "ans": 4,
+    "definition": "Musicians adjust a cello's pitch by sliding fingers along its large fingerboard."
+  },
+  {
+    "question": "Which musical instrument family does the triangle belong to?",
+    "option1": "Brass",
+    "option2": "Percussion",
+    "option3": "Woodwind",
+    "option4": "String",
+    "ans": 2,
+    "definition": "The triangle is part of the percussion family and produces sound by vibrating the bent steel bar hanging freely when tapped."
+  },
+  {
+    "question": "What part actually vibrates to create sound when someone plays a triangle?",
+    "option1": "The bent steel bar hanging freely when tapped",
+    "option2": "Many plucked strings of different lengths",
+    "option3": "Air split across a whistle edge at the top",
+    "option4": "Felt-covered hammers striking tight metal strings inside",
+    "ans": 1,
+    "definition": "Every sound starts with vibrations! On a triangle, the sound comes from the bent steel bar hanging freely when tapped."
+  },
+  {
+    "question": "How does a musician change the pitch (highness or lowness) of notes on a triangle?",
+    "option1": "By pressing strings against frets to shorten the vibrating length",
+    "option2": "By shaking or tapping the rim and skin",
+    "option3": "By using a smaller or larger metal triangle",
+    "option4": "By placing fingers on the fingerboard and tuning pegs",
+    "ans": 3,
+    "definition": "Musicians adjust a triangle's pitch by using a smaller or larger metal triangle."
+  },
+  {
+    "question": "How does a plane mirror control light?",
+    "option1": "It uses two mirrors angled at 45 degrees inside a tube",
+    "option2": "It shines bright light through lenses to throw a giant image onto a wall or screen",
+    "option3": "It reflects light off a flat smooth surface at the same angle it arrives",
+    "option4": "It uses angled mirrors inside a tube to multiply patterns",
+    "ans": 3,
+    "definition": "A plane mirror reflects light off a flat smooth surface at the same angle it arrives, which makes it ideal for checking your reflection in a bathroom or hallway."
+  },
+  {
+    "question": "What is a common real-world use for a plane mirror?",
+    "option1": "Watching distant birds, sports, or stars",
+    "option2": "Car passenger-side mirrors and store aisle safety mirrors",
+    "option3": "Eyeglasses that help nearsighted people see faraway boards clearly",
+    "option4": "Checking your reflection in a bathroom or hallway",
+    "ans": 4,
+    "definition": "Because a plane mirror reflects light off a flat smooth surface at the same angle it arrives, people use it for checking your reflection in a bathroom or hallway."
+  },
+  {
+    "question": "Which light tool or optical part works because it reflects light off a flat smooth surface at the same angle it arrives?",
+    "option1": "Convex mirror",
+    "option2": "Plane mirror",
+    "option3": "Camera",
+    "option4": "Concave mirror",
+    "ans": 2,
+    "definition": "A plane mirror reflects light off a flat smooth surface at the same angle it arrives and is useful for checking your reflection in a bathroom or hallway."
+  },
+  {
+    "question": "How does a concave mirror control light?",
+    "option1": "It curves inward to gather light beams to a focus or magnify close faces",
+    "option2": "It uses two mirrors angled at 45 degrees inside a tube",
+    "option3": "It is thicker in the middle and bends parallel light rays together",
+    "option4": "It reflects light off a flat smooth surface at the same angle it arrives",
+    "ans": 1,
+    "definition": "A concave mirror curves inward to gather light beams to a focus or magnify close faces, which makes it ideal for flashlight reflectors, dentist mirrors, and reflecting telescopes."
+  },
+  {
+    "question": "What is a common real-world use for a concave mirror?",
+    "option1": "Car passenger-side mirrors and store aisle safety mirrors",
+    "option2": "Seeing over walls or from submarines beneath the water",
+    "option3": "Flashlight reflectors, dentist mirrors, and reflecting telescopes",
+    "option4": "Reading tiny letters or studying leaves and bugs",
+    "ans": 3,
+    "definition": "Because a concave mirror curves inward to gather light beams to a focus or magnify close faces, people use it for flashlight reflectors, dentist mirrors, and reflecting telescopes."
+  },
+  {
+    "question": "Which light tool or optical part works because it curves inward to gather light beams to a focus or magnify close faces?",
+    "option1": "Pair of binoculars",
+    "option2": "Concave mirror",
+    "option3": "Kaleidoscope",
+    "option4": "Convex lens",
+    "ans": 2,
+    "definition": "A concave mirror curves inward to gather light beams to a focus or magnify close faces and is useful for flashlight reflectors, dentist mirrors, and reflecting telescopes."
+  },
+  {
+    "question": "How does a convex mirror control light?",
+    "option1": "It is thinner in the middle and spreads light rays outward",
+    "option2": "It refracts white light twice at angled faces to split it into rainbow colors",
+    "option3": "It uses a single convex lens to make small print or insects look larger",
+    "option4": "It curves outward to spread reflected rays and show a wider view",
+    "ans": 4,
+    "definition": "A convex mirror curves outward to spread reflected rays and show a wider view, which makes it ideal for car passenger-side mirrors and store aisle safety mirrors."
+  },
+  {
+    "question": "What is a common real-world use for a convex mirror?",
+    "option1": "Car passenger-side mirrors and store aisle safety mirrors",
+    "option2": "Reading tiny letters or studying leaves and bugs",
+    "option3": "Flashlight reflectors, dentist mirrors, and reflecting telescopes",
+    "option4": "Checking your reflection in a bathroom or hallway",
+    "ans": 1,
+    "definition": "Because a convex mirror curves outward to spread reflected rays and show a wider view, people use it for car passenger-side mirrors and store aisle safety mirrors."
+  },
+  {
+    "question": "Which light tool or optical part works because it curves outward to spread reflected rays and show a wider view?",
+    "option1": "Convex lens",
+    "option2": "Convex mirror",
+    "option3": "Projector",
+    "option4": "Pair of binoculars",
+    "ans": 2,
+    "definition": "A convex mirror curves outward to spread reflected rays and show a wider view and is useful for car passenger-side mirrors and store aisle safety mirrors."
+  },
+  {
+    "question": "How does a convex lens control light?",
+    "option1": "It curves inward to gather light beams to a focus or magnify close faces",
+    "option2": "It uses two mirrors angled at 45 degrees inside a tube",
+    "option3": "It curves outward to spread reflected rays and show a wider view",
+    "option4": "It is thicker in the middle and bends parallel light rays together",
+    "ans": 4,
+    "definition": "A convex lens is thicker in the middle and bends parallel light rays together, which makes it ideal for magnifying glasses, cameras, and glasses for farsightedness."
+  },
+  {
+    "question": "What is a common real-world use for a convex lens?",
+    "option1": "Checking your reflection in a bathroom or hallway",
+    "option2": "Flashlight reflectors, dentist mirrors, and reflecting telescopes",
+    "option3": "Magnifying glasses, cameras, and glasses for farsightedness",
+    "option4": "Showing classroom slides or movies in a theater",
+    "ans": 3,
+    "definition": "Because a convex lens is thicker in the middle and bends parallel light rays together, people use it for magnifying glasses, cameras, and glasses for farsightedness."
+  },
+  {
+    "question": "Which light tool or optical part works because it is thicker in the middle and bends parallel light rays together?",
+    "option1": "Convex lens",
+    "option2": "Glass prism",
+    "option3": "Concave lens",
+    "option4": "Concave mirror",
+    "ans": 1,
+    "definition": "A convex lens is thicker in the middle and bends parallel light rays together and is useful for magnifying glasses, cameras, and glasses for farsightedness."
+  },
+  {
+    "question": "How does a concave lens control light?",
+    "option1": "It combines convex lenses and prisms for both eyes",
+    "option2": "It curves outward to spread reflected rays and show a wider view",
+    "option3": "It curves inward to gather light beams to a focus or magnify close faces",
+    "option4": "It is thinner in the middle and spreads light rays outward",
+    "ans": 4,
+    "definition": "A concave lens is thinner in the middle and spreads light rays outward, which makes it ideal for eyeglasses that help nearsighted people see faraway boards clearly."
+  },
+  {
+    "question": "What is a common real-world use for a concave lens?",
+    "option1": "Showing classroom slides or movies in a theater",
+    "option2": "Eyeglasses that help nearsighted people see faraway boards clearly",
+    "option3": "Magnifying glasses, cameras, and glasses for farsightedness",
+    "option4": "Viewing colorful symmetrical designs",
+    "ans": 2,
+    "definition": "Because a concave lens is thinner in the middle and spreads light rays outward, people use it for eyeglasses that help nearsighted people see faraway boards clearly."
+  },
+  {
+    "question": "Which light tool or optical part works because it is thinner in the middle and spreads light rays outward?",
+    "option1": "Concave lens",
+    "option2": "Convex mirror",
+    "option3": "Camera",
+    "option4": "Concave mirror",
+    "ans": 1,
+    "definition": "A concave lens is thinner in the middle and spreads light rays outward and is useful for eyeglasses that help nearsighted people see faraway boards clearly."
+  },
+  {
+    "question": "How does a glass prism control light?",
+    "option1": "It is thinner in the middle and spreads light rays outward",
+    "option2": "It combines convex lenses and prisms for both eyes",
+    "option3": "It refracts white light twice at angled faces to split it into rainbow colors",
+    "option4": "It is thicker in the middle and bends parallel light rays together",
+    "ans": 3,
+    "definition": "A glass prism refracts white light twice at angled faces to split it into rainbow colors, which makes it ideal for splitting sunlight into the visible color spectrum."
+  },
+  {
+    "question": "What is a common real-world use for a glass prism?",
+    "option1": "Splitting sunlight into the visible color spectrum",
+    "option2": "Reading tiny letters or studying leaves and bugs",
+    "option3": "Viewing colorful symmetrical designs",
+    "option4": "Magnifying glasses, cameras, and glasses for farsightedness",
+    "ans": 1,
+    "definition": "Because a glass prism refracts white light twice at angled faces to split it into rainbow colors, people use it for splitting sunlight into the visible color spectrum."
+  },
+  {
+    "question": "Which light tool or optical part works because it refracts white light twice at angled faces to split it into rainbow colors?",
+    "option1": "Projector",
+    "option2": "Pair of binoculars",
+    "option3": "Glass prism",
+    "option4": "Convex mirror",
+    "ans": 3,
+    "definition": "A glass prism refracts white light twice at angled faces to split it into rainbow colors and is useful for splitting sunlight into the visible color spectrum."
+  },
+  {
+    "question": "How does a periscope control light?",
+    "option1": "It is thicker in the middle and bends parallel light rays together",
+    "option2": "It uses two mirrors angled at 45 degrees inside a tube",
+    "option3": "It reflects light off a flat smooth surface at the same angle it arrives",
+    "option4": "It shines bright light through lenses to throw a giant image onto a wall or screen",
+    "ans": 2,
+    "definition": "A periscope uses two mirrors angled at 45 degrees inside a tube, which makes it ideal for seeing over walls or from submarines beneath the water."
+  },
+  {
+    "question": "What is a common real-world use for a periscope?",
+    "option1": "Flashlight reflectors, dentist mirrors, and reflecting telescopes",
+    "option2": "Splitting sunlight into the visible color spectrum",
+    "option3": "Magnifying glasses, cameras, and glasses for farsightedness",
+    "option4": "Seeing over walls or from submarines beneath the water",
+    "ans": 4,
+    "definition": "Because a periscope uses two mirrors angled at 45 degrees inside a tube, people use it for seeing over walls or from submarines beneath the water."
+  },
+  {
+    "question": "Which light tool or optical part works because it uses two mirrors angled at 45 degrees inside a tube?",
+    "option1": "Periscope",
+    "option2": "Camera",
+    "option3": "Convex mirror",
+    "option4": "Concave mirror",
+    "ans": 1,
+    "definition": "A periscope uses two mirrors angled at 45 degrees inside a tube and is useful for seeing over walls or from submarines beneath the water."
+  },
+  {
+    "question": "How does a magnifying glass control light?",
+    "option1": "It curves outward to spread reflected rays and show a wider view",
+    "option2": "It reflects light off a flat smooth surface at the same angle it arrives",
+    "option3": "It uses two mirrors angled at 45 degrees inside a tube",
+    "option4": "It uses a single convex lens to make small print or insects look larger",
+    "ans": 4,
+    "definition": "A magnifying glass uses a single convex lens to make small print or insects look larger, which makes it ideal for reading tiny letters or studying leaves and bugs."
+  },
+  {
+    "question": "What is a common real-world use for a magnifying glass?",
+    "option1": "Magnifying glasses, cameras, and glasses for farsightedness",
+    "option2": "Reading tiny letters or studying leaves and bugs",
+    "option3": "Seeing over walls or from submarines beneath the water",
+    "option4": "Capturing photographs and videos",
+    "ans": 2,
+    "definition": "Because a magnifying glass uses a single convex lens to make small print or insects look larger, people use it for reading tiny letters or studying leaves and bugs."
+  },
+  {
+    "question": "Which light tool or optical part works because it uses a single convex lens to make small print or insects look larger?",
+    "option1": "Projector",
+    "option2": "Concave lens",
+    "option3": "Magnifying glass",
+    "option4": "Pair of binoculars",
+    "ans": 3,
+    "definition": "A magnifying glass uses a single convex lens to make small print or insects look larger and is useful for reading tiny letters or studying leaves and bugs."
+  },
+  {
+    "question": "How does a pair of binoculars control light?",
+    "option1": "It curves outward to spread reflected rays and show a wider view",
+    "option2": "It combines convex lenses and prisms for both eyes",
+    "option3": "It uses two mirrors angled at 45 degrees inside a tube",
+    "option4": "It uses angled mirrors inside a tube to multiply patterns",
+    "ans": 2,
+    "definition": "A pair of binoculars combines convex lenses and prisms for both eyes, which makes it ideal for watching distant birds, sports, or stars."
+  },
+  {
+    "question": "What is a common real-world use for a pair of binoculars?",
+    "option1": "Watching distant birds, sports, or stars",
+    "option2": "Checking your reflection in a bathroom or hallway",
+    "option3": "Splitting sunlight into the visible color spectrum",
+    "option4": "Reading tiny letters or studying leaves and bugs",
+    "ans": 1,
+    "definition": "Because a pair of binoculars combines convex lenses and prisms for both eyes, people use it for watching distant birds, sports, or stars."
+  },
+  {
+    "question": "Which light tool or optical part works because it combines convex lenses and prisms for both eyes?",
+    "option1": "Projector",
+    "option2": "Convex mirror",
+    "option3": "Pair of binoculars",
+    "option4": "Glass prism",
+    "ans": 3,
+    "definition": "A pair of binoculars combines convex lenses and prisms for both eyes and is useful for watching distant birds, sports, or stars."
+  },
+  {
+    "question": "How does a camera control light?",
+    "option1": "It refracts white light twice at angled faces to split it into rainbow colors",
+    "option2": "It curves outward to spread reflected rays and show a wider view",
+    "option3": "It curves inward to gather light beams to a focus or magnify close faces",
+    "option4": "It focuses light through a lens onto a light sensor",
+    "ans": 4,
+    "definition": "A camera focuses light through a lens onto a light sensor, which makes it ideal for capturing photographs and videos."
+  },
+  {
+    "question": "What is a common real-world use for a camera?",
+    "option1": "Magnifying glasses, cameras, and glasses for farsightedness",
+    "option2": "Showing classroom slides or movies in a theater",
+    "option3": "Checking your reflection in a bathroom or hallway",
+    "option4": "Capturing photographs and videos",
+    "ans": 4,
+    "definition": "Because a camera focuses light through a lens onto a light sensor, people use it for capturing photographs and videos."
+  },
+  {
+    "question": "Which light tool or optical part works because it focuses light through a lens onto a light sensor?",
+    "option1": "Camera",
+    "option2": "Projector",
+    "option3": "Glass prism",
+    "option4": "Concave mirror",
+    "ans": 1,
+    "definition": "A camera focuses light through a lens onto a light sensor and is useful for capturing photographs and videos."
+  }
+]

@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What title was given to the rulers of Ancient Egypt?",
+    "option1": "Emperor",
+    "option2": "Pharaoh",
+    "option3": "Senator",
+    "option4": "Sultan",
+    "ans": 2,
+    "definition": "Pharaohs were seen as both political rulers and divine leaders in Ancient Egypt."
+  },
+  {
+    "question": "Which river was the lifeblood of Ancient Egyptian farming and travel?",
+    "option1": "The Nile River",
+    "option2": "The Danube River",
+    "option3": "The Amazon River",
+    "option4": "The Tigris River",
+    "ans": 1,
+    "definition": "Annual floods of the Nile left behind rich black silt ideal for growing wheat and barley."
+  },
+  {
+    "question": "What was the Ancient Egyptian picture-based writing system called?",
+    "option1": "Hieroglyphics",
+    "option2": "Sanskrit",
+    "option3": "Cuneiform",
+    "option4": "Latin",
+    "ans": 1,
+    "definition": "Hieroglyphs used pictures and symbols to represent sounds, words, and ideas."
+  },
+  {
+    "question": "From which Nile river plant did Ancient Egyptians make paper-like writing sheets?",
+    "option1": "Bamboo",
+    "option2": "Papyrus",
+    "option3": "Oak bark",
+    "option4": "Cotton",
+    "ans": 2,
+    "definition": "Strips of papyrus reed were pressed together to create scrolls—giving us the word 'paper'."
+  },
+  {
+    "question": "Which famous stone slab helped scholars finally decode Ancient Egyptian hieroglyphics?",
+    "option1": "The Magna Carta",
+    "option2": "The Indus Seal",
+    "option3": "Hammurabi's Code",
+    "option4": "The Rosetta Stone",
+    "ans": 4,
+    "definition": "The Rosetta Stone had the same message carved in three scripts, including Greek and hieroglyphics."
+  },
+  {
+    "question": "Why did Ancient Egyptians preserve dead bodies as mummies?",
+    "option1": "To display them in markets",
+    "option2": "They believed the soul needed its body in the afterlife",
+    "option3": "To scare away animals",
+    "option4": "Because they lacked wood for fires",
+    "ans": 2,
+    "definition": "Mummification preserved bodies for eternal life in the afterlife."
+  },
+  {
+    "question": "What special jars held the removed organs of a mummy in Ancient Egypt?",
+    "option1": "Quipu jars",
+    "option2": "Canopic jars",
+    "option3": "Amphorae",
+    "option4": "Tea pots",
+    "ans": 2,
+    "definition": "Four canopic jars guarded the stomach, lungs, intestines, and liver."
+  },
+  {
+    "question": "What natural salt did Ancient Egyptians use to dry out bodies during mummification?",
+    "option1": "Sugar",
+    "option2": "Chalk",
+    "option3": "Ash",
+    "option4": "Natron",
+    "ans": 4,
+    "definition": "Natron absorbed moisture from the body over about 40 to 70 days."
+  },
+  {
+    "question": "Which young Egyptian pharaoh's nearly untouched tomb was discovered by Howard Carter in 1922?",
+    "option1": "Khufu",
+    "option2": "Tutankhamun",
+    "option3": "Cleopatra",
+    "option4": "Ramesses II",
+    "ans": 2,
+    "definition": "King Tutankhamun's tomb held a solid gold funerary mask and thousands of treasures."
+  },
+  {
+    "question": "Who was the famous female pharaoh who dressed in royal regalia and expanded Egyptian trade?",
+    "option1": "Hatshepsut",
+    "option2": "Nefertiti",
+    "option3": "Athena",
+    "option4": "Boudica",
+    "ans": 1,
+    "definition": "Hatshepsut ruled peacefully for about 20 years and sent expeditions to Punt."
+  },
+  {
+    "question": "Who was the last active pharaoh of Ancient Egypt, famous for speaking many languages?",
+    "option1": "Hatshepsut",
+    "option2": "Tutankhamun",
+    "option3": "Cleopatra VII",
+    "option4": "Khufu",
+    "ans": 3,
+    "definition": "Cleopatra was a skilled diplomat and scholar who spoke Egyptian, Greek, and several other languages."
+  },
+  {
+    "question": "Which pharaoh built the largest pyramid at Giza around 2560 BCE?",
+    "option1": "Pharaoh Tutankhamun",
+    "option2": "Emperor Augustus",
+    "option3": "King Hammurabi",
+    "option4": "Pharaoh Khufu",
+    "ans": 4,
+    "definition": "Khufu's Great Pyramid originally stood about 146 meters tall."
+  },
+  {
+    "question": "In which valley near Luxor were many New Kingdom pharaohs buried in hidden rock tombs?",
+    "option1": "Grand Canyon",
+    "option2": "Valley of the Pyramids",
+    "option3": "Valley of the Kings",
+    "option4": "Indus Valley",
+    "ans": 3,
+    "definition": "Pharaohs switched from pyramids to secret rock-cut tombs in the Valley of the Kings to stop tomb robbers."
+  },
+  {
+    "question": "In Ancient Egyptian mythology, who was the sun god who sailed across the sky each day?",
+    "option1": "Ra",
+    "option2": "Zeus",
+    "option3": "Poseidon",
+    "option4": "Mars",
+    "ans": 1,
+    "definition": "Ra was one of the most important gods in Ancient Egypt, often shown with a falcon head and sun disc."
+  },
+  {
+    "question": "Which jackal-headed Egyptian god oversaw mummification and guarded tombs?",
+    "option1": "Apollo",
+    "option2": "Anubis",
+    "option3": "Horus",
+    "option4": "Osiris",
+    "ans": 2,
+    "definition": "Anubis weighed the heart of the deceased against the feather of truth (Ma'at)."
+  },
+  {
+    "question": "Which Egyptian goddess of magic and motherhood was the wife of Osiris?",
+    "option1": "Venus",
+    "option2": "Hera",
+    "option3": "Isis",
+    "option4": "Athena",
+    "ans": 3,
+    "definition": "Isis was worshipped across Egypt as a protector of families and rulers."
+  },
+  {
+    "question": "Which falcon-headed Egyptian god of the sky was closely linked with living pharaohs?",
+    "option1": "Anubis",
+    "option2": "Hermes",
+    "option3": "Horus",
+    "option4": "Thoth",
+    "ans": 3,
+    "definition": "The Eye of Horus became a popular protective amulet in Ancient Egypt."
+  },
+  {
+    "question": "Which ibis-headed Egyptian god was the god of writing, wisdom, and scribes?",
+    "option1": "Thoth",
+    "option2": "Set",
+    "option3": "Jupiter",
+    "option4": "Ra",
+    "ans": 1,
+    "definition": "Scribes prayed to Thoth before writing on papyrus scrolls."
+  },
+  {
+    "question": "What insect did Ancient Egyptians carve into lucky amulets symbolizing rebirth and the rising sun?",
+    "option1": "Butterfly",
+    "option2": "Grasshopper",
+    "option3": "Dragonfly",
+    "option4": "Scarab beetle",
+    "ans": 4,
+    "definition": "Because dung beetles rolled balls like the sun across the sky, scarabs represented renewal."
+  },
+  {
+    "question": "What simple lever-and-bucket tool did Egyptian farmers use to lift water from the Nile to their fields?",
+    "option1": "A shaduf",
+    "option2": "An aqueduct",
+    "option3": "A windmill",
+    "option4": "A compass",
+    "ans": 1,
+    "definition": "A shaduf used a counterweight on a long pole to lift heavy buckets of river water easily."
+  },
+  {
+    "question": "How many days did the Ancient Egyptian solar calendar have, based on Nile floods and stars?",
+    "option1": "100 days",
+    "option2": "500 days",
+    "option3": "365 days",
+    "option4": "250 days",
+    "ans": 3,
+    "definition": "Egyptians created a 365-day calendar with 12 months of 30 days plus 5 extra festival days."
+  },
+  {
+    "question": "What were the two regions united around 3100 BCE by King Narmer (Menes) to form one Egypt?",
+    "option1": "Upper Egypt and Lower Egypt",
+    "option2": "Sumer and Babylon",
+    "option3": "Greece and Rome",
+    "option4": "North Africa and Europe",
+    "ans": 1,
+    "definition": "The pharaoh's double crown combined the white crown of Upper Egypt and red crown of Lower Egypt."
+  },
+  {
+    "question": "What was the wrapped cloth used to bandage an Egyptian mummy?",
+    "option1": "Plastic",
+    "option2": "Linen",
+    "option3": "Wool",
+    "option4": "Silk",
+    "ans": 2,
+    "definition": "Egyptians wove fine linen cloth from the flax plant."
+  },
+  {
+    "question": "What huge stone statue at Giza guards the pyramids with a lion's body and pharaoh's head?",
+    "option1": "The Terracotta Warrior",
+    "option2": "The Trojan Horse",
+    "option3": "The Colosseum",
+    "option4": "The Great Sphinx",
+    "ans": 4,
+    "definition": "The Great Sphinx faces east toward the rising sun."
+  },
+  {
+    "question": "Which long-reigning pharaoh built massive temples at Abu Simbel and Karnak?",
+    "option1": "Tutankhamun",
+    "option2": "Narmer",
+    "option3": "Ramesses II (Ramesses the Great)",
+    "option4": "Alexander",
+    "ans": 3,
+    "definition": "Ramesses II ruled Egypt for about 66 years and built more monuments than almost any other pharaoh."
+  },
+  {
+    "question": "What collection of spells and prayers was buried with Egyptians to guide them safely through the underworld?",
+    "option1": "Hammurabi's Code",
+    "option2": "The Book of the Dead",
+    "option3": "The Iliad",
+    "option4": "The Epic of Gilgamesh",
+    "ans": 2,
+    "definition": "Scribes painted scenes from the Book of the Dead onto papyrus scrolls."
+  },
+  {
+    "question": "What black eye makeup did Ancient Egyptians—men and women—wear to protect their eyes from sun glare?",
+    "option1": "Chalk",
+    "option2": "Gold dust",
+    "option3": "Charcoal ink",
+    "option4": "Kohl",
+    "ans": 4,
+    "definition": "Kohl darkened around the eyes and helped cut down bright desert sunlight."
+  },
+  {
+    "question": "What board game did Ancient Egyptians love playing for fun and good luck?",
+    "option1": "Senet",
+    "option2": "Chess",
+    "option3": "Checkers",
+    "option4": "Monopoly",
+    "ans": 1,
+    "definition": "Senet game boards have even been found inside royal tombs like Tutankhamun's."
+  },
+  {
+    "question": "Which ancient Nubian kingdom south of Egypt built steeper, smaller pyramids at Meroë?",
+    "option1": "The Kingdom of Kush",
+    "option2": "The Maya",
+    "option3": "The Roman Empire",
+    "option4": "The Shang Dynasty",
+    "ans": 1,
+    "definition": "Kushite kings even ruled all of Egypt for a time during the 25th Dynasty."
+  },
+  {
+    "question": "Why were Ancient Egyptian houses mostly built from sun-dried mud bricks?",
+    "option1": "Mud bricks were lighter than air",
+    "option2": "Mud never needed drying",
+    "option3": "Stone did not exist in Egypt",
+    "option4": "Clay mud from the Nile was plentiful while tall timber was scarce",
+    "ans": 4,
+    "definition": "Mud-brick walls kept Egyptian homes cool during hot desert afternoons."
+  },
+  {
+    "question": "What were the trained writers who read and recorded taxes, stories, and laws in Ancient Egypt called?",
+    "option1": "Scribes",
+    "option2": "Gladiators",
+    "option3": "Senators",
+    "option4": "Philosophers",
+    "ans": 1,
+    "definition": "Because hieroglyphs took years to learn, scribes held respected positions in Egypt."
+  },
+  {
+    "question": "Which ancient Egyptian queen is remembered for a famous painted limestone bust now in Berlin?",
+    "option1": "Queen Victoria",
+    "option2": "Athena",
+    "option3": "Queen Nefertiti",
+    "option4": "Cleopatra",
+    "ans": 3,
+    "definition": "Nefertiti's name means 'The Beautiful One Has Come'."
+  },
+  {
+    "question": "Which tall, four-sided stone pillars with pyramid tips stood outside Egyptian temples?",
+    "option1": "Ziggurats",
+    "option2": "Colosseums",
+    "option3": "Obelisks",
+    "option4": "Aqueducts",
+    "ans": 3,
+    "definition": "Obelisks were carved from pink granite in Aswan and floated down the Nile."
+  },
+  {
+    "question": "Which ancient Egyptian pharaoh tried to change Egypt's religion to worship only one sun disc god, Aten?",
+    "option1": "Ramesses II",
+    "option2": "Darius",
+    "option3": "Khufu",
+    "option4": "Akhenaten",
+    "ans": 4,
+    "definition": "Akhenaten was the father of King Tutankhamun."
+  },
+  {
+    "question": "What bright blue gemstone did Egyptians prize for royal jewelry and Tutankhamun's mask?",
+    "option1": "Amber",
+    "option2": "Emerald",
+    "option3": "Lapis lazuli",
+    "option4": "Plastic",
+    "ans": 3,
+    "definition": "Lapis lazuli was traded all the way from Badakhshan in Afghanistan to Egypt!"
+  },
+  {
+    "question": "How did Ancient Egyptians measure time during the night or cloudy days?",
+    "option1": "With compasses",
+    "option2": "With water clocks (clepsydra)",
+    "option3": "With digital watches",
+    "option4": "With pendulums",
+    "ans": 2,
+    "definition": "Water dripped steadily through a small hole in a marked stone bowl to track hours."
+  },
+  {
+    "question": "What domestic animal did Ancient Egyptians admire so much for catching mice and snakes that harming one was a crime?",
+    "option1": "Kangaroos",
+    "option2": "Cats",
+    "option3": "Bears",
+    "option4": "Penguins",
+    "ans": 2,
+    "definition": "Bastet was an Egyptian goddess shown with the head of a cat."
+  },
+  {
+    "question": "Which massive step pyramid at Saqqara was the very first stone pyramid built in Egypt?",
+    "option1": "The Great Pyramid of Khufu",
+    "option2": "The Parthenon",
+    "option3": "El Castillo",
+    "option4": "The Step Pyramid of Djoser",
+    "ans": 4,
+    "definition": "Architect Imhotep designed the Step Pyramid of Djoser around 2650 BCE."
+  },
+  {
+    "question": "Which ancient Egyptian architect is the earliest named engineer and doctor in recorded history?",
+    "option1": "Imhotep",
+    "option2": "Confucius",
+    "option3": "Leonardo da Vinci",
+    "option4": "Archimedes",
+    "ans": 1,
+    "definition": "Imhotep designed the Step Pyramid of Djoser."
+  },
+  {
+    "question": "What kind of boats did everyday Ancient Egyptians weave from bundles of reeds?",
+    "option1": "Submarines",
+    "option2": "Iron galleons",
+    "option3": "Papyrus reed boats",
+    "option4": "Steamships",
+    "ans": 3,
+    "definition": "Lightweight papyrus skiffs glided easily over shallow Nile waters for fishing."
+  },
+  {
+    "question": "In Ancient Egypt, how did people test whether a dead person's heart was pure?",
+    "option1": "It was painted gold",
+    "option2": "It was tossed into the sea",
+    "option3": "It was weighed against the feather of Ma'at (truth)",
+    "option4": "It was buried in sand",
+    "ans": 3,
+    "definition": "If the heart was as light as the feather of truth, the person entered paradise."
+  },
+  {
+    "question": "What desert bordered Egypt to the west and protected it from many invasions?",
+    "option1": "The Gobi Desert",
+    "option2": "The Sahara (Western Desert)",
+    "option3": "The Thar Desert",
+    "option4": "The Atacama Desert",
+    "ans": 2,
+    "definition": "Surrounding deserts acted like natural walls guarding the Nile Valley."
+  },
+  {
+    "question": "Which Ancient Greek city-state is famous as the birthplace of democracy?",
+    "option1": "Sparta",
+    "option2": "Athens",
+    "option3": "Corinth",
+    "option4": "Thebes",
+    "ans": 2,
+    "definition": "In Athens, citizens gathered on a hill to debate and vote directly on laws."
+  },
+  {
+    "question": "Which Ancient Greek city-state was famous for strict military training and brave warriors?",
+    "option1": "Delphi",
+    "option2": "Sparta",
+    "option3": "Olympia",
+    "option4": "Athens",
+    "ans": 2,
+    "definition": "Both boys and girls in Sparta trained rigorously in athletics and discipline."
+  },
+  {
+    "question": "Where were the very first Olympic Games held in 776 BCE?",
+    "option1": "Rome, Italy",
+    "option2": "Olympia, Greece",
+    "option3": "Cairo, Egypt",
+    "option4": "Athens, Greece",
+    "ans": 2,
+    "definition": "Athletes from across Greek city-states traveled to Olympia every four years under a sacred truce."
+  },
+  {
+    "question": "What simple prize did winners of the Ancient Olympic Games receive?",
+    "option1": "A gold medal",
+    "option2": "A wreath of olive leaves",
+    "option3": "A diamond trophy",
+    "option4": "A chariot",
+    "ans": 2,
+    "definition": "Winners wore a crown of wild olive leaves cut from a sacred tree."
+  },
+  {
+    "question": "What did the Ancient Greeks call an independent city and its surrounding farmland, such as Athens or Sparta?",
+    "option1": "A ziggurat",
+    "option2": "A pharaoh",
+    "option3": "A polis (city-state)",
+    "option4": "A quipu",
+    "ans": 3,
+    "definition": "Because Greece had rugged mountains and islands, each polis developed its own laws and customs."
+  },
+  {
+    "question": "What does the Greek word 'democracy' literally mean?",
+    "option1": "Rule by a king",
+    "option2": "Rule by the people",
+    "option3": "Rule by priests",
+    "option4": "Rule by soldiers",
+    "ans": 2,
+    "definition": "'Demos' means people and 'kratos' means power or rule."
+  },
+  {
+    "question": "Who was the king of the Ancient Greek gods, associated with thunderbolts?",
+    "option1": "Apollo",
+    "option2": "Zeus",
+    "option3": "Hades",
+    "option4": "Poseidon",
+    "ans": 2,
+    "definition": "Zeus was believed to rule from Mount Olympus."
+  },
+  {
+    "question": "Which Greek goddess of wisdom and crafts was the patron protector of Athens?",
+    "option1": "Hera",
+    "option2": "Aphrodite",
+    "option3": "Athena",
+    "option4": "Artemis",
+    "ans": 3,
+    "definition": "Athena's symbols included the owl and the olive tree."
+  },
+  {
+    "question": "Which Greek god ruled the oceans and caused earthquakes with his trident?",
+    "option1": "Ares",
+    "option2": "Zeus",
+    "option3": "Poseidon",
+    "option4": "Hermes",
+    "ans": 3,
+    "definition": "Sailors prayed to Poseidon for calm seas before voyages."
+  },
+  {
+    "question": "Which famous temple in Athens sits atop the rocky Acropolis?",
+    "option1": "The Pantheon",
+    "option2": "The Colosseum",
+    "option3": "Stonehenge",
+    "option4": "The Parthenon",
+    "ans": 4,
+    "definition": "The Parthenon honored Athena with tall Doric columns."
+  },
+  {
+    "question": "Which famous blind Greek poet is credited with composing the Iliad and the Odyssey?",
+    "option1": "Homer",
+    "option2": "Aesop",
+    "option3": "Aristotle",
+    "option4": "Socrates",
+    "ans": 1,
+    "definition": "The Iliad tells of the Trojan War and the Odyssey tells of Odysseus's long voyage home."
+  },
+  {
+    "question": "How did Greek soldiers sneak inside the walled city of Troy according to Greek legend?",
+    "option1": "Through an underwater tunnel",
+    "option2": "Hidden inside a giant wooden horse",
+    "option3": "Disguised as merchants",
+    "option4": "By climbing with balloons",
+    "ans": 2,
+    "definition": "The Trojans pulled the wooden horse inside their gates as a victory gift."
+  },
+  {
+    "question": "Which Greek thinker asked endless questions to help students discover truth for themselves?",
+    "option1": "Qin Shi Huang",
+    "option2": "Socrates",
+    "option3": "Ramesses II",
+    "option4": "Julius Caesar",
+    "ans": 2,
+    "definition": "The Socratic method of teaching through questions is named after Socrates."
+  },
+  {
+    "question": "Which student of Socrates wrote dialogues and founded the Academy in Athens?",
+    "option1": "Plato",
+    "option2": "Homer",
+    "option3": "Herodotus",
+    "option4": "Archimedes",
+    "ans": 1,
+    "definition": "Plato's Academy is often considered one of the earliest institutions of higher learning."
+  },
+  {
+    "question": "Which Greek philosopher studied under Plato and later tutored Alexander the Great?",
+    "option1": "Socrates",
+    "option2": "Pythagoras",
+    "option3": "Aristotle",
+    "option4": "Pericles",
+    "ans": 3,
+    "definition": "Aristotle wrote books about biology, logic, politics, stars, and ethics."
+  },
+  {
+    "question": "Which Macedonian ruler created a vast empire stretching from Greece to Egypt and the Indus River?",
+    "option1": "King Khufu",
+    "option2": "Alexander the Great",
+    "option3": "Julius Caesar",
+    "option4": "Augustus",
+    "ans": 2,
+    "definition": "Alexander founded dozens of cities named Alexandria across his empire."
+  },
+  {
+    "question": "Which Greek mathematician shouted 'Eureka!' after discovering how water displacement measures volume?",
+    "option1": "Euclid",
+    "option2": "Archimedes",
+    "option3": "Homer",
+    "option4": "Socrates",
+    "ans": 2,
+    "definition": "'Eureka!' means 'I have found it!' in Greek."
+  },
+  {
+    "question": "Which Greek mathematician is famous for a triangle theorem relating the sides of a right triangle?",
+    "option1": "Sophocles",
+    "option2": "Pythagoras",
+    "option3": "Leonidas",
+    "option4": "Plato",
+    "ans": 2,
+    "definition": "The Pythagorean theorem says a² + b² = c² for right triangles."
+  },
+  {
+    "question": "Which Greek writer is famous for short animal stories with moral lessons, like 'The Tortoise and the Hare'?",
+    "option1": "Herodotus",
+    "option2": "Aesop",
+    "option3": "Homer",
+    "option4": "Aristotle",
+    "ans": 2,
+    "definition": "Aesop's Fables have taught kids wisdom for over 2,500 years."
+  },
+  {
+    "question": "What two main types of plays were invented in Ancient Greek outdoor theaters?",
+    "option1": "Musicals and cartoons",
+    "option2": "News and weather",
+    "option3": "Tragedy and comedy",
+    "option4": "Puppet shows only",
+    "ans": 3,
+    "definition": "Actors wore large expressive masks so audiences in huge stone amphitheaters could see them."
+  },
+  {
+    "question": "Which Greek historian is often called the 'Father of History' for writing about the Persian Wars?",
+    "option1": "Socrates",
+    "option2": "Euclid",
+    "option3": "Archimedes",
+    "option4": "Herodotus",
+    "ans": 4,
+    "definition": "Herodotus traveled widely to collect stories from Egypt, Persia, and Greece."
+  },
+  {
+    "question": "What long running race today is named after a Greek messenger's legendary run after a 490 BCE battle?",
+    "option1": "The Marathon",
+    "option2": "The Hurdles",
+    "option3": "The Sprint",
+    "option4": "The Relay",
+    "ans": 1,
+    "definition": "Pheidippides ran from Marathon to Athens—about 42 kilometers—to announce victory."
+  },
+  {
+    "question": "Which ancient Greek ship had three rows of oarsmen on each side for ramming enemy vessels?",
+    "option1": "A steamboat",
+    "option2": "A galleon",
+    "option3": "A canoe",
+    "option4": "A trireme",
+    "ans": 4,
+    "definition": "Triremes helped Athens win key naval battles like Salamis."
+  },
+  {
+    "question": "What was the central marketplace and meeting square in an Ancient Greek city called?",
+    "option1": "The Colosseum",
+    "option2": "The Agora",
+    "option3": "The Ziggurat",
+    "option4": "The Great Bath",
+    "ans": 2,
+    "definition": "Citizens shopped, gossiped, and debated politics in the Agora."
+  },
+  {
+    "question": "Which ancient Greek scientist calculated the circumference of the Earth using shadows in wells?",
+    "option1": "Pythagoras",
+    "option2": "Homer",
+    "option3": "Zeus",
+    "option4": "Eratosthenes",
+    "ans": 4,
+    "definition": "Eratosthenes came remarkably close to Earth's true size using geometry and sunlight."
+  },
+  {
+    "question": "What important feature did the Greek alphabet add that earlier Phoenician writing lacked?",
+    "option1": "Pictures of animals",
+    "option2": "Letters for vowel sounds",
+    "option3": "Numbers 1 to 10",
+    "option4": "Punctuation emojis",
+    "ans": 2,
+    "definition": "Adding vowels made reading and writing much clearer and easier to learn."
+  },
+  {
+    "question": "Which brave Spartan king led 300 Spartans and allies at the Battle of Thermopylae?",
+    "option1": "Pericles",
+    "option2": "Augustus",
+    "option3": "King Leonidas",
+    "option4": "Alexander the Great",
+    "ans": 3,
+    "definition": "Leonidas held off a huge invading army at a narrow mountain pass."
+  },
+  {
+    "question": "Which Greek doctor is known as the 'Father of Medicine' and inspired a pledge doctors still take?",
+    "option1": "Archimedes",
+    "option2": "Plato",
+    "option3": "Hippocrates",
+    "option4": "Herodotus",
+    "ans": 3,
+    "definition": "The Hippocratic Oath reminds doctors to care ethically for patients."
+  },
+  {
+    "question": "What were the three famous styles of Ancient Greek stone columns?",
+    "option1": "Square, Round, and Oval",
+    "option2": "Red, White, and Blue",
+    "option3": "Brick, Wood, and Glass",
+    "option4": "Doric, Ionic, and Corinthian",
+    "ans": 4,
+    "definition": "Doric columns are simple, Ionic have scroll tops, and Corinthian have leafy tops."
+  },
+  {
+    "question": "In Greek mythology, who flew too close to the sun on wings of feathers and wax?",
+    "option1": "Icarus",
+    "option2": "Hercules",
+    "option3": "Achilles",
+    "option4": "Odysseus",
+    "ans": 1,
+    "definition": "His father Daedalus had warned him not to fly too high or too low."
+  },
+  {
+    "question": "Which Greek hero had only one vulnerable spot on his body—his heel?",
+    "option1": "Achilles",
+    "option2": "Perseus",
+    "option3": "Theseus",
+    "option4": "Hercules",
+    "ans": 1,
+    "definition": "Today a weak spot is still called an 'Achilles' heel'."
+  },
+  {
+    "question": "Which Greek temple site at Delphi was home to an oracle said to predict the future?",
+    "option1": "The Great Pyramid",
+    "option2": "The Taj Mahal",
+    "option3": "The Oracle of Apollo at Delphi",
+    "option4": "The Parthenon",
+    "ans": 3,
+    "definition": "Leaders traveled from far away to ask the Pythia priestess at Delphi for advice."
+  },
+  {
+    "question": "How did Athenians vote once a year to banish a dangerous politician for 10 years?",
+    "option1": "By raising flags",
+    "option2": "By shouting loudly",
+    "option3": "By tossing coins",
+    "option4": "By writing the name on broken pottery pieces (ostraka)",
+    "ans": 4,
+    "definition": "This practice gave us the modern word 'ostracize'."
+  },
+  {
+    "question": "What did the Ancient Greeks call the raised, fortified hilltop at the center of a city?",
+    "option1": "Agora",
+    "option2": "Acropolis",
+    "option3": "Ziggurat",
+    "option4": "Forum",
+    "ans": 2,
+    "definition": "'Acropolis' means 'high city' in Greek."
+  },
+  {
+    "question": "Which famous Greek mathematician wrote 'Elements', a geometry textbook used for over 2,000 years?",
+    "option1": "Euclid",
+    "option2": "Sophocles",
+    "option3": "Leonidas",
+    "option4": "Homer",
+    "ans": 1,
+    "definition": "Euclid taught in Alexandria, Egypt, and organized geometry step by step."
+  },
+  {
+    "question": "According to Roman legend, which twin brothers founded the city of Rome?",
+    "option1": "Cain and Abel",
+    "option2": "Zeus and Poseidon",
+    "option3": "Castor and Pollux",
+    "option4": "Romulus and Remus",
+    "ans": 4,
+    "definition": "Legend says the twins were raised by a she-wolf before Romulus founded Rome."
+  },
+  {
+    "question": "Who were the trained fighters who battled in Roman arenas like the Colosseum?",
+    "option1": "Philosophers",
+    "option2": "Pharaohs",
+    "option3": "Scribes",
+    "option4": "Gladiators",
+    "ans": 4,
+    "definition": "The word 'gladiator' comes from 'gladius', the Latin word for sword."
+  },
+  {
+    "question": "What huge Roman engineering structures carried fresh water from mountain springs into cities?",
+    "option1": "Aqueducts",
+    "option2": "Pyramids",
+    "option3": "Obelisks",
+    "option4": "Ziggurats",
+    "ans": 1,
+    "definition": "Romans built stone aqueduct channels across valleys on tall rows of arches."
+  },
+  {
+    "question": "Which famous Roman general and dictator was assassinated by senators on the Ides of March in 44 BCE?",
+    "option1": "Augustus",
+    "option2": "Nero",
+    "option3": "Julius Caesar",
+    "option4": "Constantine",
+    "ans": 3,
+    "definition": "Julius Caesar conquered Gaul and reformed the calendar before his death."
+  },
+  {
+    "question": "Who became the first Emperor of Rome in 27 BCE?",
+    "option1": "Spartacus",
+    "option2": "Romulus",
+    "option3": "Julius Caesar",
+    "option4": "Augustus (Octavian)",
+    "ans": 4,
+    "definition": "Augustus ushered in a long era of peace called the Pax Romana."
+  },
+  {
+    "question": "What language did the Ancient Romans speak and write?",
+    "option1": "Greek",
+    "option2": "Sanskrit",
+    "option3": "Latin",
+    "option4": "Arabic",
+    "ans": 3,
+    "definition": "Latin later evolved into Spanish, French, Italian, Portuguese, and Romanian."
+  },
+  {
+    "question": "In Roman numerals, what number does the letter 'X' stand for?",
+    "option1": "100",
+    "option2": "10",
+    "option3": "50",
+    "option4": "5",
+    "ans": 2,
+    "definition": "Roman numerals use I (1), V (5), X (10), L (50), C (100), D (500), and M (1000)."
+  },
+  {
+    "question": "In Roman numerals, what number does the letter 'L' stand for?",
+    "option1": "10",
+    "option2": "50",
+    "option3": "100",
+    "option4": "500",
+    "ans": 2,
+    "definition": "For example, LX equals 60 in Roman numerals."
+  },
+  {
+    "question": "In Roman numerals, what number does the letter 'C' stand for?",
+    "option1": "1,000",
+    "option2": "50",
+    "option3": "100",
+    "option4": "500",
+    "ans": 3,
+    "definition": "'C' comes from 'centum', the Latin word for one hundred."
+  },
+  {
+    "question": "Which massive stadium in Rome held up to 150,000 spectators for thrilling chariot races?",
+    "option1": "Agora",
+    "option2": "Circus Maximus",
+    "option3": "Parthenon",
+    "option4": "Colosseum",
+    "ans": 2,
+    "definition": "Teams of four-horse chariots raced seven laps around the Circus Maximus."
+  },
+  {
+    "question": "What building material did the Romans perfect that allowed them to construct huge domes like the Pantheon?",
+    "option1": "Concrete",
+    "option2": "Bamboo",
+    "option3": "Papyrus",
+    "option4": "Mud brick",
+    "ans": 1,
+    "definition": "Romans mixed volcanic ash with lime and stone to make super-strong waterproof concrete."
+  },
+  {
+    "question": "Why were Roman roads built with layered stones and a slight curve in the middle?",
+    "option1": "So cars could speed",
+    "option2": "To stop horses from running",
+    "option3": "So rainwater drained off and armies and trade carts could travel fast",
+    "option4": "To make hills taller",
+    "ans": 3,
+    "definition": "The network of paved roads inspired the saying 'All roads lead to Rome'."
+  },
+  {
+    "question": "What was the central public square in Ancient Rome where citizens shopped, met, and listened to speeches?",
+    "option1": "Red Square",
+    "option2": "The Agora",
+    "option3": "The Great Bath",
+    "option4": "The Roman Forum",
+    "ans": 4,
+    "definition": "Temples, courts, and government buildings surrounded the Roman Forum."
+  },
+  {
+    "question": "Which governing council of wealthy elders advised Rome's leaders during the Roman Republic?",
+    "option1": "The Olympics",
+    "option2": "The Pharaohs",
+    "option3": "The Senate",
+    "option4": "The Samurai",
+    "ans": 3,
+    "definition": "Today's U.S. Senate is named after the Roman Senate."
+  },
+  {
+    "question": "What loose draped white garment did Roman citizens wear over a tunic for formal occasions?",
+    "option1": "A sari",
+    "option2": "A toga",
+    "option3": "A kimono",
+    "option4": "A kilt",
+    "ans": 2,
+    "definition": "Senators wore white togas trimmed with a purple stripe."
+  },
+  {
+    "question": "Which volcano erupted in 79 CE and buried the Roman towns of Pompeii and Herculaneum?",
+    "option1": "Mount Etna",
+    "option2": "Mount Vesuvius",
+    "option3": "Mount Fuji",
+    "option4": "Mount Olympus",
+    "ans": 2,
+    "definition": "Volcanic ash sealed Pompeii like a time capsule of everyday Roman life."
+  },
+  {
+    "question": "What peaceful 200-year period of Roman stability began under Emperor Augustus?",
+    "option1": "The Silk Road",
+    "option2": "The Bronze Age",
+    "option3": "The Ice Age",
+    "option4": "Pax Romana ('Roman Peace')",
+    "ans": 4,
+    "definition": "During the Pax Romana, trade, law, and architecture flourished across the Mediterranean."
+  },
+  {
+    "question": "Who were the two elected leaders who shared top executive power each year in the Roman Republic?",
+    "option1": "Emperors",
+    "option2": "Consuls",
+    "option3": "Knights",
+    "option4": "Pharaohs",
+    "ans": 2,
+    "definition": "Having two consuls prevented one person from holding all the power like a king."
+  },
+  {
+    "question": "In the Roman Republic, what group of ordinary working citizens fought for equal rights against the wealthy patricians?",
+    "option1": "Plebeians",
+    "option2": "Spartans",
+    "option3": "Patricians",
+    "option4": "Mandarins",
+    "ans": 1,
+    "definition": "Plebeians gained elected officials called tribunes to protect their rights."
+  },
+  {
+    "question": "Which Carthaginian general famously crossed the snowy Alps with war elephants to attack Rome?",
+    "option1": "Julius Caesar",
+    "option2": "Xerxes",
+    "option3": "Hannibal",
+    "option4": "Alexander the Great",
+    "ans": 3,
+    "definition": "Hannibal led elephants from Spain across southern France and over the Alps into Italy."
+  },
+  {
+    "question": "Which North African rival city fought three Punic Wars against Rome?",
+    "option1": "Athens",
+    "option2": "Carthage",
+    "option3": "Cairo",
+    "option4": "Babylon",
+    "ans": 2,
+    "definition": "Located in modern Tunisia, Carthage controlled Mediterranean sea trade before Rome defeated it."
+  },
+  {
+    "question": "Which enslaved gladiator led a famous uprising against Rome in 73 BCE?",
+    "option1": "Augustus",
+    "option2": "Spartacus",
+    "option3": "Virgil",
+    "option4": "Nero",
+    "ans": 2,
+    "definition": "Spartacus led tens of thousands of escaped enslaved people for two years."
+  },
+  {
+    "question": "What curved architectural shape did Roman builders use in bridges, aqueducts, and triumphal monuments?",
+    "option1": "The flat tent",
+    "option2": "The hanging rope",
+    "option3": "The rounded arch",
+    "option4": "The onion dome",
+    "ans": 3,
+    "definition": "Arches spread heavy weight outward and downward, supporting huge structures."
+  },
+  {
+    "question": "Which Roman emperor built a 117-kilometer stone wall across northern Britain?",
+    "option1": "Hadrian",
+    "option2": "Trajan",
+    "option3": "Caligula",
+    "option4": "Julius Caesar",
+    "ans": 1,
+    "definition": "Hadrian's Wall marked the northwestern frontier of the Roman Empire."
+  },
+  {
+    "question": "Which month of our calendar is named after Julius Caesar?",
+    "option1": "October",
+    "option2": "July",
+    "option3": "March",
+    "option4": "January",
+    "ans": 2,
+    "definition": "Julius Caesar introduced the 365-day Julian calendar with a leap year every four years."
+  },
+  {
+    "question": "Which month of our calendar is named after Emperor Augustus?",
+    "option1": "August",
+    "option2": "April",
+    "option3": "December",
+    "option4": "June",
+    "ans": 1,
+    "definition": "August was renamed from 'Sextilis' to honor Emperor Augustus."
+  },
+  {
+    "question": "Which Roman public buildings had hot, warm, and cold pools where citizens exercised and socialized?",
+    "option1": "Roman bathhouses (thermae)",
+    "option2": "Theaters",
+    "option3": "Ziggurats",
+    "option4": "Granaries",
+    "ans": 1,
+    "definition": "Roman baths even used underfloor heating systems called hypocausts."
+  },
+  {
+    "question": "How did Romans heat the floors of grand houses and bathhouses?",
+    "option1": "With electric heaters",
+    "option2": "With solar panels",
+    "option3": "With boiling rivers",
+    "option4": "By circulating hot air from a furnace under raised floors (hypocaust)",
+    "ans": 4,
+    "definition": "Slaves tended wood fires that sent warm air beneath tile floors and inside hollow walls."
+  },
+  {
+    "question": "What colorful pictures made from thousands of tiny stone or glass tiles decorated Roman floors and walls?",
+    "option1": "Mosaics",
+    "option2": "Hieroglyphs",
+    "option3": "Origami",
+    "option4": "Calligraphy",
+    "ans": 1,
+    "definition": "Roman mosaics survived for centuries because stone tiles do not fade."
+  },
+  {
+    "question": "Which river ran right through the heart of Ancient Rome?",
+    "option1": "The Thames River",
+    "option2": "The Indus River",
+    "option3": "The Tiber River",
+    "option4": "The Nile River",
+    "ans": 3,
+    "definition": "Rome began as small hilltop villages beside a crossing on the Tiber River."
+  },
+  {
+    "question": "Who was the Roman god of the sea, counterpart to the Greek god Poseidon?",
+    "option1": "Neptune",
+    "option2": "Jupiter",
+    "option3": "Mercury",
+    "option4": "Mars",
+    "ans": 1,
+    "definition": "Several planets in our solar system are named after Roman gods like Mars, Jupiter, and Neptune."
+  },
+  {
+    "question": "Who was the Roman god of war, after whom the red planet is named?",
+    "option1": "Saturn",
+    "option2": "Apollo",
+    "option3": "Venus",
+    "option4": "Mars",
+    "ans": 4,
+    "definition": "Romans revered Mars alongside Jupiter, king of the Roman gods."
+  },
+  {
+    "question": "In which year did the Western Roman Empire traditionally fall?",
+    "option1": "1066 CE",
+    "option2": "776 BCE",
+    "option3": "476 CE",
+    "option4": "1492 CE",
+    "ans": 3,
+    "definition": "The Eastern Roman Empire (Byzantine Empire) continued for another thousand years."
+  },
+  {
+    "question": "Which Roman emperor made Christianity legal and moved the empire's capital to Constantinople?",
+    "option1": "Hadrian",
+    "option2": "Romulus",
+    "option3": "Nero",
+    "option4": "Constantine",
+    "ans": 4,
+    "definition": "Constantinople is modern-day Istanbul in Turkey."
+  },
+  {
+    "question": "Which Roman military unit typically contained around 4,500 to 5,000 soldiers?",
+    "option1": "A polis",
+    "option2": "A dynasty",
+    "option3": "A pharaoh",
+    "option4": "A legion",
+    "ans": 4,
+    "definition": "Roman legionaries marched long distances carrying armor, shields, and tools."
+  },
+  {
+    "question": "Around which major river system did the Indus Valley Civilization flourish?",
+    "option1": "The Indus River",
+    "option2": "The Danube River",
+    "option3": "The Nile River",
+    "option4": "The Amazon River",
+    "ans": 1,
+    "definition": "Rich river plains in modern Pakistan and northwestern India supported thriving cities."
+  },
+  {
+    "question": "Which two famous planned cities are the best-known centers of the Indus Valley Civilization?",
+    "option1": "Mohenjo-daro and Harappa",
+    "option2": "Ur and Babylon",
+    "option3": "Athens and Sparta",
+    "option4": "Rome and Pompeii",
+    "ans": 1,
+    "definition": "Both Mohenjo-daro (in Sindh) and Harappa (in Punjab) were excavated in the 1920s."
+  },
+  {
+    "question": "What famous brick-lined water pool was built at the center of Mohenjo-daro's citadel?",
+    "option1": "The Colosseum",
+    "option2": "The Parthenon",
+    "option3": "The Hanging Gardens",
+    "option4": "The Great Bath",
+    "ans": 4,
+    "definition": "The Great Bath was waterproofed with natural tar (bitumen) and baked bricks."
+  },
+  {
+    "question": "How were the streets of Mohenjo-daro and Harappa laid out?",
+    "option1": "In random winding mazes",
+    "option2": "Inside dark caves",
+    "option3": "In a neat straight grid pattern",
+    "option4": "On floating rafts",
+    "ans": 3,
+    "definition": "Main avenues ran north-south and east-west, dividing cities into tidy blocks."
+  },
+  {
+    "question": "What advanced sanitation system made Indus Valley cities stand out in the ancient world?",
+    "option1": "Plastic pipes",
+    "option2": "Open rivers inside houses",
+    "option3": "Covered brick drains and indoor bathrooms connected to street sewers",
+    "option4": "No bathrooms at all",
+    "ans": 3,
+    "definition": "Almost every home in Mohenjo-daro had a bathing area and drain leading to covered street sewers."
+  },
+  {
+    "question": "What sturdy material were most houses and drains in Mohenjo-daro built from?",
+    "option1": "Uniformly sized kiln-baked mud bricks",
+    "option2": "Marble columns",
+    "option3": "Steel beams",
+    "option4": "Ice blocks",
+    "ans": 1,
+    "definition": "Indus brickmakers used standard ratios (about 1:2:4) across hundreds of kilometers."
+  },
+  {
+    "question": "What is true about the ancient writing found on Indus Valley stone seals?",
+    "option1": "Scholars have not yet been able to decipher it",
+    "option2": "It is identical to Roman numerals",
+    "option3": "It is written in English",
+    "option4": "It has 10,000-page books",
+    "ans": 1,
+    "definition": "Indus inscriptions are short—usually four or five symbols—making them a thrilling puzzle."
+  },
+  {
+    "question": "Which animal appears most frequently on carved Indus Valley square stone seals?",
+    "option1": "A kangaroo",
+    "option2": "A polar bear",
+    "option3": "A one-horned bull-like creature often called a 'unicorn'",
+    "option4": "A penguin",
+    "ans": 3,
+    "definition": "Seals also show elephants, tigers, rhinoceroses, and water buffaloes."
+  },
+  {
+    "question": "What were carved Indus Valley soapstone seals most likely used for?",
+    "option1": "Playing chess",
+    "option2": "Measuring rainfall",
+    "option3": "Stamping clay tags to mark trade goods and ownership",
+    "option4": "Serving as dinner plates",
+    "ans": 3,
+    "definition": "Merchants pressed seals into wet clay on bundles of trade goods."
+  },
+  {
+    "question": "Which famous tiny bronze statue discovered at Mohenjo-daro shows a girl with bangles on one arm?",
+    "option1": "The Sphinx",
+    "option2": "The Thinker",
+    "option3": "Mona Lisa",
+    "option4": "The Dancing Girl",
+    "ans": 4,
+    "definition": "Made using lost-wax bronze casting, the Dancing Girl is about 4,500 years old."
+  },
+  {
+    "question": "Which small soapstone sculpture from Mohenjo-daro wears a patterned robe and headband?",
+    "option1": "Julius Caesar",
+    "option2": "Confucius",
+    "option3": "King Tut",
+    "option4": "The Priest-King",
+    "ans": 4,
+    "definition": "The bearded Priest-King statue wears a trefoil-patterned cloak."
+  },
+  {
+    "question": "What did Indus Valley merchants use to make sure trade measurements were fair across all cities?",
+    "option1": "Digital scales",
+    "option2": "Standardized polished cube-shaped stone weights",
+    "option3": "Plastic rulers",
+    "option4": "Guesses by hand",
+    "ans": 2,
+    "definition": "These chert stone weights followed exact mathematical ratios (1, 2, 4, 8, 16...)."
+  },
+  {
+    "question": "Which soft fiber crop did Indus Valley farmers become some of the very first people in the world to weave into cloth?",
+    "option1": "Jute only",
+    "option2": "Polyester",
+    "option3": "Nylon",
+    "option4": "Cotton",
+    "ans": 4,
+    "definition": "Scraps of woven cotton cloth and thread were preserved on silver artifacts at Mohenjo-daro."
+  },
+  {
+    "question": "What large brick buildings in Harappa and Mohenjo-daro were designed with air vents to store surplus food?",
+    "option1": "Granaries",
+    "option2": "Pyramids",
+    "option3": "Ziggurats",
+    "option4": "Aqueducts",
+    "ans": 1,
+    "definition": "Storing extra wheat and barley protected cities during dry seasons."
+  },
+  {
+    "question": "With which distant ancient civilization did Indus Valley sailors trade beads, timber, and lapis lazuli by sea?",
+    "option1": "The Maya",
+    "option2": "The Vikings",
+    "option3": "The Inca",
+    "option4": "Mesopotamia",
+    "ans": 4,
+    "definition": "Mesopotamian records mention trading with a land called 'Meluhha', believed to be the Indus Valley."
+  },
+  {
+    "question": "Which ancient Indus Valley site in Gujarat had a large brick basin believed by archaeologists to be a tidal dockyard?",
+    "option1": "Cusco",
+    "option2": "Athens",
+    "option3": "Lothal",
+    "option4": "Giza",
+    "ans": 3,
+    "definition": "Lothal sat near the Gulf of Khambhat for coastal trade."
+  },
+  {
+    "question": "Which earlier Neolithic farming village in Balochistan, Pakistan, dates back around 7000 BCE before Harappa?",
+    "option1": "Sparta",
+    "option2": "Mehrgarh",
+    "option3": "Chichén Itzá",
+    "option4": "Pompeii",
+    "ans": 2,
+    "definition": "People at Mehrgarh farmed wheat and barley, raised cattle, and even practiced early dentistry!"
+  },
+  {
+    "question": "What toys have archaeologists unearthed in Indus Valley cities that show children played there?",
+    "option1": "Terracotta carts with wheels, whistles, and marbles",
+    "option2": "Video games",
+    "option3": "Plastic dolls",
+    "option4": "Metal bicycles",
+    "ans": 1,
+    "definition": "Miniature clay bullock carts show us what real Indus farm wagons looked like."
+  },
+  {
+    "question": "What does the Sindhi name 'Mohenjo-daro' mean?",
+    "option1": "Palace of Winds",
+    "option2": "Mound of the Dead",
+    "option3": "River of Five Waters",
+    "option4": "City of Gold",
+    "ans": 2,
+    "definition": "Local villagers gave the ancient brick mounds that name before excavations began."
+  },
+  {
+    "question": "Why do archaeologists think the Indus Valley Civilization was relatively peaceful?",
+    "option1": "Everyone lived on clouds",
+    "option2": "They had no cities",
+    "option3": "Very few weapons and no grand battle monuments have been found",
+    "option4": "Robots guarded the gates",
+    "ans": 3,
+    "definition": "Indus cities focused heavily on crafts, trade, clean water, and town planning."
+  },
+  {
+    "question": "In what modern province of Pakistan is Mohenjo-daro located?",
+    "option1": "Gilgit-Baltistan",
+    "option2": "Balochistan",
+    "option3": "Khyber Pakhtunkhwa",
+    "option4": "Sindh",
+    "ans": 4,
+    "definition": "Mohenjo-daro sits near the Indus River in Larkana District, Sindh."
+  },
+  {
+    "question": "In what modern province of Pakistan is Harappa located?",
+    "option1": "Gilgit-Baltistan",
+    "option2": "Punjab",
+    "option3": "Balochistan",
+    "option4": "Sindh",
+    "ans": 2,
+    "definition": "Harappa lies near Sahiwal in Punjab province."
+  },
+  {
+    "question": "What natural changes likely contributed to the decline of Indus Valley cities around 1900 BCE?",
+    "option1": "A volcanic winter from Vesuvius",
+    "option2": "Shifting rivers, changing monsoons, and reduced trade",
+    "option3": "An attack by Roman legions",
+    "option4": "Flooding from the Amazon",
+    "ans": 2,
+    "definition": "When rivers shifted or dried up, big cities became harder to feed."
+  },
+  {
+    "question": "What kind of jewelry did Indus Valley artisans make from red carnelian stone and export far away?",
+    "option1": "Glass sunglasses",
+    "option2": "Aluminum rings",
+    "option3": "Diamond watches",
+    "option4": "Long drilled stone beads",
+    "ans": 4,
+    "definition": "Indus craftspeople were master bead-makers who drilled tiny holes through hard carnelian."
+  },
+  {
+    "question": "During which major historical metal era did the Indus Valley Civilization thrive?",
+    "option1": "The Digital Age",
+    "option2": "The Space Age",
+    "option3": "The Bronze Age",
+    "option4": "The Iron Age",
+    "ans": 3,
+    "definition": "Indus artisans worked expertly with copper and bronze tools."
+  },
+  {
+    "question": "How tall were many houses in Mohenjo-daro?",
+    "option1": "Built in treetops",
+    "option2": "Single tents of fur",
+    "option3": "Two stories high with flat roofs and central courtyards",
+    "option4": "Fifty stories high",
+    "ans": 3,
+    "definition": "Staircases show families lived around airy courtyards."
+  },
+  {
+    "question": "What does the Greek name 'Mesopotamia' mean?",
+    "option1": "Gift of the sea",
+    "option2": "City on a hill",
+    "option3": "Land between two rivers",
+    "option4": "Land of the rising sun",
+    "ans": 3,
+    "definition": "Mesopotamia lay between the Tigris and Euphrates rivers in modern-day Iraq."
+  },
+  {
+    "question": "Which two great rivers watered Ancient Mesopotamia?",
+    "option1": "The Ganges and Indus rivers",
+    "option2": "The Rhine and Danube rivers",
+    "option3": "The Nile and Congo rivers",
+    "option4": "The Tigris and Euphrates rivers",
+    "ans": 4,
+    "definition": "Seasonal floods and irrigation canals made Mesopotamian farms rich."
+  },
+  {
+    "question": "Which people built the world's earliest known cities in southern Mesopotamia around 3500 BCE?",
+    "option1": "The Romans",
+    "option2": "The Sumerians",
+    "option3": "The Incas",
+    "option4": "The Spartans",
+    "ans": 2,
+    "definition": "Sumerian cities included Ur, Uruk, and Eridu."
+  },
+  {
+    "question": "What wedge-shaped writing system did Mesopotamians press into wet clay tablets?",
+    "option1": "Alphabet",
+    "option2": "Braille",
+    "option3": "Cuneiform",
+    "option4": "Hieroglyphics",
+    "ans": 3,
+    "definition": "Scribes used a cut reed stylus to press wedge-shaped marks into soft clay."
+  },
+  {
+    "question": "What huge stepped mud-brick temple towers rose at the center of Mesopotamian cities?",
+    "option1": "Pyramids of Giza",
+    "option2": "Ziggurats",
+    "option3": "Parthenons",
+    "option4": "Colosseums",
+    "ans": 2,
+    "definition": "A ziggurat had wide staircases leading up to a shrine at the summit."
+  },
+  {
+    "question": "Which Babylonian king created one of the oldest written sets of laws carved on a tall black stone?",
+    "option1": "Emperor Qin",
+    "option2": "Julius Caesar",
+    "option3": "King Tut",
+    "option4": "King Hammurabi",
+    "ans": 4,
+    "definition": "Hammurabi's Code had 282 laws displayed publicly so everyone knew the rules."
+  },
+  {
+    "question": "What famous early invention in Sumer around 3500 BCE transformed pottery and carts?",
+    "option1": "The telescope",
+    "option2": "The printing press",
+    "option3": "The steam engine",
+    "option4": "The wheel",
+    "ans": 4,
+    "definition": "Potters first used spinning wheels for clay, and soon carts rolled on wooden wheels."
+  },
+  {
+    "question": "Which ancient epic poem from Mesopotamia tells the adventures of a king of Uruk?",
+    "option1": "The Aeneid",
+    "option2": "The Odyssey",
+    "option3": "The Epic of Gilgamesh",
+    "option4": "Aesop's Fables",
+    "ans": 3,
+    "definition": "Pressed onto clay tablets, Gilgamesh is one of the oldest surviving stories in the world."
+  },
+  {
+    "question": "Which famous Wonder of the Ancient World was said to have lush terraced trees in Babylon?",
+    "option1": "Stonehenge",
+    "option2": "The Hanging Gardens of Babylon",
+    "option3": "The Great Bath",
+    "option4": "The Lighthouse of Alexandria",
+    "ans": 2,
+    "definition": "Ancient writers described tiered gardens watered by clever lifting screws."
+  },
+  {
+    "question": "What crescent-shaped region of rich farmland stretched from Mesopotamia to the Mediterranean?",
+    "option1": "The Sahara",
+    "option2": "The Ring of Fire",
+    "option3": "The Silk Road",
+    "option4": "The Fertile Crescent",
+    "ans": 4,
+    "definition": "Agriculture and some of the earliest towns began in the Fertile Crescent."
+  },
+  {
+    "question": "How many minutes are in an hour and degrees in a circle because of the Mesopotamian number system?",
+    "option1": "10 minutes and 100 degrees",
+    "option2": "12 minutes and 50 degrees",
+    "option3": "60 minutes and 360 degrees",
+    "option4": "24 minutes and 90 degrees",
+    "ans": 3,
+    "definition": "Babylonians used a base-60 math system that we still use to tell time and measure angles!"
+  },
+  {
+    "question": "Which brightly glazed blue brick gate once guarded the entrance to ancient Babylon?",
+    "option1": "The Brandenburg Gate",
+    "option2": "India Gate",
+    "option3": "The Golden Gate",
+    "option4": "The Ishtar Gate",
+    "ans": 4,
+    "definition": "The Ishtar Gate was decorated with yellow and white bulls and dragons on deep blue tiles."
+  },
+  {
+    "question": "Why did Mesopotamian scribes bake or dry their clay writing tablets?",
+    "option1": "To turn them into glass",
+    "option2": "To float them on water",
+    "option3": "To eat them like bread",
+    "option4": "To make permanent records that lasted thousands of years",
+    "ans": 4,
+    "definition": "Because clay hardens like brick, thousands of Mesopotamian tablets survive today."
+  },
+  {
+    "question": "What farming tool pulled by oxen helped Mesopotamians dig soil rows much faster?",
+    "option1": "The windmill",
+    "option2": "The tractor",
+    "option3": "The seed plow",
+    "option4": "The shaduf",
+    "ans": 3,
+    "definition": "A funnel on the Mesopotamian seeder plow even dropped seeds right into the furrow."
+  },
+  {
+    "question": "Which river-using transport invention did Mesopotamians create to catch wind on the Euphrates?",
+    "option1": "The ironclad",
+    "option2": "The sailboat",
+    "option3": "The hot air balloon",
+    "option4": "The submarine",
+    "ans": 2,
+    "definition": "Triangular or square sails helped traders carry grain and wool up and down the rivers."
+  },
+  {
+    "question": "Which fierce northern Mesopotamian empire built a huge library at Nineveh?",
+    "option1": "The Celts",
+    "option2": "The Assyrians",
+    "option3": "The Minoans",
+    "option4": "The Aztecs",
+    "ans": 2,
+    "definition": "King Ashurbanipal's library at Nineveh preserved over 30,000 clay tablets."
+  },
+  {
+    "question": "Which Babylonian king rebuilt Babylon into a glittering city with the Ishtar Gate?",
+    "option1": "Nebuchadnezzar II",
+    "option2": "Hammurabi",
+    "option3": "Tutankhamun",
+    "option4": "Cyrus",
+    "ans": 1,
+    "definition": "Nebuchadnezzar II ruled Babylon in the 6th century BCE."
+  },
+  {
+    "question": "In Ancient Sumer, what alloy did metalworkers create by mixing copper and tin?",
+    "option1": "Steel",
+    "option2": "Bronze",
+    "option3": "Aluminum",
+    "option4": "Brass",
+    "ans": 2,
+    "definition": "Bronze was much harder than copper alone, kicking off the Bronze Age."
+  },
+  {
+    "question": "What calendar system did Babylonians follow, tracking the phases of the moon?",
+    "option1": "A digital calendar",
+    "option2": "A lunar calendar",
+    "option3": "An atomic clock",
+    "option4": "A 10-day calendar",
+    "ans": 2,
+    "definition": "Months began with the sighting of each new crescent moon."
+  },
+  {
+    "question": "Why were Mesopotamian cities often surrounded by thick mud-brick walls?",
+    "option1": "Because flat river plains offered no natural mountain barriers against raiders",
+    "option2": "To keep floodwater inside",
+    "option3": "To hold up bridges",
+    "option4": "To block out sunshine",
+    "ans": 1,
+    "definition": "Unlike desert-guarded Egypt, open Mesopotamia needed strong city walls."
+  },
+  {
+    "question": "Along which river did early Chinese dynasties like the Shang first arise?",
+    "option1": "The Yellow River (Huang He)",
+    "option2": "The Indus River",
+    "option3": "The Amazon River",
+    "option4": "The Nile River",
+    "ans": 1,
+    "definition": "Rich yellow loess soil along the Yellow River supported early millet and rice farming."
+  },
+  {
+    "question": "What prized soft fabric did Ancient China keep a closely guarded secret for centuries?",
+    "option1": "Cotton",
+    "option2": "Nylon",
+    "option3": "Wool",
+    "option4": "Silk",
+    "ans": 4,
+    "definition": "Chinese weavers unwound fine threads from silkworm cocoons to make shimmering silk."
+  },
+  {
+    "question": "What famous network of overland and sea trade routes connected Ancient China to the Mediterranean?",
+    "option1": "The Amber Highway",
+    "option2": "The Great Bath",
+    "option3": "The Silk Road",
+    "option4": "The Panama Canal",
+    "ans": 3,
+    "definition": "Silk, spices, paper, horses, glass, and ideas traveled along the Silk Road."
+  },
+  {
+    "question": "Which first emperor united China in 221 BCE and connected early northern defense walls?",
+    "option1": "Qin Shi Huang",
+    "option2": "Ramesses II",
+    "option3": "Kublai Khan",
+    "option4": "Confucius",
+    "ans": 1,
+    "definition": "Qin Shi Huang also standardized coins, weights, and writing across China."
+  },
+  {
+    "question": "What clay army was buried near Xi'an to protect Emperor Qin Shi Huang in the afterlife?",
+    "option1": "The Moai Statues",
+    "option2": "The Terracotta Army",
+    "option3": "The Guardians of Ur",
+    "option4": "The Great Sphinx",
+    "ans": 2,
+    "definition": "Each of the thousands of life-sized clay soldiers has a unique face."
+  },
+  {
+    "question": "Which Ancient Chinese invention helped sailors find direction using Earth's magnetism?",
+    "option1": "The radar",
+    "option2": "The magnetic compass",
+    "option3": "The telescope",
+    "option4": "The steamship",
+    "ans": 2,
+    "definition": "Early Chinese compasses used a spoon-shaped lodestone on a bronze plate pointing south."
+  },
+  {
+    "question": "Who improved papermaking in Han Dynasty China around 105 CE using mulberry bark and fibers?",
+    "option1": "Imhotep",
+    "option2": "Aristotle",
+    "option3": "Archimedes",
+    "option4": "Cai Lun",
+    "ans": 4,
+    "definition": "Paper was much lighter than bamboo strips and cheaper than silk."
+  },
+  {
+    "question": "Which Ancient Chinese invention later led to rockets and fireworks?",
+    "option1": "Rubber",
+    "option2": "Gunpowder",
+    "option3": "Plastic",
+    "option4": "Electricity",
+    "ans": 2,
+    "definition": "Chinese alchemists discovered gunpowder in the 9th century while searching for a life-extending elixir."
+  },
+  {
+    "question": "What fine white ceramic pottery invented in China became famous worldwide?",
+    "option1": "Mud brick",
+    "option2": "Terracotta",
+    "option3": "Porcelain",
+    "option4": "Papyrus",
+    "ans": 3,
+    "definition": "Porcelain was so prized in Europe that fine tableware is still called 'china'."
+  },
+  {
+    "question": "Which famous Ancient Chinese teacher emphasized kindness, respect for elders, and good behavior?",
+    "option1": "Homer",
+    "option2": "Socrates",
+    "option3": "Confucius",
+    "option4": "Hammurabi",
+    "ans": 3,
+    "definition": "Confucius's teachings shaped Chinese education and government for over 2,000 years."
+  },
+  {
+    "question": "On what unusual surfaces did Shang Dynasty diviners carve the earliest known Chinese writing?",
+    "option1": "Marble pillars",
+    "option2": "Clay pyramids",
+    "option3": "Oracle bones (ox bones and turtle shells)",
+    "option4": "Papyrus reeds",
+    "ans": 3,
+    "definition": "Priests heated oracle bones to read cracks and record royal questions."
+  },
+  {
+    "question": "Which Chinese inventor built the first known seismoscope—a bronze jar with dragons—to detect distant earthquakes?",
+    "option1": "Zhang Heng",
+    "option2": "Cai Lun",
+    "option3": "Qin Shi Huang",
+    "option4": "Euclid",
+    "ans": 1,
+    "definition": "When an earthquake shook the land, a bronze ball dropped from a dragon's mouth into a frog's mouth."
+  },
+  {
+    "question": "What counting frame with sliding beads was widely used in Ancient China for fast math?",
+    "option1": "The compass",
+    "option2": "The abacus (suanpan)",
+    "option3": "The astrolabe",
+    "option4": "The shaduf",
+    "ans": 2,
+    "definition": "Skilled users can add, subtract, multiply, and divide rapidly on an abacus."
+  },
+  {
+    "question": "What printing method invented in China pressed carved inked wooden blocks onto paper?",
+    "option1": "Laser printing",
+    "option2": "Typewriting",
+    "option3": "Woodblock printing",
+    "option4": "Photocopying",
+    "ans": 3,
+    "definition": "Woodblock printing made books much faster to copy than writing by hand."
+  },
+  {
+    "question": "Which Chinese dynasty is remembered as a golden age when the Silk Road opened widely?",
+    "option1": "The Inca Empire",
+    "option2": "The Roman Republic",
+    "option3": "The Han Dynasty",
+    "option4": "The Gupta Empire",
+    "ans": 3,
+    "definition": "The Han Dynasty lasted over 400 years and gave China's main ethnic group its name."
+  },
+  {
+    "question": "Why were early Chinese books often made from narrow strips tied together with string before paper?",
+    "option1": "They were written on ice",
+    "option2": "They were carved on huge boulders",
+    "option3": "They were written on bamboo slips",
+    "option4": "They were painted on leaves",
+    "ans": 3,
+    "definition": "Bamboo slips rolled up into scrolls just like papyrus."
+  },
+  {
+    "question": "Which tough green stone did Ancient Chinese artisans carve into royal rings, discs, and ornaments?",
+    "option1": "Jade",
+    "option2": "Coal",
+    "option3": "Chalk",
+    "option4": "Salt",
+    "ans": 1,
+    "definition": "Jade symbolized purity, wisdom, and good fortune in Ancient China."
+  },
+  {
+    "question": "In Ancient China, which creature was a friendly symbol of wisdom, rain, and good luck rather than a monster?",
+    "option1": "The wolf",
+    "option2": "The scorpion",
+    "option3": "The vulture",
+    "option4": "The Chinese dragon",
+    "ans": 4,
+    "definition": "Chinese emperors adopted the dragon as a royal emblem."
+  },
+  {
+    "question": "What healthy leafy drink did people in China first brew over 2,000 years ago?",
+    "option1": "Coffee",
+    "option2": "Cocoa",
+    "option3": "Lemonade",
+    "option4": "Tea",
+    "ans": 4,
+    "definition": "Tea became both a daily refreshment and an important trade item."
+  },
+  {
+    "question": "What were the big metal bowls cast by Shang Dynasty artisans for ceremonies?",
+    "option1": "Bronze vessels",
+    "option2": "Iron cannons",
+    "option3": "Plastic buckets",
+    "option4": "Glass jars",
+    "ans": 1,
+    "definition": "Shang bronze vessels show intricate animal and cloud patterns."
+  },
+  {
+    "question": "In which mountain range did the Inca Empire build roads, cities, and farms?",
+    "option1": "The Andes Mountains",
+    "option2": "The Alps",
+    "option3": "The Himalayas",
+    "option4": "The Rockies",
+    "ans": 1,
+    "definition": "The Inca Empire stretched over 4,000 kilometers along the Andes in South America."
+  },
+  {
+    "question": "What was the capital city of the Inca Empire in Peru?",
+    "option1": "Tenochtitlan",
+    "option2": "Cairo",
+    "option3": "Cusco",
+    "option4": "Lima",
+    "ans": 3,
+    "definition": "Incas called Cusco the 'navel of the world'."
+  },
+  {
+    "question": "How did the Inca keep track of numbers and records without a written alphabet?",
+    "option1": "Using knotted colored cords called quipu",
+    "option2": "By carving hieroglyphs on stone",
+    "option3": "With clay tablets",
+    "option4": "With papyrus scrolls",
+    "ans": 1,
+    "definition": "Special keepers tied knots in exact positions along cotton or alpaca cords."
+  },
+  {
+    "question": "What clever farming method did the Inca build on steep mountainsides to grow crops?",
+    "option1": "Underground caves",
+    "option2": "Ice greenhouses",
+    "option3": "Floating boats",
+    "option4": "Terrace farming (stepped stone fields)",
+    "ans": 4,
+    "definition": "Flat stone steps held soil and rainwater on steep Andean slopes."
+  },
+  {
+    "question": "Which sturdy Andean animals carried Inca supplies and provided warm wool?",
+    "option1": "Camels and horses",
+    "option2": "Reindeer and dogs",
+    "option3": "Llamas and alpacas",
+    "option4": "Elephants and yaks",
+    "ans": 3,
+    "definition": "Llamas could climb narrow mountain trails where wheeled carts could not go."
+  },
+  {
+    "question": "How did Inca messages travel rapidly across thousands of miles of mountain roads?",
+    "option1": "By sailboat",
+    "option2": "By radio waves",
+    "option3": "Through relay runners called chasquis",
+    "option4": "By carrier pigeon",
+    "ans": 3,
+    "definition": "Each chasqui sprinted to the next rest station and passed the message or quipu along."
+  },
+  {
+    "question": "Which ancient Mesoamerican civilization independently invented a symbol for the number zero?",
+    "option1": "The Romans",
+    "option2": "The Maya",
+    "option3": "The Vikings",
+    "option4": "The Spartans",
+    "ans": 2,
+    "definition": "Maya mathematicians used a shell symbol for zero alongside dots and bars."
+  },
+  {
+    "question": "In the Maya number system, what did a dot stand for and what did a horizontal bar stand for?",
+    "option1": "Both stood for 0",
+    "option2": "A dot stood for 10 and a bar for 100",
+    "option3": "A dot stood for 1 and a bar stood for 5",
+    "option4": "A dot stood for 2 and a bar for 20",
+    "ans": 3,
+    "definition": "Maya people could write huge numbers using dots, bars, and shell zeros."
+  },
+  {
+    "question": "What delicious food did the Maya and Aztecs make from roasted cacao beans?",
+    "option1": "Apple pie",
+    "option2": "Ice cream",
+    "option3": "Chocolate (as a spiced drink)",
+    "option4": "Pasta",
+    "ans": 3,
+    "definition": "Cacao beans were so valuable in Mesoamerica that they were even used like money!"
+  },
+  {
+    "question": "What were the folded bark-paper books written by Maya scribes called?",
+    "option1": "Codices",
+    "option2": "Scrolls",
+    "option3": "Tablets",
+    "option4": "Quipus",
+    "ans": 1,
+    "definition": "Maya codices recorded astronomy, calendars, and religious ceremonies."
+  },
+  {
+    "question": "What ballgame did the Maya play in stone courts without using their hands?",
+    "option1": "Tennis",
+    "option2": "Cricket",
+    "option3": "Pok-a-tok (Mesoamerican ballgame)",
+    "option4": "Basketball",
+    "ans": 3,
+    "definition": "Players bounced a heavy rubber ball using their hips, elbows, or knees."
+  },
+  {
+    "question": "Where did the Aztecs build their grand island capital city of Tenochtitlan?",
+    "option1": "Atop Mount Everest",
+    "option2": "On an island in Lake Texcoco (modern Mexico City)",
+    "option3": "Inside the Sahara Desert",
+    "option4": "Along the Nile Delta",
+    "ans": 2,
+    "definition": "Causeways and canoes connected the island city to the lakeshore."
+  },
+  {
+    "question": "What were the fertile 'floating gardens' Aztecs built in shallow lake water to grow corn and squash?",
+    "option1": "Chinampas",
+    "option2": "Terraces",
+    "option3": "Ziggurats",
+    "option4": "Aqueducts",
+    "ans": 1,
+    "definition": "Chinampas were anchored by willow trees and produced harvests all year round."
+  },
+  {
+    "question": "According to Aztec legend, what sign showed them where to build their city Tenochtitlan?",
+    "option1": "An eagle perched on a cactus eating a snake",
+    "option2": "A lion beside a river",
+    "option3": "A rainbow over a pyramid",
+    "option4": "A white dove on a mountain",
+    "ans": 1,
+    "definition": "That famous scene appears on Mexico's flag today!"
+  },
+  {
+    "question": "Which ancient seafaring people from the eastern Mediterranean created an early alphabet of 22 consonant letters?",
+    "option1": "The Sumerians",
+    "option2": "The Spartans",
+    "option3": "The Phoenicians",
+    "option4": "The Incas",
+    "ans": 3,
+    "definition": "Phoenician traders carried their simple alphabet across the Mediterranean, influencing Greek and Latin scripts."
+  },
+  {
+    "question": "What rare luxury dye made from sea snails made Phoenician cloth famous?",
+    "option1": "Neon green",
+    "option2": "Sky blue",
+    "option3": "Bright orange",
+    "option4": "Tyrian purple",
+    "ans": 4,
+    "definition": "Purple cloth was so expensive that it became associated with royalty."
+  },
+  {
+    "question": "Which ancient Persian king founded the Achaemenid Empire and was respected for freeing captives and respecting local customs?",
+    "option1": "Qin Shi Huang",
+    "option2": "Khufu",
+    "option3": "Cyrus the Great",
+    "option4": "Julius Caesar",
+    "ans": 3,
+    "definition": "Cyrus the Great ruled from the Mediterranean to the borders of Central Asia and India."
+  },
+  {
+    "question": "What magnificent ceremonial capital city did Persian kings Darius and Xerxes build in Iran?",
+    "option1": "Persepolis",
+    "option2": "Harappa",
+    "option3": "Babylon",
+    "option4": "Athens",
+    "ans": 1,
+    "definition": "Persepolis featured grand stone staircases carved with delegations from across the empire."
+  },
+  {
+    "question": "What 2,500-kilometer Persian highway sped royal couriers across the empire?",
+    "option1": "The Royal Road",
+    "option2": "Hadrian's Wall",
+    "option3": "The Appian Way",
+    "option4": "The Silk Road",
+    "ans": 1,
+    "definition": "Messengers on horseback changed mounts at stations along the Royal Road."
+  },
+  {
+    "question": "What did the Bronze Age name refer to in ancient history?",
+    "option1": "A time before fire was discovered",
+    "option2": "A time when people lived in bronze castles",
+    "option3": "A time when bronze coins replaced food",
+    "option4": "A time when tools and weapons were widely made from bronze",
+    "ans": 4,
+    "definition": "The Bronze Age followed the Stone Age and came before the Iron Age."
+  },
+  {
+    "question": "Which major shift around 10,000 BCE—called the Neolithic Revolution—changed human life forever?",
+    "option1": "People began farming crops and domesticating animals instead of only hunting and gathering",
+    "option2": "People moved to Antarctica",
+    "option3": "People built airplanes",
+    "option4": "People stopped using stone tools",
+    "ans": 1,
+    "definition": "Farming allowed humans to settle in permanent villages that grew into ancient cities."
+  },
+  {
+    "question": "Where have some of the world's most famous Stone Age cave paintings of bison, horses, and deer been found?",
+    "option1": "Mohenjo-daro",
+    "option2": "The Great Pyramid",
+    "option3": "Lascaux Cave in France (and Altamira in Spain)",
+    "option4": "The Colosseum",
+    "ans": 3,
+    "definition": "Ice Age artists painted lifelike animals using ochre, charcoal, and mineral pigments."
+  },
+  {
+    "question": "Which ancient island civilization on Crete built colorful palaces like Knossos and painted leaping-bull frescoes?",
+    "option1": "The Minoans",
+    "option2": "The Aztecs",
+    "option3": "The Vikings",
+    "option4": "The Mongols",
+    "ans": 1,
+    "definition": "Minoan civilization flourished in the Aegean Sea during the Bronze Age."
+  },
+  {
+    "question": "Which ancient civilization in Anatolia became famous for early widespread ironworking around 1200 BCE?",
+    "option1": "The Minoans",
+    "option2": "The Maya",
+    "option3": "The Polynesians",
+    "option4": "The Hittites",
+    "ans": 4,
+    "definition": "Iron was stronger and more abundant than bronze, launching the Iron Age."
+  },
+  {
+    "question": "Which ancient Indian empire under Emperor Ashoka spread messages of peace and carved edicts onto tall stone pillars?",
+    "option1": "The Roman Empire",
+    "option2": "The Mauryan Empire",
+    "option3": "The Shang Dynasty",
+    "option4": "The Inca Empire",
+    "ans": 2,
+    "definition": "Ashoka's four-lion pillar capital at Sarnath is now India's national emblem."
+  },
+  {
+    "question": "Which ancient university city near Islamabad in Pakistan was a famous center of learning from around 500 BCE to 500 CE?",
+    "option1": "Tenochtitlan",
+    "option2": "Sparta",
+    "option3": "Taxila",
+    "option4": "Babylon",
+    "ans": 3,
+    "definition": "Scholars and students from across Asia traveled to Taxila to study medicine, math, and philosophy."
+  },
+  {
+    "question": "Which ancient library in Egypt became the most famous collection of scrolls in the ancient world?",
+    "option1": "The Library of Alexandria",
+    "option2": "The Library of Nineveh",
+    "option3": "The Louvre",
+    "option4": "The Pantheon",
+    "ans": 1,
+    "definition": "Scholars from Greece, Egypt, and beyond studied hundreds of thousands of scrolls in Alexandria."
+  },
+  {
+    "question": "Which giant lighthouse in Alexandria, Egypt, was one of the Seven Wonders of the Ancient World?",
+    "option1": "The Pharos (Lighthouse) of Alexandria",
+    "option2": "Big Ben",
+    "option3": "The Space Needle",
+    "option4": "The Eiffel Tower",
+    "ans": 1,
+    "definition": "A bright fire and mirror at the top guided ships safely into Alexandria's harbor."
+  },
+  {
+    "question": "Which huge bronze statue stood near the harbor of Rhodes as one of the Seven Wonders of the Ancient World?",
+    "option1": "The Colossus of Rhodes",
+    "option2": "Christ the Redeemer",
+    "option3": "The Sphinx",
+    "option4": "The Statue of Liberty",
+    "ans": 1,
+    "definition": "The Colossus of Rhodes honored the Greek sun god Helios."
+  },
+  {
+    "question": "What does the phrase 'Seven Wonders of the Ancient World' describe?",
+    "option1": "Seven remarkable ancient monuments admired by Greek travelers",
+    "option2": "Seven oceans",
+    "option3": "Seven continents",
+    "option4": "Seven planets",
+    "ans": 1,
+    "definition": "The list included the Great Pyramid, Hanging Gardens, Pharos of Alexandria, and Colossus of Rhodes."
+  },
+  {
+    "question": "Which ancient trade item from northern Europe was fossilized tree resin prized like a golden gem?",
+    "option1": "Cacao",
+    "option2": "Papyrus",
+    "option3": "Silk",
+    "option4": "Amber",
+    "ans": 4,
+    "definition": "Amber sometimes even preserved tiny ancient insects inside it."
+  },
+  {
+    "question": "Which ancient Polynesian navigators crossed vast stretches of the Pacific Ocean without compasses?",
+    "option1": "Early Polynesian voyagers",
+    "option2": "Roman legionaries",
+    "option3": "Spartan hoplites",
+    "option4": "Sumerian farmers",
+    "ans": 1,
+    "definition": "They navigated double-hulled canoes by reading stars, ocean swells, winds, and seabirds."
+  },
+  {
+    "question": "How did Ancient Maya farmers clear patches of rainforest to grow corn, beans, and squash?",
+    "option1": "Slash-and-burn farming paired with terraced fields",
+    "option2": "With diesel tractors",
+    "option3": "With snowplows",
+    "option4": "Inside glass towers",
+    "ans": 1,
+    "definition": "Corn (maize), beans, and squash were known as the 'Three Sisters' across Mesoamerica."
+  },
+  {
+    "question": "What ancient stone circle in England was built thousands of years ago to track seasons and solstices?",
+    "option1": "Stonehenge",
+    "option2": "Persepolis",
+    "option3": "The Colosseum",
+    "option4": "Chichén Itzá",
+    "ans": 1,
+    "definition": "Neolithic builders dragged huge bluestones and sarsen stones across miles to build Stonehenge."
+  },
+  {
+    "question": "Which ancient South American people built giant white geometric animal drawings—like a hummingbird and spider—in the desert?",
+    "option1": "The Sumerians",
+    "option2": "The Spartans",
+    "option3": "The Nazca people",
+    "option4": "The Phoenicians",
+    "ans": 3,
+    "definition": "The Nazca Lines in Peru are best seen from high above the desert floor."
+  },
+  {
+    "question": "Why did early civilizations such as Egypt, Sumer, and the Indus Valley all build cities beside major rivers?",
+    "option1": "Rivers made rocks float",
+    "option2": "Rivers provided fresh drinking water, crop irrigation, fish, and easy boat transport",
+    "option3": "Rivers prevented rain",
+    "option4": "Rivers blocked out moonlight",
+    "ans": 2,
+    "definition": "The Nile, Tigris-Euphrates, Indus, and Yellow rivers nourished Earth's earliest civilizations."
+  },
+  {
+    "question": "What was the name of the famous stone-carved decree by Indian Emperor Ashoka spreading kindness and tolerance?",
+    "option1": "The Rosetta Stone",
+    "option2": "The Twelve Tables",
+    "option3": "The Edicts of Ashoka",
+    "option4": "Hammurabi's Code",
+    "ans": 3,
+    "definition": "Ashoka carved his messages on rocks and polished sandstone pillars across South Asia."
+  },
+  {
+    "question": "In Ancient Rome, what were the earliest written Roman laws—displayed in the Forum in 450 BCE—called?",
+    "option1": "The Magna Carta",
+    "option2": "Hammurabi's Code",
+    "option3": "The Twelve Tables",
+    "option4": "The Book of the Dead",
+    "ans": 3,
+    "definition": "Writing down the Twelve Tables ensured ordinary plebeians knew what the laws said."
+  },
+  {
+    "question": "Which ancient Mesoamerican people carved giant stone heads weighing up to 20 tons and influenced the Maya?",
+    "option1": "The Minoans",
+    "option2": "The Olmec",
+    "option3": "The Assyrians",
+    "option4": "The Inca",
+    "ans": 2,
+    "definition": "Often called Mesoamerica's 'mother culture', the Olmec flourished around 1200–400 BCE."
+  },
+  {
+    "question": "Which ancient Greek scientist discovered why ships float (buoyancy) while stepping into a bathtub?",
+    "option1": "Herodotus",
+    "option2": "Homer",
+    "option3": "Archimedes",
+    "option4": "Plato",
+    "ans": 3,
+    "definition": "Archimedes' principle explains how floating objects displace water equal to their weight."
+  },
+  {
+    "question": "Which ancient Chinese philosopher's sayings were collected by his students in a book called the Analects?",
+    "option1": "Aristotle",
+    "option2": "Confucius",
+    "option3": "Socrates",
+    "option4": "Laozi",
+    "ans": 2,
+    "definition": "The Analects emphasizes honesty, respect, and lifelong learning."
+  },
+  {
+    "question": "What precious spice and incense resins traveled from southern Arabia along ancient caravan routes?",
+    "option1": "Maple syrup",
+    "option2": "Chocolate and vanilla",
+    "option3": "Frankincense and myrrh",
+    "option4": "Potatoes and corn",
+    "ans": 3,
+    "definition": "Caravans of camels carried frankincense across deserts to Egypt, Greece, and Rome."
+  },
+  {
+    "question": "Which domesticated animal made crossing the hot Sahara and Arabian deserts possible for ancient traders?",
+    "option1": "The penguin",
+    "option2": "The dolphin",
+    "option3": "The polar bear",
+    "option4": "The camel",
+    "ans": 4,
+    "definition": "Camels can carry heavy loads for days across dry deserts with little water."
+  },
+  {
+    "question": "What did ancient Greek soldiers call the tight wall of overlapping shields and long spears they fought in?",
+    "option1": "A ziggurat",
+    "option2": "A quinquereme",
+    "option3": "A legion",
+    "option4": "A phalanx",
+    "ans": 4,
+    "definition": "A phalanx protected soldiers from the front like a moving wall of bronze and wood."
+  },
+  {
+    "question": "Which ancient ruler of Babylon built the grand Processional Way lined with glazed lions?",
+    "option1": "Nebuchadnezzar II",
+    "option2": "Ashoka",
+    "option3": "Julius Caesar",
+    "option4": "King Tut",
+    "ans": 1,
+    "definition": "The Processional Way led directly through the blue Ishtar Gate."
+  },
+  {
+    "question": "Which ancient kingdom in modern-day Ethiopia traded ivory and gold and erected tall carved stelae pillars?",
+    "option1": "The Shang Dynasty",
+    "option2": "The Minoans",
+    "option3": "The Aztec Empire",
+    "option4": "The Kingdom of Aksum",
+    "ans": 4,
+    "definition": "Aksum was a major trading hub connecting Africa, Arabia, and the Roman world."
+  },
+  {
+    "question": "What is the study of ancient human history by digging up and examining buildings, pottery, and tools?",
+    "option1": "Astronomy",
+    "option2": "Archaeology",
+    "option3": "Botany",
+    "option4": "Meteorology",
+    "ans": 2,
+    "definition": "Archaeologists carefully brush away soil layer by layer to uncover clues about ancient life."
+  },
+  {
+    "question": "In Roman numerals, what number does the letter 'V' stand for?",
+    "option1": "10",
+    "option2": "1",
+    "option3": "5",
+    "option4": "50",
+    "ans": 3,
+    "definition": "Roman numerals use V for 5, so VI is 6 and IV is 4."
+  },
+  {
+    "question": "In Roman numerals, what number does the letter 'M' stand for?",
+    "option1": "100",
+    "option2": "10,000",
+    "option3": "1,000",
+    "option4": "500",
+    "ans": 3,
+    "definition": "'M' comes from 'mille', the Latin word for one thousand."
+  },
+  {
+    "question": "Which Egyptian pharaoh's golden death mask is one of the most famous treasures ever discovered?",
+    "option1": "Narmer",
+    "option2": "Khufu",
+    "option3": "Djoser",
+    "option4": "Tutankhamun",
+    "ans": 4,
+    "definition": "Tutankhamun's mask is made of 11 kilograms of solid gold inlaid with gemstones."
+  },
+  {
+    "question": "Which ancient Egyptian temple complex near Luxor has the giant Hypostyle Hall filled with 134 massive stone columns?",
+    "option1": "Karnak Temple",
+    "option2": "Mohenjo-daro",
+    "option3": "The Colosseum",
+    "option4": "The Parthenon",
+    "ans": 1,
+    "definition": "Karnak was the largest religious complex in Ancient Egypt, built over 1,500 years."
+  },
+  {
+    "question": "Who was the Ancient Egyptian god of the underworld and rebirth, often pictured with green skin?",
+    "option1": "Ra",
+    "option2": "Anubis",
+    "option3": "Osiris",
+    "option4": "Zeus",
+    "ans": 3,
+    "definition": "Osiris was believed to judge souls in the afterlife alongside Anubis and Ma'at."
+  },
+  {
+    "question": "Which Greek goddess of the hunt and the moon was the twin sister of Apollo?",
+    "option1": "Hera",
+    "option2": "Artemis",
+    "option3": "Athena",
+    "option4": "Isis",
+    "ans": 2,
+    "definition": "Her temple at Ephesus was one of the Seven Wonders of the Ancient World."
+  },
+  {
+    "question": "Which Greek god of the sun, music, and prophecy played a golden lyre?",
+    "option1": "Ares",
+    "option2": "Hades",
+    "option3": "Poseidon",
+    "option4": "Apollo",
+    "ans": 4,
+    "definition": "Apollo's famous oracle sat at Delphi on the slopes of Mount Parnassus."
+  },
+  {
+    "question": "Which Greek messenger god wore winged sandals so he could fly swiftly between gods and mortals?",
+    "option1": "Hermes",
+    "option2": "Hephaestus",
+    "option3": "Dionysus",
+    "option4": "Zeus",
+    "ans": 1,
+    "definition": "Hermes guided travelers and carried messages from Mount Olympus."
+  },
+  {
+    "question": "Who was the king of the Roman gods, corresponding to the Greek god Zeus?",
+    "option1": "Jupiter",
+    "option2": "Mars",
+    "option3": "Neptune",
+    "option4": "Mercury",
+    "ans": 1,
+    "definition": "The largest planet in our solar system is named after Jupiter."
+  },
+  {
+    "question": "What was the name of the giant wooden shield carried by Roman legionaries?",
+    "option1": "A toga",
+    "option2": "A stylus",
+    "option3": "A scutum",
+    "option4": "A phalanx",
+    "ans": 3,
+    "definition": "Soldiers could lock their rectangular shields together overhead in a 'tortoise' (testudo) formation."
+  },
+  {
+    "question": "Which famous Roman poet wrote the 'Aeneid', telling the mythical story of Rome's origins?",
+    "option1": "Aesop",
+    "option2": "Confucius",
+    "option3": "Virgil",
+    "option4": "Homer",
+    "ans": 3,
+    "definition": "Emperor Augustus admired Virgil's epic poem."
+  },
+  {
+    "question": "Which ancient civilization built the steep stepped pyramids of Tikal and Palenque in Central American rainforests?",
+    "option1": "The Maya",
+    "option2": "The Egyptians",
+    "option3": "The Inca",
+    "option4": "The Romans",
+    "ans": 1,
+    "definition": "Maya cities featured tall limestone temple-pyramids rising above the jungle canopy."
+  },
+  {
+    "question": "How did Inca engineers join stone blocks in Cusco walls so tightly that not even a knife blade fits between them?",
+    "option1": "With cement bags",
+    "option2": "With steel bolts",
+    "option3": "By patiently shaping interlocking multi-angled stones without mortar",
+    "option4": "With superglue",
+    "ans": 3,
+    "definition": "These earthquake-resistant walls have survived centuries of tremors in Peru."
+  },
+  {
+    "question": "What rope bridges did the Inca weave from mountain grasses to cross deep Andean gorges?",
+    "option1": "Brick aqueducts",
+    "option2": "Floating ice bridges",
+    "option3": "Steel arch bridges",
+    "option4": "Suspension bridges (like Q'eswachaka)",
+    "ans": 4,
+    "definition": "Local communities still rebuild the traditional Inca grass bridge each year!"
+  },
+  {
+    "question": "What was the name of the sharp pointed reed tool Mesopotamian scribes used to write cuneiform?",
+    "option1": "A chisel",
+    "option2": "A quill",
+    "option3": "A paintbrush",
+    "option4": "A stylus",
+    "ans": 4,
+    "definition": "Pressing the triangular tip into damp clay left neat wedge shapes."
+  },
+  {
+    "question": "Which ancient Mesopotamian city was home to the huge Ziggurat of Ur?",
+    "option1": "Memphis",
+    "option2": "Ur",
+    "option3": "Rome",
+    "option4": "Athens",
+    "ans": 2,
+    "definition": "The Ziggurat of Ur was built around 2100 BCE to honor the moon god Nanna."
+  },
+  {
+    "question": "What was the capital city of Ancient Egypt during the Old Kingdom when the Great Pyramids were built?",
+    "option1": "Thebes",
+    "option2": "Memphis",
+    "option3": "Alexandria",
+    "option4": "Babylon",
+    "ans": 2,
+    "definition": "Memphis stood near the point where the Nile splits into its wide delta."
+  },
+  {
+    "question": "Which famous Ancient Greek playwright wrote tragedies like 'Oedipus Rex' and 'Antigone'?",
+    "option1": "Sophocles",
+    "option2": "Euclid",
+    "option3": "Pythagoras",
+    "option4": "Archimedes",
+    "ans": 1,
+    "definition": "Ancient Greek audiences packed stone hillside theaters for drama festivals."
+  },
+  {
+    "question": "What did Indus Valley farmers grow besides wheat and barley that became one of South Asia's most famous crops?",
+    "option1": "Maple trees",
+    "option2": "Pineapples and cocoa",
+    "option3": "Cotton (and sesame and dates)",
+    "option4": "Potatoes and tomatoes",
+    "ans": 3,
+    "definition": "Indus farmers grew summer and winter crops using river floodwaters."
+  },
+  {
+    "question": "Which Ancient Chinese philosophy taught living in simple harmony with nature (the 'Way')?",
+    "option1": "Stoicism",
+    "option2": "Gladiator code",
+    "option3": "Democracy",
+    "option4": "Daoism (Taoism)",
+    "ans": 4,
+    "definition": "Daoism is traditionally linked with the sage Laozi."
+  },
+  {
+    "question": "Which ancient trade item did Chinese merchants carry westward on camels in exchange for horses, glass, and jade?",
+    "option1": "Silk and porcelain",
+    "option2": "Steam engines",
+    "option3": "Pineapples and corn",
+    "option4": "Aluminum cans",
+    "ans": 1,
+    "definition": "Caravans traveled thousands of miles across deserts and mountains along the Silk Road."
+  },
+  {
+    "question": "What did the Aztec Sun Stone—a huge carved circular basalt monument—display?",
+    "option1": "Egyptian pharaohs",
+    "option2": "A map of Europe",
+    "option3": "Aztec calendar cycles and the sun god Tonatiuh",
+    "option4": "Roman numerals",
+    "ans": 3,
+    "definition": "The massive Sun Stone weighs about 24 tons and is displayed in Mexico City."
+  },
+  {
+    "question": "Which ancient city in Cambodia became the heart of the Khmer Empire with giant stone reservoirs (barays)?",
+    "option1": "Persepolis",
+    "option2": "Pompeii",
+    "option3": "Angkor",
+    "option4": "Petra",
+    "ans": 3,
+    "definition": "Khmer engineers managed monsoon water with huge canals and reservoirs around Angkor."
+  },
+  {
+    "question": "Which West African ancient empire grew rich around 800–1200 CE by trading gold for salt across the Sahara?",
+    "option1": "The Ghana Empire",
+    "option2": "The Shang Dynasty",
+    "option3": "The Inca Empire",
+    "option4": "The Minoan civilization",
+    "ans": 1,
+    "definition": "Salt was worth nearly its weight in gold in West Africa!"
+  },
+  {
+    "question": "Which famous 14th-century ruler of the Mali Empire made Timbuktu a great center of learning and libraries?",
+    "option1": "King Khufu",
+    "option2": "Mansa Musa",
+    "option3": "Julius Caesar",
+    "option4": "Alexander the Great",
+    "ans": 2,
+    "definition": "Timbuktu's scholars collected hundreds of thousands of manuscripts on astronomy, poetry, and law."
+  },
+  {
+    "question": "Which stone ruins in southern Africa gave modern Zimbabwe its name, meaning 'houses of stone'?",
+    "option1": "Chichén Itzá",
+    "option2": "Petra",
+    "option3": "Great Zimbabwe",
+    "option4": "Machu Picchu",
+    "ans": 3,
+    "definition": "Great Zimbabwe was built with towering granite walls fitted without mortar."
+  },
+  {
+    "question": "Which ancient Greek scientist is remembered as the founder of botany for studying hundreds of plants?",
+    "option1": "Romulus",
+    "option2": "Leonidas",
+    "option3": "Theophrastus",
+    "option4": "Hammurabi",
+    "ans": 3,
+    "definition": "Theophrastus was a student and close friend of Aristotle."
+  },
+  {
+    "question": "Why were bronze weapons and tools stronger than earlier pure copper ones?",
+    "option1": "Bronze was made of diamond",
+    "option2": "Adding tin to copper created a much harder metal alloy",
+    "option3": "Bronze grew on trees",
+    "option4": "Copper melted in rainwater",
+    "ans": 2,
+    "definition": "Mixing about 90% copper with 10% tin produced tough bronze."
+  },
+  {
+    "question": "What is the main difference between what archaeologists study and what historians study?",
+    "option1": "Archaeologists study artifacts; historians study written records",
+    "option2": "Geologists study poems; bakers study fossils",
+    "option3": "Astronomers study artifacts; chefs study records",
+    "option4": "Botanists study artifacts; pilots study records",
+    "ans": 1,
+    "definition": "Combining physical artifacts and written records gives us the fullest picture of ancient life."
+  },
+  {
+    "question": "Which ancient Egyptian temple at Abu Simbel had four colossal seated statues of Ramesses II carved into a cliff?",
+    "option1": "Stonehenge",
+    "option2": "Abu Simbel",
+    "option3": "The Pantheon",
+    "option4": "The Parthenon",
+    "ans": 2,
+    "definition": "In the 1960s, engineers carefully cut Abu Simbel into blocks and moved it uphill to save it from rising dam waters!"
+  },
+  {
+    "question": "Which famous Greek temple dedicated to Athena had a huge gold-and-ivory statue inside?",
+    "option1": "The Colosseum",
+    "option2": "The Great Bath",
+    "option3": "The Parthenon",
+    "option4": "The Ishtar Gate",
+    "ans": 3,
+    "definition": "Sculptor Phidias crafted the gleaming statue of Athena inside the Parthenon."
+  },
+  {
+    "question": "Which early farming crop was domesticated in Mesoamerica by the Olmec and Maya from a wild grass called teosinte?",
+    "option1": "Rice",
+    "option2": "Corn (maize)",
+    "option3": "Wheat",
+    "option4": "Oats",
+    "ans": 2,
+    "definition": "Over thousands of years, farmers turned tiny wild teosinte into large ears of corn."
+  },
+  {
+    "question": "Which early crop was first domesticated in the Andes Mountains by ancient South Americans, including the Inca?",
+    "option1": "Bananas",
+    "option2": "Oranges",
+    "option3": "Potatoes",
+    "option4": "Coconuts",
+    "ans": 3,
+    "definition": "Andean farmers grew thousands of varieties of potatoes suited to cold mountain slopes."
+  }
+]

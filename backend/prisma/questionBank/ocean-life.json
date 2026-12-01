@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Where in the ocean does the clownfish mainly live?",
+    "option1": "Tropical coral reefs",
+    "option2": "Coastal and open warm oceans",
+    "option3": "Tide pools to deep seafloor",
+    "option4": "Tropical open water and reefs",
+    "ans": 1,
+    "definition": "You are most likely to find a clownfish in tropical coral reefs."
+  },
+  {
+    "question": "Which large toothy fish is famous for jumping completely out of the ocean when hunting seals off South Africa?",
+    "option1": "Manta ray",
+    "option2": "Ocean sunfish",
+    "option3": "Whale shark",
+    "option4": "Great white shark",
+    "ans": 4,
+    "definition": "Great white sharks ambush fast-swimming seals from below with bursts of speed that launch them into the air."
+  },
+  {
+    "question": "How is the sailfish scientifically classified?",
+    "option1": "Flying seabird",
+    "option2": "Marine mammal",
+    "option3": "Bony fish",
+    "option4": "Chelicerate arthropod",
+    "ans": 3,
+    "definition": "The sailfish belongs to the bony fish group. Tall sail-like back fin and blazing short-burst swimming speed."
+  },
+  {
+    "question": "Which huge Atlantic and Pacific mammal migrates over 16,000 kilometers round-trip every year between Arctic feeding grounds and warm calving lagoons?",
+    "option1": "Walrus",
+    "option2": "Sea otter",
+    "option3": "Gray whale",
+    "option4": "Manatee",
+    "ans": 3,
+    "definition": "Gray whales skim muddy Arctic seafloors for amphipod crustaceans all summer, then travel south to shallow Mexican lagoons in winter."
+  },
+  {
+    "question": "Which streamlined ocean predator has a long, flat sword-like bill used to slash at squid and mackerel?",
+    "option1": "Pufferfish",
+    "option2": "Parrotfish",
+    "option3": "Seahorse",
+    "option4": "Swordfish",
+    "ans": 4,
+    "definition": "Swordfish can heat their eyes and brains slightly so they can see and react faster in chilly deep water."
+  },
+  {
+    "question": "Which huge flatfish starts life with one eye on each side of its head, then one eye migrates as it grows?",
+    "option1": "Flounder (or halibut)",
+    "option2": "Tuna",
+    "option3": "Great white shark",
+    "option4": "Seahorse",
+    "ans": 1,
+    "definition": "Young flatfish swim upright, then flatten onto one side while one eye slowly moves across the skull so both eyes face up!"
+  },
+  {
+    "question": "Which cute deep-sea octopus got its nickname from its ear-like fins that flap above its eyes?",
+    "option1": "Glass octopus",
+    "option2": "Dumbo octopus",
+    "option3": "Vampire squid",
+    "option4": "Mimic octopus",
+    "ans": 2,
+    "definition": "Named after Disney's flying elephant, Dumbo octopuses live thousands of meters down and gently flap ear-like fins."
+  },
+  {
+    "question": "How is the beluga whale scientifically classified?",
+    "option1": "Bony reef fish",
+    "option2": "Toothed whale (mammal)",
+    "option3": "Marine reptile",
+    "option4": "Bony fish",
+    "ans": 2,
+    "definition": "The beluga whale belongs to the toothed whale (mammal) group. Pure white whale with a flexible neck and playful whistles."
+  },
+  {
+    "question": "What is the 'abyssal plain' on the ocean floor?",
+    "option1": "A sunny coral lagoon",
+    "option2": "A sandy beach at low tide",
+    "option3": "Vast, flat, muddy plains covering much of the deep seafloor 3,000 to 6,000 meters down",
+    "option4": "An icy Arctic iceberg",
+    "ans": 3,
+    "definition": "Cold, dark, and quiet, the abyssal plain is fed slowly by 'marine snow'—tiny bits of dead plankton drifting down from above."
+  },
+  {
+    "question": "Why does a hermit crab keep searching for larger empty snail shells as it grows?",
+    "option1": "It hides fish eggs inside",
+    "option2": "It uses shells to collect rainwater",
+    "option3": "It sells shells to fish",
+    "option4": "Its soft, curled belly has no hard shell of its own",
+    "ans": 4,
+    "definition": "Unlike crabs with full armor, hermit crabs have soft abdomens and borrow empty mollusk shells for protection."
+  },
+  {
+    "question": "What does a jellyfish use its trailing tentacles for?",
+    "option1": "Holding onto sandy beaches",
+    "option2": "Paddling like oars in a race",
+    "option3": "Digging deep tunnels",
+    "option4": "Stinging and catching small fish or plankton",
+    "ans": 4,
+    "definition": "Tiny spring-loaded stinging cells along a jellyfish's tentacles paralyze prey on contact."
+  },
+  {
+    "question": "How is the marine iguana scientifically classified?",
+    "option1": "Bony reef fish",
+    "option2": "Cephalopod mollusk",
+    "option3": "Marine reptile",
+    "option4": "Flightless seabird",
+    "ans": 3,
+    "definition": "The marine iguana belongs to the marine reptile group. Sneezes out extra ocean salt after diving into cold surf."
+  },
+  {
+    "question": "Where in the ocean does the bottlenose dolphin mainly live?",
+    "option1": "Deep tropical reef slopes",
+    "option2": "Coastal and open warm oceans",
+    "option3": "Tropical reefs and estuaries",
+    "option4": "Windy Southern Ocean",
+    "ans": 2,
+    "definition": "You are most likely to find a bottlenose dolphin in coastal and open warm oceans."
+  },
+  {
+    "question": "What is a 'sand dollar' when it is alive on the sandy seafloor?",
+    "option1": "A dried jellyfish",
+    "option2": "A shiny clam pearl",
+    "option3": "A flat, furry-spined burrowing sea urchin",
+    "option4": "A coin dropped by pirates",
+    "ans": 3,
+    "definition": "Living sand dollars are covered in velvety purple-brown spines that help them glide and burrow in sand."
+  },
+  {
+    "question": "What is a 'hydrothermal vent' on the dark ocean floor?",
+    "option1": "A coral island beach",
+    "option2": "A sunken wooden ship",
+    "option3": "A giant ice cave",
+    "option4": "An underwater chimney gushing superheated, mineral-rich water",
+    "ans": 4,
+    "definition": "Near volcanic cracks on the seafloor, microbes use chemicals from hydrothermal vents (chemosynthesis) to feed tube worms and crabs without sunlight!"
+  },
+  {
+    "question": "Where in the ocean does the marine iguana mainly live?",
+    "option1": "Galapagos rocky shores",
+    "option2": "Tropical seagrass lagoons and reefs",
+    "option3": "All major oceans",
+    "option4": "Arctic Ocean",
+    "ans": 1,
+    "definition": "You are most likely to find a marine iguana in galapagos rocky shores."
+  },
+  {
+    "question": "What is the main food source (diet) of the clownfish?",
+    "option1": "Plankton and fish eggs",
+    "option2": "Squid and surface fish",
+    "option3": "Plankton plus sugars from algae",
+    "option4": "Algae, plankton, and anemone leftovers",
+    "ans": 4,
+    "definition": "In its ocean habitat, the clownfish primarily feeds on algae, plankton, and anemone leftovers."
+  },
+  {
+    "question": "Why does a hammerhead shark have eyes set on the ends of a wide, flat head?",
+    "option1": "It gives wide 360-degree vision and helps scan for hidden stingrays",
+    "option2": "To hold kelp leaves",
+    "option3": "To use its head as a shovel for castles",
+    "option4": "To look like an airplane",
+    "ans": 1,
+    "definition": "The hammerhead's wide T-shaped head (cephalofoil) improves depth perception and spreads out electrical sensors."
+  },
+  {
+    "question": "What is the main food source (diet) of the sea urchin?",
+    "option1": "Seals, sea lions, and large fish",
+    "option2": "Sea urchins, clams, and crabs",
+    "option3": "Crabs, shrimp, and small fish",
+    "option4": "Kelp and algae",
+    "ans": 4,
+    "definition": "In its ocean habitat, the sea urchin primarily feeds on kelp and algae."
+  },
+  {
+    "question": "Where in the ocean does the great white shark mainly live?",
+    "option1": "Temperate coastal and open waters",
+    "option2": "Tropical coral reefs",
+    "option3": "Sunny shallow coral reefs",
+    "option4": "Tropical reefs and estuaries",
+    "ans": 1,
+    "definition": "You are most likely to find a great white shark in temperate coastal and open waters."
+  },
+  {
+    "question": "How is the green sea turtle scientifically classified?",
+    "option1": "Marine reptile",
+    "option2": "Bivalve mollusk",
+    "option3": "Crustacean invertebrate",
+    "option4": "Bony reef fish",
+    "ans": 1,
+    "definition": "The green sea turtle belongs to the marine reptile group. Migrates thousands of kilometers to nest on sandy beaches."
+  },
+  {
+    "question": "How is the hermit crab scientifically classified?",
+    "option1": "Toothed whale (mammal)",
+    "option2": "Crustacean invertebrate",
+    "option3": "Cartilaginous fish",
+    "option4": "Baleen whale (mammal)",
+    "ans": 2,
+    "definition": "The hermit crab belongs to the crustacean invertebrate group. Protects its soft curled body inside borrowed empty snail shells."
+  },
+  {
+    "question": "What do scientists call tiny drifting animals like copepods and baby crabs in the ocean?",
+    "option1": "Phytoplankton",
+    "option2": "Kelp blades",
+    "option3": "Coral skeletons",
+    "option4": "Zooplankton",
+    "ans": 4,
+    "definition": "While phytoplankton are plant-like drifters, zooplankton are tiny animal drifters that eat phytoplankton and feed bigger fish."
+  },
+  {
+    "question": "Where in the ocean does the moray eel mainly live?",
+    "option1": "Coral reef crevices and caves",
+    "option2": "Windy Southern Ocean",
+    "option3": "Coastal and open warm oceans",
+    "option4": "Tropical reefs and estuaries",
+    "ans": 1,
+    "definition": "You are most likely to find a moray eel in coral reef crevices and caves."
+  },
+  {
+    "question": "Which ocean zone is the deepest of all—found only inside V-shaped ocean trenches below 6,000 meters?",
+    "option1": "Hadal zone",
+    "option2": "Tide pool zone",
+    "option3": "Sunlight zone",
+    "option4": "Twilight zone",
+    "ans": 1,
+    "definition": "Named after Hades, the Hadal zone reaches nearly 11,000 meters down and is home to hardy snailfish and amphipods."
+  },
+  {
+    "question": "What is the largest species of fish in the ocean today?",
+    "option1": "Whale shark",
+    "option2": "Manta ray",
+    "option3": "Blue whale",
+    "option4": "Great white shark",
+    "ans": 1,
+    "definition": "The gentle whale shark can grow over 12 meters long—it's a true fish (unlike the blue whale mammal) and eats tiny plankton."
+  },
+  {
+    "question": "Which ocean mammal is actually the largest member of the dolphin family?",
+    "option1": "Sperm whale",
+    "option2": "Manatee",
+    "option3": "Orca (killer whale)",
+    "option4": "Narwhal",
+    "ans": 3,
+    "definition": "Despite its nickname 'killer whale,' the black-and-white orca is scientifically the largest species of dolphin."
+  },
+  {
+    "question": "What happens when an underwater earthquake or landslide triggers a 'tsunami' far out at sea?",
+    "option1": "It vanishes at beaches",
+    "option2": "It spins like a whirlpool",
+    "option3": "Out in deep water it may be only inches tall, then grows towering and destructive as it slows in shallow coasts",
+    "option4": "It freezes ships solid",
+    "ans": 3,
+    "definition": "That's why coastal signs warn people to head to high ground right away after strong coastal earthquakes!"
+  },
+  {
+    "question": "Which huge shellfish in tropical coral reefs can grow over 1 meter wide and never moves once settled?",
+    "option1": "Sand dollar",
+    "option2": "Hermit crab",
+    "option3": "Giant clam",
+    "option4": "Nautilus",
+    "ans": 3,
+    "definition": "Just like coral, giant clams host colorful symbiotic algae in their wavy lips that help nourish them in sunny shallow water."
+  },
+  {
+    "question": "Which cold-water Arctic shark can live for more than 250 years—possibly the longest-lived vertebrate on Earth?",
+    "option1": "Thresher shark",
+    "option2": "Shortfin mako",
+    "option3": "Greenland shark",
+    "option4": "Lemon shark",
+    "ans": 3,
+    "definition": "Greenland sharks grow super slowly in freezing Arctic waters and can live for centuries!"
+  },
+  {
+    "question": "Which ocean zone from the surface down to 200 meters gets enough sunlight for plants and algae to grow?",
+    "option1": "Abyssal zone",
+    "option2": "Sunlight zone (epipelagic zone)",
+    "option3": "Hadal zone",
+    "option4": "Midnight zone",
+    "ans": 2,
+    "definition": "Almost 90% of ocean life lives in the bright Sunlight Zone, where photosynthesis powers marine food webs."
+  },
+  {
+    "question": "How do mangrove trees survive growing right in salty coastal ocean water?",
+    "option1": "Their roots filter out salt or their leaves excrete extra salt",
+    "option2": "They freeze the ocean around them",
+    "option3": "They drink only soda",
+    "option4": "They fly away at high tide",
+    "ans": 1,
+    "definition": "Tangled mangrove stilt roots trap mud, buffer coastlines from storms, and shelter baby reef fish."
+  },
+  {
+    "question": "Which clever octopus species carries two halves of a coconut shell around to assemble an instant hiding shelter?",
+    "option1": "Coconut octopus (veined octopus)",
+    "option2": "Blue-ringed octopus",
+    "option3": "Dumbo octopus",
+    "option4": "Giant Pacific octopus",
+    "ans": 1,
+    "definition": "The veined coconut octopus stacks discarded coconut shells beneath its body and hops across the sand carrying its portable fort!"
+  },
+  {
+    "question": "Which venomous ocean creature is NOT a single animal, but a floating colony of four specialized organisms working together?",
+    "option1": "Blue whale",
+    "option2": "Moon jellyfish",
+    "option3": "Portuguese man-of-war",
+    "option4": "Sea star",
+    "ans": 3,
+    "definition": "Its gas-filled blue-purple float sails on ocean winds while trailing stinging tentacles up to 30 meters long!"
+  },
+  {
+    "question": "What is the main food source (diet) of the wandering albatross?",
+    "option1": "Seals, sea lions, and large fish",
+    "option2": "Squid and surface fish",
+    "option3": "Plankton",
+    "option4": "Tiny plankton",
+    "ans": 2,
+    "definition": "In its ocean habitat, the wandering albatross primarily feeds on squid and surface fish."
+  },
+  {
+    "question": "Where in the ocean does the narwhal mainly live?",
+    "option1": "Arctic Ocean",
+    "option2": "Tide pools and sandy shores",
+    "option3": "Shallow sunny tropical waters",
+    "option4": "All major oceans",
+    "ans": 1,
+    "definition": "You are most likely to find a narwhal in arctic ocean."
+  },
+  {
+    "question": "Why do baby salmon swim out to the ocean for years and then return to the exact freshwater stream where they hatched?",
+    "option1": "Because they forget how to swim in salt water",
+    "option2": "Because ocean water freezes in July",
+    "option3": "To lay eggs in the safe gravel beds where they started life",
+    "option4": "To escape polar bears",
+    "ans": 3,
+    "definition": "After growing huge at sea, adult salmon follow Earth's magnetic field and the unique chemical scent of their home river upstream!"
+  },
+  {
+    "question": "Why don't clownfish get stung when hiding among a sea anemone's venomous tentacles?",
+    "option1": "Sea anemones have no stingers",
+    "option2": "Clownfish wear tiny rock armor",
+    "option3": "Clownfish hold their breath",
+    "option4": "Their skin has a special protective mucus layer",
+    "ans": 4,
+    "definition": "A slimy coat on the clownfish keeps the anemone's stinging cells from firing, giving both partners protection and food scraps."
+  },
+  {
+    "question": "How is the manta ray scientifically classified?",
+    "option1": "Cartilaginous fish",
+    "option2": "Flying seabird",
+    "option3": "Bivalve mollusk",
+    "option4": "Marine mammal",
+    "ans": 1,
+    "definition": "The manta ray belongs to the cartilaginous fish group. Glides gracefully on wing-like fins with forward cephalic lobes."
+  },
+  {
+    "question": "Where in the ocean does the moon jellyfish mainly live?",
+    "option1": "Temperate coastal and open waters",
+    "option2": "Warm shallow coasts and rivers",
+    "option3": "Coastal surface waters worldwide",
+    "option4": "Tropical open water and reefs",
+    "ans": 3,
+    "definition": "You are most likely to find a moon jellyfish in coastal surface waters worldwide."
+  },
+  {
+    "question": "Why does ocean water taste salty?",
+    "option1": "Rivers carry dissolved mineral salts from rocks into the sea over millions of years",
+    "option2": "Whales drop salt blocks into water",
+    "option3": "Rainwater is made of salt",
+    "option4": "Coral reefs melt into salt",
+    "ans": 1,
+    "definition": "As rainwater washes over land rocks, it carries tiny amounts of dissolved salt into rivers and eventually the ocean, where water evaporates and leaves salt behind."
+  },
+  {
+    "question": "Which glowing, comb-row ocean jelly moves using tiny beating hairs instead of stinging cells?",
+    "option1": "Box jellyfish",
+    "option2": "Comb jelly (ctenophore)",
+    "option3": "Portuguese man-of-war",
+    "option4": "Moon jelly",
+    "ans": 2,
+    "definition": "Comb jellies shimmer with rainbow light as rows of tiny hair-like cilia beat like oars through the water."
+  },
+  {
+    "question": "Which cold-water giant is the largest octopus species in the world, stretching up to 5 meters across?",
+    "option1": "Pygmy octopus",
+    "option2": "Blue-ringed octopus",
+    "option3": "Coconut octopus",
+    "option4": "Giant Pacific octopus",
+    "ans": 4,
+    "definition": "The Giant Pacific octopus lives in chilly North Pacific waters and can squeeze through openings as small as its beak!"
+  },
+  {
+    "question": "How is the wandering albatross scientifically classified?",
+    "option1": "Flying seabird",
+    "option2": "Bony reef fish",
+    "option3": "Marine reptile",
+    "option4": "Bivalve mollusk",
+    "ans": 1,
+    "definition": "The wandering albatross belongs to the flying seabird group. Boasts the longest wingspan of any living bird."
+  },
+  {
+    "question": "Which huge filter-feeding whale gets its name from bumpy knobs called tubercles on its head and huge wing-like pectoral fins?",
+    "option1": "Orca",
+    "option2": "Beluga whale",
+    "option3": "Narwhal",
+    "option4": "Humpback whale",
+    "ans": 4,
+    "definition": "Humpback whales leap completely out of the water in dramatic 'breaches' and migrate thousands of miles each year."
+  },
+  {
+    "question": "How does a female deep-sea anglerfish attract prey in the dark Midnight Zone?",
+    "option1": "By singing loud opera songs",
+    "option2": "By building a bright campfire",
+    "option3": "By spinning underwater webs",
+    "option4": "With a glowing lure dangling in front of her mouth",
+    "ans": 4,
+    "definition": "Symbiotic glowing bacteria inside the anglerfish's rod-like lure tempt curious fish straight toward her sharp teeth."
+  },
+  {
+    "question": "What is the only lizard in the world that dives into the ocean to graze on underwater algae?",
+    "option1": "Komodo dragon",
+    "option2": "Gecko",
+    "option3": "Chameleon",
+    "option4": "Marine iguana",
+    "ans": 4,
+    "definition": "Living only in the Galapagos Islands, marine iguanas sneeze out extra sea salt after diving for seaweed."
+  },
+  {
+    "question": "How is the seahorse scientifically classified?",
+    "option1": "Bivalve mollusk",
+    "option2": "Bony fish",
+    "option3": "Bony reef fish",
+    "option4": "Crustacean invertebrate",
+    "ans": 2,
+    "definition": "The seahorse belongs to the bony fish group. Swims upright with a curly prehensile tail and male pregnancy pouch."
+  },
+  {
+    "question": "How do reef-building corals get bright colors and most of their food?",
+    "option1": "By catching flying bugs",
+    "option2": "From tiny algae living safely inside their tissues",
+    "option3": "From painted sea shells",
+    "option4": "By eating rainbows",
+    "ans": 2,
+    "definition": "Microscopic algae called zooxanthellae live inside coral polyps, using sunlight to make food for both themselves and the coral."
+  },
+  {
+    "question": "Where in the ocean does the manatee mainly live?",
+    "option1": "Sunny shallow coral reefs",
+    "option2": "Warm open oceans",
+    "option3": "Tide pools and sandy shores",
+    "option4": "Warm shallow coasts and rivers",
+    "ans": 4,
+    "definition": "You are most likely to find a manatee in warm shallow coasts and rivers."
+  },
+  {
+    "question": "What is the main food source (diet) of the beluga whale?",
+    "option1": "Seagrass and algae (as adult)",
+    "option2": "Seagrass and water plants",
+    "option3": "Fish, squid, and crustaceans",
+    "option4": "Sea urchins, clams, and crabs",
+    "ans": 3,
+    "definition": "In its ocean habitat, the beluga whale primarily feeds on fish, squid, and crustaceans."
+  },
+  {
+    "question": "How do sea turtles navigate thousands of kilometers back to the exact beach where they hatched?",
+    "option1": "By reading lighthouses",
+    "option2": "By sensing Earth's magnetic field and ocean currents",
+    "option3": "By asking seagulls for directions",
+    "option4": "By following floating street signs",
+    "ans": 2,
+    "definition": "Sea turtles carry an internal magnetic compass sense that guides them across entire oceans."
+  },
+  {
+    "question": "Where in the ocean does the sailfish mainly live?",
+    "option1": "Warm open oceans",
+    "option2": "Windy Southern Ocean",
+    "option3": "Shallow sunny tropical waters",
+    "option4": "Open ocean (surface to mid-water)",
+    "ans": 1,
+    "definition": "You are most likely to find a sailfish in warm open oceans."
+  },
+  {
+    "question": "What does a 'submersible' like the famous Alvin allow ocean scientists to do?",
+    "option1": "Fly above hurricanes",
+    "option2": "Melt polar glaciers",
+    "option3": "Walk across dry deserts",
+    "option4": "Visit and explore crushing ocean depths thousands of meters below where scuba divers cannot go",
+    "ans": 4,
+    "definition": "Thick titanium hulls inside research submersibles withstand extreme deep-sea pressure while robotic arms collect samples."
+  },
+  {
+    "question": "What is a 'tide pool'?",
+    "option1": "A rocky puddle left along the shore when the tide goes out",
+    "option2": "A floating island of kelp",
+    "option3": "A deep trench under ice",
+    "option4": "A swimming pool on a cruise ship",
+    "ans": 1,
+    "definition": "Tide pools teem with hardy sea stars, anemones, barnacles, and crabs adapted to changing waves and sun."
+  },
+  {
+    "question": "Why do sea otters often hold paws with each other while floating asleep on their backs?",
+    "option1": "So ocean currents don't drift them apart",
+    "option2": "To play tug-of-war",
+    "option3": "To charge electricity",
+    "option4": "To catch passing seagulls",
+    "ans": 1,
+    "definition": "Sea otters wrap up in kelp or hold hands while sleeping on the water's surface so they stay together as a raft."
+  },
+  {
+    "question": "Where in the ocean does the giant clam mainly live?",
+    "option1": "Antarctic sea ice and ocean",
+    "option2": "Sunny shallow coral reefs",
+    "option3": "Coastal and open warm oceans",
+    "option4": "Coastal surface waters worldwide",
+    "ans": 2,
+    "definition": "You are most likely to find a giant clam in sunny shallow coral reefs."
+  },
+  {
+    "question": "How do emperor penguins stay warm together during freezing -40°C Antarctic blizzards?",
+    "option1": "Thousands of penguins huddle shoulder-to-shoulder, taking turns rotating from the cold edge to the warm center",
+    "option2": "They burrow into ocean mud",
+    "option3": "They build igloos out of ice blocks",
+    "option4": "They fly north to tropical islands",
+    "ans": 1,
+    "definition": "Rotating gently like a slow-motion swirl ensures every penguin father gets time inside the cozy middle of the huddle!"
+  },
+  {
+    "question": "Why do flying fish glide above the ocean waves on wing-like fins?",
+    "option1": "To catch butterflies in the sky",
+    "option2": "To dry off in the sun",
+    "option3": "To escape fast underwater predators like tuna and dolphins",
+    "option4": "To visit mountain nests",
+    "ans": 3,
+    "definition": "Flying fish build speed underwater, burst through the surface, and glide over 100 meters on wide pectoral fins."
+  },
+  {
+    "question": "What is the main food source (diet) of the orca?",
+    "option1": "Fish, squid, and marine mammals",
+    "option2": "Arctic cod and squid",
+    "option3": "Reef fish, octopuses, and crabs",
+    "option4": "Fish and squid",
+    "ans": 1,
+    "definition": "In its ocean habitat, the orca primarily feeds on fish, squid, and marine mammals."
+  },
+  {
+    "question": "What is the difference between a dolphin and a porpoise?",
+    "option1": "Dolphins usually have longer snouts and cone-shaped teeth; porpoises have blunt faces and spade-shaped teeth",
+    "option2": "Dolphins have feathers",
+    "option3": "Porpoises are fish with gills",
+    "option4": "Porpoises live in trees",
+    "ans": 1,
+    "definition": "Both are toothed whales, but dolphins tend to have curved dorsal fins and beak-like snouts, while porpoises are smaller with rounded snouts."
+  },
+  {
+    "question": "Why is preserving coastal wetlands and seagrass meadows good for Earth's climate?",
+    "option1": "They stop rain from falling",
+    "option2": "They turn oceans into deserts",
+    "option3": "They store huge amounts of carbon—often called 'blue carbon'",
+    "option4": "They reflect all sunlight into space",
+    "ans": 3,
+    "definition": "Coastal mangroves, salt marshes, and seagrasses trap and lock away carbon in muddy soils for centuries."
+  },
+  {
+    "question": "What is the main food source (diet) of the humpback whale?",
+    "option1": "Arctic cod and squid",
+    "option2": "Krill and small schooling fish",
+    "option3": "Reef fish, octopuses, and crabs",
+    "option4": "Seagrass and algae (as adult)",
+    "ans": 2,
+    "definition": "In its ocean habitat, the humpback whale primarily feeds on krill and small schooling fish."
+  },
+  {
+    "question": "What do whales and seals have thick layers of under their skin to stay warm in freezing ocean water?",
+    "option1": "Dry fur only",
+    "option2": "Tree bark",
+    "option3": "Blubber",
+    "option4": "Feathers",
+    "ans": 3,
+    "definition": "Blubber is a thick insulating layer of fat that keeps marine mammals cozy in icy polar waters."
+  },
+  {
+    "question": "What makes the horseshoe crab's bright blue blood extra valuable in modern medicine?",
+    "option1": "It cures broken bones instantly",
+    "option2": "It turns bandages invisible",
+    "option3": "It detects dangerous bacterial toxins on vaccines and medical tools",
+    "option4": "It tastes like blueberries",
+    "ans": 3,
+    "definition": "Scientists gently collect a small amount of horseshoe crab blood and release the crabs to test medical supplies safely."
+  },
+  {
+    "question": "What is the largest species of sea turtle, known for a soft leathery shell instead of hard scutes?",
+    "option1": "Hawksbill turtle",
+    "option2": "Leatherback sea turtle",
+    "option3": "Box turtle",
+    "option4": "Green sea turtle",
+    "ans": 2,
+    "definition": "Leatherback turtles can dive over 1,000 meters deep and travel across whole oceans eating jellyfish."
+  },
+  {
+    "question": "How can kids help protect ocean life even if they live far away from the beach?",
+    "option1": "Throw batteries in rivers",
+    "option2": "Buy coral jewelry from reefs",
+    "option3": "Pour soap into creeks",
+    "option4": "Reduce single-use plastics and keep litter out of storm drains",
+    "ans": 4,
+    "definition": "Rivers and storm drains carry inland trash straight toward the sea, so reducing plastic and littering protects oceans everywhere!"
+  },
+  {
+    "question": "Which huge bony fish looks like a giant floating pancake with fins and loves eating jellyfish?",
+    "option1": "Anglerfish",
+    "option2": "Ocean sunfish (Mola mola)",
+    "option3": "Sardine",
+    "option4": "Gobies",
+    "ans": 2,
+    "definition": "The ocean sunfish is the heaviest bony fish in the world, often basking sideways near the surface to warm up."
+  },
+  {
+    "question": "What is a 'kelp forest' sometimes called because it shelters so many fish, otters, and invertebrates?",
+    "option1": "A frozen desert",
+    "option2": "A coral volcano",
+    "option3": "An underwater rainforest",
+    "option4": "A dry prairie",
+    "ans": 3,
+    "definition": "Like rainforests on land, kelp forests have tall layers from the seafloor to the sunny canopy packed with marine life."
+  },
+  {
+    "question": "How is the leatherback sea turtle scientifically classified?",
+    "option1": "Bivalve mollusk",
+    "option2": "Flying seabird",
+    "option3": "Pinniped marine mammal",
+    "option4": "Marine reptile",
+    "ans": 4,
+    "definition": "The leatherback sea turtle belongs to the marine reptile group. Largest living turtle with a flexible, ridged dark shell."
+  },
+  {
+    "question": "Are corals underwater rocks, plants, or tiny animals?",
+    "option1": "Tiny animals related to jellyfish",
+    "option2": "Hardened fish scales",
+    "option3": "Flowering sea plants",
+    "option4": "Colorful underwater rocks",
+    "ans": 1,
+    "definition": "Each bit of living coral is made of thousands of tiny soft-bodied animals called coral polyps that build stony skeletons."
+  },
+  {
+    "question": "What is the main food source (diet) of the marine iguana?",
+    "option1": "Deep-sea fish and shrimp",
+    "option2": "Clams, mussels, and barnacles",
+    "option3": "Seagrass and water plants",
+    "option4": "Underwater red and green algae",
+    "ans": 4,
+    "definition": "In its ocean habitat, the marine iguana primarily feeds on underwater red and green algae."
+  },
+  {
+    "question": "What decides whether baby sea turtle hatchlings inside a sand nest become male or female?",
+    "option1": "Whether it rains at midnight",
+    "option2": "The color of the moon",
+    "option3": "The temperature of the sand around the eggs",
+    "option4": "How deep the ocean is",
+    "ans": 3,
+    "definition": "Warmer sand temperatures tend to produce more female sea turtle hatchlings, while cooler sand produces more males!"
+  },
+  {
+    "question": "What is the difference between a 'spring tide' and a 'neap tide'?",
+    "option1": "Neap tides freeze the beach",
+    "option2": "Spring tides have the biggest high-low difference; neap tides have the smallest",
+    "option3": "Spring tides happen only in April",
+    "option4": "Spring tides drain the ocean dry",
+    "ans": 2,
+    "definition": "When the Sun, Moon, and Earth line up at full or new moon, gravity combines to make extra-high and extra-low spring tides."
+  },
+  {
+    "question": "Which brightly colored reef worm looks like a tiny underwater pine tree and pulls instantly into its tube if startled?",
+    "option1": "Earthworm",
+    "option2": "Tapeworm",
+    "option3": "Christmas tree worm",
+    "option4": "Glowworm",
+    "ans": 3,
+    "definition": "Its twin spiral crowns catch floating plankton and sense shadows, snapping shut in a flash when a fish swims near."
+  },
+  {
+    "question": "How many arms and tentacles does a squid have altogether?",
+    "option1": "Eight arms and two longer feeding tentacles",
+    "option2": "Ten flippers",
+    "option3": "Six arms and zero tentacles",
+    "option4": "Twelve tentacles and four fins",
+    "ans": 1,
+    "definition": "While octopuses have 8 arms, squids have 8 arms plus 2 extra-long tentacles with suckers at the tips for grabbing prey."
+  },
+  {
+    "question": "Which tiny, spiky marine animal moves slowly on spines and tube feet while grazing algae off rocks?",
+    "option1": "Blue whale",
+    "option2": "Sea urchin",
+    "option3": "Albatross",
+    "option4": "Flying fish",
+    "ans": 2,
+    "definition": "Sea urchins have five hard teeth arranged in a neat star-shaped mouth underneath called Aristotle's lantern."
+  },
+  {
+    "question": "Where in the ocean does the sperm whale mainly live?",
+    "option1": "Tropical seagrass lagoons and reefs",
+    "option2": "Tropical reefs and estuaries",
+    "option3": "Deep open ocean",
+    "option4": "Shallow coastal reefs and seagrass",
+    "ans": 3,
+    "definition": "You are most likely to find a sperm whale in deep open ocean."
+  },
+  {
+    "question": "Which striped reef fish has a fake black 'eyespot' near its tail and a dark band hiding its real eye?",
+    "option1": "Sailfish",
+    "option2": "Clownfish",
+    "option3": "Four-eye butterflyfish",
+    "option4": "Tuna",
+    "ans": 3,
+    "definition": "Predators snap at the fake tail spot expecting the fish to dart backward, giving the butterflyfish time to swim forward safely!"
+  },
+  {
+    "question": "How do sea sponges eat if they don't have mouths, stomachs, or brains?",
+    "option1": "They chase crabs across coral",
+    "option2": "They hunt with sharp teeth",
+    "option3": "They pump water through tiny pores and filter out microscopic food",
+    "option4": "They catch sunlight with leaves",
+    "ans": 3,
+    "definition": "Sponges are simple animals anchored to the seafloor that act like living water filters."
+  },
+  {
+    "question": "What is the main food source (diet) of the great white shark?",
+    "option1": "Clams and bottom invertebrates",
+    "option2": "Crabs, clams, and fish",
+    "option3": "Fish, squid, and crustaceans",
+    "option4": "Seals, sea lions, and large fish",
+    "ans": 4,
+    "definition": "In its ocean habitat, the great white shark primarily feeds on seals, sea lions, and large fish."
+  },
+  {
+    "question": "Which huge, gentle ocean ray has wing-like fins spanning up to 7 meters and no stinger tail?",
+    "option1": "Lionfish",
+    "option2": "Giant manta ray",
+    "option3": "Electric eel",
+    "option4": "Tiger shark",
+    "ans": 2,
+    "definition": "Manta rays glide gracefully through open tropical waters filtering tiny plankton into their wide mouths."
+  },
+  {
+    "question": "Why do schools of sardines or herring swim tightly together in giant swirling balls?",
+    "option1": "Safety in numbers confuses predators like dolphins and sharks",
+    "option2": "To keep the ocean warm",
+    "option3": "To build coral castles",
+    "option4": "To push ships backward",
+    "ans": 1,
+    "definition": "Moving in synchronized schools makes it hard for a predator to single out one individual fish."
+  },
+  {
+    "question": "Why can plastic grocery bags floating in the ocean be deadly to sea turtles?",
+    "option1": "Turtles get lost reading labels",
+    "option2": "Bags turn seawater into glue",
+    "option3": "Turtles try to wear them as coats",
+    "option4": "They look just like jellyfish, a sea turtle's favorite food",
+    "ans": 4,
+    "definition": "Hungry sea turtles often mistake drifting plastic bags for translucent jellyfish and swallow them."
+  },
+  {
+    "question": "What is the main food source (diet) of the manatee?",
+    "option1": "Krill",
+    "option2": "Sea urchins, clams, and crabs",
+    "option3": "Seagrass and water plants",
+    "option4": "Small crabs and shrimp",
+    "ans": 3,
+    "definition": "In its ocean habitat, the manatee primarily feeds on seagrass and water plants."
+  },
+  {
+    "question": "Where in the ocean does the leatherback sea turtle mainly live?",
+    "option1": "Tide pools to deep seafloor",
+    "option2": "Open oceans from tropics to chilly seas",
+    "option3": "Midnight Zone (1,000+ meters)",
+    "option4": "Sunny shallow coral reefs",
+    "ans": 2,
+    "definition": "You are most likely to find a leatherback sea turtle in open oceans from tropics to chilly seas."
+  },
+  {
+    "question": "Why is the blue-ringed octopus dangerous despite being smaller than a golf ball?",
+    "option1": "It freezes entire beaches",
+    "option2": "Its bite carries powerful venom",
+    "option3": "It throws giant boulders",
+    "option4": "It swallows whole sharks",
+    "ans": 2,
+    "definition": "When threatened, this tiny Pacific octopus flashes bright blue warning rings to tell predators not to touch it."
+  },
+  {
+    "question": "What makes the seahorse unusual among almost all animals when it comes to having babies?",
+    "option1": "The male seahorse carries the eggs in a brood pouch and gives birth",
+    "option2": "Grandmothers carry the eggs",
+    "option3": "Babies hatch inside seashells on land",
+    "option4": "Seahorses sprout from sea plants",
+    "ans": 1,
+    "definition": "Female seahorses place eggs into the male's belly pouch, where he fertilizes, nourishes, and releases tiny baby seahorses."
+  },
+  {
+    "question": "How is the blue whale scientifically classified?",
+    "option1": "Cnidarian invertebrate",
+    "option2": "Baleen whale (mammal)",
+    "option3": "Crustacean invertebrate",
+    "option4": "Cephalopod mollusk",
+    "ans": 2,
+    "definition": "The blue whale belongs to the baleen whale (mammal) group. Largest animal ever known to live on Earth, reaching up to 30 meters long."
+  },
+  {
+    "question": "Which famous ocean explorer co-invented the Aqua-Lung scuba gear so divers could swim freely underwater?",
+    "option1": "Neil Armstrong",
+    "option2": "Charles Darwin",
+    "option3": "Jacques Cousteau",
+    "option4": "Albert Einstein",
+    "ans": 3,
+    "definition": "French explorer Jacques Cousteau and engineer Emile Gagnan created modern scuba diving in the 1940s, opening the underwater world to film and science."
+  },
+  {
+    "question": "What is 'shark finning' and why do ocean conservationists work hard to stop it?",
+    "option1": "Counting shark teeth on beaches",
+    "option2": "Harmful fishing that harms shark populations, which are needed as top predators to keep reefs balanced",
+    "option3": "Teaching sharks to surf",
+    "option4": "Painting shark fins bright pink",
+    "ans": 2,
+    "definition": "Sharks grow slowly and have few babies, so protecting them keeps marine ecosystems healthy from the top down!"
+  },
+  {
+    "question": "What is the main food source (diet) of the emperor penguin?",
+    "option1": "Shellfish and algae",
+    "option2": "Jellyfish",
+    "option3": "Fish, krill, and squid",
+    "option4": "Fish, squid, and marine mammals",
+    "ans": 3,
+    "definition": "In its ocean habitat, the emperor penguin primarily feeds on fish, krill, and squid."
+  },
+  {
+    "question": "Which tiny crustacean looks like a small pink shrimp and feeds whales, penguins, and seals across the Southern Ocean?",
+    "option1": "Krill",
+    "option2": "Moray eel",
+    "option3": "Barnacle",
+    "option4": "Sea urchin",
+    "ans": 1,
+    "definition": "Antarctic krill form massive swarms miles wide and are a keystone food source in polar seas."
+  },
+  {
+    "question": "Why is the 'Midnight Zone' (below 1,000 meters) completely pitch-black?",
+    "option1": "No sunlight can travel that deep through ocean water",
+    "option2": "Submarines turn off the Moon",
+    "option3": "Clouds float underwater",
+    "option4": "Dark ink covers the surface",
+    "ans": 1,
+    "definition": "Sunlight fades away completely by 1,000 meters down, leaving only cold water and glowing bioluminescent animals."
+  },
+  {
+    "question": "How does an octopus escape quickly when threatened by a predator?",
+    "option1": "It hides inside a turtle shell",
+    "option2": "It climbs onto dry desert sand",
+    "option3": "It inflates like a spiky balloon",
+    "option4": "It shoots a dark cloud of ink and jets away with water",
+    "ans": 4,
+    "definition": "An octopus squirts dark ink to confuse predators while blasting water through its siphon for jet propulsion."
+  },
+  {
+    "question": "How is the whale shark scientifically classified?",
+    "option1": "Chelicerate arthropod",
+    "option2": "Deep-sea bony fish",
+    "option3": "Marine mammal",
+    "option4": "Cartilaginous fish",
+    "ans": 4,
+    "definition": "The whale shark belongs to the cartilaginous fish group. World's largest living fish with white polka-dot skin patterns."
+  },
+  {
+    "question": "What are the two main types of coastal tides most beaches experience roughly every 24 hours?",
+    "option1": "Continuous rising water forever",
+    "option2": "One high tide per month",
+    "option3": "Ten high tides and zero low tides",
+    "option4": "Two high tides and two low tides",
+    "ans": 4,
+    "definition": "As Earth spins beneath two tidal bulges pulled by the Moon, most shorelines experience two high and two low tides about 6 hours apart."
+  },
+  {
+    "question": "How is the sea star scientifically classified?",
+    "option1": "Flying seabird",
+    "option2": "Oceanic dolphin (mammal)",
+    "option3": "Bivalve mollusk",
+    "option4": "Echinoderm invertebrate",
+    "ans": 4,
+    "definition": "The sea star belongs to the echinoderm invertebrate group. Moves on suction-cup tube feet and can regrow lost arms."
+  },
+  {
+    "question": "What is a 'bioluminescent bay' where ocean water glows bright electric blue when you splash your paddle at night?",
+    "option1": "A bay packed with millions of glowing dinoflagellate plankton",
+    "option2": "A pool heated by underwater volcanoes",
+    "option3": "Water dyed with neon paint",
+    "option4": "Reflections of city traffic lights",
+    "ans": 1,
+    "definition": "Tiny single-celled dinoflagellates flash blue light for a split second when disturbed by waves, kayaks, or fish!"
+  },
+  {
+    "question": "Why do corals spawn (release eggs and sperm) all on the exact same night once a year across an entire reef?",
+    "option1": "Because moonlight turns water into rock",
+    "option2": "Releasing millions at once overwhelms predators so plenty survive and mix together",
+    "option3": "To make ocean waves taller",
+    "option4": "To chase away sharks",
+    "ans": 2,
+    "definition": "Triggered by warm water temperatures and the lunar cycle, mass coral spawning looks like an underwater snowstorm in reverse!"
+  },
+  {
+    "question": "How does a thresher shark stun small schooling fish before eating them?",
+    "option1": "It shouts loudly underwater",
+    "option2": "It shines bright headlights",
+    "option3": "It drops heavy shells on them",
+    "option4": "It whips its extra-long upper tail fin through the water",
+    "ans": 4,
+    "definition": "A thresher shark's tail fin can be as long as the rest of its body, snapping like a whip to stun fish!"
+  },
+  {
+    "question": "Where in the ocean does the cuttlefish mainly live?",
+    "option1": "Shallow coastal reefs and seagrass",
+    "option2": "Warm coastal waters and reefs",
+    "option3": "Warm open oceans",
+    "option4": "Windy Southern Ocean",
+    "ans": 1,
+    "definition": "You are most likely to find a cuttlefish in shallow coastal reefs and seagrass."
+  },
+  {
+    "question": "Where in the ocean does the coral polyp mainly live?",
+    "option1": "Cool North Pacific rocky seafloor",
+    "option2": "Shallow sunny tropical waters",
+    "option3": "Coral reef crevices and caves",
+    "option4": "All major oceans",
+    "ans": 2,
+    "definition": "You are most likely to find a coral polyp in shallow sunny tropical waters."
+  },
+  {
+    "question": "How do 'sea anemones' anchor themselves onto wave-pounded rocks?",
+    "option1": "With iron nails",
+    "option2": "With a sticky muscular foot called a pedal disk",
+    "option3": "With clam shells",
+    "option4": "With tangled kelp ropes",
+    "ans": 2,
+    "definition": "Though anchored in one spot, sea anemones can slowly slide along rocks on their pedal disk if a predator approaches!"
+  },
+  {
+    "question": "How is the clownfish scientifically classified?",
+    "option1": "Bivalve mollusk",
+    "option2": "Crustacean invertebrate",
+    "option3": "Bony reef fish",
+    "option4": "Marine reptile",
+    "ans": 3,
+    "definition": "The clownfish belongs to the bony reef fish group. Bright orange-and-white swimmer protected by slime inside stinging anemones."
+  },
+  {
+    "question": "Which shelled ocean cephalopod has lived on Earth since before dinosaurs and uses gas chambers to float?",
+    "option1": "Hermit crab",
+    "option2": "Clownfish",
+    "option3": "Nautilus",
+    "option4": "Moon jellyfish",
+    "ans": 3,
+    "definition": "The chambered nautilus looks almost unchanged from ancient fossils and rises or sinks by adjusting gas in its spiral shell."
+  },
+  {
+    "question": "Which layer of the ocean is home to jellyfish, squid, and lanternfish that glow to hide their shadows?",
+    "option1": "Dry Beach Zone",
+    "option2": "Freshwater Pond Zone",
+    "option3": "Twilight Zone",
+    "option4": "Mountain Snow Zone",
+    "ans": 3,
+    "definition": "In the Twilight Zone, glowing bellies help lanternfish match faint blue light from above—a camouflage trick called counterillumination!"
+  },
+  {
+    "question": "Which deep-sea octopus or squid—actually a bony fish!—is a 'barreleye fish' famous for?",
+    "option1": "Having a transparent fluid-filled dome head with upward-pointing glowing green eyes",
+    "option2": "Growing feathers on its fins",
+    "option3": "Having eight long tentacles",
+    "option4": "Jumping over sailboats",
+    "ans": 1,
+    "definition": "Looking upward through its see-through forehead lets the barreleye fish spot silhouettes of jellyfish and small prey overhead!"
+  },
+  {
+    "question": "What is the main food source (diet) of the coral polyp?",
+    "option1": "Plankton plus sugars from algae",
+    "option2": "Algae scraped from coral",
+    "option3": "Plankton and fish eggs",
+    "option4": "Reef fish, octopuses, and crabs",
+    "ans": 1,
+    "definition": "In its ocean habitat, the coral polyp primarily feeds on plankton plus sugars from algae."
+  },
+  {
+    "question": "Which sea in the Atlantic Ocean is famous for having NO coastlines, bounded instead by ocean currents and floating seaweed?",
+    "option1": "Baltic Sea",
+    "option2": "Dead Sea",
+    "option3": "Sargasso Sea",
+    "option4": "Black Sea",
+    "ans": 3,
+    "definition": "Floating golden Sargassum seaweed creates a drifting ocean habitat in the Sargasso Sea for baby sea turtles and eels."
+  },
+  {
+    "question": "Which ocean zone lies between 200 and 1,000 meters deep, where only faint blue twilight reaches?",
+    "option1": "Tide pool",
+    "option2": "Sunlight zone",
+    "option3": "Twilight zone (mesopelagic zone)",
+    "option4": "Coral shelf",
+    "ans": 3,
+    "definition": "Many animals in the Twilight Zone migrate upward at night to feed under cover of darkness and sink back down at dawn."
+  },
+  {
+    "question": "Why do green sea turtles mostly eat seagrass and algae as adults?",
+    "option1": "They are herbivores as adults, keeping seagrass beds trimmed and healthy",
+    "option2": "They cannot swim below 1 meter",
+    "option3": "They only eat rocks",
+    "option4": "They lose all their flippers",
+    "ans": 1,
+    "definition": "Grazing green sea turtles act like underwater lawnmowers, keeping seagrass meadows productive for young fish."
+  },
+  {
+    "question": "What is the main food source (diet) of the hermit crab?",
+    "option1": "Reef fish, octopuses, and crabs",
+    "option2": "Fish, krill, and squid",
+    "option3": "Detritus, algae, and scraps",
+    "option4": "Algae, plankton, and anemone leftovers",
+    "ans": 3,
+    "definition": "In its ocean habitat, the hermit crab primarily feeds on detritus, algae, and scraps."
+  },
+  {
+    "question": "What happens when plastic trash breaks into tiny specks smaller than 5 millimeters in the ocean?",
+    "option1": "It grows into coral reefs",
+    "option2": "It turns into harmless sea salt",
+    "option3": "It forms microplastics that small sea creatures accidentally eat",
+    "option4": "It evaporates into rain",
+    "ans": 3,
+    "definition": "Microplastics never truly vanish; tiny plankton and shellfish eat them, moving plastic up the marine food chain."
+  },
+  {
+    "question": "How is the giant clam scientifically classified?",
+    "option1": "Pinniped marine mammal",
+    "option2": "Crustacean invertebrate",
+    "option3": "Flightless seabird",
+    "option4": "Bivalve mollusk",
+    "ans": 4,
+    "definition": "The giant clam belongs to the bivalve mollusk group. Largest shelled bivalve on Earth, anchoring permanently to reef rock."
+  },
+  {
+    "question": "What is the main food source (diet) of the anglerfish?",
+    "option1": "Deep-sea fish and shrimp",
+    "option2": "Detritus, algae, and scraps",
+    "option3": "Algae scraped from coral",
+    "option4": "Deep-sea squid",
+    "ans": 1,
+    "definition": "In its ocean habitat, the anglerfish primarily feeds on deep-sea fish and shrimp."
+  },
+  {
+    "question": "What clever way do humpback whales sometimes trap schools of fish together?",
+    "option1": "Sand-castle building",
+    "option2": "Coral-snapping",
+    "option3": "Bubble-net feeding",
+    "option4": "Ice-chunk throwing",
+    "ans": 3,
+    "definition": "Humpback whales swim in circles blowing curtains of bubbles that herd fish into a tight ball before lunging upward."
+  },
+  {
+    "question": "How is the horseshoe crab scientifically classified?",
+    "option1": "Chelicerate arthropod",
+    "option2": "Flying seabird",
+    "option3": "Crustacean invertebrate",
+    "option4": "Oceanic dolphin (mammal)",
+    "ans": 1,
+    "definition": "The horseshoe crab belongs to the chelicerate arthropod group. Ancient helmet-shaped marine relative of spiders with blue blood."
+  },
+  {
+    "question": "What are microscopic floating plant-like organisms at the base of the ocean food chain called?",
+    "option1": "Barnacles",
+    "option2": "Sea anemones",
+    "option3": "Phytoplankton",
+    "option4": "Krill whales",
+    "ans": 3,
+    "definition": "Tiny phytoplankton use sunlight to make food and produce around half of the oxygen we breathe on Earth!"
+  },
+  {
+    "question": "Which sleek ocean mammal has two layers of fur (no thick blubber) with up to one million hairs per square inch?",
+    "option1": "Sea otter",
+    "option2": "Blue whale",
+    "option3": "Walrus",
+    "option4": "Manatee",
+    "ans": 1,
+    "definition": "Unlike whales and seals that rely on blubber, sea otters trap tiny warm air bubbles in the densest fur of any animal!"
+  },
+  {
+    "question": "What is the long spiral 'unicorn horn' on a male narwhal actually made of?",
+    "option1": "Stacked seashells",
+    "option2": "A hollow bone nose",
+    "option3": "Hardened sea salt",
+    "option4": "An overgrown canine tooth",
+    "ans": 4,
+    "definition": "A narwhal's famous spiral tusk is actually a long left tooth that grows right through its upper lip and can sense water changes!"
+  },
+  {
+    "question": "Why are polar bears classified as marine mammals even though they walk on ice?",
+    "option1": "They spend much of their time on sea ice and swimming in the Arctic Ocean hunting seals",
+    "option2": "They breathe underwater with gills",
+    "option3": "They live in coral reefs",
+    "option4": "They have fish tails",
+    "ans": 1,
+    "definition": "Polar bears are strong swimmers with slightly webbed paws and thick blubber built for the icy Arctic sea."
+  },
+  {
+    "question": "What is an easy way to tell a sea lion apart from a true seal?",
+    "option1": "Sea lions live only in freshwater lakes",
+    "option2": "Seals have bright red feathers",
+    "option3": "Sea lions have gills",
+    "option4": "Sea lions have visible outer ear flaps and can walk on their front flippers",
+    "ans": 4,
+    "definition": "Sea lions have small external ear flaps and rotate their rear flippers to walk on land, while seals wriggle on their bellies."
+  },
+  {
+    "question": "Why is a blue whale considered a mammal instead of a fish?",
+    "option1": "It breathes air with lungs and feeds milk to its babies",
+    "option2": "It lays thousands of tiny eggs",
+    "option3": "It has scales and gills",
+    "option4": "It is cold-blooded",
+    "ans": 1,
+    "definition": "Blue whales breathe air through blowholes on top of their heads, are warm-blooded, and nurse their calves with rich milk."
+  },
+  {
+    "question": "Which whale is famous for its pure white skin and cheerful whistles, earning the nickname 'canary of the sea'?",
+    "option1": "Beluga whale",
+    "option2": "Sperm whale",
+    "option3": "Humpback whale",
+    "option4": "Blue whale",
+    "ans": 1,
+    "definition": "Beluga whales live in Arctic waters and make clicks, whistles, and chirps that early sailors called 'sea canary' songs."
+  },
+  {
+    "question": "What is the main food source (diet) of the sailfish?",
+    "option1": "Krill",
+    "option2": "Fish, squid, and marine mammals",
+    "option3": "Deep-sea squid",
+    "option4": "Sardines, anchovies, and squid",
+    "ans": 4,
+    "definition": "In its ocean habitat, the sailfish primarily feeds on sardines, anchovies, and squid."
+  },
+  {
+    "question": "Which whale has the largest brain of any animal on Earth and dives deep to hunt giant squid?",
+    "option1": "Minke whale",
+    "option2": "Right whale",
+    "option3": "Beluga whale",
+    "option4": "Sperm whale",
+    "ans": 4,
+    "definition": "Sperm whales can dive over 2,000 meters deep for more than an hour to hunt squid in the dark ocean."
+  },
+  {
+    "question": "What is the main food source (diet) of the cuttlefish?",
+    "option1": "Tiny shrimp and copepods",
+    "option2": "Clams, mussels, and barnacles",
+    "option3": "Clams and bottom invertebrates",
+    "option4": "Crabs, shrimp, and small fish",
+    "ans": 4,
+    "definition": "In its ocean habitat, the cuttlefish primarily feeds on crabs, shrimp, and small fish."
+  },
+  {
+    "question": "How does tiny Arctic 'under-ice algae' kick off the polar ocean food web in spring?",
+    "option1": "Sunlight shining through thin sea ice lets algae grow, feeding krill, Arctic cod, seals, and polar bears",
+    "option2": "It melts glaciers into sand",
+    "option3": "It turns snow into coral",
+    "option4": "It freezes fish into ice cubes",
+    "ans": 1,
+    "definition": "Even the frozen Arctic Ocean relies on microscopic algae capturing spring sunlight!"
+  },
+  {
+    "question": "Where in the ocean does the humpback whale mainly live?",
+    "option1": "Warm coastal waters and reefs",
+    "option2": "Shallow sunny tropical waters",
+    "option3": "All major oceans",
+    "option4": "Warm open oceans",
+    "ans": 3,
+    "definition": "You are most likely to find a humpback whale in all major oceans."
+  },
+  {
+    "question": "What are the two main gases dissolved in ocean water that marine animals and algae need?",
+    "option1": "Gold and silver vapor",
+    "option2": "Oxygen (for animals) and carbon dioxide (for algae)",
+    "option3": "Propane and smoke",
+    "option4": "Helium and neon",
+    "ans": 2,
+    "definition": "Fish gills absorb dissolved oxygen, while kelp and phytoplankton take in dissolved carbon dioxide for photosynthesis."
+  },
+  {
+    "question": "Why does a shark need to keep swimming or pump water over its gills?",
+    "option1": "To keep its tail from falling off",
+    "option2": "To stay warm in boiling water",
+    "option3": "To pull dissolved oxygen out of the water so it can breathe",
+    "option4": "To clean seaweed off its eyes",
+    "ans": 3,
+    "definition": "Water flows into a shark's mouth and over feathery gills that absorb oxygen into its blood."
+  },
+  {
+    "question": "What happens when a shark loses or breaks a tooth?",
+    "option1": "It visits a cleaner fish dentist",
+    "option2": "It grows a beak",
+    "option3": "It can never eat again",
+    "option4": "A new tooth moves forward from a row behind it",
+    "ans": 4,
+    "definition": "Sharks have conveyor-belt rows of teeth and can go through thousands of replacement teeth in their lifetime."
+  },
+  {
+    "question": "What primarily causes the daily rising and falling of ocean tides on Earth?",
+    "option1": "Giant underwater fans",
+    "option2": "The gravitational pull of the Moon (and Sun)",
+    "option3": "Whales swimming in circles",
+    "option4": "Wind blowing only at noon",
+    "ans": 2,
+    "definition": "The Moon's gravity pulls on Earth's oceans, creating tidal bulges that produce high and low tides as Earth rotates."
+  },
+  {
+    "question": "Where in the ocean does the anglerfish mainly live?",
+    "option1": "Antarctic sea ice and ocean",
+    "option2": "Midnight Zone (1,000+ meters)",
+    "option3": "Cool North Pacific rocky seafloor",
+    "option4": "Tropical seagrass lagoons and reefs",
+    "ans": 2,
+    "definition": "You are most likely to find a anglerfish in midnight zone (1,000+ meters)."
+  },
+  {
+    "question": "What is the main food source (diet) of the parrotfish?",
+    "option1": "Deep-sea squid",
+    "option2": "Algae scraped from coral",
+    "option3": "Crabs, shrimp, and small fish",
+    "option4": "Deep-sea fish and shrimp",
+    "ans": 2,
+    "definition": "In its ocean habitat, the parrotfish primarily feeds on algae scraped from coral."
+  },
+  {
+    "question": "What tiny crustacean glues itself permanently upside down onto rocks, boats, and even whales?",
+    "option1": "Lobster",
+    "option2": "Barnacle",
+    "option3": "Sea otter",
+    "option4": "Shrimp",
+    "ans": 2,
+    "definition": "Young barnacles swim around, then cement their heads to a hard surface and kick feathery legs out to catch plankton."
+  },
+  {
+    "question": "Why do many ocean animals have dark backs and light bellies (countershading)?",
+    "option1": "To look fashionable in coral reefs",
+    "option2": "To scare away seagulls on land",
+    "option3": "To absorb snow in winter",
+    "option4": "To blend into dark depths from above and bright sunlit water from below",
+    "ans": 4,
+    "definition": "Sharks, penguins, and dolphins use countershading camouflage so predators looking up or down have trouble spotting them."
+  },
+  {
+    "question": "Which is the fastest swimming fish in short bursts, topping 100 km/h with a long pointed bill?",
+    "option1": "Sailfish",
+    "option2": "Clownfish",
+    "option3": "Seahorse",
+    "option4": "Flounder",
+    "ans": 1,
+    "definition": "A sailfish folds its tall sail-like dorsal fin down as it rockets through water hunting sardines and squid."
+  },
+  {
+    "question": "What kind of ocean current carries warm water from the tropics northward toward Europe?",
+    "option1": "The Mariana Current",
+    "option2": "The Antarctic Ring",
+    "option3": "The Gulf Stream",
+    "option4": "The Desert Wind",
+    "ans": 3,
+    "definition": "Ocean currents like the Gulf Stream move giant rivers of warm and cold water around the planet, shaping climate and migration."
+  },
+  {
+    "question": "What is the main food source (diet) of the moon jellyfish?",
+    "option1": "Kelp and algae",
+    "option2": "Tiny plankton",
+    "option3": "Tiny shrimp and copepods",
+    "option4": "Stingrays, fish, and squid",
+    "ans": 2,
+    "definition": "In its ocean habitat, the moon jellyfish primarily feeds on tiny plankton."
+  },
+  {
+    "question": "What is the main food source (diet) of the pufferfish?",
+    "option1": "Tiny plankton",
+    "option2": "Squid and surface fish",
+    "option3": "Shellfish and algae",
+    "option4": "Worms and clams",
+    "ans": 3,
+    "definition": "In its ocean habitat, the pufferfish primarily feeds on shellfish and algae."
+  },
+  {
+    "question": "How does a parrotfish help create white sandy beaches around tropical islands?",
+    "option1": "It crunches coral to eat algae and poops out fine white sand",
+    "option2": "It carries sand in buckets",
+    "option3": "It grinds seashells with its tail",
+    "option4": "It melts glass bottles",
+    "ans": 1,
+    "definition": "A single large parrotfish can nibble algae off dead coral and excrete hundreds of kilograms of coral sand each year!"
+  },
+  {
+    "question": "Where in the ocean does the giant pacific octopus mainly live?",
+    "option1": "Arctic ice and shallow seas",
+    "option2": "Cool North Pacific rocky seafloor",
+    "option3": "Warm open oceans",
+    "option4": "Galapagos rocky shores",
+    "ans": 2,
+    "definition": "You are most likely to find a giant pacific octopus in cool north pacific rocky seafloor."
+  },
+  {
+    "question": "How is the emperor penguin scientifically classified?",
+    "option1": "Marine reptile",
+    "option2": "Flightless seabird",
+    "option3": "Bony reef fish",
+    "option4": "Oceanic dolphin (mammal)",
+    "ans": 2,
+    "definition": "The emperor penguin belongs to the flightless seabird group. Tallest penguin that dives over 500 meters deep for food."
+  },
+  {
+    "question": "Which colorful snail-like sea creature with zero shell often steals stinging cells from jellyfish to defend itself?",
+    "option1": "Nudibranch (sea slug)",
+    "option2": "Giant clam",
+    "option3": "Hermit crab",
+    "option4": "Horseshoe crab",
+    "ans": 1,
+    "definition": "Brightly patterned nudibranchs warn predators with flashy neon colors—and some even store eaten anemone stingers in their backs!"
+  },
+  {
+    "question": "What is the main food source (diet) of the walrus?",
+    "option1": "Deep-sea squid",
+    "option2": "Clams and bottom invertebrates",
+    "option3": "Fish, squid, and marine mammals",
+    "option4": "Small crabs and shrimp",
+    "ans": 2,
+    "definition": "In its ocean habitat, the walrus primarily feeds on clams and bottom invertebrates."
+  },
+  {
+    "question": "Which striped reef predator hides in crevices by day and uses a second set of throat jaws to pull prey inside?",
+    "option1": "Flying fish",
+    "option2": "Clownfish",
+    "option3": "Sea otter",
+    "option4": "Moray eel",
+    "ans": 4,
+    "definition": "Moray eels have pharyngeal jaws in their throats that shoot forward to drag grabbed fish down!"
+  },
+  {
+    "question": "Which sea bird plunges headfirst from high in the sky like a dart to catch fish underwater?",
+    "option1": "Kiwi",
+    "option2": "Northern gannet (or brown pelican)",
+    "option3": "Ostrich",
+    "option4": "Emperor penguin",
+    "ans": 2,
+    "definition": "Northern gannets fold their wings back just before hitting the water at high speed to snatch fish."
+  },
+  {
+    "question": "How is the giant pacific octopus scientifically classified?",
+    "option1": "Bivalve mollusk",
+    "option2": "Marine mammal",
+    "option3": "Bony fish",
+    "option4": "Cephalopod mollusk",
+    "ans": 4,
+    "definition": "The giant pacific octopus belongs to the cephalopod mollusk group. Smart boneless invertebrate with three hearts and instant color camouflage."
+  },
+  {
+    "question": "How is the chambered nautilus scientifically classified?",
+    "option1": "Chelicerate arthropod",
+    "option2": "Cephalopod mollusk",
+    "option3": "Crustacean invertebrate",
+    "option4": "Cnidarian invertebrate",
+    "ans": 2,
+    "definition": "The chambered nautilus belongs to the cephalopod mollusk group. Coiled, chambered shell filled with gas for floating at depth."
+  },
+  {
+    "question": "What happens to water pressure as a submarine or diver goes deeper in the ocean?",
+    "option1": "Pressure turns water into steam",
+    "option2": "Pressure pushes boats upward into space",
+    "option3": "Pressure disappears completely",
+    "option4": "Pressure increases dramatically",
+    "ans": 4,
+    "definition": "Every 10 meters down adds roughly another atmosphere of pressure, so deep-sea submersibles need super-thick hulls."
+  },
+  {
+    "question": "What do we call an underwater mountain that rises from the ocean floor without reaching above the surface?",
+    "option1": "An iceberg",
+    "option2": "A sand dune",
+    "option3": "A glacier",
+    "option4": "A seamount",
+    "ans": 4,
+    "definition": "Seamounts stir up deep currents and create bustling oases for deep-sea corals, sponges, and sharks."
+  },
+  {
+    "question": "Why do giant squids have eyes as big as dinner plates (around 27 centimeters wide)?",
+    "option1": "To scare away seagulls",
+    "option2": "To spot faint glimmers of light and approaching sperm whales in the dark deep sea",
+    "option3": "To focus like microscopes on sand",
+    "option4": "To see colorful coral reefs on sunny beaches",
+    "ans": 2,
+    "definition": "Giant squids possess the largest eyes in the animal kingdom, helping them detect shadows in pitch-black depths."
+  },
+  {
+    "question": "What color is the blood of an octopus, squid, or horseshoe crab?",
+    "option1": "Bright green",
+    "option2": "Pure white",
+    "option3": "Blue",
+    "option4": "Golden yellow",
+    "ans": 3,
+    "definition": "Instead of iron-based hemoglobin, octopuses and horseshoe crabs use copper-based hemocyanin, turning their blood blue!"
+  },
+  {
+    "question": "How is the pufferfish scientifically classified?",
+    "option1": "Cephalopod mollusk",
+    "option2": "Bony fish",
+    "option3": "Baleen whale (mammal)",
+    "option4": "Toothed whale (mammal)",
+    "ans": 2,
+    "definition": "The pufferfish belongs to the bony fish group. Swells up into a round, prickly sphere when frightened."
+  },
+  {
+    "question": "What makes the 'peacock mantis shrimp' famous among marine scientists?",
+    "option1": "It sings loud whale songs",
+    "option2": "Its club-like punch is faster than a bullet and its eyes see polarized and ultraviolet light",
+    "option3": "It grows 20 meters long",
+    "option4": "It flies over coral reefs",
+    "ans": 2,
+    "definition": "A mantis shrimp's spring-loaded strike moves so fast it boils tiny cavitation bubbles that flash light and crack crab shells!"
+  },
+  {
+    "question": "Which is the fastest swimming shark in the ocean?",
+    "option1": "Basking shark",
+    "option2": "Shortfin mako shark",
+    "option3": "Nurse shark",
+    "option4": "Whale shark",
+    "ans": 2,
+    "definition": "The sleek shortfin mako shark can burst through the water at speeds over 70 km/h!"
+  },
+  {
+    "question": "Which marine animal uses its long, whisker-covered snout and flat paddle-like tail to dig for clams in Arctic mud?",
+    "option1": "Manta ray",
+    "option2": "Dolphin",
+    "option3": "Penguin",
+    "option4": "Walrus",
+    "ans": 4,
+    "definition": "Walruses have sensitive whiskers called vibrissae to feel buried clams on dark, muddy seafloors and tusks to haul onto ice."
+  },
+  {
+    "question": "What is the main food source (diet) of the moray eel?",
+    "option1": "Arctic cod and squid",
+    "option2": "Plankton plus sugars from algae",
+    "option3": "Seagrass and algae (as adult)",
+    "option4": "Reef fish, octopuses, and crabs",
+    "ans": 4,
+    "definition": "In its ocean habitat, the moray eel primarily feeds on reef fish, octopuses, and crabs."
+  },
+  {
+    "question": "What is a 'remora' fish doing when it rides attached to a shark or sea turtle?",
+    "option1": "Stinging the shark with venom",
+    "option2": "Building coral nests on the shark's tail",
+    "option3": "Teaching the shark to jump",
+    "option4": "Hitching a free ride with a suction pad on its head and eating leftover food scraps",
+    "ans": 4,
+    "definition": "A remora's dorsal fin modified into an oval suction disk lets it hitchhike safely on large sharks, manta rays, and whales."
+  },
+  {
+    "question": "Which gentle ocean filter feeder has gill rakers and huge wing-like fins, and sometimes leaps high out of tropical waters?",
+    "option1": "Great white shark",
+    "option2": "Moray eel",
+    "option3": "Manta ray",
+    "option4": "Lionfish",
+    "ans": 3,
+    "definition": "Scientists can tell individual manta rays apart by the unique black spot patterns on their white bellies—just like fingerprints!"
+  },
+  {
+    "question": "Which small Atlantic seabird with a colorful beak is nicknamed the 'clown of the sea' and nests in cliff burrows?",
+    "option1": "Albatross",
+    "option2": "Pelican",
+    "option3": "Emperor penguin",
+    "option4": "Atlantic puffin",
+    "ans": 4,
+    "definition": "Puffins flap their wings underwater to chase small fish and can hold a dozen fish sideways in their grooved beaks at once!"
+  },
+  {
+    "question": "How is the sea urchin scientifically classified?",
+    "option1": "Flying seabird",
+    "option2": "Crustacean invertebrate",
+    "option3": "Echinoderm invertebrate",
+    "option4": "Cnidarian invertebrate",
+    "ans": 3,
+    "definition": "The sea urchin belongs to the echinoderm invertebrate group. Spiny globe-shaped grazer with five-part radial symmetry."
+  },
+  {
+    "question": "What is a 'coral atoll'?",
+    "option1": "A type of glowing squid",
+    "option2": "A deep ocean submarine",
+    "option3": "A giant ice sheet",
+    "option4": "A ring-shaped coral island surrounding a shallow lagoon",
+    "ans": 4,
+    "definition": "Atolls form over thousands of years as coral reefs grow around a volcanic island that slowly sinks beneath the waves."
+  },
+  {
+    "question": "Which spiky-skinned relative of the sea star looks like a soft tube and vacuums sand on the seafloor?",
+    "option1": "Sea snake",
+    "option2": "Sea cucumber",
+    "option3": "Sea lion",
+    "option4": "Sea horse",
+    "ans": 2,
+    "definition": "Sea cucumbers recycle ocean floor nutrients by swallowing sand, digesting tiny bits of food, and leaving clean sand behind."
+  },
+  {
+    "question": "Which seabird has the longest wingspan of any living bird—up to 3.5 meters across?",
+    "option1": "Emperor penguin",
+    "option2": "Atlantic puffin",
+    "option3": "Wandering albatross",
+    "option4": "Seagull",
+    "ans": 3,
+    "definition": "Wandering albatrosses glide effortlessly for thousands of kilometers across windy open oceans without flapping much."
+  },
+  {
+    "question": "What is a shark's skeleton made of instead of hard bone?",
+    "option1": "Hollow wood",
+    "option2": "Flexible cartilage",
+    "option3": "Heavy iron",
+    "option4": "Solid limestone",
+    "ans": 2,
+    "definition": "Sharks and rays have skeletons made of lightweight, bendy cartilage—the same material in your nose and ears!"
+  },
+  {
+    "question": "Which unusual shark can swim comfortably in BOTH salty oceans and freshwater rivers?",
+    "option1": "Greenland shark",
+    "option2": "Bull shark",
+    "option3": "Whale shark",
+    "option4": "Hammerhead shark",
+    "ans": 2,
+    "definition": "Bull sharks have special kidneys that adjust to fresh water, letting them swim far up tropical rivers!"
+  },
+  {
+    "question": "Which colorful reef fish has long, striped venomous spines and is an invasive species in the Atlantic?",
+    "option1": "Parrotfish",
+    "option2": "Clownfish",
+    "option3": "Seahorse",
+    "option4": "Lionfish",
+    "ans": 4,
+    "definition": "Native to the Indo-Pacific, lionfish use fan-like venomous fins to corner small reef fish."
+  },
+  {
+    "question": "How is the narwhal scientifically classified?",
+    "option1": "Marine mammal",
+    "option2": "Chelicerate arthropod",
+    "option3": "Toothed whale (mammal)",
+    "option4": "Flying seabird",
+    "ans": 3,
+    "definition": "The narwhal belongs to the toothed whale (mammal) group. Famous for a long spiral tusk that is actually a sensory tooth."
+  },
+  {
+    "question": "How is the moon jellyfish scientifically classified?",
+    "option1": "Cnidarian invertebrate",
+    "option2": "Bony fish",
+    "option3": "Bony reef fish",
+    "option4": "Deep-sea bony fish",
+    "ans": 1,
+    "definition": "The moon jellyfish belongs to the cnidarian invertebrate group. Translucent bell marked with four clover-shaped rings."
+  },
+  {
+    "question": "What is the main food source (diet) of the green sea turtle?",
+    "option1": "Kelp and algae",
+    "option2": "Seagrass and algae (as adult)",
+    "option3": "Reef fish, octopuses, and crabs",
+    "option4": "Clams, mussels, and barnacles",
+    "ans": 2,
+    "definition": "In its ocean habitat, the green sea turtle primarily feeds on seagrass and algae (as adult)."
+  },
+  {
+    "question": "Which small coastal crab waves one giant oversized bright claw in the air to attract mates and warn rivals?",
+    "option1": "Horseshoe crab",
+    "option2": "Fiddler crab",
+    "option3": "King crab",
+    "option4": "Hermit crab",
+    "ans": 2,
+    "definition": "Male fiddler crabs look like they are playing a violin with their one huge claw on muddy salt-marsh flats!"
+  },
+  {
+    "question": "How is the humpback whale scientifically classified?",
+    "option1": "Baleen whale (mammal)",
+    "option2": "Cartilaginous fish",
+    "option3": "Toothed whale (mammal)",
+    "option4": "Marine reptile",
+    "ans": 1,
+    "definition": "The humpback whale belongs to the baleen whale (mammal) group. Famous for acrobatic breaches, huge pectoral fins, and haunting songs."
+  },
+  {
+    "question": "Which striped, venomous sea snake actually lives its whole life in the ocean—never even coming onto land to lay eggs?",
+    "option1": "Yellow-bellied sea snake",
+    "option2": "Garter snake",
+    "option3": "Python",
+    "option4": "King cobra",
+    "ans": 1,
+    "definition": "True sea snakes have paddle-shaped tails for swimming and give birth to live young right in the ocean, though they still surface to breathe air."
+  },
+  {
+    "question": "Which spiky sea creature can wipe out kelp forests if sea otters aren't around to eat them?",
+    "option1": "Sea urchins",
+    "option2": "Sea turtles",
+    "option3": "Clownfish",
+    "option4": "Dolphins",
+    "ans": 1,
+    "definition": "Without sea otters keeping sea urchin numbers balanced, hungry urchins chew down kelp stems and create 'urchin barrens.'"
+  },
+  {
+    "question": "What is the main food source (diet) of the hammerhead shark?",
+    "option1": "Seagrass and algae (as adult)",
+    "option2": "Tiny shrimp and copepods",
+    "option3": "Stingrays, fish, and squid",
+    "option4": "Fish, squid, and marine mammals",
+    "ans": 3,
+    "definition": "In its ocean habitat, the hammerhead shark primarily feeds on stingrays, fish, and squid."
+  },
+  {
+    "question": "What is the main food source (diet) of the chambered nautilus?",
+    "option1": "Stingrays, fish, and squid",
+    "option2": "Detritus, algae, and scraps",
+    "option3": "Small crabs and shrimp",
+    "option4": "Reef fish, octopuses, and crabs",
+    "ans": 3,
+    "definition": "In its ocean habitat, the chambered nautilus primarily feeds on small crabs and shrimp."
+  },
+  {
+    "question": "How is the anglerfish scientifically classified?",
+    "option1": "Bivalve mollusk",
+    "option2": "Marine reptile",
+    "option3": "Toothed whale (mammal)",
+    "option4": "Deep-sea bony fish",
+    "ans": 4,
+    "definition": "The anglerfish belongs to the deep-sea bony fish group. Dangles a glowing bioluminescent fishing lure in pitch-black water."
+  },
+  {
+    "question": "How do dolphins sleep without drowning since they must come up to breathe air?",
+    "option1": "Half of their brain sleeps while the other half stays awake to breathe",
+    "option2": "They climb onto dry rocks",
+    "option3": "They hold one breath for a month",
+    "option4": "They sprout gills at night",
+    "ans": 1,
+    "definition": "This clever trick is called unihemispheric sleep—one eye stays open watching for danger while the other half rests!"
+  },
+  {
+    "question": "Where in the ocean does the horseshoe crab mainly live?",
+    "option1": "Rocky tide pools and kelp forests",
+    "option2": "Tropical reefs and estuaries",
+    "option3": "Shallow sandy bays and beaches",
+    "option4": "Coastal and open warm oceans",
+    "ans": 3,
+    "definition": "You are most likely to find a horseshoe crab in shallow sandy bays and beaches."
+  },
+  {
+    "question": "Why do humpback whales sing long, complex songs that slowly change from year to year?",
+    "option1": "Mostly males sing during breeding seasons to attract mates or communicate across miles of ocean",
+    "option2": "To break up icebergs",
+    "option3": "To scare away polar bears",
+    "option4": "To call seagulls to shore",
+    "ans": 1,
+    "definition": "Sound travels nearly five times faster in water than air, letting whale songs carry tens or hundreds of kilometers!"
+  },
+  {
+    "question": "Where in the ocean does the hermit crab mainly live?",
+    "option1": "Warm open oceans",
+    "option2": "Cool North Pacific rocky seafloor",
+    "option3": "Warm shallow coasts and rivers",
+    "option4": "Tide pools and sandy shores",
+    "ans": 4,
+    "definition": "You are most likely to find a hermit crab in tide pools and sandy shores."
+  },
+  {
+    "question": "Where in the ocean does the walrus mainly live?",
+    "option1": "Tropical seagrass lagoons and reefs",
+    "option2": "Warm open oceans",
+    "option3": "Arctic ice and shallow seas",
+    "option4": "Arctic Ocean",
+    "ans": 3,
+    "definition": "You are most likely to find a walrus in arctic ice and shallow seas."
+  },
+  {
+    "question": "How do oysters and clams make shiny pearls inside their shells?",
+    "option1": "They coat an irritating grain or parasite with smooth layers of nacre",
+    "option2": "They swallow drops of moonlight",
+    "option3": "They dig diamonds from mud",
+    "option4": "They melt shiny fish scales",
+    "ans": 1,
+    "definition": "When a speck gets stuck inside an oyster, the mollusk wraps it in silky mineral layers called mother-of-pearl (nacre)."
+  },
+  {
+    "question": "How is the sea otter scientifically classified?",
+    "option1": "Cartilaginous fish",
+    "option2": "Bivalve mollusk",
+    "option3": "Marine mammal",
+    "option4": "Cephalopod mollusk",
+    "ans": 3,
+    "definition": "The sea otter belongs to the marine mammal group. Has the thickest fur of any animal and cracks shellfish with rocks."
+  },
+  {
+    "question": "What is the main food source (diet) of the sea star?",
+    "option1": "Clams, mussels, and barnacles",
+    "option2": "Algae, plankton, and anemone leftovers",
+    "option3": "Fish, krill, and squid",
+    "option4": "Crabs, shrimp, and small fish",
+    "ans": 1,
+    "definition": "In its ocean habitat, the sea star primarily feeds on clams, mussels, and barnacles."
+  },
+  {
+    "question": "Where in the ocean does the manta ray mainly live?",
+    "option1": "All major oceans",
+    "option2": "Cool North Pacific rocky seafloor",
+    "option3": "Tropical open water and reefs",
+    "option4": "Arctic ice and shallow seas",
+    "ans": 3,
+    "definition": "You are most likely to find a manta ray in tropical open water and reefs."
+  },
+  {
+    "question": "How does a cleaner wrasse help bigger fish like groupers and sharks at 'cleaning stations'?",
+    "option1": "It guards their eggs",
+    "option2": "It eats tiny parasites and dead skin off them without getting eaten",
+    "option3": "It teaches them to swim",
+    "option4": "It polishes their shells with sand",
+    "ans": 2,
+    "definition": "Big reef predators open their mouths and gills wide so tiny cleaner wrasses can pick off annoying parasites."
+  },
+  {
+    "question": "Where in the ocean does the beluga whale mainly live?",
+    "option1": "Coastal surface waters worldwide",
+    "option2": "All oceans from polar to tropical",
+    "option3": "Coral reef crevices and caves",
+    "option4": "Arctic and sub-Arctic seas",
+    "ans": 4,
+    "definition": "You are most likely to find a beluga whale in arctic and sub-arctic seas."
+  },
+  {
+    "question": "How is the manatee scientifically classified?",
+    "option1": "Bivalve mollusk",
+    "option2": "Marine mammal",
+    "option3": "Bony fish",
+    "option4": "Flightless seabird",
+    "ans": 2,
+    "definition": "The manatee belongs to the marine mammal group. Slow-moving gentle grazer often called a sea cow."
+  },
+  {
+    "question": "Where in the ocean does the sea urchin mainly live?",
+    "option1": "Rocky tide pools and kelp forests",
+    "option2": "Warm tropical open seas",
+    "option3": "Tropical reefs and estuaries",
+    "option4": "Warm shallow coasts and rivers",
+    "ans": 1,
+    "definition": "You are most likely to find a sea urchin in rocky tide pools and kelp forests."
+  },
+  {
+    "question": "Which speedy schooling ocean fish can cross entire oceans and warm its swimming muscles above cold seawater temperature?",
+    "option1": "Flounder",
+    "option2": "Bluefin tuna",
+    "option3": "Clownfish",
+    "option4": "Seahorse",
+    "ans": 2,
+    "definition": "Bluefin tuna never stop swimming forward to force oxygen-rich water across their gills!"
+  },
+  {
+    "question": "How does a scallop swim away quickly if a hungry sea star sneaks up on it?",
+    "option1": "It rides on a seahorse",
+    "option2": "It claps its two hinged shells together to squirt jets of water",
+    "option3": "It inflates a balloon",
+    "option4": "It unfolds six long legs",
+    "ans": 2,
+    "definition": "Scallops have dozens of tiny blue eyes along their shell rim and clap shut rapidly to jet through the water!"
+  },
+  {
+    "question": "How is the coral polyp scientifically classified?",
+    "option1": "Marine mammal",
+    "option2": "Flying seabird",
+    "option3": "Bony fish",
+    "option4": "Cnidarian invertebrate",
+    "ans": 4,
+    "definition": "The coral polyp belongs to the cnidarian invertebrate group. Builds massive limestone reefs alongside billions of clone neighbors."
+  },
+  {
+    "question": "Which deep-ocean trench in the Pacific is the deepest known place on Earth?",
+    "option1": "Mariana Trench",
+    "option2": "Great Barrier Reef",
+    "option3": "Grand Canyon",
+    "option4": "Red Sea Trench",
+    "ans": 1,
+    "definition": "The Challenger Deep in the Mariana Trench plunges nearly 11,000 meters—deeper than Mount Everest is tall!"
+  },
+  {
+    "question": "Where in the ocean does the blue whale mainly live?",
+    "option1": "Coastal surface waters worldwide",
+    "option2": "Warm coastal waters and reefs",
+    "option3": "Warm tropical open seas",
+    "option4": "Open ocean (surface to mid-water)",
+    "ans": 4,
+    "definition": "You are most likely to find a blue whale in open ocean (surface to mid-water)."
+  },
+  {
+    "question": "Where in the ocean does the pufferfish mainly live?",
+    "option1": "Tide pools and sandy shores",
+    "option2": "Rocky tide pools and kelp forests",
+    "option3": "Arctic ice and shallow seas",
+    "option4": "Tropical reefs and estuaries",
+    "ans": 4,
+    "definition": "You are most likely to find a pufferfish in tropical reefs and estuaries."
+  },
+  {
+    "question": "Where in the ocean does the seahorse mainly live?",
+    "option1": "Tropical seagrass lagoons and reefs",
+    "option2": "Rocky tide pools and kelp forests",
+    "option3": "Midnight Zone (1,000+ meters)",
+    "option4": "Shallow seagrass beds and reefs",
+    "ans": 4,
+    "definition": "You are most likely to find a seahorse in shallow seagrass beds and reefs."
+  },
+  {
+    "question": "Which ocean animal can flatten its body, ripple its edges, and imitate a venomous sea snake or lionfish?",
+    "option1": "Whale shark",
+    "option2": "Mimic octopus",
+    "option3": "Green sea turtle",
+    "option4": "Manatee",
+    "ans": 2,
+    "definition": "The amazing mimic octopus changes both its color and posture to impersonate more dangerous reef animals!"
+  },
+  {
+    "question": "Where in the ocean does the orca mainly live?",
+    "option1": "Warm coastal waters and reefs",
+    "option2": "All oceans from polar to tropical",
+    "option3": "Tropical open water and reefs",
+    "option4": "Tropical seagrass lagoons and reefs",
+    "ans": 2,
+    "definition": "You are most likely to find a orca in all oceans from polar to tropical."
+  },
+  {
+    "question": "What is the main food source (diet) of the seahorse?",
+    "option1": "Seagrass and algae (as adult)",
+    "option2": "Algae, plankton, and anemone leftovers",
+    "option3": "Tiny shrimp and copepods",
+    "option4": "Fish, squid, and crustaceans",
+    "ans": 3,
+    "definition": "In its ocean habitat, the seahorse primarily feeds on tiny shrimp and copepods."
+  },
+  {
+    "question": "How do dolphins locate fish and objects in murky ocean water?",
+    "option1": "Hibernation",
+    "option2": "Echolocation",
+    "option3": "Bioluminescence",
+    "option4": "Photosynthesis",
+    "ans": 2,
+    "definition": "Dolphins send out rapid clicks and listen to the echoes bouncing back to 'see' shapes, sizes, and distances underwater."
+  },
+  {
+    "question": "What is 'bycatch' in ocean fishing—and how do Turtle Excluder Devices (TEDs) help stop it?",
+    "option1": "Unwanted sea turtles or dolphins caught by accident; TEDs let turtles escape safely out of shrimp nets",
+    "option2": "Anchors dropped on reefs",
+    "option3": "Extra fish food tossed overboard",
+    "option4": "Sunken plastic bottles",
+    "ans": 1,
+    "definition": "Trapdoor-like escape grates in fishing nets save thousands of endangered sea turtles every year!"
+  },
+  {
+    "question": "How is the parrotfish scientifically classified?",
+    "option1": "Bony reef fish",
+    "option2": "Cartilaginous fish",
+    "option3": "Flying seabird",
+    "option4": "Chelicerate arthropod",
+    "ans": 1,
+    "definition": "The parrotfish belongs to the bony reef fish group. Has a fused beak and turns chewed reef rock into fine white sand."
+  },
+  {
+    "question": "What is a 'sponge reef' or 'deep-sea coral reef' proof of?",
+    "option1": "Fish build houses out of sand",
+    "option2": "Rocks can grow roots",
+    "option3": "Oceans are boiling everywhere",
+    "option4": "Not all corals and sponges need sunny tropical shallows—many thrive in cold, dark deep waters",
+    "ans": 4,
+    "definition": "Cold-water Lophelia corals grow slowly in deep dark oceans off Norway, Scotland, and North America."
+  },
+  {
+    "question": "Which tiny fish hides inside the stinging tentacles of Portuguese man-o'-war or jellyfish for protection?",
+    "option1": "Swordfish",
+    "option2": "Man-of-war fish (or juvenile jacks)",
+    "option3": "Bluefin tuna",
+    "option4": "Great white shark",
+    "ans": 2,
+    "definition": "Some brave little fish dart safely between stinging tentacles where larger predators dare not follow."
+  },
+  {
+    "question": "Which tiny cleaner shrimp waves white antennae outside a coral hole to invite big fish over for a parasite cleanup?",
+    "option1": "Hermit crab",
+    "option2": "Banded coral shrimp (or skunk cleaner shrimp)",
+    "option3": "Pistol shrimp",
+    "option4": "Krill",
+    "ans": 2,
+    "definition": "Cleaner shrimp even safely climb inside a moray eel's mouth to pick off leftover food and parasites!"
+  },
+  {
+    "question": "Where in the ocean does the chambered nautilus mainly live?",
+    "option1": "North Pacific kelp forests",
+    "option2": "Rocky tide pools and kelp forests",
+    "option3": "Arctic ice and shallow seas",
+    "option4": "Deep tropical reef slopes",
+    "ans": 4,
+    "definition": "You are most likely to find a chambered nautilus in deep tropical reef slopes."
+  },
+  {
+    "question": "How does a 'pistol shrimp' stun small crabs and fish without even touching them?",
+    "option1": "It sprays green paint",
+    "option2": "It shines a laser eye",
+    "option3": "It drops heavy coral rocks",
+    "option4": "It snaps one giant claw shut so fast it blasts a loud shockwave bubble",
+    "ans": 4,
+    "definition": "The pistol shrimp's snapping bubble briefly reaches temperatures hotter than the surface of the Sun as it collapses!"
+  },
+  {
+    "question": "Where in the ocean does the whale shark mainly live?",
+    "option1": "Open oceans from tropics to chilly seas",
+    "option2": "Warm tropical open seas",
+    "option3": "Coastal and open warm oceans",
+    "option4": "Shallow coastal reefs and seagrass",
+    "ans": 2,
+    "definition": "You are most likely to find a whale shark in warm tropical open seas."
+  },
+  {
+    "question": "How do sharks detect the tiny electrical signals given off by hiding fish muscles?",
+    "option1": "By listening with wings",
+    "option2": "By tasting seaweed",
+    "option3": "With special jelly-filled pores on their snouts",
+    "option4": "With flashing antennae",
+    "ans": 3,
+    "definition": "Tiny sensory pores called ampullae of Lorenzini on a shark's head sense weak electric fields from prey."
+  },
+  {
+    "question": "What is the main food source (diet) of the giant pacific octopus?",
+    "option1": "Crabs, clams, and fish",
+    "option2": "Stingrays, fish, and squid",
+    "option3": "Seagrass and water plants",
+    "option4": "Fish, squid, and marine mammals",
+    "ans": 1,
+    "definition": "In its ocean habitat, the giant pacific octopus primarily feeds on crabs, clams, and fish."
+  },
+  {
+    "question": "What tool does a sea otter use to crack open hard clams and sea urchins on its belly?",
+    "option1": "A piece of driftwood",
+    "option2": "A flat rock",
+    "option3": "Its long tusk",
+    "option4": "A sharp coral branch",
+    "ans": 2,
+    "definition": "Sea otters are among the few marine mammals that use tools, tucking a favorite stone in a skin pocket under their arm."
+  },
+  {
+    "question": "How does a pufferfish defend itself when a predator tries to swallow it?",
+    "option1": "It sheds all its fins",
+    "option2": "It digs deep stone tunnels",
+    "option3": "It gulps water or air to puff up into a spiky ball",
+    "option4": "It shoots laser beams",
+    "ans": 3,
+    "definition": "By rapidly filling its stretchy stomach with water, a pufferfish becomes much harder to bite or swallow."
+  },
+  {
+    "question": "Where in the ocean does the green sea turtle mainly live?",
+    "option1": "Deep tropical reef slopes",
+    "option2": "Midnight Zone (1,000+ meters)",
+    "option3": "Tropical seagrass lagoons and reefs",
+    "option4": "Tropical open water and reefs",
+    "ans": 3,
+    "definition": "You are most likely to find a green sea turtle in tropical seagrass lagoons and reefs."
+  },
+  {
+    "question": "What is the main food source (diet) of the bottlenose dolphin?",
+    "option1": "Fish and squid",
+    "option2": "Squid and surface fish",
+    "option3": "Arctic cod and squid",
+    "option4": "Clams, mussels, and barnacles",
+    "ans": 1,
+    "definition": "In its ocean habitat, the bottlenose dolphin primarily feeds on fish and squid."
+  },
+  {
+    "question": "Where in the ocean does the sea otter mainly live?",
+    "option1": "North Pacific kelp forests",
+    "option2": "Warm shallow coasts and rivers",
+    "option3": "Tide pools to deep seafloor",
+    "option4": "Antarctic sea ice and ocean",
+    "ans": 1,
+    "definition": "You are most likely to find a sea otter in north pacific kelp forests."
+  },
+  {
+    "question": "Which gentle giant shark swims slowly with its wide mouth open to filter plankton, just like the whale shark?",
+    "option1": "Basking shark",
+    "option2": "Mako shark",
+    "option3": "Tiger shark",
+    "option4": "Bull shark",
+    "ans": 1,
+    "definition": "The basking shark is the second-largest fish in the world and filters tons of seawater through huge gill rakers."
+  },
+  {
+    "question": "Which unusual fish looks like a floating leafy twig of seaweed to hide effortlessly in Australian kelp beds?",
+    "option1": "Great white shark",
+    "option2": "Leafy seadragon",
+    "option3": "Swordfish",
+    "option4": "Tiger shark",
+    "ans": 2,
+    "definition": "Closely related to seahorses, leafy seadragons grow delicate leaf-shaped skin flaps purely for camouflage—not for swimming!"
+  },
+  {
+    "question": "What is the largest coral reef system on Earth, stretching over 2,300 kilometers off Australia?",
+    "option1": "Red Sea",
+    "option2": "Great Barrier Reef",
+    "option3": "Sargasso Sea",
+    "option4": "Mariana Trench",
+    "ans": 2,
+    "definition": "So huge it can be seen from space, the Great Barrier Reef hosts thousands of species of corals, fish, turtles, and sharks."
+  },
+  {
+    "question": "How is the moray eel scientifically classified?",
+    "option1": "Flying seabird",
+    "option2": "Pinniped marine mammal",
+    "option3": "Bony reef fish",
+    "option4": "Crustacean invertebrate",
+    "ans": 3,
+    "definition": "The moray eel belongs to the bony reef fish group. Snake-like predator with a second set of jaws in its throat."
+  },
+  {
+    "question": "What is 'bioluminescence' in deep-sea creatures like the anglerfish?",
+    "option1": "Burning underwater wood",
+    "option2": "Bouncing off moonbeams",
+    "option3": "Making their own glowing light through chemical reactions",
+    "option4": "Reflecting flashlights from boats",
+    "ans": 3,
+    "definition": "In the pitch-dark Twilight and Midnight zones, many fish, jellies, and squids glow to attract prey, warn predators, or find mates."
+  },
+  {
+    "question": "Which ocean habitat is packed with life because cold, nutrient-rich deep water rises up to the sunny surface?",
+    "option1": "A desert oasis",
+    "option2": "A glacial ice core",
+    "option3": "An upwelling zone",
+    "option4": "A dry salt flat",
+    "ans": 3,
+    "definition": "Coastal upwelling brings rich nutrients upward, fueling giant blooms of phytoplankton, sardines, seabirds, and whales."
+  },
+  {
+    "question": "Where in the ocean does the wandering albatross mainly live?",
+    "option1": "Open ocean (surface to mid-water)",
+    "option2": "Warm coastal waters and reefs",
+    "option3": "Windy Southern Ocean",
+    "option4": "Deep tropical reef slopes",
+    "ans": 3,
+    "definition": "You are most likely to find a wandering albatross in windy southern ocean."
+  },
+  {
+    "question": "Which is the largest living penguin species, famous for huddling through Antarctic winters?",
+    "option1": "Emperor penguin",
+    "option2": "Little blue penguin",
+    "option3": "Rockhopper penguin",
+    "option4": "Chinstrap penguin",
+    "ans": 1,
+    "definition": "Emperor penguins stand over a meter tall and fathers balance a single egg on their feet for two freezing winter months."
+  },
+  {
+    "question": "How is the walrus scientifically classified?",
+    "option1": "Pinniped marine mammal",
+    "option2": "Crustacean invertebrate",
+    "option3": "Chelicerate arthropod",
+    "option4": "Flightless seabird",
+    "ans": 1,
+    "definition": "The walrus belongs to the pinniped marine mammal group. Uses sensitive mustache whiskers and long ivory tusks on sea ice."
+  },
+  {
+    "question": "What is the main food source (diet) of the leatherback sea turtle?",
+    "option1": "Jellyfish",
+    "option2": "Squid and surface fish",
+    "option3": "Seals, sea lions, and large fish",
+    "option4": "Plankton and fish eggs",
+    "ans": 1,
+    "definition": "In its ocean habitat, the leatherback sea turtle primarily feeds on jellyfish."
+  },
+  {
+    "question": "How is the sperm whale scientifically classified?",
+    "option1": "Toothed whale (mammal)",
+    "option2": "Baleen whale (mammal)",
+    "option3": "Flightless seabird",
+    "option4": "Bony fish",
+    "ans": 1,
+    "definition": "The sperm whale belongs to the toothed whale (mammal) group. Deep-diving mammal with the biggest brain and loud clicking sonar."
+  },
+  {
+    "question": "Where in the ocean does the hammerhead shark mainly live?",
+    "option1": "Cool North Pacific rocky seafloor",
+    "option2": "Windy Southern Ocean",
+    "option3": "Galapagos rocky shores",
+    "option4": "Warm coastal waters and reefs",
+    "ans": 4,
+    "definition": "You are most likely to find a hammerhead shark in warm coastal waters and reefs."
+  },
+  {
+    "question": "What is the main food source (diet) of the sea otter?",
+    "option1": "Algae scraped from coral",
+    "option2": "Shellfish and algae",
+    "option3": "Plankton and fish eggs",
+    "option4": "Sea urchins, clams, and crabs",
+    "ans": 4,
+    "definition": "In its ocean habitat, the sea otter primarily feeds on sea urchins, clams, and crabs."
+  },
+  {
+    "question": "What is the main food source (diet) of the blue whale?",
+    "option1": "Deep-sea fish and shrimp",
+    "option2": "Crabs, shrimp, and small fish",
+    "option3": "Krill",
+    "option4": "Squid and surface fish",
+    "ans": 3,
+    "definition": "In its ocean habitat, the blue whale primarily feeds on krill."
+  },
+  {
+    "question": "What happens during 'coral bleaching' when ocean water gets too warm?",
+    "option1": "Corals swim away to lakes",
+    "option2": "Corals turn into icebergs",
+    "option3": "Corals expel their colorful algae and turn white",
+    "option4": "Corals grow wool coats",
+    "ans": 3,
+    "definition": "Stressed by warm water, corals push out their helpful algae, turning pale white and risking starvation if water stays hot."
+  },
+  {
+    "question": "Where in the ocean does the emperor penguin mainly live?",
+    "option1": "Open ocean (surface to mid-water)",
+    "option2": "Shallow sunny tropical waters",
+    "option3": "Open oceans from tropics to chilly seas",
+    "option4": "Antarctic sea ice and ocean",
+    "ans": 4,
+    "definition": "You are most likely to find a emperor penguin in antarctic sea ice and ocean."
+  },
+  {
+    "question": "How is the orca scientifically classified?",
+    "option1": "Bony fish",
+    "option2": "Cephalopod mollusk",
+    "option3": "Cartilaginous fish",
+    "option4": "Oceanic dolphin (mammal)",
+    "ans": 4,
+    "definition": "The orca belongs to the oceanic dolphin (mammal) group. Lives in tight family pods that hunt using teamwork and distinct dialects."
+  },
+  {
+    "question": "What happens when an underwater volcano erupts and builds a mountain tall enough to poke above the ocean surface?",
+    "option1": "It turns into a coral reef overnight",
+    "option2": "It drains the whole ocean",
+    "option3": "It forms a new volcanic island",
+    "option4": "It creates a giant ice shelf",
+    "ans": 3,
+    "definition": "The Hawaiian Islands and Iceland both grew out of the sea from underwater volcanic eruptions!"
+  },
+  {
+    "question": "What is the main food source (diet) of the manta ray?",
+    "option1": "Jellyfish",
+    "option2": "Plankton",
+    "option3": "Fish, krill, and squid",
+    "option4": "Plankton and fish eggs",
+    "ans": 2,
+    "definition": "In its ocean habitat, the manta ray primarily feeds on plankton."
+  },
+  {
+    "question": "How is the great white shark scientifically classified?",
+    "option1": "Baleen whale (mammal)",
+    "option2": "Flightless seabird",
+    "option3": "Cartilaginous fish",
+    "option4": "Crustacean invertebrate",
+    "ans": 3,
+    "definition": "The great white shark belongs to the cartilaginous fish group. Apex predator with triangular serrated teeth and torpedo speed."
+  },
+  {
+    "question": "What body parts are jellyfish completely missing?",
+    "option1": "Tentacles and mouths",
+    "option2": "Stingers and bells",
+    "option3": "Water and cells",
+    "option4": "Brains, hearts, and bones",
+    "ans": 4,
+    "definition": "Jellyfish are about 95% water and use a simple nerve net rather than a brain, heart, or skeleton."
+  },
+  {
+    "question": "What is giant kelp in underwater kelp forests scientifically classified as?",
+    "option1": "Underwater pine tree",
+    "option2": "Coral skeleton",
+    "option3": "Soft sea sponge",
+    "option4": "Large brown algae (seaweed), not a true land plant",
+    "ans": 4,
+    "definition": "Giant kelp can grow half a meter per day, using gas-filled bladders called pneumatocysts to float toward sunlight."
+  },
+  {
+    "question": "How does a blue whale eat tiny krill without chewing?",
+    "option1": "It uses razor-sharp fangs",
+    "option2": "It strains them through bristle-like baleen plates",
+    "option3": "It scoops them with claws",
+    "option4": "It stings them with tentacles",
+    "ans": 2,
+    "definition": "Baleen whales take huge gulps of seawater and push the water out through comb-like baleen plates that trap krill."
+  },
+  {
+    "question": "What is an 'estuary' along the coast?",
+    "option1": "The deepest crack in the ocean floor",
+    "option2": "A frozen mountain peak",
+    "option3": "A desert sand dune",
+    "option4": "A partly enclosed body of water where freshwater rivers mix with salty ocean water",
+    "ans": 4,
+    "definition": "Estuaries and mangrove swamps are rich 'nurseries of the sea' where young fish, crabs, and shrimp grow safely."
+  },
+  {
+    "question": "What is the ONLY hard part inside an octopus's entire body?",
+    "option1": "Its parrot-like beak",
+    "option2": "Its ribcage",
+    "option3": "Its backbone",
+    "option4": "Its skull helmet",
+    "ans": 1,
+    "definition": "Because an octopus has no bones—only a hard beak—it can squeeze through any crack wider than that beak."
+  },
+  {
+    "question": "How is the bottlenose dolphin scientifically classified?",
+    "option1": "Bony fish",
+    "option2": "Bivalve mollusk",
+    "option3": "Marine reptile",
+    "option4": "Marine mammal",
+    "ans": 4,
+    "definition": "The bottlenose dolphin belongs to the marine mammal group. Intelligent swimmer that uses echolocation clicks and rides boat wakes."
+  },
+  {
+    "question": "Which bizarre deep-sea squid wraps itself in a dark cloak-like web and flashes blue lights when startled instead of squirting dark ink?",
+    "option1": "Vampire squid",
+    "option2": "Giant squid",
+    "option3": "Chambered nautilus",
+    "option4": "Cuttlefish",
+    "ans": 1,
+    "definition": "Living in low-oxygen deep zones, the peaceful vampire squid eats drifting marine snow rather than hunting live prey!"
+  },
+  {
+    "question": "What amazing ability does a sea star have if a predator bites off one of its arms?",
+    "option1": "It turns into a jellyfish",
+    "option2": "It builds a wooden arm",
+    "option3": "It can regrow (regenerate) the lost arm",
+    "option4": "It flies out of the water",
+    "ans": 3,
+    "definition": "As long as its central disk is intact, a sea star can slowly regenerate missing arms."
+  },
+  {
+    "question": "How is the cuttlefish scientifically classified?",
+    "option1": "Flying seabird",
+    "option2": "Bivalve mollusk",
+    "option3": "Cephalopod mollusk",
+    "option4": "Toothed whale (mammal)",
+    "ans": 3,
+    "definition": "The cuttlefish belongs to the cephalopod mollusk group. Flashes hypnotic color patterns and has W-shaped pupils."
+  },
+  {
+    "question": "What is 'ocean acidification' caused by?",
+    "option1": "Volcanoes freezing oceans",
+    "option2": "Fish spilling lemon juice",
+    "option3": "Too many sharks swimming",
+    "option4": "Seawater absorbing extra carbon dioxide from the air",
+    "ans": 4,
+    "definition": "Extra carbon dioxide dissolves in seawater and lowers pH, making it harder for corals, clams, and crabs to build shells."
+  },
+  {
+    "question": "Which clever ocean relative of the octopus has W-shaped pupils and flashes ripples of color across its skin?",
+    "option1": "Sea cucumber",
+    "option2": "Cuttlefish",
+    "option3": "Barnacle",
+    "option4": "Starfish",
+    "ans": 2,
+    "definition": "Cuttlefish are masters of camouflage with W-shaped pupils and millions of pigment cells called chromatophores."
+  },
+  {
+    "question": "How does a starfish (sea star) walk slowly across rocks and pull open clams?",
+    "option1": "With two webbed duck feet",
+    "option2": "With hundreds of tiny suction-cupped tube feet",
+    "option3": "By flapping giant fins",
+    "option4": "By rolling like a wheel",
+    "ans": 2,
+    "definition": "Water pressure powers rows of little tube feet underneath a sea star's arms."
+  },
+  {
+    "question": "What is the main food source (diet) of the sperm whale?",
+    "option1": "Clams, mussels, and barnacles",
+    "option2": "Deep-sea squid",
+    "option3": "Crabs, shrimp, and small fish",
+    "option4": "Fish and squid",
+    "ans": 2,
+    "definition": "In its ocean habitat, the sperm whale primarily feeds on deep-sea squid."
+  },
+  {
+    "question": "What is the difference between 'sea ice' and an 'iceberg'?",
+    "option1": "Sea ice is bright pink; icebergs are green",
+    "option2": "Sea ice floats only in lakes",
+    "option3": "Icebergs form inside volcanoes",
+    "option4": "Sea ice is frozen salty ocean water; icebergs are chunks of freshwater ice broken off land glaciers",
+    "ans": 4,
+    "definition": "Both float because ice is less dense than liquid water, sheltering polar bears, seals, and under-ice algae!"
+  },
+  {
+    "question": "How does a 'boxfish' swim steadily even though its body is shaped like a rigid armored cube?",
+    "option1": "It rides on sea turtles",
+    "option2": "It unfolds bat wings",
+    "option3": "Swirling water currents around its ridged corners actually stabilize it in reefs",
+    "option4": "It rolls along sand like dice",
+    "ans": 3,
+    "definition": "Engineers even studied the boxfish's surprisingly streamlined cube shape to design low-drag concept cars!"
+  },
+  {
+    "question": "What is the main food source (diet) of the whale shark?",
+    "option1": "Plankton and fish eggs",
+    "option2": "Deep-sea fish and shrimp",
+    "option3": "Seagrass and water plants",
+    "option4": "Small crabs and shrimp",
+    "ans": 1,
+    "definition": "In its ocean habitat, the whale shark primarily feeds on plankton and fish eggs."
+  },
+  {
+    "question": "What is the main food source (diet) of the giant clam?",
+    "option1": "Plankton plus sugars from algae",
+    "option2": "Detritus, algae, and scraps",
+    "option3": "Seagrass and algae (as adult)",
+    "option4": "Clams and bottom invertebrates",
+    "ans": 1,
+    "definition": "In its ocean habitat, the giant clam primarily feeds on plankton plus sugars from algae."
+  },
+  {
+    "question": "Which marine creature has the largest relative brain-to-body size of any invertebrate (animal without a backbone)?",
+    "option1": "Barnacle",
+    "option2": "Moon jellyfish",
+    "option3": "Sea sponge",
+    "option4": "Octopus",
+    "ans": 4,
+    "definition": "Octopuses can open screw-top jars, solve mazes, and even recognize individual human caretakers in aquariums!"
+  },
+  {
+    "question": "Why are manatees gently nicknamed 'sea cows'?",
+    "option1": "They have black-and-white spots and moo",
+    "option2": "They live in barns",
+    "option3": "They are large, slow herbivores that graze on seagrass",
+    "option4": "They grow horns on land",
+    "ans": 3,
+    "definition": "Manatees peacefully munch seagrass and freshwater plants for hours each day."
+  }
+]

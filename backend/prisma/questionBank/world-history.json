@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which famous explorer traveled from Europe along the Silk Road to China and wrote a famous book about his adventures?",
+    "option1": "Neil Armstrong",
+    "option2": "Zheng He",
+    "option3": "Marco Polo",
+    "option4": "Roald Amundsen",
+    "ans": 3,
+    "definition": "Marco Polo spent 24 years traveling through Asia and served at the court of Kublai Khan."
+  },
+  {
+    "question": "Which place or frontier is explorer Marco Polo most famous for reaching or exploring?",
+    "option1": "outer space",
+    "option2": "China and the Silk Road",
+    "option3": "the Pacific Ocean, Australia, and New Zealand",
+    "option4": "space aboard Space Shuttle Challenger",
+    "ans": 2,
+    "definition": "Marco Polo became famous in world history for exploring China and the Silk Road. Marco Polo spent 24 years traveling through Asia and served at the court of Kublai Khan."
+  },
+  {
+    "question": "During which time period or year did Marco Polo make a famous expedition?",
+    "option1": "13th century",
+    "option2": "1983",
+    "option3": "1953",
+    "option4": "1804-1806",
+    "ans": 1,
+    "definition": "Marco Polo (Venice, Italy) achieved fame in 13th century. Marco Polo spent 24 years traveling through Asia and served at the court of Kublai Khan."
+  },
+  {
+    "question": "Which famous explorer traveled about 117,000 km across Africa, the Middle East, India, and China over nearly 30 years?",
+    "option1": "Valentina Tereshkova",
+    "option2": "Sacagawea",
+    "option3": "Ibn Battuta",
+    "option4": "Vasco da Gama",
+    "ans": 3,
+    "definition": "Ibn Battuta dictated his travel diary called the Rihla, making him one of the greatest medieval travelers."
+  },
+  {
+    "question": "Which place or frontier is explorer Ibn Battuta most famous for reaching or exploring?",
+    "option1": "Southeast Asia, India, and East Africa",
+    "option2": "Africa, Asia, and Europe",
+    "option3": "the Moon",
+    "option4": "the Pacific Ocean, Australia, and New Zealand",
+    "ans": 2,
+    "definition": "Ibn Battuta became famous in world history for exploring Africa, Asia, and Europe. Ibn Battuta dictated his travel diary called the Rihla, making him one of the greatest medieval travelers."
+  },
+  {
+    "question": "During which time period or year did Ibn Battuta make a famous expedition?",
+    "option1": "1804-1806",
+    "option2": "1961",
+    "option3": "1911",
+    "option4": "14th century",
+    "ans": 4,
+    "definition": "Ibn Battuta (Tangier, Morocco) achieved fame in 14th century. Ibn Battuta dictated his travel diary called the Rihla, making him one of the greatest medieval travelers."
+  },
+  {
+    "question": "Which famous explorer led a 1492 voyage across the Atlantic Ocean with three ships: the Nina, the Pinta, and the Santa Maria?",
+    "option1": "Christopher Columbus",
+    "option2": "James Cook",
+    "option3": "Sacagawea",
+    "option4": "Valentina Tereshkova",
+    "ans": 1,
+    "definition": "Sailing for Spain in 1492, Columbus reached islands in the Caribbean, connecting Europe and the Americas."
+  },
+  {
+    "question": "Which place or frontier is explorer Christopher Columbus most famous for reaching or exploring?",
+    "option1": "the Americas across the Atlantic",
+    "option2": "the South Pole",
+    "option3": "the Pacific Ocean, Australia, and New Zealand",
+    "option4": "the Pacific Ocean and around the world",
+    "ans": 1,
+    "definition": "Christopher Columbus became famous in world history for exploring the Americas across the Atlantic. Sailing for Spain in 1492, Columbus reached islands in the Caribbean, connecting Europe and the Americas."
+  },
+  {
+    "question": "During which time period or year did Christopher Columbus make a famous expedition?",
+    "option1": "1497-1498",
+    "option2": "1963",
+    "option3": "1492",
+    "option4": "1519-1522",
+    "ans": 3,
+    "definition": "Christopher Columbus (Genoa, Italy) achieved fame in 1492. Sailing for Spain in 1492, Columbus reached islands in the Caribbean, connecting Europe and the Americas."
+  },
+  {
+    "question": "Which famous explorer led the first expedition to sail all the way around the Earth, completed by Juan Sebastian Elcano in 1522?",
+    "option1": "Ferdinand Magellan",
+    "option2": "Jacques Cousteau",
+    "option3": "Marco Polo",
+    "option4": "Valentina Tereshkova",
+    "ans": 1,
+    "definition": "Magellan named the Pacific Ocean 'Mar Pacifico,' which means 'peaceful sea.'"
+  },
+  {
+    "question": "Which place or frontier is explorer Ferdinand Magellan most famous for reaching or exploring?",
+    "option1": "the world's oceans",
+    "option2": "Africa, Asia, and Europe",
+    "option3": "the Pacific Ocean and around the world",
+    "option4": "western North America",
+    "ans": 3,
+    "definition": "Ferdinand Magellan became famous in world history for exploring the Pacific Ocean and around the world. Magellan named the Pacific Ocean 'Mar Pacifico,' which means 'peaceful sea.'"
+  },
+  {
+    "question": "During which time period or year did Ferdinand Magellan make a famous expedition?",
+    "option1": "20th century",
+    "option2": "1519-1522",
+    "option3": "18th century",
+    "option4": "13th century",
+    "ans": 2,
+    "definition": "Ferdinand Magellan (Portugal) achieved fame in 1519-1522. Magellan named the Pacific Ocean 'Mar Pacifico,' which means 'peaceful sea.'"
+  },
+  {
+    "question": "Which famous explorer was the first European explorer to reach India by sailing around the southern tip of Africa?",
+    "option1": "Valentina Tereshkova",
+    "option2": "Yuri Gagarin",
+    "option3": "Vasco da Gama",
+    "option4": "Sally Ride",
+    "ans": 3,
+    "definition": "Vasco da Gama's sea route opened direct spice trade between Europe and India."
+  },
+  {
+    "question": "Which place or frontier is explorer Vasco da Gama most famous for reaching or exploring?",
+    "option1": "India by sea around Africa",
+    "option2": "Earth orbit",
+    "option3": "the Pacific Ocean and around the world",
+    "option4": "the Pacific Ocean, Australia, and New Zealand",
+    "ans": 1,
+    "definition": "Vasco da Gama became famous in world history for exploring India by sea around Africa. Vasco da Gama's sea route opened direct spice trade between Europe and India."
+  },
+  {
+    "question": "During which time period or year did Vasco da Gama make a famous expedition?",
+    "option1": "14th century",
+    "option2": "1497-1498",
+    "option3": "1911",
+    "option4": "18th century",
+    "ans": 2,
+    "definition": "Vasco da Gama (Portugal) achieved fame in 1497-1498. Vasco da Gama's sea route opened direct spice trade between Europe and India."
+  },
+  {
+    "question": "Which famous explorer commanded huge Chinese treasure fleets across the Indian Ocean in the 1400s?",
+    "option1": "Neil Armstrong",
+    "option2": "Sally Ride",
+    "option3": "Ferdinand Magellan",
+    "option4": "Zheng He",
+    "ans": 4,
+    "definition": "Zheng He's massive wooden treasure ships carried silk, porcelain, and even brought back a giraffe from Africa."
+  },
+  {
+    "question": "Which place or frontier is explorer Zheng He most famous for reaching or exploring?",
+    "option1": "outer space",
+    "option2": "Earth orbit",
+    "option3": "Southeast Asia, India, and East Africa",
+    "option4": "the South Pole",
+    "ans": 3,
+    "definition": "Zheng He became famous in world history for exploring Southeast Asia, India, and East Africa. Zheng He's massive wooden treasure ships carried silk, porcelain, and even brought back a giraffe from Africa."
+  },
+  {
+    "question": "During which time period or year did Zheng He make a famous expedition?",
+    "option1": "1953",
+    "option2": "20th century",
+    "option3": "15th century",
+    "option4": "14th century",
+    "ans": 3,
+    "definition": "Zheng He (China) achieved fame in 15th century. Zheng He's massive wooden treasure ships carried silk, porcelain, and even brought back a giraffe from Africa."
+  },
+  {
+    "question": "Which famous explorer led the first expedition to successfully reach the geographic South Pole in December 1911?",
+    "option1": "Ibn Battuta",
+    "option2": "Marco Polo",
+    "option3": "Roald Amundsen",
+    "option4": "Ernest Shackleton",
+    "ans": 3,
+    "definition": "Amundsen used sled dogs and careful planning to reach the South Pole before his rival Robert Falcon Scott."
+  },
+  {
+    "question": "Which place or frontier is explorer Roald Amundsen most famous for reaching or exploring?",
+    "option1": "the Moon",
+    "option2": "Earth orbit",
+    "option3": "outer space",
+    "option4": "the South Pole",
+    "ans": 4,
+    "definition": "Roald Amundsen became famous in world history for exploring the South Pole. Amundsen used sled dogs and careful planning to reach the South Pole before his rival Robert Falcon Scott."
+  },
+  {
+    "question": "During which time period or year did Roald Amundsen make a famous expedition?",
+    "option1": "15th century",
+    "option2": "20th century",
+    "option3": "1497-1498",
+    "option4": "1911",
+    "ans": 4,
+    "definition": "Roald Amundsen (Norway) achieved fame in 1911. Amundsen used sled dogs and careful planning to reach the South Pole before his rival Robert Falcon Scott."
+  },
+  {
+    "question": "Which famous explorer famously rescued his entire crew after their ship Endurance became trapped and crushed in Antarctic ice?",
+    "option1": "Ernest Shackleton",
+    "option2": "Neil Armstrong",
+    "option3": "Vasco da Gama",
+    "option4": "Edmund Hillary and Tenzing Norgay",
+    "ans": 1,
+    "definition": "Even though his ship Endurance sank, Shackleton's leadership kept every single crew member alive."
+  },
+  {
+    "question": "Which place or frontier is explorer Ernest Shackleton most famous for reaching or exploring?",
+    "option1": "Africa, Asia, and Europe",
+    "option2": "Mount Everest",
+    "option3": "Antarctica",
+    "option4": "western North America",
+    "ans": 3,
+    "definition": "Ernest Shackleton became famous in world history for exploring Antarctica. Even though his ship Endurance sank, Shackleton's leadership kept every single crew member alive."
+  },
+  {
+    "question": "During which time period or year did Ernest Shackleton make a famous expedition?",
+    "option1": "1961",
+    "option2": "1914-1916",
+    "option3": "1497-1498",
+    "option4": "1911",
+    "ans": 2,
+    "definition": "Ernest Shackleton (Ireland and Britain) achieved fame in 1914-1916. Even though his ship Endurance sank, Shackleton's leadership kept every single crew member alive."
+  },
+  {
+    "question": "Which famous explorer became the first climbers confirmed to reach the summit of Mount Everest on May 29, 1953?",
+    "option1": "Edmund Hillary and Tenzing Norgay",
+    "option2": "Sacagawea",
+    "option3": "Christopher Columbus",
+    "option4": "Yuri Gagarin",
+    "ans": 1,
+    "definition": "Mount Everest is the highest mountain on Earth above sea level, standing 8,848.86 meters tall."
+  },
+  {
+    "question": "Which place or frontier is explorer Edmund Hillary and Tenzing Norgay most famous for reaching or exploring?",
+    "option1": "space aboard Space Shuttle Challenger",
+    "option2": "Mount Everest",
+    "option3": "the Moon",
+    "option4": "the Pacific Ocean, Australia, and New Zealand",
+    "ans": 2,
+    "definition": "Edmund Hillary and Tenzing Norgay became famous in world history for exploring Mount Everest. Mount Everest is the highest mountain on Earth above sea level, standing 8,848.86 meters tall."
+  },
+  {
+    "question": "During which time period or year did Edmund Hillary and Tenzing Norgay make a famous expedition?",
+    "option1": "20th century",
+    "option2": "1983",
+    "option3": "1953",
+    "option4": "15th century",
+    "ans": 3,
+    "definition": "Edmund Hillary and Tenzing Norgay (New Zealand and Nepal) achieved fame in 1953. Mount Everest is the highest mountain on Earth above sea level, standing 8,848.86 meters tall."
+  },
+  {
+    "question": "Which famous explorer became the first human to walk on the Moon during the Apollo 11 mission in July 1969?",
+    "option1": "Neil Armstrong",
+    "option2": "Ernest Shackleton",
+    "option3": "James Cook",
+    "option4": "Vasco da Gama",
+    "ans": 1,
+    "definition": "As he stepped onto the Moon, Neil Armstrong famously said, 'That's one small step for a man, one giant leap for mankind.'"
+  },
+  {
+    "question": "Which place or frontier is explorer Neil Armstrong most famous for reaching or exploring?",
+    "option1": "outer space",
+    "option2": "Mount Everest",
+    "option3": "the Moon",
+    "option4": "the Pacific Ocean, Australia, and New Zealand",
+    "ans": 3,
+    "definition": "Neil Armstrong became famous in world history for exploring the Moon. As he stepped onto the Moon, Neil Armstrong famously said, 'That's one small step for a man, one giant leap for mankind.'"
+  },
+  {
+    "question": "During which time period or year did Neil Armstrong make a famous expedition?",
+    "option1": "1969",
+    "option2": "1983",
+    "option3": "1963",
+    "option4": "1497-1498",
+    "ans": 1,
+    "definition": "Neil Armstrong (the United States) achieved fame in 1969. As he stepped onto the Moon, Neil Armstrong famously said, 'That's one small step for a man, one giant leap for mankind.'"
+  },
+  {
+    "question": "Which famous explorer became the first human to travel into outer space and orbit Earth in April 1961?",
+    "option1": "Sacagawea",
+    "option2": "Ernest Shackleton",
+    "option3": "Jacques Cousteau",
+    "option4": "Yuri Gagarin",
+    "ans": 4,
+    "definition": "Yuri Gagarin's spacecraft Vostok 1 orbited the Earth in 108 minutes."
+  },
+  {
+    "question": "Which place or frontier is explorer Yuri Gagarin most famous for reaching or exploring?",
+    "option1": "outer space",
+    "option2": "Southeast Asia, India, and East Africa",
+    "option3": "Mount Everest",
+    "option4": "the South Pole",
+    "ans": 1,
+    "definition": "Yuri Gagarin became famous in world history for exploring outer space. Yuri Gagarin's spacecraft Vostok 1 orbited the Earth in 108 minutes."
+  },
+  {
+    "question": "During which time period or year did Yuri Gagarin make a famous expedition?",
+    "option1": "1961",
+    "option2": "1492",
+    "option3": "1497-1498",
+    "option4": "1963",
+    "ans": 1,
+    "definition": "Yuri Gagarin (the Soviet Union) achieved fame in 1961. Yuri Gagarin's spacecraft Vostok 1 orbited the Earth in 108 minutes."
+  },
+  {
+    "question": "Which famous explorer became the first woman to fly into outer space aboard Vostok 6 in June 1963?",
+    "option1": "Valentina Tereshkova",
+    "option2": "James Cook",
+    "option3": "Edmund Hillary and Tenzing Norgay",
+    "option4": "Vasco da Gama",
+    "ans": 1,
+    "definition": "Valentina Tereshkova orbited the Earth 48 times during her nearly three-day spaceflight."
+  },
+  {
+    "question": "Which place or frontier is explorer Valentina Tereshkova most famous for reaching or exploring?",
+    "option1": "space aboard Space Shuttle Challenger",
+    "option2": "Mount Everest",
+    "option3": "Earth orbit",
+    "option4": "Antarctica",
+    "ans": 3,
+    "definition": "Valentina Tereshkova became famous in world history for exploring Earth orbit. Valentina Tereshkova orbited the Earth 48 times during her nearly three-day spaceflight."
+  },
+  {
+    "question": "During which time period or year did Valentina Tereshkova make a famous expedition?",
+    "option1": "1969",
+    "option2": "1953",
+    "option3": "1497-1498",
+    "option4": "1963",
+    "ans": 4,
+    "definition": "Valentina Tereshkova (the Soviet Union) achieved fame in 1963. Valentina Tereshkova orbited the Earth 48 times during her nearly three-day spaceflight."
+  },
+  {
+    "question": "Which famous explorer became the first American woman to travel into space in 1983?",
+    "option1": "Roald Amundsen",
+    "option2": "Edmund Hillary and Tenzing Norgay",
+    "option3": "Yuri Gagarin",
+    "option4": "Sally Ride",
+    "ans": 4,
+    "definition": "After her NASA flights, Sally Ride started a science program to encourage kids, especially girls, to study STEM."
+  },
+  {
+    "question": "Which place or frontier is explorer Sally Ride most famous for reaching or exploring?",
+    "option1": "Earth orbit",
+    "option2": "western North America",
+    "option3": "space aboard Space Shuttle Challenger",
+    "option4": "the world's oceans",
+    "ans": 3,
+    "definition": "Sally Ride became famous in world history for exploring space aboard Space Shuttle Challenger. After her NASA flights, Sally Ride started a science program to encourage kids, especially girls, to study STEM."
+  },
+  {
+    "question": "During which time period or year did Sally Ride make a famous expedition?",
+    "option1": "1804-1806",
+    "option2": "18th century",
+    "option3": "1983",
+    "option4": "1519-1522",
+    "ans": 3,
+    "definition": "Sally Ride (the United States) achieved fame in 1983. After her NASA flights, Sally Ride started a science program to encourage kids, especially girls, to study STEM."
+  },
+  {
+    "question": "Which famous explorer co-invented the Aqua-Lung scuba gear and filmed underwater ocean documentaries for millions of families?",
+    "option1": "Vasco da Gama",
+    "option2": "Ernest Shackleton",
+    "option3": "Jacques Cousteau",
+    "option4": "Ferdinand Magellan",
+    "ans": 3,
+    "definition": "Jacques Cousteau sailed on his research ship Calypso to study coral reefs, whales, and deep-sea life."
+  },
+  {
+    "question": "Which place or frontier is explorer Jacques Cousteau most famous for reaching or exploring?",
+    "option1": "Antarctica",
+    "option2": "the world's oceans",
+    "option3": "Southeast Asia, India, and East Africa",
+    "option4": "the Americas across the Atlantic",
+    "ans": 2,
+    "definition": "Jacques Cousteau became famous in world history for exploring the world's oceans. Jacques Cousteau sailed on his research ship Calypso to study coral reefs, whales, and deep-sea life."
+  },
+  {
+    "question": "During which time period or year did Jacques Cousteau make a famous expedition?",
+    "option1": "1961",
+    "option2": "1492",
+    "option3": "1953",
+    "option4": "20th century",
+    "ans": 4,
+    "definition": "Jacques Cousteau (France) achieved fame in 20th century. Jacques Cousteau sailed on his research ship Calypso to study coral reefs, whales, and deep-sea life."
+  },
+  {
+    "question": "Which famous explorer mapped large parts of the Pacific Ocean, New Zealand, and the eastern coast of Australia?",
+    "option1": "James Cook",
+    "option2": "Sally Ride",
+    "option3": "Neil Armstrong",
+    "option4": "Zheng He",
+    "ans": 1,
+    "definition": "Captain James Cook sailed aboard HMS Endeavour and kept his crew healthy by serving vitamin C-rich foods to prevent scurvy."
+  },
+  {
+    "question": "Which place or frontier is explorer James Cook most famous for reaching or exploring?",
+    "option1": "India by sea around Africa",
+    "option2": "the South Pole",
+    "option3": "Earth orbit",
+    "option4": "the Pacific Ocean, Australia, and New Zealand",
+    "ans": 4,
+    "definition": "James Cook became famous in world history for exploring the Pacific Ocean, Australia, and New Zealand. Captain James Cook sailed aboard HMS Endeavour and kept his crew healthy by serving vitamin C-rich foods to prevent scurvy."
+  },
+  {
+    "question": "During which time period or year did James Cook make a famous expedition?",
+    "option1": "1969",
+    "option2": "1497-1498",
+    "option3": "14th century",
+    "option4": "18th century",
+    "ans": 4,
+    "definition": "James Cook (Britain) achieved fame in 18th century. Captain James Cook sailed aboard HMS Endeavour and kept his crew healthy by serving vitamin C-rich foods to prevent scurvy."
+  },
+  {
+    "question": "Which famous explorer guided and interpreted for the Lewis and Clark Expedition across western North America?",
+    "option1": "Ferdinand Magellan",
+    "option2": "Sacagawea",
+    "option3": "Jacques Cousteau",
+    "option4": "James Cook",
+    "ans": 2,
+    "definition": "Sacagawea helped the expedition find edible plants, trade for horses, and cross the Rocky Mountains while caring for her baby son."
+  },
+  {
+    "question": "Which place or frontier is explorer Sacagawea most famous for reaching or exploring?",
+    "option1": "China and the Silk Road",
+    "option2": "Mount Everest",
+    "option3": "the Pacific Ocean, Australia, and New Zealand",
+    "option4": "western North America",
+    "ans": 4,
+    "definition": "Sacagawea became famous in world history for exploring western North America. Sacagawea helped the expedition find edible plants, trade for horses, and cross the Rocky Mountains while caring for her baby son."
+  },
+  {
+    "question": "During which time period or year did Sacagawea make a famous expedition?",
+    "option1": "1492",
+    "option2": "1983",
+    "option3": "1804-1806",
+    "option4": "1519-1522",
+    "ans": 3,
+    "definition": "Sacagawea (the Shoshone Nation in North America) achieved fame in 1804-1806. Sacagawea helped the expedition find edible plants, trade for horses, and cross the Rocky Mountains while caring for her baby son."
+  },
+  {
+    "question": "Which historical figure helped end apartheid and became South Africa's first Black president in 1994?",
+    "option1": "Susan B. Anthony",
+    "option2": "Leonardo da Vinci",
+    "option3": "Helen Keller",
+    "option4": "Nelson Mandela",
+    "ans": 4,
+    "definition": "Nelson Mandela spent 27 years in prison for standing up for equal rights and later promoted forgiveness and unity."
+  },
+  {
+    "question": "What is Nelson Mandela best remembered as in world history?",
+    "option1": "peaceful independence leader",
+    "option2": "author and disability advocate",
+    "option3": "humanitarian and nurse",
+    "option4": "anti-apartheid leader and president",
+    "ans": 4,
+    "definition": "Nelson Mandela was a notable anti-apartheid leader and president. Nelson Mandela spent 27 years in prison for standing up for equal rights and later promoted forgiveness and unity."
+  },
+  {
+    "question": "Where did Nelson Mandela primarily live or make history?",
+    "option1": "Britain",
+    "option2": "the United States",
+    "option3": "Montgomery, Alabama",
+    "option4": "South Africa",
+    "ans": 4,
+    "definition": "Nelson Mandela is strongly connected with South Africa. Nelson Mandela spent 27 years in prison for standing up for equal rights and later promoted forgiveness and unity."
+  },
+  {
+    "question": "Which historical figure led India's independence movement using nonviolent peaceful protest?",
+    "option1": "Queen Victoria",
+    "option2": "Susan B. Anthony",
+    "option3": "Salahuddin Ayyubi",
+    "option4": "Mahatma Gandhi",
+    "ans": 4,
+    "definition": "Mahatma Gandhi organized peaceful marches like the 1930 Salt March without using weapons."
+  },
+  {
+    "question": "What is Mahatma Gandhi best remembered as in world history?",
+    "option1": "young medieval heroine",
+    "option2": "16th U.S. President",
+    "option3": "peaceful independence leader",
+    "option4": "medieval African ruler",
+    "ans": 3,
+    "definition": "Mahatma Gandhi was a notable peaceful independence leader. Mahatma Gandhi organized peaceful marches like the 1930 Salt March without using weapons."
+  },
+  {
+    "question": "Where did Mahatma Gandhi primarily live or make history?",
+    "option1": "South Africa",
+    "option2": "Montgomery, Alabama",
+    "option3": "India",
+    "option4": "the United States and the UN",
+    "ans": 3,
+    "definition": "Mahatma Gandhi is strongly connected with India. Mahatma Gandhi organized peaceful marches like the 1930 Salt March without using weapons."
+  },
+  {
+    "question": "Which historical figure gave the famous 'I Have a Dream' speech in 1963 and fought peacefully for equal civil rights?",
+    "option1": "Martin Luther King Jr.",
+    "option2": "Abraham Lincoln",
+    "option3": "Anne Frank",
+    "option4": "Susan B. Anthony",
+    "ans": 1,
+    "definition": "Martin Luther King Jr. won the Nobel Peace Prize in 1964 for his nonviolent leadership."
+  },
+  {
+    "question": "What is Martin Luther King Jr. best remembered as in world history?",
+    "option1": "medieval African ruler",
+    "option2": "civil rights leader",
+    "option3": "civil rights hero",
+    "option4": "19th-century monarch",
+    "ans": 2,
+    "definition": "Martin Luther King Jr. was a notable civil rights leader. Martin Luther King Jr. won the Nobel Peace Prize in 1964 for his nonviolent leadership."
+  },
+  {
+    "question": "Where did Martin Luther King Jr. primarily live or make history?",
+    "option1": "Stratford-upon-Avon, England",
+    "option2": "the Mali Empire in West Africa",
+    "option3": "India",
+    "option4": "the United States",
+    "ans": 4,
+    "definition": "Martin Luther King Jr. is strongly connected with the United States. Martin Luther King Jr. won the Nobel Peace Prize in 1964 for his nonviolent leadership."
+  },
+  {
+    "question": "Which historical figure refused to give up her bus seat in 1955, sparking the Montgomery Bus Boycott?",
+    "option1": "Rosa Parks",
+    "option2": "Susan B. Anthony",
+    "option3": "Eleanor Roosevelt",
+    "option4": "Mansa Musa",
+    "ans": 1,
+    "definition": "Rosa Parks' brave act helped end unfair segregation laws on public buses in the United States."
+  },
+  {
+    "question": "What is Rosa Parks best remembered as in world history?",
+    "option1": "playwright and poet",
+    "option2": "Renaissance monarch",
+    "option3": "Mauryan emperor",
+    "option4": "civil rights hero",
+    "ans": 4,
+    "definition": "Rosa Parks was a notable civil rights hero. Rosa Parks' brave act helped end unfair segregation laws on public buses in the United States."
+  },
+  {
+    "question": "Where did Rosa Parks primarily live or make history?",
+    "option1": "Italy",
+    "option2": "the United States and the UN",
+    "option3": "Montgomery, Alabama",
+    "option4": "the Mali Empire in West Africa",
+    "ans": 3,
+    "definition": "Rosa Parks is strongly connected with Montgomery, Alabama. Rosa Parks' brave act helped end unfair segregation laws on public buses in the United States."
+  },
+  {
+    "question": "Which historical figure guided dozens of enslaved people to freedom along the secret Underground Railroad?",
+    "option1": "Malala Yousafzai",
+    "option2": "Harriet Tubman",
+    "option3": "Queen Victoria",
+    "option4": "King Ashoka",
+    "ans": 2,
+    "definition": "After escaping slavery herself, Harriet Tubman returned south many times to help others reach freedom."
+  },
+  {
+    "question": "What is Harriet Tubman best remembered as in world history?",
+    "option1": "chivalrous medieval leader",
+    "option2": "abolitionist and conductor",
+    "option3": "young medieval heroine",
+    "option4": "founder of modern nursing",
+    "ans": 2,
+    "definition": "Harriet Tubman was a notable abolitionist and conductor. After escaping slavery herself, Harriet Tubman returned south many times to help others reach freedom."
+  },
+  {
+    "question": "Where did Harriet Tubman primarily live or make history?",
+    "option1": "India",
+    "option2": "France",
+    "option3": "the United States",
+    "option4": "Italy",
+    "ans": 3,
+    "definition": "Harriet Tubman is strongly connected with the United States. After escaping slavery herself, Harriet Tubman returned south many times to help others reach freedom."
+  },
+  {
+    "question": "Which historical figure issued the Emancipation Proclamation in 1863 to help end slavery in the United States?",
+    "option1": "Helen Keller",
+    "option2": "Clara Barton",
+    "option3": "Mahatma Gandhi",
+    "option4": "Abraham Lincoln",
+    "ans": 4,
+    "definition": "Abraham Lincoln is remembered for preserving the United States and delivering the Gettysburg Address."
+  },
+  {
+    "question": "What is Abraham Lincoln best remembered as in world history?",
+    "option1": "16th U.S. President",
+    "option2": "chivalrous medieval leader",
+    "option3": "abolitionist and conductor",
+    "option4": "education advocate",
+    "ans": 1,
+    "definition": "Abraham Lincoln was a notable 16th U.S. President. Abraham Lincoln is remembered for preserving the United States and delivering the Gettysburg Address."
+  },
+  {
+    "question": "Where did Abraham Lincoln primarily live or make history?",
+    "option1": "the United States",
+    "option2": "Stratford-upon-Avon, England",
+    "option3": "Italy",
+    "option4": "Pakistan",
+    "ans": 1,
+    "definition": "Abraham Lincoln is strongly connected with the United States. Abraham Lincoln is remembered for preserving the United States and delivering the Gettysburg Address."
+  },
+  {
+    "question": "Which historical figure led the Continental Army during the American Revolution and became the first president of the United States?",
+    "option1": "Martin Luther King Jr.",
+    "option2": "George Washington",
+    "option3": "Salahuddin Ayyubi",
+    "option4": "Queen Victoria",
+    "ans": 2,
+    "definition": "Washington, D.C., the capital of the United States, is named in honor of George Washington."
+  },
+  {
+    "question": "What is George Washington best remembered as in world history?",
+    "option1": "medieval African ruler",
+    "option2": "first U.S. President",
+    "option3": "civil rights hero",
+    "option4": "young medieval heroine",
+    "ans": 2,
+    "definition": "George Washington was a notable first U.S. President. Washington, D.C., the capital of the United States, is named in honor of George Washington."
+  },
+  {
+    "question": "Where did George Washington primarily live or make history?",
+    "option1": "the United States",
+    "option2": "South Africa",
+    "option3": "ancient India",
+    "option4": "the United States and the UN",
+    "ans": 1,
+    "definition": "George Washington is strongly connected with the United States. Washington, D.C., the capital of the United States, is named in honor of George Washington."
+  },
+  {
+    "question": "Which historical figure improved hospital hygiene and was nicknamed the 'Lady with the Lamp'?",
+    "option1": "Queen Victoria",
+    "option2": "Florence Nightingale",
+    "option3": "Helen Keller",
+    "option4": "Malala Yousafzai",
+    "ans": 2,
+    "definition": "Florence Nightingale walked hospital wards at night with a lamp to check on wounded soldiers and saved countless lives."
+  },
+  {
+    "question": "What is Florence Nightingale best remembered as in world history?",
+    "option1": "founder of modern nursing",
+    "option2": "young medieval heroine",
+    "option3": "Mauryan emperor",
+    "option4": "16th U.S. President",
+    "ans": 1,
+    "definition": "Florence Nightingale was a notable founder of modern nursing. Florence Nightingale walked hospital wards at night with a lamp to check on wounded soldiers and saved countless lives."
+  },
+  {
+    "question": "Where did Florence Nightingale primarily live or make history?",
+    "option1": "the Mali Empire in West Africa",
+    "option2": "Britain",
+    "option3": "Egypt and Syria",
+    "option4": "France",
+    "ans": 2,
+    "definition": "Florence Nightingale is strongly connected with Britain. Florence Nightingale walked hospital wards at night with a lamp to check on wounded soldiers and saved countless lives."
+  },
+  {
+    "question": "Which historical figure founded the American Red Cross in 1881 to help people during wars and natural disasters?",
+    "option1": "Rosa Parks",
+    "option2": "Clara Barton",
+    "option3": "George Washington",
+    "option4": "Anne Frank",
+    "ans": 2,
+    "definition": "Clara Barton was called the 'Angel of the Battlefield' for bringing medical supplies to wounded soldiers."
+  },
+  {
+    "question": "What is Clara Barton best remembered as in world history?",
+    "option1": "medieval African ruler",
+    "option2": "Mauryan emperor",
+    "option3": "abolitionist and conductor",
+    "option4": "humanitarian and nurse",
+    "ans": 4,
+    "definition": "Clara Barton was a notable humanitarian and nurse. Clara Barton was called the 'Angel of the Battlefield' for bringing medical supplies to wounded soldiers."
+  },
+  {
+    "question": "Where did Clara Barton primarily live or make history?",
+    "option1": "England",
+    "option2": "Stratford-upon-Avon, England",
+    "option3": "Pakistan",
+    "option4": "the United States",
+    "ans": 4,
+    "definition": "Clara Barton is strongly connected with the United States. Clara Barton was called the 'Angel of the Battlefield' for bringing medical supplies to wounded soldiers."
+  },
+  {
+    "question": "Which historical figure campaigned for every girl's right to go to school and became the youngest Nobel Peace Prize winner?",
+    "option1": "Malala Yousafzai",
+    "option2": "Eleanor Roosevelt",
+    "option3": "Martin Luther King Jr.",
+    "option4": "Helen Keller",
+    "ans": 1,
+    "definition": "Malala Yousafzai received the Nobel Peace Prize in 2014 at age 17 for defending girls' education."
+  },
+  {
+    "question": "What is Malala Yousafzai best remembered as in world history?",
+    "option1": "Mauryan emperor",
+    "option2": "humanitarian and nurse",
+    "option3": "civil rights hero",
+    "option4": "education advocate",
+    "ans": 4,
+    "definition": "Malala Yousafzai was a notable education advocate. Malala Yousafzai received the Nobel Peace Prize in 2014 at age 17 for defending girls' education."
+  },
+  {
+    "question": "Where did Malala Yousafzai primarily live or make history?",
+    "option1": "Montgomery, Alabama",
+    "option2": "Pakistan",
+    "option3": "India",
+    "option4": "England",
+    "ans": 2,
+    "definition": "Malala Yousafzai is strongly connected with Pakistan. Malala Yousafzai received the Nobel Peace Prize in 2014 at age 17 for defending girls' education."
+  },
+  {
+    "question": "Which historical figure learned to read, write, and speak despite being both deaf and blind, with help from teacher Anne Sullivan?",
+    "option1": "Malala Yousafzai",
+    "option2": "Helen Keller",
+    "option3": "Mansa Musa",
+    "option4": "Clara Barton",
+    "ans": 2,
+    "definition": "Helen Keller graduated from college and traveled the world inspiring people with disabilities."
+  },
+  {
+    "question": "What is Helen Keller best remembered as in world history?",
+    "option1": "author and disability advocate",
+    "option2": "young diarist",
+    "option3": "civil rights hero",
+    "option4": "19th-century monarch",
+    "ans": 1,
+    "definition": "Helen Keller was a notable author and disability advocate. Helen Keller graduated from college and traveled the world inspiring people with disabilities."
+  },
+  {
+    "question": "Where did Helen Keller primarily live or make history?",
+    "option1": "the Mali Empire in West Africa",
+    "option2": "Britain",
+    "option3": "Italy",
+    "option4": "the United States",
+    "ans": 4,
+    "definition": "Helen Keller is strongly connected with the United States. Helen Keller graduated from college and traveled the world inspiring people with disabilities."
+  },
+  {
+    "question": "Which historical figure helped lead French troops to victory at Orleans in 1429 during the Hundred Years' War?",
+    "option1": "Abraham Lincoln",
+    "option2": "Joan of Arc",
+    "option3": "George Washington",
+    "option4": "Florence Nightingale",
+    "ans": 2,
+    "definition": "Joan of Arc was only a teenager when she inspired the French army with her courage."
+  },
+  {
+    "question": "What is Joan of Arc best remembered as in world history?",
+    "option1": "young diarist",
+    "option2": "16th U.S. President",
+    "option3": "young medieval heroine",
+    "option4": "humanitarian and nurse",
+    "ans": 3,
+    "definition": "Joan of Arc was a notable young medieval heroine. Joan of Arc was only a teenager when she inspired the French army with her courage."
+  },
+  {
+    "question": "Where did Joan of Arc primarily live or make history?",
+    "option1": "England",
+    "option2": "France",
+    "option3": "Montgomery, Alabama",
+    "option4": "the United States and the UN",
+    "ans": 2,
+    "definition": "Joan of Arc is strongly connected with France. Joan of Arc was only a teenager when she inspired the French army with her courage."
+  },
+  {
+    "question": "Which historical figure ruled England for 44 years during a golden age of literature, theater, and exploration?",
+    "option1": "Queen Elizabeth I",
+    "option2": "Helen Keller",
+    "option3": "Nelson Mandela",
+    "option4": "Harriet Tubman",
+    "ans": 1,
+    "definition": "William Shakespeare wrote many of his famous plays during Queen Elizabeth I's reign."
+  },
+  {
+    "question": "What is Queen Elizabeth I best remembered as in world history?",
+    "option1": "Renaissance artist and inventor",
+    "option2": "Renaissance monarch",
+    "option3": "women's voting rights leader",
+    "option4": "education advocate",
+    "ans": 2,
+    "definition": "Queen Elizabeth I was a notable Renaissance monarch. William Shakespeare wrote many of his famous plays during Queen Elizabeth I's reign."
+  },
+  {
+    "question": "Where did Queen Elizabeth I primarily live or make history?",
+    "option1": "the United States and the UN",
+    "option2": "Egypt and Syria",
+    "option3": "England",
+    "option4": "Britain",
+    "ans": 3,
+    "definition": "Queen Elizabeth I is strongly connected with England. William Shakespeare wrote many of his famous plays during Queen Elizabeth I's reign."
+  },
+  {
+    "question": "Which historical figure made Timbuktu a famous center of Islamic learning and libraries in the 1300s?",
+    "option1": "Mansa Musa",
+    "option2": "Clara Barton",
+    "option3": "Abraham Lincoln",
+    "option4": "Florence Nightingale",
+    "ans": 1,
+    "definition": "Mansa Musa ruled the wealthy Mali Empire and built schools, mosques, and universities."
+  },
+  {
+    "question": "What is Mansa Musa best remembered as in world history?",
+    "option1": "humanitarian and nurse",
+    "option2": "young diarist",
+    "option3": "medieval African ruler",
+    "option4": "peaceful independence leader",
+    "ans": 3,
+    "definition": "Mansa Musa was a notable medieval African ruler. Mansa Musa ruled the wealthy Mali Empire and built schools, mosques, and universities."
+  },
+  {
+    "question": "Where did Mansa Musa primarily live or make history?",
+    "option1": "Stratford-upon-Avon, England",
+    "option2": "Pakistan",
+    "option3": "the Mali Empire in West Africa",
+    "option4": "the United States",
+    "ans": 3,
+    "definition": "Mansa Musa is strongly connected with the Mali Empire in West Africa. Mansa Musa ruled the wealthy Mali Empire and built schools, mosques, and universities."
+  },
+  {
+    "question": "Which historical figure united lands in the Middle East and was admired across Europe and Asia for his fairness and mercy?",
+    "option1": "Martin Luther King Jr.",
+    "option2": "Helen Keller",
+    "option3": "George Washington",
+    "option4": "Salahuddin Ayyubi",
+    "ans": 4,
+    "definition": "Salahuddin Ayyubi (Saladin) was respected even by his rivals for keeping his promises and treating prisoners kindly."
+  },
+  {
+    "question": "What is Salahuddin Ayyubi best remembered as in world history?",
+    "option1": "civil rights leader",
+    "option2": "women's voting rights leader",
+    "option3": "chivalrous medieval leader",
+    "option4": "young diarist",
+    "ans": 3,
+    "definition": "Salahuddin Ayyubi was a notable chivalrous medieval leader. Salahuddin Ayyubi (Saladin) was respected even by his rivals for keeping his promises and treating prisoners kindly."
+  },
+  {
+    "question": "Where did Salahuddin Ayyubi primarily live or make history?",
+    "option1": "Montgomery, Alabama",
+    "option2": "Egypt and Syria",
+    "option3": "South Africa",
+    "option4": "the United States",
+    "ans": 2,
+    "definition": "Salahuddin Ayyubi is strongly connected with Egypt and Syria. Salahuddin Ayyubi (Saladin) was respected even by his rivals for keeping his promises and treating prisoners kindly."
+  },
+  {
+    "question": "Which historical figure painted the Mona Lisa and filled notebooks with sketches of flying machines, bridges, and human anatomy?",
+    "option1": "Leonardo da Vinci",
+    "option2": "Queen Victoria",
+    "option3": "Anne Frank",
+    "option4": "Helen Keller",
+    "ans": 1,
+    "definition": "Leonardo da Vinci is called a 'Renaissance man' because he excelled in art, science, engineering, and music."
+  },
+  {
+    "question": "What is Leonardo da Vinci best remembered as in world history?",
+    "option1": "Mauryan emperor",
+    "option2": "peaceful independence leader",
+    "option3": "young diarist",
+    "option4": "Renaissance artist and inventor",
+    "ans": 4,
+    "definition": "Leonardo da Vinci was a notable Renaissance artist and inventor. Leonardo da Vinci is called a 'Renaissance man' because he excelled in art, science, engineering, and music."
+  },
+  {
+    "question": "Where did Leonardo da Vinci primarily live or make history?",
+    "option1": "Italy",
+    "option2": "Britain",
+    "option3": "Stratford-upon-Avon, England",
+    "option4": "Montgomery, Alabama",
+    "ans": 1,
+    "definition": "Leonardo da Vinci is strongly connected with Italy. Leonardo da Vinci is called a 'Renaissance man' because he excelled in art, science, engineering, and music."
+  },
+  {
+    "question": "Which historical figure wrote famous plays like Romeo and Juliet, Hamlet, and A Midsummer Night's Dream?",
+    "option1": "Clara Barton",
+    "option2": "Mansa Musa",
+    "option3": "William Shakespeare",
+    "option4": "Queen Victoria",
+    "ans": 3,
+    "definition": "Shakespeare's plays were performed at the Globe Theatre in London over 400 years ago and are still acted today."
+  },
+  {
+    "question": "What is William Shakespeare best remembered as in world history?",
+    "option1": "playwright and poet",
+    "option2": "young diarist",
+    "option3": "Renaissance monarch",
+    "option4": "anti-apartheid leader and president",
+    "ans": 1,
+    "definition": "William Shakespeare was a notable playwright and poet. Shakespeare's plays were performed at the Globe Theatre in London over 400 years ago and are still acted today."
+  },
+  {
+    "question": "Where did William Shakespeare primarily live or make history?",
+    "option1": "Amsterdam, Netherlands",
+    "option2": "Egypt and Syria",
+    "option3": "Stratford-upon-Avon, England",
+    "option4": "India",
+    "ans": 3,
+    "definition": "William Shakespeare is strongly connected with Stratford-upon-Avon, England. Shakespeare's plays were performed at the Globe Theatre in London over 400 years ago and are still acted today."
+  },
+  {
+    "question": "Which historical figure wrote a famous diary while hiding during World War II that teaches kids today about courage and kindness?",
+    "option1": "Harriet Tubman",
+    "option2": "Anne Frank",
+    "option3": "Mahatma Gandhi",
+    "option4": "Susan B. Anthony",
+    "ans": 2,
+    "definition": "Anne Frank's diary has been translated into more than 70 languages around the world."
+  },
+  {
+    "question": "What is Anne Frank best remembered as in world history?",
+    "option1": "anti-apartheid leader and president",
+    "option2": "founder of modern nursing",
+    "option3": "young diarist",
+    "option4": "author and disability advocate",
+    "ans": 3,
+    "definition": "Anne Frank was a notable young diarist. Anne Frank's diary has been translated into more than 70 languages around the world."
+  },
+  {
+    "question": "Where did Anne Frank primarily live or make history?",
+    "option1": "Britain",
+    "option2": "the United States and the UN",
+    "option3": "Amsterdam, Netherlands",
+    "option4": "the Mali Empire in West Africa",
+    "ans": 3,
+    "definition": "Anne Frank is strongly connected with Amsterdam, Netherlands. Anne Frank's diary has been translated into more than 70 languages around the world."
+  },
+  {
+    "question": "Which historical figure campaigned for decades so women could have the equal right to vote in elections?",
+    "option1": "Helen Keller",
+    "option2": "Susan B. Anthony",
+    "option3": "Joan of Arc",
+    "option4": "Malala Yousafzai",
+    "ans": 2,
+    "definition": "Susan B. Anthony's work helped lead to the 19th Amendment giving American women the right to vote in 1920."
+  },
+  {
+    "question": "What is Susan B. Anthony best remembered as in world history?",
+    "option1": "humanitarian and nurse",
+    "option2": "young medieval heroine",
+    "option3": "diplomat and First Lady",
+    "option4": "women's voting rights leader",
+    "ans": 4,
+    "definition": "Susan B. Anthony was a notable women's voting rights leader. Susan B. Anthony's work helped lead to the 19th Amendment giving American women the right to vote in 1920."
+  },
+  {
+    "question": "Where did Susan B. Anthony primarily live or make history?",
+    "option1": "Egypt and Syria",
+    "option2": "the United States",
+    "option3": "the United States and the UN",
+    "option4": "France",
+    "ans": 2,
+    "definition": "Susan B. Anthony is strongly connected with the United States. Susan B. Anthony's work helped lead to the 19th Amendment giving American women the right to vote in 1920."
+  },
+  {
+    "question": "Which historical figure chose peace after seeing the harm of war and carved messages of kindness and animal protection onto stone pillars?",
+    "option1": "King Ashoka",
+    "option2": "Salahuddin Ayyubi",
+    "option3": "Joan of Arc",
+    "option4": "Susan B. Anthony",
+    "ans": 1,
+    "definition": "The wheel on India's national flag, the Ashoka Chakra, comes from pillars built by Emperor Ashoka."
+  },
+  {
+    "question": "What is King Ashoka best remembered as in world history?",
+    "option1": "diplomat and First Lady",
+    "option2": "Mauryan emperor",
+    "option3": "author and disability advocate",
+    "option4": "19th-century monarch",
+    "ans": 2,
+    "definition": "King Ashoka was a notable Mauryan emperor. The wheel on India's national flag, the Ashoka Chakra, comes from pillars built by Emperor Ashoka."
+  },
+  {
+    "question": "Where did King Ashoka primarily live or make history?",
+    "option1": "the United States",
+    "option2": "Amsterdam, Netherlands",
+    "option3": "Montgomery, Alabama",
+    "option4": "ancient India",
+    "ans": 4,
+    "definition": "King Ashoka is strongly connected with ancient India. The wheel on India's national flag, the Ashoka Chakra, comes from pillars built by Emperor Ashoka."
+  },
+  {
+    "question": "Which historical figure helped write the Universal Declaration of Human Rights for the United Nations in 1948?",
+    "option1": "Eleanor Roosevelt",
+    "option2": "William Shakespeare",
+    "option3": "George Washington",
+    "option4": "Clara Barton",
+    "ans": 1,
+    "definition": "Eleanor Roosevelt worked tirelessly to protect fair treatment and dignity for people everywhere."
+  },
+  {
+    "question": "What is Eleanor Roosevelt best remembered as in world history?",
+    "option1": "diplomat and First Lady",
+    "option2": "playwright and poet",
+    "option3": "women's voting rights leader",
+    "option4": "Renaissance monarch",
+    "ans": 1,
+    "definition": "Eleanor Roosevelt was a notable diplomat and First Lady. Eleanor Roosevelt worked tirelessly to protect fair treatment and dignity for people everywhere."
+  },
+  {
+    "question": "Where did Eleanor Roosevelt primarily live or make history?",
+    "option1": "France",
+    "option2": "Italy",
+    "option3": "Amsterdam, Netherlands",
+    "option4": "the United States and the UN",
+    "ans": 4,
+    "definition": "Eleanor Roosevelt is strongly connected with the United States and the UN. Eleanor Roosevelt worked tirelessly to protect fair treatment and dignity for people everywhere."
+  },
+  {
+    "question": "Which historical figure gave her name to the Victorian Era, a time of trains, factories, telegraphs, and major inventions?",
+    "option1": "Anne Frank",
+    "option2": "Florence Nightingale",
+    "option3": "Susan B. Anthony",
+    "option4": "Queen Victoria",
+    "ans": 4,
+    "definition": "Queen Victoria reigned for 63 years from 1837 to 1901 during the height of the Industrial Revolution."
+  },
+  {
+    "question": "What is Queen Victoria best remembered as in world history?",
+    "option1": "humanitarian and nurse",
+    "option2": "peaceful independence leader",
+    "option3": "civil rights leader",
+    "option4": "19th-century monarch",
+    "ans": 4,
+    "definition": "Queen Victoria was a notable 19th-century monarch. Queen Victoria reigned for 63 years from 1837 to 1901 during the height of the Industrial Revolution."
+  },
+  {
+    "question": "Where did Queen Victoria primarily live or make history?",
+    "option1": "India",
+    "option2": "South Africa",
+    "option3": "the United States and the UN",
+    "option4": "Britain",
+    "ans": 4,
+    "definition": "Queen Victoria is strongly connected with Britain. Queen Victoria reigned for 63 years from 1837 to 1901 during the height of the Industrial Revolution."
+  },
+  {
+    "question": "Which German inventor created the movable-type printing press in Europe around 1440?",
+    "option1": "Johannes Gutenberg",
+    "option2": "Isaac Newton",
+    "option3": "Marco Polo",
+    "option4": "Leonardo da Vinci",
+    "ans": 1,
+    "definition": "Johannes Gutenberg's printing press allowed books to be printed quickly, helping more people learn to read."
+  },
+  {
+    "question": "In what year did the Wright brothers make the first powered airplane flight at Kitty Hawk?",
+    "option1": "1969",
+    "option2": "1903",
+    "option3": "1803",
+    "option4": "1776",
+    "ans": 2,
+    "definition": "Orville and Wilbur Wright flew their Flyer for 12 seconds in December 1903 in North Carolina."
+  },
+  {
+    "question": "In what year did Apollo 11 land the first humans on the Moon?",
+    "option1": "1957",
+    "option2": "1969",
+    "option3": "1979",
+    "option4": "1945",
+    "ans": 2,
+    "definition": "Apollo 11 landed on the Moon on July 20, 1969, carrying Neil Armstrong, Buzz Aldrin, and Michael Collins."
+  },
+  {
+    "question": "What was the name of the first artificial satellite launched into space in 1957?",
+    "option1": "Apollo 11",
+    "option2": "Voyager 1",
+    "option3": "Hubble",
+    "option4": "Sputnik 1",
+    "ans": 4,
+    "definition": "Sputnik 1 was a metal sphere launched by the Soviet Union in 1957, starting the Space Age."
+  },
+  {
+    "question": "Which international organization was founded in 1945 after World War II to promote world peace?",
+    "option1": "The Olympic Games",
+    "option2": "The Magna Carta",
+    "option3": "The United Nations (UN)",
+    "option4": "The Silk Road",
+    "ans": 3,
+    "definition": "The United Nations brings countries together to solve global problems, protect human rights, and keep peace."
+  },
+  {
+    "question": "What ancient trade network connected China with the Mediterranean world for centuries?",
+    "option1": "The Underground Railroad",
+    "option2": "The Panama Canal",
+    "option3": "The Oregon Trail",
+    "option4": "The Silk Road",
+    "ans": 4,
+    "definition": "Merchants along the Silk Road traded silk, spices, paper, glassware, and ideas across Asia and Europe."
+  },
+  {
+    "question": "Which word means 'rebirth' and describes a time of great art and learning in Europe from the 1300s to 1600s?",
+    "option1": "The Ice Age",
+    "option2": "The Renaissance",
+    "option3": "The Victorian Era",
+    "option4": "The Stone Age",
+    "ans": 2,
+    "definition": "The Renaissance began in Italy and produced masterpieces by artists like Leonardo da Vinci and Michelangelo."
+  },
+  {
+    "question": "During which historical period did steam engines, factories, and railways transform how goods were made?",
+    "option1": "The Middle Ages",
+    "option2": "The Bronze Age",
+    "option3": "The Industrial Revolution",
+    "option4": "The Jurassic Period",
+    "ans": 3,
+    "definition": "The Industrial Revolution began in Britain in the 1700s and changed farming villages into bustling industrial cities."
+  },
+  {
+    "question": "Which famous document signed in England in 1215 stated that even the king must obey the law?",
+    "option1": "The Constitution of Mars",
+    "option2": "The Rosetta Stone",
+    "option3": "The Magna Carta",
+    "option4": "The Silk Scroll",
+    "ans": 3,
+    "definition": "King John signed the Magna Carta in 1215, laying an early foundation for fair laws and rights."
+  },
+  {
+    "question": "Which giant ocean liner sank on its first voyage in April 1912 after hitting an iceberg?",
+    "option1": "HMS Beagle",
+    "option2": "Mayflower",
+    "option3": "RMS Titanic",
+    "option4": "Santa Maria",
+    "ans": 3,
+    "definition": "RMS Titanic sank in the North Atlantic Ocean in 1912, leading to stricter ship safety and lifeboat rules."
+  },
+  {
+    "question": "In what year did the Berlin Wall fall, symbolizing the peaceful reunification of East and West Berlin?",
+    "option1": "1945",
+    "option2": "1989",
+    "option3": "1914",
+    "option4": "1969",
+    "ans": 2,
+    "definition": "In November 1989, crowds celebrated as the Berlin Wall came down, leading to Germany's reunification in 1990."
+  },
+  {
+    "question": "Which shortcut waterway connecting the Atlantic and Pacific Oceans opened in 1914?",
+    "option1": "The Panama Canal",
+    "option2": "The Nile River",
+    "option3": "The Suez Canal",
+    "option4": "The English Channel",
+    "ans": 1,
+    "definition": "The Panama Canal lets ships cross between the Atlantic and Pacific without sailing all the way around South America."
+  },
+  {
+    "question": "Which waterway in Egypt opened in 1869 to connect the Mediterranean Sea and the Red Sea?",
+    "option1": "The Panama Canal",
+    "option2": "The Suez Canal",
+    "option3": "The Bering Strait",
+    "option4": "The Grand Canal",
+    "ans": 2,
+    "definition": "The Suez Canal shortened the sea journey between Europe and Asia by thousands of kilometers."
+  },
+  {
+    "question": "What 1620 ship carried the Pilgrims from England to North America?",
+    "option1": "The Titanic",
+    "option2": "The Endeavour",
+    "option3": "The Mayflower",
+    "option4": "The Endurance",
+    "ans": 3,
+    "definition": "The Mayflower sailed across the Atlantic Ocean and landed in Massachusetts in 1620."
+  },
+  {
+    "question": "Which period of history is also known as the Medieval Period, lasting roughly from 500 to 1500 CE?",
+    "option1": "The Space Age",
+    "option2": "The Middle Ages",
+    "option3": "The Industrial Age",
+    "option4": "The Digital Age",
+    "ans": 2,
+    "definition": "The Middle Ages was the era of castles, knights, cathedrals, and medieval towns in Europe."
+  },
+  {
+    "question": "Which era came first in human toolmaking history: the Stone Age, Bronze Age, or Iron Age?",
+    "option1": "The Stone Age",
+    "option2": "The Iron Age",
+    "option3": "The Steam Age",
+    "option4": "The Bronze Age",
+    "ans": 1,
+    "definition": "Early humans first made tools from stone before discovering how to melt copper and tin to make bronze, and later iron."
+  },
+  {
+    "question": "How many years are in one century?",
+    "option1": "1,000 years",
+    "option2": "50 years",
+    "option3": "100 years",
+    "option4": "10 years",
+    "ans": 3,
+    "definition": "A century equals 100 years; for example, the 20th century ran from 1901 to 2000."
+  },
+  {
+    "question": "How many years are in one decade?",
+    "option1": "1,000 years",
+    "option2": "100 years",
+    "option3": "5 years",
+    "option4": "10 years",
+    "ans": 4,
+    "definition": "A decade is a period of 10 years, like the 1990s or the 2020s."
+  },
+  {
+    "question": "How many years are in one millennium?",
+    "option1": "500 years",
+    "option2": "10,000 years",
+    "option3": "100 years",
+    "option4": "1,000 years",
+    "ans": 4,
+    "definition": "A millennium equals 1,000 years, which is ten centuries."
+  },
+  {
+    "question": "In historical dates, what does BCE stand for?",
+    "option1": "Best Civilizations Ever",
+    "option2": "British Colonial Era",
+    "option3": "Before Century End",
+    "option4": "Before Common Era",
+    "ans": 4,
+    "definition": "Historians use BCE (Before Common Era) and CE (Common Era) to label years on a timeline."
+  },
+  {
+    "question": "What do we call an object made by humans long ago, such as an old coin, pot, or tool?",
+    "option1": "A fossil",
+    "option2": "A galaxy",
+    "option3": "An artifact",
+    "option4": "A forecast",
+    "ans": 3,
+    "definition": "Archaeologists dig up and study artifacts to learn how people lived in the past."
+  },
+  {
+    "question": "What kind of scientist studies human history by digging up and examining ancient objects and buildings?",
+    "option1": "A meteorologist",
+    "option2": "An archaeologist",
+    "option3": "An astronomer",
+    "option4": "A veterinarian",
+    "ans": 2,
+    "definition": "Archaeologists carefully brush away soil to uncover pottery, tools, and ruins from past centuries."
+  },
+  {
+    "question": "Which type of historical source is a diary written by someone who actually lived through an event?",
+    "option1": "A secondary source",
+    "option2": "A fictional novel",
+    "option3": "A primary source",
+    "option4": "A weather map",
+    "ans": 3,
+    "definition": "A primary source comes directly from the time of the event, such as a letter, photo, or diary."
+  },
+  {
+    "question": "Which Renaissance artist painted the ceiling of the Sistine Chapel in Vatican City?",
+    "option1": "Claude Monet",
+    "option2": "Pablo Picasso",
+    "option3": "Vincent van Gogh",
+    "option4": "Michelangelo",
+    "ans": 4,
+    "definition": "Michelangelo spent four years painting famous scenes on the high ceiling of the Sistine Chapel."
+  },
+  {
+    "question": "Which famous clockwork or astronomical invention helped sailors measure the height of the Sun and stars at sea?",
+    "option1": "A stethoscope",
+    "option2": "A microscope",
+    "option3": "An astrolabe",
+    "option4": "A telegraph",
+    "ans": 3,
+    "definition": "Sailors used astrolabes and compasses during the Age of Exploration to navigate across open oceans."
+  },
+  {
+    "question": "Which Chinese invention helped sailors find north, south, east, and west even on cloudy days?",
+    "option1": "The steam train",
+    "option2": "The magnetic compass",
+    "option3": "The parachute",
+    "option4": "The telephone",
+    "ans": 2,
+    "definition": "Invented in China, the magnetic compass made long ocean voyages far safer and more accurate."
+  },
+  {
+    "question": "What was the name of the fast, sturdy sailing ship with triangular sails used by Portuguese and Spanish explorers?",
+    "option1": "A submarine",
+    "option2": "A steamboat",
+    "option3": "A hot-air balloon",
+    "option4": "A caravel",
+    "ans": 4,
+    "definition": "Caravels could sail closer to the wind, making them ideal for exploring unknown coastlines."
+  },
+  {
+    "question": "Which seafaring people from Scandinavia sailed sleek wooden longships across Europe and even reached North America around 1000 CE?",
+    "option1": "The Aztecs",
+    "option2": "The Samurai",
+    "option3": "The Spartans",
+    "option4": "The Vikings",
+    "ans": 4,
+    "definition": "Viking explorers led by Leif Erikson reached Newfoundland in North America centuries before Columbus."
+  },
+  {
+    "question": "Who were the skilled warriors in feudal Japan known for following a strict code of honor called Bushido?",
+    "option1": "Knights",
+    "option2": "Samurai",
+    "option3": "Musketeers",
+    "option4": "Gladiators",
+    "ans": 2,
+    "definition": "Japanese samurai trained in swordsmanship, archery, calligraphy, and loyalty."
+  },
+  {
+    "question": "What was a young boy called when he first started training at age seven to become a medieval knight?",
+    "option1": "A monk",
+    "option2": "A page",
+    "option3": "A sheriff",
+    "option4": "A duke",
+    "ans": 2,
+    "definition": "A medieval knight began as a page at age seven, became a squire at fourteen, and could be knighted around twenty-one."
+  },
+  {
+    "question": "What was the water-filled ditch surrounding a medieval castle to help protect it from attackers?",
+    "option1": "A turret",
+    "option2": "A dungeon",
+    "option3": "A moat",
+    "option4": "A drawbridge",
+    "ans": 3,
+    "definition": "Many medieval castles had a deep moat crossed by a wooden drawbridge that could be raised for safety."
+  },
+  {
+    "question": "What was the strongest central tower of a medieval castle called?",
+    "option1": "The keep",
+    "option2": "The barn",
+    "option3": "The harbor",
+    "option4": "The stable",
+    "ans": 1,
+    "definition": "The keep was the safest inner stronghold of a castle where the lord's family lived and stored food."
+  },
+  {
+    "question": "What painted symbol on a knight's shield helped people recognize him in armor?",
+    "option1": "A postage stamp",
+    "option2": "A traffic sign",
+    "option3": "A passport",
+    "option4": "A coat of arms",
+    "ans": 4,
+    "definition": "Knights wore helmets that hid their faces, so colorful coats of arms on shields and banners showed who they were."
+  },
+  {
+    "question": "In medieval Europe, what thick writing material made from animal skin was used before paper became common?",
+    "option1": "Cardboard",
+    "option2": "Plastic",
+    "option3": "Foil",
+    "option4": "Parchment",
+    "ans": 4,
+    "definition": "Scribes wrote colorful medieval books on parchment using feather quills and ink."
+  },
+  {
+    "question": "In what year were the modern Olympic Games first revived in Athens, Greece?",
+    "option1": "1796",
+    "option2": "2000",
+    "option3": "1896",
+    "option4": "1956",
+    "ans": 3,
+    "definition": "Athletes from 14 countries gathered in Athens in 1896 for the first modern Olympic Games."
+  },
+  {
+    "question": "Which country was the first in the world to grant women the right to vote in national elections in 1893?",
+    "option1": "Brazil",
+    "option2": "France",
+    "option3": "New Zealand",
+    "option4": "Japan",
+    "ans": 3,
+    "definition": "Led by campaigners like Kate Sheppard, New Zealand gave women the vote in 1893."
+  },
+  {
+    "question": "Which massive railway completed in 1869 connected the eastern and western coasts of the United States?",
+    "option1": "The Transcontinental Railroad",
+    "option2": "The Silk Railway",
+    "option3": "The Eurostar",
+    "option4": "The Orient Express",
+    "ans": 1,
+    "definition": "Completed at Promontory Summit in Utah, the railroad cut travel across America from months to just a few days."
+  },
+  {
+    "question": "Which ancient Chinese product was so valuable along overland trade routes that it gave the Silk Road its name?",
+    "option1": "Coffee",
+    "option2": "Silk",
+    "option3": "Chocolate",
+    "option4": "Rubber",
+    "ans": 2,
+    "definition": "For centuries, China kept the secret of making soft, shiny silk cloth from silkworm cocoons."
+  },
+  {
+    "question": "What major medical breakthrough did Edward Jenner introduce in 1796 to protect people from smallpox?",
+    "option1": "The first vaccine",
+    "option2": "The wheelchair",
+    "option3": "The bandage",
+    "option4": "The X-ray machine",
+    "ans": 1,
+    "definition": "Edward Jenner's smallpox vaccine launched the science of immunization, saving millions of lives."
+  },
+  {
+    "question": "Who invented the reliable steam engine improvement in the 1760s that powered Industrial Revolution factories and mines?",
+    "option1": "Neil Armstrong",
+    "option2": "Julius Caesar",
+    "option3": "James Watt",
+    "option4": "Marco Polo",
+    "ans": 3,
+    "definition": "James Watt's improved steam engine was so important that the unit of power, the watt, is named after him."
+  },
+  {
+    "question": "Which communication device invented by Samuel Morse sent messages across wires using dots and dashes?",
+    "option1": "The radio",
+    "option2": "The television",
+    "option3": "The telegraph",
+    "option4": "The smartphone",
+    "ans": 3,
+    "definition": "Using Morse code, the telegraph let news travel across continents in minutes instead of weeks by horse or ship."
+  },
+  {
+    "question": "Which 18th-century movement in Europe encouraged using reason, science, and education to improve society?",
+    "option1": "The Dark Ages",
+    "option2": "The Age of Enlightenment",
+    "option3": "The Ice Age",
+    "option4": "The Gold Rush",
+    "ans": 2,
+    "definition": "Thinkers of the Enlightenment shared ideas about science, fairness, and human rights in books and encyclopedias."
+  },
+  {
+    "question": "What happened in California in 1848-1849 that drew hundreds of thousands of prospectors westward?",
+    "option1": "The Tulip Craze",
+    "option2": "The Gold Rush",
+    "option3": "The Ice Storm",
+    "option4": "The Space Race",
+    "ans": 2,
+    "definition": "When gold was found at Sutter's Mill in 1848, 'forty-niners' rushed to California hoping to strike it rich."
+  },
+  {
+    "question": "Which two astronauts walked on the Moon during the Apollo 11 mission?",
+    "option1": "Neil Armstrong and Buzz Aldrin",
+    "option2": "Yuri Gagarin and John Glenn",
+    "option3": "Wright brothers",
+    "option4": "Sally Ride and Alan Shepard",
+    "ans": 1,
+    "definition": "While Armstrong and Aldrin explored the lunar surface, Michael Collins piloted the command module orbiting above."
+  },
+  {
+    "question": "What did the Rosetta Stone help historians decode in 1822?",
+    "option1": "Musical notes",
+    "option2": "Egyptian hieroglyphs",
+    "option3": "Viking runes",
+    "option4": "Morse code",
+    "ans": 2,
+    "definition": "Jean-Francois Champollion used Greek text on the Rosetta Stone to unlock ancient Egyptian hieroglyphs."
+  },
+  {
+    "question": "What terrible disease spread across Europe and Asia in the 1340s and was known as the Black Death?",
+    "option1": "Chickenpox",
+    "option2": "Scurvy",
+    "option3": "Sunburn",
+    "option4": "Bubonic plague",
+    "ans": 4,
+    "definition": "The Black Death reshaped medieval society and led towns to improve sanitation and quarantine rules."
+  },
+  {
+    "question": "Which famous wall in northern England was built by the Roman Empire to mark its frontier?",
+    "option1": "The Great Wall of China",
+    "option2": "Hadrian's Wall",
+    "option3": "The Berlin Wall",
+    "option4": "The Western Wall",
+    "ans": 2,
+    "definition": "Emperor Hadrian ordered the stone wall built across northern Britain nearly 1,900 years ago."
+  },
+  {
+    "question": "What important invention came from China around 105 CE and later replaced expensive parchment across the world?",
+    "option1": "Paper",
+    "option2": "Nylon",
+    "option3": "Aluminum",
+    "option4": "Fiberglass",
+    "ans": 1,
+    "definition": "Cai Lun improved papermaking in Han Dynasty China using tree bark, hemp, and old rags."
+  },
+  {
+    "question": "Which 1948 United Nations document lists basic freedoms and rights belonging to every human being?",
+    "option1": "The Treaty of Silk",
+    "option2": "The Magna Carta of Space",
+    "option3": "The Pirate Code",
+    "option4": "The Universal Declaration of Human Rights",
+    "ans": 4,
+    "definition": "Adopted in 1948, the Universal Declaration of Human Rights affirms dignity, education, and fairness for all people."
+  },
+  {
+    "question": "Which ocean did Ferdinand Magellan's fleet cross for the first time by European ships, naming it for its calm waters?",
+    "option1": "The Pacific Ocean",
+    "option2": "The Southern Ocean",
+    "option3": "The Indian Ocean",
+    "option4": "The Arctic Ocean",
+    "ans": 1,
+    "definition": "Magellan entered the huge ocean in 1520 and named it 'Pacific' because it seemed calm compared to stormy straits."
+  },
+  {
+    "question": "Who was the German composer who wrote famous symphonies even after losing his hearing?",
+    "option1": "Ludwig van Beethoven",
+    "option2": "Marco Polo",
+    "option3": "Charles Darwin",
+    "option4": "William Shakespeare",
+    "ans": 1,
+    "definition": "Beethoven composed his Ninth Symphony while completely deaf, feeling the vibrations of his piano."
+  },
+  {
+    "question": "Which young Austrian composer began writing music at age five and wrote over 600 works?",
+    "option1": "James Watt",
+    "option2": "Leonardo da Vinci",
+    "option3": "Galileo Galilei",
+    "option4": "Wolfgang Amadeus Mozart",
+    "ans": 4,
+    "definition": "Mozart was a child prodigy who performed across Europe and composed unforgettable symphonies and operas."
+  },
+  {
+    "question": "Which Mexican artist is famous around the world for her colorful self-portraits and folk-art style?",
+    "option1": "Frida Kahlo",
+    "option2": "Joan of Arc",
+    "option3": "Rosa Parks",
+    "option4": "Florence Nightingale",
+    "ans": 1,
+    "definition": "Frida Kahlo painted self-portraits celebrating Mexican culture, nature, and personal resilience."
+  },
+  {
+    "question": "Which ship took Charles Darwin on a five-year round-the-world science voyage in 1831?",
+    "option1": "RMS Titanic",
+    "option2": "Santa Maria",
+    "option3": "Mayflower",
+    "option4": "HMS Beagle",
+    "ans": 4,
+    "definition": "Aboard HMS Beagle, Darwin observed wildlife in South America and the Galapagos Islands."
+  },
+  {
+    "question": "Who founded the Girl Scouts in the United States in 1912 to teach girls leadership and outdoor skills?",
+    "option1": "Clara Barton",
+    "option2": "Susan B. Anthony",
+    "option3": "Juliette Gordon Low",
+    "option4": "Amelia Earhart",
+    "ans": 3,
+    "definition": "Juliette Gordon Low started the first troop of 18 girls in Savannah, Georgia."
+  },
+  {
+    "question": "Who became the first woman to fly solo nonstop across the Atlantic Ocean in 1932?",
+    "option1": "Sally Ride",
+    "option2": "Amelia Earhart",
+    "option3": "Bessie Coleman",
+    "option4": "Valentina Tereshkova",
+    "ans": 2,
+    "definition": "Amelia Earhart inspired millions of people by setting aviation distance and speed records."
+  },
+  {
+    "question": "Who was the first African American and Native American woman to earn an international pilot's license in 1921?",
+    "option1": "Bessie Coleman",
+    "option2": "Rosa Parks",
+    "option3": "Mae Jemison",
+    "option4": "Harriet Tubman",
+    "ans": 1,
+    "definition": "Bessie Coleman traveled to France to learn to fly and became famous as 'Queen Bess' for her aerial stunts."
+  },
+  {
+    "question": "In what country did the Renaissance begin in the 1300s in cities like Florence and Venice?",
+    "option1": "Australia",
+    "option2": "Brazil",
+    "option3": "Norway",
+    "option4": "Italy",
+    "ans": 4,
+    "definition": "Wealthy trading cities like Florence supported painters, sculptors, architects, and scholars."
+  },
+  {
+    "question": "Which invention by the Wright brothers' era helped cities light up streets safely at night?",
+    "option1": "Electric streetlamps",
+    "option2": "Steamships",
+    "option3": "Sundials",
+    "option4": "Stone torches",
+    "ans": 1,
+    "definition": "By the late 1800s and early 1900s, electric lamps replaced gas and oil lamps in major cities."
+  },
+  {
+    "question": "Which ancient empire built paved roads across Europe and North Africa, giving rise to the saying 'All roads lead to Rome'?",
+    "option1": "The Roman Empire",
+    "option2": "The Mongol Empire",
+    "option3": "The Inca Empire",
+    "option4": "The Mali Empire",
+    "ans": 1,
+    "definition": "Roman engineers built straight, durable stone roads for trade, mail, and travel across their empire."
+  },
+  {
+    "question": "Which massive medieval empire stretched from Eastern Europe to the Pacific Ocean under Genghis Khan and his successors?",
+    "option1": "The Mongol Empire",
+    "option2": "The Aztec Empire",
+    "option3": "The British Empire",
+    "option4": "The Roman Empire",
+    "ans": 1,
+    "definition": "The Mongol Empire made the Silk Road safer for travelers like Marco Polo and Ibn Battuta."
+  },
+  {
+    "question": "What did medieval guilds do in European towns?",
+    "option1": "They built spaceships",
+    "option2": "They organized skilled craftspeople like bakers, weavers, and blacksmiths",
+    "option3": "They ran amusement parks",
+    "option4": "They printed newspapers daily",
+    "ans": 2,
+    "definition": "Craft guilds set fair prices, checked quality, and trained young apprentices in a trade."
+  },
+  {
+    "question": "What system in medieval Europe traded land and protection from lords for loyalty and service from knights and peasants?",
+    "option1": "Recycling",
+    "option2": "Feudalism",
+    "option3": "Democracy",
+    "option4": "Spaceflight",
+    "ans": 2,
+    "definition": "Under feudalism, kings granted land to nobles, knights defended the land, and peasants farmed it."
+  },
+  {
+    "question": "What type of clock did people use in ancient and medieval times that measured time using shadows from the Sun?",
+    "option1": "A smartwatch",
+    "option2": "A metronome",
+    "option3": "A sundial",
+    "option4": "A stopwatch",
+    "ans": 3,
+    "definition": "A sundial uses a pointer called a gnomon to cast a shadow onto numbered hour lines."
+  },
+  {
+    "question": "Which country did Marco Polo travel from when he set off for Asia in 1271?",
+    "option1": "Italy (Venice)",
+    "option2": "Spain",
+    "option3": "Egypt",
+    "option4": "Norway",
+    "ans": 1,
+    "definition": "Marco Polo left the trading city of Venice with his father and uncle at age 17."
+  },
+  {
+    "question": "Which city in the Mali Empire became world-famous under Mansa Musa for its mosques and thousands of manuscripts?",
+    "option1": "Lima",
+    "option2": "Tokyo",
+    "option3": "Vienna",
+    "option4": "Timbuktu",
+    "ans": 4,
+    "definition": "Scholars traveled from across North Africa and the Middle East to study in Timbuktu."
+  },
+  {
+    "question": "Which global event happened from 1939 to 1945 and involved nations on every continent?",
+    "option1": "The Renaissance",
+    "option2": "The Gold Rush",
+    "option3": "World War II",
+    "option4": "The Moon Landing",
+    "ans": 3,
+    "definition": "World War II ended in 1945, after which countries formed the United Nations to prevent future global wars."
+  },
+  {
+    "question": "Which global conflict took place from 1914 to 1918 and was once called 'The Great War'?",
+    "option1": "The Cold War",
+    "option2": "The American Revolution",
+    "option3": "The Bronze Age",
+    "option4": "World War I",
+    "ans": 4,
+    "definition": "World War I lasted from 1914 to 1918 and introduced airplanes and tanks into warfare."
+  },
+  {
+    "question": "Which 45-year period of tension between the United States and the Soviet Union included the Space Race?",
+    "option1": "The Renaissance",
+    "option2": "The Cold War",
+    "option3": "The Middle Ages",
+    "option4": "The Stone Age",
+    "ans": 2,
+    "definition": "During the Cold War, both countries competed to reach space first, leading to Sputnik and Apollo 11."
+  },
+  {
+    "question": "Who was the brave teenager who led French soldiers to lift the siege of Orleans in 1429?",
+    "option1": "Anne Frank",
+    "option2": "Queen Victoria",
+    "option3": "Joan of Arc",
+    "option4": "Cleopatra",
+    "ans": 3,
+    "definition": "Joan of Arc became a lasting symbol of courage in French history."
+  },
+  {
+    "question": "Which famous document signed in 1776 declared that the thirteen American colonies were independent?",
+    "option1": "The Peace Charter",
+    "option2": "The Silk Treaty",
+    "option3": "The Magna Carta",
+    "option4": "The Declaration of Independence",
+    "ans": 4,
+    "definition": "Written mainly by Thomas Jefferson, the Declaration of Independence was adopted on July 4, 1776."
+  },
+  {
+    "question": "Which ancient Greek event inspired the modern Olympic Games?",
+    "option1": "Roman chariot races in Egypt",
+    "option2": "Athletic festivals held in Olympia, Greece",
+    "option3": "Viking boat races",
+    "option4": "Medieval jousting tournaments",
+    "ans": 2,
+    "definition": "Every four years, ancient Greeks gathered in Olympia for running, jumping, and wrestling contests."
+  },
+  {
+    "question": "Which peaceful civil rights tactic did Rosa Parks and Martin Luther King Jr. use in Montgomery in 1955?",
+    "option1": "A bus boycott",
+    "option2": "A knight's duel",
+    "option3": "A treasure hunt",
+    "option4": "A naval blockade",
+    "ans": 1,
+    "definition": "For 381 days, people walked or carpooled instead of riding segregated buses until the law changed."
+  },
+  {
+    "question": "What was the Underground Railroad in the 1800s?",
+    "option1": "A secret network of safe houses and helpers guiding enslaved people to freedom",
+    "option2": "A steamship across the Pacific",
+    "option3": "A coal mine in Wales",
+    "option4": "A subway train beneath London",
+    "ans": 1,
+    "definition": "Despite its name, the Underground Railroad was not a real train; it was a network of brave guides and hiding places."
+  },
+  {
+    "question": "Which city is home to the headquarters of the United Nations today?",
+    "option1": "Tokyo",
+    "option2": "Cairo",
+    "option3": "Paris",
+    "option4": "New York City",
+    "ans": 4,
+    "definition": "World leaders meet at the United Nations Headquarters overlooking the East River in New York City."
+  },
+  {
+    "question": "What language did scholars in medieval Europe commonly use to write books and share ideas across borders?",
+    "option1": "Japanese",
+    "option2": "Latin",
+    "option3": "Morse code",
+    "option4": "Swahili",
+    "ans": 2,
+    "definition": "Because educated scholars across Europe could read Latin, ideas spread widely from university to university."
+  },
+  {
+    "question": "Which invention helped spread the ideas of the Renaissance and Reformation faster than ever before?",
+    "option1": "The telescope",
+    "option2": "The steam submarine",
+    "option3": "The bicycle",
+    "option4": "The printing press",
+    "ans": 4,
+    "definition": "Before Gutenberg's printing press, books had to be copied slowly by hand one page at a time."
+  },
+  {
+    "question": "Who was the Chinese philosopher whose teachings emphasized respect for family, honesty, and good behavior?",
+    "option1": "Aristotle",
+    "option2": "Napoleon",
+    "option3": "Confucius",
+    "option4": "Galileo",
+    "ans": 3,
+    "definition": "Confucius lived over 2,500 years ago, and his sayings influenced education and government in East Asia."
+  },
+  {
+    "question": "Which ancient Greek philosopher taught Alexander the Great and wrote about science, logic, and politics?",
+    "option1": "Aristotle",
+    "option2": "Marco Polo",
+    "option3": "Gutenberg",
+    "option4": "Edison",
+    "ans": 1,
+    "definition": "Aristotle studied under Plato and asked questions about nature, animals, stars, and how to live wisely."
+  },
+  {
+    "question": "Who built the Great Wall across northern China over many centuries to protect borders?",
+    "option1": "The Romans",
+    "option2": "The Maya",
+    "option3": "The Vikings",
+    "option4": "Chinese dynasties such as the Qin and Ming",
+    "ans": 4,
+    "definition": "Thousands of workers connected stone and earth walls across mountains and deserts in northern China."
+  },
+  {
+    "question": "Which mountain range did Hannibal famously cross with war elephants in 218 BCE?",
+    "option1": "The Alps",
+    "option2": "The Rockies",
+    "option3": "The Andes",
+    "option4": "The Himalayas",
+    "ans": 1,
+    "definition": "Carthaginian general Hannibal marched troops and elephants over the snowy Alps into Italy."
+  },
+  {
+    "question": "Which French leader sold the huge Louisiana Territory to the United States in 1803?",
+    "option1": "Napoleon Bonaparte",
+    "option2": "Leonardo da Vinci",
+    "option3": "Ferdinand Magellan",
+    "option4": "King John",
+    "ans": 1,
+    "definition": "The Louisiana Purchase doubled the size of the United States in 1803."
+  },
+  {
+    "question": "Which Dutch city was home to Anne Frank's secret annex hiding place, now a famous museum?",
+    "option1": "Madrid",
+    "option2": "Amsterdam",
+    "option3": "Athens",
+    "option4": "Rome",
+    "ans": 2,
+    "definition": "Visitors today can walk through the Anne Frank House in Amsterdam to remember her story."
+  },
+  {
+    "question": "Which king of England is famous in legend and history for signing the Magna Carta at Runnymede in 1215?",
+    "option1": "King Louis XIV",
+    "option2": "King Ashoka",
+    "option3": "King John",
+    "option4": "King Tut",
+    "ans": 3,
+    "definition": "Barons forced King John to agree to limits on royal power in the Magna Carta."
+  },
+  {
+    "question": "Which ocean did Christopher Columbus cross in 1492?",
+    "option1": "The Arctic Ocean",
+    "option2": "The Indian Ocean",
+    "option3": "The Southern Ocean",
+    "option4": "The Atlantic Ocean",
+    "ans": 4,
+    "definition": "Columbus sailed westward across the Atlantic Ocean from Spain in August 1492."
+  },
+  {
+    "question": "What kind of fuel powered the first steam locomotives during the Industrial Revolution?",
+    "option1": "Gasoline",
+    "option2": "Jet fuel",
+    "option3": "Coal and water (steam)",
+    "option4": "Solar panels",
+    "ans": 3,
+    "definition": "Burning coal heated water in a boiler to create steam that pushed pistons and turned train wheels."
+  },
+  {
+    "question": "Who was the 19th-century nurse called the 'Lady with the Lamp'?",
+    "option1": "Florence Nightingale",
+    "option2": "Marie Curie",
+    "option3": "Sally Ride",
+    "option4": "Amelia Earhart",
+    "ans": 1,
+    "definition": "Florence Nightingale also used graphs and statistics to prove that clean hospitals save lives."
+  },
+  {
+    "question": "What is a museum?",
+    "option1": "A factory that builds cars",
+    "option2": "A station for cargo ships",
+    "option3": "A place that cares for and displays historical artifacts, art, and scientific treasures for people to learn from",
+    "option4": "A stadium for football games",
+    "ans": 3,
+    "definition": "Museums protect old objects and teach visitors about history, cultures, and nature."
+  },
+  {
+    "question": "What is a timeline used for in history class?",
+    "option1": "Predicting tomorrow's rain",
+    "option2": "Showing events in the order they happened from earliest to latest",
+    "option3": "Measuring ocean depth",
+    "option4": "Weighing heavy rocks",
+    "ans": 2,
+    "definition": "Timelines help us see how events connect across years, decades, and centuries."
+  },
+  {
+    "question": "Which invention allowed factories in the 1700s to spin cotton thread much faster than by hand?",
+    "option1": "The spinning jenny",
+    "option2": "The periscope",
+    "option3": "The compass",
+    "option4": "The submarine",
+    "ans": 1,
+    "definition": "Invented by James Hargreaves, the spinning jenny let one worker spin many threads at once."
+  },
+  {
+    "question": "Which famous 1963 speech by Martin Luther King Jr. was delivered at the Lincoln Memorial in Washington, D.C.?",
+    "option1": "The Silk Speech",
+    "option2": "The Gettysburg Address",
+    "option3": "The Magna Carta",
+    "option4": "I Have a Dream",
+    "ans": 4,
+    "definition": "Over 250,000 people gathered to hear Martin Luther King Jr. speak about equality and hope."
+  },
+  {
+    "question": "Which explorer's crew proved the Earth could be sailed all the way around in 1522?",
+    "option1": "Ferdinand Magellan",
+    "option2": "Marco Polo",
+    "option3": "Roald Amundsen",
+    "option4": "Ibn Battuta",
+    "ans": 1,
+    "definition": "One surviving ship, the Victoria, returned to Spain in 1522 after circling the globe."
+  },
+  {
+    "question": "Who was the first woman in the world to fly into space?",
+    "option1": "Sally Ride",
+    "option2": "Valentina Tereshkova",
+    "option3": "Amelia Earhart",
+    "option4": "Florence Nightingale",
+    "ans": 2,
+    "definition": "Valentina Tereshkova launched aboard Vostok 6 in June 1963."
+  },
+  {
+    "question": "Which famous Indian emperor switched from conquest to spreading peace and building hospitals and shaded roads?",
+    "option1": "Napoleon",
+    "option2": "Mansa Musa",
+    "option3": "Emperor Ashoka",
+    "option4": "Zheng He",
+    "ans": 3,
+    "definition": "After the Kalinga War, Ashoka promoted kindness, tolerance, and care for people and animals."
+  },
+  {
+    "question": "Which organization awards the Nobel Peace Prize each year in Oslo, Norway?",
+    "option1": "The Norwegian Nobel Committee",
+    "option2": "NASA",
+    "option3": "The Red Cross",
+    "option4": "The Olympic Committee",
+    "ans": 1,
+    "definition": "Alfred Nobel created the Nobel Prizes in his will to honor people who benefit humankind."
+  },
+  {
+    "question": "Which medieval traveler from Morocco wrote a famous book describing cities from Mali to India and China?",
+    "option1": "James Cook",
+    "option2": "Ibn Battuta",
+    "option3": "Yuri Gagarin",
+    "option4": "Neil Armstrong",
+    "ans": 2,
+    "definition": "Ibn Battuta traveled nearly three times farther than Marco Polo over 29 years."
+  },
+  {
+    "question": "Which two brothers built and flew the first successful powered airplane?",
+    "option1": "Marco and Matteo Polo",
+    "option2": "Orville and Wilbur Wright",
+    "option3": "Louis and Auguste Lumiere",
+    "option4": "Romulus and Remus",
+    "ans": 2,
+    "definition": "The Wright brothers owned a bicycle shop in Dayton, Ohio, before testing their airplane at Kitty Hawk."
+  },
+  {
+    "question": "What does the word 'history' come from?",
+    "option1": "A French word for 'ship'",
+    "option2": "A Latin word for 'castle'",
+    "option3": "An ancient Greek word meaning 'inquiry' or 'knowledge gained by investigation'",
+    "option4": "An Arabic word for 'mountain'",
+    "ans": 3,
+    "definition": "Historians investigate evidence from the past just like detectives solving a puzzle."
+  },
+  {
+    "question": "Which Viking explorer sailed from Greenland to North America around the year 1000 CE?",
+    "option1": "James Cook",
+    "option2": "Marco Polo",
+    "option3": "Vasco da Gama",
+    "option4": "Leif Erikson",
+    "ans": 4,
+    "definition": "Norse explorer Leif Erikson led an expedition from Greenland to Vinland in eastern Canada."
+  },
+  {
+    "question": "Which ancient trade item from Indonesia and India was prized in Europe to flavor and preserve food?",
+    "option1": "Ice cubes",
+    "option2": "Spices like pepper and cinnamon",
+    "option3": "Plastic wrap",
+    "option4": "Aluminum foil",
+    "ans": 2,
+    "definition": "Before refrigerators existed, spices like pepper, cloves, and cinnamon were worth as much as gold."
+  },
+  {
+    "question": "What did medieval knights compete in during peaceful festivals to practice riding and lancing skills?",
+    "option1": "Car races",
+    "option2": "Chess olympiads",
+    "option3": "Basketball games",
+    "option4": "Jousting tournaments",
+    "ans": 4,
+    "definition": "During jousting tournaments, mounted knights charged at each other using blunted wooden lances."
+  },
+  {
+    "question": "What was the name of the famous wooden horse trick from Greek legend and ancient stories?",
+    "option1": "The Iron Camel",
+    "option2": "The Stone Lion",
+    "option3": "The Trojan Horse",
+    "option4": "The Silk Dragon",
+    "ans": 3,
+    "definition": "According to ancient stories, Greek soldiers hid inside a giant wooden horse to enter the city of Troy."
+  },
+  {
+    "question": "Which empire built the stone city of Machu Picchu high in the Andes Mountains?",
+    "option1": "The Mongol Empire",
+    "option2": "The Roman Empire",
+    "option3": "The Inca Empire",
+    "option4": "The British Empire",
+    "ans": 3,
+    "definition": "Inca builders fitted giant stones together without mortar high in the mountains of Peru."
+  },
+  {
+    "question": "Which famous queen of ancient Egypt spoke several languages and ruled Alexandria over 2,000 years ago?",
+    "option1": "Cleopatra",
+    "option2": "Queen Elizabeth I",
+    "option3": "Queen Victoria",
+    "option4": "Joan of Arc",
+    "ans": 1,
+    "definition": "Cleopatra VII was the last active ruler of the Ptolemaic Kingdom of Egypt and was highly educated."
+  },
+  {
+    "question": "Which ruler created one of the largest empires in the ancient world from Greece to India before turning 33?",
+    "option1": "Nelson Mandela",
+    "option2": "Abraham Lincoln",
+    "option3": "Mansa Musa",
+    "option4": "Alexander the Great",
+    "ans": 4,
+    "definition": "Alexander the Great founded dozens of cities, including Alexandria in Egypt, which became a center of learning."
+  },
+  {
+    "question": "Which early writing material did ancient Egyptians make from reeds growing along the Nile River?",
+    "option1": "Nylon",
+    "option2": "Cardboard",
+    "option3": "Plastic",
+    "option4": "Papyrus",
+    "ans": 4,
+    "definition": "The English word 'paper' comes from 'papyrus,' the flattened reed sheets used for Egyptian scrolls."
+  },
+  {
+    "question": "Which famous library in the ancient world collected hundreds of thousands of scrolls in Egypt?",
+    "option1": "The Library of Congress",
+    "option2": "The Eiffel Library",
+    "option3": "The Library of Alexandria",
+    "option4": "The Globe Theatre",
+    "ans": 3,
+    "definition": "Scholars from around the Mediterranean traveled to Alexandria to read and copy scrolls."
+  },
+  {
+    "question": "Which invention in the 1830s allowed photos to be captured on metal or glass plates for the first time?",
+    "option1": "The jet engine",
+    "option2": "The camera (photography)",
+    "option3": "The internet",
+    "option4": "The microwave",
+    "ans": 2,
+    "definition": "Early cameras by Louis Daguerre and William Henry Fox Talbot captured real-life history in photographs."
+  },
+  {
+    "question": "Which brothers showed the first public projected motion pictures in Paris in 1895?",
+    "option1": "The Grimm brothers",
+    "option2": "The Wright brothers",
+    "option3": "The Polo brothers",
+    "option4": "The Lumiere brothers",
+    "ans": 4,
+    "definition": "Auguste and Louis Lumiere built the Cinematographe, helping launch modern cinema."
+  },
+  {
+    "question": "Which 1920s invention let families listen to news, music, and stories together at home without wires?",
+    "option1": "GPS navigation",
+    "option2": "Social media",
+    "option3": "Radio broadcasting",
+    "option4": "DVD players",
+    "ans": 3,
+    "definition": "By the 1920s, radio connected distant towns with live weather reports, sports, and music."
+  },
+  {
+    "question": "What did the Red Cross organization originally start to do in the 1860s?",
+    "option1": "Sell postage stamps",
+    "option2": "Run international airlines",
+    "option3": "Mine gold and silver",
+    "option4": "Care for wounded people in wars and disasters regardless of side",
+    "ans": 4,
+    "definition": "Founded by Henry Dunant in Geneva, the Red Cross helps people in emergencies worldwide."
+  },
+  {
+    "question": "Which international symbol of peace is a white bird carrying an olive branch?",
+    "option1": "A dove",
+    "option2": "A falcon",
+    "option3": "A penguin",
+    "option4": "An eagle",
+    "ans": 1,
+    "definition": "For thousands of years, the white dove with an olive branch has stood for peace and hope."
+  },
+  {
+    "question": "Which year marked the start of the 21st century?",
+    "option1": "1999",
+    "option2": "1900",
+    "option3": "2001",
+    "option4": "2050",
+    "ans": 3,
+    "definition": "Since the first century ran from year 1 to 100, the 21st century officially began on January 1, 2001."
+  },
+  {
+    "question": "What does the Latin phrase 'Anno Domini' (AD) refer to on historical timelines?",
+    "option1": "Future space years",
+    "option2": "Years before dinosaurs",
+    "option3": "Years counted from the traditional birth year of Jesus",
+    "option4": "Lunar months only",
+    "ans": 3,
+    "definition": "In modern history books, CE (Common Era) is often used alongside AD for the same numbering."
+  },
+  {
+    "question": "What was the name of the famous ship on which the Pilgrims signed an agreement for fair self-government in 1620?",
+    "option1": "RMS Titanic",
+    "option2": "HMS Endeavour",
+    "option3": "The Mayflower (Mayflower Compact)",
+    "option4": "Vostok 1",
+    "ans": 3,
+    "definition": "The Mayflower Compact was an early written agreement where settlers promised to make fair laws together."
+  },
+  {
+    "question": "Which Asian country stayed largely closed to foreign trade for over 200 years during the Edo period?",
+    "option1": "India",
+    "option2": "Norway",
+    "option3": "Japan",
+    "option4": "Brazil",
+    "ans": 3,
+    "definition": "During Japan's Edo period (1603-1868), arts like origami, haiku poetry, and woodblock prints flourished."
+  },
+  {
+    "question": "Which traditional Japanese paper-folding art grew popular during the Edo period?",
+    "option1": "Calligraphy only",
+    "option2": "Fresco",
+    "option3": "Origami",
+    "option4": "Mosaic",
+    "ans": 3,
+    "definition": "Origami comes from 'ori' (folding) and 'kami' (paper), turning flat squares into cranes and flowers."
+  },
+  {
+    "question": "Which African kingdom built tall stone walls without mortar at Great Zimbabwe centuries ago?",
+    "option1": "The Mughal Empire",
+    "option2": "The Inca Empire",
+    "option3": "The Kingdom of Zimbabwe",
+    "option4": "The Viking Kingdom",
+    "ans": 3,
+    "definition": "Great Zimbabwe was a thriving medieval trading center known for its impressive dry-stone walls."
+  },
+  {
+    "question": "Which traveler's stories about paper money and coal in China seemed unbelievable to many Europeans in 1295?",
+    "option1": "Neil Armstrong",
+    "option2": "George Washington",
+    "option3": "Roald Amundsen",
+    "option4": "Marco Polo",
+    "ans": 4,
+    "definition": "When Marco Polo returned to Venice, people marveled at his descriptions of paper money and burning black stones (coal)."
+  },
+  {
+    "question": "What metal gave the Bronze Age its name when early craftspeople mixed copper with tin?",
+    "option1": "Steel",
+    "option2": "Bronze",
+    "option3": "Gold",
+    "option4": "Aluminum",
+    "ans": 2,
+    "definition": "Bronze was much harder and sharper than pure copper, making stronger tools and plows."
+  },
+  {
+    "question": "What happened during the Agricultural Revolution thousands of years ago?",
+    "option1": "Computers were invented",
+    "option2": "Factories replaced farms",
+    "option3": "Humans learned to farm crops and tame animals instead of only hunting and gathering",
+    "option4": "People built nuclear rockets",
+    "ans": 3,
+    "definition": "Farming allowed people to settle in permanent villages, grow extra food, and build towns."
+  },
+  {
+    "question": "Which city in England became famous as the home of the Globe Theatre where Shakespeare's plays were performed?",
+    "option1": "London",
+    "option2": "Edinburgh",
+    "option3": "Dublin",
+    "option4": "Venice",
+    "ans": 1,
+    "definition": "Audiences stood in the open yard or sat in wooden galleries at London's Globe Theatre."
+  },
+  {
+    "question": "Which queen of England was the daughter of King Henry VIII and encouraged sea explorers and poets?",
+    "option1": "Queen Elizabeth I",
+    "option2": "Marie Antoinette",
+    "option3": "Cleopatra",
+    "option4": "Queen Victoria",
+    "ans": 1,
+    "definition": "Queen Elizabeth I ruled from 1558 to 1603 during the English Renaissance."
+  },
+  {
+    "question": "Which empire did Babur found in South Asia in 1526, famous later for monuments like the Taj Mahal?",
+    "option1": "The Roman Empire",
+    "option2": "The Mughal Empire",
+    "option3": "The Aztec Empire",
+    "option4": "The Mongol Empire",
+    "ans": 2,
+    "definition": "Mughal rulers supported architecture, gardens, miniature painting, and literature."
+  },
+  {
+    "question": "Which Mughal emperor built the Taj Mahal in Agra in memory of his wife Mumtaz Mahal?",
+    "option1": "Shah Jahan",
+    "option2": "Akbar",
+    "option3": "Ashoka",
+    "option4": "Mansa Musa",
+    "ans": 1,
+    "definition": "Built in the 1600s out of white marble, the Taj Mahal is one of the world's most admired landmarks."
+  },
+  {
+    "question": "Which famous 1961 spaceflight lasted 108 minutes and made Yuri Gagarin a world hero?",
+    "option1": "Apollo 11",
+    "option2": "Challenger",
+    "option3": "Vostok 1",
+    "option4": "Sputnik 1",
+    "ans": 3,
+    "definition": "Yuri Gagarin's safe return aboard Vostok 1 proved humans could survive orbital spaceflight."
+  },
+  {
+    "question": "What was the name of the lunar module that landed Neil Armstrong and Buzz Aldrin on the Moon?",
+    "option1": "Columbia",
+    "option2": "Eagle",
+    "option3": "Falcon",
+    "option4": "Vostok",
+    "ans": 2,
+    "definition": "Armstrong radioed Houston: 'The Eagle has landed!' when touching down at Tranquility Base."
+  },
+  {
+    "question": "Which country gifted the Statue of Liberty to the United States in 1886 as a symbol of friendship and freedom?",
+    "option1": "Spain",
+    "option2": "Canada",
+    "option3": "France",
+    "option4": "Italy",
+    "ans": 3,
+    "definition": "Designed by Frederic Auguste Bartholdi, the copper statue arrived from France in crates and was assembled in New York Harbor."
+  },
+  {
+    "question": "Which horse-drawn farm invention in the 1830s let farmers harvest grain much faster than by hand?",
+    "option1": "The sundial",
+    "option2": "The astrolabe",
+    "option3": "The printing press",
+    "option4": "The mechanical reaper",
+    "ans": 4,
+    "definition": "Cyrus McCormick's mechanical reaper let farmers harvest wheat many times faster than swinging a hand scythe."
+  },
+  {
+    "question": "Which 1859 book by Charles Darwin changed how scientists understand the history of life on Earth?",
+    "option1": "Magna Carta",
+    "option2": "Principia Mathematica",
+    "option3": "On the Origin of Species",
+    "option4": "The Rihla",
+    "ans": 3,
+    "definition": "Darwin's book explained how living things slowly adapt over long periods of time."
+  },
+  {
+    "question": "Who created the first successful powered passenger railway locomotive, the Rocket, in 1829?",
+    "option1": "Ferdinand Magellan",
+    "option2": "George and Robert Stephenson",
+    "option3": "Marco and Niccolo Polo",
+    "option4": "The Wright brothers",
+    "ans": 2,
+    "definition": "Stephenson's Rocket reached nearly 48 km/h, proving steam trains could carry people safely and swiftly."
+  },
+  {
+    "question": "Which ancient civilization invented the wheel around 3500 BCE in Mesopotamia?",
+    "option1": "The Vikings",
+    "option2": "The Pilgrims",
+    "option3": "The Sumerians",
+    "option4": "The Incas",
+    "ans": 3,
+    "definition": "First used for pottery wheels and then carts, the wheel transformed transport and work."
+  },
+  {
+    "question": "Which invention by Johannes Gutenberg relied on metal letters that could be rearranged for each new page?",
+    "option1": "Ballpoint pens",
+    "option2": "Movable type",
+    "option3": "Laser printers",
+    "option4": "Photocopiers",
+    "ans": 2,
+    "definition": "Reusable metal letters made printing far cheaper and faster than carving whole wooden blocks."
+  },
+  {
+    "question": "What does UNESCO stand for in world heritage preservation?",
+    "option1": "United Nations Ocean Survey",
+    "option2": "Universal Network of Early Castles",
+    "option3": "Union of European Space Explorers",
+    "option4": "United Nations Educational, Scientific and Cultural Organization",
+    "ans": 4,
+    "definition": "UNESCO protects famous historical sites and natural wonders around the world for future generations."
+  },
+  {
+    "question": "Which brave African American woman helped rescue people from slavery and also served as a nurse and scout during the Civil War?",
+    "option1": "Rosa Parks",
+    "option2": "Clara Barton",
+    "option3": "Helen Keller",
+    "option4": "Harriet Tubman",
+    "ans": 4,
+    "definition": "Harriet Tubman never lost a passenger while guiding people safely north to freedom."
+  },
+  {
+    "question": "Which famous speech begins with the words 'Four score and seven years ago'?",
+    "option1": "I Have a Dream",
+    "option2": "The Mayflower Compact",
+    "option3": "The Gettysburg Address by Abraham Lincoln",
+    "option4": "The Magna Carta",
+    "ans": 3,
+    "definition": "Abraham Lincoln delivered the short, powerful Gettysburg Address in November 1863."
+  },
+  {
+    "question": "How many years is 'four score and seven' in Abraham Lincoln's famous speech?",
+    "option1": "107 years",
+    "option2": "27 years",
+    "option3": "47 years",
+    "option4": "87 years",
+    "ans": 4,
+    "definition": "One 'score' equals 20 years, so four score (80) plus seven equals 87 years."
+  },
+  {
+    "question": "What was the name of Captain James Cook's ship during his famous 1768-1771 voyage to the Pacific?",
+    "option1": "HMS Endeavour",
+    "option2": "Santa Maria",
+    "option3": "Mayflower",
+    "option4": "RMS Titanic",
+    "ans": 1,
+    "definition": "Space Shuttle Endeavour was later named after Captain Cook's famous exploration ship."
+  },
+  {
+    "question": "Which famous navigator was born in Portugal, sailed for Spain, and started the first voyage around the world?",
+    "option1": "Zheng He",
+    "option2": "Vasco da Gama",
+    "option3": "Roald Amundsen",
+    "option4": "Ferdinand Magellan",
+    "ans": 4,
+    "definition": "Magellan passed through the stormy strait at the tip of South America now named the Strait of Magellan."
+  },
+  {
+    "question": "Which explorer's team reached the South Pole using skis and Greenland sled dogs in December 1911?",
+    "option1": "Ernest Shackleton",
+    "option2": "James Cook",
+    "option3": "Roald Amundsen",
+    "option4": "Jacques Cousteau",
+    "ans": 3,
+    "definition": "Amundsen carefully studied polar survival techniques from Inuit travelers in the Arctic."
+  },
+  {
+    "question": "Which famous sea captain rescued all 27 of his crewmates after spending months drifting on Antarctic sea ice?",
+    "option1": "Ferdinand Magellan",
+    "option2": "Ernest Shackleton",
+    "option3": "Zheng He",
+    "option4": "Christopher Columbus",
+    "ans": 2,
+    "definition": "Shackleton sailed a small lifeboat 1,300 kilometers across rough seas to South Georgia Island to get help."
+  },
+  {
+    "question": "Which two people stood together on top of the world on Mount Everest in 1953?",
+    "option1": "Neil Armstrong and Buzz Aldrin",
+    "option2": "Orville and Wilbur Wright",
+    "option3": "Edmund Hillary and Tenzing Norgay",
+    "option4": "Marco Polo and Ibn Battuta",
+    "ans": 3,
+    "definition": "Sherpa mountaineer Tenzing Norgay and New Zealander Edmund Hillary helped each other reach Everest's snowy peak."
+  },
+  {
+    "question": "Which French underwater explorer co-created the Aqua-Lung so divers could breathe comfortably underwater?",
+    "option1": "Jacques Cousteau",
+    "option2": "Yuri Gagarin",
+    "option3": "Johannes Gutenberg",
+    "option4": "James Watt",
+    "ans": 1,
+    "definition": "Cousteau's inventions and TV specials introduced children everywhere to the wonders of the ocean."
+  },
+  {
+    "question": "Which international organization created UNICEF to help children around the world with food, school, and healthcare?",
+    "option1": "The Silk Road",
+    "option2": "The Olympic Games",
+    "option3": "The Red Baron",
+    "option4": "The United Nations",
+    "ans": 4,
+    "definition": "UNICEF works in more than 190 countries to protect children's health, safety, and education."
+  }
+]

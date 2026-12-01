@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What does the metric abbreviation 'cm' stand for?",
+    "option1": "Centigram",
+    "option2": "Centiliter",
+    "option3": "Cubic meter",
+    "option4": "Centimeter",
+    "ans": 4,
+    "definition": "'cm' stands for centimeter, which equals one-hundredth (1/100) of a meter."
+  },
+  {
+    "question": "What does the metric abbreviation 'mm' stand for?",
+    "option1": "Meter-mile",
+    "option2": "Millimeter",
+    "option3": "Milligram",
+    "option4": "Milliliter",
+    "ans": 2,
+    "definition": "'mm' stands for millimeter, a tiny unit of length equal to one-tenth of a centimeter."
+  },
+  {
+    "question": "What does the metric abbreviation 'km' stand for?",
+    "option1": "Kilowatt",
+    "option2": "Kilogram",
+    "option3": "Kilometer",
+    "option4": "Kiloliter",
+    "ans": 3,
+    "definition": "'km' stands for kilometer, used to measure long distances like roads between cities (1 km = 1,000 meters)."
+  },
+  {
+    "question": "What does the metric abbreviation 'g' stand for in mass?",
+    "option1": "Gram",
+    "option2": "Gravity",
+    "option3": "Gross",
+    "option4": "Gallon",
+    "ans": 1,
+    "definition": "'g' stands for gram, a small metric unit of mass—about the mass of a small paperclip!"
+  },
+  {
+    "question": "What does the metric abbreviation 'kg' stand for?",
+    "option1": "Kiloliter",
+    "option2": "Kilogram",
+    "option3": "Kilometer",
+    "option4": "Kilo-gallon",
+    "ans": 2,
+    "definition": "'kg' stands for kilogram, equal to 1,000 grams—about the mass of a hardcover dictionary or pineapple."
+  },
+  {
+    "question": "What does the metric abbreviation 'mL' stand for?",
+    "option1": "Milliliter",
+    "option2": "Milligram",
+    "option3": "Millimeter",
+    "option4": "Mile-liter",
+    "ans": 1,
+    "definition": "'mL' stands for milliliter, a tiny unit of liquid capacity—about 20 drops of water!"
+  },
+  {
+    "question": "What does the capital letter 'L' stand for when measuring liquids like milk or water?",
+    "option1": "Length",
+    "option2": "Liquid-ounce",
+    "option3": "Pound",
+    "option4": "Liter",
+    "ans": 4,
+    "definition": "'L' stands for liter, equal to 1,000 milliliters."
+  },
+  {
+    "question": "What does the prefix 'kilo-' mean in metric units like kilometer and kilogram?",
+    "option1": "One hundred (100)",
+    "option2": "One million (1,000,000)",
+    "option3": "One thousand (1,000)",
+    "option4": "One tenth (1/10)",
+    "ans": 3,
+    "definition": "In the metric system, 'kilo-' always means 1,000—so 1 kilometer is 1,000 meters and 1 kilogram is 1,000 grams!"
+  },
+  {
+    "question": "What does the prefix 'centi-' mean in 'centimeter'?",
+    "option1": "One thousand (1,000)",
+    "option2": "One hundredth (1/100)",
+    "option3": "One half (1/2)",
+    "option4": "Ten (10)",
+    "ans": 2,
+    "definition": "'Centi-' comes from Latin for 100, so there are 100 centimeters in 1 meter."
+  },
+  {
+    "question": "What does the prefix 'milli-' mean in 'millimeter' and 'milliliter'?",
+    "option1": "Ten (10)",
+    "option2": "One million (1,000,000)",
+    "option3": "One thousandth (1/1,000)",
+    "option4": "One hundred (100)",
+    "ans": 3,
+    "definition": "'Milli-' means 1/1,000—so 1,000 millimeters make 1 meter, and 1,000 milliliters make 1 liter!"
+  },
+  {
+    "question": "About how wide is your pinky fingernail, making a handy real-life benchmark for 1 centimeter?",
+    "option1": "About 10 centimeters",
+    "option2": "About 1 kilometer",
+    "option3": "About 1 meter",
+    "option4": "About 1 centimeter",
+    "ans": 4,
+    "definition": "The width of a child's pinky fingernail is roughly 1 centimeter (10 millimeters)!"
+  },
+  {
+    "question": "About how long is a standard wooden classroom ruler in the United States?",
+    "option1": "12 inches (1 foot) or about 30 centimeters",
+    "option2": "5 centimeters",
+    "option3": "1 yard",
+    "option4": "100 inches",
+    "ans": 1,
+    "definition": "Most school rulers are 12 inches (1 foot) long on one edge and 30 centimeters on the metric edge."
+  },
+  {
+    "question": "About how much mass does one standard small metal paperclip have?",
+    "option1": "About 1 kilogram",
+    "option2": "About 100 grams",
+    "option3": "About 1 gram",
+    "option4": "About 1 pound",
+    "ans": 3,
+    "definition": "A single small paperclip has a mass of roughly 1 gram, making it a great mental benchmark!"
+  },
+  {
+    "question": "Which customary abbreviation stands for 'pound'?",
+    "option1": "pn",
+    "option2": "oz",
+    "option3": "pd",
+    "option4": "lb",
+    "ans": 4,
+    "definition": "The abbreviation 'lb' comes from the Latin word 'libra', meaning balance or pound!"
+  },
+  {
+    "question": "Which customary abbreviation stands for 'ounce'?",
+    "option1": "oz",
+    "option2": "lb",
+    "option3": "on",
+    "option4": "oc",
+    "ans": 1,
+    "definition": "'oz' is the standard abbreviation for ounce (derived from the Italian word 'onza')."
+  },
+  {
+    "question": "How many centimeters are in 2 meters?",
+    "option1": "2000 cm",
+    "option2": "200 cm",
+    "option3": "20 cm",
+    "option4": "250 cm",
+    "ans": 2,
+    "definition": "Since 1 meter = 100 centimeters, 2 x 100 = 200 cm."
+  },
+  {
+    "question": "How many centimeters are in 3 meters?",
+    "option1": "30 cm",
+    "option2": "3000 cm",
+    "option3": "300 cm",
+    "option4": "350 cm",
+    "ans": 3,
+    "definition": "Since 1 meter = 100 centimeters, 3 x 100 = 300 cm."
+  },
+  {
+    "question": "How many centimeters are in 4 meters?",
+    "option1": "400 cm",
+    "option2": "40 cm",
+    "option3": "450 cm",
+    "option4": "4000 cm",
+    "ans": 1,
+    "definition": "Since 1 meter = 100 centimeters, 4 x 100 = 400 cm."
+  },
+  {
+    "question": "How many centimeters are in 5 meters?",
+    "option1": "550 cm",
+    "option2": "50 cm",
+    "option3": "5000 cm",
+    "option4": "500 cm",
+    "ans": 4,
+    "definition": "Since 1 meter = 100 centimeters, 5 x 100 = 500 cm."
+  },
+  {
+    "question": "How many centimeters are in 6 meters?",
+    "option1": "650 cm",
+    "option2": "600 cm",
+    "option3": "6000 cm",
+    "option4": "60 cm",
+    "ans": 2,
+    "definition": "Since 1 meter = 100 centimeters, 6 x 100 = 600 cm."
+  },
+  {
+    "question": "How many centimeters are in 7 meters?",
+    "option1": "70 cm",
+    "option2": "700 cm",
+    "option3": "750 cm",
+    "option4": "7000 cm",
+    "ans": 2,
+    "definition": "Since 1 meter = 100 centimeters, 7 x 100 = 700 cm."
+  },
+  {
+    "question": "How many centimeters are in 8 meters?",
+    "option1": "850 cm",
+    "option2": "8000 cm",
+    "option3": "80 cm",
+    "option4": "800 cm",
+    "ans": 4,
+    "definition": "Since 1 meter = 100 centimeters, 8 x 100 = 800 cm."
+  },
+  {
+    "question": "How many centimeters are in 9 meters?",
+    "option1": "900 cm",
+    "option2": "9000 cm",
+    "option3": "950 cm",
+    "option4": "90 cm",
+    "ans": 1,
+    "definition": "Since 1 meter = 100 centimeters, 9 x 100 = 900 cm."
+  },
+  {
+    "question": "How many centimeters are in 12 meters?",
+    "option1": "1250 cm",
+    "option2": "120 cm",
+    "option3": "1200 cm",
+    "option4": "12000 cm",
+    "ans": 3,
+    "definition": "Since 1 meter = 100 centimeters, 12 x 100 = 1200 cm."
+  },
+  {
+    "question": "How many centimeters are in 15 meters?",
+    "option1": "15000 cm",
+    "option2": "1500 cm",
+    "option3": "1550 cm",
+    "option4": "150 cm",
+    "ans": 2,
+    "definition": "Since 1 meter = 100 centimeters, 15 x 100 = 1500 cm."
+  },
+  {
+    "question": "How many centimeters are in 25 meters?",
+    "option1": "250 cm",
+    "option2": "25000 cm",
+    "option3": "2550 cm",
+    "option4": "2500 cm",
+    "ans": 4,
+    "definition": "Since 1 meter = 100 centimeters, 25 x 100 = 2500 cm."
+  },
+  {
+    "question": "How many meters equal 200 centimeters?",
+    "option1": "20 m",
+    "option2": "12 m",
+    "option3": "2 m",
+    "option4": "200 m",
+    "ans": 3,
+    "definition": "Divide centimeters by 100 to convert to meters: 200 ÷ 100 = 2 m."
+  },
+  {
+    "question": "How many meters equal 300 centimeters?",
+    "option1": "3 m",
+    "option2": "30 m",
+    "option3": "13 m",
+    "option4": "300 m",
+    "ans": 1,
+    "definition": "Divide centimeters by 100 to convert to meters: 300 ÷ 100 = 3 m."
+  },
+  {
+    "question": "How many meters equal 500 centimeters?",
+    "option1": "500 m",
+    "option2": "15 m",
+    "option3": "50 m",
+    "option4": "5 m",
+    "ans": 4,
+    "definition": "Divide centimeters by 100 to convert to meters: 500 ÷ 100 = 5 m."
+  },
+  {
+    "question": "How many meters equal 600 centimeters?",
+    "option1": "60 m",
+    "option2": "16 m",
+    "option3": "6 m",
+    "option4": "600 m",
+    "ans": 3,
+    "definition": "Divide centimeters by 100 to convert to meters: 600 ÷ 100 = 6 m."
+  },
+  {
+    "question": "How many meters equal 800 centimeters?",
+    "option1": "8 m",
+    "option2": "800 m",
+    "option3": "80 m",
+    "option4": "18 m",
+    "ans": 1,
+    "definition": "Divide centimeters by 100 to convert to meters: 800 ÷ 100 = 8 m."
+  },
+  {
+    "question": "How many meters equal 1000 centimeters?",
+    "option1": "20 m",
+    "option2": "10 m",
+    "option3": "1000 m",
+    "option4": "100 m",
+    "ans": 2,
+    "definition": "Divide centimeters by 100 to convert to meters: 1000 ÷ 100 = 10 m."
+  },
+  {
+    "question": "How many millimeters are in 2 centimeters?",
+    "option1": "200 mm",
+    "option2": "12 mm",
+    "option3": "25 mm",
+    "option4": "20 mm",
+    "ans": 4,
+    "definition": "Since 1 centimeter = 10 millimeters, 2 x 10 = 20 mm."
+  },
+  {
+    "question": "How many millimeters are in 3 centimeters?",
+    "option1": "30 mm",
+    "option2": "300 mm",
+    "option3": "13 mm",
+    "option4": "35 mm",
+    "ans": 1,
+    "definition": "Since 1 centimeter = 10 millimeters, 3 x 10 = 30 mm."
+  },
+  {
+    "question": "How many millimeters are in 4 centimeters?",
+    "option1": "400 mm",
+    "option2": "45 mm",
+    "option3": "40 mm",
+    "option4": "14 mm",
+    "ans": 3,
+    "definition": "Since 1 centimeter = 10 millimeters, 4 x 10 = 40 mm."
+  },
+  {
+    "question": "How many millimeters are in 5 centimeters?",
+    "option1": "55 mm",
+    "option2": "50 mm",
+    "option3": "15 mm",
+    "option4": "500 mm",
+    "ans": 2,
+    "definition": "Since 1 centimeter = 10 millimeters, 5 x 10 = 50 mm."
+  },
+  {
+    "question": "How many millimeters are in 6 centimeters?",
+    "option1": "600 mm",
+    "option2": "60 mm",
+    "option3": "65 mm",
+    "option4": "16 mm",
+    "ans": 2,
+    "definition": "Since 1 centimeter = 10 millimeters, 6 x 10 = 60 mm."
+  },
+  {
+    "question": "How many millimeters are in 7 centimeters?",
+    "option1": "700 mm",
+    "option2": "17 mm",
+    "option3": "75 mm",
+    "option4": "70 mm",
+    "ans": 4,
+    "definition": "Since 1 centimeter = 10 millimeters, 7 x 10 = 70 mm."
+  },
+  {
+    "question": "How many millimeters are in 8 centimeters?",
+    "option1": "800 mm",
+    "option2": "18 mm",
+    "option3": "80 mm",
+    "option4": "85 mm",
+    "ans": 3,
+    "definition": "Since 1 centimeter = 10 millimeters, 8 x 10 = 80 mm."
+  },
+  {
+    "question": "How many millimeters are in 9 centimeters?",
+    "option1": "90 mm",
+    "option2": "19 mm",
+    "option3": "95 mm",
+    "option4": "900 mm",
+    "ans": 1,
+    "definition": "Since 1 centimeter = 10 millimeters, 9 x 10 = 90 mm."
+  },
+  {
+    "question": "How many millimeters are in 12 centimeters?",
+    "option1": "1200 mm",
+    "option2": "125 mm",
+    "option3": "120 mm",
+    "option4": "22 mm",
+    "ans": 3,
+    "definition": "Since 1 centimeter = 10 millimeters, 12 x 10 = 120 mm."
+  },
+  {
+    "question": "How many millimeters are in 15 centimeters?",
+    "option1": "150 mm",
+    "option2": "25 mm",
+    "option3": "1500 mm",
+    "option4": "155 mm",
+    "ans": 1,
+    "definition": "Since 1 centimeter = 10 millimeters, 15 x 10 = 150 mm."
+  },
+  {
+    "question": "How many millimeters are in 20 centimeters?",
+    "option1": "205 mm",
+    "option2": "200 mm",
+    "option3": "30 mm",
+    "option4": "2000 mm",
+    "ans": 2,
+    "definition": "Since 1 centimeter = 10 millimeters, 20 x 10 = 200 mm."
+  },
+  {
+    "question": "Convert 30 millimeters into centimeters:",
+    "option1": "30 cm",
+    "option2": "300 cm",
+    "option3": "13 cm",
+    "option4": "3 cm",
+    "ans": 4,
+    "definition": "Since 10 mm = 1 cm, divide by 10: 30 ÷ 10 = 3 cm."
+  },
+  {
+    "question": "Convert 40 millimeters into centimeters:",
+    "option1": "4 cm",
+    "option2": "14 cm",
+    "option3": "400 cm",
+    "option4": "40 cm",
+    "ans": 1,
+    "definition": "Since 10 mm = 1 cm, divide by 10: 40 ÷ 10 = 4 cm."
+  },
+  {
+    "question": "Convert 60 millimeters into centimeters:",
+    "option1": "600 cm",
+    "option2": "6 cm",
+    "option3": "60 cm",
+    "option4": "16 cm",
+    "ans": 2,
+    "definition": "Since 10 mm = 1 cm, divide by 10: 60 ÷ 10 = 6 cm."
+  },
+  {
+    "question": "Convert 70 millimeters into centimeters:",
+    "option1": "700 cm",
+    "option2": "70 cm",
+    "option3": "7 cm",
+    "option4": "17 cm",
+    "ans": 3,
+    "definition": "Since 10 mm = 1 cm, divide by 10: 70 ÷ 10 = 7 cm."
+  },
+  {
+    "question": "Convert 90 millimeters into centimeters:",
+    "option1": "90 cm",
+    "option2": "19 cm",
+    "option3": "900 cm",
+    "option4": "9 cm",
+    "ans": 4,
+    "definition": "Since 10 mm = 1 cm, divide by 10: 90 ÷ 10 = 9 cm."
+  },
+  {
+    "question": "Convert 110 millimeters into centimeters:",
+    "option1": "21 cm",
+    "option2": "1100 cm",
+    "option3": "110 cm",
+    "option4": "11 cm",
+    "ans": 4,
+    "definition": "Since 10 mm = 1 cm, divide by 10: 110 ÷ 10 = 11 cm."
+  },
+  {
+    "question": "How many meters are in 2 kilometers?",
+    "option1": "2,000 m",
+    "option2": "200 m",
+    "option3": "20 m",
+    "option4": "2,500 m",
+    "ans": 1,
+    "definition": "Since 1 kilometer = 1,000 meters, 2 x 1,000 = 2,000 m."
+  },
+  {
+    "question": "How many meters are in 3 kilometers?",
+    "option1": "300 m",
+    "option2": "30 m",
+    "option3": "3,000 m",
+    "option4": "3,500 m",
+    "ans": 3,
+    "definition": "Since 1 kilometer = 1,000 meters, 3 x 1,000 = 3,000 m."
+  },
+  {
+    "question": "How many meters are in 4 kilometers?",
+    "option1": "4,500 m",
+    "option2": "4,000 m",
+    "option3": "40 m",
+    "option4": "400 m",
+    "ans": 2,
+    "definition": "Since 1 kilometer = 1,000 meters, 4 x 1,000 = 4,000 m."
+  },
+  {
+    "question": "How many meters are in 5 kilometers?",
+    "option1": "5,000 m",
+    "option2": "50 m",
+    "option3": "5,500 m",
+    "option4": "500 m",
+    "ans": 1,
+    "definition": "Since 1 kilometer = 1,000 meters, 5 x 1,000 = 5,000 m."
+  },
+  {
+    "question": "How many meters are in 6 kilometers?",
+    "option1": "600 m",
+    "option2": "60 m",
+    "option3": "6,500 m",
+    "option4": "6,000 m",
+    "ans": 4,
+    "definition": "Since 1 kilometer = 1,000 meters, 6 x 1,000 = 6,000 m."
+  },
+  {
+    "question": "How many meters are in 7 kilometers?",
+    "option1": "70 m",
+    "option2": "7,000 m",
+    "option3": "7,500 m",
+    "option4": "700 m",
+    "ans": 2,
+    "definition": "Since 1 kilometer = 1,000 meters, 7 x 1,000 = 7,000 m."
+  },
+  {
+    "question": "How many meters are in 8 kilometers?",
+    "option1": "80 m",
+    "option2": "8,500 m",
+    "option3": "8,000 m",
+    "option4": "800 m",
+    "ans": 3,
+    "definition": "Since 1 kilometer = 1,000 meters, 8 x 1,000 = 8,000 m."
+  },
+  {
+    "question": "How many meters are in 10 kilometers?",
+    "option1": "10,500 m",
+    "option2": "100 m",
+    "option3": "10,000 m",
+    "option4": "1,000 m",
+    "ans": 3,
+    "definition": "Since 1 kilometer = 1,000 meters, 10 x 1,000 = 10,000 m."
+  },
+  {
+    "question": "How many meters are in 12 kilometers?",
+    "option1": "12,500 m",
+    "option2": "12,000 m",
+    "option3": "1,200 m",
+    "option4": "120 m",
+    "ans": 2,
+    "definition": "Since 1 kilometer = 1,000 meters, 12 x 1,000 = 12,000 m."
+  },
+  {
+    "question": "How many kilometers equal 2,000 meters?",
+    "option1": "2 km",
+    "option2": "200 km",
+    "option3": "7 km",
+    "option4": "20 km",
+    "ans": 1,
+    "definition": "Divide meters by 1,000: 2,000 ÷ 1,000 = 2 km."
+  },
+  {
+    "question": "How many kilometers equal 4,000 meters?",
+    "option1": "9 km",
+    "option2": "40 km",
+    "option3": "400 km",
+    "option4": "4 km",
+    "ans": 4,
+    "definition": "Divide meters by 1,000: 4,000 ÷ 1,000 = 4 km."
+  },
+  {
+    "question": "How many kilometers equal 5,000 meters?",
+    "option1": "50 km",
+    "option2": "10 km",
+    "option3": "500 km",
+    "option4": "5 km",
+    "ans": 4,
+    "definition": "Divide meters by 1,000: 5,000 ÷ 1,000 = 5 km."
+  },
+  {
+    "question": "How many kilometers equal 7,000 meters?",
+    "option1": "7 km",
+    "option2": "70 km",
+    "option3": "12 km",
+    "option4": "700 km",
+    "ans": 1,
+    "definition": "Divide meters by 1,000: 7,000 ÷ 1,000 = 7 km."
+  },
+  {
+    "question": "How many kilometers equal 9,000 meters?",
+    "option1": "900 km",
+    "option2": "14 km",
+    "option3": "9 km",
+    "option4": "90 km",
+    "ans": 3,
+    "definition": "Divide meters by 1,000: 9,000 ÷ 1,000 = 9 km."
+  },
+  {
+    "question": "How many centimeters are in half (0.5) of a meter?",
+    "option1": "500 cm",
+    "option2": "50 cm",
+    "option3": "5 cm",
+    "option4": "25 cm",
+    "ans": 2,
+    "definition": "Since 1 meter = 100 cm, half of 100 cm is 50 cm."
+  },
+  {
+    "question": "How many meters are in half (0.5) of a kilometer?",
+    "option1": "500 m",
+    "option2": "5,000 m",
+    "option3": "250 m",
+    "option4": "50 m",
+    "ans": 1,
+    "definition": "Since 1 kilometer = 1,000 meters, half a kilometer is 500 meters."
+  },
+  {
+    "question": "How many centimeters are in 1.5 meters?",
+    "option1": "1,500 cm",
+    "option2": "150 cm",
+    "option3": "105 cm",
+    "option4": "15 cm",
+    "ans": 2,
+    "definition": "1 meter is 100 cm and 0.5 meter is 50 cm, so 100 + 50 = 150 cm."
+  },
+  {
+    "question": "How many centimeters are in 2 meters and 35 centimeters?",
+    "option1": "325 cm",
+    "option2": "55 cm",
+    "option3": "235 cm",
+    "option4": "2,035 cm",
+    "ans": 3,
+    "definition": "2 meters = 200 cm, and 200 cm + 35 cm = 235 cm."
+  },
+  {
+    "question": "How many inches are in 1 foot?",
+    "option1": "10 inches",
+    "option2": "18 inches",
+    "option3": "24 inches",
+    "option4": "12 inches",
+    "ans": 4,
+    "definition": "Since 1 foot = 12 inches, 1 x 12 = 12 inches."
+  },
+  {
+    "question": "How many inches are in 2 feet?",
+    "option1": "30 inches",
+    "option2": "24 inches",
+    "option3": "36 inches",
+    "option4": "20 inches",
+    "ans": 2,
+    "definition": "Since 1 foot = 12 inches, 2 x 12 = 24 inches."
+  },
+  {
+    "question": "How many inches are in 3 feet?",
+    "option1": "48 inches",
+    "option2": "42 inches",
+    "option3": "36 inches",
+    "option4": "30 inches",
+    "ans": 3,
+    "definition": "Since 1 foot = 12 inches, 3 x 12 = 36 inches."
+  },
+  {
+    "question": "How many inches are in 4 feet?",
+    "option1": "48 inches",
+    "option2": "60 inches",
+    "option3": "54 inches",
+    "option4": "40 inches",
+    "ans": 1,
+    "definition": "Since 1 foot = 12 inches, 4 x 12 = 48 inches."
+  },
+  {
+    "question": "How many inches are in 5 feet?",
+    "option1": "72 inches",
+    "option2": "66 inches",
+    "option3": "50 inches",
+    "option4": "60 inches",
+    "ans": 4,
+    "definition": "Since 1 foot = 12 inches, 5 x 12 = 60 inches."
+  },
+  {
+    "question": "How many inches are in 6 feet?",
+    "option1": "78 inches",
+    "option2": "72 inches",
+    "option3": "84 inches",
+    "option4": "60 inches",
+    "ans": 2,
+    "definition": "Since 1 foot = 12 inches, 6 x 12 = 72 inches."
+  },
+  {
+    "question": "How many inches are in 7 feet?",
+    "option1": "84 inches",
+    "option2": "70 inches",
+    "option3": "96 inches",
+    "option4": "90 inches",
+    "ans": 1,
+    "definition": "Since 1 foot = 12 inches, 7 x 12 = 84 inches."
+  },
+  {
+    "question": "How many inches are in 8 feet?",
+    "option1": "108 inches",
+    "option2": "80 inches",
+    "option3": "102 inches",
+    "option4": "96 inches",
+    "ans": 4,
+    "definition": "Since 1 foot = 12 inches, 8 x 12 = 96 inches."
+  },
+  {
+    "question": "How many inches are in 10 feet?",
+    "option1": "100 inches",
+    "option2": "132 inches",
+    "option3": "120 inches",
+    "option4": "126 inches",
+    "ans": 3,
+    "definition": "Since 1 foot = 12 inches, 10 x 12 = 120 inches."
+  },
+  {
+    "question": "How many feet equal 24 inches?",
+    "option1": "6 feet",
+    "option2": "3 feet",
+    "option3": "2 feet",
+    "option4": "5 feet",
+    "ans": 3,
+    "definition": "Divide inches by 12: 24 ÷ 12 = 2 feet."
+  },
+  {
+    "question": "How many feet equal 36 inches?",
+    "option1": "3 feet",
+    "option2": "8 feet",
+    "option3": "6 feet",
+    "option4": "4 feet",
+    "ans": 1,
+    "definition": "Divide inches by 12: 36 ÷ 12 = 3 feet."
+  },
+  {
+    "question": "How many feet equal 48 inches?",
+    "option1": "10 feet",
+    "option2": "4 feet",
+    "option3": "5 feet",
+    "option4": "7 feet",
+    "ans": 2,
+    "definition": "Divide inches by 12: 48 ÷ 12 = 4 feet."
+  },
+  {
+    "question": "How many feet equal 60 inches?",
+    "option1": "6 feet",
+    "option2": "8 feet",
+    "option3": "12 feet",
+    "option4": "5 feet",
+    "ans": 4,
+    "definition": "Divide inches by 12: 60 ÷ 12 = 5 feet."
+  },
+  {
+    "question": "How many feet equal 72 inches?",
+    "option1": "9 feet",
+    "option2": "14 feet",
+    "option3": "6 feet",
+    "option4": "7 feet",
+    "ans": 3,
+    "definition": "Divide inches by 12: 72 ÷ 12 = 6 feet."
+  },
+  {
+    "question": "How many feet are in 1 yard?",
+    "option1": "3 feet",
+    "option2": "12 feet",
+    "option3": "5 feet",
+    "option4": "8 feet",
+    "ans": 1,
+    "definition": "Since 1 yard = 3 feet, 1 x 3 = 3 feet."
+  },
+  {
+    "question": "How many feet are in 2 yards?",
+    "option1": "11 feet",
+    "option2": "6 feet",
+    "option3": "24 feet",
+    "option4": "8 feet",
+    "ans": 2,
+    "definition": "Since 1 yard = 3 feet, 2 x 3 = 6 feet."
+  },
+  {
+    "question": "How many feet are in 3 yards?",
+    "option1": "36 feet",
+    "option2": "14 feet",
+    "option3": "11 feet",
+    "option4": "9 feet",
+    "ans": 4,
+    "definition": "Since 1 yard = 3 feet, 3 x 3 = 9 feet."
+  },
+  {
+    "question": "How many feet are in 4 yards?",
+    "option1": "14 feet",
+    "option2": "12 feet",
+    "option3": "17 feet",
+    "option4": "48 feet",
+    "ans": 2,
+    "definition": "Since 1 yard = 3 feet, 4 x 3 = 12 feet."
+  },
+  {
+    "question": "How many feet are in 5 yards?",
+    "option1": "15 feet",
+    "option2": "20 feet",
+    "option3": "60 feet",
+    "option4": "17 feet",
+    "ans": 1,
+    "definition": "Since 1 yard = 3 feet, 5 x 3 = 15 feet."
+  },
+  {
+    "question": "How many feet are in 6 yards?",
+    "option1": "72 feet",
+    "option2": "23 feet",
+    "option3": "20 feet",
+    "option4": "18 feet",
+    "ans": 4,
+    "definition": "Since 1 yard = 3 feet, 6 x 3 = 18 feet."
+  },
+  {
+    "question": "How many feet are in 8 yards?",
+    "option1": "29 feet",
+    "option2": "96 feet",
+    "option3": "24 feet",
+    "option4": "26 feet",
+    "ans": 3,
+    "definition": "Since 1 yard = 3 feet, 8 x 3 = 24 feet."
+  },
+  {
+    "question": "How many feet are in 10 yards?",
+    "option1": "30 feet",
+    "option2": "32 feet",
+    "option3": "35 feet",
+    "option4": "120 feet",
+    "ans": 1,
+    "definition": "Since 1 yard = 3 feet, 10 x 3 = 30 feet."
+  },
+  {
+    "question": "How many inches are in 1 yard?",
+    "option1": "24 inches",
+    "option2": "36 inches",
+    "option3": "48 inches",
+    "option4": "12 inches",
+    "ans": 2,
+    "definition": "Since 1 yard = 3 feet and each foot has 12 inches, 3 x 12 = 36 inches."
+  },
+  {
+    "question": "How many inches are in 2 yards?",
+    "option1": "36 inches",
+    "option2": "60 inches",
+    "option3": "72 inches",
+    "option4": "48 inches",
+    "ans": 3,
+    "definition": "Each yard is 36 inches, so 2 x 36 = 72 inches."
+  },
+  {
+    "question": "How many feet are in 1 mile?",
+    "option1": "1,000 feet",
+    "option2": "1,760 feet",
+    "option3": "10,000 feet",
+    "option4": "5,280 feet",
+    "ans": 4,
+    "definition": "One mile equals exactly 5,280 feet (or 1,760 yards)."
+  },
+  {
+    "question": "How many yards are in 1 mile?",
+    "option1": "1,000 yards",
+    "option2": "1,760 yards",
+    "option3": "5,280 yards",
+    "option4": "3,000 yards",
+    "ans": 2,
+    "definition": "Divide 5,280 feet by 3 feet per yard to get 1,760 yards in 1 mile."
+  },
+  {
+    "question": "How many grams are in 1 kilogram?",
+    "option1": "100 g",
+    "option2": "1,500 g",
+    "option3": "1,000 g",
+    "option4": "10 g",
+    "ans": 3,
+    "definition": "Since 1 kilogram = 1,000 grams, 1 x 1,000 = 1,000 g."
+  },
+  {
+    "question": "How many grams are in 2 kilograms?",
+    "option1": "2,000 g",
+    "option2": "2,500 g",
+    "option3": "20 g",
+    "option4": "200 g",
+    "ans": 1,
+    "definition": "Since 1 kilogram = 1,000 grams, 2 x 1,000 = 2,000 g."
+  },
+  {
+    "question": "How many grams are in 3 kilograms?",
+    "option1": "30 g",
+    "option2": "300 g",
+    "option3": "3,500 g",
+    "option4": "3,000 g",
+    "ans": 4,
+    "definition": "Since 1 kilogram = 1,000 grams, 3 x 1,000 = 3,000 g."
+  },
+  {
+    "question": "How many grams are in 4 kilograms?",
+    "option1": "4,500 g",
+    "option2": "40 g",
+    "option3": "4,000 g",
+    "option4": "400 g",
+    "ans": 3,
+    "definition": "Since 1 kilogram = 1,000 grams, 4 x 1,000 = 4,000 g."
+  },
+  {
+    "question": "How many grams are in 5 kilograms?",
+    "option1": "5,500 g",
+    "option2": "50 g",
+    "option3": "500 g",
+    "option4": "5,000 g",
+    "ans": 4,
+    "definition": "Since 1 kilogram = 1,000 grams, 5 x 1,000 = 5,000 g."
+  },
+  {
+    "question": "How many grams are in 6 kilograms?",
+    "option1": "6,500 g",
+    "option2": "6,000 g",
+    "option3": "600 g",
+    "option4": "60 g",
+    "ans": 2,
+    "definition": "Since 1 kilogram = 1,000 grams, 6 x 1,000 = 6,000 g."
+  },
+  {
+    "question": "How many grams are in 7 kilograms?",
+    "option1": "7,000 g",
+    "option2": "7,500 g",
+    "option3": "700 g",
+    "option4": "70 g",
+    "ans": 1,
+    "definition": "Since 1 kilogram = 1,000 grams, 7 x 1,000 = 7,000 g."
+  },
+  {
+    "question": "How many grams are in 8 kilograms?",
+    "option1": "8,000 g",
+    "option2": "8,500 g",
+    "option3": "800 g",
+    "option4": "80 g",
+    "ans": 1,
+    "definition": "Since 1 kilogram = 1,000 grams, 8 x 1,000 = 8,000 g."
+  },
+  {
+    "question": "How many grams are in 10 kilograms?",
+    "option1": "100 g",
+    "option2": "10,000 g",
+    "option3": "10,500 g",
+    "option4": "1,000 g",
+    "ans": 2,
+    "definition": "Since 1 kilogram = 1,000 grams, 10 x 1,000 = 10,000 g."
+  },
+  {
+    "question": "How many grams are in 15 kilograms?",
+    "option1": "150 g",
+    "option2": "15,500 g",
+    "option3": "1,500 g",
+    "option4": "15,000 g",
+    "ans": 4,
+    "definition": "Since 1 kilogram = 1,000 grams, 15 x 1,000 = 15,000 g."
+  },
+  {
+    "question": "Convert 2,000 grams into kilograms:",
+    "option1": "20 kg",
+    "option2": "6 kg",
+    "option3": "2 kg",
+    "option4": "200 kg",
+    "ans": 3,
+    "definition": "Divide grams by 1,000: 2,000 ÷ 1,000 = 2 kg."
+  },
+  {
+    "question": "Convert 3,000 grams into kilograms:",
+    "option1": "3 kg",
+    "option2": "7 kg",
+    "option3": "30 kg",
+    "option4": "300 kg",
+    "ans": 1,
+    "definition": "Divide grams by 1,000: 3,000 ÷ 1,000 = 3 kg."
+  },
+  {
+    "question": "Convert 5,000 grams into kilograms:",
+    "option1": "500 kg",
+    "option2": "9 kg",
+    "option3": "5 kg",
+    "option4": "50 kg",
+    "ans": 3,
+    "definition": "Divide grams by 1,000: 5,000 ÷ 1,000 = 5 kg."
+  },
+  {
+    "question": "Convert 8,000 grams into kilograms:",
+    "option1": "12 kg",
+    "option2": "8 kg",
+    "option3": "800 kg",
+    "option4": "80 kg",
+    "ans": 2,
+    "definition": "Divide grams by 1,000: 8,000 ÷ 1,000 = 8 kg."
+  },
+  {
+    "question": "Convert 12,000 grams into kilograms:",
+    "option1": "120 kg",
+    "option2": "1200 kg",
+    "option3": "16 kg",
+    "option4": "12 kg",
+    "ans": 4,
+    "definition": "Divide grams by 1,000: 12,000 ÷ 1,000 = 12 kg."
+  },
+  {
+    "question": "How many grams are in half (0.5) of a kilogram?",
+    "option1": "5,000 g",
+    "option2": "50 g",
+    "option3": "500 g",
+    "option4": "250 g",
+    "ans": 3,
+    "definition": "Half of 1,000 grams is 500 grams."
+  },
+  {
+    "question": "How many grams are in a quarter (1/4) of a kilogram?",
+    "option1": "250 g",
+    "option2": "750 g",
+    "option3": "500 g",
+    "option4": "25 g",
+    "ans": 1,
+    "definition": "One-fourth of 1,000 grams is 1,000 ÷ 4 = 250 grams."
+  },
+  {
+    "question": "How many kilograms are in 1 metric ton?",
+    "option1": "100 kg",
+    "option2": "1,000 kg",
+    "option3": "2,000 kg",
+    "option4": "500 kg",
+    "ans": 2,
+    "definition": "One metric ton (tonne) equals 1,000 kilograms."
+  },
+  {
+    "question": "How many ounces are in 1 pound?",
+    "option1": "10 oz",
+    "option2": "24 oz",
+    "option3": "12 oz",
+    "option4": "16 oz",
+    "ans": 4,
+    "definition": "Since 1 pound = 16 ounces, 1 x 16 = 16 ounces."
+  },
+  {
+    "question": "How many ounces are in 2 pounds?",
+    "option1": "24 oz",
+    "option2": "32 oz",
+    "option3": "20 oz",
+    "option4": "40 oz",
+    "ans": 2,
+    "definition": "Since 1 pound = 16 ounces, 2 x 16 = 32 ounces."
+  },
+  {
+    "question": "How many ounces are in 3 pounds?",
+    "option1": "30 oz",
+    "option2": "36 oz",
+    "option3": "56 oz",
+    "option4": "48 oz",
+    "ans": 4,
+    "definition": "Since 1 pound = 16 ounces, 3 x 16 = 48 ounces."
+  },
+  {
+    "question": "How many ounces are in 4 pounds?",
+    "option1": "72 oz",
+    "option2": "48 oz",
+    "option3": "64 oz",
+    "option4": "40 oz",
+    "ans": 3,
+    "definition": "Since 1 pound = 16 ounces, 4 x 16 = 64 ounces."
+  },
+  {
+    "question": "How many ounces are in 5 pounds?",
+    "option1": "80 oz",
+    "option2": "88 oz",
+    "option3": "60 oz",
+    "option4": "50 oz",
+    "ans": 1,
+    "definition": "Since 1 pound = 16 ounces, 5 x 16 = 80 ounces."
+  },
+  {
+    "question": "How many ounces are in half (1/2) of a pound?",
+    "option1": "4 ounces",
+    "option2": "12 ounces",
+    "option3": "6 ounces",
+    "option4": "8 ounces",
+    "ans": 4,
+    "definition": "Since 1 pound = 16 ounces, half a pound is 16 ÷ 2 = 8 ounces."
+  },
+  {
+    "question": "How many pounds are in 1 US ton?",
+    "option1": "1,000 pounds",
+    "option2": "2,000 pounds",
+    "option3": "5,280 pounds",
+    "option4": "500 pounds",
+    "ans": 2,
+    "definition": "One US short ton equals 2,000 pounds—roughly the weight of a small car!"
+  },
+  {
+    "question": "How many milliliters are in 1 liter?",
+    "option1": "10 mL",
+    "option2": "100 mL",
+    "option3": "1,000 mL",
+    "option4": "1,250 mL",
+    "ans": 3,
+    "definition": "Since 1 liter = 1,000 milliliters, 1 x 1,000 = 1,000 mL."
+  },
+  {
+    "question": "How many milliliters are in 2 liters?",
+    "option1": "2,000 mL",
+    "option2": "200 mL",
+    "option3": "20 mL",
+    "option4": "2,250 mL",
+    "ans": 1,
+    "definition": "Since 1 liter = 1,000 milliliters, 2 x 1,000 = 2,000 mL."
+  },
+  {
+    "question": "How many milliliters are in 3 liters?",
+    "option1": "30 mL",
+    "option2": "3,000 mL",
+    "option3": "300 mL",
+    "option4": "3,250 mL",
+    "ans": 2,
+    "definition": "Since 1 liter = 1,000 milliliters, 3 x 1,000 = 3,000 mL."
+  },
+  {
+    "question": "How many milliliters are in 4 liters?",
+    "option1": "4,000 mL",
+    "option2": "4,250 mL",
+    "option3": "400 mL",
+    "option4": "40 mL",
+    "ans": 1,
+    "definition": "Since 1 liter = 1,000 milliliters, 4 x 1,000 = 4,000 mL."
+  },
+  {
+    "question": "How many milliliters are in 5 liters?",
+    "option1": "5,250 mL",
+    "option2": "50 mL",
+    "option3": "500 mL",
+    "option4": "5,000 mL",
+    "ans": 4,
+    "definition": "Since 1 liter = 1,000 milliliters, 5 x 1,000 = 5,000 mL."
+  },
+  {
+    "question": "How many milliliters are in 6 liters?",
+    "option1": "60 mL",
+    "option2": "6,250 mL",
+    "option3": "6,000 mL",
+    "option4": "600 mL",
+    "ans": 3,
+    "definition": "Since 1 liter = 1,000 milliliters, 6 x 1,000 = 6,000 mL."
+  },
+  {
+    "question": "How many milliliters are in 7 liters?",
+    "option1": "7,000 mL",
+    "option2": "70 mL",
+    "option3": "7,250 mL",
+    "option4": "700 mL",
+    "ans": 1,
+    "definition": "Since 1 liter = 1,000 milliliters, 7 x 1,000 = 7,000 mL."
+  },
+  {
+    "question": "How many milliliters are in 9 liters?",
+    "option1": "90 mL",
+    "option2": "9,000 mL",
+    "option3": "900 mL",
+    "option4": "9,250 mL",
+    "ans": 2,
+    "definition": "Since 1 liter = 1,000 milliliters, 9 x 1,000 = 9,000 mL."
+  },
+  {
+    "question": "How many milliliters are in 10 liters?",
+    "option1": "1,000 mL",
+    "option2": "100 mL",
+    "option3": "10,000 mL",
+    "option4": "10,250 mL",
+    "ans": 3,
+    "definition": "Since 1 liter = 1,000 milliliters, 10 x 1,000 = 10,000 mL."
+  },
+  {
+    "question": "How many liters equal 2,000 milliliters?",
+    "option1": "200 L",
+    "option2": "20 L",
+    "option3": "4 L",
+    "option4": "2 L",
+    "ans": 4,
+    "definition": "Divide milliliters by 1,000: 2,000 ÷ 1,000 = 2 L."
+  },
+  {
+    "question": "How many liters equal 4,000 milliliters?",
+    "option1": "400 L",
+    "option2": "6 L",
+    "option3": "4 L",
+    "option4": "40 L",
+    "ans": 3,
+    "definition": "Divide milliliters by 1,000: 4,000 ÷ 1,000 = 4 L."
+  },
+  {
+    "question": "How many liters equal 6,000 milliliters?",
+    "option1": "8 L",
+    "option2": "60 L",
+    "option3": "600 L",
+    "option4": "6 L",
+    "ans": 4,
+    "definition": "Divide milliliters by 1,000: 6,000 ÷ 1,000 = 6 L."
+  },
+  {
+    "question": "How many liters equal 8,000 milliliters?",
+    "option1": "8 L",
+    "option2": "10 L",
+    "option3": "80 L",
+    "option4": "800 L",
+    "ans": 1,
+    "definition": "Divide milliliters by 1,000: 8,000 ÷ 1,000 = 8 L."
+  },
+  {
+    "question": "How many milliliters are in half (0.5) of a liter?",
+    "option1": "250 mL",
+    "option2": "500 mL",
+    "option3": "100 mL",
+    "option4": "50 mL",
+    "ans": 2,
+    "definition": "Half of 1,000 mL is 500 mL—about the size of a standard water bottle!"
+  },
+  {
+    "question": "How many milliliters are in a quarter (1/4) of a liter?",
+    "option1": "500 mL",
+    "option2": "25 mL",
+    "option3": "250 mL",
+    "option4": "100 mL",
+    "ans": 3,
+    "definition": "One-fourth of 1,000 mL is 250 mL."
+  },
+  {
+    "question": "How many cups are in 1 pint?",
+    "option1": "2 cups",
+    "option2": "8 cups",
+    "option3": "4 cups",
+    "option4": "16 cups",
+    "ans": 1,
+    "definition": "Remember: 2 cups = 1 pint, 2 pints = 1 quart, and 4 quarts = 1 gallon!"
+  },
+  {
+    "question": "How many pints are in 1 quart?",
+    "option1": "4 pints",
+    "option2": "2 pints",
+    "option3": "8 pints",
+    "option4": "6 pints",
+    "ans": 2,
+    "definition": "Two pints fill 1 quart (which equals 4 cups)."
+  },
+  {
+    "question": "How many cups are in 1 quart?",
+    "option1": "2 cups",
+    "option2": "8 cups",
+    "option3": "16 cups",
+    "option4": "4 cups",
+    "ans": 4,
+    "definition": "Since 1 quart = 2 pints and each pint = 2 cups, 1 quart = 4 cups!"
+  },
+  {
+    "question": "How many quarts are in 1 gallon?",
+    "option1": "4 quarts",
+    "option2": "8 quarts",
+    "option3": "2 quarts",
+    "option4": "16 quarts",
+    "ans": 1,
+    "definition": "'Quart' sounds like 'quarter' (one-fourth)—so 4 quarts make 1 gallon!"
+  },
+  {
+    "question": "How many pints are in 1 gallon?",
+    "option1": "2 pints",
+    "option2": "4 pints",
+    "option3": "8 pints",
+    "option4": "16 pints",
+    "ans": 3,
+    "definition": "Since 1 gallon = 4 quarts and each quart = 2 pints, 4 x 2 = 8 pints!"
+  },
+  {
+    "question": "How many cups are in 1 gallon?",
+    "option1": "4 cups",
+    "option2": "16 cups",
+    "option3": "32 cups",
+    "option4": "8 cups",
+    "ans": 2,
+    "definition": "1 gallon = 4 quarts = 8 pints = 16 cups!"
+  },
+  {
+    "question": "How many quarts are in 2 gallons?",
+    "option1": "4 quarts",
+    "option2": "10 quarts",
+    "option3": "16 quarts",
+    "option4": "8 quarts",
+    "ans": 4,
+    "definition": "Since 1 gallon = 4 quarts, 2 x 4 = 8 quarts."
+  },
+  {
+    "question": "How many quarts are in 3 gallons?",
+    "option1": "12 quarts",
+    "option2": "24 quarts",
+    "option3": "14 quarts",
+    "option4": "6 quarts",
+    "ans": 1,
+    "definition": "Since 1 gallon = 4 quarts, 3 x 4 = 12 quarts."
+  },
+  {
+    "question": "How many quarts are in 4 gallons?",
+    "option1": "32 quarts",
+    "option2": "8 quarts",
+    "option3": "18 quarts",
+    "option4": "16 quarts",
+    "ans": 4,
+    "definition": "Since 1 gallon = 4 quarts, 4 x 4 = 16 quarts."
+  },
+  {
+    "question": "How many quarts are in 5 gallons?",
+    "option1": "10 quarts",
+    "option2": "20 quarts",
+    "option3": "22 quarts",
+    "option4": "40 quarts",
+    "ans": 2,
+    "definition": "Since 1 gallon = 4 quarts, 5 x 4 = 20 quarts."
+  },
+  {
+    "question": "How many fluid ounces are in 1 standard measuring cup?",
+    "option1": "16 fluid ounces",
+    "option2": "4 fluid ounces",
+    "option3": "8 fluid ounces",
+    "option4": "12 fluid ounces",
+    "ans": 3,
+    "definition": "One US cup holds 8 fluid ounces."
+  },
+  {
+    "question": "How many teaspoons equal 1 tablespoon in cooking?",
+    "option1": "2 teaspoons",
+    "option2": "4 teaspoons",
+    "option3": "3 teaspoons",
+    "option4": "6 teaspoons",
+    "ans": 3,
+    "definition": "In kitchen measuring spoons, 3 teaspoons equal 1 tablespoon."
+  },
+  {
+    "question": "At what temperature does pure water freeze on the CELSIUS scale?",
+    "option1": "-10°C",
+    "option2": "0°C",
+    "option3": "32°C",
+    "option4": "100°C",
+    "ans": 2,
+    "definition": "On the Celsius scale, pure water freezes at 0°C and boils at 100°C."
+  },
+  {
+    "question": "At what temperature does pure water boil on the CELSIUS scale (at sea level)?",
+    "option1": "50°C",
+    "option2": "212°C",
+    "option3": "0°C",
+    "option4": "100°C",
+    "ans": 4,
+    "definition": "Water boils at 100°C on the Celsius thermometer."
+  },
+  {
+    "question": "At what temperature does pure water freeze on the FAHRENHEIT scale?",
+    "option1": "32°F",
+    "option2": "100°F",
+    "option3": "0°F",
+    "option4": "212°F",
+    "ans": 1,
+    "definition": "On the Fahrenheit scale, water freezes into ice at 32°F."
+  },
+  {
+    "question": "At what temperature does pure water boil on the FAHRENHEIT scale (at sea level)?",
+    "option1": "212°F",
+    "option2": "100°F",
+    "option3": "32°F",
+    "option4": "180°F",
+    "ans": 1,
+    "definition": "On the Fahrenheit scale, water boils at 212°F (180 degrees above freezing!)."
+  },
+  {
+    "question": "What is normal healthy human body temperature on the Fahrenheit scale?",
+    "option1": "About 37°F",
+    "option2": "About 120°F",
+    "option3": "About 72°F",
+    "option4": "About 98.6°F",
+    "ans": 4,
+    "definition": "Normal human body temperature is about 98.6°F (37°C)."
+  },
+  {
+    "question": "About what is a comfortable indoor room temperature?",
+    "option1": "Around 45°C (113°F)",
+    "option2": "Around 20°C to 22°C (68°F to 72°F)",
+    "option3": "Around 100°C (212°F)",
+    "option4": "Around 0°C (32°F)",
+    "ans": 2,
+    "definition": "Most homes and classrooms feel comfortable around 20°C–22°C (68°F–72°F)."
+  },
+  {
+    "question": "If morning temperature is 14°C and afternoon temperature rises to 23°C, how many degrees warmer did it get?",
+    "option1": "7°C warmer",
+    "option2": "37°C warmer",
+    "option3": "9°C warmer",
+    "option4": "11°C warmer",
+    "ans": 3,
+    "definition": "Subtract the cooler temperature from the warmer temperature: 23 - 14 = 9°C."
+  },
+  {
+    "question": "If the thermometer drops from 45°F at noon to 28°F at midnight, how many degrees did the temperature fall?",
+    "option1": "13°F",
+    "option2": "73°F",
+    "option3": "23°F",
+    "option4": "17°F",
+    "ans": 4,
+    "definition": "45°F - 28°F = 17°F drop—and 28°F is below freezing!"
+  },
+  {
+    "question": "If it is -3°C outside and warms up by 8°C, what is the new temperature?",
+    "option1": "5°C",
+    "option2": "11°C",
+    "option3": "4°C",
+    "option4": "-11°C",
+    "ans": 1,
+    "definition": "Starting at -3°C, adding 3°C reaches 0°C, and adding 5°C more reaches 5°C!"
+  },
+  {
+    "question": "Which temperature would make a snowy winter day where puddles freeze solid?",
+    "option1": "25°C (77°F)",
+    "option2": "35°C (95°F)",
+    "option3": "-4°C (25°F)",
+    "option4": "15°C (59°F)",
+    "ans": 3,
+    "definition": "Since water freezes at 0°C (32°F), -4°C (25°F) is cold enough for snow and ice!"
+  },
+  {
+    "question": "Which temperature describes a hot summer beach day?",
+    "option1": "-5°C (23°F)",
+    "option2": "34°C (93°F)",
+    "option3": "2°C (36°F)",
+    "option4": "10°C (50°F)",
+    "ans": 2,
+    "definition": "At 34°C (93°F), the air is hot—great weather for swimming and shade!"
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring a short straight line or a pencil on your desk?",
+    "option1": "A measuring cup",
+    "option2": "A ruler",
+    "option3": "A thermometer",
+    "option4": "A balance scale",
+    "ans": 2,
+    "definition": "A ruler measures short lengths in inches and centimeters."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring your weight or how heavy a pumpkin is?",
+    "option1": "A graduated cylinder",
+    "option2": "A stopwatch",
+    "option3": "A scale",
+    "option4": "A ruler",
+    "ans": 3,
+    "definition": "Scales measure weight or mass in pounds, ounces, grams, or kilograms."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring how hot or cold soup or the outdoor air is?",
+    "option1": "A thermometer",
+    "option2": "A measuring tape",
+    "option3": "A barometer",
+    "option4": "A compass",
+    "ans": 1,
+    "definition": "A thermometer measures temperature in degrees Celsius (°C) or Fahrenheit (°F)."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring one cup of milk or flour for baking pancakes?",
+    "option1": "A protractor",
+    "option2": "A meter stick",
+    "option3": "A bathroom scale",
+    "option4": "A measuring cup",
+    "ans": 4,
+    "definition": "Measuring cups measure liquid or dry cooking ingredients in cups, ounces, or milliliters."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring the curved waist of a teddy bear or the length around a tree trunk?",
+    "option1": "A thermometer",
+    "option2": "A teaspoon",
+    "option3": "A flexible tape measure",
+    "option4": "A wooden ruler",
+    "ans": 3,
+    "definition": "A flexible tape measure bends smoothly around curved objects and long distances."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring exactly how many seconds it takes a runner to finish a 100-meter sprint?",
+    "option1": "A calendar",
+    "option2": "A balance scale",
+    "option3": "A thermometer",
+    "option4": "A stopwatch",
+    "ans": 4,
+    "definition": "A stopwatch measures short elapsed times down to fractions of a second."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring how much rain fell in your backyard during a storm?",
+    "option1": "A wind vane",
+    "option2": "A rain gauge",
+    "option3": "A thermometer",
+    "option4": "A ruler only on a wall",
+    "ans": 2,
+    "definition": "A rain gauge collects falling rainwater in a marked tube to measure rainfall depth in mm or inches."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring the exact number of degrees inside a triangle's corner?",
+    "option1": "A protractor",
+    "option2": "A yardstick",
+    "option3": "A compass",
+    "option4": "A kitchen scale",
+    "ans": 1,
+    "definition": "A protractor is a half-circle tool used to measure angles in degrees."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring small amounts like 1/2 teaspoon of vanilla extract for cookies?",
+    "option1": "A gallon jug",
+    "option2": "A bathroom scale",
+    "option3": "Measuring spoons",
+    "option4": "A yardstick",
+    "ans": 3,
+    "definition": "Measuring spoons accurately measure tiny baking quantities like teaspoons and tablespoons."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring exact milliliters of water in a science lab experiment?",
+    "option1": "A balance scale",
+    "option2": "A graduated cylinder",
+    "option3": "A coffee mug",
+    "option4": "A tape measure",
+    "ans": 2,
+    "definition": "Graduated cylinders have fine milliliter markings on a tall narrow tube for accurate liquid volume."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring comparing the mass of a rock against standard gram weights?",
+    "option1": "A stopwatch",
+    "option2": "A thermometer",
+    "option3": "A protractor",
+    "option4": "A pan balance scale",
+    "ans": 4,
+    "definition": "A two-pan balance scale tips level when both pans hold the exact same mass."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring how many miles or kilometers a car has driven on a road trip?",
+    "option1": "An odometer",
+    "option2": "A barometer",
+    "option3": "A speedometer",
+    "option4": "A thermometer",
+    "ans": 1,
+    "definition": "The dashboard odometer tracks total distance traveled, while the speedometer shows current speed."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring how fast a car is currently moving (in mph or km/h)?",
+    "option1": "An odometer",
+    "option2": "A compass",
+    "option3": "A rain gauge",
+    "option4": "A speedometer",
+    "ans": 4,
+    "definition": "A speedometer displays your vehicle's speed in miles per hour or kilometers per hour."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring the width of a classroom door or whiteboard?",
+    "option1": "A thermometer",
+    "option2": "A meter stick (or yardstick)",
+    "option3": "A 6-inch pocket ruler",
+    "option4": "A tablespoon",
+    "ans": 2,
+    "definition": "A meter stick (100 cm) or yardstick (36 in) quickly measures objects around 1 meter wide."
+  },
+  {
+    "question": "Which measuring tool is BEST for measuring wind speed outdoors during a weather study?",
+    "option1": "A rain gauge",
+    "option2": "A scale",
+    "option3": "An anemometer",
+    "option4": "A thermometer",
+    "ans": 3,
+    "definition": "An anemometer has spinning cups that measure how fast the wind is blowing."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the thickness of a dime or coin?",
+    "option1": "Millimeters (mm)",
+    "option2": "Meters (m)",
+    "option3": "Miles (mi)",
+    "option4": "Kilometers (km)",
+    "ans": 1,
+    "definition": "A dime is tiny—only about 1.35 millimeters thick!"
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the length of an eraser or crayon?",
+    "option1": "Kilometers (km)",
+    "option2": "Centimeters (cm)",
+    "option3": "Liters (L)",
+    "option4": "Tons",
+    "ans": 2,
+    "definition": "Small everyday objects like crayons and erasers are best measured in centimeters or inches."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the height of a classroom doorway?",
+    "option1": "Kilometers (km)",
+    "option2": "Millimeters (mm)",
+    "option3": "Meters (m) or feet",
+    "option4": "Milliliters (mL)",
+    "ans": 3,
+    "definition": "Doorways are roughly 2 meters (about 6.5 to 7 feet) tall."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the driving distance between two cities?",
+    "option1": "Millimeters (mm)",
+    "option2": "Inches (in)",
+    "option3": "Centimeters (cm)",
+    "option4": "Kilometers (km) or miles",
+    "ans": 4,
+    "definition": "Long travel distances across towns and countries are measured in kilometers or miles."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the mass of a single strawberry or paperclip?",
+    "option1": "Grams (g)",
+    "option2": "Tons",
+    "option3": "Kilometers (km)",
+    "option4": "Kilograms (kg)",
+    "ans": 1,
+    "definition": "Light items are measured in grams (a strawberry is around 12–18 grams)."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the mass of a big dog or a heavy backpack?",
+    "option1": "Kilograms (kg) or pounds",
+    "option2": "Milligrams (mg)",
+    "option3": "Milliliters (mL)",
+    "option4": "Centimeters (cm)",
+    "ans": 1,
+    "definition": "Heavier people, pets, and bags are measured in kilograms or pounds."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the weight of a giant African elephant or school bus?",
+    "option1": "Grams (g)",
+    "option2": "Tons",
+    "option3": "Ounces (oz)",
+    "option4": "Milligrams (mg)",
+    "ans": 2,
+    "definition": "Huge objects weighing thousands of pounds or kilograms are measured in tons."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the amount of medicine in a small spoonful?",
+    "option1": "Gallons (gal)",
+    "option2": "Kilograms (kg)",
+    "option3": "Liters (L)",
+    "option4": "Milliliters (mL)",
+    "ans": 4,
+    "definition": "Tiny amounts of liquid like a 5 mL spoonful are measured in milliliters."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the capacity of a large family-size soda bottle or milk jug?",
+    "option1": "Grams (g)",
+    "option2": "Millimeters (mm)",
+    "option3": "Liters (L) or gallons",
+    "option4": "Degrees (°C)",
+    "ans": 3,
+    "definition": "Drink bottles and milk jugs are measured in liters, quarts, or gallons."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the amount of water in a backyard swimming pool?",
+    "option1": "Ounces (oz)",
+    "option2": "Teaspoons (tsp)",
+    "option3": "Liters (L) or gallons",
+    "option4": "Millimeters (mm)",
+    "ans": 3,
+    "definition": "Even though pools hold thousands of them, liters or gallons measure large liquid volumes."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the length of a swimming pool race?",
+    "option1": "Grams (g)",
+    "option2": "Liters (L)",
+    "option3": "Millimeters (mm)",
+    "option4": "Meters (m)",
+    "ans": 4,
+    "definition": "Standard Olympic swimming pools are 50 meters long!"
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the mass of a tiny ant?",
+    "option1": "Pounds (lb)",
+    "option2": "Milligrams (mg)",
+    "option3": "Tons",
+    "option4": "Kilograms (kg)",
+    "ans": 2,
+    "definition": "Tiny insects weigh only a few milligrams (1/1,000 of a gram each)!"
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the height of a tall oak tree?",
+    "option1": "Meters (m) or feet",
+    "option2": "Millimeters (mm)",
+    "option3": "Milliliters (mL)",
+    "option4": "Miles (mi)",
+    "ans": 1,
+    "definition": "Trees are typically 10 to 30 meters (30 to 100 feet) tall."
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the length of a ladybug?",
+    "option1": "Kilometers (km)",
+    "option2": "Millimeters (mm)",
+    "option3": "Yards (yd)",
+    "option4": "Meters (m)",
+    "ans": 2,
+    "definition": "A ladybug is under 1 cm long—about 5 to 8 millimeters!"
+  },
+  {
+    "question": "Which unit is MOST reasonable to measure the amount of juice in a single juice box?",
+    "option1": "Milliliters (mL) or fluid ounces",
+    "option2": "Kilograms (kg)",
+    "option3": "Meters (m)",
+    "option4": "Gallons (gal)",
+    "ans": 1,
+    "definition": "A typical kid's juice box holds around 200 mL (about 6.75 fl oz)."
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 1 meter or 90 centimeters?",
+    "option1": "They are equal",
+    "option2": "Cannot be compared",
+    "option3": "1 meter",
+    "option4": "90 centimeters",
+    "ans": 3,
+    "definition": "1 meter = 100 cm, which is greater than 90 cm."
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 2 kilometers or 1,500 meters?",
+    "option1": "They are equal",
+    "option2": "1,500 meters",
+    "option3": "Cannot be compared",
+    "option4": "2 kilometers",
+    "ans": 4,
+    "definition": "2 kilometers = 2,000 meters, which is longer than 1,500 meters."
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 3 feet or 30 inches?",
+    "option1": "30 inches",
+    "option2": "3 feet",
+    "option3": "They are equal",
+    "option4": "Cannot be compared",
+    "ans": 2,
+    "definition": "3 feet = 3 x 12 = 36 inches, which is longer than 30 inches."
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 1 yard or 40 inches?",
+    "option1": "40 inches",
+    "option2": "1 yard",
+    "option3": "They are equal",
+    "option4": "Cannot be compared",
+    "ans": 1,
+    "definition": "1 yard = 36 inches, so 40 inches is longer!"
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 2 kilograms or 1,800 grams?",
+    "option1": "Cannot be compared",
+    "option2": "1,800 grams",
+    "option3": "They are equal",
+    "option4": "2 kilograms",
+    "ans": 4,
+    "definition": "2 kilograms = 2,000 grams, which is heavier than 1,800 grams."
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 1 pound or 20 ounces?",
+    "option1": "1 pound",
+    "option2": "They are equal",
+    "option3": "20 ounces",
+    "option4": "Cannot be compared",
+    "ans": 3,
+    "definition": "1 pound = 16 ounces, so 20 ounces is heavier!"
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 1 liter or 750 milliliters?",
+    "option1": "Cannot be compared",
+    "option2": "1 liter",
+    "option3": "They are equal",
+    "option4": "750 milliliters",
+    "ans": 2,
+    "definition": "1 liter = 1,000 mL, which holds more than 750 mL."
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 1 gallon or 3 quarts?",
+    "option1": "Cannot be compared",
+    "option2": "3 quarts",
+    "option3": "1 gallon",
+    "option4": "They are equal",
+    "ans": 3,
+    "definition": "1 gallon = 4 quarts, which is more than 3 quarts."
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 1 quart or 5 cups?",
+    "option1": "They are equal",
+    "option2": "Cannot be compared",
+    "option3": "1 quart",
+    "option4": "5 cups",
+    "ans": 4,
+    "definition": "1 quart = 4 cups, so 5 cups holds more!"
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 50 millimeters or 4 centimeters?",
+    "option1": "50 millimeters",
+    "option2": "4 centimeters",
+    "option3": "They are equal",
+    "option4": "Cannot be compared",
+    "ans": 1,
+    "definition": "4 cm = 40 mm, so 50 mm is longer!"
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 3 meters or 300 centimeters?",
+    "option1": "They are equal",
+    "option2": "3 meters",
+    "option3": "300 centimeters",
+    "option4": "Cannot be compared",
+    "ans": 1,
+    "definition": "Since 1 m = 100 cm, 3 m equals exactly 300 cm!"
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 2 pounds or 32 ounces?",
+    "option1": "Cannot be compared",
+    "option2": "2 pounds",
+    "option3": "32 ounces",
+    "option4": "They are equal",
+    "ans": 4,
+    "definition": "Since 1 lb = 16 oz, 2 lb equals exactly 32 oz!"
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 4 liters or 4,000 milliliters?",
+    "option1": "4 liters",
+    "option2": "Cannot be compared",
+    "option3": "They are equal",
+    "option4": "4,000 milliliters",
+    "ans": 3,
+    "definition": "Since 1 L = 1,000 mL, 4 L equals exactly 4,000 mL!"
+  },
+  {
+    "question": "Which amount is GREATER (or are they equal): 6 feet or 2 yards?",
+    "option1": "2 yards",
+    "option2": "They are equal",
+    "option3": "6 feet",
+    "option4": "Cannot be compared",
+    "ans": 2,
+    "definition": "Since 1 yard = 3 feet, 2 yards equals exactly 6 feet!"
+  },
+  {
+    "question": "A ribbon is 2 meters long. Maya cuts off 40 centimeters to wrap a gift. How many centimeters of ribbon are left?",
+    "option1": "160 cm",
+    "option2": "120 cm",
+    "option3": "140 cm",
+    "option4": "60 cm",
+    "ans": 1,
+    "definition": "Convert 2 meters to 200 cm, then subtract 40 cm: 200 - 40 = 160 cm."
+  },
+  {
+    "question": "A water pitcher holds 1 liter of lemonade. You pour 250 mL into one glass and 250 mL into another glass. How much lemonade stays in the pitcher?",
+    "option1": "750 mL",
+    "option2": "250 mL",
+    "option3": "500 mL",
+    "option4": "400 mL",
+    "ans": 3,
+    "definition": "1 liter = 1,000 mL. Poured out: 250 + 250 = 500 mL, leaving 1,000 - 500 = 500 mL."
+  },
+  {
+    "question": "A bag of apples has a mass of 1 kilogram, and a bag of oranges has a mass of 650 grams. What is their combined mass in grams?",
+    "option1": "750 g",
+    "option2": "1,650 g",
+    "option3": "1,065 g",
+    "option4": "651 g",
+    "ans": 2,
+    "definition": "1 kg = 1,000 g. Add 1,000 g + 650 g = 1,650 grams."
+  },
+  {
+    "question": "Leo is 4 feet 7 inches tall. How tall is Leo in total inches?",
+    "option1": "51 inches",
+    "option2": "47 inches",
+    "option3": "60 inches",
+    "option4": "55 inches",
+    "ans": 4,
+    "definition": "4 feet = 4 x 12 = 48 inches. Add 7 inches: 48 + 7 = 55 inches."
+  },
+  {
+    "question": "A jumping frog leaps 85 cm on its first jump and 115 cm on its second jump. How many METERS did the frog jump in total?",
+    "option1": "200 meters",
+    "option2": "1.5 meters",
+    "option3": "20 meters",
+    "option4": "2 meters",
+    "ans": 4,
+    "definition": "85 cm + 115 cm = 200 cm, and 200 cm ÷ 100 = 2 meters!"
+  },
+  {
+    "question": "Sara walks 600 meters to the library and then 400 meters to the park. How many KILOMETERS did she walk in total?",
+    "option1": "10 km",
+    "option2": "100 km",
+    "option3": "1 km",
+    "option4": "2 km",
+    "ans": 3,
+    "definition": "600 m + 400 m = 1,000 meters, which equals exactly 1 kilometer!"
+  },
+  {
+    "question": "A recipe needs 2 pints of milk, and you only have a 1-cup measuring cup. How many full cups of milk do you need?",
+    "option1": "8 cups",
+    "option2": "4 cups",
+    "option3": "6 cups",
+    "option4": "2 cups",
+    "ans": 2,
+    "definition": "Since 1 pint = 2 cups, 2 pints = 2 x 2 = 4 cups."
+  },
+  {
+    "question": "A puppy weighed 3 pounds last month and gained 8 ounces this month. How many ounces does the puppy weigh now?",
+    "option1": "56 ounces",
+    "option2": "64 ounces",
+    "option3": "38 ounces",
+    "option4": "48 ounces",
+    "ans": 1,
+    "definition": "3 pounds = 3 x 16 = 48 oz. Adding 8 oz gives 48 + 8 = 56 ounces."
+  },
+  {
+    "question": "A wooden plank is 1 yard long. If you saw off 12 inches, how many inches of plank remain?",
+    "option1": "18 inches",
+    "option2": "12 inches",
+    "option3": "36 inches",
+    "option4": "24 inches",
+    "ans": 4,
+    "definition": "1 yard = 36 inches. Subtract 12 inches: 36 - 12 = 24 inches (or 2 feet)."
+  },
+  {
+    "question": "A caterpillar crawls 4 centimeters every minute. How many MILLIMETERS does it crawl in 2 minutes?",
+    "option1": "40 mm",
+    "option2": "80 mm",
+    "option3": "120 mm",
+    "option4": "8 mm",
+    "ans": 2,
+    "definition": "In 2 minutes it crawls 4 x 2 = 8 cm, and 8 cm x 10 = 80 millimeters!"
+  },
+  {
+    "question": "A rectangular garden is 5 meters long and 3 meters wide. What is the distance all the way around its border (its perimeter)?",
+    "option1": "12 meters",
+    "option2": "8 meters",
+    "option3": "16 meters",
+    "option4": "15 meters",
+    "ans": 3,
+    "definition": "Perimeter = 5 + 3 + 5 + 3 = 16 meters."
+  },
+  {
+    "question": "A square tile has sides that are each 10 cm long. What is the perimeter of the tile?",
+    "option1": "40 cm",
+    "option2": "20 cm",
+    "option3": "30 cm",
+    "option4": "100 cm",
+    "ans": 1,
+    "definition": "A square has 4 equal sides: 4 x 10 cm = 40 cm."
+  },
+  {
+    "question": "A bookshelf is 90 cm wide, and a desk is 1.2 meters wide. Put side by side, how wide are they together in centimeters?",
+    "option1": "210 cm",
+    "option2": "91.2 cm",
+    "option3": "129 cm",
+    "option4": "190 cm",
+    "ans": 1,
+    "definition": "1.2 meters = 120 cm. Together: 90 cm + 120 cm = 210 cm."
+  },
+  {
+    "question": "You fill four 250-mL glasses with water from a pitcher. How many LITERS of water did you pour in total?",
+    "option1": "2 liters",
+    "option2": "4 liters",
+    "option3": "1 liter",
+    "option4": "0.5 liters",
+    "ans": 3,
+    "definition": "4 x 250 mL = 1,000 mL, which equals 1 liter!"
+  },
+  {
+    "question": "A 3-kilogram watermelon is cut into 6 equal slices. What is the mass of EACH slice in grams?",
+    "option1": "600 g",
+    "option2": "500 g",
+    "option3": "300 g",
+    "option4": "250 g",
+    "ans": 2,
+    "definition": "3 kg = 3,000 g. Divide by 6 slices: 3,000 ÷ 6 = 500 grams each."
+  },
+  {
+    "question": "A race track is 400 meters around. How many laps must a runner complete to run 2 kilometers?",
+    "option1": "10 laps",
+    "option2": "8 laps",
+    "option3": "4 laps",
+    "option4": "5 laps",
+    "ans": 4,
+    "definition": "2 km = 2,000 meters. Divide 2,000 ÷ 400 = 5 laps!"
+  },
+  {
+    "question": "An aquarium holds 2 gallons of water. If you fill it using a 1-quart pitcher, how many full pitchers will it take?",
+    "option1": "8 pitchers",
+    "option2": "4 pitchers",
+    "option3": "6 pitchers",
+    "option4": "16 pitchers",
+    "ans": 1,
+    "definition": "Since 1 gallon = 4 quarts, 2 gallons = 8 quarts (8 pitchers)!"
+  },
+  {
+    "question": "A 12-inch sub sandwich is cut into 4 equal pieces. How many inches long is each piece?",
+    "option1": "4 inches",
+    "option2": "2 inches",
+    "option3": "6 inches",
+    "option4": "3 inches",
+    "ans": 4,
+    "definition": "12 inches ÷ 4 pieces = 3 inches per piece."
+  },
+  {
+    "question": "A pencil starts at 18 cm long and wears down by 35 mm after weeks of writing. How many millimeters long is it now?",
+    "option1": "155 mm",
+    "option2": "145 mm",
+    "option3": "53 mm",
+    "option4": "175 mm",
+    "ans": 2,
+    "definition": "18 cm = 180 mm. Subtract 35 mm: 180 - 35 = 145 mm."
+  },
+  {
+    "question": "A baker uses 500 grams of flour for one loaf of bread. How many KILOGRAMS of flour are needed for 6 loaves?",
+    "option1": "6 kg",
+    "option2": "2 kg",
+    "option3": "3 kg",
+    "option4": "30 kg",
+    "ans": 3,
+    "definition": "6 x 500 g = 3,000 grams = 3 kilograms!"
+  },
+  {
+    "question": "What kind of unit is used to measure the AREA of a flat rectangle or room floor?",
+    "option1": "Linear units (like inches)",
+    "option2": "Square units (like square meters or square feet)",
+    "option3": "Degrees Celsius",
+    "option4": "Cubic units (like cubic meters)",
+    "ans": 2,
+    "definition": "Area measures how many 1x1 unit squares cover a flat surface—such as cm² or ft²."
+  },
+  {
+    "question": "What kind of unit is used to measure the VOLUME inside a solid box (length x width x height)?",
+    "option1": "Cubic units (like cubic centimeters or cubic feet)",
+    "option2": "Square units (like square inches)",
+    "option3": "Kilometers (km)",
+    "option4": "Grams (g)",
+    "ans": 1,
+    "definition": "Volume measures 3D space—how many 1x1x1 unit cubes fit inside a box!"
+  },
+  {
+    "question": "Which two major measurement systems are used around the world—one based on tens (meters, grams, liters) and one using inches, pounds, and gallons?",
+    "option1": "The Alphabet System and Number System",
+    "option2": "The Binary System and Decimal System",
+    "option3": "The Solar System and Lunar System",
+    "option4": "The Metric System and the US Customary (Imperial) System",
+    "ans": 4,
+    "definition": "Most countries use the decimal-based Metric System (SI), while the United States commonly uses US Customary units too."
+  },
+  {
+    "question": "Why is the Metric System especially easy for converting units?",
+    "option1": "It uses Roman numerals",
+    "option2": "It only has three units in total",
+    "option3": "Every unit increases or decreases by powers of 10 (10, 100, 1,000)",
+    "option4": "Every unit is divisible by 12",
+    "ans": 3,
+    "definition": "In the metric system, converting between mm, cm, m, and km simply shifts digits by 10, 100, or 1,000!"
+  },
+  {
+    "question": "How many millimeters are in 1 meter?",
+    "option1": "1,000 mm",
+    "option2": "100 mm",
+    "option3": "10 mm",
+    "option4": "10,000 mm",
+    "ans": 1,
+    "definition": "1 meter = 100 cm, and each cm = 10 mm, so 100 x 10 = 1,000 mm."
+  },
+  {
+    "question": "How many millimeters are in 3 meters?",
+    "option1": "300 mm",
+    "option2": "30,000 mm",
+    "option3": "30 mm",
+    "option4": "3,000 mm",
+    "ans": 4,
+    "definition": "Since 1 meter = 1,000 mm, 3 meters = 3,000 mm."
+  },
+  {
+    "question": "How many centimeters are in 10 meters?",
+    "option1": "10,000 cm",
+    "option2": "100 cm",
+    "option3": "1,000 cm",
+    "option4": "500 cm",
+    "ans": 3,
+    "definition": "10 meters x 100 cm/meter = 1,000 cm."
+  },
+  {
+    "question": "How many meters are in 2.5 kilometers?",
+    "option1": "250 m",
+    "option2": "2,500 m",
+    "option3": "2,050 m",
+    "option4": "25,000 m",
+    "ans": 2,
+    "definition": "2.5 x 1,000 = 2,500 meters."
+  },
+  {
+    "question": "How many grams are in 2.5 kilograms?",
+    "option1": "2,500 g",
+    "option2": "2,050 g",
+    "option3": "250 g",
+    "option4": "25,000 g",
+    "ans": 1,
+    "definition": "2.5 x 1,000 = 2,500 grams."
+  },
+  {
+    "question": "How many milliliters are in 2.5 liters?",
+    "option1": "25,000 mL",
+    "option2": "250 mL",
+    "option3": "2,050 mL",
+    "option4": "2,500 mL",
+    "ans": 4,
+    "definition": "2.5 x 1,000 = 2,500 milliliters."
+  },
+  {
+    "question": "How many milligrams are in 1 gram?",
+    "option1": "10 mg",
+    "option2": "1,000 mg",
+    "option3": "500 mg",
+    "option4": "100 mg",
+    "ans": 2,
+    "definition": "Remember 'milli-' means 1/1,000, so 1,000 milligrams = 1 gram."
+  },
+  {
+    "question": "How many milligrams are in 4 grams?",
+    "option1": "40,000 mg",
+    "option2": "40 mg",
+    "option3": "4,000 mg",
+    "option4": "400 mg",
+    "ans": 3,
+    "definition": "4 x 1,000 = 4,000 milligrams."
+  },
+  {
+    "question": "How many inches are in 1 and a half (1.5) feet?",
+    "option1": "15 inches",
+    "option2": "24 inches",
+    "option3": "16 inches",
+    "option4": "18 inches",
+    "ans": 4,
+    "definition": "1 foot = 12 inches and 0.5 foot = 6 inches, so 12 + 6 = 18 inches."
+  },
+  {
+    "question": "How many inches are in 2 and a half (2.5) feet?",
+    "option1": "28 inches",
+    "option2": "36 inches",
+    "option3": "30 inches",
+    "option4": "25 inches",
+    "ans": 3,
+    "definition": "2 feet = 24 inches + 6 inches = 30 inches."
+  },
+  {
+    "question": "How many yards equal 15 feet?",
+    "option1": "5 yards",
+    "option2": "45 yards",
+    "option3": "3 yards",
+    "option4": "4 yards",
+    "ans": 1,
+    "definition": "Divide feet by 3: 15 ÷ 3 = 5 yards."
+  },
+  {
+    "question": "How many yards equal 24 feet?",
+    "option1": "72 yards",
+    "option2": "8 yards",
+    "option3": "6 yards",
+    "option4": "12 yards",
+    "ans": 2,
+    "definition": "24 ÷ 3 = 8 yards."
+  },
+  {
+    "question": "How many yards equal 30 feet?",
+    "option1": "10 yards",
+    "option2": "15 yards",
+    "option3": "9 yards",
+    "option4": "90 yards",
+    "ans": 1,
+    "definition": "30 ÷ 3 = 10 yards."
+  },
+  {
+    "question": "How many pounds equal 32 ounces?",
+    "option1": "4 pounds",
+    "option2": "2 pounds",
+    "option3": "16 pounds",
+    "option4": "3 pounds",
+    "ans": 2,
+    "definition": "32 oz ÷ 16 oz/lb = 2 pounds."
+  },
+  {
+    "question": "How many pounds equal 48 ounces?",
+    "option1": "6 pounds",
+    "option2": "4 pounds",
+    "option3": "3 pounds",
+    "option4": "2 pounds",
+    "ans": 3,
+    "definition": "48 oz ÷ 16 oz/lb = 3 pounds."
+  },
+  {
+    "question": "How many pounds equal 64 ounces?",
+    "option1": "3 pounds",
+    "option2": "5 pounds",
+    "option3": "8 pounds",
+    "option4": "4 pounds",
+    "ans": 4,
+    "definition": "64 oz ÷ 16 oz/lb = 4 pounds."
+  },
+  {
+    "question": "How many gallons equal 12 quarts?",
+    "option1": "3 gallons",
+    "option2": "6 gallons",
+    "option3": "4 gallons",
+    "option4": "48 gallons",
+    "ans": 1,
+    "definition": "12 quarts ÷ 4 quarts/gallon = 3 gallons."
+  },
+  {
+    "question": "How many gallons equal 20 quarts?",
+    "option1": "10 gallons",
+    "option2": "5 gallons",
+    "option3": "4 gallons",
+    "option4": "80 gallons",
+    "ans": 2,
+    "definition": "20 quarts ÷ 4 quarts/gallon = 5 gallons."
+  },
+  {
+    "question": "How many pints equal 6 quarts?",
+    "option1": "3 pints",
+    "option2": "8 pints",
+    "option3": "12 pints",
+    "option4": "24 pints",
+    "ans": 3,
+    "definition": "6 quarts x 2 pints/quart = 12 pints."
+  },
+  {
+    "question": "How many cups equal 5 pints?",
+    "option1": "20 cups",
+    "option2": "2.5 cups",
+    "option3": "15 cups",
+    "option4": "10 cups",
+    "ans": 4,
+    "definition": "5 pints x 2 cups/pint = 10 cups."
+  },
+  {
+    "question": "How many cups equal 3 quarts?",
+    "option1": "6 cups",
+    "option2": "16 cups",
+    "option3": "12 cups",
+    "option4": "9 cups",
+    "ans": 3,
+    "definition": "3 quarts x 4 cups/quart = 12 cups."
+  },
+  {
+    "question": "How many fluid ounces are in 2 cups?",
+    "option1": "32 fluid ounces",
+    "option2": "16 fluid ounces",
+    "option3": "24 fluid ounces",
+    "option4": "8 fluid ounces",
+    "ans": 2,
+    "definition": "2 cups x 8 fl oz/cup = 16 fluid ounces (which is also 1 pint!)."
+  },
+  {
+    "question": "How many teaspoons equal 2 tablespoons?",
+    "option1": "8 teaspoons",
+    "option2": "4 teaspoons",
+    "option3": "12 teaspoons",
+    "option4": "6 teaspoons",
+    "ans": 4,
+    "definition": "2 tablespoons x 3 teaspoons/tbsp = 6 teaspoons."
+  },
+  {
+    "question": "How many tablespoons are in 1 standard US cup?",
+    "option1": "16 tablespoons",
+    "option2": "8 tablespoons",
+    "option3": "12 tablespoons",
+    "option4": "24 tablespoons",
+    "ans": 1,
+    "definition": "1 US cup = 16 tablespoons (and 1/4 cup = 4 tablespoons)."
+  },
+  {
+    "question": "What is the difference in Celsius degrees between the freezing point (0°C) and boiling point (100°C) of water?",
+    "option1": "32 degrees",
+    "option2": "100 degrees",
+    "option3": "212 degrees",
+    "option4": "180 degrees",
+    "ans": 2,
+    "definition": "100°C - 0°C = 100 degrees—which is why Celsius is also called 'centigrade' (100 steps)!"
+  },
+  {
+    "question": "What is the difference in Fahrenheit degrees between the freezing point (32°F) and boiling point (212°F) of water?",
+    "option1": "150 degrees",
+    "option2": "100 degrees",
+    "option3": "212 degrees",
+    "option4": "180 degrees",
+    "ans": 4,
+    "definition": "212°F - 32°F = 180 degrees Fahrenheit."
+  },
+  {
+    "question": "Which thermometer reading is COLDER: 0°C or 0°F?",
+    "option1": "0°F",
+    "option2": "Neither is cold",
+    "option3": "They are the exact same",
+    "option4": "0°C",
+    "ans": 1,
+    "definition": "0°C equals 32°F, so 0°F is 32 degrees below freezing (about -17.8°C)—much colder!"
+  },
+  {
+    "question": "Which is longer: 1 mile or 1 kilometer?",
+    "option1": "It depends on the road",
+    "option2": "1 kilometer",
+    "option3": "1 mile",
+    "option4": "They are equal",
+    "ans": 3,
+    "definition": "1 mile is about 1.61 kilometers, so a mile is longer than a kilometer."
+  },
+  {
+    "question": "Which is heavier: 1 kilogram or 1 pound?",
+    "option1": "1 ounce",
+    "option2": "1 pound",
+    "option3": "They are equal",
+    "option4": "1 kilogram",
+    "ans": 4,
+    "definition": "1 kilogram is about 2.2 pounds, so a kilogram is more than twice as heavy as a pound!"
+  },
+  {
+    "question": "Which holds slightly more liquid: 1 liter or 1 US quart?",
+    "option1": "1 cup",
+    "option2": "1 US quart",
+    "option3": "1 liter",
+    "option4": "1 pint",
+    "ans": 3,
+    "definition": "1 liter (1,000 mL) is slightly larger than 1 US quart (about 946 mL)!"
+  },
+  {
+    "question": "Which is slightly longer: 1 meter or 1 yard?",
+    "option1": "1 meter",
+    "option2": "1 foot",
+    "option3": "1 yard",
+    "option4": "25 inches",
+    "ans": 1,
+    "definition": "1 meter is about 39.37 inches, while 1 yard is 36 inches—so a meter is about 3 inches longer!"
+  },
+  {
+    "question": "Which is longer: 1 inch or 1 centimeter?",
+    "option1": "1 centimeter",
+    "option2": "1 inch",
+    "option3": "1 millimeter",
+    "option4": "They are equal",
+    "ans": 2,
+    "definition": "1 inch equals 2.54 centimeters, so an inch is over twice as long as a centimeter!"
+  },
+  {
+    "question": "About how many centimeters equal 1 inch?",
+    "option1": "0.5 cm",
+    "option2": "10 cm",
+    "option3": "12 cm",
+    "option4": "2.54 cm (about 2.5 cm)",
+    "ans": 4,
+    "definition": "One inch is defined as exactly 2.54 centimeters."
+  },
+  {
+    "question": "If a clock's minute hand moves all the way from 12 to 6, how many minutes have passed?",
+    "option1": "30 minutes (half an hour)",
+    "option2": "60 minutes",
+    "option3": "45 minutes",
+    "option4": "15 minutes",
+    "ans": 1,
+    "definition": "Each number on a clock face marks 5 minutes, so 6 x 5 = 30 minutes."
+  }
+]

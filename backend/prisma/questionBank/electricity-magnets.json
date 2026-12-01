@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What kind of circuit allows electric current to flow all the way around in a complete loop?",
+    "option1": "Broken circuit",
+    "option2": "Open circuit",
+    "option3": "Closed circuit",
+    "option4": "Empty circuit",
+    "ans": 3,
+    "definition": "A closed circuit forms a complete, unbroken path so electricity can flow from the battery, through the device, and back again."
+  },
+  {
+    "question": "What happens to a light bulb when you flip a switch to open the circuit?",
+    "option1": "The bulb turns off because the path is broken",
+    "option2": "The battery gets heavier",
+    "option3": "The bulb shines twice as bright",
+    "option4": "The wires turn into magnets forever",
+    "ans": 1,
+    "definition": "An open circuit has a gap in the path, so electric current stops flowing and the bulb goes out."
+  },
+  {
+    "question": "Which part of a simple circuit pushes electricity around the loop?",
+    "option1": "Glass bulb cover",
+    "option2": "Battery",
+    "option3": "Plastic switch cover",
+    "option4": "Rubber tape",
+    "ans": 2,
+    "definition": "A battery stores chemical energy and pushes electric charges through the wires of a circuit."
+  },
+  {
+    "question": "Why are most electrical wires made of copper on the inside?",
+    "option1": "Copper glows in the dark",
+    "option2": "Copper is lighter than air",
+    "option3": "Copper blocks all electricity",
+    "option4": "Copper is a very good conductor of electricity",
+    "ans": 4,
+    "definition": "Copper is a metal that lets electricity flow through it easily, making it ideal for electrical wiring."
+  },
+  {
+    "question": "Why are electrical cords covered with plastic or rubber on the outside?",
+    "option1": "They make the electricity move faster",
+    "option2": "They attract lightning bolts",
+    "option3": "They turn electricity into water",
+    "option4": "Plastic and rubber are insulators that keep us safe from shocks",
+    "ans": 4,
+    "definition": "Insulators like plastic and rubber do not let electricity pass through easily, protecting people from electric shock."
+  },
+  {
+    "question": "Which material below is an electrical conductor?",
+    "option1": "Rubber eraser",
+    "option2": "Wooden ruler",
+    "option3": "Aluminum foil",
+    "option4": "Glass marble",
+    "ans": 3,
+    "definition": "Metals such as aluminum, copper, and iron are electrical conductors because electric charges can move through them."
+  },
+  {
+    "question": "Which material below is an electrical insulator?",
+    "option1": "Silver ring",
+    "option2": "Dry wood",
+    "option3": "Steel spoon",
+    "option4": "Copper coin",
+    "ans": 2,
+    "definition": "Dry wood is an insulator because it resists the flow of electric current, unlike metals."
+  },
+  {
+    "question": "What are the two ends of a battery called?",
+    "option1": "Positive and negative terminals",
+    "option2": "Hot and cold ends",
+    "option3": "Top and bottom switches",
+    "option4": "North and south poles",
+    "ans": 1,
+    "definition": "A battery has a positive (+) terminal and a negative (-) terminal where electric current enters and leaves."
+  },
+  {
+    "question": "In a series circuit with two light bulbs, what happens if one bulb is unscrewed?",
+    "option1": "The other bulb also goes out",
+    "option2": "The battery explodes immediately",
+    "option3": "The other bulb turns blue",
+    "option4": "The other bulb shines forever",
+    "ans": 1,
+    "definition": "In a series circuit there is only one path for electricity, so breaking the path at one bulb stops the flow to all bulbs."
+  },
+  {
+    "question": "In a parallel circuit with two light bulbs, what happens if one bulb burns out?",
+    "option1": "The other bulb goes out too",
+    "option2": "The wires melt instantly",
+    "option3": "The switch disappears",
+    "option4": "The other bulb stays lit",
+    "ans": 4,
+    "definition": "A parallel circuit gives each bulb its own branch, so electricity can keep flowing through the working branch."
+  },
+  {
+    "question": "Why are lights in a house wired in parallel circuits instead of one big series circuit?",
+    "option1": "So all lights stay on forever without switches",
+    "option2": "So turning off one light does not turn off every light in the house",
+    "option3": "Because parallel wires are invisible",
+    "option4": "To make batteries unnecessary everywhere",
+    "ans": 2,
+    "definition": "Parallel wiring lets each lamp or appliance work independently on its own branch of the home circuit."
+  },
+  {
+    "question": "What causes a balloon to stick to a wall after you rub it on your hair?",
+    "option1": "Water freezing on the balloon",
+    "option2": "Magnetism inside rubber",
+    "option3": "Static electricity",
+    "option4": "Gravity disappearing",
+    "ans": 3,
+    "definition": "Rubbing transfers tiny electric charges between your hair and the balloon, creating static electricity that makes them attract."
+  },
+  {
+    "question": "Why does your hair stand up when you rub a balloon on your head?",
+    "option1": "Your hair turns into iron needles",
+    "option2": "Gravity reverses above your head",
+    "option3": "Air blows upward from your scalp",
+    "option4": "Your hair strands get the same electric charge and push away from each other",
+    "ans": 4,
+    "definition": "Like charges repel each other, so hair strands carrying the same static charge push apart and stand up."
+  },
+  {
+    "question": "What happens when two objects have opposite electric charges, one positive and one negative?",
+    "option1": "Nothing can ever happen",
+    "option2": "They repel and push away",
+    "option3": "They attract and pull toward each other",
+    "option4": "They turn into liquids",
+    "ans": 3,
+    "definition": "Opposite electric charges attract each other, while identical charges repel each other."
+  },
+  {
+    "question": "What happens when two balloons both have a negative static charge and come close together?",
+    "option1": "They start glowing like bulbs",
+    "option2": "They repel and push away from each other",
+    "option3": "They pop automatically",
+    "option4": "They stick together tightly",
+    "ans": 2,
+    "definition": "Objects with the same kind of electric charge repel one another."
+  },
+  {
+    "question": "What tiny negatively charged particles move around to create electricity?",
+    "option1": "Electrons",
+    "option2": "Protons",
+    "option3": "Sand grains",
+    "option4": "Neutrons",
+    "ans": 1,
+    "definition": "Electrons are tiny particles inside atoms that carry a negative charge and move through wires to create electric current."
+  },
+  {
+    "question": "What is lightning in nature?",
+    "option1": "A giant magnet spinning in clouds",
+    "option2": "Hot lava falling from space",
+    "option3": "A giant spark of static electricity in the sky",
+    "option4": "A beam of moonlight bouncing off clouds",
+    "ans": 3,
+    "definition": "Lightning happens when huge amounts of static electric charge build up in storm clouds and jump as a giant spark."
+  },
+  {
+    "question": "Where is the safest place to be if you hear thunder and see lightning?",
+    "option1": "Inside a sturdy building or hard-topped car",
+    "option2": "Standing on top of a metal hill",
+    "option3": "Swimming in an outdoor pool",
+    "option4": "Under a tall lonely tree",
+    "ans": 1,
+    "definition": "Going inside a sturdy building protects you from lightning strikes; water and tall isolated trees are dangerous during storms."
+  },
+  {
+    "question": "Why should you never touch an electrical outlet with wet hands?",
+    "option1": "Wet hands make light bulbs dimmer",
+    "option2": "Water turns plastic into gold",
+    "option3": "Air stops flowing through outlets",
+    "option4": "Water with dissolved salts can conduct electricity into your body",
+    "ans": 4,
+    "definition": "Tap water contains minerals that conduct electricity, increasing the risk of a dangerous electric shock."
+  },
+  {
+    "question": "What device in a home automatically shuts off electricity if too much current flows through a circuit?",
+    "option1": "Thermometer",
+    "option2": "Circuit breaker",
+    "option3": "Barometer",
+    "option4": "Compass",
+    "ans": 2,
+    "definition": "A circuit breaker is a safety switch that trips and opens the circuit if too much current flows, preventing overheating and fires."
+  },
+  {
+    "question": "What is a fuse used for in electrical devices?",
+    "option1": "To make a battery last forever",
+    "option2": "To turn light into sound",
+    "option3": "To melt and break the circuit if the electric current gets dangerously high",
+    "option4": "To attract magnetic paperclips",
+    "ans": 3,
+    "definition": "A fuse contains a thin wire designed to melt and stop the flow of electricity when too much current passes through."
+  },
+  {
+    "question": "What happens if a wire connects a battery's positive terminal directly to its negative terminal with no bulb or load?",
+    "option1": "A short circuit happens and the wire gets very hot",
+    "option2": "A rainbow appears inside the battery",
+    "option3": "The wire freezes into ice",
+    "option4": "The battery charges up to double power",
+    "ans": 1,
+    "definition": "A short circuit gives electricity an easy, unresisted path, causing lots of current to flow and heat up the wire dangerously."
+  },
+  {
+    "question": "What are the two ends of every magnet called?",
+    "option1": "Top pole and side pole",
+    "option2": "North pole and south pole",
+    "option3": "East pole and west pole",
+    "option4": "Positive pole and neutral pole",
+    "ans": 2,
+    "definition": "Every magnet has a north-seeking pole and a south-seeking pole where its magnetic pull is strongest."
+  },
+  {
+    "question": "What happens when you bring the north pole of one magnet near the south pole of another magnet?",
+    "option1": "They lose all magnetism forever",
+    "option2": "They repel and push apart",
+    "option3": "They melt into metal soup",
+    "option4": "They attract and pull together",
+    "ans": 4,
+    "definition": "Opposite magnetic poles (north and south) attract each other."
+  },
+  {
+    "question": "If you break a bar magnet in half, what do you get?",
+    "option1": "Two smaller magnets, each with its own north and south pole",
+    "option2": "One pure north magnet and one pure south magnet",
+    "option3": "Two non-magnetic pieces of plastic",
+    "option4": "A battery and a wire",
+    "ans": 1,
+    "definition": "You cannot isolate a single magnetic pole; breaking a magnet creates two smaller complete magnets with both north and south poles."
+  },
+  {
+    "question": "Where is a bar magnet's pull the strongest?",
+    "option1": "One meter away from the magnet",
+    "option2": "Only in the exact middle",
+    "option3": "Only on its painted label",
+    "option4": "At its two poles",
+    "ans": 4,
+    "definition": "The magnetic field lines are packed closest together at the north and south poles, so the pull is strongest there."
+  },
+  {
+    "question": "Which group of metals is strongly attracted by a magnet?",
+    "option1": "Aluminum, lead, and tin",
+    "option2": "Iron, nickel, and cobalt",
+    "option3": "Gold, silver, and copper",
+    "option4": "Sodium, calcium, and potassium",
+    "ans": 2,
+    "definition": "Iron, nickel, and cobalt (along with steel, which contains iron) are the main magnetic metals."
+  },
+  {
+    "question": "Why does a magnet NOT pick up an aluminum soda can?",
+    "option1": "Magnets only work underwater",
+    "option2": "Aluminum is too heavy for any magnet",
+    "option3": "Aluminum is not a magnetic metal",
+    "option4": "Soda cans are made of glass",
+    "ans": 3,
+    "definition": "Even though aluminum is a metal, it is not magnetic like iron, steel, nickel, or cobalt."
+  },
+  {
+    "question": "What is the invisible space around a magnet where its force can be felt called?",
+    "option1": "Electric cloud",
+    "option2": "Magnetic field",
+    "option3": "Sound wave",
+    "option4": "Gravity tunnel",
+    "ans": 2,
+    "definition": "A magnetic field is the invisible region around a magnet where magnetic materials or other magnets experience a force."
+  },
+  {
+    "question": "How can you see the pattern of a bar magnet's magnetic field in a classroom experiment?",
+    "option1": "Sprinkle iron filings on paper placed over the magnet",
+    "option2": "Freeze the magnet in ice cream",
+    "option3": "Pour lemon juice on the magnet",
+    "option4": "Shine a flashlight through wood",
+    "ans": 1,
+    "definition": "Tiny iron filings line up along the invisible magnetic field lines, revealing curved loops between the north and south poles."
+  },
+  {
+    "question": "Why does a magnetic compass needle always point toward Earth's north?",
+    "option1": "The Sun pulls compass needles sideways",
+    "option2": "Gravity only pulls toward the north",
+    "option3": "Wind blows every compass needle north",
+    "option4": "Earth acts like a giant magnet with a magnetic field",
+    "ans": 4,
+    "definition": "Earth has a huge magnetic field caused by moving liquid metal in its core, guiding compass needles north-south."
+  },
+  {
+    "question": "What happens if you hold a strong magnet right next to a hiking compass?",
+    "option1": "The compass turns into a thermometer",
+    "option2": "The glass cracks instantly",
+    "option3": "The compass needle turns toward the magnet instead of pointing north",
+    "option4": "The needle spins forever like a fan",
+    "ans": 3,
+    "definition": "A nearby magnet creates a stronger local magnetic field than Earth's, pulling the compass needle off course."
+  },
+  {
+    "question": "What is an electromagnet?",
+    "option1": "A magnet created by electric current flowing through a coil of wire",
+    "option2": "A rock dug straight out of a volcano",
+    "option3": "A battery made out of wood",
+    "option4": "A mirror that reflects lightning",
+    "ans": 1,
+    "definition": "When electric current flows through a coiled wire, it creates a magnetic field that can be turned on and off."
+  },
+  {
+    "question": "What metal is usually placed inside the coil of an electromagnet to make it much stronger?",
+    "option1": "A piece of chalk",
+    "option2": "An iron core",
+    "option3": "A wooden dowel",
+    "option4": "A plastic straw",
+    "ans": 2,
+    "definition": "Placing an iron nail or iron bar inside the wire coil concentrates the magnetic field and makes the electromagnet much stronger."
+  },
+  {
+    "question": "What happens to an electromagnet when you disconnect the battery?",
+    "option1": "It becomes twice as strong forever",
+    "option2": "It starts ringing like a bell",
+    "option3": "It stops being a magnet and drops what it was holding",
+    "option4": "It turns into a permanent stone magnet",
+    "ans": 3,
+    "definition": "An electromagnet is a temporary magnet; its magnetism turns off as soon as the electric current stops."
+  },
+  {
+    "question": "How can you make a homemade nail electromagnet pick up MORE paperclips?",
+    "option1": "Put the nail in a dark closet",
+    "option2": "Wrap the wire loosely around a plastic pencil",
+    "option3": "Paint the nail green",
+    "option4": "Wrap more coils of wire around the nail or use a stronger battery",
+    "ans": 4,
+    "definition": "Adding more wire turns or increasing the electric current makes the magnetic field of an electromagnet stronger."
+  },
+  {
+    "question": "Why do junkyard cranes use giant electromagnets instead of permanent magnets to lift old cars?",
+    "option1": "Permanent magnets only work at night",
+    "option2": "Electromagnets can be switched on to lift cars and switched off to drop them",
+    "option3": "Electromagnets can lift plastic bags and wood",
+    "option4": "Electromagnets weigh nothing at all",
+    "ans": 2,
+    "definition": "Being able to turn the magnetism on and off makes it easy for crane operators to pick up scrap iron and release it."
+  },
+  {
+    "question": "Which machine converts electrical energy into spinning motion using magnets?",
+    "option1": "Light bulb",
+    "option2": "Battery charger",
+    "option3": "Electric motor",
+    "option4": "Solar panel",
+    "ans": 3,
+    "definition": "Electric motors in fans, blenders, and toy cars use electricity and magnets to create spinning motion."
+  },
+  {
+    "question": "Which machine uses motion and magnets to produce electricity?",
+    "option1": "Electric generator",
+    "option2": "Toaster",
+    "option3": "Magnifying glass",
+    "option4": "Compass",
+    "ans": 1,
+    "definition": "A generator spins coils of wire near magnets (or magnets near coils) to produce electric current."
+  },
+  {
+    "question": "What does a solar panel turn into electrical energy?",
+    "option1": "Ocean salt",
+    "option2": "Sound from thunder",
+    "option3": "Magnetism from rocks",
+    "option4": "Sunlight",
+    "ans": 4,
+    "definition": "Solar panels contain photovoltaic cells that convert light energy from the Sun directly into electricity."
+  },
+  {
+    "question": "Which energy transformation happens inside a flashlight when you switch it on?",
+    "option1": "Sound energy turns into ice",
+    "option2": "Light energy turns into food",
+    "option3": "Magnetic energy turns into wood",
+    "option4": "Chemical energy in the battery becomes electrical energy, then light energy",
+    "ans": 4,
+    "definition": "A battery's stored chemical energy produces electric current, which powers the bulb to make light."
+  },
+  {
+    "question": "Which object uses an electromagnet to make sound waves?",
+    "option1": "Wooden flute",
+    "option2": "Loudspeaker",
+    "option3": "Candle",
+    "option4": "Sunscreen bottle",
+    "ans": 2,
+    "definition": "Inside a speaker, an electromagnet vibrates a cone back and forth rapidly to create sound waves."
+  },
+  {
+    "question": "What kind of train floats above its track using powerful magnets so there is almost no friction?",
+    "option1": "Sailboat",
+    "option2": "Horse carriage",
+    "option3": "Maglev train",
+    "option4": "Steam train",
+    "ans": 3,
+    "definition": "Maglev (magnetic levitation) trains use strong magnets to lift and push the train smoothly at very high speeds."
+  },
+  {
+    "question": "What natural magnetic mineral was used in the very first compasses?",
+    "option1": "Lodestone (magnetite)",
+    "option2": "Quartz",
+    "option3": "Chalk",
+    "option4": "Limestone",
+    "ans": 1,
+    "definition": "Lodestone is a naturally magnetized piece of the mineral magnetite that always aligns north-south when suspended."
+  },
+  {
+    "question": "Which of these is a good electrical conductor AND is NOT magnetic?",
+    "option1": "Copper",
+    "option2": "Rubber",
+    "option3": "Iron",
+    "option4": "Plastic",
+    "ans": 1,
+    "definition": "Copper conducts electricity wonderfully, which is why we use it in wires, even though a magnet does not attract it."
+  },
+  {
+    "question": "Why do birds sitting on a single power line usually not get shocked?",
+    "option1": "Birds only sit on wires when power is off",
+    "option2": "Power lines carry water instead of electricity",
+    "option3": "Their feet are at the same electrical level so current does not flow through them",
+    "option4": "Bird feathers are made of steel",
+    "ans": 3,
+    "definition": "Electricity needs a complete loop and a difference in voltage to flow; touching only one wire does not complete a circuit."
+  },
+  {
+    "question": "What is the unit used to measure electric current?",
+    "option1": "Meter",
+    "option2": "Celsius",
+    "option3": "Newton",
+    "option4": "Ampere (amp)",
+    "ans": 4,
+    "definition": "Electric current—how much charge flows each second—is measured in amperes, often shortened to amps."
+  },
+  {
+    "question": "What is the unit used to measure the electrical push (voltage) of a battery?",
+    "option1": "Liter",
+    "option2": "Volt",
+    "option3": "Decibel",
+    "option4": "Kilogram",
+    "ans": 2,
+    "definition": "Voltage, measured in volts (V), tells how strongly a battery or power source pushes electric current through a circuit."
+  },
+  {
+    "question": "What is the unit used to measure how strongly a material slows down electric current (resistance)?",
+    "option1": "Hertz",
+    "option2": "Ohm",
+    "option3": "Watt",
+    "option4": "Gram",
+    "ans": 2,
+    "definition": "Electrical resistance is measured in ohms, named after scientist Georg Ohm."
+  },
+  {
+    "question": "In a circuit diagram, what does a straight line usually represent?",
+    "option1": "A conducting wire",
+    "option2": "A plastic pipe",
+    "option3": "A sound wave",
+    "option4": "A lightning bolt",
+    "ans": 1,
+    "definition": "Circuit diagrams use simple straight lines to show the wires connecting batteries, switches, and bulbs."
+  },
+  {
+    "question": "If you put two 1.5-volt AA batteries end-to-end (plus to minus) inside a flashlight, what is the total voltage?",
+    "option1": "0 volts",
+    "option2": "1.5 volts",
+    "option3": "3 volts",
+    "option4": "15 volts",
+    "ans": 3,
+    "definition": "Connecting batteries in series adds their voltages together: 1.5 V + 1.5 V = 3 V."
+  },
+  {
+    "question": "Why does a thin wire inside an old incandescent light bulb glow brightly?",
+    "option1": "Water boils inside the glass",
+    "option2": "Magnets paint the glass yellow",
+    "option3": "The bulb is filled with fireflies",
+    "option4": "Electricity heats the thin filament until it glows white-hot",
+    "ans": 4,
+    "definition": "The thin tungsten filament has high resistance, so electric current heats it up until it gives off bright light."
+  },
+  {
+    "question": "Which type of modern light bulb uses far less electricity and stays much cooler than an old filament bulb?",
+    "option1": "Oil lantern",
+    "option2": "Wax candle",
+    "option3": "Campfire",
+    "option4": "LED bulb",
+    "ans": 4,
+    "definition": "LED (Light Emitting Diode) bulbs turn most of their electrical energy into light instead of wasted heat."
+  },
+  {
+    "question": "Why might you get a small shock when touching a metal doorknob after walking across a carpet?",
+    "option1": "Your shoes melted the metal",
+    "option2": "The doorknob has a hidden battery inside",
+    "option3": "Static electric charge built up on your body jumps to the metal doorknob",
+    "option4": "Carpets are made of magnets",
+    "ans": 3,
+    "definition": "Friction between your shoes and the carpet builds up static charge, which suddenly discharges as a tiny spark to the metal."
+  },
+  {
+    "question": "Which liquid conducts electricity much better: pure distilled water or salty water?",
+    "option1": "Honey",
+    "option2": "Salty water",
+    "option3": "Pure distilled water",
+    "option4": "Cooking oil",
+    "ans": 2,
+    "definition": "Dissolved salt splits into charged particles (ions) that carry electric current easily through water."
+  },
+  {
+    "question": "What happens to an iron nail if you stroke it many times in the SAME direction with a strong magnet?",
+    "option1": "The nail becomes magnetized for a while and can pick up paperclips",
+    "option2": "The nail dissolves into dust",
+    "option3": "The magnet stops working",
+    "option4": "The nail turns into copper",
+    "ans": 1,
+    "definition": "Stroking iron in one direction lines up its tiny magnetic regions (domains), turning the nail into a temporary magnet."
+  },
+  {
+    "question": "What happens inside a permanent magnet if you drop it very hard many times or heat it in a fire?",
+    "option1": "It can lose some or all of its magnetism",
+    "option2": "It turns into gold",
+    "option3": "It floats into space",
+    "option4": "It becomes a battery",
+    "ans": 1,
+    "definition": "Strong impacts or high heat scramble the aligned magnetic domains inside a magnet, weakening its pull."
+  },
+  {
+    "question": "Why are refrigerator door seals lined with flexible magnets?",
+    "option1": "To make the door glow in the dark",
+    "option2": "To pull the door tightly shut against the steel frame and keep cold air inside",
+    "option3": "To repel spoons away from the fridge",
+    "option4": "To freeze the food faster with electricity",
+    "ans": 2,
+    "definition": "Magnetic strips hold the fridge door tightly closed so warm room air cannot leak in easily."
+  },
+  {
+    "question": "Which medical machine uses a giant, super-strong magnet to take detailed pictures inside the human body?",
+    "option1": "Bandage",
+    "option2": "Stethoscope",
+    "option3": "Thermometer",
+    "option4": "MRI scanner",
+    "ans": 4,
+    "definition": "An MRI (Magnetic Resonance Imaging) machine uses powerful magnets and radio waves to make clear images of organs."
+  },
+  {
+    "question": "If a circuit has a battery, wires, and a buzzer, what kind of energy does the buzzer mainly produce?",
+    "option1": "Nuclear energy",
+    "option2": "Freezing energy",
+    "option3": "Sound energy",
+    "option4": "Light energy",
+    "ans": 3,
+    "definition": "A buzzer converts electrical energy into vibrations that we hear as sound."
+  },
+  {
+    "question": "Which type of electricity stays in one place on an object until it jumps as a spark?",
+    "option1": "Solar electricity",
+    "option2": "Static electricity",
+    "option3": "Current electricity",
+    "option4": "Hydro electricity",
+    "ans": 2,
+    "definition": "Static means stationary—charges build up on a surface until they discharge in a quick spark."
+  },
+  {
+    "question": "Which type of electricity flows steadily through wires to power TVs and refrigerators?",
+    "option1": "Current electricity",
+    "option2": "Friction electricity",
+    "option3": "Static electricity",
+    "option4": "Lightning electricity",
+    "ans": 1,
+    "definition": "Current electricity is a continuous flow of electric charges moving through a closed circuit."
+  },
+  {
+    "question": "What do wind turbines use to spin their electric generators?",
+    "option1": "Burning coal",
+    "option2": "Batteries underground",
+    "option3": "Moving air (wind)",
+    "option4": "Permanent magnets falling",
+    "ans": 3,
+    "definition": "Wind turns huge blades connected to a generator, converting wind energy into clean electricity."
+  },
+  {
+    "question": "What does a hydroelectric dam use to generate electricity?",
+    "option1": "Moonlight",
+    "option2": "Dry desert sand",
+    "option3": "Static from balloons",
+    "option4": "Flowing or falling water",
+    "ans": 4,
+    "definition": "Falling water spins turbines attached to generators, producing hydroelectric power."
+  },
+  {
+    "question": "Why should you never fly a kite near overhead power lines?",
+    "option1": "Kites make electricity turn off across the city",
+    "option2": "Power lines taste sour",
+    "option3": "Power lines attract wind away from kites",
+    "option4": "Electricity from the power lines can travel down the kite string and cause a deadly shock",
+    "ans": 4,
+    "definition": "Kite strings—especially wet or metallic ones—can conduct high-voltage electricity straight to the person holding the kite."
+  },
+  {
+    "question": "What tool helps an electrician test if electric current is flowing in a wire?",
+    "option1": "Compass rose",
+    "option2": "Multimeter or ammeter",
+    "option3": "Rain gauge",
+    "option4": "Telescope",
+    "ans": 2,
+    "definition": "An ammeter or multimeter measures electric current and voltage safely in circuits."
+  },
+  {
+    "question": "Can a magnet attract a steel paperclip through a thin sheet of paper?",
+    "option1": "Yes, magnetic fields pass right through paper",
+    "option2": "Only if the paper is soaked in oil",
+    "option3": "No, paper blocks all magnetism completely",
+    "option4": "Only if the paper is painted black",
+    "ans": 1,
+    "definition": "Magnetic fields pass easily through non-magnetic materials like paper, plastic, glass, and cardboard."
+  },
+  {
+    "question": "Which of these materials will a magnet attract through a glass table?",
+    "option1": "A copper penny",
+    "option2": "A rubber band",
+    "option3": "A steel key",
+    "option4": "A plastic bottle cap",
+    "ans": 3,
+    "definition": "Magnetic force passes right through glass and pulls magnetic steel objects on the other side."
+  },
+  {
+    "question": "Why is graphite (pencil lead) unusual compared to most non-metals?",
+    "option1": "It is strongly magnetic like iron",
+    "option2": "It melts in cold water",
+    "option3": "It can conduct electricity even though it is not a metal",
+    "option4": "It floats in the air by itself",
+    "ans": 3,
+    "definition": "Graphite is a form of carbon that has free-moving electrons, allowing it to conduct electricity in simple science experiments."
+  },
+  {
+    "question": "What happens if you connect a battery the wrong way around in a simple DC motor toy car?",
+    "option1": "The car flies straight up",
+    "option2": "The motor spins in the opposite direction",
+    "option3": "The plastic tires become magnetic",
+    "option4": "The wheels turn square",
+    "ans": 2,
+    "definition": "Reversing the battery reverses the direction of electric current, which makes a simple DC motor spin backward."
+  },
+  {
+    "question": "How can you make a light bulb dimmer in a simple circuit without removing the battery?",
+    "option1": "Place a compass next to the bulb",
+    "option2": "Paint the battery yellow",
+    "option3": "Use a shorter copper wire",
+    "option4": "Add a resistor or another bulb in series",
+    "ans": 4,
+    "definition": "Adding resistance or another series bulb reduces the current flowing through each bulb, making it glow more dimly."
+  },
+  {
+    "question": "What is a resistor in an electronic circuit?",
+    "option1": "A part that slows down and controls how much electric current flows",
+    "option2": "A giant magnet that holds wires",
+    "option3": "A switch made of ice",
+    "option4": "A type of colorful light bulb",
+    "ans": 1,
+    "definition": "Resistors limit electric current to protect delicate parts like LEDs from getting too much electricity."
+  },
+  {
+    "question": "Which statement about magnets is ALWAYS true?",
+    "option1": "Magnets never work in cold weather",
+    "option2": "Every shiny metal is a magnet",
+    "option3": "Magnets only attract plastic",
+    "option4": "Every magnet has both a north pole and a south pole",
+    "ans": 4,
+    "definition": "All magnets have two poles—north and south—that work together to create a magnetic field."
+  },
+  {
+    "question": "Which household appliance uses electricity mainly to produce heat?",
+    "option1": "Toaster",
+    "option2": "Desk mirror",
+    "option3": "Compass",
+    "option4": "Magnifying lens",
+    "ans": 1,
+    "definition": "A toaster sends electric current through high-resistance wires so they glow red-hot and toast bread."
+  },
+  {
+    "question": "What should you do before unplugging a lamp from a wall socket?",
+    "option1": "Stick a fork into the socket",
+    "option2": "Turn off the lamp and pull by the plastic plug, never the cord",
+    "option3": "Splash water on the plug first",
+    "option4": "Yank the thin cord from across the room",
+    "ans": 2,
+    "definition": "Pulling by the insulated plug keeps the wires from tearing loose inside and protects you from electric shock."
+  },
+  {
+    "question": "What happens when you place two bar magnets end-to-end with North touching South?",
+    "option1": "They cancel all electricity in the room",
+    "option2": "They break into tiny crumbs",
+    "option3": "They stick together and act like one longer magnet",
+    "option4": "They push violently apart",
+    "ans": 3,
+    "definition": "Opposite poles attract, so joining North to South links the two magnets into one longer magnet."
+  },
+  {
+    "question": "Why do electricians wear rubber-soled shoes and rubber gloves when working near wires?",
+    "option1": "Rubber creates static electricity for lights",
+    "option2": "Rubber is an insulator that helps stop electricity from passing through their bodies",
+    "option3": "Rubber makes them run faster",
+    "option4": "Rubber attracts spare screws",
+    "ans": 2,
+    "definition": "Insulating rubber gear adds an extra safety barrier against accidental electric shock."
+  },
+  {
+    "question": "In a doorbell button, what happens when you press the button down?",
+    "option1": "It closes the circuit so electricity flows to the bell",
+    "option2": "It opens the circuit to break the wires",
+    "option3": "It removes the magnet inside",
+    "option4": "It drains the neighborhood power",
+    "ans": 1,
+    "definition": "Pressing a push-button switch closes the electrical gap, letting current ring the bell."
+  },
+  {
+    "question": "Which of these everyday items does NOT use electricity to work?",
+    "option1": "A tablet computer",
+    "option2": "A microwave oven",
+    "option3": "A traditional magnetic hiking compass",
+    "option4": "A ceiling fan",
+    "ans": 3,
+    "definition": "A traditional compass works purely by Earth's natural magnetism and needs no batteries or electricity."
+  },
+  {
+    "question": "What does LED stand for?",
+    "option1": "Large Electric Drum",
+    "option2": "Low Energy Disk",
+    "option3": "Lightning Energy Device",
+    "option4": "Light Emitting Diode",
+    "ans": 4,
+    "definition": "LED stands for Light Emitting Diode, a small, energy-saving electronic part that gives off light when current flows one way."
+  },
+  {
+    "question": "Why does an LED only light up when connected the right way around in a battery circuit?",
+    "option1": "A diode only lets electric current flow in one direction",
+    "option2": "Batteries only push electricity on Tuesdays",
+    "option3": "LEDs need magnetism from iron wires",
+    "option4": "LEDs only work during the day",
+    "ans": 1,
+    "definition": "Because an LED is a diode, electric current must enter through its positive leg and leave through its negative leg."
+  },
+  {
+    "question": "What kind of energy is stored inside a brand-new AA battery sitting on a shelf?",
+    "option1": "Light energy",
+    "option2": "Chemical energy",
+    "option3": "Sound energy",
+    "option4": "Wind energy",
+    "ans": 2,
+    "definition": "Batteries store chemical energy that reacts to release electric current once connected in a closed circuit."
+  },
+  {
+    "question": "Why do clothes sometimes crackle and stick together when taken out of a warm clothes dryer?",
+    "option1": "Magnets are sewn into every sock",
+    "option2": "Electricity from the wall sticks to cotton",
+    "option3": "Tumbling rubs fabrics together and builds up static electricity",
+    "option4": "Dryers spray glue onto shirts",
+    "ans": 3,
+    "definition": "Clothes rubbing against each other in dry air transfer electric charges, causing static cling and tiny sparks."
+  },
+  {
+    "question": "Which part of a light bulb must touch the circuit wires so electricity can flow through the filament?",
+    "option1": "The printed wattage label",
+    "option2": "The clear glass dome",
+    "option3": "The cardboard box",
+    "option4": "The metal contacts on the base",
+    "ans": 4,
+    "definition": "A bulb has metal contacts at its side and bottom tip that connect to the filament inside."
+  },
+  {
+    "question": "If you place a magnet on top of a wooden desk and hold a steel paperclip just below the wood, what can happen?",
+    "option1": "Wood completely blocks magnetism at any thickness",
+    "option2": "The wood catches fire immediately",
+    "option3": "The paperclip turns into wood",
+    "option4": "The paperclip may stick underneath if the wood is thin enough",
+    "ans": 4,
+    "definition": "Magnetism passes through non-magnetic materials like thin wood, plastic, and cardboard."
+  },
+  {
+    "question": "Why does a lightning rod sit at the very top of tall buildings?",
+    "option1": "To bounce lightning back into outer space",
+    "option2": "To safely guide lightning's electric charge down a thick wire into the ground",
+    "option3": "To collect rainwater for drinking",
+    "option4": "To measure wind speed during sunny days",
+    "ans": 2,
+    "definition": "Invented by Benjamin Franklin, a lightning rod gives lightning an easy, safe metal path into the earth instead of through the building."
+  },
+  {
+    "question": "What happens if you add a second battery in series to a simple one-bulb circuit?",
+    "option1": "The bulb glows brighter because more voltage pushes more current",
+    "option2": "The bulb turns completely dark",
+    "option3": "The switch locks shut",
+    "option4": "The wires turn into rubber",
+    "ans": 1,
+    "definition": "Two batteries in series provide double the push (voltage), sending more current through the bulb so it shines brighter."
+  },
+  {
+    "question": "How can you separate a mixture of iron filings and beach sand in seconds?",
+    "option1": "Add sugar and wait a week",
+    "option2": "Blow on it with a straw",
+    "option3": "Pass a magnet through the mixture to pull out the iron filings",
+    "option4": "Freeze the sand into ice",
+    "ans": 3,
+    "definition": "Iron is magnetic while sand is not, so a magnet pulls out only the iron and leaves the sand behind."
+  },
+  {
+    "question": "What are the tiny magnetic regions inside a piece of iron called?",
+    "option1": "Gravity pockets",
+    "option2": "Electric switches",
+    "option3": "Magnetic domains",
+    "option4": "Static bubbles",
+    "ans": 3,
+    "definition": "Iron contains microscopic regions called magnetic domains; when they line up in the same direction, the iron becomes magnetized."
+  },
+  {
+    "question": "Which of these is a renewable way to generate electricity?",
+    "option1": "Burning natural gas",
+    "option2": "Solar power from sunlight",
+    "option3": "Burning gasoline",
+    "option4": "Burning coal",
+    "ans": 2,
+    "definition": "Sunlight is naturally replenished every day, making solar electricity a clean, renewable energy source."
+  },
+  {
+    "question": "What happens when you hold a glowing neon or fluorescent tube near a strong static generator?",
+    "option1": "It can flicker briefly as electric charges move through the gas inside",
+    "option2": "It turns into a bar magnet",
+    "option3": "It melts into liquid glass",
+    "option4": "It makes loud thunder",
+    "ans": 1,
+    "definition": "Static electricity moving through the gas inside the tube can excite gas atoms to give off brief flashes of light."
+  },
+  {
+    "question": "Which material inside a toaster gets red-hot when electric current passes through it?",
+    "option1": "A glass marble",
+    "option2": "A wooden stick",
+    "option3": "A rubber band",
+    "option4": "A special metal alloy heating coil",
+    "ans": 4,
+    "definition": "Toasters use nichrome metal coils that resist electric current enough to get very hot without melting."
+  },
+  {
+    "question": "What does a rechargeable battery do when you plug it into a charger?",
+    "option1": "It fills up with magnetic dust",
+    "option2": "Electrical energy is converted back into stored chemical energy",
+    "option3": "It shrinks to half its size",
+    "option4": "It turns plastic into metal",
+    "ans": 2,
+    "definition": "Charging reverses the chemical reaction inside a rechargeable battery so it can power devices again."
+  },
+  {
+    "question": "Why should used batteries be recycled instead of thrown into regular trash or fire?",
+    "option1": "Batteries turn into lightning bolts in trash cans",
+    "option2": "Batteries attract wild animals",
+    "option3": "Batteries contain chemicals and metals that can leak or pollute the environment",
+    "option4": "Trash cans are made of strong magnets",
+    "ans": 3,
+    "definition": "Recycling batteries keeps harmful metals and chemicals out of soil and water and lets useful materials be reused."
+  },
+  {
+    "question": "Which sense tells you right away that electric energy in a wire has turned into thermal energy?",
+    "option1": "Hearing a quiet whisper from a battery",
+    "option2": "Tasting salt in the air",
+    "option3": "Seeing the wire turn purple",
+    "option4": "Feeling warmth from the wire or appliance",
+    "ans": 4,
+    "definition": "When electric current meets resistance, some electrical energy changes into heat (thermal energy) that you can feel."
+  },
+  {
+    "question": "Why is a steel spoon attracted to a magnet while a plastic spoon is not?",
+    "option1": "Steel contains iron, which is magnetic, whereas plastic is non-magnetic",
+    "option2": "Plastic spoons repel all forces",
+    "option3": "Steel spoons are colder than plastic spoons",
+    "option4": "Steel spoons hold electricity inside",
+    "ans": 1,
+    "definition": "Steel is an alloy made mostly of iron, giving it magnetic properties that plastic does not have."
+  },
+  {
+    "question": "If you float a magnetized sewing needle on a cork in a bowl of water, which way will it turn?",
+    "option1": "It will point toward the nearest window",
+    "option2": "It will spin in circles forever",
+    "option3": "It will sink the cork immediately",
+    "option4": "It will line up pointing north-south like a compass",
+    "ans": 4,
+    "definition": "Floating freely lets the magnetized needle align with Earth's magnetic field, forming a simple homemade compass."
+  },
+  {
+    "question": "What happens if you connect ONLY insulators (like rubber and wood) between a battery and a light bulb?",
+    "option1": "The bulb will not light up because insulators block the current",
+    "option2": "The battery spins around",
+    "option3": "The bulb shines brighter than ever",
+    "option4": "The wood catches electricity like a magnet",
+    "ans": 1,
+    "definition": "Insulators do not allow electric current to flow easily, so the circuit remains broken and the bulb stays dark."
+  },
+  {
+    "question": "Which of these is a safe rule when using electric appliances near water?",
+    "option1": "Dry your hair while standing in a filled tub",
+    "option2": "Keep hair dryers and radios far away from bathtubs and sinks",
+    "option3": "Plug in wet cords quickly",
+    "option4": "Drop plugged-in toys in puddles",
+    "ans": 2,
+    "definition": "Keeping electrical devices away from water prevents dangerous electric shocks."
+  },
+  {
+    "question": "Why do power lines hang high above the ground on tall towers with ceramic or glass disks?",
+    "option1": "The disks make the wires heavier",
+    "option2": "The disks collect solar heat for winter",
+    "option3": "The ceramic or glass disks act as insulators so electricity stays in the wires",
+    "option4": "The disks attract birds to rest",
+    "ans": 3,
+    "definition": "Ceramic and glass are strong insulators that keep high-voltage electricity from leaking down the metal towers."
+  },
+  {
+    "question": "What do we call a path that lets electric current flow from a power source, through a device, and back again?",
+    "option1": "A shadow line",
+    "option2": "A sound wave",
+    "option3": "A magnetic pole",
+    "option4": "An electric circuit",
+    "ans": 4,
+    "definition": "An electric circuit is a complete loop made of conducting paths connecting a power source to loads like bulbs or motors."
+  },
+  {
+    "question": "In a parallel circuit with three identical bulbs, how does the brightness of each bulb compare?",
+    "option1": "Each bulb shines brightly at full battery voltage",
+    "option2": "Only the middle bulb lights up",
+    "option3": "The last bulb is completely dark",
+    "option4": "All three bulbs turn into electromagnets",
+    "ans": 1,
+    "definition": "In a parallel circuit, every branch gets the full voltage from the battery, so all bulbs shine brightly."
+  },
+  {
+    "question": "What happens when you bring a magnet near an unmagnetized iron paperclip?",
+    "option1": "The paperclip turns into copper",
+    "option2": "The magnet temporarily magnetizes the paperclip and pulls it in",
+    "option3": "The magnet pushes the paperclip away",
+    "option4": "The paperclip loses weight",
+    "ans": 2,
+    "definition": "A magnet's field lines up the domains in the iron paperclip temporarily, creating attraction."
+  },
+  {
+    "question": "Why can a chain of paperclips hang from the bottom of a bar magnet?",
+    "option1": "Paperclips have sticky glue on their tips",
+    "option2": "Static air holds them together",
+    "option3": "Each paperclip becomes a temporary magnet and attracts the next one",
+    "option4": "Gravity stops working near magnets",
+    "ans": 3,
+    "definition": "Through magnetic induction, each attached steel paperclip turns into a temporary magnet strong enough to hold another."
+  },
+  {
+    "question": "Which part of a flashlight turns the light on and off by closing or opening the circuit?",
+    "option1": "The sliding switch",
+    "option2": "The cardboard wrapper",
+    "option3": "The plastic handle",
+    "option4": "The clear front lens",
+    "ans": 1,
+    "definition": "Sliding the switch moves a metal contact to complete or break the circuit inside the flashlight."
+  },
+  {
+    "question": "What kind of energy does an electric fan turn electrical energy into?",
+    "option1": "Nuclear energy",
+    "option2": "Chemical energy inside ice",
+    "option3": "Mechanical (motion) energy of spinning blades",
+    "option4": "Solar energy",
+    "ans": 3,
+    "definition": "An electric fan's motor turns electrical energy into mechanical motion to move air."
+  },
+  {
+    "question": "Why do we see lightning before we hear thunder during a storm?",
+    "option1": "Thunder happens five minutes after lightning",
+    "option2": "Light travels much faster than sound",
+    "option3": "Ears work slower than eyes by an hour",
+    "option4": "Clouds block thunder completely",
+    "ans": 2,
+    "definition": "Both happen at the same time, but light travels nearly a million times faster than sound through air."
+  },
+  {
+    "question": "Which metal is often used in coins and jewelry and does NOT stick to a magnet?",
+    "option1": "Nickel",
+    "option2": "Iron",
+    "option3": "Cobalt",
+    "option4": "Gold",
+    "ans": 4,
+    "definition": "Gold is a shiny metal and a great electrical conductor, but it is non-magnetic."
+  },
+  {
+    "question": "What is the main job of a battery in a toy robot?",
+    "option1": "To supply electrical energy to the robot's motors and lights",
+    "option2": "To cool down plastic gears",
+    "option3": "To make the robot heavier so it cannot move",
+    "option4": "To attract magnetic toys",
+    "ans": 1,
+    "definition": "Batteries provide the electric power that runs the robot's circuits, motors, and lights."
+  },
+  {
+    "question": "If a circuit contains a buzzer, a switch, and a battery, when will the buzzer sound?",
+    "option1": "Only when a wire is cut",
+    "option2": "Only when wrapped in rubber",
+    "option3": "Only when the switch is closed",
+    "option4": "Only when the switch is open",
+    "ans": 3,
+    "definition": "Closing the switch completes the loop so electric current flows through the buzzer and makes sound."
+  },
+  {
+    "question": "Why are magnetic catches used on some cabinet doors?",
+    "option1": "They charge batteries inside the cabinet",
+    "option2": "They pull the door shut neatly without needing a noisy latch",
+    "option3": "They push the door open automatically",
+    "option4": "They insulate the cabinet from light",
+    "ans": 2,
+    "definition": "A small magnet grabs a metal plate on the door, holding cabinet doors gently and securely closed."
+  },
+  {
+    "question": "Which statement describes an open circuit?",
+    "option1": "Two batteries are connected together",
+    "option2": "All bulbs shine at maximum brightness",
+    "option3": "A magnet is glued to a switch",
+    "option4": "There is a break in the path, so no electric current flows",
+    "ans": 4,
+    "definition": "Whenever a wire is disconnected or a switch is off, the circuit is open and current cannot flow."
+  },
+  {
+    "question": "What happens if you place two magnets on a table with South facing South and let go?",
+    "option1": "They pull together tightly",
+    "option2": "They turn into batteries",
+    "option3": "One or both magnets slide or turn away because like poles repel",
+    "option4": "They float two meters into the air",
+    "ans": 3,
+    "definition": "Two south poles repel each other, pushing the magnets apart or spinning one around so opposite poles meet."
+  },
+  {
+    "question": "Which everyday device uses static electricity intentionally to catch tiny dust particles from the air?",
+    "option1": "An electrostatic air purifier",
+    "option2": "A steel hammer",
+    "option3": "A wooden broom",
+    "option4": "A magnifying glass",
+    "ans": 1,
+    "definition": "Electrostatic air cleaners give dust particles an electric charge and trap them on oppositely charged plates."
+  },
+  {
+    "question": "Why should you stay away from fallen power lines after a storm?",
+    "option1": "They attract thunderclouds",
+    "option2": "They are made of slippery ice",
+    "option3": "They are strong magnets that steal shoes",
+    "option4": "They may still carry dangerous high-voltage electricity",
+    "ans": 4,
+    "definition": "Downed power lines can still be energized and make the ground around them hazardous—always stay far away and tell an adult."
+  },
+  {
+    "question": "What does a power strip with a surge protector help guard computers against?",
+    "option1": "Static from balloons",
+    "option2": "Sudden spikes of high electricity",
+    "option3": "Magnets on the fridge",
+    "option4": "Dust on the keyboard",
+    "ans": 2,
+    "definition": "A surge protector absorbs or diverts sudden voltage spikes so delicate electronics do not get damaged."
+  },
+  {
+    "question": "Which of these pairs are BOTH good conductors of electricity?",
+    "option1": "Rubber and plastic",
+    "option2": "Paper and cotton",
+    "option3": "Wood and glass",
+    "option4": "Copper and silver",
+    "ans": 4,
+    "definition": "Silver and copper are two of the very best electrical conductors among all metals."
+  },
+  {
+    "question": "Which of these pairs are BOTH electrical insulators?",
+    "option1": "Iron and aluminum",
+    "option2": "Glass and rubber",
+    "option3": "Steel and silver",
+    "option4": "Copper and saltwater",
+    "ans": 2,
+    "definition": "Neither glass nor rubber lets electric current pass through easily, so both are reliable insulators."
+  },
+  {
+    "question": "How does a bicycle dynamo light up a bike lamp without batteries?",
+    "option1": "Air pressure blows through the bulb",
+    "option2": "Rubbing rubber tires creates lightning",
+    "option3": "Spinning the wheel turns a small magnet near a coil to generate electricity",
+    "option4": "The metal frame stores sunlight",
+    "ans": 3,
+    "definition": "A bicycle dynamo is a mini electric generator powered by the rider's pedaling motion."
+  },
+  {
+    "question": "Why do computer and phone chargers often feel slightly warm while plugged in?",
+    "option1": "Some electrical energy changes into heat as current passes through circuits inside",
+    "option2": "Chargers burn tiny pieces of coal",
+    "option3": "Electricity turns into ice inside",
+    "option4": "Magnets freeze the plastic case",
+    "ans": 1,
+    "definition": "Transformers and circuits inside chargers have resistance, releasing a small amount of warmth while converting voltage."
+  },
+  {
+    "question": "What happens to the magnetic field around a straight wire when you turn OFF the electric current?",
+    "option1": "The battery grows heavier",
+    "option2": "The wire becomes a permanent magnet forever",
+    "option3": "The magnetic field disappears right away",
+    "option4": "The wire turns into gold",
+    "ans": 3,
+    "definition": "Moving electric charges create magnetism—when current stops flowing, the wire's magnetic field vanishes."
+  },
+  {
+    "question": "Which of these is the BEST way to test whether an unknown rock is a natural magnet?",
+    "option1": "Shine a flashlight at it",
+    "option2": "See if it repels one pole of a known magnet or attracts unmagnetized iron filings",
+    "option3": "Drop it into warm milk",
+    "option4": "Listen to it with a stethoscope",
+    "ans": 2,
+    "definition": "Repulsion is the surest proof of a magnet, though attracting iron filings also shows magnetic force."
+  },
+  {
+    "question": "Why is a horseshoe magnet bent into a U-shape instead of a straight bar?",
+    "option1": "Bringing the north and south poles close together makes a stronger pull between them",
+    "option2": "To turn off one of its poles",
+    "option3": "To make it float in water",
+    "option4": "So horses can wear it on their hooves",
+    "ans": 1,
+    "definition": "A U-shaped horseshoe magnet puts both poles right next to each other, concentrating the magnetic pull on heavy steel objects."
+  },
+  {
+    "question": "What kind of metal paperclip will NOT stick to a strong fridge magnet?",
+    "option1": "A steel paperclip",
+    "option2": "An iron nail",
+    "option3": "A cobalt rod",
+    "option4": "A pure plastic or solid aluminum paperclip",
+    "ans": 4,
+    "definition": "Neither plastic nor aluminum is magnetic, so fridge magnets only grab steel or iron clips."
+  },
+  {
+    "question": "What is static discharge?",
+    "option1": "A magnet falling off a fridge",
+    "option2": "A battery charging slowly overnight",
+    "option3": "Water draining out of a sink",
+    "option4": "The sudden jump of built-up electric charges from one object to another, often as a spark",
+    "ans": 4,
+    "definition": "Static discharge happens when stored charges suddenly leap across a gap—from tiny doorknob sparks to huge lightning bolts."
+  },
+  {
+    "question": "Why does static electricity happen much more often on dry winter days than on humid summer days?",
+    "option1": "Winter sunlight is made of protons",
+    "option2": "Dry air insulates charges so they build up easily, while moist air lets charges leak away gently",
+    "option3": "Magnets work only below freezing",
+    "option4": "Cold snow creates electricity",
+    "ans": 2,
+    "definition": "Water vapor in humid air helps extra charges drift off objects quietly instead of building up for a sudden shock."
+  },
+  {
+    "question": "If you charge a plastic comb by combing dry hair, what small light items can it lift off a table?",
+    "option1": "Tiny torn bits of paper",
+    "option2": "Heavy iron bricks",
+    "option3": "Glass bowling balls",
+    "option4": "Full cans of soup",
+    "ans": 1,
+    "definition": "The statically charged comb attracts opposite charges inside lightweight paper scraps, lifting them against gravity."
+  },
+  {
+    "question": "What does a kilowatt-hour (kWh) meter outside a house measure?",
+    "option1": "How loud the doorbell rings",
+    "option2": "How cold the refrigerator stays",
+    "option3": "How much electrical energy the household uses over time",
+    "option4": "How strong Earth's magnetic poles are",
+    "ans": 3,
+    "definition": "Electric utility companies read kilowatt-hour meters to see how much electrical energy a home consumed."
+  },
+  {
+    "question": "Why should you NEVER stick a metal fork into a plugged-in toaster to get stuck toast out?",
+    "option1": "Toasters turn forks into permanent magnets",
+    "option2": "Forks melt instantly at room temperature",
+    "option3": "Toast becomes sour if touched by steel",
+    "option4": "Metal conducts dangerous electricity straight from the heating coils into your hand",
+    "ans": 4,
+    "definition": "Always unplug a toaster first! Even when turned off, metal forks can touch live wires inside and cause severe electric shock."
+  },
+  {
+    "question": "How can a permanent magnet inside a speaker help turn electric signals into music?",
+    "option1": "It pushes and pulls against a changing electromagnet coil attached to the speaker cone",
+    "option2": "It heats up air until it whistles",
+    "option3": "It shines laser beams out of the grill",
+    "option4": "It rubs sandpaper against the plastic box",
+    "ans": 1,
+    "definition": "Changing electric current flips the coil's magnetic pull back and forth against the permanent magnet, vibrating the cone to make sound."
+  },
+  {
+    "question": "Which of these energy sources uses underground heat from Earth's rocks to spin steam turbines and make electricity?",
+    "option1": "Compass power",
+    "option2": "Moonlight power",
+    "option3": "Geothermal power",
+    "option4": "Static balloon power",
+    "ans": 3,
+    "definition": "Geothermal power plants tap natural steam deep underground to spin generators cleanly day and night."
+  },
+  {
+    "question": "What do power transformers on utility poles or neighborhood boxes do?",
+    "option1": "They paint lightning bolts yellow",
+    "option2": "They step high power-line voltage down to safer levels for homes and schools",
+    "option3": "They turn electricity into water",
+    "option4": "They store batteries for cars",
+    "ans": 2,
+    "definition": "High voltage travels efficiently over long lines, and transformers lower it safely before entering wall outlets."
+  },
+  {
+    "question": "What happens if a string of old-fashioned holiday lights is wired in SERIES and one tiny bulb goes missing?",
+    "option1": "The entire string of lights goes dark",
+    "option2": "The plug turns into a magnet",
+    "option3": "All other bulbs double in speed",
+    "option4": "Only that one socket goes dark",
+    "ans": 1,
+    "definition": "In a series string, every bulb sits along the same single wire loop—one missing bulb opens the whole circuit."
+  },
+  {
+    "question": "What is the role of the metal spring inside the bottom of a battery holder?",
+    "option1": "To bounce the flashlight into the air",
+    "option2": "To act as a plastic insulator",
+    "option3": "To cool down the glass bulb",
+    "option4": "To press tightly against the battery's negative end and complete the conductive path",
+    "ans": 4,
+    "definition": "Metal springs keep steady electrical contact with the battery terminal even if the flashlight is jostled."
+  },
+  {
+    "question": "Which animal actually senses Earth's magnetic field to help navigate thousands of miles during migration?",
+    "option1": "Garden snails only",
+    "option2": "Migrating birds and sea turtles",
+    "option3": "Earthworms only",
+    "option4": "Houseflies only",
+    "ans": 2,
+    "definition": "Many migratory birds, sea turtles, and salmon have natural magnetic sensing (magnetoreception) to help guide long journeys."
+  },
+  {
+    "question": "What kind of magnet is made from hard steel or rare-earth alloys like neodymium and keeps its magnetism for years?",
+    "option1": "Static balloon",
+    "option2": "Plastic strip",
+    "option3": "Permanent magnet",
+    "option4": "Temporary electromagnet",
+    "ans": 3,
+    "definition": "Permanent magnets keep their magnetic domains aligned on their own without needing a battery or electric current."
+  },
+  {
+    "question": "Why are super-strong neodymium magnets kept far away from old credit-card magnetic strips and mechanical watches?",
+    "option1": "Strong magnets can scramble magnetic data strips or magnetize tiny watch springs",
+    "option2": "Magnets dissolve plastic cards",
+    "option3": "Credit cards explode near iron",
+    "option4": "Magnets turn watches backward in time",
+    "ans": 1,
+    "definition": "Magnetic strips store data using tiny magnetic patterns that a strong magnet can erase or jumble."
+  },
+  {
+    "question": "In a circuit, what happens when you replace a thin, long wire with a thicker, shorter copper wire of the same material?",
+    "option1": "The battery reverses poles",
+    "option2": "Electricity stops flowing completely",
+    "option3": "Resistance drops, letting current flow slightly more easily",
+    "option4": "The wire turns into an insulator",
+    "ans": 3,
+    "definition": "Thicker, shorter wires give electrons a wider, shorter highway with lower electrical resistance."
+  },
+  {
+    "question": "What happens if you touch the metal end of a test screwdriver directly across BOTH battery terminals with no load—why shouldn't kids do that?",
+    "option1": "It makes the battery last ten years longer",
+    "option2": "It causes a short circuit that can overheat the battery and burn fingers",
+    "option3": "It creates a harmless rainbow",
+    "option4": "It freezes the screwdriver",
+    "ans": 2,
+    "definition": "Always include a bulb, motor, or resistor in circuits; shorting a battery wastes energy rapidly as dangerous heat."
+  },
+  {
+    "question": "Which part of Earth produces our planet's giant magnetic field?",
+    "option1": "Icebergs floating at the poles",
+    "option2": "Ocean waves crashing on beaches",
+    "option3": "Mountains made of granite",
+    "option4": "Churning liquid iron and nickel in Earth's outer core",
+    "ans": 4,
+    "definition": "Swirling molten iron in Earth's outer core acts like a giant natural geodynamo generating our magnetic field."
+  },
+  {
+    "question": "What beautiful sky lights near the North and South Poles are caused by solar particles hitting Earth's magnetic field and upper air?",
+    "option1": "Auroras (Northern and Southern Lights)",
+    "option2": "Static from wool sweaters",
+    "option3": "City streetlights reflecting",
+    "option4": "Rainbows from garden hoses",
+    "ans": 1,
+    "definition": "Earth's magnetic field funnels charged solar wind particles toward the poles, making high atmospheric gases glow green and pink!"
+  },
+  {
+    "question": "Which safety rule should you follow if a storm with thunder and lightning starts while you are swimming in a lake?",
+    "option1": "Float on your back in the middle of the lake",
+    "option2": "Hold a metal fishing pole straight up",
+    "option3": "Get out of the water immediately and go inside an enclosed building",
+    "option4": "Hide under the tallest lone tree on shore",
+    "ans": 3,
+    "definition": "Water conducts electricity well and flat open lakes make you the tallest target—always leave water at the first rumble of thunder."
+  },
+  {
+    "question": "Why do electric plugs have metal prongs surrounded by a plastic body?",
+    "option1": "Metal prongs block all current",
+    "option2": "The plastic keeps the plug magnetic",
+    "option3": "Plastic carries electricity faster than copper",
+    "option4": "Metal prongs carry electricity into the outlet while the plastic body insulates your fingers safely",
+    "ans": 4,
+    "definition": "Conductive brass or copper prongs make the electrical link, and insulating plastic protects your hands when plugging in."
+  },
+  {
+    "question": "What happens if you turn a compass upside down carefully while holding it level?",
+    "option1": "It points straight east-west",
+    "option2": "Its magnetized needle still points north-south as long as it can spin freely",
+    "option3": "It turns into a clock",
+    "option4": "Its magnetism vanishes",
+    "ans": 2,
+    "definition": "Earth's magnetic field acts on the needle regardless of which way the outer case is turned."
+  },
+  {
+    "question": "How does a copper penny behave when placed in an electric circuit?",
+    "option1": "Only conducts in outer space",
+    "option2": "Turns wires into plastic",
+    "option3": "Insulator (blocks electric current)",
+    "option4": "Conducts electricity well",
+    "ans": 4,
+    "definition": "A copper penny lets electric charges move through it, making it a conductor used in wiring and coins."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a copper penny?",
+    "option1": "Nothing—it is not attracted to a magnet",
+    "option2": "It becomes a permanent compass needle",
+    "option3": "It snaps tightly onto the magnet like iron",
+    "option4": "It shoots across the table",
+    "ans": 1,
+    "definition": "Copper penny is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a copper penny?",
+    "option1": "It is a liquid that carries current using dissolved salt ions",
+    "option2": "It is one of the three classic magnetic metals along with iron and nickel",
+    "option3": "It is a conductor used in wiring and coins",
+    "option4": "It is a non-metal form of carbon that still lets current flow",
+    "ans": 3,
+    "definition": "In science experiments, a copper penny is known as a conductor used in wiring and coins."
+  },
+  {
+    "question": "How does a iron nail behave when placed in an electric circuit?",
+    "option1": "Turns wires into plastic",
+    "option2": "Conducts electricity",
+    "option3": "Insulator (blocks electric current)",
+    "option4": "Only conducts in outer space",
+    "ans": 2,
+    "definition": "A iron nail lets electric charges move through it, making it the core inside a homemade electromagnet."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a iron nail?",
+    "option1": "Strongly magnetic",
+    "option2": "It bursts into blue sparks",
+    "option3": "It turns into rubber",
+    "option4": "Nothing—it is non-magnetic",
+    "ans": 1,
+    "definition": "Iron nail is strongly magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a iron nail?",
+    "option1": "It is an insulator that can build static charge when rubbed",
+    "option2": "It is a liquid that carries current using dissolved salt ions",
+    "option3": "It is the core inside a homemade electromagnet",
+    "option4": "It is a fabric that easily builds up static charge when rubbed",
+    "ans": 3,
+    "definition": "In science experiments, a iron nail is known as the core inside a homemade electromagnet."
+  },
+  {
+    "question": "How does a rubber eraser behave when placed in an electric circuit?",
+    "option1": "Conducts electricity rapidly",
+    "option2": "Generates 100 volts by itself",
+    "option3": "Acts as a super-strong battery",
+    "option4": "Insulator (blocks electric current)",
+    "ans": 4,
+    "definition": "A rubber eraser blocks electric charges from flowing easily, making it a protective insulator that stops electric flow."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a rubber eraser?",
+    "option1": "It snaps tightly onto the magnet like iron",
+    "option2": "Nothing—it is not attracted to a magnet",
+    "option3": "It shoots across the table",
+    "option4": "It becomes a permanent compass needle",
+    "ans": 2,
+    "definition": "Rubber eraser is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a rubber eraser?",
+    "option1": "It is a protective insulator that stops electric flow",
+    "option2": "It is a fabric that easily builds up static charge when rubbed",
+    "option3": "It is the core inside a homemade electromagnet",
+    "option4": "It is the main metal used inside household electrical cables",
+    "ans": 1,
+    "definition": "In science experiments, a rubber eraser is known as a protective insulator that stops electric flow."
+  },
+  {
+    "question": "How does a steel paperclip behave when placed in an electric circuit?",
+    "option1": "Insulator (blocks electric current)",
+    "option2": "Only conducts in outer space",
+    "option3": "Turns wires into plastic",
+    "option4": "Conducts electricity",
+    "ans": 4,
+    "definition": "A steel paperclip lets electric charges move through it, making it a magnetic test object containing iron."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a steel paperclip?",
+    "option1": "Nothing—it is non-magnetic",
+    "option2": "It bursts into blue sparks",
+    "option3": "Strongly magnetic",
+    "option4": "It turns into rubber",
+    "ans": 3,
+    "definition": "Steel paperclip is strongly magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a steel paperclip?",
+    "option1": "It is one of the three classic magnetic metals along with iron and nickel",
+    "option2": "It is a magnetic test object containing iron",
+    "option3": "It is an insulator that can build static charge when rubbed",
+    "option4": "It is a liquid that does not carry electric current",
+    "ans": 2,
+    "definition": "In science experiments, a steel paperclip is known as a magnetic test object containing iron."
+  },
+  {
+    "question": "How does a plastic ruler behave when placed in an electric circuit?",
+    "option1": "Acts as a super-strong battery",
+    "option2": "Generates 100 volts by itself",
+    "option3": "Conducts electricity rapidly",
+    "option4": "Insulator (blocks electric current)",
+    "ans": 4,
+    "definition": "A plastic ruler blocks electric charges from flowing easily, making it an insulator that can build static charge when rubbed."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a plastic ruler?",
+    "option1": "It becomes a permanent compass needle",
+    "option2": "It snaps tightly onto the magnet like iron",
+    "option3": "Nothing—it is not attracted to a magnet",
+    "option4": "It shoots across the table",
+    "ans": 3,
+    "definition": "Plastic ruler is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a plastic ruler?",
+    "option1": "It is a tarnish-free conductor used in tiny electronics",
+    "option2": "It is an insulator that can build static charge when rubbed",
+    "option3": "It is the best metal conductor of electricity at room temperature",
+    "option4": "It is the main metal used inside household electrical cables",
+    "ans": 2,
+    "definition": "In science experiments, a plastic ruler is known as an insulator that can build static charge when rubbed."
+  },
+  {
+    "question": "How does a sheet of aluminum foil behave when placed in an electric circuit?",
+    "option1": "Conducts electricity",
+    "option2": "Only conducts in outer space",
+    "option3": "Insulator (blocks electric current)",
+    "option4": "Turns wires into plastic",
+    "ans": 1,
+    "definition": "A sheet of aluminum foil lets electric charges move through it, making it a lightweight non-magnetic metal conductor."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a sheet of aluminum foil?",
+    "option1": "Nothing—it is not attracted to a magnet",
+    "option2": "It becomes a permanent compass needle",
+    "option3": "It snaps tightly onto the magnet like iron",
+    "option4": "It shoots across the table",
+    "ans": 1,
+    "definition": "Sheet of aluminum foil is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a sheet of aluminum foil?",
+    "option1": "It is an insulator that lets magnetic fields pass through",
+    "option2": "It is a lightweight non-magnetic metal conductor",
+    "option3": "It is the main metal used inside household electrical cables",
+    "option4": "It is the best metal conductor of electricity at room temperature",
+    "ans": 2,
+    "definition": "In science experiments, a sheet of aluminum foil is known as a lightweight non-magnetic metal conductor."
+  },
+  {
+    "question": "How does a glass marble behave when placed in an electric circuit?",
+    "option1": "Acts as a super-strong battery",
+    "option2": "Conducts electricity rapidly",
+    "option3": "Insulator (blocks electric current)",
+    "option4": "Generates 100 volts by itself",
+    "ans": 3,
+    "definition": "A glass marble blocks electric charges from flowing easily, making it an insulator that lets magnetic fields pass through."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a glass marble?",
+    "option1": "It snaps tightly onto the magnet like iron",
+    "option2": "It shoots across the table",
+    "option3": "It becomes a permanent compass needle",
+    "option4": "Nothing—it is not attracted to a magnet",
+    "ans": 4,
+    "definition": "Glass marble is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a glass marble?",
+    "option1": "It is an insulator that can build static charge when rubbed",
+    "option2": "It is an insulator that lets magnetic fields pass through",
+    "option3": "It is a conductor used in wiring and coins",
+    "option4": "It is safety gear worn to prevent electric shocks",
+    "ans": 2,
+    "definition": "In science experiments, a glass marble is known as an insulator that lets magnetic fields pass through."
+  },
+  {
+    "question": "How does a dry wooden toothpick behave when placed in an electric circuit?",
+    "option1": "Insulator (blocks electric current)",
+    "option2": "Generates 100 volts by itself",
+    "option3": "Acts as a super-strong battery",
+    "option4": "Conducts electricity rapidly",
+    "ans": 1,
+    "definition": "A dry wooden toothpick blocks electric charges from flowing easily, making it a non-magnetic insulator."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a dry wooden toothpick?",
+    "option1": "It shoots across the table",
+    "option2": "It snaps tightly onto the magnet like iron",
+    "option3": "It becomes a permanent compass needle",
+    "option4": "Nothing—it is not attracted to a magnet",
+    "ans": 4,
+    "definition": "Dry wooden toothpick is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a dry wooden toothpick?",
+    "option1": "It is a magnetic test object containing iron",
+    "option2": "It is a soft non-conducting fabric",
+    "option3": "It is a non-magnetic insulator",
+    "option4": "It is the core inside a homemade electromagnet",
+    "ans": 3,
+    "definition": "In science experiments, a dry wooden toothpick is known as a non-magnetic insulator."
+  },
+  {
+    "question": "How does a nickel coin behave when placed in an electric circuit?",
+    "option1": "Turns wires into plastic",
+    "option2": "Conducts electricity",
+    "option3": "Insulator (blocks electric current)",
+    "option4": "Only conducts in outer space",
+    "ans": 2,
+    "definition": "A nickel coin lets electric charges move through it, making it a metal conductor that is one of the magnetic elements."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a nickel coin?",
+    "option1": "It bursts into blue sparks",
+    "option2": "It turns into rubber",
+    "option3": "Nothing—it is non-magnetic",
+    "option4": "Magnetic (when pure nickel)",
+    "ans": 4,
+    "definition": "Nickel coin is magnetic (when pure nickel). Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a nickel coin?",
+    "option1": "It is a metal conductor that is one of the magnetic elements",
+    "option2": "It is a non-metal form of carbon that still lets current flow",
+    "option3": "It is a magnetic test object containing iron",
+    "option4": "It is a conductor used in wiring and coins",
+    "ans": 1,
+    "definition": "In science experiments, a nickel coin is known as a metal conductor that is one of the magnetic elements."
+  },
+  {
+    "question": "How does a gold ring behave when placed in an electric circuit?",
+    "option1": "Only conducts in outer space",
+    "option2": "Turns wires into plastic",
+    "option3": "Conducts electricity well",
+    "option4": "Insulator (blocks electric current)",
+    "ans": 3,
+    "definition": "A gold ring lets electric charges move through it, making it a tarnish-free conductor used in tiny electronics."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a gold ring?",
+    "option1": "It snaps tightly onto the magnet like iron",
+    "option2": "Nothing—it is not attracted to a magnet",
+    "option3": "It becomes a permanent compass needle",
+    "option4": "It shoots across the table",
+    "ans": 2,
+    "definition": "Gold ring is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a gold ring?",
+    "option1": "It is a tarnish-free conductor used in tiny electronics",
+    "option2": "It is a thin material that magnets can pull right through",
+    "option3": "It is a steel food can that sticks to magnets",
+    "option4": "It is a non-metal form of carbon that still lets current flow",
+    "ans": 1,
+    "definition": "In science experiments, a gold ring is known as a tarnish-free conductor used in tiny electronics."
+  },
+  {
+    "question": "How does a silver spoon behave when placed in an electric circuit?",
+    "option1": "Insulator (blocks electric current)",
+    "option2": "Only conducts in outer space",
+    "option3": "Turns wires into plastic",
+    "option4": "Conducts electricity very well",
+    "ans": 4,
+    "definition": "A silver spoon lets electric charges move through it, making it the best metal conductor of electricity at room temperature."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a silver spoon?",
+    "option1": "It becomes a permanent compass needle",
+    "option2": "It shoots across the table",
+    "option3": "Nothing—it is not attracted to a magnet",
+    "option4": "It snaps tightly onto the magnet like iron",
+    "ans": 3,
+    "definition": "Silver spoon is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a silver spoon?",
+    "option1": "It is a non-metal form of carbon that still lets current flow",
+    "option2": "It is a metal conductor that is one of the magnetic elements",
+    "option3": "It is a magnetic test object containing iron",
+    "option4": "It is the best metal conductor of electricity at room temperature",
+    "ans": 4,
+    "definition": "In science experiments, a silver spoon is known as the best metal conductor of electricity at room temperature."
+  },
+  {
+    "question": "How does a ceramic mug behave when placed in an electric circuit?",
+    "option1": "Acts as a super-strong battery",
+    "option2": "Insulator (blocks electric current)",
+    "option3": "Conducts electricity rapidly",
+    "option4": "Generates 100 volts by itself",
+    "ans": 2,
+    "definition": "A ceramic mug blocks electric charges from flowing easily, making it an insulator similar to discs on high-voltage power poles."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a ceramic mug?",
+    "option1": "It becomes a permanent compass needle",
+    "option2": "It shoots across the table",
+    "option3": "Nothing—it is not attracted to a magnet",
+    "option4": "It snaps tightly onto the magnet like iron",
+    "ans": 3,
+    "definition": "Ceramic mug is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a ceramic mug?",
+    "option1": "It is an insulator similar to discs on high-voltage power poles",
+    "option2": "It is the best metal conductor of electricity at room temperature",
+    "option3": "It is an insulator that lets magnetic fields pass through",
+    "option4": "It is an insulator that picks up static electricity easily",
+    "ans": 1,
+    "definition": "In science experiments, a ceramic mug is known as an insulator similar to discs on high-voltage power poles."
+  },
+  {
+    "question": "How does a wool sock behave when placed in an electric circuit?",
+    "option1": "Acts as a super-strong battery",
+    "option2": "Insulator (blocks electric current)",
+    "option3": "Conducts electricity rapidly",
+    "option4": "Generates 100 volts by itself",
+    "ans": 2,
+    "definition": "A wool sock blocks electric charges from flowing easily, making it a fabric that easily builds up static charge when rubbed."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a wool sock?",
+    "option1": "Nothing—it is not attracted to a magnet",
+    "option2": "It shoots across the table",
+    "option3": "It snaps tightly onto the magnet like iron",
+    "option4": "It becomes a permanent compass needle",
+    "ans": 1,
+    "definition": "Wool sock is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a wool sock?",
+    "option1": "It is the main metal used inside household electrical cables",
+    "option2": "It is an insulator that can build static charge when rubbed",
+    "option3": "It is a tarnish-free conductor used in tiny electronics",
+    "option4": "It is a fabric that easily builds up static charge when rubbed",
+    "ans": 4,
+    "definition": "In science experiments, a wool sock is known as a fabric that easily builds up static charge when rubbed."
+  },
+  {
+    "question": "How does a brass key behave when placed in an electric circuit?",
+    "option1": "Turns wires into plastic",
+    "option2": "Only conducts in outer space",
+    "option3": "Conducts electricity",
+    "option4": "Insulator (blocks electric current)",
+    "ans": 3,
+    "definition": "A brass key lets electric charges move through it, making it a non-magnetic metal alloy made of copper and zinc."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a brass key?",
+    "option1": "It shoots across the table",
+    "option2": "Nothing—it is not attracted to a magnet",
+    "option3": "It becomes a permanent compass needle",
+    "option4": "It snaps tightly onto the magnet like iron",
+    "ans": 2,
+    "definition": "Brass key is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a brass key?",
+    "option1": "It is the main metal used inside household electrical cables",
+    "option2": "It is a thin material that magnets can pull right through",
+    "option3": "It is a non-magnetic metal alloy made of copper and zinc",
+    "option4": "It is safety gear worn to prevent electric shocks",
+    "ans": 3,
+    "definition": "In science experiments, a brass key is known as a non-magnetic metal alloy made of copper and zinc."
+  },
+  {
+    "question": "How does a graphite pencil lead behave when placed in an electric circuit?",
+    "option1": "Conducts electricity weakly",
+    "option2": "Turns wires into plastic",
+    "option3": "Only conducts in outer space",
+    "option4": "Insulator (blocks electric current)",
+    "ans": 1,
+    "definition": "A graphite pencil lead lets electric charges move through it, making it a non-metal form of carbon that still lets current flow."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a graphite pencil lead?",
+    "option1": "It becomes a permanent compass needle",
+    "option2": "It shoots across the table",
+    "option3": "It snaps tightly onto the magnet like iron",
+    "option4": "Nothing—it is not attracted to a magnet",
+    "ans": 4,
+    "definition": "Graphite pencil lead is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a graphite pencil lead?",
+    "option1": "It is a metal conductor that is one of the magnetic elements",
+    "option2": "It is a non-metal form of carbon that still lets current flow",
+    "option3": "It is the main metal used inside household electrical cables",
+    "option4": "It is a fabric that easily builds up static charge when rubbed",
+    "ans": 2,
+    "definition": "In science experiments, a graphite pencil lead is known as a non-metal form of carbon that still lets current flow."
+  },
+  {
+    "question": "How does a cotton t-shirt behave when placed in an electric circuit?",
+    "option1": "Insulator (blocks electric current)",
+    "option2": "Generates 100 volts by itself",
+    "option3": "Conducts electricity rapidly",
+    "option4": "Acts as a super-strong battery",
+    "ans": 1,
+    "definition": "A cotton t-shirt blocks electric charges from flowing easily, making it a soft non-conducting fabric."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a cotton t-shirt?",
+    "option1": "It snaps tightly onto the magnet like iron",
+    "option2": "It becomes a permanent compass needle",
+    "option3": "Nothing—it is not attracted to a magnet",
+    "option4": "It shoots across the table",
+    "ans": 3,
+    "definition": "Cotton T-shirt is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a cotton t-shirt?",
+    "option1": "It is an insulator that picks up static electricity easily",
+    "option2": "It is a non-magnetic metal alloy made of copper and zinc",
+    "option3": "It is the best metal conductor of electricity at room temperature",
+    "option4": "It is a soft non-conducting fabric",
+    "ans": 4,
+    "definition": "In science experiments, a cotton t-shirt is known as a soft non-conducting fabric."
+  },
+  {
+    "question": "How does a cobalt metal piece behave when placed in an electric circuit?",
+    "option1": "Only conducts in outer space",
+    "option2": "Insulator (blocks electric current)",
+    "option3": "Conducts electricity",
+    "option4": "Turns wires into plastic",
+    "ans": 3,
+    "definition": "A cobalt metal piece lets electric charges move through it, making it one of the three classic magnetic metals along with iron and nickel."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a cobalt metal piece?",
+    "option1": "It turns into rubber",
+    "option2": "Strongly magnetic",
+    "option3": "It bursts into blue sparks",
+    "option4": "Nothing—it is non-magnetic",
+    "ans": 2,
+    "definition": "Cobalt metal piece is strongly magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a cobalt metal piece?",
+    "option1": "It is one of the three classic magnetic metals along with iron and nickel",
+    "option2": "It is a conductor used in wiring and coins",
+    "option3": "It is a lightweight non-magnetic metal conductor",
+    "option4": "It is a liquid that carries current using dissolved salt ions",
+    "ans": 1,
+    "definition": "In science experiments, a cobalt metal piece is known as one of the three classic magnetic metals along with iron and nickel."
+  },
+  {
+    "question": "How does a saltwater solution behave when placed in an electric circuit?",
+    "option1": "Turns wires into plastic",
+    "option2": "Insulator (blocks electric current)",
+    "option3": "Only conducts in outer space",
+    "option4": "Conducts electricity",
+    "ans": 4,
+    "definition": "A saltwater solution lets electric charges move through it, making it a liquid that carries current using dissolved salt ions."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a saltwater solution?",
+    "option1": "It snaps tightly onto the magnet like iron",
+    "option2": "Nothing—it is not attracted to a magnet",
+    "option3": "It shoots across the table",
+    "option4": "It becomes a permanent compass needle",
+    "ans": 2,
+    "definition": "Saltwater solution is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a saltwater solution?",
+    "option1": "It is safety gear worn to prevent electric shocks",
+    "option2": "It is an insulator similar to discs on high-voltage power poles",
+    "option3": "It is a liquid that carries current using dissolved salt ions",
+    "option4": "It is a non-magnetic insulator",
+    "ans": 3,
+    "definition": "In science experiments, a saltwater solution is known as a liquid that carries current using dissolved salt ions."
+  },
+  {
+    "question": "How does a bowl of cooking oil behave when placed in an electric circuit?",
+    "option1": "Generates 100 volts by itself",
+    "option2": "Conducts electricity rapidly",
+    "option3": "Acts as a super-strong battery",
+    "option4": "Insulator (blocks electric current)",
+    "ans": 4,
+    "definition": "A bowl of cooking oil blocks electric charges from flowing easily, making it a liquid that does not carry electric current."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a bowl of cooking oil?",
+    "option1": "Nothing—it is not attracted to a magnet",
+    "option2": "It shoots across the table",
+    "option3": "It snaps tightly onto the magnet like iron",
+    "option4": "It becomes a permanent compass needle",
+    "ans": 1,
+    "definition": "Bowl of cooking oil is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a bowl of cooking oil?",
+    "option1": "It is a liquid that does not carry electric current",
+    "option2": "It is a steel food can that sticks to magnets",
+    "option3": "It is a soft non-conducting fabric",
+    "option4": "It is a metal surface for holding fridge magnets",
+    "ans": 1,
+    "definition": "In science experiments, a bowl of cooking oil is known as a liquid that does not carry electric current."
+  },
+  {
+    "question": "How does a tin can (steel with tin coat) behave when placed in an electric circuit?",
+    "option1": "Insulator (blocks electric current)",
+    "option2": "Conducts electricity",
+    "option3": "Turns wires into plastic",
+    "option4": "Only conducts in outer space",
+    "ans": 2,
+    "definition": "A tin can (steel with tin coat) lets electric charges move through it, making it a steel food can that sticks to magnets."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a tin can (steel with tin coat)?",
+    "option1": "It snaps tightly onto the magnet like iron",
+    "option2": "It shoots across the table",
+    "option3": "Nothing—it is not attracted to a magnet",
+    "option4": "It becomes a permanent compass needle",
+    "ans": 3,
+    "definition": "Tin can (steel with tin coat) is attracted to magnets because of its steel body. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a tin can (steel with tin coat)?",
+    "option1": "It is a non-magnetic metal alloy made of copper and zinc",
+    "option2": "It is a fabric that easily builds up static charge when rubbed",
+    "option3": "It is an insulator that lets magnetic fields pass through",
+    "option4": "It is a steel food can that sticks to magnets",
+    "ans": 4,
+    "definition": "In science experiments, a tin can (steel with tin coat) is known as a steel food can that sticks to magnets."
+  },
+  {
+    "question": "How does a styrofoam cup behave when placed in an electric circuit?",
+    "option1": "Insulator (blocks electric current)",
+    "option2": "Acts as a super-strong battery",
+    "option3": "Conducts electricity rapidly",
+    "option4": "Generates 100 volts by itself",
+    "ans": 1,
+    "definition": "A styrofoam cup blocks electric charges from flowing easily, making it an insulator that picks up static electricity easily."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a styrofoam cup?",
+    "option1": "It snaps tightly onto the magnet like iron",
+    "option2": "It shoots across the table",
+    "option3": "Nothing—it is not attracted to a magnet",
+    "option4": "It becomes a permanent compass needle",
+    "ans": 3,
+    "definition": "Styrofoam cup is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a styrofoam cup?",
+    "option1": "It is the best metal conductor of electricity at room temperature",
+    "option2": "It is the core inside a homemade electromagnet",
+    "option3": "It is a steel food can that sticks to magnets",
+    "option4": "It is an insulator that picks up static electricity easily",
+    "ans": 4,
+    "definition": "In science experiments, a styrofoam cup is known as an insulator that picks up static electricity easily."
+  },
+  {
+    "question": "How does a paper sheet behave when placed in an electric circuit?",
+    "option1": "Conducts electricity rapidly",
+    "option2": "Insulator (blocks electric current)",
+    "option3": "Generates 100 volts by itself",
+    "option4": "Acts as a super-strong battery",
+    "ans": 2,
+    "definition": "A paper sheet blocks electric charges from flowing easily, making it a thin material that magnets can pull right through."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a paper sheet?",
+    "option1": "Nothing—it is not attracted to a magnet",
+    "option2": "It becomes a permanent compass needle",
+    "option3": "It snaps tightly onto the magnet like iron",
+    "option4": "It shoots across the table",
+    "ans": 1,
+    "definition": "Paper sheet is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a paper sheet?",
+    "option1": "It is a non-magnetic insulator",
+    "option2": "It is a thin material that magnets can pull right through",
+    "option3": "It is an insulator that picks up static electricity easily",
+    "option4": "It is a non-metal form of carbon that still lets current flow",
+    "ans": 2,
+    "definition": "In science experiments, a paper sheet is known as a thin material that magnets can pull right through."
+  },
+  {
+    "question": "How does a stainless steel fridge door behave when placed in an electric circuit?",
+    "option1": "Only conducts in outer space",
+    "option2": "Turns wires into plastic",
+    "option3": "Insulator (blocks electric current)",
+    "option4": "Conducts electricity",
+    "ans": 4,
+    "definition": "A stainless steel fridge door lets electric charges move through it, making it a metal surface for holding fridge magnets."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a stainless steel fridge door?",
+    "option1": "It bursts into blue sparks",
+    "option2": "Nothing—it is non-magnetic",
+    "option3": "Often magnetic (depending on steel type)",
+    "option4": "It turns into rubber",
+    "ans": 3,
+    "definition": "Stainless steel fridge door is often magnetic (depending on steel type). Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a stainless steel fridge door?",
+    "option1": "It is a liquid that does not carry electric current",
+    "option2": "It is an insulator that picks up static electricity easily",
+    "option3": "It is a soft non-conducting fabric",
+    "option4": "It is a metal surface for holding fridge magnets",
+    "ans": 4,
+    "definition": "In science experiments, a stainless steel fridge door is known as a metal surface for holding fridge magnets."
+  },
+  {
+    "question": "How does a rubber glove behave when placed in an electric circuit?",
+    "option1": "Conducts electricity rapidly",
+    "option2": "Insulator (blocks electric current)",
+    "option3": "Acts as a super-strong battery",
+    "option4": "Generates 100 volts by itself",
+    "ans": 2,
+    "definition": "A rubber glove blocks electric charges from flowing easily, making it safety gear worn to prevent electric shocks."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a rubber glove?",
+    "option1": "Nothing—it is not attracted to a magnet",
+    "option2": "It shoots across the table",
+    "option3": "It becomes a permanent compass needle",
+    "option4": "It snaps tightly onto the magnet like iron",
+    "ans": 1,
+    "definition": "Rubber glove is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a rubber glove?",
+    "option1": "It is a protective insulator that stops electric flow",
+    "option2": "It is a non-magnetic insulator",
+    "option3": "It is safety gear worn to prevent electric shocks",
+    "option4": "It is one of the three classic magnetic metals along with iron and nickel",
+    "ans": 3,
+    "definition": "In science experiments, a rubber glove is known as safety gear worn to prevent electric shocks."
+  },
+  {
+    "question": "How does a strand of copper wire behave when placed in an electric circuit?",
+    "option1": "Insulator (blocks electric current)",
+    "option2": "Conducts electricity excellently",
+    "option3": "Only conducts in outer space",
+    "option4": "Turns wires into plastic",
+    "ans": 2,
+    "definition": "A strand of copper wire lets electric charges move through it, making it the main metal used inside household electrical cables."
+  },
+  {
+    "question": "What happens if you touch a strong bar magnet to a strand of copper wire?",
+    "option1": "Nothing—it is not attracted to a magnet",
+    "option2": "It becomes a permanent compass needle",
+    "option3": "It snaps tightly onto the magnet like iron",
+    "option4": "It shoots across the table",
+    "ans": 1,
+    "definition": "Strand of copper wire is not magnetic. Magnets strongly pull iron, steel, nickel, and cobalt."
+  },
+  {
+    "question": "Which electrical or magnetic description best fits a strand of copper wire?",
+    "option1": "It is a fabric that easily builds up static charge when rubbed",
+    "option2": "It is an insulator that can build static charge when rubbed",
+    "option3": "It is the main metal used inside household electrical cables",
+    "option4": "It is a lightweight non-magnetic metal conductor",
+    "ans": 3,
+    "definition": "In science experiments, a strand of copper wire is known as the main metal used inside household electrical cables."
+  },
+  {
+    "question": "What is the main job of a battery in an electricity or magnetism setup?",
+    "option1": "It turns sunlight directly into electric current",
+    "option2": "It uses a tiny magnet to point toward Earth's magnetic north",
+    "option3": "It changes electrical energy into light (and some heat)",
+    "option4": "It pushes electric charges around a circuit using stored chemical energy",
+    "ans": 4,
+    "definition": "A battery pushes electric charges around a circuit using stored chemical energy."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a battery usually drawn?",
+    "option1": "As a straight line",
+    "option2": "As two parallel lines (one long, one short)",
+    "option3": "As a battery symbol with arrows shining onto it",
+    "option4": "As a circle with a cross or loop inside",
+    "ans": 2,
+    "definition": "Engineers draw a battery as two parallel lines (one long, one short) so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a battery?",
+    "option1": "Power source",
+    "option2": "Sound output",
+    "option3": "Load / output",
+    "option4": "Magnetic navigation tool",
+    "ans": 1,
+    "definition": "A battery acts as a power source because it pushes electric charges around a circuit using stored chemical energy."
+  },
+  {
+    "question": "What is the main job of a switch in an electricity or magnetism setup?",
+    "option1": "It limits the amount of electric current flowing in a circuit",
+    "option2": "It changes electrical energy into light (and some heat)",
+    "option3": "It opens or closes a circuit to turn devices on and off",
+    "option4": "It gives off bright light using very little electricity and lets current flow one way",
+    "ans": 3,
+    "definition": "A switch opens or closes a circuit to turn devices on and off."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a switch usually drawn?",
+    "option1": "As a circle with a cross or loop inside",
+    "option2": "As a half-circle bell shape on two pins",
+    "option3": "As a circle with the letter A inside",
+    "option4": "As a hinged bridge line that opens or closes",
+    "ans": 4,
+    "definition": "Engineers draw a switch as a hinged bridge line that opens or closes so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a switch?",
+    "option1": "Control part",
+    "option2": "Sound output",
+    "option3": "Motion output",
+    "option4": "Conductor path",
+    "ans": 1,
+    "definition": "A switch acts as a control part because it opens or closes a circuit to turn devices on and off."
+  },
+  {
+    "question": "What is the main job of a light bulb in an electricity or magnetism setup?",
+    "option1": "It provides a low-resistance conducting path between circuit parts",
+    "option2": "It uses a tiny magnet to point toward Earth's magnetic north",
+    "option3": "It changes electrical energy into light (and some heat)",
+    "option4": "It pushes electric charges around a circuit using stored chemical energy",
+    "ans": 3,
+    "definition": "A light bulb changes electrical energy into light (and some heat)."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a light bulb usually drawn?",
+    "option1": "As a rectangle with a straight line running through it",
+    "option2": "As a circle with a cross or loop inside",
+    "option3": "As a circle with the letter A inside",
+    "option4": "As a dial marked N, S, E, W",
+    "ans": 2,
+    "definition": "Engineers draw a light bulb as a circle with a cross or loop inside so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a light bulb?",
+    "option1": "Conductor path",
+    "option2": "Control part",
+    "option3": "Safety device",
+    "option4": "Load / output",
+    "ans": 4,
+    "definition": "A light bulb acts as a load / output because it changes electrical energy into light (and some heat)."
+  },
+  {
+    "question": "What is the main job of a connecting wire in an electricity or magnetism setup?",
+    "option1": "It acts as a temporary magnet only while electric current flows through its coil",
+    "option2": "It melts and breaks the circuit if too much current flows",
+    "option3": "It pushes electric charges around a circuit using stored chemical energy",
+    "option4": "It provides a low-resistance conducting path between circuit parts",
+    "ans": 4,
+    "definition": "A connecting wire provides a low-resistance conducting path between circuit parts."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a connecting wire usually drawn?",
+    "option1": "As a battery symbol with arrows shining onto it",
+    "option2": "As a straight line",
+    "option3": "As a zigzag line (or small rectangle)",
+    "option4": "As a rectangle with a straight line running through it",
+    "ans": 2,
+    "definition": "Engineers draw a connecting wire as a straight line so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a connecting wire?",
+    "option1": "Current limiter",
+    "option2": "Control part",
+    "option3": "Conductor path",
+    "option4": "Safety device",
+    "ans": 3,
+    "definition": "A connecting wire acts as a conductor path because it provides a low-resistance conducting path between circuit parts."
+  },
+  {
+    "question": "What is the main job of a buzzer in an electricity or magnetism setup?",
+    "option1": "It converts electrical energy into sound",
+    "option2": "It gives off bright light using very little electricity and lets current flow one way",
+    "option3": "It changes electrical energy into light (and some heat)",
+    "option4": "It pushes electric charges around a circuit using stored chemical energy",
+    "ans": 1,
+    "definition": "A buzzer converts electrical energy into sound."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a buzzer usually drawn?",
+    "option1": "As a half-circle bell shape on two pins",
+    "option2": "As a circle with a cross or loop inside",
+    "option3": "As a straight line",
+    "option4": "As a rectangle with a straight line running through it",
+    "ans": 1,
+    "definition": "Engineers draw a buzzer as a half-circle bell shape on two pins so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a buzzer?",
+    "option1": "Control part",
+    "option2": "Switchable magnet",
+    "option3": "Sound output",
+    "option4": "Measuring tool",
+    "ans": 3,
+    "definition": "A buzzer acts as a sound output because it converts electrical energy into sound."
+  },
+  {
+    "question": "What is the main job of a electric motor in an electricity or magnetism setup?",
+    "option1": "It measures the electrical push (voltage) across a part of a circuit",
+    "option2": "It limits the amount of electric current flowing in a circuit",
+    "option3": "It converts electrical energy into sound",
+    "option4": "It uses electricity and magnets to spin wheels or fan blades",
+    "ans": 4,
+    "definition": "A electric motor uses electricity and magnets to spin wheels or fan blades."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a electric motor usually drawn?",
+    "option1": "As a triangle-and-line diode with two arrows pointing out",
+    "option2": "As a circle with the letter M inside",
+    "option3": "As a circle with the letter V inside",
+    "option4": "As a dial marked N, S, E, W",
+    "ans": 2,
+    "definition": "Engineers draw a electric motor as a circle with the letter M inside so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a electric motor?",
+    "option1": "Control part",
+    "option2": "Measuring tool",
+    "option3": "Magnetic navigation tool",
+    "option4": "Motion output",
+    "ans": 4,
+    "definition": "A electric motor acts as a motion output because it uses electricity and magnets to spin wheels or fan blades."
+  },
+  {
+    "question": "What is the main job of a resistor in an electricity or magnetism setup?",
+    "option1": "It turns sunlight directly into electric current",
+    "option2": "It limits the amount of electric current flowing in a circuit",
+    "option3": "It converts electrical energy into sound",
+    "option4": "It provides a low-resistance conducting path between circuit parts",
+    "ans": 2,
+    "definition": "A resistor limits the amount of electric current flowing in a circuit."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a resistor usually drawn?",
+    "option1": "As a zigzag line (or small rectangle)",
+    "option2": "As a battery symbol with arrows shining onto it",
+    "option3": "As a triangle-and-line diode with two arrows pointing out",
+    "option4": "As a dial marked N, S, E, W",
+    "ans": 1,
+    "definition": "Engineers draw a resistor as a zigzag line (or small rectangle) so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a resistor?",
+    "option1": "Switchable magnet",
+    "option2": "Conductor path",
+    "option3": "Current limiter",
+    "option4": "Sound output",
+    "ans": 3,
+    "definition": "A resistor acts as a current limiter because it limits the amount of electric current flowing in a circuit."
+  },
+  {
+    "question": "What is the main job of a fuse in an electricity or magnetism setup?",
+    "option1": "It acts as a temporary magnet only while electric current flows through its coil",
+    "option2": "It changes electrical energy into light (and some heat)",
+    "option3": "It melts and breaks the circuit if too much current flows",
+    "option4": "It pushes electric charges around a circuit using stored chemical energy",
+    "ans": 3,
+    "definition": "A fuse melts and breaks the circuit if too much current flows."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a fuse usually drawn?",
+    "option1": "As a straight line",
+    "option2": "As a circle with the letter M inside",
+    "option3": "As a coiled wire wrapped around an iron bar",
+    "option4": "As a rectangle with a straight line running through it",
+    "ans": 4,
+    "definition": "Engineers draw a fuse as a rectangle with a straight line running through it so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a fuse?",
+    "option1": "Motion output",
+    "option2": "Safety device",
+    "option3": "Current limiter",
+    "option4": "Efficient light output",
+    "ans": 2,
+    "definition": "A fuse acts as a safety device because it melts and breaks the circuit if too much current flows."
+  },
+  {
+    "question": "What is the main job of a voltmeter in an electricity or magnetism setup?",
+    "option1": "It measures the electrical push (voltage) across a part of a circuit",
+    "option2": "It provides a low-resistance conducting path between circuit parts",
+    "option3": "It limits the amount of electric current flowing in a circuit",
+    "option4": "It measures how much electric current is flowing in amps",
+    "ans": 1,
+    "definition": "A voltmeter measures the electrical push (voltage) across a part of a circuit."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a voltmeter usually drawn?",
+    "option1": "As a battery symbol with arrows shining onto it",
+    "option2": "As a circle with the letter V inside",
+    "option3": "As a hinged bridge line that opens or closes",
+    "option4": "As a half-circle bell shape on two pins",
+    "ans": 2,
+    "definition": "Engineers draw a voltmeter as a circle with the letter V inside so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a voltmeter?",
+    "option1": "Switchable magnet",
+    "option2": "Sound output",
+    "option3": "Control part",
+    "option4": "Measuring tool",
+    "ans": 4,
+    "definition": "A voltmeter acts as a measuring tool because it measures the electrical push (voltage) across a part of a circuit."
+  },
+  {
+    "question": "What is the main job of a ammeter in an electricity or magnetism setup?",
+    "option1": "It measures how much electric current is flowing in amps",
+    "option2": "It turns sunlight directly into electric current",
+    "option3": "It converts electrical energy into sound",
+    "option4": "It opens or closes a circuit to turn devices on and off",
+    "ans": 1,
+    "definition": "A ammeter measures how much electric current is flowing in amps."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a ammeter usually drawn?",
+    "option1": "As a zigzag line (or small rectangle)",
+    "option2": "As a circle with the letter M inside",
+    "option3": "As a circle with the letter A inside",
+    "option4": "As a hinged bridge line that opens or closes",
+    "ans": 3,
+    "definition": "Engineers draw a ammeter as a circle with the letter A inside so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a ammeter?",
+    "option1": "Current limiter",
+    "option2": "Measuring tool",
+    "option3": "Motion output",
+    "option4": "Efficient light output",
+    "ans": 2,
+    "definition": "A ammeter acts as a measuring tool because it measures how much electric current is flowing in amps."
+  },
+  {
+    "question": "What is the main job of a compass in an electricity or magnetism setup?",
+    "option1": "It uses a tiny magnet to point toward Earth's magnetic north",
+    "option2": "It measures how much electric current is flowing in amps",
+    "option3": "It opens or closes a circuit to turn devices on and off",
+    "option4": "It melts and breaks the circuit if too much current flows",
+    "ans": 1,
+    "definition": "A compass uses a tiny magnet to point toward Earth's magnetic north."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a compass usually drawn?",
+    "option1": "As a coiled wire wrapped around an iron bar",
+    "option2": "As two parallel lines (one long, one short)",
+    "option3": "As a dial marked N, S, E, W",
+    "option4": "As a rectangle with a straight line running through it",
+    "ans": 3,
+    "definition": "Engineers draw a compass as a dial marked N, S, E, W so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a compass?",
+    "option1": "Conductor path",
+    "option2": "Motion output",
+    "option3": "Power source",
+    "option4": "Magnetic navigation tool",
+    "ans": 4,
+    "definition": "A compass acts as a magnetic navigation tool because it uses a tiny magnet to point toward Earth's magnetic north."
+  },
+  {
+    "question": "What is the main job of a electromagnet in an electricity or magnetism setup?",
+    "option1": "It pushes electric charges around a circuit using stored chemical energy",
+    "option2": "It measures the electrical push (voltage) across a part of a circuit",
+    "option3": "It acts as a temporary magnet only while electric current flows through its coil",
+    "option4": "It converts electrical energy into sound",
+    "ans": 3,
+    "definition": "A electromagnet acts as a temporary magnet only while electric current flows through its coil."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a electromagnet usually drawn?",
+    "option1": "As a coiled wire wrapped around an iron bar",
+    "option2": "As a circle with the letter M inside",
+    "option3": "As a circle with the letter V inside",
+    "option4": "As a half-circle bell shape on two pins",
+    "ans": 1,
+    "definition": "Engineers draw a electromagnet as a coiled wire wrapped around an iron bar so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a electromagnet?",
+    "option1": "Power source",
+    "option2": "Switchable magnet",
+    "option3": "Safety device",
+    "option4": "Conductor path",
+    "ans": 2,
+    "definition": "A electromagnet acts as a switchable magnet because it acts as a temporary magnet only while electric current flows through its coil."
+  },
+  {
+    "question": "What is the main job of a solar cell in an electricity or magnetism setup?",
+    "option1": "It pushes electric charges around a circuit using stored chemical energy",
+    "option2": "It uses electricity and magnets to spin wheels or fan blades",
+    "option3": "It converts electrical energy into sound",
+    "option4": "It turns sunlight directly into electric current",
+    "ans": 4,
+    "definition": "A solar cell turns sunlight directly into electric current."
+  },
+  {
+    "question": "On a science diagram or toolkit chart, how is a solar cell usually drawn?",
+    "option1": "As a battery symbol with arrows shining onto it",
+    "option2": "As a straight line",
+    "option3": "As a zigzag line (or small rectangle)",
+    "option4": "As a coiled wire wrapped around an iron bar",
+    "ans": 1,
+    "definition": "Engineers draw a solar cell as a battery symbol with arrows shining onto it so anyone can read the diagram clearly."
+  },
+  {
+    "question": "Which category best describes a solar cell?",
+    "option1": "Measuring tool",
+    "option2": "Renewable power source",
+    "option3": "Magnetic navigation tool",
+    "option4": "Efficient light output",
+    "ans": 2,
+    "definition": "A solar cell acts as a renewable power source because it turns sunlight directly into electric current."
+  }
+]

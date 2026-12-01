@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What is matter in science?",
+    "option1": "Anything that has mass and takes up space (volume)",
+    "option2": "Only solid rocks and metals",
+    "option3": "Only things that glow in the dark",
+    "option4": "Thoughts and music",
+    "ans": 1,
+    "definition": "Everything you can touch, weigh, or fill a container with—solids, liquids, and gases—is made of matter."
+  },
+  {
+    "question": "Which state of matter keeps its own fixed shape and fixed volume unless you cut or break it?",
+    "option1": "Liquid",
+    "option2": "Solid",
+    "option3": "Steam",
+    "option4": "Gas",
+    "ans": 2,
+    "definition": "Particles in a solid are packed tightly together in fixed spots, so a solid keeps both its shape and its volume."
+  },
+  {
+    "question": "Which state of matter has a fixed volume, flows easily, and takes the shape of whatever cup or bowl holds it?",
+    "option1": "Crystal",
+    "option2": "Solid",
+    "option3": "Liquid",
+    "option4": "Gas",
+    "ans": 3,
+    "definition": "In a liquid, particles stay close together (fixed volume) but can slide past each other freely to match the container's shape."
+  },
+  {
+    "question": "Which state of matter has NO fixed shape and NO fixed volume, spreading out to fill the entire room or balloon?",
+    "option1": "Liquid",
+    "option2": "Ice",
+    "option3": "Solid",
+    "option4": "Gas",
+    "ans": 4,
+    "definition": "Gas particles zoom quickly in all directions with wide spaces between them, expanding to fill any container."
+  },
+  {
+    "question": "How are the tiny particles arranged inside a solid block of iron compared to air?",
+    "option1": "Disappearing completely",
+    "option2": "Floating freely like a cloud",
+    "option3": "Spread far apart flying at high speed",
+    "option4": "Tightly packed in an orderly pattern, vibrating gently in place",
+    "ans": 4,
+    "definition": "Solid particles are locked close together and only jiggle slightly without trading places."
+  },
+  {
+    "question": "What is the fourth high-energy state of matter found in lightning bolts, neon signs, and the Sun?",
+    "option1": "Frost",
+    "option2": "Powder",
+    "option3": "Plasma",
+    "option4": "Slime",
+    "ans": 3,
+    "definition": "Plasma forms when gas is heated or zapped with electricity so strongly that atoms lose electrons and glow."
+  },
+  {
+    "question": "What phase change happens when solid butter turns into a warm liquid in a frying pan?",
+    "option1": "Freezing",
+    "option2": "Melting",
+    "option3": "Sublimation",
+    "option4": "Condensation",
+    "ans": 2,
+    "definition": "Melting is the change from a solid to a liquid when a substance absorbs enough heat energy."
+  },
+  {
+    "question": "What phase change turns liquid fruit juice into solid ice pops in a freezer?",
+    "option1": "Freezing",
+    "option2": "Melting",
+    "option3": "Evaporation",
+    "option4": "Condensation",
+    "ans": 1,
+    "definition": "Freezing happens when a liquid loses heat energy and its particles lock into a solid."
+  },
+  {
+    "question": "Why do wet clothes hanging on a sunny clothesline dry out over a few hours?",
+    "option1": "Liquid water absorbs heat and changes into invisible water vapor by evaporation",
+    "option2": "Cotton eats all the water",
+    "option3": "Water freezes into invisible ice",
+    "option4": "The sun destroys water atoms completely",
+    "ans": 1,
+    "definition": "Evaporation occurs when surface liquid particles gain enough energy to escape into the air as gas."
+  },
+  {
+    "question": "How is boiling different from gentle evaporation?",
+    "option1": "Evaporation turns water into solid ice",
+    "option2": "Boiling only happens at freezing temperatures",
+    "option3": "Boiling forms gas bubbles throughout the entire liquid at a specific temperature, while evaporation happens only at the surface",
+    "option4": "Boiling happens without any heat",
+    "ans": 3,
+    "definition": "At the boiling point, bubbles of vapor form deep inside the liquid and rise rapidly to the surface."
+  },
+  {
+    "question": "What causes tiny water droplets to form on the OUTSIDE of an ice-cold lemonade glass on a warm day?",
+    "option1": "Water leaking straight through solid glass",
+    "option2": "Oxygen turning into liquid sugar",
+    "option3": "Ice melting through the glass wall",
+    "option4": "Condensation of invisible water vapor from the warm air cooling on the cold glass",
+    "ans": 4,
+    "definition": "When warm humid air touches the cold glass, water vapor loses heat and condenses into liquid droplets."
+  },
+  {
+    "question": "What phase change happens when dry ice (frozen carbon dioxide) turns directly from a solid into a gas without melting into a puddle?",
+    "option1": "Condensation",
+    "option2": "Sublimation",
+    "option3": "Freezing",
+    "option4": "Filtration",
+    "ans": 2,
+    "definition": "Sublimation skips the liquid stage completely—a solid changes straight into a gas!"
+  },
+  {
+    "question": "On a frosty winter morning, water vapor in freezing air turns directly into ice crystals on grass. What is that called?",
+    "option1": "Deposition",
+    "option2": "Evaporation",
+    "option3": "Boiling",
+    "option4": "Melting",
+    "ans": 1,
+    "definition": "Deposition is the opposite of sublimation: gas changes directly into solid frost crystals without becoming liquid first."
+  },
+  {
+    "question": "At standard air pressure, at what temperature Celsius does pure liquid water freeze into ice and ice melt into water?",
+    "option1": "100°C",
+    "option2": "0°C",
+    "option3": "-50°C",
+    "option4": "50°C",
+    "ans": 2,
+    "definition": "0°C (32°F) is the melting/freezing point of pure water at normal sea-level pressure."
+  },
+  {
+    "question": "At standard sea-level pressure, at what temperature Celsius does pure water boil into steam?",
+    "option1": "0°C",
+    "option2": "212°C",
+    "option3": "37°C",
+    "option4": "100°C",
+    "ans": 4,
+    "definition": "Pure water boils at 100°C (212°F) at normal sea-level air pressure."
+  },
+  {
+    "question": "Why does ice float on top of liquid water in a glass or winter pond instead of sinking?",
+    "option1": "Ice is filled with helium gas",
+    "option2": "Ice weighs zero grams",
+    "option3": "Ice is slightly less dense than liquid water because water expands when it freezes",
+    "option4": "Water pushes solids upward with magnets",
+    "ans": 3,
+    "definition": "Water molecules form an open crystal lattice when frozen, taking up more space and making ice less dense than cold liquid water."
+  },
+  {
+    "question": "What does 'density' measure?",
+    "option1": "How tall an object stands",
+    "option2": "How bright an object glows",
+    "option3": "How fast an object melts",
+    "option4": "How much mass is packed into a certain amount of space (volume)",
+    "ans": 4,
+    "definition": "Density = mass ÷ volume. A small lead weight has higher density than a huge pillow."
+  },
+  {
+    "question": "If you pour cooking oil and water into a jar, why does the oil always float on top of the water?",
+    "option1": "Water boils underneath oil",
+    "option2": "Oil is less dense than water and does not mix with it",
+    "option3": "Oil has greater density than rocks",
+    "option4": "Oil is magnetic",
+    "ans": 2,
+    "definition": "Less dense liquids float above denser liquids when they do not dissolve into each other."
+  },
+  {
+    "question": "Which tool is best for measuring the MASS of a rock in grams or kilograms?",
+    "option1": "Balance scale",
+    "option2": "Ruler",
+    "option3": "Graduated cylinder",
+    "option4": "Thermometer",
+    "ans": 1,
+    "definition": "A balance or digital scale measures mass—the amount of matter in an object."
+  },
+  {
+    "question": "Which lab tool is marked with lines to measure the VOLUME of a liquid in milliliters (mL)?",
+    "option1": "Magnifying lens",
+    "option2": "Barometer",
+    "option3": "Graduated cylinder",
+    "option4": "Balance scale",
+    "ans": 3,
+    "definition": "A graduated cylinder has accurate scale markings for measuring liquid volume."
+  },
+  {
+    "question": "What is the tiniest building block of a chemical element that still keeps that element's properties?",
+    "option1": "Grain of sand",
+    "option2": "Droplet",
+    "option3": "Cell",
+    "option4": "Atom",
+    "ans": 4,
+    "definition": "Every element is made of tiny atoms—so small that millions could fit across the period at the end of this sentence."
+  },
+  {
+    "question": "What are the three main tiny particles inside an atom?",
+    "option1": "Solids, liquids, and gases",
+    "option2": "Protons, neutrons, and electrons",
+    "option3": "Meters, grams, and liters",
+    "option4": "Acids, bases, and salts",
+    "ans": 2,
+    "definition": "At the center (nucleus) sit positive protons and neutral neutrons, while negative electrons move around the outside."
+  },
+  {
+    "question": "Which particle inside an atom's nucleus carries a POSITIVE (+) electric charge?",
+    "option1": "Neutron",
+    "option2": "Electron",
+    "option3": "Proton",
+    "option4": "Photon",
+    "ans": 3,
+    "definition": "Protons have a positive charge (+), electrons have a negative charge (-), and neutrons have zero charge."
+  },
+  {
+    "question": "Which particle inside an atom's nucleus has NO electric charge (neutral)?",
+    "option1": "Neutron",
+    "option2": "Electron",
+    "option3": "Proton",
+    "option4": "Ion",
+    "ans": 1,
+    "definition": "Neutrons are electrically neutral particles sitting alongside protons in the atom's nucleus."
+  },
+  {
+    "question": "What is a chemical ELEMENT?",
+    "option1": "A pure substance made of only ONE kind of atom",
+    "option2": "A salad bowl with many ingredients",
+    "option3": "Any gas produced by boiling",
+    "option4": "Any liquid mixed with sugar",
+    "ans": 1,
+    "definition": "Elements like gold, oxygen, and carbon cannot be broken into simpler substances by ordinary chemical reactions."
+  },
+  {
+    "question": "What chart organizes all known chemical elements by their atomic number and properties?",
+    "option1": "Weather Map",
+    "option2": "Multiplication Table",
+    "option3": "Periodic Table",
+    "option4": "Food Pyramid",
+    "ans": 3,
+    "definition": "Created by Dmitri Mendeleev, the Periodic Table arranges elements with similar chemical behaviors into neat columns and rows."
+  },
+  {
+    "question": "What is a MOLECULE?",
+    "option1": "A mixture of marbles and coins",
+    "option2": "Two or more atoms chemically bonded together",
+    "option3": "A single grain of beach sand",
+    "option4": "A giant telescope mirror",
+    "ans": 2,
+    "definition": "Atoms link together by sharing or transferring electrons to form molecules like O2 (oxygen gas) and H2O (water)."
+  },
+  {
+    "question": "What makes a COMPOUND different from an element?",
+    "option1": "Compounds are always invisible gases",
+    "option2": "Compounds can always be separated with a fork",
+    "option3": "A compound contains only one type of atom",
+    "option4": "A compound has two or more DIFFERENT elements chemically bonded together",
+    "ans": 4,
+    "definition": "Water (H2O) and table salt (NaCl) are compounds because different elements are chemically joined in fixed ratios."
+  },
+  {
+    "question": "What is the difference between a MIXTURE and a COMPOUND?",
+    "option1": "Mixtures always explode when stirred",
+    "option2": "Compounds are just tossed salads",
+    "option3": "In a mixture, substances keep their own properties and can be separated physically; in a compound, they join chemically into something new",
+    "option4": "Mixtures can never be separated",
+    "ans": 3,
+    "definition": "Trail mix is a mixture you can pick apart easily, whereas baking soda or water is a chemically bonded compound."
+  },
+  {
+    "question": "What do we call a special mixture where one substance dissolves completely and evenly into another, like sugar in warm water?",
+    "option1": "Solution",
+    "option2": "Rust",
+    "option3": "Crystal",
+    "option4": "Suspension",
+    "ans": 1,
+    "definition": "In a solution, dissolved particles spread out evenly down to individual molecules so the mixture looks uniform throughout."
+  },
+  {
+    "question": "In saltwater, which substance is the SOLUTE (the part that gets dissolved)?",
+    "option1": "Water",
+    "option2": "Salt",
+    "option3": "Air above the cup",
+    "option4": "The glass cup",
+    "ans": 2,
+    "definition": "The solute is the substance dissolved into the solvent. Salt is the solute, and water is the solvent."
+  },
+  {
+    "question": "In sugar water, which substance is the SOLVENT (the liquid doing the dissolving)?",
+    "option1": "Sugar",
+    "option2": "The spoon",
+    "option3": "Ice",
+    "option4": "Water",
+    "ans": 4,
+    "definition": "Water dissolves more substances than almost any other liquid, earning it the nickname 'the universal solvent.'"
+  },
+  {
+    "question": "How does heating water usually affect how fast solid sugar dissolves in it?",
+    "option1": "Sugar dissolves faster in warm water because particles move and collide faster",
+    "option2": "Temperature makes zero difference",
+    "option3": "Warm water stops sugar from dissolving",
+    "option4": "Sugar turns into salt in warm water",
+    "ans": 1,
+    "definition": "Hotter water molecules move more energetically, breaking sugar crystals apart and spreading them faster."
+  },
+  {
+    "question": "What do we call a solution that already holds ALL the dissolved sugar or salt it possibly can at that temperature?",
+    "option1": "Frozen solution",
+    "option2": "Saturated solution",
+    "option3": "Empty solution",
+    "option4": "Acidic solution",
+    "ans": 2,
+    "definition": "Once a solution is saturated, extra stirred sugar simply settles to the bottom without dissolving."
+  },
+  {
+    "question": "Which method separates clean water from dissolved table salt so you can keep the salt crystals?",
+    "option1": "Using a kitchen magnet",
+    "option2": "Picking out salt grains with tweezers",
+    "option3": "Evaporating the water",
+    "option4": "Pouring through a paper coffee filter",
+    "ans": 3,
+    "definition": "Dissolved salt passes right through paper filters, so evaporating the water leaves dry salt crystals behind."
+  },
+  {
+    "question": "Which method is best for separating muddy sand out of pond water?",
+    "option1": "Using a bar magnet",
+    "option2": "Freezing the mud",
+    "option3": "Adding food coloring",
+    "option4": "Filtration (pouring through filter paper or fine cloth)",
+    "ans": 4,
+    "definition": "Water passes through the tiny pores of filter paper while larger insoluble sand grains stay trapped."
+  },
+  {
+    "question": "What is a PHYSICAL change?",
+    "option1": "A change in size, shape, or state of matter that does NOT create a new substance",
+    "option2": "Baking batter into cake",
+    "option3": "Iron turning into flaky red rust",
+    "option4": "Burning wood into ash and smoke",
+    "ans": 1,
+    "definition": "Cutting paper, melting ice, stretching rubber, and dissolving salt are physical changes—the molecules themselves stay the same."
+  },
+  {
+    "question": "What is a CHEMICAL change (chemical reaction)?",
+    "option1": "Freezing water into cubes",
+    "option2": "Breaking a crayon in two",
+    "option3": "A change where atoms rearrange to form one or more brand-new substances with new properties",
+    "option4": "Folding a paper airplane",
+    "ans": 3,
+    "definition": "Chemical changes create new substances—like ash from burned wood, rust from iron, or gas bubbles from baking soda and vinegar."
+  },
+  {
+    "question": "Which of these is a PHYSICAL change?",
+    "option1": "Lighting a sparkler firework",
+    "option2": "Toasting bread until dark brown",
+    "option3": "Rusting a bicycle chain",
+    "option4": "Chopping a carrot into small slices",
+    "ans": 4,
+    "definition": "Sliced carrots are still carrots—only their size and shape changed, not their chemical makeup."
+  },
+  {
+    "question": "Which of these is a CHEMICAL change?",
+    "option1": "Mixing marbles and buttons",
+    "option2": "Baking raw cake batter in an oven into a fluffy cake",
+    "option3": "Melting an ice cube in a bowl",
+    "option4": "Crushing an empty aluminum can",
+    "ans": 2,
+    "definition": "Oven heat triggers chemical reactions among flour, eggs, and baking powder to form a delicious new substance you cannot un-bake!"
+  },
+  {
+    "question": "What happens when you mix vinegar (an acid) with baking soda (a base)?",
+    "option1": "They freeze into solid glass",
+    "option2": "They fizz rapidly and release carbon dioxide gas bubbles",
+    "option3": "Nothing happens at all",
+    "option4": "They turn into pure gold",
+    "ans": 2,
+    "definition": "Vinegar and baking soda undergo a fast chemical reaction that produces water, a salt, and bubbling carbon dioxide (CO2) gas."
+  },
+  {
+    "question": "Which clues often show that a chemical reaction has taken place?",
+    "option1": "Unexpected color change, fizzing gas bubbles, new smell, or heat/light given off",
+    "option2": "Moving a book from desk to shelf",
+    "option3": "Pouring juice into a taller glass",
+    "option4": "Cutting a ribbon shorter",
+    "ans": 1,
+    "definition": "Bubbles, glowing light, temperature jumps, precipitates, and new colors or odors are classic signs of a chemical change."
+  },
+  {
+    "question": "What causes an iron garden gate left outside in the rain to turn crumbly orange-brown?",
+    "option1": "A physical scratch from wind",
+    "option2": "Sunlight freezing the metal",
+    "option3": "Rusting—a slow chemical reaction between iron, oxygen, and water",
+    "option4": "Orange paint growing out of the soil",
+    "ans": 3,
+    "definition": "Iron reacts with oxygen in moist air to form iron oxide (rust), a completely new compound."
+  },
+  {
+    "question": "What does the Law of Conservation of Mass tell us happens during a chemical reaction in a sealed jar?",
+    "option1": "Mass doubles every minute",
+    "option2": "Half the atoms vanish forever",
+    "option3": "Extra atoms appear out of thin air",
+    "option4": "Total mass stays the exact same because atoms are only rearranged, never destroyed or created",
+    "ans": 4,
+    "definition": "Even when substances bubble or change color inside a closed container, the starting mass equals the ending mass."
+  },
+  {
+    "question": "On the pH scale (from 0 to 14), what number represents a completely NEUTRAL liquid like pure water?",
+    "option1": "7",
+    "option2": "0",
+    "option3": "1",
+    "option4": "14",
+    "ans": 1,
+    "definition": "On the 0–14 pH scale, 7 is neutral, values below 7 are acidic, and values above 7 are basic (alkaline)."
+  },
+  {
+    "question": "What kind of substance has a pH LESS than 7, tastes sour in safe foods like lemons, and turns blue litmus paper red?",
+    "option1": "Neutral salt",
+    "option2": "Acid",
+    "option3": "Pure metal",
+    "option4": "Base",
+    "ans": 2,
+    "definition": "Safe kitchen acids include citric acid in lemons and acetic acid in vinegar. Strong lab acids must only be handled with adult safety gear!"
+  },
+  {
+    "question": "What kind of substance has a pH GREATER than 7, feels slippery like soap, and turns red litmus paper blue?",
+    "option1": "Pure water",
+    "option2": "Acid",
+    "option3": "Base (alkali)",
+    "option4": "Oxygen gas",
+    "ans": 3,
+    "definition": "Common bases include baking soda, hand soap, and antacid tablets. Remember: Base = Blue on litmus paper!"
+  },
+  {
+    "question": "Why does red cabbage juice make a fun kitchen science pH indicator?",
+    "option1": "It turns invisible in glass",
+    "option2": "It explodes in cold water",
+    "option3": "It freezes instantly on spoons",
+    "option4": "It changes from purple to pink/red in acids and to blue/green in bases",
+    "ans": 4,
+    "definition": "Red cabbage contains natural pigment molecules (anthocyanins) that shift color depending on acidity or basicity."
+  },
+  {
+    "question": "Why should you NEVER taste unknown liquids in a science lab to check if they are acids or bases?",
+    "option1": "Water always tastes like chocolate",
+    "option2": "Tongues only work on solids",
+    "option3": "Labs charge money for tasting",
+    "option4": "Many acids and bases are poisonous or can burn your skin and mouth",
+    "ans": 4,
+    "definition": "Scientists always use safe indicators like litmus paper or pH meters—never taste or sniff unknown chemicals directly!"
+  },
+  {
+    "question": "What happens when an acid and a base react in balanced amounts?",
+    "option1": "They turn into pure helium",
+    "option2": "They multiply their pH to 100",
+    "option3": "They neutralize each other, forming water and a salt",
+    "option4": "They become magnets",
+    "ans": 3,
+    "definition": "Neutralization combines an acid and a base to produce a neutral solution near pH 7."
+  },
+  {
+    "question": "Which gas makes up about 78% of the air we breathe around Earth?",
+    "option1": "Helium",
+    "option2": "Nitrogen",
+    "option3": "Carbon dioxide",
+    "option4": "Oxygen",
+    "ans": 2,
+    "definition": "Earth's atmosphere is roughly 78% nitrogen, 21% oxygen, and 1% argon, carbon dioxide, and other gases."
+  },
+  {
+    "question": "Which gas makes up about 21% of Earth's air and is needed by fires to burn and animals to breathe?",
+    "option1": "Oxygen",
+    "option2": "Neon",
+    "option3": "Nitrogen",
+    "option4": "Helium",
+    "ans": 1,
+    "definition": "Oxygen supports respiration in animals and combustion (burning) in flames."
+  },
+  {
+    "question": "Why does a party balloon filled with HELIUM float upward in air?",
+    "option1": "Helium gas is much lighter (less dense) than the air around it",
+    "option2": "Rubber balloons push down on sunlight",
+    "option3": "Helium has anti-gravity magnets",
+    "option4": "Air underneath turns to ice",
+    "ans": 1,
+    "definition": "Because helium is far less dense than nitrogen and oxygen in air, buoyancy lifts the helium balloon skyward."
+  },
+  {
+    "question": "Which gas makes soda pop fizz and gives sparkling water its bubbles?",
+    "option1": "Helium (He)",
+    "option2": "Carbon dioxide (CO2)",
+    "option3": "Iron vapor",
+    "option4": "Neon (Ne)",
+    "ans": 2,
+    "definition": "Carbon dioxide gas is dissolved under pressure in fizzy drinks and escapes as bubbles when you open the bottle."
+  },
+  {
+    "question": "Why is mercury unusual compared to almost all other metals on Earth?",
+    "option1": "Mercury dissolves instantly in plastic",
+    "option2": "Mercury is made of wood",
+    "option3": "Mercury is lighter than air",
+    "option4": "Mercury is a liquid at normal room temperature",
+    "ans": 4,
+    "definition": "While iron, gold, and copper are solid metals at room temperature, mercury melts at -39°C so it stays liquid!"
+  },
+  {
+    "question": "What is an ALLOY in chemistry and materials science?",
+    "option1": "A gas inside neon signs",
+    "option2": "A pure element made of one atom",
+    "option3": "A mixture of a metal with one or more other elements to make it stronger or resist rust",
+    "option4": "An acid found in oranges",
+    "ans": 3,
+    "definition": "Bronze (copper + tin), brass (copper + zinc), and stainless steel (iron + carbon + chromium) are useful alloys."
+  },
+  {
+    "question": "What are the two main ingredients mixed together to make STEEL?",
+    "option1": "Gold and water",
+    "option2": "Sodium and sugar",
+    "option3": "Copper and helium",
+    "option4": "Iron and a small amount of carbon",
+    "ans": 4,
+    "definition": "Adding tiny amounts of carbon to iron makes steel far stronger and harder for bridges, tools, and buildings."
+  },
+  {
+    "question": "Which two elements combine chemically to make ordinary table salt (NaCl)?",
+    "option1": "Iron and Gold",
+    "option2": "Hydrogen and Helium",
+    "option3": "Sodium (Na) and Chlorine (Cl)",
+    "option4": "Carbon and Oxygen",
+    "ans": 3,
+    "definition": "Soft reactive sodium metal and greenish chlorine gas react chemically to form safe white table salt crystals (sodium chloride)."
+  },
+  {
+    "question": "What does the chemical formula CO2 mean?",
+    "option1": "One carbon atom bonded to two oxygen atoms",
+    "option2": "Two cobalt atoms",
+    "option3": "Two carbon atoms and one oxygen atom",
+    "option4": "Copper mixed with water",
+    "ans": 1,
+    "definition": "In a chemical formula, the subscript 2 after O tells you there are two oxygen atoms joined to one carbon atom."
+  },
+  {
+    "question": "How many total atoms are in ONE molecule of water (H2O)?",
+    "option1": "Two atoms",
+    "option2": "Three atoms (two hydrogen and one oxygen)",
+    "option3": "Four atoms",
+    "option4": "One atom",
+    "ans": 2,
+    "definition": "H2O means 2 Hydrogen atoms + 1 Oxygen atom = 3 atoms bonded together in every single water molecule."
+  },
+  {
+    "question": "What is the hardest naturally occurring mineral on Earth, made purely of carbon atoms?",
+    "option1": "Chalk",
+    "option2": "Lead",
+    "option3": "Table salt",
+    "option4": "Diamond",
+    "ans": 4,
+    "definition": "Both soft pencil graphite and super-hard diamond are made purely of carbon atoms—just arranged in different 3D patterns!"
+  },
+  {
+    "question": "Which property describes a metal like copper or gold that can be hammered or rolled into thin flat sheets without shattering?",
+    "option1": "Solubility",
+    "option2": "Malleability",
+    "option3": "Transparency",
+    "option4": "Acidity",
+    "ans": 2,
+    "definition": "Metals are malleable (can be hammered flat) and ductile (can be stretched into thin wires)."
+  },
+  {
+    "question": "Why do most cooking pots have metal bottoms and plastic or wooden handles?",
+    "option1": "Plastic conducts heat faster than steel",
+    "option2": "Wood melts food faster",
+    "option3": "Metal conducts heat quickly to cook food, while plastic or wood insulates hands from burns",
+    "option4": "Metal handles float in air",
+    "ans": 3,
+    "definition": "Metals are thermal conductors, whereas wood and plastic are thermal insulators that keep handles cool enough to hold."
+  },
+  {
+    "question": "Which chemical change helps green plants turn sunlight, water, and carbon dioxide into sugar and oxygen?",
+    "option1": "Photosynthesis",
+    "option2": "Rusting",
+    "option3": "Filtration",
+    "option4": "Evaporation",
+    "ans": 1,
+    "definition": "Photosynthesis is nature's amazing chemical reaction powering plants and producing the oxygen we breathe."
+  },
+  {
+    "question": "Why does yeast make bread dough puff up with tiny holes before baking?",
+    "option1": "Baking pans pump helium into bread",
+    "option2": "Yeast eats sugars and releases carbon dioxide gas bubbles trapped inside the stretchy dough",
+    "option3": "Dough melts into water vapor",
+    "option4": "Yeast freezes air inside flour",
+    "ans": 2,
+    "definition": "Fermentation by yeast produces CO2 gas pockets that make bread soft, airy, and fluffy."
+  },
+  {
+    "question": "Which kind of glass or plastic container holds hot soup warmer longer—metal or foam (Styrofoam)?",
+    "option1": "Both cool at the exact same speed",
+    "option2": "Metal freezes hot soup",
+    "option3": "Thin aluminum metal, because it traps all heat forever",
+    "option4": "Foam, because trapped air pockets make it a great heat insulator",
+    "ans": 4,
+    "definition": "Foam contains millions of tiny trapped air pockets that slow heat escaping from the hot soup."
+  },
+  {
+    "question": "What happens to the volume of most solids and liquids when you heat them up?",
+    "option1": "They shrink to half size",
+    "option2": "They turn into magnets",
+    "option3": "They expand slightly because particles jiggle faster and push farther apart",
+    "option4": "They lose all their atoms",
+    "ans": 3,
+    "definition": "Thermal expansion is why bridges have small metal expansion gaps so hot summer days do not buckle the road!"
+  },
+  {
+    "question": "Why do builders leave tiny gaps between steel railroad tracks or bridge sections?",
+    "option1": "So the metal has room to expand on hot summer days without bending",
+    "option2": "To collect ice in winter",
+    "option3": "To let weeds grow through trains",
+    "option4": "To make trains bounce loudly",
+    "ans": 1,
+    "definition": "Solid steel expands slightly when warmed by summer sunshine, and expansion joints prevent buckling."
+  },
+  {
+    "question": "Which of these substances is INSOLUBLE in water (does NOT dissolve when stirred)?",
+    "option1": "Baking soda",
+    "option2": "Table salt",
+    "option3": "White sugar",
+    "option4": "Beach sand",
+    "ans": 4,
+    "definition": "Sand grains sink to the bottom instead of dissolving because water cannot pull silicon dioxide crystals apart."
+  },
+  {
+    "question": "What is a molecule of oxygen gas that humans breathe made of?",
+    "option1": "One carbon and four hydrogens",
+    "option2": "Two oxygen atoms bonded together (O2)",
+    "option3": "Three nitrogen atoms",
+    "option4": "One iron and one chlorine",
+    "ans": 2,
+    "definition": "Oxygen atoms pair up in nature as O2 molecules."
+  },
+  {
+    "question": "What is ozone (O3) high up in Earth's upper atmosphere famous for doing?",
+    "option1": "Making rain taste salty",
+    "option2": "Spinning Earth around the Sun",
+    "option3": "Absorbing harmful ultraviolet (UV) rays from the Sun",
+    "option4": "Freezing clouds into granite",
+    "ans": 3,
+    "definition": "The ozone layer—made of three-atom oxygen molecules (O3)—acts like planetary sunscreen protecting life on Earth."
+  },
+  {
+    "question": "Why do cut apple slices turn brown if left sitting out in the open air?",
+    "option1": "Enzymes in the apple react chemically with oxygen in the air (oxidation)",
+    "option2": "Gravity pulls brown juice up from the table",
+    "option3": "Sunlight paints the skin",
+    "option4": "The apple dries into wood",
+    "ans": 1,
+    "definition": "Oxidation causes browning; brushing lemon juice (an acid/antioxidant) onto slices slows this chemical reaction down!"
+  },
+  {
+    "question": "What happens in a glowing firefly or glow stick that creates light WITHOUT getting hot?",
+    "option1": "Static lightning inside glass",
+    "option2": "Melting tungsten wires inside plastic",
+    "option3": "Boiling water vapor",
+    "option4": "Chemiluminescence—a chemical reaction that releases energy as cool light",
+    "ans": 4,
+    "definition": "Bending a glow stick snaps a tiny glass capsule inside so two chemicals mix and glow softly without heat."
+  },
+  {
+    "question": "Which metal is famous for resisting rust and corrosion, keeping ancient coins and jewelry shiny for thousands of years?",
+    "option1": "Calcium",
+    "option2": "Gold",
+    "option3": "Iron",
+    "option4": "Sodium",
+    "ans": 2,
+    "definition": "Gold is chemically unreactive—it does not rust or tarnish in air or water."
+  },
+  {
+    "question": "Which very reactive metal bursts into fizzing motion if dropped in water and is one half of table salt?",
+    "option1": "Sodium",
+    "option2": "Gold",
+    "option3": "Copper",
+    "option4": "Silver",
+    "ans": 1,
+    "definition": "Pure sodium reacts vigorously with water, yet when bonded chemically with chlorine it forms peaceful table salt!"
+  },
+  {
+    "question": "If you mix iron powder and yellow sulfur powder together in a dish without heating, what do you have?",
+    "option1": "A glowing liquid",
+    "option2": "Pure table salt",
+    "option3": "A physical mixture that a magnet can still separate",
+    "option4": "A brand-new chemical compound",
+    "ans": 3,
+    "definition": "Without heating to trigger a chemical bond, iron and sulfur remain a simple physical mixture where iron keeps its magnetism."
+  },
+  {
+    "question": "How can you separate a mixture of small pebbles and fine flour quickly?",
+    "option1": "Use a flashlight",
+    "option2": "Pass it through a kitchen sieve (strainer)",
+    "option3": "Freeze the bowl",
+    "option4": "Dissolve the pebbles in oil",
+    "ans": 2,
+    "definition": "Sieving separates solid pieces of different sizes: fine flour falls through the mesh while large pebbles stay on top."
+  },
+  {
+    "question": "What kind of change happens when wax drips down a candle and hardens again on the saucer?",
+    "option1": "Creation of a new element",
+    "option2": "A nuclear reaction",
+    "option3": "A physical change (melting and freezing of wax)",
+    "option4": "Rusting of wax",
+    "ans": 3,
+    "definition": "While burning the wick is a chemical change, melting and re-solidifying the wax itself is a reversible physical change."
+  },
+  {
+    "question": "Which gas do fire extinguishers often spray as white foam or cold gas to smother a fire by blocking oxygen?",
+    "option1": "Hydrogen",
+    "option2": "Helium",
+    "option3": "Pure oxygen",
+    "option4": "Carbon dioxide",
+    "ans": 4,
+    "definition": "Carbon dioxide is heavier than air and does not burn, so it blankets flames and cuts off their oxygen supply."
+  },
+  {
+    "question": "Why does ice melt FASTER when you sprinkle rock salt onto an icy sidewalk?",
+    "option1": "Salt lowers the freezing point of water so ice melts even below 0°C",
+    "option2": "Salt heats the sidewalk like an oven",
+    "option3": "Salt turns ice into dry sand",
+    "option4": "Salt absorbs all gravity",
+    "ans": 1,
+    "definition": "Salt particles get in the way of water molecules locking into ice crystals, lowering the freezing point."
+  },
+  {
+    "question": "What is distillation?",
+    "option1": "Crushing rocks into dust",
+    "option2": "Boiling a liquid and cooling the vapor back into pure liquid in another container",
+    "option3": "Shaking oil and vinegar",
+    "option4": "Freezing juice into popsicles",
+    "ans": 2,
+    "definition": "Distillation separates liquids from dissolved solids or other liquids by boiling and condensation—making pure distilled water from salty water."
+  },
+  {
+    "question": "Which common household liquid has a pH around 2 to 3, making it distinctly acidic?",
+    "option1": "Baking soda paste",
+    "option2": "Soapy bathwater",
+    "option3": "Pure distilled water",
+    "option4": "Lemon juice or white vinegar",
+    "ans": 4,
+    "definition": "Citrus juices and vinegar are mild acids with pH values near 2–3, giving them their tangy sour flavor."
+  },
+  {
+    "question": "Which common kitchen white powder is a mild base used to neutralize sour stomach acid or make muffins rise with acid?",
+    "option1": "Baking soda (sodium bicarbonate)",
+    "option2": "Citric acid",
+    "option3": "Lemon powder",
+    "option4": "White vinegar",
+    "ans": 1,
+    "definition": "Baking soda is a gentle base that reacts with acidic ingredients like buttermilk or vinegar to make airy CO2 bubbles."
+  },
+  {
+    "question": "What three chemical elements combine to make natural sugars like glucose and table sugar?",
+    "option1": "Iron, gold, and neon",
+    "option2": "Copper, tin, and lead",
+    "option3": "Carbon, hydrogen, and oxygen",
+    "option4": "Sodium, chlorine, and helium",
+    "ans": 3,
+    "definition": "Sugars are carbohydrates made purely from atoms of carbon (C), hydrogen (H), and oxygen (O)."
+  },
+  {
+    "question": "What does the 'pH' in pH scale tell scientists about a water-based liquid?",
+    "option1": "How bright it shines",
+    "option2": "How heavy the bottle is",
+    "option3": "How fast the liquid boils",
+    "option4": "How acidic or basic (alkaline) the liquid is",
+    "ans": 4,
+    "definition": "The pH scale runs from 0 (very acidic) through 7 (neutral) to 14 (very basic)."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Hydrogen?",
+    "option1": "Li",
+    "option2": "Mg",
+    "option3": "H",
+    "option4": "Na",
+    "ans": 3,
+    "definition": "Hydrogen has the chemical symbol H (atomic number 1) and is the lightest element and the main fuel inside stars like the Sun."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"H\"?",
+    "option1": "Hydrogen",
+    "option2": "Sulfur",
+    "option3": "Magnesium",
+    "option4": "Aluminum",
+    "ans": 1,
+    "definition": "The symbol H stands for Hydrogen, which is the lightest element and the main fuel inside stars like the Sun."
+  },
+  {
+    "question": "Which real-world fact is true about the element Hydrogen (H)?",
+    "option1": "It is a soft silvery metal mixed with copper to create ancient bronze",
+    "option2": "It is the lightest element and the main fuel inside stars like the Sun",
+    "option3": "It is an element important for strong bones and DNA, and used on matchbox striker strips",
+    "option4": "It is a mineral element plentiful in bananas that helps human muscles and nerves work",
+    "ans": 2,
+    "definition": "Hydrogen (H) is the lightest element and the main fuel inside stars like the Sun."
+  },
+  {
+    "question": "Which element (atomic number 1) is the lightest element and the main fuel inside stars like the Sun?",
+    "option1": "Silver",
+    "option2": "Fluorine",
+    "option3": "Silicon",
+    "option4": "Hydrogen",
+    "ans": 4,
+    "definition": "Element #1 on the Periodic Table is Hydrogen (H), known as the lightest element and the main fuel inside stars like the Sun."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Helium?",
+    "option1": "Pb",
+    "option2": "Fe",
+    "option3": "He",
+    "option4": "Cl",
+    "ans": 3,
+    "definition": "Helium has the chemical symbol He (atomic number 2) and is a safe, non-burning light gas used to float party balloons and blimps."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"He\"?",
+    "option1": "Helium",
+    "option2": "Nitrogen",
+    "option3": "Copper",
+    "option4": "Calcium",
+    "ans": 1,
+    "definition": "The symbol He stands for Helium, which is a safe, non-burning light gas used to float party balloons and blimps."
+  },
+  {
+    "question": "Which real-world fact is true about the element Helium (He)?",
+    "option1": "It is a very dense, heavy metal once used in pipes and now used in radiation shields",
+    "option2": "It is a safe, non-burning light gas used to float party balloons and blimps",
+    "option3": "It is a lightweight metal that burns with a dazzling white spark in fireworks and flares",
+    "option4": "It is a soft metal that combines with chlorine to form everyday table salt",
+    "ans": 2,
+    "definition": "Helium (He) is a safe, non-burning light gas used to float party balloons and blimps."
+  },
+  {
+    "question": "Which element (atomic number 2) is a safe, non-burning light gas used to float party balloons and blimps?",
+    "option1": "Magnesium",
+    "option2": "Copper",
+    "option3": "Potassium",
+    "option4": "Helium",
+    "ans": 4,
+    "definition": "Element #2 on the Periodic Table is Helium (He), known as a safe, non-burning light gas used to float party balloons and blimps."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Lithium?",
+    "option1": "Li",
+    "option2": "H",
+    "option3": "C",
+    "option4": "K",
+    "ans": 1,
+    "definition": "Lithium has the chemical symbol Li (atomic number 3) and is the lightest solid metal, famous for powering rechargeable phone and laptop batteries."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Li\"?",
+    "option1": "Lead",
+    "option2": "Lithium",
+    "option3": "Zinc",
+    "option4": "Carbon",
+    "ans": 2,
+    "definition": "The symbol Li stands for Lithium, which is the lightest solid metal, famous for powering rechargeable phone and laptop batteries."
+  },
+  {
+    "question": "Which real-world fact is true about the element Lithium (Li)?",
+    "option1": "It is a safe, non-burning light gas used to float party balloons and blimps",
+    "option2": "It is a soft metal that combines with chlorine to form everyday table salt",
+    "option3": "It is the lightest solid metal, famous for powering rechargeable phone and laptop batteries",
+    "option4": "It is a metal coated onto steel to stop rust and mixed with copper to make brass",
+    "ans": 3,
+    "definition": "Lithium (Li) is the lightest solid metal, famous for powering rechargeable phone and laptop batteries."
+  },
+  {
+    "question": "Which element (atomic number 3) is the lightest solid metal, famous for powering rechargeable phone and laptop batteries?",
+    "option1": "Oxygen",
+    "option2": "Lithium",
+    "option3": "Chlorine",
+    "option4": "Helium",
+    "ans": 2,
+    "definition": "Element #3 on the Periodic Table is Lithium (Li), known as the lightest solid metal, famous for powering rechargeable phone and laptop batteries."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Carbon?",
+    "option1": "C",
+    "option2": "Pb",
+    "option3": "Zn",
+    "option4": "He",
+    "ans": 1,
+    "definition": "Carbon has the chemical symbol C (atomic number 6) and is the backbone element of all living things, and also makes both diamonds and pencil graphite."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"C\"?",
+    "option1": "Fluorine",
+    "option2": "Nitrogen",
+    "option3": "Carbon",
+    "option4": "Hydrogen",
+    "ans": 3,
+    "definition": "The symbol C stands for Carbon, which is the backbone element of all living things, and also makes both diamonds and pencil graphite."
+  },
+  {
+    "question": "Which real-world fact is true about the element Carbon (C)?",
+    "option1": "It is a safe, non-burning light gas used to float party balloons and blimps",
+    "option2": "It is the mineral element in milk and yogurt that builds strong bones and teeth",
+    "option3": "It is an element important for strong bones and DNA, and used on matchbox striker strips",
+    "option4": "It is the backbone element of all living things, and also makes both diamonds and pencil graphite",
+    "ans": 4,
+    "definition": "Carbon (C) is the backbone element of all living things, and also makes both diamonds and pencil graphite."
+  },
+  {
+    "question": "Which element (atomic number 6) is the backbone element of all living things, and also makes both diamonds and pencil graphite?",
+    "option1": "Copper",
+    "option2": "Zinc",
+    "option3": "Carbon",
+    "option4": "Phosphorus",
+    "ans": 3,
+    "definition": "Element #6 on the Periodic Table is Carbon (C), known as the backbone element of all living things, and also makes both diamonds and pencil graphite."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Nitrogen?",
+    "option1": "Zn",
+    "option2": "N",
+    "option3": "I",
+    "option4": "Al",
+    "ans": 2,
+    "definition": "Nitrogen has the chemical symbol N (atomic number 7) and is the gas that makes up about 78% of Earth's air."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"N\"?",
+    "option1": "Nitrogen",
+    "option2": "Neon",
+    "option3": "Fluorine",
+    "option4": "Carbon",
+    "ans": 1,
+    "definition": "The symbol N stands for Nitrogen, which is the gas that makes up about 78% of Earth's air."
+  },
+  {
+    "question": "Which real-world fact is true about the element Nitrogen (N)?",
+    "option1": "It is an element important for strong bones and DNA, and used on matchbox striker strips",
+    "option2": "It is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes",
+    "option3": "It is the shiny white metal that conducts electricity and heat better than any other element",
+    "option4": "It is the gas that makes up about 78% of Earth's air",
+    "ans": 4,
+    "definition": "Nitrogen (N) is the gas that makes up about 78% of Earth's air."
+  },
+  {
+    "question": "Which element (atomic number 7) is the gas that makes up about 78% of Earth's air?",
+    "option1": "Nitrogen",
+    "option2": "Lithium",
+    "option3": "Chlorine",
+    "option4": "Sodium",
+    "ans": 1,
+    "definition": "Element #7 on the Periodic Table is Nitrogen (N), known as the gas that makes up about 78% of Earth's air."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Oxygen?",
+    "option1": "Mg",
+    "option2": "Li",
+    "option3": "I",
+    "option4": "O",
+    "ans": 4,
+    "definition": "Oxygen has the chemical symbol O (atomic number 8) and is the vital gas animals breathe in and about 21% of Earth's atmosphere."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"O\"?",
+    "option1": "Neon",
+    "option2": "Oxygen",
+    "option3": "Silver",
+    "option4": "Potassium",
+    "ans": 2,
+    "definition": "The symbol O stands for Oxygen, which is the vital gas animals breathe in and about 21% of Earth's atmosphere."
+  },
+  {
+    "question": "Which real-world fact is true about the element Oxygen (O)?",
+    "option1": "It is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black",
+    "option2": "It is a very dense, heavy metal once used in pipes and now used in radiation shields",
+    "option3": "It is the vital gas animals breathe in and about 21% of Earth's atmosphere",
+    "option4": "It is a reddish-brown metal that conducts electricity wonderfully inside household wires",
+    "ans": 3,
+    "definition": "Oxygen (O) is the vital gas animals breathe in and about 21% of Earth's atmosphere."
+  },
+  {
+    "question": "Which element (atomic number 8) is the vital gas animals breathe in and about 21% of Earth's atmosphere?",
+    "option1": "Fluorine",
+    "option2": "Oxygen",
+    "option3": "Sulfur",
+    "option4": "Hydrogen",
+    "ans": 2,
+    "definition": "Element #8 on the Periodic Table is Oxygen (O), known as the vital gas animals breathe in and about 21% of Earth's atmosphere."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Fluorine?",
+    "option1": "He",
+    "option2": "Cl",
+    "option3": "F",
+    "option4": "Ag",
+    "ans": 3,
+    "definition": "Fluorine has the chemical symbol F (atomic number 9) and is an element whose fluoride compound is added to toothpaste to protect tooth enamel."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"F\"?",
+    "option1": "Helium",
+    "option2": "Tin",
+    "option3": "Nitrogen",
+    "option4": "Fluorine",
+    "ans": 4,
+    "definition": "The symbol F stands for Fluorine, which is an element whose fluoride compound is added to toothpaste to protect tooth enamel."
+  },
+  {
+    "question": "Which real-world fact is true about the element Fluorine (F)?",
+    "option1": "It is an element whose fluoride compound is added to toothpaste to protect tooth enamel",
+    "option2": "It is the lightest element and the main fuel inside stars like the Sun",
+    "option3": "It is the vital gas animals breathe in and about 21% of Earth's atmosphere",
+    "option4": "It is an element used in tiny amounts to keep swimming pool water germ-free and part of table salt",
+    "ans": 1,
+    "definition": "Fluorine (F) is an element whose fluoride compound is added to toothpaste to protect tooth enamel."
+  },
+  {
+    "question": "Which element (atomic number 9) is an element whose fluoride compound is added to toothpaste to protect tooth enamel?",
+    "option1": "Iodine",
+    "option2": "Magnesium",
+    "option3": "Fluorine",
+    "option4": "Mercury",
+    "ans": 3,
+    "definition": "Element #9 on the Periodic Table is Fluorine (F), known as an element whose fluoride compound is added to toothpaste to protect tooth enamel."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Neon?",
+    "option1": "Ne",
+    "option2": "O",
+    "option3": "Ca",
+    "option4": "Li",
+    "ans": 1,
+    "definition": "Neon has the chemical symbol Ne (atomic number 10) and is a noble gas that glows bright reddish-orange inside glass electric signs."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Ne\"?",
+    "option1": "Sodium",
+    "option2": "Neon",
+    "option3": "Copper",
+    "option4": "Magnesium",
+    "ans": 2,
+    "definition": "The symbol Ne stands for Neon, which is a noble gas that glows bright reddish-orange inside glass electric signs."
+  },
+  {
+    "question": "Which real-world fact is true about the element Neon (Ne)?",
+    "option1": "It is an element whose fluoride compound is added to toothpaste to protect tooth enamel",
+    "option2": "It is the bright yellow precious metal that never rusts or tarnishes",
+    "option3": "It is a reddish-brown metal that conducts electricity wonderfully inside household wires",
+    "option4": "It is a noble gas that glows bright reddish-orange inside glass electric signs",
+    "ans": 4,
+    "definition": "Neon (Ne) is a noble gas that glows bright reddish-orange inside glass electric signs."
+  },
+  {
+    "question": "Which element (atomic number 10) is a noble gas that glows bright reddish-orange inside glass electric signs?",
+    "option1": "Tin",
+    "option2": "Magnesium",
+    "option3": "Hydrogen",
+    "option4": "Neon",
+    "ans": 4,
+    "definition": "Element #10 on the Periodic Table is Neon (Ne), known as a noble gas that glows bright reddish-orange inside glass electric signs."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Sodium?",
+    "option1": "Au",
+    "option2": "Na",
+    "option3": "Mg",
+    "option4": "F",
+    "ans": 2,
+    "definition": "Sodium has the chemical symbol Na (atomic number 11) and is a soft metal that combines with chlorine to form everyday table salt."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Na\"?",
+    "option1": "Mercury",
+    "option2": "Potassium",
+    "option3": "Sodium",
+    "option4": "Phosphorus",
+    "ans": 3,
+    "definition": "The symbol Na stands for Sodium, which is a soft metal that combines with chlorine to form everyday table salt."
+  },
+  {
+    "question": "Which real-world fact is true about the element Sodium (Na)?",
+    "option1": "It is a soft metal that combines with chlorine to form everyday table salt",
+    "option2": "It is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes",
+    "option3": "It is a noble gas that glows bright reddish-orange inside glass electric signs",
+    "option4": "It is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black",
+    "ans": 1,
+    "definition": "Sodium (Na) is a soft metal that combines with chlorine to form everyday table salt."
+  },
+  {
+    "question": "Which element (atomic number 11) is a soft metal that combines with chlorine to form everyday table salt?",
+    "option1": "Sodium",
+    "option2": "Carbon",
+    "option3": "Copper",
+    "option4": "Iodine",
+    "ans": 1,
+    "definition": "Element #11 on the Periodic Table is Sodium (Na), known as a soft metal that combines with chlorine to form everyday table salt."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Magnesium?",
+    "option1": "H",
+    "option2": "Cu",
+    "option3": "Ca",
+    "option4": "Mg",
+    "ans": 4,
+    "definition": "Magnesium has the chemical symbol Mg (atomic number 12) and is a lightweight metal that burns with a dazzling white spark in fireworks and flares."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Mg\"?",
+    "option1": "Tin",
+    "option2": "Chlorine",
+    "option3": "Magnesium",
+    "option4": "Phosphorus",
+    "ans": 3,
+    "definition": "The symbol Mg stands for Magnesium, which is a lightweight metal that burns with a dazzling white spark in fireworks and flares."
+  },
+  {
+    "question": "Which real-world fact is true about the element Magnesium (Mg)?",
+    "option1": "It is a metal coated onto steel to stop rust and mixed with copper to make brass",
+    "option2": "It is a lightweight metal that burns with a dazzling white spark in fireworks and flares",
+    "option3": "It is the bright yellow precious metal that never rusts or tarnishes",
+    "option4": "It is a very dense, heavy metal once used in pipes and now used in radiation shields",
+    "ans": 2,
+    "definition": "Magnesium (Mg) is a lightweight metal that burns with a dazzling white spark in fireworks and flares."
+  },
+  {
+    "question": "Which element (atomic number 12) is a lightweight metal that burns with a dazzling white spark in fireworks and flares?",
+    "option1": "Iodine",
+    "option2": "Gold",
+    "option3": "Magnesium",
+    "option4": "Phosphorus",
+    "ans": 3,
+    "definition": "Element #12 on the Periodic Table is Magnesium (Mg), known as a lightweight metal that burns with a dazzling white spark in fireworks and flares."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Aluminum?",
+    "option1": "Ag",
+    "option2": "Al",
+    "option3": "O",
+    "option4": "S",
+    "ans": 2,
+    "definition": "Aluminum has the chemical symbol Al (atomic number 13) and is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Al\"?",
+    "option1": "Neon",
+    "option2": "Chlorine",
+    "option3": "Silver",
+    "option4": "Aluminum",
+    "ans": 4,
+    "definition": "The symbol Al stands for Aluminum, which is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes."
+  },
+  {
+    "question": "Which real-world fact is true about the element Aluminum (Al)?",
+    "option1": "It is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes",
+    "option2": "It is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black",
+    "option3": "It is a metal coated onto steel to stop rust and mixed with copper to make brass",
+    "option4": "It is a reddish-brown metal that conducts electricity wonderfully inside household wires",
+    "ans": 1,
+    "definition": "Aluminum (Al) is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes."
+  },
+  {
+    "question": "Which element (atomic number 13) is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes?",
+    "option1": "Aluminum",
+    "option2": "Iodine",
+    "option3": "Nitrogen",
+    "option4": "Lead",
+    "ans": 1,
+    "definition": "Element #13 on the Periodic Table is Aluminum (Al), known as a light, rust-resistant silvery metal used in soda cans, foil, and airplanes."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Silicon?",
+    "option1": "K",
+    "option2": "Fe",
+    "option3": "Si",
+    "option4": "Au",
+    "ans": 3,
+    "definition": "Silicon has the chemical symbol Si (atomic number 14) and is the element found in beach sand and used to make computer microchips and solar cells."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Si\"?",
+    "option1": "Mercury",
+    "option2": "Silicon",
+    "option3": "Copper",
+    "option4": "Silver",
+    "ans": 2,
+    "definition": "The symbol Si stands for Silicon, which is the element found in beach sand and used to make computer microchips and solar cells."
+  },
+  {
+    "question": "Which real-world fact is true about the element Silicon (Si)?",
+    "option1": "It is a bright yellow non-metal element often found near volcanoes",
+    "option2": "It is the bright yellow precious metal that never rusts or tarnishes",
+    "option3": "It is the lightest solid metal, famous for powering rechargeable phone and laptop batteries",
+    "option4": "It is the element found in beach sand and used to make computer microchips and solar cells",
+    "ans": 4,
+    "definition": "Silicon (Si) is the element found in beach sand and used to make computer microchips and solar cells."
+  },
+  {
+    "question": "Which element (atomic number 14) is the element found in beach sand and used to make computer microchips and solar cells?",
+    "option1": "Fluorine",
+    "option2": "Sodium",
+    "option3": "Nitrogen",
+    "option4": "Silicon",
+    "ans": 4,
+    "definition": "Element #14 on the Periodic Table is Silicon (Si), known as the element found in beach sand and used to make computer microchips and solar cells."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Phosphorus?",
+    "option1": "He",
+    "option2": "Mg",
+    "option3": "P",
+    "option4": "Ne",
+    "ans": 3,
+    "definition": "Phosphorus has the chemical symbol P (atomic number 15) and is an element important for strong bones and DNA, and used on matchbox striker strips."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"P\"?",
+    "option1": "Phosphorus",
+    "option2": "Sulfur",
+    "option3": "Zinc",
+    "option4": "Chlorine",
+    "ans": 1,
+    "definition": "The symbol P stands for Phosphorus, which is an element important for strong bones and DNA, and used on matchbox striker strips."
+  },
+  {
+    "question": "Which real-world fact is true about the element Phosphorus (P)?",
+    "option1": "It is the backbone element of all living things, and also makes both diamonds and pencil graphite",
+    "option2": "It is an element important for strong bones and DNA, and used on matchbox striker strips",
+    "option3": "It is a very dense, heavy metal once used in pipes and now used in radiation shields",
+    "option4": "It is the strong magnetic metal used to make steel and carry oxygen in red blood cells",
+    "ans": 2,
+    "definition": "Phosphorus (P) is an element important for strong bones and DNA, and used on matchbox striker strips."
+  },
+  {
+    "question": "Which element (atomic number 15) is an element important for strong bones and DNA, and used on matchbox striker strips?",
+    "option1": "Silicon",
+    "option2": "Gold",
+    "option3": "Phosphorus",
+    "option4": "Carbon",
+    "ans": 3,
+    "definition": "Element #15 on the Periodic Table is Phosphorus (P), known as an element important for strong bones and DNA, and used on matchbox striker strips."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Sulfur?",
+    "option1": "Fe",
+    "option2": "S",
+    "option3": "F",
+    "option4": "Hg",
+    "ans": 2,
+    "definition": "Sulfur has the chemical symbol S (atomic number 16) and is a bright yellow non-metal element often found near volcanoes."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"S\"?",
+    "option1": "Sulfur",
+    "option2": "Nitrogen",
+    "option3": "Mercury",
+    "option4": "Fluorine",
+    "ans": 1,
+    "definition": "The symbol S stands for Sulfur, which is a bright yellow non-metal element often found near volcanoes."
+  },
+  {
+    "question": "Which real-world fact is true about the element Sulfur (S)?",
+    "option1": "It is the shiny white metal that conducts electricity and heat better than any other element",
+    "option2": "It is the strong magnetic metal used to make steel and carry oxygen in red blood cells",
+    "option3": "It is the gas that makes up about 78% of Earth's air",
+    "option4": "It is a bright yellow non-metal element often found near volcanoes",
+    "ans": 4,
+    "definition": "Sulfur (S) is a bright yellow non-metal element often found near volcanoes."
+  },
+  {
+    "question": "Which element (atomic number 16) is a bright yellow non-metal element often found near volcanoes?",
+    "option1": "Copper",
+    "option2": "Lead",
+    "option3": "Sulfur",
+    "option4": "Magnesium",
+    "ans": 3,
+    "definition": "Element #16 on the Periodic Table is Sulfur (S), known as a bright yellow non-metal element often found near volcanoes."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Chlorine?",
+    "option1": "Au",
+    "option2": "Al",
+    "option3": "Ne",
+    "option4": "Cl",
+    "ans": 4,
+    "definition": "Chlorine has the chemical symbol Cl (atomic number 17) and is an element used in tiny amounts to keep swimming pool water germ-free and part of table salt."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Cl\"?",
+    "option1": "Chlorine",
+    "option2": "Phosphorus",
+    "option3": "Copper",
+    "option4": "Zinc",
+    "ans": 1,
+    "definition": "The symbol Cl stands for Chlorine, which is an element used in tiny amounts to keep swimming pool water germ-free and part of table salt."
+  },
+  {
+    "question": "Which real-world fact is true about the element Chlorine (Cl)?",
+    "option1": "It is a safe, non-burning light gas used to float party balloons and blimps",
+    "option2": "It is an element used in tiny amounts to keep swimming pool water germ-free and part of table salt",
+    "option3": "It is a lightweight metal that burns with a dazzling white spark in fireworks and flares",
+    "option4": "It is the strong magnetic metal used to make steel and carry oxygen in red blood cells",
+    "ans": 2,
+    "definition": "Chlorine (Cl) is an element used in tiny amounts to keep swimming pool water germ-free and part of table salt."
+  },
+  {
+    "question": "Which element (atomic number 17) is an element used in tiny amounts to keep swimming pool water germ-free and part of table salt?",
+    "option1": "Sodium",
+    "option2": "Chlorine",
+    "option3": "Oxygen",
+    "option4": "Lithium",
+    "ans": 2,
+    "definition": "Element #17 on the Periodic Table is Chlorine (Cl), known as an element used in tiny amounts to keep swimming pool water germ-free and part of table salt."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Potassium?",
+    "option1": "C",
+    "option2": "Si",
+    "option3": "K",
+    "option4": "Na",
+    "ans": 3,
+    "definition": "Potassium has the chemical symbol K (atomic number 19) and is a mineral element plentiful in bananas that helps human muscles and nerves work."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"K\"?",
+    "option1": "Sodium",
+    "option2": "Magnesium",
+    "option3": "Iron",
+    "option4": "Potassium",
+    "ans": 4,
+    "definition": "The symbol K stands for Potassium, which is a mineral element plentiful in bananas that helps human muscles and nerves work."
+  },
+  {
+    "question": "Which real-world fact is true about the element Potassium (K)?",
+    "option1": "It is a mineral element plentiful in bananas that helps human muscles and nerves work",
+    "option2": "It is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes",
+    "option3": "It is a soft metal that combines with chlorine to form everyday table salt",
+    "option4": "It is an element important for strong bones and DNA, and used on matchbox striker strips",
+    "ans": 1,
+    "definition": "Potassium (K) is a mineral element plentiful in bananas that helps human muscles and nerves work."
+  },
+  {
+    "question": "Which element (atomic number 19) is a mineral element plentiful in bananas that helps human muscles and nerves work?",
+    "option1": "Potassium",
+    "option2": "Copper",
+    "option3": "Iron",
+    "option4": "Silicon",
+    "ans": 1,
+    "definition": "Element #19 on the Periodic Table is Potassium (K), known as a mineral element plentiful in bananas that helps human muscles and nerves work."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Calcium?",
+    "option1": "Pb",
+    "option2": "Hg",
+    "option3": "Ca",
+    "option4": "H",
+    "ans": 3,
+    "definition": "Calcium has the chemical symbol Ca (atomic number 20) and is the mineral element in milk and yogurt that builds strong bones and teeth."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Ca\"?",
+    "option1": "Sodium",
+    "option2": "Calcium",
+    "option3": "Copper",
+    "option4": "Mercury",
+    "ans": 2,
+    "definition": "The symbol Ca stands for Calcium, which is the mineral element in milk and yogurt that builds strong bones and teeth."
+  },
+  {
+    "question": "Which real-world fact is true about the element Calcium (Ca)?",
+    "option1": "It is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes",
+    "option2": "It is the shiny white metal that conducts electricity and heat better than any other element",
+    "option3": "It is the vital gas animals breathe in and about 21% of Earth's atmosphere",
+    "option4": "It is the mineral element in milk and yogurt that builds strong bones and teeth",
+    "ans": 4,
+    "definition": "Calcium (Ca) is the mineral element in milk and yogurt that builds strong bones and teeth."
+  },
+  {
+    "question": "Which element (atomic number 20) is the mineral element in milk and yogurt that builds strong bones and teeth?",
+    "option1": "Calcium",
+    "option2": "Sulfur",
+    "option3": "Nitrogen",
+    "option4": "Zinc",
+    "ans": 1,
+    "definition": "Element #20 on the Periodic Table is Calcium (Ca), known as the mineral element in milk and yogurt that builds strong bones and teeth."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Iron?",
+    "option1": "F",
+    "option2": "Fe",
+    "option3": "Cl",
+    "option4": "Ca",
+    "ans": 2,
+    "definition": "Iron has the chemical symbol Fe (atomic number 26) and is the strong magnetic metal used to make steel and carry oxygen in red blood cells."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Fe\"?",
+    "option1": "Zinc",
+    "option2": "Lithium",
+    "option3": "Silicon",
+    "option4": "Iron",
+    "ans": 4,
+    "definition": "The symbol Fe stands for Iron, which is the strong magnetic metal used to make steel and carry oxygen in red blood cells."
+  },
+  {
+    "question": "Which real-world fact is true about the element Iron (Fe)?",
+    "option1": "It is a mineral element plentiful in bananas that helps human muscles and nerves work",
+    "option2": "It is the shiny white metal that conducts electricity and heat better than any other element",
+    "option3": "It is the strong magnetic metal used to make steel and carry oxygen in red blood cells",
+    "option4": "It is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes",
+    "ans": 3,
+    "definition": "Iron (Fe) is the strong magnetic metal used to make steel and carry oxygen in red blood cells."
+  },
+  {
+    "question": "Which element (atomic number 26) is the strong magnetic metal used to make steel and carry oxygen in red blood cells?",
+    "option1": "Iron",
+    "option2": "Mercury",
+    "option3": "Phosphorus",
+    "option4": "Sulfur",
+    "ans": 1,
+    "definition": "Element #26 on the Periodic Table is Iron (Fe), known as the strong magnetic metal used to make steel and carry oxygen in red blood cells."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Copper?",
+    "option1": "Cl",
+    "option2": "O",
+    "option3": "H",
+    "option4": "Cu",
+    "ans": 4,
+    "definition": "Copper has the chemical symbol Cu (atomic number 29) and is a reddish-brown metal that conducts electricity wonderfully inside household wires."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Cu\"?",
+    "option1": "Zinc",
+    "option2": "Copper",
+    "option3": "Aluminum",
+    "option4": "Neon",
+    "ans": 2,
+    "definition": "The symbol Cu stands for Copper, which is a reddish-brown metal that conducts electricity wonderfully inside household wires."
+  },
+  {
+    "question": "Which real-world fact is true about the element Copper (Cu)?",
+    "option1": "It is a light, rust-resistant silvery metal used in soda cans, foil, and airplanes",
+    "option2": "It is the lightest element and the main fuel inside stars like the Sun",
+    "option3": "It is a reddish-brown metal that conducts electricity wonderfully inside household wires",
+    "option4": "It is a soft silvery metal mixed with copper to create ancient bronze",
+    "ans": 3,
+    "definition": "Copper (Cu) is a reddish-brown metal that conducts electricity wonderfully inside household wires."
+  },
+  {
+    "question": "Which element (atomic number 29) is a reddish-brown metal that conducts electricity wonderfully inside household wires?",
+    "option1": "Gold",
+    "option2": "Hydrogen",
+    "option3": "Potassium",
+    "option4": "Copper",
+    "ans": 4,
+    "definition": "Element #29 on the Periodic Table is Copper (Cu), known as a reddish-brown metal that conducts electricity wonderfully inside household wires."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Zinc?",
+    "option1": "P",
+    "option2": "Si",
+    "option3": "Zn",
+    "option4": "S",
+    "ans": 3,
+    "definition": "Zinc has the chemical symbol Zn (atomic number 30) and is a metal coated onto steel to stop rust and mixed with copper to make brass."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Zn\"?",
+    "option1": "Lithium",
+    "option2": "Zinc",
+    "option3": "Oxygen",
+    "option4": "Tin",
+    "ans": 2,
+    "definition": "The symbol Zn stands for Zinc, which is a metal coated onto steel to stop rust and mixed with copper to make brass."
+  },
+  {
+    "question": "Which real-world fact is true about the element Zinc (Zn)?",
+    "option1": "It is a metal coated onto steel to stop rust and mixed with copper to make brass",
+    "option2": "It is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black",
+    "option3": "It is the bright yellow precious metal that never rusts or tarnishes",
+    "option4": "It is a noble gas that glows bright reddish-orange inside glass electric signs",
+    "ans": 1,
+    "definition": "Zinc (Zn) is a metal coated onto steel to stop rust and mixed with copper to make brass."
+  },
+  {
+    "question": "Which element (atomic number 30) is a metal coated onto steel to stop rust and mixed with copper to make brass?",
+    "option1": "Zinc",
+    "option2": "Iron",
+    "option3": "Carbon",
+    "option4": "Calcium",
+    "ans": 1,
+    "definition": "Element #30 on the Periodic Table is Zinc (Zn), known as a metal coated onto steel to stop rust and mixed with copper to make brass."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Silver?",
+    "option1": "Sn",
+    "option2": "Ag",
+    "option3": "He",
+    "option4": "Cu",
+    "ans": 2,
+    "definition": "Silver has the chemical symbol Ag (atomic number 47) and is the shiny white metal that conducts electricity and heat better than any other element."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Ag\"?",
+    "option1": "Hydrogen",
+    "option2": "Mercury",
+    "option3": "Chlorine",
+    "option4": "Silver",
+    "ans": 4,
+    "definition": "The symbol Ag stands for Silver, which is the shiny white metal that conducts electricity and heat better than any other element."
+  },
+  {
+    "question": "Which real-world fact is true about the element Silver (Ag)?",
+    "option1": "It is the only metal element that is a liquid at normal room temperature",
+    "option2": "It is the lightest solid metal, famous for powering rechargeable phone and laptop batteries",
+    "option3": "It is the shiny white metal that conducts electricity and heat better than any other element",
+    "option4": "It is a safe, non-burning light gas used to float party balloons and blimps",
+    "ans": 3,
+    "definition": "Silver (Ag) is the shiny white metal that conducts electricity and heat better than any other element."
+  },
+  {
+    "question": "Which element (atomic number 47) is the shiny white metal that conducts electricity and heat better than any other element?",
+    "option1": "Calcium",
+    "option2": "Magnesium",
+    "option3": "Oxygen",
+    "option4": "Silver",
+    "ans": 4,
+    "definition": "Element #47 on the Periodic Table is Silver (Ag), known as the shiny white metal that conducts electricity and heat better than any other element."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Tin?",
+    "option1": "Si",
+    "option2": "Ne",
+    "option3": "Sn",
+    "option4": "O",
+    "ans": 3,
+    "definition": "Tin has the chemical symbol Sn (atomic number 50) and is a soft silvery metal mixed with copper to create ancient bronze."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Sn\"?",
+    "option1": "Tin",
+    "option2": "Sodium",
+    "option3": "Phosphorus",
+    "option4": "Magnesium",
+    "ans": 1,
+    "definition": "The symbol Sn stands for Tin, which is a soft silvery metal mixed with copper to create ancient bronze."
+  },
+  {
+    "question": "Which real-world fact is true about the element Tin (Sn)?",
+    "option1": "It is the lightest solid metal, famous for powering rechargeable phone and laptop batteries",
+    "option2": "It is a soft silvery metal mixed with copper to create ancient bronze",
+    "option3": "It is a reddish-brown metal that conducts electricity wonderfully inside household wires",
+    "option4": "It is the bright yellow precious metal that never rusts or tarnishes",
+    "ans": 2,
+    "definition": "Tin (Sn) is a soft silvery metal mixed with copper to create ancient bronze."
+  },
+  {
+    "question": "Which element (atomic number 50) is a soft silvery metal mixed with copper to create ancient bronze?",
+    "option1": "Fluorine",
+    "option2": "Tin",
+    "option3": "Copper",
+    "option4": "Carbon",
+    "ans": 2,
+    "definition": "Element #50 on the Periodic Table is Tin (Sn), known as a soft silvery metal mixed with copper to create ancient bronze."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Iodine?",
+    "option1": "Cl",
+    "option2": "C",
+    "option3": "O",
+    "option4": "I",
+    "ans": 4,
+    "definition": "Iodine has the chemical symbol I (atomic number 53) and is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"I\"?",
+    "option1": "Iodine",
+    "option2": "Phosphorus",
+    "option3": "Iron",
+    "option4": "Oxygen",
+    "ans": 1,
+    "definition": "The symbol I stands for Iodine, which is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black."
+  },
+  {
+    "question": "Which real-world fact is true about the element Iodine (I)?",
+    "option1": "It is the lightest element and the main fuel inside stars like the Sun",
+    "option2": "It is a noble gas that glows bright reddish-orange inside glass electric signs",
+    "option3": "It is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black",
+    "option4": "It is the bright yellow precious metal that never rusts or tarnishes",
+    "ans": 3,
+    "definition": "Iodine (I) is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black."
+  },
+  {
+    "question": "Which element (atomic number 53) is an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black?",
+    "option1": "Iodine",
+    "option2": "Aluminum",
+    "option3": "Copper",
+    "option4": "Neon",
+    "ans": 1,
+    "definition": "Element #53 on the Periodic Table is Iodine (I), known as an element added in tiny amounts to iodized salt for thyroid health and turns starch dark blue-black."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Gold?",
+    "option1": "Ca",
+    "option2": "K",
+    "option3": "P",
+    "option4": "Au",
+    "ans": 4,
+    "definition": "Gold has the chemical symbol Au (atomic number 79) and is the bright yellow precious metal that never rusts or tarnishes."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Au\"?",
+    "option1": "Potassium",
+    "option2": "Nitrogen",
+    "option3": "Gold",
+    "option4": "Tin",
+    "ans": 3,
+    "definition": "The symbol Au stands for Gold, which is the bright yellow precious metal that never rusts or tarnishes."
+  },
+  {
+    "question": "Which real-world fact is true about the element Gold (Au)?",
+    "option1": "It is the strong magnetic metal used to make steel and carry oxygen in red blood cells",
+    "option2": "It is the bright yellow precious metal that never rusts or tarnishes",
+    "option3": "It is the backbone element of all living things, and also makes both diamonds and pencil graphite",
+    "option4": "It is a mineral element plentiful in bananas that helps human muscles and nerves work",
+    "ans": 2,
+    "definition": "Gold (Au) is the bright yellow precious metal that never rusts or tarnishes."
+  },
+  {
+    "question": "Which element (atomic number 79) is the bright yellow precious metal that never rusts or tarnishes?",
+    "option1": "Gold",
+    "option2": "Oxygen",
+    "option3": "Fluorine",
+    "option4": "Chlorine",
+    "ans": 1,
+    "definition": "Element #79 on the Periodic Table is Gold (Au), known as the bright yellow precious metal that never rusts or tarnishes."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Mercury?",
+    "option1": "I",
+    "option2": "Hg",
+    "option3": "K",
+    "option4": "H",
+    "ans": 2,
+    "definition": "Mercury has the chemical symbol Hg (atomic number 80) and is the only metal element that is a liquid at normal room temperature."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Hg\"?",
+    "option1": "Fluorine",
+    "option2": "Lithium",
+    "option3": "Neon",
+    "option4": "Mercury",
+    "ans": 4,
+    "definition": "The symbol Hg stands for Mercury, which is the only metal element that is a liquid at normal room temperature."
+  },
+  {
+    "question": "Which real-world fact is true about the element Mercury (Hg)?",
+    "option1": "It is an element used in tiny amounts to keep swimming pool water germ-free and part of table salt",
+    "option2": "It is the backbone element of all living things, and also makes both diamonds and pencil graphite",
+    "option3": "It is the only metal element that is a liquid at normal room temperature",
+    "option4": "It is the bright yellow precious metal that never rusts or tarnishes",
+    "ans": 3,
+    "definition": "Mercury (Hg) is the only metal element that is a liquid at normal room temperature."
+  },
+  {
+    "question": "Which element (atomic number 80) is the only metal element that is a liquid at normal room temperature?",
+    "option1": "Zinc",
+    "option2": "Iron",
+    "option3": "Hydrogen",
+    "option4": "Mercury",
+    "ans": 4,
+    "definition": "Element #80 on the Periodic Table is Mercury (Hg), known as the only metal element that is a liquid at normal room temperature."
+  },
+  {
+    "question": "What is the official chemical symbol on the Periodic Table for Lead?",
+    "option1": "P",
+    "option2": "Pb",
+    "option3": "K",
+    "option4": "Sn",
+    "ans": 2,
+    "definition": "Lead has the chemical symbol Pb (atomic number 82) and is a very dense, heavy metal once used in pipes and now used in radiation shields."
+  },
+  {
+    "question": "Which chemical element is represented by the symbol \"Pb\"?",
+    "option1": "Lithium",
+    "option2": "Phosphorus",
+    "option3": "Lead",
+    "option4": "Iron",
+    "ans": 3,
+    "definition": "The symbol Pb stands for Lead, which is a very dense, heavy metal once used in pipes and now used in radiation shields."
+  },
+  {
+    "question": "Which real-world fact is true about the element Lead (Pb)?",
+    "option1": "It is a very dense, heavy metal once used in pipes and now used in radiation shields",
+    "option2": "It is a soft silvery metal mixed with copper to create ancient bronze",
+    "option3": "It is a safe, non-burning light gas used to float party balloons and blimps",
+    "option4": "It is a lightweight metal that burns with a dazzling white spark in fireworks and flares",
+    "ans": 1,
+    "definition": "Lead (Pb) is a very dense, heavy metal once used in pipes and now used in radiation shields."
+  },
+  {
+    "question": "Which element (atomic number 82) is a very dense, heavy metal once used in pipes and now used in radiation shields?",
+    "option1": "Lead",
+    "option2": "Neon",
+    "option3": "Fluorine",
+    "option4": "Tin",
+    "ans": 1,
+    "definition": "Element #82 on the Periodic Table is Lead (Pb), known as a very dense, heavy metal once used in pipes and now used in radiation shields."
+  },
+  {
+    "question": "Is \"Ice cubes melting in a glass of juice\" an example of a physical change or a chemical change?",
+    "option1": "Chemical change",
+    "option2": "Nuclear fusion",
+    "option3": "Magnetic induction",
+    "option4": "Physical change",
+    "ans": 4,
+    "definition": "\"Ice cubes melting in a glass of juice\" is a physical change because frozen water simply turns into liquid water without making a new substance."
+  },
+  {
+    "question": "Why is \"Ice cubes melting in a glass of juice\" classified as a physical change?",
+    "option1": "Because both halves are still made of the exact same wood and graphite",
+    "option2": "Because frozen water simply turns into liquid water without making a new substance",
+    "option3": "Because an acid-base reaction creates brand-new carbon dioxide gas bubbles",
+    "option4": "Because combustion creates new gases, smoke, char, heat, and light",
+    "ans": 2,
+    "definition": "In \"Ice cubes melting in a glass of juice\", frozen water simply turns into liquid water without making a new substance—making it a physical change."
+  },
+  {
+    "question": "Is \"Paper being cut into snowflake shapes\" an example of a physical change or a chemical change?",
+    "option1": "Nuclear fusion",
+    "option2": "Magnetic induction",
+    "option3": "Physical change",
+    "option4": "Chemical change",
+    "ans": 3,
+    "definition": "\"Paper being cut into snowflake shapes\" is a physical change because only the shape and size of the paper change."
+  },
+  {
+    "question": "Why is \"Paper being cut into snowflake shapes\" classified as a physical change?",
+    "option1": "Because bacteria convert milk sugar into lactic acid, creating new sour substances",
+    "option2": "Because only the shape and size of the paper change",
+    "option3": "Because frozen water simply turns into liquid water without making a new substance",
+    "option4": "Because paint coats the surface of the wood without changing wood into a new chemical",
+    "ans": 2,
+    "definition": "In \"Paper being cut into snowflake shapes\", only the shape and size of the paper change—making it a physical change."
+  },
+  {
+    "question": "Is \"Campfire logs burning into gray ash and smoke\" an example of a physical change or a chemical change?",
+    "option1": "Nuclear fusion",
+    "option2": "Magnetic induction",
+    "option3": "Physical change",
+    "option4": "Chemical change",
+    "ans": 4,
+    "definition": "\"Campfire logs burning into gray ash and smoke\" is a chemical change because wood reacts with oxygen to create ash, smoke, and new gases."
+  },
+  {
+    "question": "Why is \"Campfire logs burning into gray ash and smoke\" classified as a chemical change?",
+    "option1": "Because the aluminum only changes shape, not its chemical identity",
+    "option2": "Because powdered chemicals react rapidly to release light, heat, sound, and new gases",
+    "option3": "Because wood reacts with oxygen to create ash, smoke, and new gases",
+    "option4": "Because steam is still H2O—just in the gas state instead of liquid",
+    "ans": 3,
+    "definition": "In \"Campfire logs burning into gray ash and smoke\", wood reacts with oxygen to create ash, smoke, and new gases—making it a chemical change."
+  },
+  {
+    "question": "Is \"An iron nail turning reddish-brown and flaky in the rain\" an example of a physical change or a chemical change?",
+    "option1": "Chemical change",
+    "option2": "Physical change",
+    "option3": "Nuclear fusion",
+    "option4": "Magnetic induction",
+    "ans": 1,
+    "definition": "\"An iron nail turning reddish-brown and flaky in the rain\" is a chemical change because iron reacts chemically with oxygen and water to form rust."
+  },
+  {
+    "question": "Why is \"An iron nail turning reddish-brown and flaky in the rain\" classified as a chemical change?",
+    "option1": "Because iron reacts chemically with oxygen and water to form rust",
+    "option2": "Because the sugar molecules spread out in water and can be recovered by evaporating the water",
+    "option3": "Because frozen water simply turns into liquid water without making a new substance",
+    "option4": "Because only the shape and size of the paper change",
+    "ans": 1,
+    "definition": "In \"An iron nail turning reddish-brown and flaky in the rain\", iron reacts chemically with oxygen and water to form rust—making it a chemical change."
+  },
+  {
+    "question": "Is \"Sugar dissolving in a warm cup of tea\" an example of a physical change or a chemical change?",
+    "option1": "Nuclear fusion",
+    "option2": "Magnetic induction",
+    "option3": "Chemical change",
+    "option4": "Physical change",
+    "ans": 4,
+    "definition": "\"Sugar dissolving in a warm cup of tea\" is a physical change because the sugar molecules spread out in water and can be recovered by evaporating the water."
+  },
+  {
+    "question": "Why is \"Sugar dissolving in a warm cup of tea\" classified as a physical change?",
+    "option1": "Because only the shape and size of the paper change",
+    "option2": "Because the sugar molecules spread out in water and can be recovered by evaporating the water",
+    "option3": "Because powdered chemicals react rapidly to release light, heat, sound, and new gases",
+    "option4": "Because heat permanently changes the egg proteins into a new cooked form",
+    "ans": 2,
+    "definition": "In \"Sugar dissolving in a warm cup of tea\", the sugar molecules spread out in water and can be recovered by evaporating the water—making it a physical change."
+  },
+  {
+    "question": "Is \"Frying a raw egg in a pan until the white turns solid\" an example of a physical change or a chemical change?",
+    "option1": "Magnetic induction",
+    "option2": "Physical change",
+    "option3": "Chemical change",
+    "option4": "Nuclear fusion",
+    "ans": 3,
+    "definition": "\"Frying a raw egg in a pan until the white turns solid\" is a chemical change because heat permanently changes the egg proteins into a new cooked form."
+  },
+  {
+    "question": "Why is \"Frying a raw egg in a pan until the white turns solid\" classified as a chemical change?",
+    "option1": "Because heat permanently changes the egg proteins into a new cooked form",
+    "option2": "Because only the shape and size of the paper change",
+    "option3": "Because iron reacts chemically with oxygen and water to form rust",
+    "option4": "Because frozen water simply turns into liquid water without making a new substance",
+    "ans": 1,
+    "definition": "In \"Frying a raw egg in a pan until the white turns solid\", heat permanently changes the egg proteins into a new cooked form—making it a chemical change."
+  },
+  {
+    "question": "Is \"Breaking a wooden pencil in half\" an example of a physical change or a chemical change?",
+    "option1": "Nuclear fusion",
+    "option2": "Magnetic induction",
+    "option3": "Physical change",
+    "option4": "Chemical change",
+    "ans": 3,
+    "definition": "\"Breaking a wooden pencil in half\" is a physical change because both halves are still made of the exact same wood and graphite."
+  },
+  {
+    "question": "Why is \"Breaking a wooden pencil in half\" classified as a physical change?",
+    "option1": "Because only the shape and size of the paper change",
+    "option2": "Because heat permanently changes the egg proteins into a new cooked form",
+    "option3": "Because melted chocolate cools right back into solid chocolate",
+    "option4": "Because both halves are still made of the exact same wood and graphite",
+    "ans": 4,
+    "definition": "In \"Breaking a wooden pencil in half\", both halves are still made of the exact same wood and graphite—making it a physical change."
+  },
+  {
+    "question": "Is \"Milk turning sour and lumpy after sitting out too long\" an example of a physical change or a chemical change?",
+    "option1": "Magnetic induction",
+    "option2": "Chemical change",
+    "option3": "Nuclear fusion",
+    "option4": "Physical change",
+    "ans": 2,
+    "definition": "\"Milk turning sour and lumpy after sitting out too long\" is a chemical change because bacteria convert milk sugar into lactic acid, creating new sour substances."
+  },
+  {
+    "question": "Why is \"Milk turning sour and lumpy after sitting out too long\" classified as a chemical change?",
+    "option1": "Because stomach acid and enzymes break food molecules down into new nutrients",
+    "option2": "Because wood reacts with oxygen to create ash, smoke, and new gases",
+    "option3": "Because only the shape and size of the paper change",
+    "option4": "Because bacteria convert milk sugar into lactic acid, creating new sour substances",
+    "ans": 4,
+    "definition": "In \"Milk turning sour and lumpy after sitting out too long\", bacteria convert milk sugar into lactic acid, creating new sour substances—making it a chemical change."
+  },
+  {
+    "question": "Is \"Crushing an empty aluminum soda can flat\" an example of a physical change or a chemical change?",
+    "option1": "Chemical change",
+    "option2": "Magnetic induction",
+    "option3": "Physical change",
+    "option4": "Nuclear fusion",
+    "ans": 3,
+    "definition": "\"Crushing an empty aluminum soda can flat\" is a physical change because the aluminum only changes shape, not its chemical identity."
+  },
+  {
+    "question": "Why is \"Crushing an empty aluminum soda can flat\" classified as a physical change?",
+    "option1": "Because the aluminum only changes shape, not its chemical identity",
+    "option2": "Because only its temporary shape stretches without forming new molecules",
+    "option3": "Because the sugar molecules spread out in water and can be recovered by evaporating the water",
+    "option4": "Because bacteria convert milk sugar into lactic acid, creating new sour substances",
+    "ans": 1,
+    "definition": "In \"Crushing an empty aluminum soda can flat\", the aluminum only changes shape, not its chemical identity—making it a physical change."
+  },
+  {
+    "question": "Is \"Roasting a marshmallow until its outside turns crispy black\" an example of a physical change or a chemical change?",
+    "option1": "Physical change",
+    "option2": "Chemical change",
+    "option3": "Nuclear fusion",
+    "option4": "Magnetic induction",
+    "ans": 2,
+    "definition": "\"Roasting a marshmallow until its outside turns crispy black\" is a chemical change because heat breaks down and chars sugar molecules into new dark compounds."
+  },
+  {
+    "question": "Why is \"Roasting a marshmallow until its outside turns crispy black\" classified as a chemical change?",
+    "option1": "Because only its temporary shape stretches without forming new molecules",
+    "option2": "Because the aluminum only changes shape, not its chemical identity",
+    "option3": "Because cutting only makes smaller pieces of the same onion",
+    "option4": "Because heat breaks down and chars sugar molecules into new dark compounds",
+    "ans": 4,
+    "definition": "In \"Roasting a marshmallow until its outside turns crispy black\", heat breaks down and chars sugar molecules into new dark compounds—making it a chemical change."
+  },
+  {
+    "question": "Is \"Water boiling into invisible steam in a kettle\" an example of a physical change or a chemical change?",
+    "option1": "Chemical change",
+    "option2": "Physical change",
+    "option3": "Nuclear fusion",
+    "option4": "Magnetic induction",
+    "ans": 2,
+    "definition": "\"Water boiling into invisible steam in a kettle\" is a physical change because steam is still H2O—just in the gas state instead of liquid."
+  },
+  {
+    "question": "Why is \"Water boiling into invisible steam in a kettle\" classified as a physical change?",
+    "option1": "Because steam is still H2O—just in the gas state instead of liquid",
+    "option2": "Because combustion creates new gases, smoke, char, heat, and light",
+    "option3": "Because an acid-base reaction creates brand-new carbon dioxide gas bubbles",
+    "option4": "Because paint coats the surface of the wood without changing wood into a new chemical",
+    "ans": 1,
+    "definition": "In \"Water boiling into invisible steam in a kettle\", steam is still H2O—just in the gas state instead of liquid—making it a physical change."
+  },
+  {
+    "question": "Is \"Fireworks bursting into colorful sparks and booms\" an example of a physical change or a chemical change?",
+    "option1": "Nuclear fusion",
+    "option2": "Magnetic induction",
+    "option3": "Chemical change",
+    "option4": "Physical change",
+    "ans": 3,
+    "definition": "\"Fireworks bursting into colorful sparks and booms\" is a chemical change because powdered chemicals react rapidly to release light, heat, sound, and new gases."
+  },
+  {
+    "question": "Why is \"Fireworks bursting into colorful sparks and booms\" classified as a chemical change?",
+    "option1": "Because powdered chemicals react rapidly to release light, heat, sound, and new gases",
+    "option2": "Because combustion creates new gases, smoke, char, heat, and light",
+    "option3": "Because only its temporary shape stretches without forming new molecules",
+    "option4": "Because stomach acid and enzymes break food molecules down into new nutrients",
+    "ans": 1,
+    "definition": "In \"Fireworks bursting into colorful sparks and booms\", powdered chemicals react rapidly to release light, heat, sound, and new gases—making it a chemical change."
+  },
+  {
+    "question": "Is \"Stretching a rubber band and letting it snap back\" an example of a physical change or a chemical change?",
+    "option1": "Chemical change",
+    "option2": "Physical change",
+    "option3": "Magnetic induction",
+    "option4": "Nuclear fusion",
+    "ans": 2,
+    "definition": "\"Stretching a rubber band and letting it snap back\" is a physical change because only its temporary shape stretches without forming new molecules."
+  },
+  {
+    "question": "Why is \"Stretching a rubber band and letting it snap back\" classified as a physical change?",
+    "option1": "Because the sugar molecules spread out in water and can be recovered by evaporating the water",
+    "option2": "Because both halves are still made of the exact same wood and graphite",
+    "option3": "Because the aluminum only changes shape, not its chemical identity",
+    "option4": "Because only its temporary shape stretches without forming new molecules",
+    "ans": 4,
+    "definition": "In \"Stretching a rubber band and letting it snap back\", only its temporary shape stretches without forming new molecules—making it a physical change."
+  },
+  {
+    "question": "Is \"Baking soda fizzing vigorously when mixed with lemon juice\" an example of a physical change or a chemical change?",
+    "option1": "Nuclear fusion",
+    "option2": "Magnetic induction",
+    "option3": "Chemical change",
+    "option4": "Physical change",
+    "ans": 3,
+    "definition": "\"Baking soda fizzing vigorously when mixed with lemon juice\" is a chemical change because an acid-base reaction creates brand-new carbon dioxide gas bubbles."
+  },
+  {
+    "question": "Why is \"Baking soda fizzing vigorously when mixed with lemon juice\" classified as a chemical change?",
+    "option1": "Because an acid-base reaction creates brand-new carbon dioxide gas bubbles",
+    "option2": "Because heat breaks down and chars sugar molecules into new dark compounds",
+    "option3": "Because both halves are still made of the exact same wood and graphite",
+    "option4": "Because molecules break down into completely new nutrients and compounds",
+    "ans": 1,
+    "definition": "In \"Baking soda fizzing vigorously when mixed with lemon juice\", an acid-base reaction creates brand-new carbon dioxide gas bubbles—making it a chemical change."
+  },
+  {
+    "question": "Is \"Painting a wooden fence blue\" an example of a physical change or a chemical change?",
+    "option1": "Chemical change",
+    "option2": "Physical change",
+    "option3": "Magnetic induction",
+    "option4": "Nuclear fusion",
+    "ans": 2,
+    "definition": "\"Painting a wooden fence blue\" is a physical change because paint coats the surface of the wood without changing wood into a new chemical."
+  },
+  {
+    "question": "Why is \"Painting a wooden fence blue\" classified as a physical change?",
+    "option1": "Because the sugar molecules spread out in water and can be recovered by evaporating the water",
+    "option2": "Because wood reacts with oxygen to create ash, smoke, and new gases",
+    "option3": "Because both halves are still made of the exact same wood and graphite",
+    "option4": "Because paint coats the surface of the wood without changing wood into a new chemical",
+    "ans": 4,
+    "definition": "In \"Painting a wooden fence blue\", paint coats the surface of the wood without changing wood into a new chemical—making it a physical change."
+  },
+  {
+    "question": "Is \"Autumn leaves changing color and decomposing into rich soil\" an example of a physical change or a chemical change?",
+    "option1": "Nuclear fusion",
+    "option2": "Physical change",
+    "option3": "Chemical change",
+    "option4": "Magnetic induction",
+    "ans": 3,
+    "definition": "\"Autumn leaves changing color and decomposing into rich soil\" is a chemical change because molecules break down into completely new nutrients and compounds."
+  },
+  {
+    "question": "Why is \"Autumn leaves changing color and decomposing into rich soil\" classified as a chemical change?",
+    "option1": "Because heat permanently changes the egg proteins into a new cooked form",
+    "option2": "Because heat breaks down and chars sugar molecules into new dark compounds",
+    "option3": "Because molecules break down into completely new nutrients and compounds",
+    "option4": "Because the sugar molecules spread out in water and can be recovered by evaporating the water",
+    "ans": 3,
+    "definition": "In \"Autumn leaves changing color and decomposing into rich soil\", molecules break down into completely new nutrients and compounds—making it a chemical change."
+  },
+  {
+    "question": "Is \"Melting chocolate chips in a bowl over warm water\" an example of a physical change or a chemical change?",
+    "option1": "Physical change",
+    "option2": "Nuclear fusion",
+    "option3": "Chemical change",
+    "option4": "Magnetic induction",
+    "ans": 1,
+    "definition": "\"Melting chocolate chips in a bowl over warm water\" is a physical change because melted chocolate cools right back into solid chocolate."
+  },
+  {
+    "question": "Why is \"Melting chocolate chips in a bowl over warm water\" classified as a physical change?",
+    "option1": "Because stomach acid and enzymes break food molecules down into new nutrients",
+    "option2": "Because only its temporary shape stretches without forming new molecules",
+    "option3": "Because heat permanently changes the egg proteins into a new cooked form",
+    "option4": "Because melted chocolate cools right back into solid chocolate",
+    "ans": 4,
+    "definition": "In \"Melting chocolate chips in a bowl over warm water\", melted chocolate cools right back into solid chocolate—making it a physical change."
+  },
+  {
+    "question": "Is \"Lighting a wooden match on a rough strip\" an example of a physical change or a chemical change?",
+    "option1": "Physical change",
+    "option2": "Chemical change",
+    "option3": "Magnetic induction",
+    "option4": "Nuclear fusion",
+    "ans": 2,
+    "definition": "\"Lighting a wooden match on a rough strip\" is a chemical change because combustion creates new gases, smoke, char, heat, and light."
+  },
+  {
+    "question": "Why is \"Lighting a wooden match on a rough strip\" classified as a chemical change?",
+    "option1": "Because melted chocolate cools right back into solid chocolate",
+    "option2": "Because combustion creates new gases, smoke, char, heat, and light",
+    "option3": "Because an acid-base reaction creates brand-new carbon dioxide gas bubbles",
+    "option4": "Because only the shape and size of the paper change",
+    "ans": 2,
+    "definition": "In \"Lighting a wooden match on a rough strip\", combustion creates new gases, smoke, char, heat, and light—making it a chemical change."
+  },
+  {
+    "question": "Is \"Chopping onions into tiny cubes for soup\" an example of a physical change or a chemical change?",
+    "option1": "Magnetic induction",
+    "option2": "Nuclear fusion",
+    "option3": "Chemical change",
+    "option4": "Physical change",
+    "ans": 4,
+    "definition": "\"Chopping onions into tiny cubes for soup\" is a physical change because cutting only makes smaller pieces of the same onion."
+  },
+  {
+    "question": "Why is \"Chopping onions into tiny cubes for soup\" classified as a physical change?",
+    "option1": "Because melted chocolate cools right back into solid chocolate",
+    "option2": "Because heat permanently changes the egg proteins into a new cooked form",
+    "option3": "Because cutting only makes smaller pieces of the same onion",
+    "option4": "Because frozen water simply turns into liquid water without making a new substance",
+    "ans": 3,
+    "definition": "In \"Chopping onions into tiny cubes for soup\", cutting only makes smaller pieces of the same onion—making it a physical change."
+  },
+  {
+    "question": "Is \"Digesting lunch inside your stomach\" an example of a physical change or a chemical change?",
+    "option1": "Chemical change",
+    "option2": "Nuclear fusion",
+    "option3": "Magnetic induction",
+    "option4": "Physical change",
+    "ans": 1,
+    "definition": "\"Digesting lunch inside your stomach\" is a chemical change because stomach acid and enzymes break food molecules down into new nutrients."
+  },
+  {
+    "question": "Why is \"Digesting lunch inside your stomach\" classified as a chemical change?",
+    "option1": "Because an acid-base reaction creates brand-new carbon dioxide gas bubbles",
+    "option2": "Because only its temporary shape stretches without forming new molecules",
+    "option3": "Because melted chocolate cools right back into solid chocolate",
+    "option4": "Because stomach acid and enzymes break food molecules down into new nutrients",
+    "ans": 4,
+    "definition": "In \"Digesting lunch inside your stomach\", stomach acid and enzymes break food molecules down into new nutrients—making it a chemical change."
+  },
+  {
+    "question": "How is \"Ocean saltwater\" classified in chemistry?",
+    "option1": "Solution",
+    "option2": "Temporary emulsion (immiscible liquids)",
+    "option3": "Solid alloy (solution)",
+    "option4": "Suspension (mixture)",
+    "ans": 1,
+    "definition": "Ocean saltwater is a solution and can be separated by boiling and evaporating the water to leave salt crystals behind."
+  },
+  {
+    "question": "What is the best physical way to separate \"Ocean saltwater\"?",
+    "option1": "Sifting through a coarse screen so sand drops out and shells stay on top",
+    "option2": "Dissolving the salt in water, filtering out the pepper, then evaporating the water",
+    "option3": "Boiling and evaporating the water to leave salt crystals behind",
+    "option4": "Pouring through filter paper to trap solid mud particles",
+    "ans": 3,
+    "definition": "Because ocean saltwater is a solution, boiling and evaporating the water to leave salt crystals behind works well."
+  },
+  {
+    "question": "How is \"Iron filings mixed with beach sand\" classified in chemistry?",
+    "option1": "Suspension (mixture)",
+    "option2": "Heterogeneous mixture",
+    "option3": "Temporary emulsion (immiscible liquids)",
+    "option4": "Gas solution (homogeneous mixture)",
+    "ans": 2,
+    "definition": "Iron filings mixed with beach sand is a heterogeneous mixture and can be separated by pulling out the magnetic iron bits with a bar magnet."
+  },
+  {
+    "question": "What is the best physical way to separate \"Iron filings mixed with beach sand\"?",
+    "option1": "Pulling out the magnetic iron bits with a bar magnet",
+    "option2": "Picking out strawberries, grapes, and melon pieces by hand",
+    "option3": "Distilling or evaporating the water away from the dissolved solids",
+    "option4": "Letting the jar sit still so lighter oil floats cleanly on top",
+    "ans": 1,
+    "definition": "Because iron filings mixed with beach sand is a heterogeneous mixture, pulling out the magnetic iron bits with a bar magnet works well."
+  },
+  {
+    "question": "How is \"Muddy river water\" classified in chemistry?",
+    "option1": "Solution",
+    "option2": "Solid alloy (solution)",
+    "option3": "Gas solution (homogeneous mixture)",
+    "option4": "Suspension (mixture)",
+    "ans": 4,
+    "definition": "Muddy river water is a suspension (mixture) and can be separated by pouring through filter paper to trap solid mud particles."
+  },
+  {
+    "question": "What is the best physical way to separate \"Muddy river water\"?",
+    "option1": "Dissolving the salt in water, filtering out the pepper, then evaporating the water",
+    "option2": "Sweeping a magnet through the bowl to lift all paperclips out",
+    "option3": "Pouring through filter paper to trap solid mud particles",
+    "option4": "Skimming floating sawdust off the top and draining water off the pebbles",
+    "ans": 3,
+    "definition": "Because muddy river water is a suspension (mixture), pouring through filter paper to trap solid mud particles works well."
+  },
+  {
+    "question": "How is \"Fruit salad in a bowl\" classified in chemistry?",
+    "option1": "Gas solution (homogeneous mixture)",
+    "option2": "Heterogeneous mixture",
+    "option3": "Solution",
+    "option4": "Solid alloy (solution)",
+    "ans": 2,
+    "definition": "Fruit salad in a bowl is a heterogeneous mixture and can be separated by picking out strawberries, grapes, and melon pieces by hand."
+  },
+  {
+    "question": "What is the best physical way to separate \"Fruit salad in a bowl\"?",
+    "option1": "Picking out strawberries, grapes, and melon pieces by hand",
+    "option2": "Pouring through filter paper to trap solid mud particles",
+    "option3": "Sweeping a magnet through the bowl to lift all paperclips out",
+    "option4": "Skimming floating sawdust off the top and draining water off the pebbles",
+    "ans": 1,
+    "definition": "Because fruit salad in a bowl is a heterogeneous mixture, picking out strawberries, grapes, and melon pieces by hand works well."
+  },
+  {
+    "question": "How is \"Lemonade made with fully dissolved sugar\" classified in chemistry?",
+    "option1": "Gas solution (homogeneous mixture)",
+    "option2": "Solution",
+    "option3": "Suspension (mixture)",
+    "option4": "Solid alloy (solution)",
+    "ans": 2,
+    "definition": "Lemonade made with fully dissolved sugar is a solution and can be separated by distilling or evaporating the water away from the dissolved solids."
+  },
+  {
+    "question": "What is the best physical way to separate \"Lemonade made with fully dissolved sugar\"?",
+    "option1": "Pulling out the magnetic iron bits with a bar magnet",
+    "option2": "Boiling off the water carefully until sugar crystallizes again",
+    "option3": "Sifting through a coarse screen so sand drops out and shells stay on top",
+    "option4": "Distilling or evaporating the water away from the dissolved solids",
+    "ans": 4,
+    "definition": "Because lemonade made with fully dissolved sugar is a solution, distilling or evaporating the water away from the dissolved solids works well."
+  },
+  {
+    "question": "How is \"Gravel mixed with fine baking flour\" classified in chemistry?",
+    "option1": "Gas solution (homogeneous mixture)",
+    "option2": "Solid alloy (solution)",
+    "option3": "Heterogeneous mixture",
+    "option4": "Temporary emulsion (immiscible liquids)",
+    "ans": 3,
+    "definition": "Gravel mixed with fine baking flour is a heterogeneous mixture and can be separated by shaking through a kitchen sieve so fine flour falls through."
+  },
+  {
+    "question": "What is the best physical way to separate \"Gravel mixed with fine baking flour\"?",
+    "option1": "Dissolving the salt in water, filtering out the pepper, then evaporating the water",
+    "option2": "Skimming floating sawdust off the top and draining water off the pebbles",
+    "option3": "Shaking through a kitchen sieve so fine flour falls through",
+    "option4": "Sorting the different snacks apart with your fingers or a spoon",
+    "ans": 3,
+    "definition": "Because gravel mixed with fine baking flour is a heterogeneous mixture, shaking through a kitchen sieve so fine flour falls through works well."
+  },
+  {
+    "question": "How is \"Clean air we breathe\" classified in chemistry?",
+    "option1": "Solid alloy (solution)",
+    "option2": "Suspension (mixture)",
+    "option3": "Heterogeneous mixture",
+    "option4": "Gas solution (homogeneous mixture)",
+    "ans": 4,
+    "definition": "Clean air we breathe is a gas solution (homogeneous mixture) and can be separated by cooling air until nitrogen and oxygen turn liquid at different temperatures."
+  },
+  {
+    "question": "What is the best physical way to separate \"Clean air we breathe\"?",
+    "option1": "Melting and refining the metals at very high factory temperatures",
+    "option2": "Cooling air until nitrogen and oxygen turn liquid at different temperatures",
+    "option3": "Distilling the water or using paper chromatography to separate dyes",
+    "option4": "Boiling and evaporating the water to leave salt crystals behind",
+    "ans": 2,
+    "definition": "Because clean air we breathe is a gas solution (homogeneous mixture), cooling air until nitrogen and oxygen turn liquid at different temperatures works well."
+  },
+  {
+    "question": "How is \"Vinegar and olive oil shaken together\" classified in chemistry?",
+    "option1": "Temporary emulsion (immiscible liquids)",
+    "option2": "Solution",
+    "option3": "Solid alloy (solution)",
+    "option4": "Suspension (mixture)",
+    "ans": 1,
+    "definition": "Vinegar and olive oil shaken together is a temporary emulsion (immiscible liquids) and can be separated by letting the jar sit still so lighter oil floats cleanly on top."
+  },
+  {
+    "question": "What is the best physical way to separate \"Vinegar and olive oil shaken together\"?",
+    "option1": "Dissolving the salt in water, filtering out the pepper, then evaporating the water",
+    "option2": "Pouring through filter paper to trap solid mud particles",
+    "option3": "Letting the jar sit still so lighter oil floats cleanly on top",
+    "option4": "Pulling out the magnetic iron bits with a bar magnet",
+    "ans": 3,
+    "definition": "Because vinegar and olive oil shaken together is a temporary emulsion (immiscible liquids), letting the jar sit still so lighter oil floats cleanly on top works well."
+  },
+  {
+    "question": "How is \"Trail mix of nuts, raisins, and pretzels\" classified in chemistry?",
+    "option1": "Suspension (mixture)",
+    "option2": "Temporary emulsion (immiscible liquids)",
+    "option3": "Solution",
+    "option4": "Heterogeneous mixture",
+    "ans": 4,
+    "definition": "Trail mix of nuts, raisins, and pretzels is a heterogeneous mixture and can be separated by sorting the different snacks apart with your fingers or a spoon."
+  },
+  {
+    "question": "What is the best physical way to separate \"Trail mix of nuts, raisins, and pretzels\"?",
+    "option1": "Sorting the different snacks apart with your fingers or a spoon",
+    "option2": "Shaking through a kitchen sieve so fine flour falls through",
+    "option3": "Boiling and evaporating the water to leave salt crystals behind",
+    "option4": "Letting the water evaporate slowly to grow bright blue crystals again",
+    "ans": 1,
+    "definition": "Because trail mix of nuts, raisins, and pretzels is a heterogeneous mixture, sorting the different snacks apart with your fingers or a spoon works well."
+  },
+  {
+    "question": "How is \"Copper sulfate crystals dissolved evenly in water\" classified in chemistry?",
+    "option1": "Solid alloy (solution)",
+    "option2": "Solution",
+    "option3": "Gas solution (homogeneous mixture)",
+    "option4": "Temporary emulsion (immiscible liquids)",
+    "ans": 2,
+    "definition": "Copper sulfate crystals dissolved evenly in water is a solution and can be separated by letting the water evaporate slowly to grow bright blue crystals again."
+  },
+  {
+    "question": "What is the best physical way to separate \"Copper sulfate crystals dissolved evenly in water\"?",
+    "option1": "Cooling air until nitrogen and oxygen turn liquid at different temperatures",
+    "option2": "Letting the water evaporate slowly to grow bright blue crystals again",
+    "option3": "Pouring through filter paper to trap solid mud particles",
+    "option4": "Boiling off the water carefully until sugar crystallizes again",
+    "ans": 2,
+    "definition": "Because copper sulfate crystals dissolved evenly in water is a solution, letting the water evaporate slowly to grow bright blue crystals again works well."
+  },
+  {
+    "question": "How is \"Sand and small seashells on a bucket screen\" classified in chemistry?",
+    "option1": "Temporary emulsion (immiscible liquids)",
+    "option2": "Solid alloy (solution)",
+    "option3": "Suspension (mixture)",
+    "option4": "Heterogeneous mixture",
+    "ans": 4,
+    "definition": "Sand and small seashells on a bucket screen is a heterogeneous mixture and can be separated by sifting through a coarse screen so sand drops out and shells stay on top."
+  },
+  {
+    "question": "What is the best physical way to separate \"Sand and small seashells on a bucket screen\"?",
+    "option1": "Sifting through a coarse screen so sand drops out and shells stay on top",
+    "option2": "Waiting for heavy chalk bits to settle or filtering them through paper",
+    "option3": "Letting the water evaporate slowly to grow bright blue crystals again",
+    "option4": "Dissolving the salt in water, filtering out the pepper, then evaporating the water",
+    "ans": 1,
+    "definition": "Because sand and small seashells on a bucket screen is a heterogeneous mixture, sifting through a coarse screen so sand drops out and shells stay on top works well."
+  },
+  {
+    "question": "How is \"Brass metal (copper melted evenly with zinc)\" classified in chemistry?",
+    "option1": "Solution",
+    "option2": "Gas solution (homogeneous mixture)",
+    "option3": "Solid alloy (solution)",
+    "option4": "Heterogeneous mixture",
+    "ans": 3,
+    "definition": "Brass metal (copper melted evenly with zinc) is a solid alloy (solution) and can be separated by melting and refining the metals at very high factory temperatures."
+  },
+  {
+    "question": "What is the best physical way to separate \"Brass metal (copper melted evenly with zinc)\"?",
+    "option1": "Boiling and evaporating the water to leave salt crystals behind",
+    "option2": "Picking out strawberries, grapes, and melon pieces by hand",
+    "option3": "Melting and refining the metals at very high factory temperatures",
+    "option4": "Distilling the water or using paper chromatography to separate dyes",
+    "ans": 3,
+    "definition": "Because brass metal (copper melted evenly with zinc) is a solid alloy (solution), melting and refining the metals at very high factory temperatures works well."
+  },
+  {
+    "question": "How is \"Rice grains mixed with steel paperclips\" classified in chemistry?",
+    "option1": "Gas solution (homogeneous mixture)",
+    "option2": "Heterogeneous mixture",
+    "option3": "Temporary emulsion (immiscible liquids)",
+    "option4": "Solution",
+    "ans": 2,
+    "definition": "Rice grains mixed with steel paperclips is a heterogeneous mixture and can be separated by sweeping a magnet through the bowl to lift all paperclips out."
+  },
+  {
+    "question": "What is the best physical way to separate \"Rice grains mixed with steel paperclips\"?",
+    "option1": "Boiling off the water carefully until sugar crystallizes again",
+    "option2": "Shaking through a kitchen sieve so fine flour falls through",
+    "option3": "Distilling or evaporating the water away from the dissolved solids",
+    "option4": "Sweeping a magnet through the bowl to lift all paperclips out",
+    "ans": 4,
+    "definition": "Because rice grains mixed with steel paperclips is a heterogeneous mixture, sweeping a magnet through the bowl to lift all paperclips out works well."
+  },
+  {
+    "question": "How is \"Chalk dust stirred in water\" classified in chemistry?",
+    "option1": "Suspension (mixture)",
+    "option2": "Solution",
+    "option3": "Heterogeneous mixture",
+    "option4": "Temporary emulsion (immiscible liquids)",
+    "ans": 1,
+    "definition": "Chalk dust stirred in water is a suspension (mixture) and can be separated by waiting for heavy chalk bits to settle or filtering them through paper."
+  },
+  {
+    "question": "What is the best physical way to separate \"Chalk dust stirred in water\"?",
+    "option1": "Distilling the water or using paper chromatography to separate dyes",
+    "option2": "Letting the jar sit still so lighter oil floats cleanly on top",
+    "option3": "Waiting for heavy chalk bits to settle or filtering them through paper",
+    "option4": "Sorting the different snacks apart with your fingers or a spoon",
+    "ans": 3,
+    "definition": "Because chalk dust stirred in water is a suspension (mixture), waiting for heavy chalk bits to settle or filtering them through paper works well."
+  },
+  {
+    "question": "How is \"Food coloring fully swirled evenly into water\" classified in chemistry?",
+    "option1": "Solid alloy (solution)",
+    "option2": "Solution",
+    "option3": "Suspension (mixture)",
+    "option4": "Temporary emulsion (immiscible liquids)",
+    "ans": 2,
+    "definition": "Food coloring fully swirled evenly into water is a solution and can be separated by distilling the water or using paper chromatography to separate dyes."
+  }
+]

@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which musical instrument has 88 black and white keys on a standard full-size model?",
+    "option1": "Piano",
+    "option2": "Accordion",
+    "option3": "Xylophone",
+    "option4": "Harp",
+    "ans": 1,
+    "definition": "A standard modern piano has 88 keys—52 white keys and 36 black keys—covering over seven octaves."
+  },
+  {
+    "question": "Which instrument family produces sound when a player blows air into a mouthpiece and presses valves?",
+    "option1": "Percussion family",
+    "option2": "Brass family",
+    "option3": "String family",
+    "option4": "Keyboard family",
+    "ans": 2,
+    "definition": "Brass instruments like the trumpet, French horn, and tuba make sound when the player buzzes their lips into a cup-shaped mouthpiece."
+  },
+  {
+    "question": "Even though it is made of shiny metal, which family does the saxophone belong to because it uses a reed?",
+    "option1": "Brass family",
+    "option2": "Percussion family",
+    "option3": "Woodwind family",
+    "option4": "String family",
+    "ans": 3,
+    "definition": "The saxophone is a woodwind instrument because a vibrating wooden reed on its mouthpiece creates the sound."
+  },
+  {
+    "question": "Even though the modern flute is usually made of metal, which instrument family does it belong to?",
+    "option1": "Brass family",
+    "option2": "String family",
+    "option3": "Percussion family",
+    "option4": "Woodwind family",
+    "ans": 4,
+    "definition": "Flutes belong to the woodwind family because they were originally carved from wood and produce sound by blowing across an opening."
+  },
+  {
+    "question": "Which famous classical composer continued writing symphonies even after losing his hearing?",
+    "option1": "Ludwig van Beethoven",
+    "option2": "Johann Sebastian Bach",
+    "option3": "Wolfgang Amadeus Mozart",
+    "option4": "Antonio Vivaldi",
+    "ans": 1,
+    "definition": "Ludwig van Beethoven became deaf in midlife yet still composed masterpieces like his Ninth Symphony."
+  },
+  {
+    "question": "Which Austrian child prodigy composed music at age 5 and wrote over 600 works including 'Twinkle Twinkle' variations?",
+    "option1": "Johann Sebastian Bach",
+    "option2": "Wolfgang Amadeus Mozart",
+    "option3": "Pyotr Ilyich Tchaikovsky",
+    "option4": "Frédéric Chopin",
+    "ans": 2,
+    "definition": "Wolfgang Amadeus Mozart was a brilliant child prodigy in Austria who wrote symphonies, operas, and concertos."
+  },
+  {
+    "question": "Which Baroque composer is famous for organ music, Brandenburg Concertos, and having 20 children?",
+    "option1": "Joseph Haydn",
+    "option2": "Ludwig van Beethoven",
+    "option3": "Johann Sebastian Bach",
+    "option4": "Franz Schubert",
+    "ans": 3,
+    "definition": "Johann Sebastian Bach was a German master of Baroque music whose intricate melodies are still studied worldwide."
+  },
+  {
+    "question": "Which Russian composer wrote the ballet music for 'The Nutcracker' and 'Swan Lake'?",
+    "option1": "Antonio Vivaldi",
+    "option2": "Wolfgang Amadeus Mozart",
+    "option3": "Claude Debussy",
+    "option4": "Pyotr Ilyich Tchaikovsky",
+    "ans": 4,
+    "definition": "Pyotr Ilyich Tchaikovsky created beloved ballet scores including The Nutcracker, Swan Lake, and Sleeping Beauty."
+  },
+  {
+    "question": "Which Italian composer wrote 'The Four Seasons' violin concertos?",
+    "option1": "Antonio Vivaldi",
+    "option2": "George Frideric Handel",
+    "option3": "Johann Sebastian Bach",
+    "option4": "Ludwig van Beethoven",
+    "ans": 1,
+    "definition": "Antonio Vivaldi was an Italian violinist and composer whose Four Seasons musically paints spring, summer, autumn, and winter."
+  },
+  {
+    "question": "What are the seven syllables of the musical solfege scale in order?",
+    "option1": "Alpha, Beta, Gamma, Delta, Epsilon, Zeta, Eta",
+    "option2": "Do, Re, Mi, Fa, Sol, La, Ti",
+    "option3": "Do, Mi, Re, Sol, Fa, Ti, La",
+    "option4": "One, Two, Three, Four, Five, Six, Seven",
+    "ans": 2,
+    "definition": "The solfege scale rises through Do, Re, Mi, Fa, Sol, La, Ti, and then returns to a higher Do."
+  },
+  {
+    "question": "How many different letter names are used for natural musical notes in Western music?",
+    "option1": "10 (A through J)",
+    "option2": "12 (A through L)",
+    "option3": "7 (A, B, C, D, E, F, G)",
+    "option4": "5 (A, B, C, D, E)",
+    "ans": 3,
+    "definition": "Musical notes use the first seven letters of the alphabet—A, B, C, D, E, F, G—before repeating at a higher or lower pitch."
+  },
+  {
+    "question": "How many horizontal lines make up a standard musical staff?",
+    "option1": "8 lines",
+    "option2": "7 lines",
+    "option3": "3 lines",
+    "option4": "5 lines",
+    "ans": 4,
+    "definition": "A musical staff has 5 parallel lines and 4 spaces between them where notes are written."
+  },
+  {
+    "question": "How many spaces are between the five lines of a standard musical staff?",
+    "option1": "4 spaces",
+    "option2": "6 spaces",
+    "option3": "3 spaces",
+    "option4": "5 spaces",
+    "ans": 1,
+    "definition": "Between the 5 lines of a musical staff sit 4 spaces, which hold the notes F, A, C, and E in treble clef."
+  },
+  {
+    "question": "In music, what does the word 'tempo' describe?",
+    "option1": "How loud or soft the sound is",
+    "option2": "How fast or slow the music is played",
+    "option3": "How high or low a single note sounds",
+    "option4": "How many instruments are on stage",
+    "ans": 2,
+    "definition": "Tempo is the speed of the beat in a piece of music—like walking pace, a lively run, or a slow lullaby."
+  },
+  {
+    "question": "In music, what does 'dynamics' tell musicians?",
+    "option1": "How fast to turn the page",
+    "option2": "Which instrument to pick up",
+    "option3": "How loudly or softly to play",
+    "option4": "Whether to stand or sit",
+    "ans": 3,
+    "definition": "Dynamics describe volume in music, using markings like 'f' (forte = loud) and 'p' (piano = soft)."
+  },
+  {
+    "question": "What does the Italian musical word 'forte' (marked f) tell a player to do?",
+    "option1": "Stop playing immediately",
+    "option2": "Speed up slowly",
+    "option3": "Play very softly",
+    "option4": "Play loudly",
+    "ans": 4,
+    "definition": "In sheet music, 'forte' means strong or loud, while 'piano' means soft."
+  },
+  {
+    "question": "What does the Italian musical term 'piano' (marked p) mean in dynamics?",
+    "option1": "Play softly",
+    "option2": "Play as loudly as possible",
+    "option3": "Play faster",
+    "option4": "Play only on a keyboard",
+    "ans": 1,
+    "definition": "As a dynamic marking, 'piano' means soft—that is why the 'pianoforte' got its name, because it could play both soft and loud!"
+  },
+  {
+    "question": "What does 'crescendo' mean when written under musical notes?",
+    "option1": "Repeat from the beginning",
+    "option2": "Gradually get louder",
+    "option3": "Hold the note until tired",
+    "option4": "Gradually get quieter",
+    "ans": 2,
+    "definition": "A crescendo tells musicians to build volume smoothly from softer to louder."
+  },
+  {
+    "question": "What does the tempo marking 'Allegro' tell musicians?",
+    "option1": "Play silently without sound",
+    "option2": "Play very slowly and sleepily",
+    "option3": "Play quickly and brightly",
+    "option4": "Play one note at a time",
+    "ans": 3,
+    "definition": "Allegro is an Italian word meaning cheerful and brisk, guiding performers to play at a lively fast tempo."
+  },
+  {
+    "question": "What does the tempo marking 'Adagio' mean?",
+    "option1": "Short and choppy",
+    "option2": "Loud and crashing",
+    "option3": "Fast and furious",
+    "option4": "Slow and gentle",
+    "ans": 4,
+    "definition": "Adagio instructs musicians to perform at a calm, unhurried, slow pace."
+  },
+  {
+    "question": "Who stands in front of an orchestra waving a thin stick called a baton to keep everyone together?",
+    "option1": "The conductor",
+    "option2": "The drummer",
+    "option3": "The ticket usher",
+    "option4": "The stage manager",
+    "ans": 1,
+    "definition": "The conductor sets the tempo, cues instrument sections, and shapes the orchestra's loud and soft expression."
+  },
+  {
+    "question": "What is the main tune of a song that you hum or sing along with called?",
+    "option1": "Clef",
+    "option2": "Melody",
+    "option3": "Percussion",
+    "option4": "Tempo",
+    "ans": 2,
+    "definition": "A melody is a memorable sequence of pitches and rhythms that forms the recognizable tune of a song."
+  },
+  {
+    "question": "What is it called when two or more different notes sound pleasingly at the same time?",
+    "option1": "Echo",
+    "option2": "Silence",
+    "option3": "Harmony",
+    "option4": "Solo",
+    "ans": 3,
+    "definition": "Harmony happens when singers or instruments combine different notes simultaneously to support the melody."
+  },
+  {
+    "question": "In music, what is the steady pattern of beats and note durations called?",
+    "option1": "Pitch",
+    "option2": "Volume",
+    "option3": "Timbre",
+    "option4": "Rhythm",
+    "ans": 4,
+    "definition": "Rhythm organizes long and short sounds and silences over a steady pulse or beat."
+  },
+  {
+    "question": "What does 'pitch' mean in music?",
+    "option1": "How high or low a musical sound is",
+    "option2": "How shiny a trumpet looks",
+    "option3": "How thick a guitar string is",
+    "option4": "How long a concert lasts",
+    "ans": 1,
+    "definition": "Fast vibrations make high pitches (like a bird chirp), while slower vibrations make low pitches (like thunder or a tuba)."
+  },
+  {
+    "question": "How many beats does a whole note usually receive in 4/4 time?",
+    "option1": "1 beat",
+    "option2": "4 beats",
+    "option3": "2 beats",
+    "option4": "8 beats",
+    "ans": 2,
+    "definition": "In common 4/4 time, a hollow oval whole note lasts for a full 4 beats."
+  },
+  {
+    "question": "How many beats does a quarter note usually receive in 4/4 time?",
+    "option1": "4 beats",
+    "option2": "3 beats",
+    "option3": "1 beat",
+    "option4": "2 beats",
+    "ans": 3,
+    "definition": "A quarter note gets 1 steady beat in 4/4 time—four quarter notes fill one whole measure."
+  },
+  {
+    "question": "How many beats does a half note usually receive in 4/4 time?",
+    "option1": "1 beat",
+    "option2": "6 beats",
+    "option3": "4 beats",
+    "option4": "2 beats",
+    "ans": 4,
+    "definition": "A half note lasts half as long as a whole note, holding for 2 beats in 4/4 time."
+  },
+  {
+    "question": "What symbol in sheet music tells a musician to stay silent for a set number of beats?",
+    "option1": "A rest",
+    "option2": "A sharp",
+    "option3": "A barline",
+    "option4": "A tie",
+    "ans": 1,
+    "definition": "A musical rest marks measured silence so rhythms breathe and instruments know when not to play."
+  },
+  {
+    "question": "Which clef is commonly used for higher-pitched instruments like the violin, flute, and trumpet?",
+    "option1": "Bass clef",
+    "option2": "Treble clef",
+    "option3": "Alto flag",
+    "option4": "Percussion bar",
+    "ans": 2,
+    "definition": "The treble clef (also called the G clef) notates higher pitches and is used for flute, violin, and the piano's right hand."
+  },
+  {
+    "question": "Which clef is used for low-pitched instruments like the cello, tuba, and double bass?",
+    "option1": "Treble clef",
+    "option2": "Soprano clef",
+    "option3": "Bass clef",
+    "option4": "Sharp clef",
+    "ans": 3,
+    "definition": "The bass clef (also called the F clef) writes deep low notes for instruments like tuba, bassoon, and cello."
+  },
+  {
+    "question": "What is a group of musicians singing together without instruments called?",
+    "option1": "A brass band",
+    "option2": "A string quartet",
+    "option3": "A drumline",
+    "option4": "A choir (singing a cappella)",
+    "ans": 4,
+    "definition": "A choir is a vocal ensemble, and singing without any instrumental accompaniment is called a cappella."
+  },
+  {
+    "question": "How many musicians perform together in a duet?",
+    "option1": "2",
+    "option2": "3",
+    "option3": "1",
+    "option4": "4",
+    "ans": 1,
+    "definition": "A duet is a musical piece written for two performers playing or singing together."
+  },
+  {
+    "question": "How many musicians perform together in a trio?",
+    "option1": "2",
+    "option2": "3",
+    "option3": "4",
+    "option4": "5",
+    "ans": 2,
+    "definition": "A trio brings three musicians together—such as piano, violin, and cello."
+  },
+  {
+    "question": "How many players are in a classic string quartet?",
+    "option1": "6",
+    "option2": "8",
+    "option3": "4 (usually two violins, a viola, and a cello)",
+    "option4": "2",
+    "ans": 3,
+    "definition": "A string quartet features 4 string players blending two violins, one viola, and one cello."
+  },
+  {
+    "question": "What is a musical performance by just one single player or singer called?",
+    "option1": "A duet",
+    "option2": "A symphony",
+    "option3": "A chorus",
+    "option4": "A solo",
+    "ans": 4,
+    "definition": "A solo highlights one featured musician playing or singing alone or taking the lead."
+  },
+  {
+    "question": "How many strings does a standard acoustic or electric guitar have?",
+    "option1": "6 strings",
+    "option2": "4 strings",
+    "option3": "8 strings",
+    "option4": "12 strings on every starter guitar",
+    "ans": 1,
+    "definition": "A standard guitar has 6 strings tuned from low E up to high E."
+  },
+  {
+    "question": "How many strings does a standard violin have?",
+    "option1": "6 strings",
+    "option2": "4 strings",
+    "option3": "2 strings",
+    "option4": "10 strings",
+    "ans": 2,
+    "definition": "A violin has 4 strings—G, D, A, and E—played with a horsehair bow or plucked with fingers."
+  },
+  {
+    "question": "How many strings does a small Hawaiian ukulele usually have?",
+    "option1": "8 strings",
+    "option2": "3 strings",
+    "option3": "4 strings",
+    "option4": "6 strings",
+    "ans": 3,
+    "definition": "The ukulele is a cheerful four-stringed plucked instrument popularized in Hawaii."
+  },
+  {
+    "question": "Which traditional South Asian drum pair consists of a smaller high-pitched wooden drum and a larger bass drum?",
+    "option1": "Snare drum",
+    "option2": "Timpani",
+    "option3": "Tambourine",
+    "option4": "Tabla",
+    "ans": 4,
+    "definition": "The tabla is a famous pair of hand drums used in classical, folk, and qawwali music across South Asia."
+  },
+  {
+    "question": "Which long-necked plucked string instrument from South Asia has resonant gourd chambers and shimmering sympathetic strings?",
+    "option1": "Sitar",
+    "option2": "Banjo",
+    "option3": "Oboe",
+    "option4": "Cello",
+    "ans": 1,
+    "definition": "The sitar creates its rich, shimmering sound from main melody strings plus extra resonating strings underneath."
+  },
+  {
+    "question": "Which string instrument is larger than a violin and is played resting on an endpin between the seated player's knees?",
+    "option1": "Viola",
+    "option2": "Cello",
+    "option3": "Mandolin",
+    "option4": "Ukulele",
+    "ans": 2,
+    "definition": "The cello produces a warm, singing tone and sits upright on the floor with a metal endpin."
+  },
+  {
+    "question": "Which is the largest and lowest-pitched bowed string instrument in a symphony orchestra?",
+    "option1": "Harp",
+    "option2": "Viola",
+    "option3": "Double bass",
+    "option4": "Cello",
+    "ans": 3,
+    "definition": "The double bass is so tall that players either stand beside it or perch on a high stool."
+  },
+  {
+    "question": "Which huge triangular string instrument has about 47 strings and foot pedals to change pitch?",
+    "option1": "Banjo",
+    "option2": "Harpsichord",
+    "option3": "Guitar",
+    "option4": "Concert harp",
+    "ans": 4,
+    "definition": "The concert harp is plucked with the fingertips of both hands while seven foot pedals adjust sharps and flats."
+  },
+  {
+    "question": "What is the sticky tree-resin block called that violinists rub on their bow hair so it grips the strings?",
+    "option1": "Rosin",
+    "option2": "Glue",
+    "option3": "Wax",
+    "option4": "Chalk",
+    "ans": 1,
+    "definition": "Rosin adds gentle friction to smooth horsehair on a bow so the violin strings vibrate cleanly."
+  },
+  {
+    "question": "Which brass instrument uses a long U-shaped sliding tube instead of valves to change notes?",
+    "option1": "Trumpet",
+    "option2": "Trombone",
+    "option3": "French horn",
+    "option4": "Tuba",
+    "ans": 2,
+    "definition": "A trombone player slides the long outer tube in and out smoothly to reach higher and lower notes."
+  },
+  {
+    "question": "Which is the largest and deepest-sounding instrument in the orchestral brass section?",
+    "option1": "Trumpet",
+    "option2": "Piccolo",
+    "option3": "Tuba",
+    "option4": "Cornet",
+    "ans": 3,
+    "definition": "With meters of coiled brass tubing and a huge flared bell, the tuba plays the deepest bass notes in brass ensembles."
+  },
+  {
+    "question": "Which coiled circular brass instrument often has the player's left hand on keys and right hand inside the bell?",
+    "option1": "Trumpet",
+    "option2": "Clarinet",
+    "option3": "Trombone",
+    "option4": "French horn",
+    "ans": 4,
+    "definition": "The French horn has a warm, noble sound and a wide flared bell where the player cups one hand."
+  },
+  {
+    "question": "Which tiny woodwind instrument is half the size of a regular flute and plays the highest notes in an orchestra?",
+    "option1": "Piccolo",
+    "option2": "Oboe",
+    "option3": "Bassoon",
+    "option4": "Tuba",
+    "ans": 1,
+    "definition": "Piccolo means 'small' in Italian; its bright, whistling high notes can soar above an entire orchestra."
+  },
+  {
+    "question": "Which simple wooden or plastic wind instrument do many elementary school students learn to play first?",
+    "option1": "French horn",
+    "option2": "Recorder",
+    "option3": "Double bass",
+    "option4": "Bassoon",
+    "ans": 2,
+    "definition": "The recorder is easy to blow and has finger holes that help beginners learn breath control and reading music."
+  },
+  {
+    "question": "Which tall double-reed woodwind instrument looks like a long wooden tube and plays low comedic or mysterious notes?",
+    "option1": "Trumpet",
+    "option2": "Piccolo",
+    "option3": "Bassoon",
+    "option4": "Violin",
+    "ans": 3,
+    "definition": "The bassoon has nearly 2.5 meters of folded wooden tubing and uses a small double reed to make its rich low sound."
+  },
+  {
+    "question": "Why does an orchestra tune to the oboe before a concert begins?",
+    "option1": "Because the oboe sits in the back row",
+    "option2": "Because the oboe is the loudest drum",
+    "option3": "Because only the oboe has sheet music",
+    "option4": "Because the oboe has a steady, clear pitch that rarely drifts",
+    "ans": 4,
+    "definition": "The oboe plays a steady 'A' note so all string, woodwind, and brass players can tune together accurately."
+  },
+  {
+    "question": "Which percussion instrument has wooden bars arranged like a piano keyboard and is struck with mallets?",
+    "option1": "Xylophone (or marimba)",
+    "option2": "Tambourine",
+    "option3": "Triangle",
+    "option4": "Bass drum",
+    "ans": 1,
+    "definition": "A xylophone has tuned hardwood bars arranged in two rows just like piano keys, struck with yarn or rubber mallets."
+  },
+  {
+    "question": "Which round handheld percussion instrument has metal jingles around its wooden frame?",
+    "option1": "Cymbal",
+    "option2": "Tambourine",
+    "option3": "Snare drum",
+    "option4": "Gong",
+    "ans": 2,
+    "definition": "You can shake a tambourine for a shimmering jingle or tap its drumhead with your hand."
+  },
+  {
+    "question": "Which large copper kettle drums in an orchestra have foot pedals to tune them to exact musical pitches?",
+    "option1": "Bongos",
+    "option2": "Castanets",
+    "option3": "Timpani",
+    "option4": "Maracas",
+    "ans": 3,
+    "definition": "Unlike most drums, timpani can play exact bass notes, which players change quickly using foot pedals."
+  },
+  {
+    "question": "Which small metal bar bent into three sides makes a bright ringing 'ding' when tapped with a metal beater?",
+    "option1": "Snare drum",
+    "option2": "Gong",
+    "option3": "Bassoon",
+    "option4": "Triangle",
+    "ans": 4,
+    "definition": "Held lightly by a loop so it can vibrate freely, the triangle adds a sparkling ring to orchestral music."
+  },
+  {
+    "question": "Which portable bellows instrument has buttons or piano keys on the sides and is squeezed in and out to play?",
+    "option1": "Accordion",
+    "option2": "Harp",
+    "option3": "Harmonica",
+    "option4": "Organ",
+    "ans": 1,
+    "definition": "Opening and closing the accordion's pleated bellows pushes air past metal reeds inside."
+  },
+  {
+    "question": "Which small pocket-sized wind instrument is played by blowing and drawing air through metal holes along its side?",
+    "option1": "Flute",
+    "option2": "Harmonica",
+    "option3": "Tambourine",
+    "option4": "Oboe",
+    "ans": 2,
+    "definition": "Also called a mouth organ, the harmonica makes cheerful folk, blues, and pop melodies using tiny reeds inside."
+  },
+  {
+    "question": "In South Asian music, what two-headed barrel-shaped drum is commonly slung over the shoulder at festivals and weddings?",
+    "option1": "Clarinet",
+    "option2": "Violin",
+    "option3": "Dhol (or dholak)",
+    "option4": "Harp",
+    "ans": 3,
+    "definition": "The energetic beats of the dhol and dholak bring festive rhythm to folk dances, weddings, and celebrations."
+  },
+  {
+    "question": "Which legendary Pakistani Qawwali singer was known worldwide as 'Shahenshah-e-Qawwali' (King of Qawwali)?",
+    "option1": "Ludwig van Beethoven",
+    "option2": "Elvis Presley",
+    "option3": "Wolfgang Amadeus Mozart",
+    "option4": "Nusrat Fateh Ali Khan",
+    "ans": 4,
+    "definition": "Ustad Nusrat Fateh Ali Khan amazed listeners worldwide with his powerful voice and classical Qawwali improvisations."
+  },
+  {
+    "question": "What is a 'metronome' used for when practicing a musical instrument?",
+    "option1": "Clicking steadily to help keep a consistent tempo",
+    "option2": "Storing broken guitar strings",
+    "option3": "Polishing brass horns",
+    "option4": "Recording vocals loudly",
+    "ans": 1,
+    "definition": "A metronome ticks at a chosen beats-per-minute speed so learners practice staying right on beat."
+  },
+  {
+    "question": "What does a sharp sign (#) placed next to a musical note do?",
+    "option1": "Lowers the note by an octave",
+    "option2": "Raises the note slightly by one half step",
+    "option3": "Makes the note twice as long",
+    "option4": "Silences the note completely",
+    "ans": 2,
+    "definition": "A sharp (#) raises a pitch by one half step, while a flat (b) lowers a pitch by one half step."
+  },
+  {
+    "question": "What does a flat sign (b) placed next to a musical note do?",
+    "option1": "Raises the note by one half step",
+    "option2": "Makes the musician play louder",
+    "option3": "Lowers the note slightly by one half step",
+    "option4": "Speeds up the song",
+    "ans": 3,
+    "definition": "A flat lowers a pitch by one half step (semitone) on the musical keyboard or fretboard."
+  },
+  {
+    "question": "What is an 'octave' in music?",
+    "option1": "A pause lasting eight minutes",
+    "option2": "A type of curved saxophone",
+    "option3": "A band with exactly ten drummers",
+    "option4": "The distance between one note and the next higher or lower note with the same letter name",
+    "ans": 4,
+    "definition": "From low C up through D, E, F, G, A, B to the next C spans 8 letter steps—called an octave."
+  },
+  {
+    "question": "What is a 'lullaby'?",
+    "option1": "A gentle, soothing song sung to help babies and children fall asleep",
+    "option2": "A loud marching band parade tune",
+    "option3": "A fast drum solo for sports stadiums",
+    "option4": "A type of wooden guitar pick",
+    "ans": 1,
+    "definition": "Lullabies use soft dynamics and slow, rocking melodies to calm young listeners at bedtime."
+  },
+  {
+    "question": "What is a 'chorus' or 'refrain' in a song?",
+    "option1": "The box where violins are stored",
+    "option2": "The catchy main section of a song that repeats with the same words and tune",
+    "option3": "The quiet silence after a concert ends",
+    "option4": "A single note played on a tuba",
+    "ans": 2,
+    "definition": "Most popular songs alternate verses (which tell the story) with a memorable chorus everyone sings along to."
+  },
+  {
+    "question": "What four main instrument families make up a traditional symphony orchestra?",
+    "option1": "Bells, Whistles, Horns, and Sirens",
+    "option2": "Pianos, Guitars, Radios, and Microphones",
+    "option3": "Strings, Woodwinds, Brass, and Percussion",
+    "option4": "Altos, Tenors, Sopranos, and Basses",
+    "ans": 3,
+    "definition": "A full symphony orchestra blends strings in front, woodwinds and brass in the middle, and percussion in the back."
+  },
+  {
+    "question": "What instrument family sits closest to the front of the stage in a classical orchestra?",
+    "option1": "The Brass family",
+    "option2": "Electronic synthesizers",
+    "option3": "The Percussion family",
+    "option4": "The String family",
+    "ans": 4,
+    "definition": "Violins, violas, cellos, and double basses sit at the front in large numbers because their wooden sound is softer than brass or drums."
+  },
+  {
+    "question": "Why do brass and percussion instruments usually sit in the back rows of an orchestra?",
+    "option1": "Because they can play very loudly and carry easily over the strings",
+    "option2": "Because they are afraid of the conductor",
+    "option3": "Because they are the smallest instruments",
+    "option4": "Because they do not need sheet music",
+    "ans": 1,
+    "definition": "Trumpets, trombones, and drums produce huge volume, so sitting toward the back helps balance the whole orchestra's sound."
+  },
+  {
+    "question": "What happens when you pluck a shorter, tighter guitar or violin string compared to a longer, looser one?",
+    "option1": "It vibrates slower and makes a deeper pitch",
+    "option2": "It vibrates faster and makes a higher pitch",
+    "option3": "It turns into a percussion beat",
+    "option4": "It makes no sound at all",
+    "ans": 2,
+    "definition": "Shorter, thinner, and tighter strings vibrate faster, producing higher notes—just like pressing fingers on a guitar neck!"
+  },
+  {
+    "question": "Which keyboard instrument found in large churches and concert halls uses giant pipes blown by air?",
+    "option1": "Harpsichord",
+    "option2": "Xylophone",
+    "option3": "Pipe organ",
+    "option4": "Accordion",
+    "ans": 3,
+    "definition": "A pipe organ sends pressurized air through hundreds or thousands of metal and wooden pipes to create powerful music."
+  },
+  {
+    "question": "Which older keyboard instrument from Bach's time plucks its strings with tiny quills instead of hitting them with hammers?",
+    "option1": "Harmonica",
+    "option2": "Tuba",
+    "option3": "Grand piano",
+    "option4": "Harpsichord",
+    "ans": 4,
+    "definition": "The harpsichord has a bright, crisp sound because pressing a key plucks the string inside, unlike a piano's felt hammers."
+  },
+  {
+    "question": "What does 'improvising' mean for a jazz, rock, or classical musician?",
+    "option1": "Creating new melodies or rhythms spontaneously in the moment",
+    "option2": "Forgetting to bring your instrument",
+    "option3": "Playing only written notes without changing anything",
+    "option4": "Turning the sheet music upside down",
+    "ans": 1,
+    "definition": "Improvisation lets musicians invent fresh melodies on the spot while listening closely to their bandmates."
+  },
+  {
+    "question": "Which bright percussion instruments come in pairs and are shaken to make rhythmic swishing sounds?",
+    "option1": "Triangles",
+    "option2": "Maracas",
+    "option3": "Timpani",
+    "option4": "Cymbals",
+    "ans": 2,
+    "definition": "Maracas are hollow gourds or shells filled with beads or seeds that rattle crisp rhythms when shaken."
+  },
+  {
+    "question": "Which two large round brass plates are crashed together to make dramatic accents in a band or orchestra?",
+    "option1": "Tambourines",
+    "option2": "Bongos",
+    "option3": "Crash cymbals",
+    "option4": "Castanets",
+    "ans": 3,
+    "definition": "Clashing two large bronze cymbals together creates an exciting burst of shimmering sound."
+  },
+  {
+    "question": "Which pair of small hand drums attached together comes from Afro-Cuban music and is played sitting down?",
+    "option1": "Timpani",
+    "option2": "Gongs",
+    "option3": "Tubas",
+    "option4": "Bongos",
+    "ans": 4,
+    "definition": "Bongo drums pair a small high-pitched drum (macho) with a slightly larger one (hembra) held between the knees."
+  },
+  {
+    "question": "What is an 'encore' at the end of a concert?",
+    "option1": "An extra bonus piece played when the audience applauds enthusiastically",
+    "option2": "Packing instruments back into cases",
+    "option3": "The intermission snack break",
+    "option4": "The tuning note before the show",
+    "ans": 1,
+    "definition": "When the crowd claps and cheers at the end of a great show, performers often return to play an extra song called an encore."
+  },
+  {
+    "question": "What does a 'repeat sign' (two dots before a double bar) mean in sheet music?",
+    "option1": "Switch to a different instrument",
+    "option2": "Go back and play that musical section again",
+    "option3": "Stop the concert immediately",
+    "option4": "Play the next line twice as loudly",
+    "ans": 2,
+    "definition": "Repeat signs save paper and tell musicians to loop back to an earlier section before moving forward."
+  },
+  {
+    "question": "Which famous German-born composer wrote the 'Hallelujah Chorus' from Messiah?",
+    "option1": "Claude Debussy",
+    "option2": "Antonio Vivaldi",
+    "option3": "George Frideric Handel",
+    "option4": "Frédéric Chopin",
+    "ans": 3,
+    "definition": "George Frideric Handel composed Messiah in 1741, and its joyful Hallelujah Chorus is sung around the world."
+  },
+  {
+    "question": "Which Polish composer was famous almost entirely for his expressive piano music?",
+    "option1": "Antonio Vivaldi",
+    "option2": "Johann Sebastian Bach",
+    "option3": "Wolfgang Amadeus Mozart",
+    "option4": "Frédéric Chopin",
+    "ans": 4,
+    "definition": "Frédéric Chopin earned the nickname 'Poet of the Piano' for his lyrical nocturnes, waltzes, and polonaises."
+  },
+  {
+    "question": "Which instrument family does the Violin belong to?",
+    "option1": "String family",
+    "option2": "Percussion family",
+    "option3": "Brass family",
+    "option4": "Keyboard family",
+    "ans": 1,
+    "definition": "The Violin belongs to the String family and is played by drawing a horsehair bow across four strings or plucking them."
+  },
+  {
+    "question": "How does a musician produce sound on a Violin?",
+    "option1": "Striking tuned rosewood or synthetic bars with hard mallets",
+    "option2": "Drawing a horsehair bow across four strings or plucking them",
+    "option3": "Buzzing lips into a funnel mouthpiece with rotary valves and a hand in the bell",
+    "option4": "Pressing 88 keys that trigger felt-covered hammers inside to strike metal strings",
+    "ans": 2,
+    "definition": "Musicians play the Violin by drawing a horsehair bow across four strings or plucking them."
+  },
+  {
+    "question": "Which description matches the sound or size of the Violin?",
+    "option1": "Spans more than six octaves from sparkling highs to deep lows",
+    "option2": "The highest-pitched standard orchestral brass instrument",
+    "option3": "The smallest and highest-pitched member of the orchestral string family",
+    "option4": "Plays deep, warm tenor and bass notes close to the human singing range",
+    "ans": 3,
+    "definition": "A Violin the smallest and highest-pitched member of the orchestral string family, and leads melodies in orchestras, solo concertos, and folk music."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Violin?",
+    "option1": "Is held between the seated musician's knees",
+    "option2": "Reads music mostly in the alto clef",
+    "option3": "Has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics",
+    "option4": "Rests neatly under the player's chin on the left shoulder",
+    "ans": 4,
+    "definition": "You can spot a Violin because it rests neatly under the player's chin on the left shoulder."
+  },
+  {
+    "question": "Which musical instrument leads melodies in orchestras, solo concertos, and folk music?",
+    "option1": "Violin",
+    "option2": "Clarinet",
+    "option3": "Sitar",
+    "option4": "Snare Drum",
+    "ans": 1,
+    "definition": "The Violin (String) leads melodies in orchestras, solo concertos, and folk music."
+  },
+  {
+    "question": "Which instrument family does the Viola belong to?",
+    "option1": "Woodwind family",
+    "option2": "String family",
+    "option3": "Keyboard family",
+    "option4": "Brass family",
+    "ans": 2,
+    "definition": "The Viola belongs to the String family and is played by bowing or plucking four strings slightly thicker than a violin's."
+  },
+  {
+    "question": "How does a musician produce sound on a Viola?",
+    "option1": "Standing or sitting on a tall stool to bow or pluck four thick strings",
+    "option2": "Pumping pleated bellows in and out while pressing keys and bass buttons",
+    "option3": "Bowing or plucking four strings slightly thicker than a violin's",
+    "option4": "Plucking four or five strings quickly with fingerpicks",
+    "ans": 3,
+    "definition": "Musicians play the Viola by bowing or plucking four strings slightly thicker than a violin's."
+  },
+  {
+    "question": "Which description matches the sound or size of the Viola?",
+    "option1": "Plays deep, rich, sometimes playful bass notes",
+    "option2": "Produces a light, cheerful, sunny high-pitched sound",
+    "option3": "Covers a bright midrange pitch with chords and melodies",
+    "option4": "Slightly larger and warmer-sounding than a violin, tuned five notes lower",
+    "ans": 4,
+    "definition": "A Viola slightly larger and warmer-sounding than a violin, tuned five notes lower, and fills the rich middle harmonies of a string quartet and orchestra."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Viola?",
+    "option1": "Reads music mostly in the alto clef",
+    "option2": "Is held between the seated musician's knees",
+    "option3": "Combines a curved brass body with a woodwind reed",
+    "option4": "Is a straight black cylindrical tube with a flared bell",
+    "ans": 1,
+    "definition": "You can spot a Viola because it reads music mostly in the alto clef."
+  },
+  {
+    "question": "Which musical instrument fills the rich middle harmonies of a string quartet and orchestra?",
+    "option1": "Timpani",
+    "option2": "Viola",
+    "option3": "Accordion",
+    "option4": "Banjo",
+    "ans": 2,
+    "definition": "The Viola (String) fills the rich middle harmonies of a string quartet and orchestra."
+  },
+  {
+    "question": "Which instrument family does the Cello belong to?",
+    "option1": "Brass family",
+    "option2": "Woodwind family",
+    "option3": "String family",
+    "option4": "Keyboard family",
+    "ans": 3,
+    "definition": "The Cello belongs to the String family and is played by resting it upright on a floor endpin and drawing a bow across four strings."
+  },
+  {
+    "question": "How does a musician produce sound on a Cello?",
+    "option1": "Buzzing lips into a mouthpiece while pushing and pulling a long slide",
+    "option2": "Strumming four soft nylon strings with fingers or thumb",
+    "option3": "Blowing through a tiny double reed made of two bound pieces of cane",
+    "option4": "Resting it upright on a floor endpin and drawing a bow across four strings",
+    "ans": 4,
+    "definition": "Musicians play the Cello by resting it upright on a floor endpin and drawing a bow across four strings."
+  },
+  {
+    "question": "Which description matches the sound or size of the Cello?",
+    "option1": "Plays deep, warm tenor and bass notes close to the human singing range",
+    "option2": "Plays warm tenor and bass brass tones",
+    "option3": "Has a snappy, bright, twangy tone",
+    "option4": "The highest-pitched standard orchestral brass instrument",
+    "ans": 1,
+    "definition": "A Cello plays deep, warm tenor and bass notes close to the human singing range, and shines in Bach's Cello Suites and orchestral bass lines."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Cello?",
+    "option1": "Is a straight black cylindrical tube with a flared bell",
+    "option2": "Is held between the seated musician's knees",
+    "option3": "Rests across the player's lap with a giant upward-pointing bell",
+    "option4": "Has a graceful triangular frame and seven foot pedals",
+    "ans": 2,
+    "definition": "You can spot a Cello because it is held between the seated musician's knees."
+  },
+  {
+    "question": "Which musical instrument shines in Bach's Cello Suites and orchestral bass lines?",
+    "option1": "Piano",
+    "option2": "French Horn",
+    "option3": "Cello",
+    "option4": "Xylophone",
+    "ans": 3,
+    "definition": "The Cello (String) shines in Bach's Cello Suites and orchestral bass lines."
+  },
+  {
+    "question": "Which instrument family does the Double Bass belong to?",
+    "option1": "Keyboard family",
+    "option2": "Brass family",
+    "option3": "Percussion family",
+    "option4": "String family",
+    "ans": 4,
+    "definition": "The Double Bass belongs to the String family and is played by standing or sitting on a tall stool to bow or pluck four thick strings."
+  },
+  {
+    "question": "How does a musician produce sound on a Double Bass?",
+    "option1": "Standing or sitting on a tall stool to bow or pluck four thick strings",
+    "option2": "Striking calfskin or plastic heads stretched over big copper bowls with mallets",
+    "option3": "Buzzing lips into a mouthpiece while pushing and pulling a long slide",
+    "option4": "Striking tuned rosewood or synthetic bars with hard mallets",
+    "ans": 1,
+    "definition": "Musicians play the Double Bass by standing or sitting on a tall stool to bow or pluck four thick strings."
+  },
+  {
+    "question": "Which description matches the sound or size of the Double Bass?",
+    "option1": "The highest-pitched standard orchestral brass instrument",
+    "option2": "The tallest and deepest-pitched bowed string instrument",
+    "option3": "Creates a booming, deep thud you can almost feel in your chest",
+    "option4": "The smallest and highest-pitched member of the orchestral string family",
+    "ans": 2,
+    "definition": "A Double Bass the tallest and deepest-pitched bowed string instrument, and provides the deep rhythmic heartbeat in jazz walking bass lines."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Double Bass?",
+    "option1": "Uses a circular drum-like stretched head as its body",
+    "option2": "Has a graceful triangular frame and seven foot pedals",
+    "option3": "Stands around six feet tall and anchors both classical orchestras and jazz bands",
+    "option4": "Looks like a tall folded wooden pipe taller than four feet",
+    "ans": 3,
+    "definition": "You can spot a Double Bass because it stands around six feet tall and anchors both classical orchestras and jazz bands."
+  },
+  {
+    "question": "Which musical instrument provides the deep rhythmic heartbeat in jazz walking bass lines?",
+    "option1": "Tabla",
+    "option2": "French Horn",
+    "option3": "Xylophone",
+    "option4": "Double Bass",
+    "ans": 4,
+    "definition": "The Double Bass (String) provides the deep rhythmic heartbeat in jazz walking bass lines."
+  },
+  {
+    "question": "Which instrument family does the Acoustic Guitar belong to?",
+    "option1": "String family",
+    "option2": "Woodwind family",
+    "option3": "Percussion family",
+    "option4": "Brass family",
+    "ans": 1,
+    "definition": "The Acoustic Guitar belongs to the String family and is played by strumming or fingerpicking six strings over a hollow wooden body."
+  },
+  {
+    "question": "How does a musician produce sound on an Acoustic Guitar?",
+    "option1": "Buzzing lips into a small cup mouthpiece and pressing three piston valves",
+    "option2": "Strumming or fingerpicking six strings over a hollow wooden body",
+    "option3": "Pumping pleated bellows in and out while pressing keys and bass buttons",
+    "option4": "Blowing through a single-reed mouthpiece while pressing pearl-topped keys",
+    "ans": 2,
+    "definition": "Musicians play the Acoustic Guitar by strumming or fingerpicking six strings over a hollow wooden body."
+  },
+  {
+    "question": "Which description matches the sound or size of the Acoustic Guitar?",
+    "option1": "Comes in soprano, alto, tenor, and baritone sizes",
+    "option2": "Produces a crisp, sharp, rattling rhythmic crack",
+    "option3": "Covers a bright midrange pitch with chords and melodies",
+    "option4": "Makes a clear, focused, expressive soprano sound",
+    "ans": 3,
+    "definition": "An Acoustic Guitar covers a bright midrange pitch with chords and melodies, and one of the most popular portable instruments for campfires, pop, and classical music."
+  },
+  {
+    "question": "Which physical feature helps you recognize an Acoustic Guitar?",
+    "option1": "Rests across the player's lap with a giant upward-pointing bell",
+    "option2": "Is held between the seated musician's knees",
+    "option3": "Works like a portable wind-powered keyboard strapped over the shoulders",
+    "option4": "Has frets along the neck and a round soundhole in the body",
+    "ans": 4,
+    "definition": "You can spot an Acoustic Guitar because it has frets along the neck and a round soundhole in the body."
+  },
+  {
+    "question": "Which musical instrument one of the most popular portable instruments for campfires, pop, and classical music?",
+    "option1": "Acoustic Guitar",
+    "option2": "Tuba",
+    "option3": "Bassoon",
+    "option4": "Banjo",
+    "ans": 1,
+    "definition": "The Acoustic Guitar (String) one of the most popular portable instruments for campfires, pop, and classical music."
+  },
+  {
+    "question": "Which instrument family does the Banjo belong to?",
+    "option1": "Brass family",
+    "option2": "String family",
+    "option3": "Woodwind family",
+    "option4": "Keyboard family",
+    "ans": 2,
+    "definition": "The Banjo belongs to the String family and is played by plucking four or five strings quickly with fingerpicks."
+  },
+  {
+    "question": "How does a musician produce sound on a Banjo?",
+    "option1": "Blowing through a tiny double reed made of two bound pieces of cane",
+    "option2": "Buzzing lips slowly into a huge cup mouthpiece while pressing valves",
+    "option3": "Plucking four or five strings quickly with fingerpicks",
+    "option4": "Pumping pleated bellows in and out while pressing keys and bass buttons",
+    "ans": 3,
+    "definition": "Musicians play the Banjo by plucking four or five strings quickly with fingerpicks."
+  },
+  {
+    "question": "Which description matches the sound or size of the Banjo?",
+    "option1": "Plays deep, warm tenor and bass notes close to the human singing range",
+    "option2": "The highest-pitched standard orchestral brass instrument",
+    "option3": "Pairs a tuned high wooden drum (dayan) with a deep metal bass drum (bayan)",
+    "option4": "Has a snappy, bright, twangy tone",
+    "ans": 4,
+    "definition": "A Banjo has a snappy, bright, twangy tone, and famous in bluegrass, folk, and early jazz bands."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Banjo?",
+    "option1": "Uses a circular drum-like stretched head as its body",
+    "option2": "Is a straight black cylindrical tube with a flared bell",
+    "option3": "Makes bright, heroic fanfares through looped brass tubing",
+    "option4": "Has over 12 feet of brass tubing coiled into a circle",
+    "ans": 1,
+    "definition": "You can spot a Banjo because it uses a circular drum-like stretched head as its body."
+  },
+  {
+    "question": "Which musical instrument famous in bluegrass, folk, and early jazz bands?",
+    "option1": "Timpani",
+    "option2": "Banjo",
+    "option3": "Concert Harp",
+    "option4": "Sitar",
+    "ans": 2,
+    "definition": "The Banjo (String) famous in bluegrass, folk, and early jazz bands."
+  },
+  {
+    "question": "Which instrument family does the Ukulele belong to?",
+    "option1": "Woodwind family",
+    "option2": "Percussion family",
+    "option3": "String family",
+    "option4": "Keyboard family",
+    "ans": 3,
+    "definition": "The Ukulele belongs to the String family and is played by strumming four soft nylon strings with fingers or thumb."
+  },
+  {
+    "question": "How does a musician produce sound on a Ukulele?",
+    "option1": "Striking calfskin or plastic heads stretched over big copper bowls with mallets",
+    "option2": "Pressing 88 keys that trigger felt-covered hammers inside to strike metal strings",
+    "option3": "Blowing through a tiny double reed made of two bound pieces of cane",
+    "option4": "Strumming four soft nylon strings with fingers or thumb",
+    "ans": 4,
+    "definition": "Musicians play the Ukulele by strumming four soft nylon strings with fingers or thumb."
+  },
+  {
+    "question": "Which description matches the sound or size of the Ukulele?",
+    "option1": "Produces a light, cheerful, sunny high-pitched sound",
+    "option2": "Pairs a tuned high wooden drum (dayan) with a deep metal bass drum (bayan)",
+    "option3": "Produces a resonant, buzzing, expressive sound",
+    "option4": "The tallest and deepest-pitched bowed string instrument",
+    "ans": 1,
+    "definition": "A Ukulele produces a light, cheerful, sunny high-pitched sound, and became an iconic island instrument in Hawaii."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Ukulele?",
+    "option1": "Is a straight black cylindrical tube with a flared bell",
+    "option2": "Is small enough for kids to hold comfortably",
+    "option3": "Has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics",
+    "option4": "Stands around six feet tall and anchors both classical orchestras and jazz bands",
+    "ans": 2,
+    "definition": "You can spot a Ukulele because it is small enough for kids to hold comfortably."
+  },
+  {
+    "question": "Which musical instrument became an iconic island instrument in Hawaii?",
+    "option1": "Acoustic Guitar",
+    "option2": "Snare Drum",
+    "option3": "Ukulele",
+    "option4": "Sitar",
+    "ans": 3,
+    "definition": "The Ukulele (String) became an iconic island instrument in Hawaii."
+  },
+  {
+    "question": "Which instrument family does the Concert Harp belong to?",
+    "option1": "Keyboard family",
+    "option2": "Brass family",
+    "option3": "Percussion family",
+    "option4": "String family",
+    "ans": 4,
+    "definition": "The Concert Harp belongs to the String family and is played by plucking dozens of vertical strings with both hands."
+  },
+  {
+    "question": "How does a musician produce sound on a Concert Harp?",
+    "option1": "Plucking dozens of vertical strings with both hands",
+    "option2": "Blowing into a curved metal tube (bocal) holding a double reed",
+    "option3": "Drawing a horsehair bow across four strings or plucking them",
+    "option4": "Buzzing lips into a funnel mouthpiece with rotary valves and a hand in the bell",
+    "ans": 1,
+    "definition": "Musicians play the Concert Harp by plucking dozens of vertical strings with both hands."
+  },
+  {
+    "question": "Which description matches the sound or size of the Concert Harp?",
+    "option1": "Produces a resonant, buzzing, expressive sound",
+    "option2": "Spans more than six octaves from sparkling highs to deep lows",
+    "option3": "The smallest and highest-pitched member of the orchestral string family",
+    "option4": "Plays warm tenor and bass brass tones",
+    "ans": 2,
+    "definition": "A Concert Harp spans more than six octaves from sparkling highs to deep lows, and creates dreamy rippling sweeps called glissandos."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Concert Harp?",
+    "option1": "Has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics",
+    "option2": "Has foot pedals for sustaining sound and softening tone",
+    "option3": "Has a graceful triangular frame and seven foot pedals",
+    "option4": "Has curled metal wires called snares stretched tightly across its bottom head",
+    "ans": 3,
+    "definition": "You can spot a Concert Harp because it has a graceful triangular frame and seven foot pedals."
+  },
+  {
+    "question": "Which musical instrument creates dreamy rippling sweeps called glissandos?",
+    "option1": "French Horn",
+    "option2": "Cello",
+    "option3": "Oboe",
+    "option4": "Concert Harp",
+    "ans": 4,
+    "definition": "The Concert Harp (String) creates dreamy rippling sweeps called glissandos."
+  },
+  {
+    "question": "Which instrument family does the Sitar belong to?",
+    "option1": "String family",
+    "option2": "Woodwind family",
+    "option3": "Keyboard family",
+    "option4": "Percussion family",
+    "ans": 1,
+    "definition": "The Sitar belongs to the String family and is played by plucking main metal strings with a wire plectrum (mizrab) worn on the finger."
+  },
+  {
+    "question": "How does a musician produce sound on a Sitar?",
+    "option1": "Plucking dozens of vertical strings with both hands",
+    "option2": "Plucking main metal strings with a wire plectrum (mizrab) worn on the finger",
+    "option3": "Hitting a giant double-headed drum with a large soft felt mallet",
+    "option4": "Pumping pleated bellows in and out while pressing keys and bass buttons",
+    "ans": 2,
+    "definition": "Musicians play the Sitar by plucking main metal strings with a wire plectrum (mizrab) worn on the finger."
+  },
+  {
+    "question": "Which description matches the sound or size of the Sitar?",
+    "option1": "Produces a light, cheerful, sunny high-pitched sound",
+    "option2": "Plays warm tenor and bass brass tones",
+    "option3": "Produces a resonant, buzzing, expressive sound",
+    "option4": "Comes in soprano, alto, tenor, and baritone sizes",
+    "ans": 3,
+    "definition": "A Sitar produces a resonant, buzzing, expressive sound, and a centerpiece instrument of Hindustani classical music."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Sitar?",
+    "option1": "Works like a portable wind-powered keyboard strapped over the shoulders",
+    "option2": "Has frets along the neck and a round soundhole in the body",
+    "option3": "Combines a curved brass body with a woodwind reed",
+    "option4": "Has curved movable frets and extra vibrating sympathetic strings underneath",
+    "ans": 4,
+    "definition": "You can spot a Sitar because it has curved movable frets and extra vibrating sympathetic strings underneath."
+  },
+  {
+    "question": "Which musical instrument a centerpiece instrument of Hindustani classical music?",
+    "option1": "Sitar",
+    "option2": "Xylophone",
+    "option3": "Trombone",
+    "option4": "Double Bass",
+    "ans": 1,
+    "definition": "The Sitar (String) a centerpiece instrument of Hindustani classical music."
+  },
+  {
+    "question": "Which instrument family does the Flute belong to?",
+    "option1": "String family",
+    "option2": "Woodwind family",
+    "option3": "Brass family",
+    "option4": "Percussion family",
+    "ans": 2,
+    "definition": "The Flute belongs to the Woodwind family and is played by holding the tube sideways and blowing air smoothly across an oval hole."
+  },
+  {
+    "question": "How does a musician produce sound on a Flute?",
+    "option1": "Plucking main metal strings with a wire plectrum (mizrab) worn on the finger",
+    "option2": "Buzzing lips into a mouthpiece while pushing and pulling a long slide",
+    "option3": "Holding the tube sideways and blowing air smoothly across an oval hole",
+    "option4": "Bowing or plucking four strings slightly thicker than a violin's",
+    "ans": 3,
+    "definition": "Musicians play the Flute by holding the tube sideways and blowing air smoothly across an oval hole."
+  },
+  {
+    "question": "Which description matches the sound or size of the Flute?",
+    "option1": "Covers a bright midrange pitch with chords and melodies",
+    "option2": "Spans more than six octaves from sparkling highs to deep lows",
+    "option3": "Plays warm tenor and bass brass tones",
+    "option4": "Plays high, airy, bird-like melodies",
+    "ans": 4,
+    "definition": "A Flute plays high, airy, bird-like melodies, and one of humanity's oldest instrument types, dating back tens of thousands of years in bone form."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Flute?",
+    "option1": "Uses silver keys along a straight tube and needs no wooden reed",
+    "option2": "Rests across the player's lap with a giant upward-pointing bell",
+    "option3": "Works like a portable wind-powered keyboard strapped over the shoulders",
+    "option4": "Hangs long metal resonator tubes underneath each wooden bar",
+    "ans": 1,
+    "definition": "You can spot a Flute because it uses silver keys along a straight tube and needs no wooden reed."
+  },
+  {
+    "question": "Which musical instrument one of humanity's oldest instrument types, dating back tens of thousands of years in bone form?",
+    "option1": "Double Bass",
+    "option2": "Flute",
+    "option3": "Ukulele",
+    "option4": "Viola",
+    "ans": 2,
+    "definition": "The Flute (Woodwind) one of humanity's oldest instrument types, dating back tens of thousands of years in bone form."
+  },
+  {
+    "question": "Which instrument family does the Clarinet belong to?",
+    "option1": "Keyboard family",
+    "option2": "String family",
+    "option3": "Woodwind family",
+    "option4": "Percussion family",
+    "ans": 3,
+    "definition": "The Clarinet belongs to the Woodwind family and is played by blowing into a mouthpiece fitted with a single flat cane reed."
+  },
+  {
+    "question": "How does a musician produce sound on a Clarinet?",
+    "option1": "Drawing a horsehair bow across four strings or plucking them",
+    "option2": "Tapping intricate finger and palm strokes on two upright hand drums",
+    "option3": "Plucking dozens of vertical strings with both hands",
+    "option4": "Blowing into a mouthpiece fitted with a single flat cane reed",
+    "ans": 4,
+    "definition": "Musicians play the Clarinet by blowing into a mouthpiece fitted with a single flat cane reed."
+  },
+  {
+    "question": "Which description matches the sound or size of the Clarinet?",
+    "option1": "Has a huge range from smooth woody lows to bright ringing highs",
+    "option2": "Pairs a tuned high wooden drum (dayan) with a deep metal bass drum (bayan)",
+    "option3": "Plays warm tenor and bass brass tones",
+    "option4": "Plays bright, crisp, playful high notes",
+    "ans": 1,
+    "definition": "A Clarinet has a huge range from smooth woody lows to bright ringing highs, and stars in orchestras, concert bands, and klezmer and jazz music."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Clarinet?",
+    "option1": "Has a conical wooden body and gives the tuning 'A' to the orchestra",
+    "option2": "Is a straight black cylindrical tube with a flared bell",
+    "option3": "Reads music mostly in the alto clef",
+    "option4": "Has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics",
+    "ans": 2,
+    "definition": "You can spot a Clarinet because it is a straight black cylindrical tube with a flared bell."
+  },
+  {
+    "question": "Which musical instrument stars in orchestras, concert bands, and klezmer and jazz music?",
+    "option1": "Trombone",
+    "option2": "Xylophone",
+    "option3": "Clarinet",
+    "option4": "Accordion",
+    "ans": 3,
+    "definition": "The Clarinet (Woodwind) stars in orchestras, concert bands, and klezmer and jazz music."
+  },
+  {
+    "question": "Which instrument family does the Oboe belong to?",
+    "option1": "Keyboard family",
+    "option2": "String family",
+    "option3": "Percussion family",
+    "option4": "Woodwind family",
+    "ans": 4,
+    "definition": "The Oboe belongs to the Woodwind family and is played by blowing through a tiny double reed made of two bound pieces of cane."
+  },
+  {
+    "question": "How does a musician produce sound on an Oboe?",
+    "option1": "Blowing through a tiny double reed made of two bound pieces of cane",
+    "option2": "Plucking four or five strings quickly with fingerpicks",
+    "option3": "Blowing through a single-reed mouthpiece while pressing pearl-topped keys",
+    "option4": "Blowing into a mouthpiece fitted with a single flat cane reed",
+    "ans": 1,
+    "definition": "Musicians play the Oboe by blowing through a tiny double reed made of two bound pieces of cane."
+  },
+  {
+    "question": "Which description matches the sound or size of the Oboe?",
+    "option1": "Produces a crisp, sharp, rattling rhythmic crack",
+    "option2": "Makes a clear, focused, expressive soprano sound",
+    "option3": "The tallest and deepest-pitched bowed string instrument",
+    "option4": "Plays bright, crisp, playful high notes",
+    "ans": 2,
+    "definition": "An Oboe makes a clear, focused, expressive soprano sound, and often plays gentle pastoral or sad melodies in film scores and symphonies."
+  },
+  {
+    "question": "Which physical feature helps you recognize an Oboe?",
+    "option1": "Has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics",
+    "option2": "Rests neatly under the player's chin on the left shoulder",
+    "option3": "Has a conical wooden body and gives the tuning 'A' to the orchestra",
+    "option4": "Has frets along the neck and a round soundhole in the body",
+    "ans": 3,
+    "definition": "You can spot an Oboe because it has a conical wooden body and gives the tuning 'A' to the orchestra."
+  },
+  {
+    "question": "Which musical instrument often plays gentle pastoral or sad melodies in film scores and symphonies?",
+    "option1": "Trumpet",
+    "option2": "Trombone",
+    "option3": "Viola",
+    "option4": "Oboe",
+    "ans": 4,
+    "definition": "The Oboe (Woodwind) often plays gentle pastoral or sad melodies in film scores and symphonies."
+  },
+  {
+    "question": "Which instrument family does the Bassoon belong to?",
+    "option1": "Woodwind family",
+    "option2": "Brass family",
+    "option3": "String family",
+    "option4": "Percussion family",
+    "ans": 1,
+    "definition": "The Bassoon belongs to the Woodwind family and is played by blowing into a curved metal tube (bocal) holding a double reed."
+  },
+  {
+    "question": "How does a musician produce sound on a Bassoon?",
+    "option1": "Holding the tube sideways and blowing air smoothly across an oval hole",
+    "option2": "Blowing into a curved metal tube (bocal) holding a double reed",
+    "option3": "Plucking four or five strings quickly with fingerpicks",
+    "option4": "Hitting a giant double-headed drum with a large soft felt mallet",
+    "ans": 2,
+    "definition": "Musicians play the Bassoon by blowing into a curved metal tube (bocal) holding a double reed."
+  },
+  {
+    "question": "Which description matches the sound or size of the Bassoon?",
+    "option1": "Can be tuned cleanly to specific bass pitches using foot pedals",
+    "option2": "Sounds warmer, deeper, and mellower than a xylophone",
+    "option3": "Plays deep, rich, sometimes playful bass notes",
+    "option4": "Produces a light, cheerful, sunny high-pitched sound",
+    "ans": 3,
+    "definition": "A Bassoon plays deep, rich, sometimes playful bass notes, and provides the woodwind section's lowest voice."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Bassoon?",
+    "option1": "Works like a portable wind-powered keyboard strapped over the shoulders",
+    "option2": "Has a graceful triangular frame and seven foot pedals",
+    "option3": "Has curved movable frets and extra vibrating sympathetic strings underneath",
+    "option4": "Looks like a tall folded wooden pipe taller than four feet",
+    "ans": 4,
+    "definition": "You can spot a Bassoon because it looks like a tall folded wooden pipe taller than four feet."
+  },
+  {
+    "question": "Which musical instrument provides the woodwind section's lowest voice?",
+    "option1": "Bassoon",
+    "option2": "Concert Harp",
+    "option3": "Violin",
+    "option4": "Viola",
+    "ans": 1,
+    "definition": "The Bassoon (Woodwind) provides the woodwind section's lowest voice."
+  },
+  {
+    "question": "Which instrument family does the Saxophone belong to?",
+    "option1": "String family",
+    "option2": "Woodwind family",
+    "option3": "Percussion family",
+    "option4": "Keyboard family",
+    "ans": 2,
+    "definition": "The Saxophone belongs to the Woodwind family and is played by blowing through a single-reed mouthpiece while pressing pearl-topped keys."
+  },
+  {
+    "question": "How does a musician produce sound on a Saxophone?",
+    "option1": "Strumming four soft nylon strings with fingers or thumb",
+    "option2": "Plucking dozens of vertical strings with both hands",
+    "option3": "Blowing through a single-reed mouthpiece while pressing pearl-topped keys",
+    "option4": "Buzzing lips slowly into a huge cup mouthpiece while pressing valves",
+    "ans": 3,
+    "definition": "Musicians play the Saxophone by blowing through a single-reed mouthpiece while pressing pearl-topped keys."
+  },
+  {
+    "question": "Which description matches the sound or size of the Saxophone?",
+    "option1": "Spans nearly every pitch used in an orchestra",
+    "option2": "Makes a clear, focused, expressive soprano sound",
+    "option3": "Has a huge range from smooth woody lows to bright ringing highs",
+    "option4": "Comes in soprano, alto, tenor, and baritone sizes",
+    "ans": 4,
+    "definition": "A Saxophone comes in soprano, alto, tenor, and baritone sizes, and invented by Adolphe Sax in the 1840s and beloved in jazz and funk."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Saxophone?",
+    "option1": "Combines a curved brass body with a woodwind reed",
+    "option2": "Uses silver keys along a straight tube and needs no wooden reed",
+    "option3": "Looks like a tall folded wooden pipe taller than four feet",
+    "option4": "Has curled metal wires called snares stretched tightly across its bottom head",
+    "ans": 1,
+    "definition": "You can spot a Saxophone because it combines a curved brass body with a woodwind reed."
+  },
+  {
+    "question": "Which musical instrument invented by Adolphe Sax in the 1840s and beloved in jazz and funk?",
+    "option1": "Oboe",
+    "option2": "Saxophone",
+    "option3": "Trombone",
+    "option4": "Ukulele",
+    "ans": 2,
+    "definition": "The Saxophone (Woodwind) invented by Adolphe Sax in the 1840s and beloved in jazz and funk."
+  },
+  {
+    "question": "Which instrument family does the Trumpet belong to?",
+    "option1": "Percussion family",
+    "option2": "Keyboard family",
+    "option3": "Brass family",
+    "option4": "String family",
+    "ans": 3,
+    "definition": "The Trumpet belongs to the Brass family and is played by buzzing lips into a small cup mouthpiece and pressing three piston valves."
+  },
+  {
+    "question": "How does a musician produce sound on a Trumpet?",
+    "option1": "Striking large wooden bars with soft yarn-wrapped mallets",
+    "option2": "Pressing 88 keys that trigger felt-covered hammers inside to strike metal strings",
+    "option3": "Plucking four or five strings quickly with fingerpicks",
+    "option4": "Buzzing lips into a small cup mouthpiece and pressing three piston valves",
+    "ans": 4,
+    "definition": "Musicians play the Trumpet by buzzing lips into a small cup mouthpiece and pressing three piston valves."
+  },
+  {
+    "question": "Which description matches the sound or size of the Trumpet?",
+    "option1": "The highest-pitched standard orchestral brass instrument",
+    "option2": "Plays high, airy, bird-like melodies",
+    "option3": "The smallest and highest-pitched member of the orchestral string family",
+    "option4": "Plays deep, rich, sometimes playful bass notes",
+    "ans": 1,
+    "definition": "A Trumpet the highest-pitched standard orchestral brass instrument, and used in classical orchestras, marching bands, mariachi, and jazz."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Trumpet?",
+    "option1": "Uses a circular drum-like stretched head as its body",
+    "option2": "Makes bright, heroic fanfares through looped brass tubing",
+    "option3": "Usually arranged in a semicircle of four or five kettle drums",
+    "option4": "Has foot pedals for sustaining sound and softening tone",
+    "ans": 2,
+    "definition": "You can spot a Trumpet because it makes bright, heroic fanfares through looped brass tubing."
+  },
+  {
+    "question": "Which musical instrument used in classical orchestras, marching bands, mariachi, and jazz?",
+    "option1": "Timpani",
+    "option2": "Violin",
+    "option3": "Trumpet",
+    "option4": "Tabla",
+    "ans": 3,
+    "definition": "The Trumpet (Brass) used in classical orchestras, marching bands, mariachi, and jazz."
+  },
+  {
+    "question": "Which instrument family does the Trombone belong to?",
+    "option1": "String family",
+    "option2": "Woodwind family",
+    "option3": "Keyboard family",
+    "option4": "Brass family",
+    "ans": 4,
+    "definition": "The Trombone belongs to the Brass family and is played by buzzing lips into a mouthpiece while pushing and pulling a long slide."
+  },
+  {
+    "question": "How does a musician produce sound on a Trombone?",
+    "option1": "Buzzing lips into a mouthpiece while pushing and pulling a long slide",
+    "option2": "Buzzing lips into a small cup mouthpiece and pressing three piston valves",
+    "option3": "Striking the top drumhead with wooden drumsticks",
+    "option4": "Striking tuned rosewood or synthetic bars with hard mallets",
+    "ans": 1,
+    "definition": "Musicians play the Trombone by buzzing lips into a mouthpiece while pushing and pulling a long slide."
+  },
+  {
+    "question": "Which description matches the sound or size of the Trombone?",
+    "option1": "Creates a lively, reedy, full-chord sound",
+    "option2": "Plays warm tenor and bass brass tones",
+    "option3": "Comes in soprano, alto, tenor, and baritone sizes",
+    "option4": "Has a huge range from smooth woody lows to bright ringing highs",
+    "ans": 2,
+    "definition": "A Trombone plays warm tenor and bass brass tones, and called 'sacbut' in Renaissance times before growing larger."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Trombone?",
+    "option1": "Has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics",
+    "option2": "Is a straight black cylindrical tube with a flared bell",
+    "option3": "Can glide smoothly between pitches (glissando) with its slide",
+    "option4": "Rests neatly under the player's chin on the left shoulder",
+    "ans": 3,
+    "definition": "You can spot a Trombone because it can glide smoothly between pitches (glissando) with its slide."
+  },
+  {
+    "question": "Which musical instrument called 'sacbut' in Renaissance times before growing larger?",
+    "option1": "Clarinet",
+    "option2": "Piano",
+    "option3": "Banjo",
+    "option4": "Trombone",
+    "ans": 4,
+    "definition": "The Trombone (Brass) called 'sacbut' in Renaissance times before growing larger."
+  },
+  {
+    "question": "Which instrument family does the French Horn belong to?",
+    "option1": "Brass family",
+    "option2": "Keyboard family",
+    "option3": "Percussion family",
+    "option4": "Woodwind family",
+    "ans": 1,
+    "definition": "The French Horn belongs to the Brass family and is played by buzzing lips into a funnel mouthpiece with rotary valves and a hand in the bell."
+  },
+  {
+    "question": "How does a musician produce sound on a French Horn?",
+    "option1": "Strumming four soft nylon strings with fingers or thumb",
+    "option2": "Buzzing lips into a funnel mouthpiece with rotary valves and a hand in the bell",
+    "option3": "Pressing 88 keys that trigger felt-covered hammers inside to strike metal strings",
+    "option4": "Buzzing lips slowly into a huge cup mouthpiece while pressing valves",
+    "ans": 2,
+    "definition": "Musicians play the French Horn by buzzing lips into a funnel mouthpiece with rotary valves and a hand in the bell."
+  },
+  {
+    "question": "Which description matches the sound or size of the French Horn?",
+    "option1": "Comes in soprano, alto, tenor, and baritone sizes",
+    "option2": "Plays deep, warm tenor and bass notes close to the human singing range",
+    "option3": "Plays a wide, mellow, glowing midrange sound",
+    "option4": "The smallest and highest-pitched member of the orchestral string family",
+    "ans": 3,
+    "definition": "A French Horn plays a wide, mellow, glowing midrange sound, and evolved from outdoor hunting horns used centuries ago."
+  },
+  {
+    "question": "Which physical feature helps you recognize a French Horn?",
+    "option1": "Rests across the player's lap with a giant upward-pointing bell",
+    "option2": "Usually arranged in a semicircle of four or five kettle drums",
+    "option3": "Has frets along the neck and a round soundhole in the body",
+    "option4": "Has over 12 feet of brass tubing coiled into a circle",
+    "ans": 4,
+    "definition": "You can spot a French Horn because it has over 12 feet of brass tubing coiled into a circle."
+  },
+  {
+    "question": "Which musical instrument evolved from outdoor hunting horns used centuries ago?",
+    "option1": "French Horn",
+    "option2": "Clarinet",
+    "option3": "Sitar",
+    "option4": "Snare Drum",
+    "ans": 1,
+    "definition": "The French Horn (Brass) evolved from outdoor hunting horns used centuries ago."
+  },
+  {
+    "question": "Which instrument family does the Tuba belong to?",
+    "option1": "String family",
+    "option2": "Brass family",
+    "option3": "Woodwind family",
+    "option4": "Percussion family",
+    "ans": 2,
+    "definition": "The Tuba belongs to the Brass family and is played by buzzing lips slowly into a huge cup mouthpiece while pressing valves."
+  },
+  {
+    "question": "How does a musician produce sound on a Tuba?",
+    "option1": "Plucking four or five strings quickly with fingerpicks",
+    "option2": "Buzzing lips into a mouthpiece while pushing and pulling a long slide",
+    "option3": "Buzzing lips slowly into a huge cup mouthpiece while pressing valves",
+    "option4": "Blowing through a single-reed mouthpiece while pressing pearl-topped keys",
+    "ans": 3,
+    "definition": "Musicians play the Tuba by buzzing lips slowly into a huge cup mouthpiece while pressing valves."
+  },
+  {
+    "question": "Which description matches the sound or size of the Tuba?",
+    "option1": "The tallest and deepest-pitched bowed string instrument",
+    "option2": "Plays deep, warm tenor and bass notes close to the human singing range",
+    "option3": "Plays a wide, mellow, glowing midrange sound",
+    "option4": "Produces the lowest, heaviest brass notes in bands and orchestras",
+    "ans": 4,
+    "definition": "A Tuba produces the lowest, heaviest brass notes in bands and orchestras, and anchors marching bands (often in wrap-around Sousaphone form) and symphonies."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Tuba?",
+    "option1": "Rests across the player's lap with a giant upward-pointing bell",
+    "option2": "Works like a portable wind-powered keyboard strapped over the shoulders",
+    "option3": "Combines a curved brass body with a woodwind reed",
+    "option4": "Is small enough for kids to hold comfortably",
+    "ans": 1,
+    "definition": "You can spot a Tuba because it rests across the player's lap with a giant upward-pointing bell."
+  },
+  {
+    "question": "Which musical instrument anchors marching bands (often in wrap-around Sousaphone form) and symphonies?",
+    "option1": "Piano",
+    "option2": "Tuba",
+    "option3": "Xylophone",
+    "option4": "Acoustic Guitar",
+    "ans": 2,
+    "definition": "The Tuba (Brass) anchors marching bands (often in wrap-around Sousaphone form) and symphonies."
+  },
+  {
+    "question": "Which instrument family does the Snare Drum belong to?",
+    "option1": "Brass family",
+    "option2": "Woodwind family",
+    "option3": "Percussion family",
+    "option4": "String family",
+    "ans": 3,
+    "definition": "The Snare Drum belongs to the Percussion family and is played by striking the top drumhead with wooden drumsticks."
+  },
+  {
+    "question": "How does a musician produce sound on a Snare Drum?",
+    "option1": "Plucking dozens of vertical strings with both hands",
+    "option2": "Standing or sitting on a tall stool to bow or pluck four thick strings",
+    "option3": "Striking calfskin or plastic heads stretched over big copper bowls with mallets",
+    "option4": "Striking the top drumhead with wooden drumsticks",
+    "ans": 4,
+    "definition": "Musicians play the Snare Drum by striking the top drumhead with wooden drumsticks."
+  },
+  {
+    "question": "Which description matches the sound or size of the Snare Drum?",
+    "option1": "Produces a crisp, sharp, rattling rhythmic crack",
+    "option2": "Plays bright, crisp, playful high notes",
+    "option3": "Has a huge range from smooth woody lows to bright ringing highs",
+    "option4": "Creates a booming, deep thud you can almost feel in your chest",
+    "ans": 1,
+    "definition": "A Snare Drum produces a crisp, sharp, rattling rhythmic crack, and drives marching rhythms and drum rolls."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Snare Drum?",
+    "option1": "Looks like a tall folded wooden pipe taller than four feet",
+    "option2": "Has curled metal wires called snares stretched tightly across its bottom head",
+    "option3": "Is small enough for kids to hold comfortably",
+    "option4": "Is the biggest drum in a concert band or marching drumline",
+    "ans": 2,
+    "definition": "You can spot a Snare Drum because it has curled metal wires called snares stretched tightly across its bottom head."
+  },
+  {
+    "question": "Which musical instrument drives marching rhythms and drum rolls?",
+    "option1": "Trombone",
+    "option2": "Ukulele",
+    "option3": "Snare Drum",
+    "option4": "Saxophone",
+    "ans": 3,
+    "definition": "The Snare Drum (Percussion) drives marching rhythms and drum rolls."
+  },
+  {
+    "question": "Which instrument family does the Bass Drum belong to?",
+    "option1": "Keyboard family",
+    "option2": "Brass family",
+    "option3": "Woodwind family",
+    "option4": "Percussion family",
+    "ans": 4,
+    "definition": "The Bass Drum belongs to the Percussion family and is played by hitting a giant double-headed drum with a large soft felt mallet."
+  },
+  {
+    "question": "How does a musician produce sound on a Bass Drum?",
+    "option1": "Hitting a giant double-headed drum with a large soft felt mallet",
+    "option2": "Blowing through a single-reed mouthpiece while pressing pearl-topped keys",
+    "option3": "Tapping intricate finger and palm strokes on two upright hand drums",
+    "option4": "Pressing 88 keys that trigger felt-covered hammers inside to strike metal strings",
+    "ans": 1,
+    "definition": "Musicians play the Bass Drum by hitting a giant double-headed drum with a large soft felt mallet."
+  },
+  {
+    "question": "Which description matches the sound or size of the Bass Drum?",
+    "option1": "Has a huge range from smooth woody lows to bright ringing highs",
+    "option2": "Creates a booming, deep thud you can almost feel in your chest",
+    "option3": "Produces the lowest, heaviest brass notes in bands and orchestras",
+    "option4": "Comes in soprano, alto, tenor, and baritone sizes",
+    "ans": 2,
+    "definition": "A Bass Drum creates a booming, deep thud you can almost feel in your chest, and keeps the big steady pulse and adds thunderous accents."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Bass Drum?",
+    "option1": "Has curled metal wires called snares stretched tightly across its bottom head",
+    "option2": "Reads music mostly in the alto clef",
+    "option3": "Is the biggest drum in a concert band or marching drumline",
+    "option4": "Looks like a tall folded wooden pipe taller than four feet",
+    "ans": 3,
+    "definition": "You can spot a Bass Drum because it is the biggest drum in a concert band or marching drumline."
+  },
+  {
+    "question": "Which musical instrument keeps the big steady pulse and adds thunderous accents?",
+    "option1": "Sitar",
+    "option2": "Concert Harp",
+    "option3": "Marimba",
+    "option4": "Bass Drum",
+    "ans": 4,
+    "definition": "The Bass Drum (Percussion) keeps the big steady pulse and adds thunderous accents."
+  },
+  {
+    "question": "Which instrument family does the Timpani belong to?",
+    "option1": "Percussion family",
+    "option2": "Keyboard family",
+    "option3": "Woodwind family",
+    "option4": "String family",
+    "ans": 1,
+    "definition": "The Timpani belongs to the Percussion family and is played by striking calfskin or plastic heads stretched over big copper bowls with mallets."
+  },
+  {
+    "question": "How does a musician produce sound on a Timpani?",
+    "option1": "Striking large wooden bars with soft yarn-wrapped mallets",
+    "option2": "Striking calfskin or plastic heads stretched over big copper bowls with mallets",
+    "option3": "Bowing or plucking four strings slightly thicker than a violin's",
+    "option4": "Striking tuned rosewood or synthetic bars with hard mallets",
+    "ans": 2,
+    "definition": "Musicians play the Timpani by striking calfskin or plastic heads stretched over big copper bowls with mallets."
+  },
+  {
+    "question": "Which description matches the sound or size of the Timpani?",
+    "option1": "Makes a clear, focused, expressive soprano sound",
+    "option2": "Has a huge range from smooth woody lows to bright ringing highs",
+    "option3": "Can be tuned cleanly to specific bass pitches using foot pedals",
+    "option4": "Plays a wide, mellow, glowing midrange sound",
+    "ans": 3,
+    "definition": "A Timpani can be tuned cleanly to specific bass pitches using foot pedals, and adds dramatic rolls and tuned bass rhythm to symphonies."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Timpani?",
+    "option1": "Stands around six feet tall and anchors both classical orchestras and jazz bands",
+    "option2": "Has a conical wooden body and gives the tuning 'A' to the orchestra",
+    "option3": "Uses silver keys along a straight tube and needs no wooden reed",
+    "option4": "Usually arranged in a semicircle of four or five kettle drums",
+    "ans": 4,
+    "definition": "You can spot a Timpani because it usually arranged in a semicircle of four or five kettle drums."
+  },
+  {
+    "question": "Which musical instrument adds dramatic rolls and tuned bass rhythm to symphonies?",
+    "option1": "Timpani",
+    "option2": "Accordion",
+    "option3": "Saxophone",
+    "option4": "Concert Harp",
+    "ans": 1,
+    "definition": "The Timpani (Percussion) adds dramatic rolls and tuned bass rhythm to symphonies."
+  },
+  {
+    "question": "Which instrument family does the Xylophone belong to?",
+    "option1": "String family",
+    "option2": "Percussion family",
+    "option3": "Keyboard family",
+    "option4": "Brass family",
+    "ans": 2,
+    "definition": "The Xylophone belongs to the Percussion family and is played by striking tuned rosewood or synthetic bars with hard mallets."
+  },
+  {
+    "question": "How does a musician produce sound on a Xylophone?",
+    "option1": "Tapping intricate finger and palm strokes on two upright hand drums",
+    "option2": "Buzzing lips into a small cup mouthpiece and pressing three piston valves",
+    "option3": "Striking tuned rosewood or synthetic bars with hard mallets",
+    "option4": "Striking large wooden bars with soft yarn-wrapped mallets",
+    "ans": 3,
+    "definition": "Musicians play the Xylophone by striking tuned rosewood or synthetic bars with hard mallets."
+  },
+  {
+    "question": "Which description matches the sound or size of the Xylophone?",
+    "option1": "Creates a booming, deep thud you can almost feel in your chest",
+    "option2": "The highest-pitched standard orchestral brass instrument",
+    "option3": "Produces a crisp, sharp, rattling rhythmic crack",
+    "option4": "Plays bright, crisp, playful high notes",
+    "ans": 4,
+    "definition": "A Xylophone plays bright, crisp, playful high notes, and comes from Greek words meaning 'wood sound'."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Xylophone?",
+    "option1": "Lays out its bars in two rows matching white and black piano keys",
+    "option2": "Has curled metal wires called snares stretched tightly across its bottom head",
+    "option3": "Has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics",
+    "option4": "Can glide smoothly between pitches (glissando) with its slide",
+    "ans": 1,
+    "definition": "You can spot a Xylophone because it lays out its bars in two rows matching white and black piano keys."
+  },
+  {
+    "question": "Which musical instrument comes from Greek words meaning 'wood sound'?",
+    "option1": "Trombone",
+    "option2": "Xylophone",
+    "option3": "Trumpet",
+    "option4": "Cello",
+    "ans": 2,
+    "definition": "The Xylophone (Percussion) comes from Greek words meaning 'wood sound'."
+  },
+  {
+    "question": "Which instrument family does the Marimba belong to?",
+    "option1": "Woodwind family",
+    "option2": "Brass family",
+    "option3": "Percussion family",
+    "option4": "Keyboard family",
+    "ans": 3,
+    "definition": "The Marimba belongs to the Percussion family and is played by striking large wooden bars with soft yarn-wrapped mallets."
+  },
+  {
+    "question": "How does a musician produce sound on a Marimba?",
+    "option1": "Buzzing lips into a mouthpiece while pushing and pulling a long slide",
+    "option2": "Tapping intricate finger and palm strokes on two upright hand drums",
+    "option3": "Blowing into a mouthpiece fitted with a single flat cane reed",
+    "option4": "Striking large wooden bars with soft yarn-wrapped mallets",
+    "ans": 4,
+    "definition": "Musicians play the Marimba by striking large wooden bars with soft yarn-wrapped mallets."
+  },
+  {
+    "question": "Which description matches the sound or size of the Marimba?",
+    "option1": "Sounds warmer, deeper, and mellower than a xylophone",
+    "option2": "Plays a wide, mellow, glowing midrange sound",
+    "option3": "Has a snappy, bright, twangy tone",
+    "option4": "Plays bright, crisp, playful high notes",
+    "ans": 1,
+    "definition": "A Marimba sounds warmer, deeper, and mellower than a xylophone, and popular in Latin American folk music and modern percussion ensembles."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Marimba?",
+    "option1": "Works like a portable wind-powered keyboard strapped over the shoulders",
+    "option2": "Hangs long metal resonator tubes underneath each wooden bar",
+    "option3": "Lays out its bars in two rows matching white and black piano keys",
+    "option4": "Has over 12 feet of brass tubing coiled into a circle",
+    "ans": 2,
+    "definition": "You can spot a Marimba because it hangs long metal resonator tubes underneath each wooden bar."
+  },
+  {
+    "question": "Which musical instrument popular in Latin American folk music and modern percussion ensembles?",
+    "option1": "Oboe",
+    "option2": "Xylophone",
+    "option3": "Marimba",
+    "option4": "Cello",
+    "ans": 3,
+    "definition": "The Marimba (Percussion) popular in Latin American folk music and modern percussion ensembles."
+  },
+  {
+    "question": "Which instrument family does the Tabla belong to?",
+    "option1": "Keyboard family",
+    "option2": "String family",
+    "option3": "Brass family",
+    "option4": "Percussion family",
+    "ans": 4,
+    "definition": "The Tabla belongs to the Percussion family and is played by tapping intricate finger and palm strokes on two upright hand drums."
+  },
+  {
+    "question": "How does a musician produce sound on a Tabla?",
+    "option1": "Tapping intricate finger and palm strokes on two upright hand drums",
+    "option2": "Striking calfskin or plastic heads stretched over big copper bowls with mallets",
+    "option3": "Holding the tube sideways and blowing air smoothly across an oval hole",
+    "option4": "Buzzing lips into a small cup mouthpiece and pressing three piston valves",
+    "ans": 1,
+    "definition": "Musicians play the Tabla by tapping intricate finger and palm strokes on two upright hand drums."
+  },
+  {
+    "question": "Which description matches the sound or size of the Tabla?",
+    "option1": "The highest-pitched standard orchestral brass instrument",
+    "option2": "Pairs a tuned high wooden drum (dayan) with a deep metal bass drum (bayan)",
+    "option3": "The smallest and highest-pitched member of the orchestral string family",
+    "option4": "Can be tuned cleanly to specific bass pitches using foot pedals",
+    "ans": 2,
+    "definition": "A Tabla pairs a tuned high wooden drum (dayan) with a deep metal bass drum (bayan), and essential for rhythm cycles (taal) in North Indian and Pakistani classical music."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Tabla?",
+    "option1": "Uses a circular drum-like stretched head as its body",
+    "option2": "Stands around six feet tall and anchors both classical orchestras and jazz bands",
+    "option3": "Has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics",
+    "option4": "Looks like a tall folded wooden pipe taller than four feet",
+    "ans": 3,
+    "definition": "You can spot a Tabla because it has a dark circular spot (syahi) in the center of each head to produce bell-like harmonics."
+  },
+  {
+    "question": "Which musical instrument essential for rhythm cycles (taal) in North Indian and Pakistani classical music?",
+    "option1": "Clarinet",
+    "option2": "Sitar",
+    "option3": "Violin",
+    "option4": "Tabla",
+    "ans": 4,
+    "definition": "The Tabla (Percussion) essential for rhythm cycles (taal) in North Indian and Pakistani classical music."
+  },
+  {
+    "question": "Which instrument family does the Piano belong to?",
+    "option1": "Keyboard family",
+    "option2": "Woodwind family",
+    "option3": "Brass family",
+    "option4": "String family",
+    "ans": 1,
+    "definition": "The Piano belongs to the Keyboard family and is played by pressing 88 keys that trigger felt-covered hammers inside to strike metal strings."
+  },
+  {
+    "question": "How does a musician produce sound on a Piano?",
+    "option1": "Tapping intricate finger and palm strokes on two upright hand drums",
+    "option2": "Pressing 88 keys that trigger felt-covered hammers inside to strike metal strings",
+    "option3": "Buzzing lips into a funnel mouthpiece with rotary valves and a hand in the bell",
+    "option4": "Striking the top drumhead with wooden drumsticks",
+    "ans": 2,
+    "definition": "Musicians play the Piano by pressing 88 keys that trigger felt-covered hammers inside to strike metal strings."
+  },
+  {
+    "question": "Which description matches the sound or size of the Piano?",
+    "option1": "Makes a clear, focused, expressive soprano sound",
+    "option2": "Produces a light, cheerful, sunny high-pitched sound",
+    "option3": "Spans nearly every pitch used in an orchestra",
+    "option4": "Produces a resonant, buzzing, expressive sound",
+    "ans": 3,
+    "definition": "A Piano spans nearly every pitch used in an orchestra, and can play melody and harmony at the exact same time."
+  },
+  {
+    "question": "Which physical feature helps you recognize a Piano?",
+    "option1": "Works like a portable wind-powered keyboard strapped over the shoulders",
+    "option2": "Rests across the player's lap with a giant upward-pointing bell",
+    "option3": "Rests neatly under the player's chin on the left shoulder",
+    "option4": "Has foot pedals for sustaining sound and softening tone",
+    "ans": 4,
+    "definition": "You can spot a Piano because it has foot pedals for sustaining sound and softening tone."
+  },
+  {
+    "question": "Which musical instrument can play melody and harmony at the exact same time?",
+    "option1": "Piano",
+    "option2": "Marimba",
+    "option3": "Saxophone",
+    "option4": "Oboe",
+    "ans": 1,
+    "definition": "The Piano (Keyboard) can play melody and harmony at the exact same time."
+  },
+  {
+    "question": "Which instrument family does the Accordion belong to?",
+    "option1": "Woodwind family",
+    "option2": "Keyboard family",
+    "option3": "String family",
+    "option4": "Percussion family",
+    "ans": 2,
+    "definition": "The Accordion belongs to the Keyboard family and is played by pumping pleated bellows in and out while pressing keys and bass buttons."
+  },
+  {
+    "question": "How does a musician produce sound on an Accordion?",
+    "option1": "Plucking four or five strings quickly with fingerpicks",
+    "option2": "Plucking main metal strings with a wire plectrum (mizrab) worn on the finger",
+    "option3": "Pumping pleated bellows in and out while pressing keys and bass buttons",
+    "option4": "Blowing through a tiny double reed made of two bound pieces of cane",
+    "ans": 3,
+    "definition": "Musicians play the Accordion by pumping pleated bellows in and out while pressing keys and bass buttons."
+  },
+  {
+    "question": "Which description matches the sound or size of the Accordion?",
+    "option1": "Creates a booming, deep thud you can almost feel in your chest",
+    "option2": "Plays a wide, mellow, glowing midrange sound",
+    "option3": "Pairs a tuned high wooden drum (dayan) with a deep metal bass drum (bayan)",
+    "option4": "Creates a lively, reedy, full-chord sound",
+    "ans": 4,
+    "definition": "An Accordion creates a lively, reedy, full-chord sound, and heard in folk dances, polkas, tangos, and French street music."
+  },
+  {
+    "question": "Which physical feature helps you recognize an Accordion?",
+    "option1": "Works like a portable wind-powered keyboard strapped over the shoulders",
+    "option2": "Has a conical wooden body and gives the tuning 'A' to the orchestra",
+    "option3": "Has foot pedals for sustaining sound and softening tone",
+    "option4": "Can glide smoothly between pitches (glissando) with its slide",
+    "ans": 1,
+    "definition": "You can spot an Accordion because it works like a portable wind-powered keyboard strapped over the shoulders."
+  },
+  {
+    "question": "Which musical instrument heard in folk dances, polkas, tangos, and French street music?",
+    "option1": "Banjo",
+    "option2": "Accordion",
+    "option3": "Marimba",
+    "option4": "Snare Drum",
+    "ans": 2,
+    "definition": "The Accordion (Keyboard) heard in folk dances, polkas, tangos, and French street music."
+  },
+  {
+    "question": "In music, what term matches the description: \"A long, grand musical work written in multiple movements for a full orchestra\"?",
+    "option1": "Synthesizer",
+    "option2": "Syncopation",
+    "option3": "Symphony",
+    "option4": "Timbre (Tone Color)",
+    "ans": 3,
+    "definition": "Symphony means: A long, grand musical work written in multiple movements for a full orchestra."
+  },
+  {
+    "question": "In music, what term matches the description: \"A piece featuring one solo instrument (like piano or violin) accompanied by an orchestra\"?",
+    "option1": "Forte-piano (fp)",
+    "option2": "Chord",
+    "option3": "Synthesizer",
+    "option4": "Concerto",
+    "ans": 4,
+    "definition": "Concerto means: A piece featuring one solo instrument (like piano or violin) accompanied by an orchestra."
+  },
+  {
+    "question": "In music, what term matches the description: \"A theatrical story told completely through singing, costumes, acting, and orchestra music\"?",
+    "option1": "Opera",
+    "option2": "Anthem",
+    "option3": "Key Signature",
+    "option4": "Scale",
+    "ans": 1,
+    "definition": "Opera means: A theatrical story told completely through singing, costumes, acting, and orchestra music."
+  },
+  {
+    "question": "In music, what term matches the description: \"A soft, calming song meant to soothe young children to sleep\"?",
+    "option1": "Key Signature",
+    "option2": "Lullaby",
+    "option3": "Time Signature",
+    "option4": "Mandolin",
+    "ans": 2,
+    "definition": "Lullaby means: A soft, calming song meant to soothe young children to sleep."
+  },
+  {
+    "question": "In music, what term matches the description: \"A proud, uplifting song representing a nation, team, or shared cause\"?",
+    "option1": "Bagpipes",
+    "option2": "Mandolin",
+    "option3": "Anthem",
+    "option4": "Presto",
+    "ans": 3,
+    "definition": "Anthem means: A proud, uplifting song representing a nation, team, or shared cause."
+  },
+  {
+    "question": "In music, what term matches the description: \"A song that tells a dramatic or heartfelt story from beginning to end\"?",
+    "option1": "Legato",
+    "option2": "Bagpipes",
+    "option3": "Castanets",
+    "option4": "Ballad",
+    "ans": 4,
+    "definition": "Ballad means: A song that tells a dramatic or heartfelt story from beginning to end."
+  },
+  {
+    "question": "In music, what term matches the description: \"A song like 'Row, Row, Row Your Boat' where singers start the exact same tune at different times\"?",
+    "option1": "Round (Canon)",
+    "option2": "Diminuendo (Decrescendo)",
+    "option3": "Pizzicato",
+    "option4": "Tenor",
+    "ans": 1,
+    "definition": "Round (Canon) means: A song like 'Row, Row, Row Your Boat' where singers start the exact same tune at different times."
+  },
+  {
+    "question": "In music, what term matches the description: \"Playing notes very short, crisp, and separated from each other\"?",
+    "option1": "Pizzicato",
+    "option2": "Staccato",
+    "option3": "Ballad",
+    "option4": "Opera",
+    "ans": 2,
+    "definition": "Staccato means: Playing notes very short, crisp, and separated from each other."
+  },
+  {
+    "question": "In music, what term matches the description: \"Playing notes smoothly and connected with no gaps between them\"?",
+    "option1": "Beat",
+    "option2": "Didgeridoo",
+    "option3": "Legato",
+    "option4": "Soundboard",
+    "ans": 3,
+    "definition": "Legato means: Playing notes smoothly and connected with no gaps between them."
+  },
+  {
+    "question": "In music, what term matches the description: \"Gradually getting softer and quieter in volume\"?",
+    "option1": "Panpipes (Pan Flute)",
+    "option2": "Timbre (Tone Color)",
+    "option3": "Reed",
+    "option4": "Diminuendo (Decrescendo)",
+    "ans": 4,
+    "definition": "Diminuendo (Decrescendo) means: Gradually getting softer and quieter in volume."
+  },
+  {
+    "question": "In music, what term matches the description: \"One small boxed section of beats separated by vertical lines on sheet music\"?",
+    "option1": "Measure (Bar)",
+    "option2": "Resonance",
+    "option3": "Beat",
+    "option4": "Pizzicato",
+    "ans": 1,
+    "definition": "Measure (Bar) means: One small boxed section of beats separated by vertical lines on sheet music."
+  },
+  {
+    "question": "In music, what term matches the description: \"The two stacked numbers at the start of music showing how many beats fill each measure\"?",
+    "option1": "Timbre (Tone Color)",
+    "option2": "Time Signature",
+    "option3": "Fermata",
+    "option4": "Opera",
+    "ans": 2,
+    "definition": "Time Signature means: The two stacked numbers at the start of music showing how many beats fill each measure."
+  },
+  {
+    "question": "In music, what term matches the description: \"Sharps or flats placed at the start of a staff telling which scale a song uses\"?",
+    "option1": "Chord",
+    "option2": "Staccato",
+    "option3": "Key Signature",
+    "option4": "Concerto",
+    "ans": 3,
+    "definition": "Key Signature means: Sharps or flats placed at the start of a staff telling which scale a song uses."
+  },
+  {
+    "question": "In music, what term matches the description: \"A ladder of musical notes stepping up or down in order from low to high\"?",
+    "option1": "Panpipes (Pan Flute)",
+    "option2": "Kalimba (Thumb Piano)",
+    "option3": "Largo",
+    "option4": "Scale",
+    "ans": 4,
+    "definition": "Scale means: A ladder of musical notes stepping up or down in order from low to high."
+  },
+  {
+    "question": "In music, what term matches the description: \"Three or more notes played together to build rich harmony\"?",
+    "option1": "Chord",
+    "option2": "Celesta",
+    "option3": "Time Signature",
+    "option4": "Opera",
+    "ans": 1,
+    "definition": "Chord means: Three or more notes played together to build rich harmony."
+  },
+  {
+    "question": "In music, what term matches the description: \"Playing the notes of a chord one after another like rolling up a harp\"?",
+    "option1": "Alto",
+    "option2": "Arpeggio",
+    "option3": "Legato",
+    "option4": "Soundboard",
+    "ans": 2,
+    "definition": "Arpeggio means: Playing the notes of a chord one after another like rolling up a harp."
+  },
+  {
+    "question": "In music, what term matches the description: \"The steady underlying pulse in music that makes you want to tap your foot\"?",
+    "option1": "Kalimba (Thumb Piano)",
+    "option2": "Gong",
+    "option3": "Beat",
+    "option4": "Soprano",
+    "ans": 3,
+    "definition": "Beat means: The steady underlying pulse in music that makes you want to tap your foot."
+  },
+  {
+    "question": "In music, what term matches the description: \"Putting surprise accents on weak beats or off-beats to make rhythm bouncy\"?",
+    "option1": "Acoustic Instrument",
+    "option2": "Anthem",
+    "option3": "Soundboard",
+    "option4": "Syncopation",
+    "ans": 4,
+    "definition": "Syncopation means: Putting surprise accents on weak beats or off-beats to make rhythm bouncy."
+  },
+  {
+    "question": "In music, what term matches the description: \"A gentle, warm shimmer in pitch created by slightly wobbling a finger or voice\"?",
+    "option1": "Vibrato",
+    "option2": "Bagpipes",
+    "option3": "Tuning Fork",
+    "option4": "Bass Voice",
+    "ans": 1,
+    "definition": "Vibrato means: A gentle, warm shimmer in pitch created by slightly wobbling a finger or voice."
+  },
+  {
+    "question": "In music, what term matches the description: \"Plucking a violin or cello string with a finger instead of using the bow\"?",
+    "option1": "Tenor",
+    "option2": "Pizzicato",
+    "option3": "Bagpipes",
+    "option4": "Bass Voice",
+    "ans": 2,
+    "definition": "Pizzicato means: Plucking a violin or cello string with a finger instead of using the bow."
+  },
+  {
+    "question": "In music, what term matches the description: \"Sliding smoothly upward or downward across many notes in one sweep\"?",
+    "option1": "Soprano",
+    "option2": "Tenor",
+    "option3": "Glissando",
+    "option4": "Resonance",
+    "ans": 3,
+    "definition": "Glissando means: Sliding smoothly upward or downward across many notes in one sweep."
+  },
+  {
+    "question": "In music, what term matches the description: \"A U-shaped steel prong that rings at one exact pitch when tapped\"?",
+    "option1": "Vibrato",
+    "option2": "Acoustics",
+    "option3": "Bass Voice",
+    "option4": "Tuning Fork",
+    "ans": 4,
+    "definition": "Tuning Fork means: A U-shaped steel prong that rings at one exact pitch when tapped."
+  },
+  {
+    "question": "In music, what term matches the description: \"The science of how sound waves travel and echo inside a room or concert hall\"?",
+    "option1": "Acoustics",
+    "option2": "Diminuendo (Decrescendo)",
+    "option3": "Panpipes (Pan Flute)",
+    "option4": "Mute",
+    "ans": 1,
+    "definition": "Acoustics means: The science of how sound waves travel and echo inside a room or concert hall."
+  },
+  {
+    "question": "In music, what term matches the description: \"The unique sound quality that lets you tell a flute apart from a trumpet on the exact same note\"?",
+    "option1": "Syncopation",
+    "option2": "Timbre (Tone Color)",
+    "option3": "Bagpipes",
+    "option4": "Opera",
+    "ans": 2,
+    "definition": "Timbre (Tone Color) means: The unique sound quality that lets you tell a flute apart from a trumpet on the exact same note."
+  },
+  {
+    "question": "In music, what term matches the description: \"A small clamp attached to a guitar neck to raise the pitch of all open strings\"?",
+    "option1": "Scale",
+    "option2": "Diminuendo (Decrescendo)",
+    "option3": "Capo",
+    "option4": "Steelpan (Steel Drum)",
+    "ans": 3,
+    "definition": "Capo means: A small clamp attached to a guitar neck to raise the pitch of all open strings."
+  },
+  {
+    "question": "In music, what term matches the description: \"A small flat triangle held between fingers to pluck guitar or mandolin strings\"?",
+    "option1": "Syncopation",
+    "option2": "Celesta",
+    "option3": "Panpipes (Pan Flute)",
+    "option4": "Pick (Plectrum)",
+    "ans": 4,
+    "definition": "Pick (Plectrum) means: A small flat triangle held between fingers to pluck guitar or mandolin strings."
+  },
+  {
+    "question": "In music, what term matches the description: \"A thin shaved strip of cane that vibrates rapidly when blown on a clarinet, oboe, or saxophone\"?",
+    "option1": "Reed",
+    "option2": "Key Signature",
+    "option3": "Beat",
+    "option4": "Diminuendo (Decrescendo)",
+    "ans": 1,
+    "definition": "Reed means: A thin shaved strip of cane that vibrates rapidly when blown on a clarinet, oboe, or saxophone."
+  },
+  {
+    "question": "In music, what term matches the description: \"A device placed on a trumpet bell or violin bridge to soften and change its sound\"?",
+    "option1": "Concerto",
+    "option2": "Mute",
+    "option3": "Chord",
+    "option4": "Presto",
+    "ans": 2,
+    "definition": "Mute means: A device placed on a trumpet bell or violin bridge to soften and change its sound."
+  },
+  {
+    "question": "In music, what term matches the description: \"The resonant wooden surface on a piano or guitar that amplifies string vibrations\"?",
+    "option1": "Fermata",
+    "option2": "Bagpipes",
+    "option3": "Soundboard",
+    "option4": "Reed",
+    "ans": 3,
+    "definition": "Soundboard means: The resonant wooden surface on a piano or guitar that amplifies string vibrations."
+  },
+  {
+    "question": "In music, what term matches the description: \"When vibrations bounce inside a hollow body (like a guitar or drum) to sound louder and fuller\"?",
+    "option1": "Acoustic Instrument",
+    "option2": "Chord",
+    "option3": "Andante",
+    "option4": "Resonance",
+    "ans": 4,
+    "definition": "Resonance means: When vibrations bounce inside a hollow body (like a guitar or drum) to sound louder and fuller."
+  },
+  {
+    "question": "In music, what term matches the description: \"The highest female or treble singing voice range\"?",
+    "option1": "Soprano",
+    "option2": "Chord",
+    "option3": "Concerto",
+    "option4": "Acoustics",
+    "ans": 1,
+    "definition": "Soprano means: The highest female or treble singing voice range."
+  },
+  {
+    "question": "In music, what term matches the description: \"The lower female singing voice range sitting just below soprano\"?",
+    "option1": "Lullaby",
+    "option2": "Alto",
+    "option3": "Forte-piano (fp)",
+    "option4": "Andante",
+    "ans": 2,
+    "definition": "Alto means: The lower female singing voice range sitting just below soprano."
+  },
+  {
+    "question": "In music, what term matches the description: \"The higher adult male singing voice range\"?",
+    "option1": "Diminuendo (Decrescendo)",
+    "option2": "Kalimba (Thumb Piano)",
+    "option3": "Tenor",
+    "option4": "Staccato",
+    "ans": 3,
+    "definition": "Tenor means: The higher adult male singing voice range."
+  },
+  {
+    "question": "In music, what term matches the description: \"The deepest, lowest adult male singing voice range\"?",
+    "option1": "Kalimba (Thumb Piano)",
+    "option2": "Legato",
+    "option3": "Presto",
+    "option4": "Bass Voice",
+    "ans": 4,
+    "definition": "Bass Voice means: The deepest, lowest adult male singing voice range."
+  },
+  {
+    "question": "In music, what term matches the description: \"A curved symbol with a dot telling musicians to hold a note longer than usual\"?",
+    "option1": "Fermata",
+    "option2": "Opera",
+    "option3": "Concerto",
+    "option4": "Anthem",
+    "ans": 1,
+    "definition": "Fermata means: A curved symbol with a dot telling musicians to hold a note longer than usual."
+  },
+  {
+    "question": "In music, what term matches the description: \"A very slow, broad, stately musical tempo\"?",
+    "option1": "Fermata",
+    "option2": "Largo",
+    "option3": "Beat",
+    "option4": "Pick (Plectrum)",
+    "ans": 2,
+    "definition": "Largo means: A very slow, broad, stately musical tempo."
+  },
+  {
+    "question": "In music, what term matches the description: \"An exciting, super-fast musical tempo\"?",
+    "option1": "Acoustics",
+    "option2": "Symphony",
+    "option3": "Presto",
+    "option4": "Piccolo Snare / Fife",
+    "ans": 3,
+    "definition": "Presto means: An exciting, super-fast musical tempo."
+  },
+  {
+    "question": "In music, what term matches the description: \"A relaxed, steady 'walking pace' musical tempo\"?",
+    "option1": "Gong",
+    "option2": "Staccato",
+    "option3": "Forte-piano (fp)",
+    "option4": "Andante",
+    "ans": 4,
+    "definition": "Andante means: A relaxed, steady 'walking pace' musical tempo."
+  },
+  {
+    "question": "In music, what term matches the description: \"Playing a sudden loud accent followed immediately by quiet softness\"?",
+    "option1": "Forte-piano (fp)",
+    "option2": "Staccato",
+    "option3": "Castanets",
+    "option4": "Lullaby",
+    "ans": 1,
+    "definition": "Forte-piano (fp) means: Playing a sudden loud accent followed immediately by quiet softness."
+  },
+  {
+    "question": "In music, what term matches the description: \"An instrument that makes natural sound through air and wood without needing electricity\"?",
+    "option1": "Largo",
+    "option2": "Acoustic Instrument",
+    "option3": "Kalimba (Thumb Piano)",
+    "option4": "Mute",
+    "ans": 2,
+    "definition": "Acoustic Instrument means: An instrument that makes natural sound through air and wood without needing electricity."
+  },
+  {
+    "question": "In music, what term matches the description: \"An electronic keyboard instrument that shapes electric waves to imitate instruments or invent new sounds\"?",
+    "option1": "Soprano",
+    "option2": "Measure (Bar)",
+    "option3": "Synthesizer",
+    "option4": "Symphony",
+    "ans": 3,
+    "definition": "Synthesizer means: An electronic keyboard instrument that shapes electric waves to imitate instruments or invent new sounds."
+  },
+  {
+    "question": "In music, what term matches the description: \"A goblet-shaped West African hand drum played with bare hands\"?",
+    "option1": "Anthem",
+    "option2": "Measure (Bar)",
+    "option3": "Mandolin",
+    "option4": "Djembe",
+    "ans": 4,
+    "definition": "Djembe means: A goblet-shaped West African hand drum played with bare hands."
+  },
+  {
+    "question": "In music, what term matches the description: \"A long hollow wooden wind instrument from Indigenous Australians played with vibrating lips\"?",
+    "option1": "Didgeridoo",
+    "option2": "Piccolo Snare / Fife",
+    "option3": "Castanets",
+    "option4": "Arpeggio",
+    "ans": 1,
+    "definition": "Didgeridoo means: A long hollow wooden wind instrument from Indigenous Australians played with vibrating lips."
+  },
+  {
+    "question": "In music, what term matches the description: \"A traditional Scottish wind instrument using an air bag under the arm and multiple reed pipes\"?",
+    "option1": "Fermata",
+    "option2": "Bagpipes",
+    "option3": "Alto",
+    "option4": "Measure (Bar)",
+    "ans": 2,
+    "definition": "Bagpipes means: A traditional Scottish wind instrument using an air bag under the arm and multiple reed pipes."
+  },
+  {
+    "question": "In music, what term matches the description: \"A row of graduated hollow bamboo or reed tubes blown across the top like bottles\"?",
+    "option1": "Capo",
+    "option2": "Largo",
+    "option3": "Panpipes (Pan Flute)",
+    "option4": "Lullaby",
+    "ans": 3,
+    "definition": "Panpipes (Pan Flute) means: A row of graduated hollow bamboo or reed tubes blown across the top like bottles."
+  },
+  {
+    "question": "In music, what term matches the description: \"Pair of small shell-shaped wooden clappers clicked together by hand in Spanish music and dance\"?",
+    "option1": "Reed",
+    "option2": "Acoustics",
+    "option3": "Mandolin",
+    "option4": "Castanets",
+    "ans": 4,
+    "definition": "Castanets means: Pair of small shell-shaped wooden clappers clicked together by hand in Spanish music and dance."
+  },
+  {
+    "question": "In music, what term matches the description: \"A tuned melodic percussion instrument from Trinidad and Tobago crafted from metal oil drums\"?",
+    "option1": "Steelpan (Steel Drum)",
+    "option2": "Acoustics",
+    "option3": "Celesta",
+    "option4": "Reed",
+    "ans": 1,
+    "definition": "Steelpan (Steel Drum) means: A tuned melodic percussion instrument from Trinidad and Tobago crafted from metal oil drums."
+  },
+  {
+    "question": "In music, what term matches the description: \"An African handheld instrument with tuned metal tines plucked by both thumbs\"?",
+    "option1": "Diminuendo (Decrescendo)",
+    "option2": "Kalimba (Thumb Piano)",
+    "option3": "Vibrato",
+    "option4": "Panpipes (Pan Flute)",
+    "ans": 2,
+    "definition": "Kalimba (Thumb Piano) means: An African handheld instrument with tuned metal tines plucked by both thumbs."
+  }
+]

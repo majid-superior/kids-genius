@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which animal is known as the King of the Jungle?",
+    "option1": "Elephant",
+    "option2": "Tiger",
+    "option3": "Lion",
+    "option4": "Bear",
+    "ans": 3,
+    "definition": "The lion is often called the King of the Jungle due to its strength and leadership in the wild."
+  },
+  {
+    "question": "Which is the fastest land animal?",
+    "option1": "Tiger",
+    "option2": "Horse",
+    "option3": "Cheetah",
+    "option4": "Leopard",
+    "ans": 3,
+    "definition": "The cheetah is the fastest land animal, running up to 120 km/h."
+  },
+  {
+    "question": "What do bees produce?",
+    "option1": "Milk",
+    "option2": "Honey",
+    "option3": "Juice",
+    "option4": "Water",
+    "ans": 2,
+    "definition": "Bees produce honey from the nectar of flowers."
+  },
+  {
+    "question": "Which is the largest mammal in the world?",
+    "option1": "Elephant",
+    "option2": "Blue Whale",
+    "option3": "Giraffe",
+    "option4": "Shark",
+    "ans": 2,
+    "definition": "The Blue Whale is the largest mammal and lives in the ocean."
+  },
+  {
+    "question": "Which animal gives us wool?",
+    "option1": "Goat",
+    "option2": "Sheep",
+    "option3": "Cow",
+    "option4": "Camel",
+    "ans": 2,
+    "definition": "Sheep give us wool, which is used to make warm clothes."
+  },
+  {
+    "question": "How many legs does a spider have?",
+    "option1": "6",
+    "option2": "8",
+    "option3": "10",
+    "option4": "12",
+    "ans": 2,
+    "definition": "A spider has 8 legs, which makes it different from insects that have 6."
+  },
+  {
+    "question": "Which is the largest bird in the world?",
+    "option1": "Eagle",
+    "option2": "Ostrich",
+    "option3": "Peacock",
+    "option4": "Parrot",
+    "ans": 2,
+    "definition": "The ostrich is the largest bird and cannot fly but runs very fast."
+  },
+  {
+    "question": "Which is the smallest bird in the world?",
+    "option1": "Sparrow",
+    "option2": "Hummingbird",
+    "option3": "Pigeon",
+    "option4": "Swallow",
+    "ans": 2,
+    "definition": "The hummingbird is the smallest bird in the world and can fly backward."
+  },
+  {
+    "question": "Which is the largest land animal?",
+    "option1": "Elephant",
+    "option2": "Giraffe",
+    "option3": "Hippopotamus",
+    "option4": "Rhino",
+    "ans": 1,
+    "definition": "The elephant is the largest land animal, known for its trunk and tusks."
+  },
+  {
+    "question": "Which bird can imitate human speech?",
+    "option1": "Sparrow",
+    "option2": "Parrot",
+    "option3": "Crow",
+    "option4": "Peacock",
+    "ans": 2,
+    "definition": "Parrots can imitate human speech and sounds."
+  },
+  {
+    "question": "Which animal is called the Ship of the Desert?",
+    "option1": "Horse",
+    "option2": "Camel",
+    "option3": "Donkey",
+    "option4": "Elephant",
+    "ans": 2,
+    "definition": "The camel is called the Ship of the Desert because it can travel long distances without water."
+  },
+  {
+    "question": "What is a baby kangaroo called?",
+    "option1": "Cygnet",
+    "option2": "Fawn",
+    "option3": "Tadpole",
+    "option4": "Joey",
+    "ans": 4,
+    "definition": "A baby kangaroo is called a joey and grows inside its mother's pouch."
+  },
+  {
+    "question": "What is a baby deer called?",
+    "option1": "Fawn",
+    "option2": "Piglet",
+    "option3": "Joey",
+    "option4": "Duckling",
+    "ans": 1,
+    "definition": "A baby deer is called a fawn, and many fawns are born with white spots for camouflage."
+  },
+  {
+    "question": "What is a baby frog called?",
+    "option1": "Lamb",
+    "option2": "Chick",
+    "option3": "Fawn",
+    "option4": "Tadpole",
+    "ans": 4,
+    "definition": "A baby frog hatches from an egg in water as a swimming tadpole with gills and a tail."
+  },
+  {
+    "question": "What is a baby swan called?",
+    "option1": "Cygnet",
+    "option2": "Eaglet",
+    "option3": "Owlet",
+    "option4": "Gosling",
+    "ans": 1,
+    "definition": "A baby swan is called a cygnet and often rides on its parent's back in the water."
+  },
+  {
+    "question": "What is a baby goose called?",
+    "option1": "Piglet",
+    "option2": "Cygnet",
+    "option3": "Foal",
+    "option4": "Gosling",
+    "ans": 4,
+    "definition": "A baby goose is called a gosling and is covered in soft yellow-gray down feathers."
+  },
+  {
+    "question": "What is a baby horse called?",
+    "option1": "Cub",
+    "option2": "Lamb",
+    "option3": "Foal",
+    "option4": "Calf",
+    "ans": 3,
+    "definition": "A baby horse is called a foal and can stand up and walk shortly after birth."
+  },
+  {
+    "question": "What is a baby sheep called?",
+    "option1": "Poult",
+    "option2": "Fawn",
+    "option3": "Lamb",
+    "option4": "Kid",
+    "ans": 3,
+    "definition": "A baby sheep is called a lamb and stays close to its mother ewe."
+  },
+  {
+    "question": "What is a baby goat called?",
+    "option1": "Kid",
+    "option2": "Joey",
+    "option3": "Lamb",
+    "option4": "Calf",
+    "ans": 1,
+    "definition": "A baby goat is called a kid and loves jumping and climbing from a very young age."
+  },
+  {
+    "question": "What is a baby pig called?",
+    "option1": "Gosling",
+    "option2": "Fawn",
+    "option3": "Cub",
+    "option4": "Piglet",
+    "ans": 4,
+    "definition": "A baby pig is called a piglet and uses its keen sense of smell right away."
+  },
+  {
+    "question": "What is a baby owl called?",
+    "option1": "Eaglet",
+    "option2": "Duckling",
+    "option3": "Cygnet",
+    "option4": "Owlet",
+    "ans": 4,
+    "definition": "A baby owl is called an owlet and grows downy feathers before learning to fly."
+  },
+  {
+    "question": "What is a baby eagle called?",
+    "option1": "Eaglet",
+    "option2": "Poult",
+    "option3": "Owlet",
+    "option4": "Gosling",
+    "ans": 1,
+    "definition": "A baby eagle is called an eaglet and grows up inside a huge nest high in a tree or cliff."
+  },
+  {
+    "question": "What is a baby hedgehog called?",
+    "option1": "Fawn",
+    "option2": "Tadpole",
+    "option3": "Hoglet",
+    "option4": "Kit",
+    "ans": 3,
+    "definition": "A baby hedgehog is called a hoglet and is born with soft spines that harden later."
+  },
+  {
+    "question": "What is a baby hare called?",
+    "option1": "Joey",
+    "option2": "Cygnet",
+    "option3": "Leveret",
+    "option4": "Foal",
+    "ans": 3,
+    "definition": "A baby hare is called a leveret and is born furry with its eyes already open."
+  },
+  {
+    "question": "What is a baby platypus called?",
+    "option1": "Tadpole",
+    "option2": "Chick",
+    "option3": "Lamb",
+    "option4": "Puggle",
+    "ans": 4,
+    "definition": "A baby platypus (and baby echidna) is nicknamed a puggle after hatching from an egg."
+  },
+  {
+    "question": "What is a baby turkey called?",
+    "option1": "Poult",
+    "option2": "Kid",
+    "option3": "Cygnet",
+    "option4": "Duckling",
+    "ans": 1,
+    "definition": "A baby turkey is called a poult and quickly learns to peck for insects and seeds."
+  },
+  {
+    "question": "What is a baby fish called?",
+    "option1": "Tadpole",
+    "option2": "Joey",
+    "option3": "Fry",
+    "option4": "Eaglet",
+    "ans": 3,
+    "definition": "Newly hatched baby fish that can swim and feed on their own are called fry."
+  },
+  {
+    "question": "What is a baby bear called?",
+    "option1": "Cub",
+    "option2": "Lamb",
+    "option3": "Foal",
+    "option4": "Fawn",
+    "ans": 1,
+    "definition": "A baby bear is called a cub and is born tiny and blind inside its mother's winter den."
+  },
+  {
+    "question": "What is a baby elephant called?",
+    "option1": "Cub",
+    "option2": "Foal",
+    "option3": "Kid",
+    "option4": "Calf",
+    "ans": 4,
+    "definition": "A baby elephant is called a calf and already weighs around 90 to 120 kilograms at birth."
+  },
+  {
+    "question": "What is a baby seal called?",
+    "option1": "Calf",
+    "option2": "Foal",
+    "option3": "Pup",
+    "option4": "Kid",
+    "ans": 3,
+    "definition": "A baby seal is called a pup and has a thick coat or blubber layer to keep warm."
+  },
+  {
+    "question": "What is a baby butterfly called?",
+    "option1": "Hoglet",
+    "option2": "Tadpole",
+    "option3": "Fry",
+    "option4": "Caterpillar",
+    "ans": 4,
+    "definition": "A baby butterfly hatches as a caterpillar (larva) that eats leaves before forming a chrysalis."
+  },
+  {
+    "question": "What is a baby duck called?",
+    "option1": "Duckling",
+    "option2": "Owlet",
+    "option3": "Cygnet",
+    "option4": "Eaglet",
+    "ans": 1,
+    "definition": "A baby duck is called a duckling and can swim soon after its fluffy feathers dry."
+  },
+  {
+    "question": "What is a baby wolf called?",
+    "option1": "Joey",
+    "option2": "Calf",
+    "option3": "Fawn",
+    "option4": "Pup",
+    "ans": 4,
+    "definition": "A baby wolf is called a pup and is cared for by the entire wolf pack."
+  },
+  {
+    "question": "What is a baby whale called?",
+    "option1": "Pup",
+    "option2": "Calf",
+    "option3": "Foal",
+    "option4": "Cub",
+    "ans": 2,
+    "definition": "A baby whale is called a calf and drinks rich milk from its mother underwater."
+  },
+  {
+    "question": "What is a baby zebra called?",
+    "option1": "Cub",
+    "option2": "Kid",
+    "option3": "Foal",
+    "option4": "Piglet",
+    "ans": 3,
+    "definition": "A baby zebra is called a foal and learns to recognize its mother's unique stripe pattern."
+  },
+  {
+    "question": "What is a baby lion called?",
+    "option1": "Cub",
+    "option2": "Calf",
+    "option3": "Lamb",
+    "option4": "Foal",
+    "ans": 1,
+    "definition": "A baby lion is called a cub and plays with other cubs in the pride to practice hunting skills."
+  },
+  {
+    "question": "What is a baby fox called?",
+    "option1": "Lamb",
+    "option2": "Foal",
+    "option3": "Kit",
+    "option4": "Cygnet",
+    "ans": 3,
+    "definition": "A baby fox is commonly called a kit (or cub) and stays safely inside an underground den."
+  },
+  {
+    "question": "What is a baby chicken called?",
+    "option1": "Owlet",
+    "option2": "Gosling",
+    "option3": "Duckling",
+    "option4": "Chick",
+    "ans": 4,
+    "definition": "A baby chicken is called a chick and breaks out of its eggshell using a tiny egg tooth."
+  },
+  {
+    "question": "What is a baby eel called?",
+    "option1": "Fawn",
+    "option2": "Elver",
+    "option3": "Joey",
+    "option4": "Cub",
+    "ans": 2,
+    "definition": "A young eel migrating up rivers from the sea is called an elver."
+  },
+  {
+    "question": "What is a group of lions commonly called?",
+    "option1": "Pride",
+    "option2": "Herd",
+    "option3": "Gaggle",
+    "option4": "Pack",
+    "ans": 1,
+    "definition": "A family group of lions living and hunting together is called a pride."
+  },
+  {
+    "question": "What is a group of wolves commonly called?",
+    "option1": "Pack",
+    "option2": "Pod",
+    "option3": "Swarm",
+    "option4": "Pride",
+    "ans": 1,
+    "definition": "Wolves live and hunt cooperatively in a family group called a pack."
+  },
+  {
+    "question": "What is a group of elephants commonly called?",
+    "option1": "Flock",
+    "option2": "Pride",
+    "option3": "Herd",
+    "option4": "Murder",
+    "ans": 3,
+    "definition": "Elephants travel in close family groups led by an older female, called a herd."
+  },
+  {
+    "question": "What is a group of dolphins commonly called?",
+    "option1": "Pack",
+    "option2": "Herd",
+    "option3": "Gaggle",
+    "option4": "Pod",
+    "ans": 4,
+    "definition": "Dolphins swim, play, and hunt together in social groups called pods."
+  },
+  {
+    "question": "What is a group of fish commonly called?",
+    "option1": "Tower",
+    "option2": "School",
+    "option3": "Troop",
+    "option4": "Pride",
+    "ans": 2,
+    "definition": "A large group of fish swimming together in the same direction is called a school."
+  },
+  {
+    "question": "What is a group of geese commonly called?",
+    "option1": "Pack",
+    "option2": "Troop",
+    "option3": "Gaggle",
+    "option4": "Pride",
+    "ans": 3,
+    "definition": "A group of geese on the ground or water is called a gaggle."
+  },
+  {
+    "question": "What is a group of owls commonly called?",
+    "option1": "Herd",
+    "option2": "Parliament",
+    "option3": "Murder",
+    "option4": "School",
+    "ans": 2,
+    "definition": "A group of owls is famously called a parliament."
+  },
+  {
+    "question": "What is a group of crows commonly called?",
+    "option1": "Pride",
+    "option2": "Pod",
+    "option3": "Parliament",
+    "option4": "Murder",
+    "ans": 4,
+    "definition": "A group of crows is traditionally called a murder."
+  },
+  {
+    "question": "What is a group of bees commonly called?",
+    "option1": "Swarm",
+    "option2": "Tower",
+    "option3": "Herd",
+    "option4": "Pack",
+    "ans": 1,
+    "definition": "A large moving group of bees traveling with a queen is called a swarm."
+  },
+  {
+    "question": "What is a group of ants commonly called?",
+    "option1": "Pride",
+    "option2": "Pod",
+    "option3": "Gaggle",
+    "option4": "Colony",
+    "ans": 4,
+    "definition": "Thousands of ants living and working together in a nest form a colony."
+  },
+  {
+    "question": "What is a group of monkeys commonly called?",
+    "option1": "School",
+    "option2": "Troop",
+    "option3": "Gaggle",
+    "option4": "Pod",
+    "ans": 2,
+    "definition": "A group of monkeys living and foraging together is called a troop."
+  },
+  {
+    "question": "What is a group of giraffes commonly called?",
+    "option1": "Murder",
+    "option2": "Swarm",
+    "option3": "Tower",
+    "option4": "Pack",
+    "ans": 3,
+    "definition": "Because they are so tall, a group of giraffes is called a tower."
+  },
+  {
+    "question": "What is a group of rhinoceroses commonly called?",
+    "option1": "Crash",
+    "option2": "Swarm",
+    "option3": "School",
+    "option4": "Parliament",
+    "ans": 1,
+    "definition": "A group of heavy rhinoceroses is called a crash."
+  },
+  {
+    "question": "What is a group of zebras commonly called?",
+    "option1": "Pod",
+    "option2": "Dazzle",
+    "option3": "Swarm",
+    "option4": "Murder",
+    "ans": 2,
+    "definition": "A group of striped zebras is called a dazzle because their stripes confuse predators."
+  },
+  {
+    "question": "What is a group of penguins commonly called?",
+    "option1": "Pride",
+    "option2": "Tower",
+    "option3": "Pack",
+    "option4": "Colony",
+    "ans": 4,
+    "definition": "Large groups of penguins nesting together on ice or rocky shores form a colony."
+  },
+  {
+    "question": "What is a group of flamingos commonly called?",
+    "option1": "Pack",
+    "option2": "Crash",
+    "option3": "Flamboyance",
+    "option4": "Murder",
+    "ans": 3,
+    "definition": "A bright pink group of flamingos standing together is called a flamboyance."
+  },
+  {
+    "question": "What is a group of kangaroos commonly called?",
+    "option1": "Mob",
+    "option2": "Swarm",
+    "option3": "Pod",
+    "option4": "Parliament",
+    "ans": 1,
+    "definition": "A group of kangaroos grazing together in Australia is called a mob."
+  },
+  {
+    "question": "What is a group of jellyfish commonly called?",
+    "option1": "Pride",
+    "option2": "Herd",
+    "option3": "Smack",
+    "option4": "Pack",
+    "ans": 3,
+    "definition": "A large group of jellyfish floating together in the ocean is called a smack."
+  },
+  {
+    "question": "What is a group of sharks commonly called?",
+    "option1": "Shiver",
+    "option2": "Gaggle",
+    "option3": "Flock",
+    "option4": "Tower",
+    "ans": 1,
+    "definition": "A group of sharks swimming together is called a shiver."
+  },
+  {
+    "question": "What is a group of bats commonly called?",
+    "option1": "Dazzle",
+    "option2": "Pride",
+    "option3": "Gaggle",
+    "option4": "Colony",
+    "ans": 4,
+    "definition": "Bats roosting together upside down in caves or trees form a colony."
+  },
+  {
+    "question": "What is a group of cheetahs commonly called?",
+    "option1": "Smack",
+    "option2": "Coalition",
+    "option3": "School",
+    "option4": "Gaggle",
+    "ans": 2,
+    "definition": "A small group of male cheetahs that hunt together is called a coalition."
+  },
+  {
+    "question": "What is a group of bears commonly called?",
+    "option1": "Flock",
+    "option2": "Sleuth",
+    "option3": "School",
+    "option4": "Pod",
+    "ans": 2,
+    "definition": "A group of bears is traditionally called a sleuth."
+  },
+  {
+    "question": "What is a group of cats commonly called?",
+    "option1": "Herd",
+    "option2": "Pack",
+    "option3": "School",
+    "option4": "Clowder",
+    "ans": 4,
+    "definition": "A group of house cats is called a clowder."
+  },
+  {
+    "question": "What is a group of otters commonly called?",
+    "option1": "Murder",
+    "option2": "Tower",
+    "option3": "Raft",
+    "option4": "Swarm",
+    "ans": 3,
+    "definition": "Sea otters floating together on their backs in the water are called a raft."
+  },
+  {
+    "question": "What is a group of hippopotamuses commonly called?",
+    "option1": "Bloat",
+    "option2": "Swarm",
+    "option3": "Murder",
+    "option4": "Flock",
+    "ans": 1,
+    "definition": "A group of hippos resting together in a river is called a bloat."
+  },
+  {
+    "question": "Which sound is a horse famous for making?",
+    "option1": "Neigh",
+    "option2": "Roar",
+    "option3": "Croak",
+    "option4": "Hoot",
+    "ans": 1,
+    "definition": "Horses make a neighing or whinnying sound to greet or call other horses."
+  },
+  {
+    "question": "Which sound is a frog famous for making?",
+    "option1": "Trumpet",
+    "option2": "Croak",
+    "option3": "Bleat",
+    "option4": "Howl",
+    "ans": 2,
+    "definition": "Frogs croak or ribbit by pushing air across vocal sacs in their throats."
+  },
+  {
+    "question": "Which sound is a elephant famous for making?",
+    "option1": "Neigh",
+    "option2": "Hiss",
+    "option3": "Trumpet",
+    "option4": "Purr",
+    "ans": 3,
+    "definition": "Elephants blow air loudly through their long trunks to make a trumpeting sound."
+  },
+  {
+    "question": "Which sound is a owl famous for making?",
+    "option1": "Oink",
+    "option2": "Moo",
+    "option3": "Bark",
+    "option4": "Hoot",
+    "ans": 4,
+    "definition": "Many owls hoot softly at night to mark their territory and call to mates."
+  },
+  {
+    "question": "Which sound is a wolf famous for making?",
+    "option1": "Howl",
+    "option2": "Buzz",
+    "option3": "Chirp",
+    "option4": "Quack",
+    "ans": 1,
+    "definition": "Wolves howl to communicate with pack members across miles of forest or tundra."
+  },
+  {
+    "question": "Which sound is a snake famous for making?",
+    "option1": "Croak",
+    "option2": "Neigh",
+    "option3": "Roar",
+    "option4": "Hiss",
+    "ans": 4,
+    "definition": "Snakes force air out rapidly to hiss as a warning when they feel threatened."
+  },
+  {
+    "question": "Which sound is a donkey famous for making?",
+    "option1": "Gobble",
+    "option2": "Bray",
+    "option3": "Hoot",
+    "option4": "Meow",
+    "ans": 2,
+    "definition": "Donkeys make a loud two-part 'hee-haw' sound called a bray."
+  },
+  {
+    "question": "Which sound is a goat famous for making?",
+    "option1": "Roar",
+    "option2": "Howl",
+    "option3": "Bleat",
+    "option4": "Trumpet",
+    "ans": 3,
+    "definition": "Goats and sheep make a wavy vocal sound called a bleat."
+  },
+  {
+    "question": "Which sound is a turkey famous for making?",
+    "option1": "Hiss",
+    "option2": "Gobble",
+    "option3": "Neigh",
+    "option4": "Quack",
+    "ans": 2,
+    "definition": "Male turkeys make a distinctive rattling 'gobble' call."
+  },
+  {
+    "question": "Which sound is a duck famous for making?",
+    "option1": "Quack",
+    "option2": "Bray",
+    "option3": "Hoot",
+    "option4": "Roar",
+    "ans": 1,
+    "definition": "Female mallard ducks make the classic 'quack' sound."
+  },
+  {
+    "question": "Which sound is a pig famous for making?",
+    "option1": "Moo",
+    "option2": "Neigh",
+    "option3": "Howl",
+    "option4": "Oink",
+    "ans": 4,
+    "definition": "Pigs grunt and oink to talk with other pigs while foraging."
+  },
+  {
+    "question": "Which sound is a cow famous for making?",
+    "option1": "Croak",
+    "option2": "Hiss",
+    "option3": "Moo",
+    "option4": "Baa",
+    "ans": 3,
+    "definition": "Cows moo to call their calves or signal hunger and comfort."
+  },
+  {
+    "question": "Which sound is a lion famous for making?",
+    "option1": "Squeak",
+    "option2": "Bleat",
+    "option3": "Roar",
+    "option4": "Chirp",
+    "ans": 3,
+    "definition": "A lion's powerful roar can be heard up to 8 kilometers away across the savanna."
+  },
+  {
+    "question": "Which sound is a cricket famous for making?",
+    "option1": "Howl",
+    "option2": "Chirp",
+    "option3": "Moo",
+    "option4": "Trumpet",
+    "ans": 2,
+    "definition": "Male crickets chirp by rubbing their wings together on warm evenings."
+  },
+  {
+    "question": "Which sound is a mouse famous for making?",
+    "option1": "Roar",
+    "option2": "Bray",
+    "option3": "Gobble",
+    "option4": "Squeak",
+    "ans": 4,
+    "definition": "Mice communicate with high-pitched squeaks."
+  },
+  {
+    "question": "Which sound is a crow famous for making?",
+    "option1": "Caw",
+    "option2": "Quack",
+    "option3": "Hoot",
+    "option4": "Bleat",
+    "ans": 1,
+    "definition": "Crows make loud, harsh 'caw' calls to alert their flock."
+  },
+  {
+    "question": "Which sound is a hyena famous for making?",
+    "option1": "Moo",
+    "option2": "Chirp",
+    "option3": "Oink",
+    "option4": "Laugh",
+    "ans": 4,
+    "definition": "Spotted hyenas make a cackling sound that sounds like human laughter when excited."
+  },
+  {
+    "question": "Which sound is a pigeon famous for making?",
+    "option1": "Roar",
+    "option2": "Coo",
+    "option3": "Bark",
+    "option4": "Hiss",
+    "ans": 2,
+    "definition": "Pigeons and doves make soft, gentle cooing sounds."
+  },
+  {
+    "question": "To which major animal group does the platypus belong?",
+    "option1": "Bird",
+    "option2": "Reptile",
+    "option3": "Mammal",
+    "option4": "Amphibian",
+    "ans": 3,
+    "definition": "A platypus is classified as a mammal. Lays eggs and has a duck-like bill with webbed feet."
+  },
+  {
+    "question": "What type of diet does a platypus follow?",
+    "option1": "Carnivore",
+    "option2": "Omnivore",
+    "option3": "Herbivore",
+    "option4": "Filter feeder",
+    "ans": 1,
+    "definition": "A platypus is a carnivore living in australian freshwater rivers and streams."
+  },
+  {
+    "question": "Which animal is famous for this trait: lays eggs and has a duck-like bill with webbed feet?",
+    "option1": "Beaver",
+    "option2": "Polar bear",
+    "option3": "Poison dart frog",
+    "option4": "Platypus",
+    "ans": 4,
+    "definition": "The platypus is a mammal that lays eggs and has a duck-like bill with webbed feet."
+  },
+  {
+    "question": "To which major animal group does the bat belong?",
+    "option1": "Mammal",
+    "option2": "Bird",
+    "option3": "Amphibian",
+    "option4": "Reptile",
+    "ans": 1,
+    "definition": "A bat is classified as a mammal. The only mammal capable of true powered flight."
+  },
+  {
+    "question": "What type of diet does a bat follow?",
+    "option1": "Herbivore",
+    "option2": "Carnivore",
+    "option3": "Omnivore",
+    "option4": "Filter feeder",
+    "ans": 3,
+    "definition": "A bat is a omnivore living in caves, forests, and hollow trees worldwide."
+  },
+  {
+    "question": "Which animal is famous for this trait: the only mammal capable of true powered flight?",
+    "option1": "Cheetah",
+    "option2": "Bat",
+    "option3": "Red panda",
+    "option4": "Giraffe",
+    "ans": 2,
+    "definition": "The bat is a mammal that the only mammal capable of true powered flight."
+  },
+  {
+    "question": "To which major animal group does the chameleon belong?",
+    "option1": "Reptile",
+    "option2": "Bird",
+    "option3": "Amphibian",
+    "option4": "Mammal",
+    "ans": 1,
+    "definition": "A chameleon is classified as a reptile. Changes skin color and shoots out a sticky tongue twice its body length."
+  },
+  {
+    "question": "What type of diet does a chameleon follow?",
+    "option1": "Herbivore",
+    "option2": "Omnivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "A chameleon is a carnivore living in warm forests and savannas of africa and madagascar."
+  },
+  {
+    "question": "Which animal is famous for this trait: changes skin color and shoots out a sticky tongue twice its body length?",
+    "option1": "Gorilla",
+    "option2": "Chameleon",
+    "option3": "Hippopotamus",
+    "option4": "Meerkat",
+    "ans": 2,
+    "definition": "The chameleon is a reptile that changes skin color and shoots out a sticky tongue twice its body length."
+  },
+  {
+    "question": "To which major animal group does the salamander belong?",
+    "option1": "Mammal",
+    "option2": "Reptile",
+    "option3": "Amphibian",
+    "option4": "Bird",
+    "ans": 3,
+    "definition": "A salamander is classified as a amphibian. Can regrow lost tails and legs while breathing partly through moist skin."
+  },
+  {
+    "question": "What type of diet does a salamander follow?",
+    "option1": "Filter feeder",
+    "option2": "Carnivore",
+    "option3": "Herbivore",
+    "option4": "Omnivore",
+    "ans": 2,
+    "definition": "A salamander is a carnivore living in damp forest floors and cool woodland streams."
+  },
+  {
+    "question": "Which animal is famous for this trait: can regrow lost tails and legs while breathing partly through moist skin?",
+    "option1": "Pangolin",
+    "option2": "Koala",
+    "option3": "Orangutan",
+    "option4": "Salamander",
+    "ans": 4,
+    "definition": "The salamander is a amphibian that can regrow lost tails and legs while breathing partly through moist skin."
+  },
+  {
+    "question": "To which major animal group does the polar bear belong?",
+    "option1": "Mammal",
+    "option2": "Reptile",
+    "option3": "Bird",
+    "option4": "Amphibian",
+    "ans": 1,
+    "definition": "A polar bear is classified as a mammal. Has thick white-looking fur over black skin to stay warm in freezing ice."
+  },
+  {
+    "question": "What type of diet does a polar bear follow?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Carnivore",
+    "option4": "Herbivore",
+    "ans": 3,
+    "definition": "A polar bear is a carnivore living in arctic sea ice and frozen northern coasts."
+  },
+  {
+    "question": "Which animal is famous for this trait: has thick white-looking fur over black skin to stay warm in freezing ice?",
+    "option1": "Polar bear",
+    "option2": "Narwhal",
+    "option3": "Cobra",
+    "option4": "Sloth",
+    "ans": 1,
+    "definition": "The polar bear is a mammal that has thick white-looking fur over black skin to stay warm in freezing ice."
+  },
+  {
+    "question": "To which major animal group does the giraffe belong?",
+    "option1": "Amphibian",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 3,
+    "definition": "A giraffe is classified as a mammal. Uses an 18-inch purple tongue and very long neck to browse high treetops."
+  },
+  {
+    "question": "What type of diet does a giraffe follow?",
+    "option1": "Omnivore",
+    "option2": "Herbivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 2,
+    "definition": "A giraffe is a herbivore living in african savannas and open woodlands."
+  },
+  {
+    "question": "Which animal is famous for this trait: uses an 18-inch purple tongue and very long neck to browse high treetops?",
+    "option1": "Komodo dragon",
+    "option2": "Armadillo",
+    "option3": "Sea otter",
+    "option4": "Giraffe",
+    "ans": 4,
+    "definition": "The giraffe is a mammal that uses an 18-inch purple tongue and very long neck to browse high treetops."
+  },
+  {
+    "question": "To which major animal group does the hippopotamus belong?",
+    "option1": "Amphibian",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 3,
+    "definition": "A hippopotamus is classified as a mammal. Spends hot days submerged in water and produces natural reddish skin sunscreen."
+  },
+  {
+    "question": "What type of diet does a hippopotamus follow?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Carnivore",
+    "option4": "Herbivore",
+    "ans": 4,
+    "definition": "A hippopotamus is a herbivore living in african rivers, lakes, and muddy banks."
+  },
+  {
+    "question": "Which animal is famous for this trait: spends hot days submerged in water and produces natural reddish skin sunscreen?",
+    "option1": "Emperor penguin",
+    "option2": "Hippopotamus",
+    "option3": "Galapagos tortoise",
+    "option4": "Porcupine",
+    "ans": 2,
+    "definition": "The hippopotamus is a mammal that spends hot days submerged in water and produces natural reddish skin sunscreen."
+  },
+  {
+    "question": "To which major animal group does the koala belong?",
+    "option1": "Mammal",
+    "option2": "Reptile",
+    "option3": "Amphibian",
+    "option4": "Bird",
+    "ans": 1,
+    "definition": "A koala is classified as a mammal. Sleeps up to 18-20 hours a day and eats tough eucalyptus leaves."
+  },
+  {
+    "question": "What type of diet does a koala follow?",
+    "option1": "Carnivore",
+    "option2": "Omnivore",
+    "option3": "Herbivore",
+    "option4": "Filter feeder",
+    "ans": 3,
+    "definition": "A koala is a herbivore living in eucalyptus forests of eastern australia."
+  },
+  {
+    "question": "Which animal is famous for this trait: sleeps up to 18-20 hours a day and eats tough eucalyptus leaves?",
+    "option1": "Axolotl",
+    "option2": "Koala",
+    "option3": "Arctic fox",
+    "option4": "Beaver",
+    "ans": 2,
+    "definition": "The koala is a mammal that sleeps up to 18-20 hours a day and eats tough eucalyptus leaves."
+  },
+  {
+    "question": "To which major animal group does the sloth belong?",
+    "option1": "Reptile",
+    "option2": "Bird",
+    "option3": "Amphibian",
+    "option4": "Mammal",
+    "ans": 4,
+    "definition": "A sloth is classified as a mammal. Moves so slowly in treetops that green algae can grow in its fur."
+  },
+  {
+    "question": "What type of diet does a sloth follow?",
+    "option1": "Herbivore",
+    "option2": "Carnivore",
+    "option3": "Omnivore",
+    "option4": "Filter feeder",
+    "ans": 1,
+    "definition": "A sloth is a herbivore living in rainforest canopies of central and south america."
+  },
+  {
+    "question": "Which animal is famous for this trait: moves so slowly in treetops that green algae can grow in its fur?",
+    "option1": "Cheetah",
+    "option2": "Sloth",
+    "option3": "Fennec fox",
+    "option4": "Poison dart frog",
+    "ans": 2,
+    "definition": "The sloth is a mammal that moves so slowly in treetops that green algae can grow in its fur."
+  },
+  {
+    "question": "To which major animal group does the armadillo belong?",
+    "option1": "Amphibian",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 3,
+    "definition": "A armadillo is classified as a mammal. Wears bony armored plates on its back for protection from predators."
+  },
+  {
+    "question": "What type of diet does a armadillo follow?",
+    "option1": "Omnivore",
+    "option2": "Herbivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 1,
+    "definition": "A armadillo is a omnivore living in grasslands and dry scrublands of the americas."
+  },
+  {
+    "question": "Which animal is famous for this trait: wears bony armored plates on its back for protection from predators?",
+    "option1": "Red panda",
+    "option2": "Wombat",
+    "option3": "Gorilla",
+    "option4": "Armadillo",
+    "ans": 4,
+    "definition": "The armadillo is a mammal that wears bony armored plates on its back for protection from predators."
+  },
+  {
+    "question": "To which major animal group does the porcupine belong?",
+    "option1": "Reptile",
+    "option2": "Amphibian",
+    "option3": "Bird",
+    "option4": "Mammal",
+    "ans": 4,
+    "definition": "A porcupine is classified as a mammal. Defends itself with tens of thousands of sharp, barbed quills."
+  },
+  {
+    "question": "What type of diet does a porcupine follow?",
+    "option1": "Herbivore",
+    "option2": "Omnivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 1,
+    "definition": "A porcupine is a herbivore living in forests, grasslands, and rocky hills."
+  },
+  {
+    "question": "Which animal is famous for this trait: defends itself with tens of thousands of sharp, barbed quills?",
+    "option1": "Orangutan",
+    "option2": "Porcupine",
+    "option3": "Manatee",
+    "option4": "Meerkat",
+    "ans": 2,
+    "definition": "The porcupine is a mammal that defends itself with tens of thousands of sharp, barbed quills."
+  },
+  {
+    "question": "To which major animal group does the beaver belong?",
+    "option1": "Amphibian",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 3,
+    "definition": "A beaver is classified as a mammal. Builds dams from branches and mud using strong orange front teeth."
+  },
+  {
+    "question": "What type of diet does a beaver follow?",
+    "option1": "Filter feeder",
+    "option2": "Herbivore",
+    "option3": "Carnivore",
+    "option4": "Omnivore",
+    "ans": 2,
+    "definition": "A beaver is a herbivore living in north american and eurasian rivers and ponds."
+  },
+  {
+    "question": "Which animal is famous for this trait: builds dams from branches and mud using strong orange front teeth?",
+    "option1": "Beaver",
+    "option2": "Pangolin",
+    "option3": "Cobra",
+    "option4": "Crocodile",
+    "ans": 1,
+    "definition": "The beaver is a mammal that builds dams from branches and mud using strong orange front teeth."
+  },
+  {
+    "question": "To which major animal group does the cheetah belong?",
+    "option1": "Reptile",
+    "option2": "Bird",
+    "option3": "Amphibian",
+    "option4": "Mammal",
+    "ans": 4,
+    "definition": "A cheetah is classified as a mammal. Uses non-retractable claws like running cleats for explosive sprints."
+  },
+  {
+    "question": "What type of diet does a cheetah follow?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Carnivore",
+    "option4": "Herbivore",
+    "ans": 3,
+    "definition": "A cheetah is a carnivore living in open grasslands and savannas of africa."
+  },
+  {
+    "question": "Which animal is famous for this trait: uses non-retractable claws like running cleats for explosive sprints?",
+    "option1": "Narwhal",
+    "option2": "Komodo dragon",
+    "option3": "Cheetah",
+    "option4": "Hedgehog",
+    "ans": 3,
+    "definition": "The cheetah is a mammal that uses non-retractable claws like running cleats for explosive sprints."
+  },
+  {
+    "question": "To which major animal group does the gorilla belong?",
+    "option1": "Mammal",
+    "option2": "Reptile",
+    "option3": "Bird",
+    "option4": "Amphibian",
+    "ans": 1,
+    "definition": "A gorilla is classified as a mammal. The largest living primate, living in family troops led by a silverback."
+  },
+  {
+    "question": "What type of diet does a gorilla follow?",
+    "option1": "Carnivore",
+    "option2": "Omnivore",
+    "option3": "Filter feeder",
+    "option4": "Herbivore",
+    "ans": 4,
+    "definition": "A gorilla is a herbivore living in tropical rainforests and mountain forests of central africa."
+  },
+  {
+    "question": "Which animal is famous for this trait: the largest living primate, living in family troops led by a silverback?",
+    "option1": "Sea otter",
+    "option2": "Gorilla",
+    "option3": "Honey badger",
+    "option4": "Galapagos tortoise",
+    "ans": 2,
+    "definition": "The gorilla is a mammal that the largest living primate, living in family troops led by a silverback."
+  },
+  {
+    "question": "To which major animal group does the orangutan belong?",
+    "option1": "Bird",
+    "option2": "Amphibian",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 3,
+    "definition": "A orangutan is classified as a mammal. Builds leafy sleeping nests high in rainforest trees every night."
+  },
+  {
+    "question": "What type of diet does a orangutan follow?",
+    "option1": "Omnivore",
+    "option2": "Carnivore",
+    "option3": "Filter feeder",
+    "option4": "Herbivore",
+    "ans": 1,
+    "definition": "A orangutan is a omnivore living in tropical rainforests of borneo and sumatra."
+  },
+  {
+    "question": "Which animal is famous for this trait: builds leafy sleeping nests high in rainforest trees every night?",
+    "option1": "Emperor penguin",
+    "option2": "Orangutan",
+    "option3": "Axolotl",
+    "option4": "Capybara",
+    "ans": 2,
+    "definition": "The orangutan is a mammal that builds leafy sleeping nests high in rainforest trees every night."
+  },
+  {
+    "question": "To which major animal group does the cobra belong?",
+    "option1": "Mammal",
+    "option2": "Amphibian",
+    "option3": "Bird",
+    "option4": "Reptile",
+    "ans": 4,
+    "definition": "A cobra is classified as a reptile. Flattens its neck ribs into a wide hood when threatened."
+  },
+  {
+    "question": "What type of diet does a cobra follow?",
+    "option1": "Omnivore",
+    "option2": "Herbivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "A cobra is a carnivore living in forests, farms, and grasslands of asia and africa."
+  },
+  {
+    "question": "Which animal is famous for this trait: flattens its neck ribs into a wide hood when threatened?",
+    "option1": "Arctic fox",
+    "option2": "Poison dart frog",
+    "option3": "Cobra",
+    "option4": "Platypus",
+    "ans": 3,
+    "definition": "The cobra is a reptile that flattens its neck ribs into a wide hood when threatened."
+  },
+  {
+    "question": "To which major animal group does the komodo dragon belong?",
+    "option1": "Reptile",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Amphibian",
+    "ans": 1,
+    "definition": "A komodo dragon is classified as a reptile. The heaviest living lizard on Earth, smelling prey with its forked tongue."
+  },
+  {
+    "question": "What type of diet does a komodo dragon follow?",
+    "option1": "Omnivore",
+    "option2": "Carnivore",
+    "option3": "Filter feeder",
+    "option4": "Herbivore",
+    "ans": 2,
+    "definition": "A komodo dragon is a carnivore living in dry volcanic islands in indonesia."
+  },
+  {
+    "question": "Which animal is famous for this trait: the heaviest living lizard on earth, smelling prey with its forked tongue?",
+    "option1": "Fennec fox",
+    "option2": "Bat",
+    "option3": "Red panda",
+    "option4": "Komodo dragon",
+    "ans": 4,
+    "definition": "The komodo dragon is a reptile that the heaviest living lizard on earth, smelling prey with its forked tongue."
+  },
+  {
+    "question": "To which major animal group does the galapagos tortoise belong?",
+    "option1": "Amphibian",
+    "option2": "Reptile",
+    "option3": "Mammal",
+    "option4": "Bird",
+    "ans": 2,
+    "definition": "A galapagos tortoise is classified as a reptile. Can live well over 100 years, among the longest-lived land animals."
+  },
+  {
+    "question": "What type of diet does a galapagos tortoise follow?",
+    "option1": "Carnivore",
+    "option2": "Omnivore",
+    "option3": "Herbivore",
+    "option4": "Filter feeder",
+    "ans": 3,
+    "definition": "A galapagos tortoise is a herbivore living in volcanic islands of the galapagos in the pacific."
+  },
+  {
+    "question": "Which animal is famous for this trait: can live well over 100 years, among the longest-lived land animals?",
+    "option1": "Galapagos tortoise",
+    "option2": "Chameleon",
+    "option3": "Wombat",
+    "option4": "Meerkat",
+    "ans": 1,
+    "definition": "The galapagos tortoise is a reptile that can live well over 100 years, among the longest-lived land animals."
+  },
+  {
+    "question": "To which major animal group does the axolotl belong?",
+    "option1": "Amphibian",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 1,
+    "definition": "A axolotl is classified as a amphibian. Keeps feathery external gills and stays underwater its entire life."
+  },
+  {
+    "question": "What type of diet does a axolotl follow?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Carnivore",
+    "option4": "Herbivore",
+    "ans": 3,
+    "definition": "A axolotl is a carnivore living in freshwater lakes near mexico city."
+  },
+  {
+    "question": "Which animal is famous for this trait: keeps feathery external gills and stays underwater its entire life?",
+    "option1": "Manatee",
+    "option2": "Salamander",
+    "option3": "Pangolin",
+    "option4": "Axolotl",
+    "ans": 4,
+    "definition": "The axolotl is a amphibian that keeps feathery external gills and stays underwater its entire life."
+  },
+  {
+    "question": "To which major animal group does the poison dart frog belong?",
+    "option1": "Mammal",
+    "option2": "Amphibian",
+    "option3": "Bird",
+    "option4": "Reptile",
+    "ans": 2,
+    "definition": "A poison dart frog is classified as a amphibian. Warns predators away with bright neon skin colors."
+  },
+  {
+    "question": "What type of diet does a poison dart frog follow?",
+    "option1": "Herbivore",
+    "option2": "Filter feeder",
+    "option3": "Omnivore",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "A poison dart frog is a carnivore living in humid tropical rainforests of central and south america."
+  },
+  {
+    "question": "Which animal is famous for this trait: warns predators away with bright neon skin colors?",
+    "option1": "Poison dart frog",
+    "option2": "Crocodile",
+    "option3": "Narwhal",
+    "option4": "Polar bear",
+    "ans": 1,
+    "definition": "The poison dart frog is a amphibian that warns predators away with bright neon skin colors."
+  },
+  {
+    "question": "To which major animal group does the red panda belong?",
+    "option1": "Amphibian",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 3,
+    "definition": "A red panda is classified as a mammal. Uses a bushy striped tail as a warm blanket while sleeping in trees."
+  },
+  {
+    "question": "What type of diet does a red panda follow?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Herbivore",
+    "option4": "Carnivore",
+    "ans": 2,
+    "definition": "A red panda is a omnivore living in high bamboo mountain forests in the eastern himalayas."
+  },
+  {
+    "question": "Which animal is famous for this trait: uses a bushy striped tail as a warm blanket while sleeping in trees?",
+    "option1": "Red panda",
+    "option2": "Sea otter",
+    "option3": "Hedgehog",
+    "option4": "Giraffe",
+    "ans": 1,
+    "definition": "The red panda is a mammal that uses a bushy striped tail as a warm blanket while sleeping in trees."
+  },
+  {
+    "question": "To which major animal group does the meerkat belong?",
+    "option1": "Amphibian",
+    "option2": "Bird",
+    "option3": "Reptile",
+    "option4": "Mammal",
+    "ans": 4,
+    "definition": "A meerkat is classified as a mammal. Stands upright on its hind legs as a lookout sentry for its burrow group."
+  },
+  {
+    "question": "What type of diet does a meerkat follow?",
+    "option1": "Carnivore",
+    "option2": "Omnivore",
+    "option3": "Filter feeder",
+    "option4": "Herbivore",
+    "ans": 2,
+    "definition": "A meerkat is a omnivore living in dry deserts and savannas of southern africa."
+  },
+  {
+    "question": "Which animal is famous for this trait: stands upright on its hind legs as a lookout sentry for its burrow group?",
+    "option1": "Hippopotamus",
+    "option2": "Honey badger",
+    "option3": "Meerkat",
+    "option4": "Emperor penguin",
+    "ans": 3,
+    "definition": "The meerkat is a mammal that stands upright on its hind legs as a lookout sentry for its burrow group."
+  },
+  {
+    "question": "To which major animal group does the pangolin belong?",
+    "option1": "Bird",
+    "option2": "Mammal",
+    "option3": "Amphibian",
+    "option4": "Reptile",
+    "ans": 2,
+    "definition": "A pangolin is classified as a mammal. The only mammal completely covered in overlapping protective keratin scales."
+  },
+  {
+    "question": "What type of diet does a pangolin follow?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Herbivore",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "A pangolin is a carnivore living in forests and savannas of africa and asia."
+  },
+  {
+    "question": "Which animal is famous for this trait: the only mammal completely covered in overlapping protective keratin scales?",
+    "option1": "Pangolin",
+    "option2": "Capybara",
+    "option3": "Arctic fox",
+    "option4": "Koala",
+    "ans": 1,
+    "definition": "The pangolin is a mammal that the only mammal completely covered in overlapping protective keratin scales."
+  },
+  {
+    "question": "To which major animal group does the narwhal belong?",
+    "option1": "Bird",
+    "option2": "Amphibian",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 3,
+    "definition": "A narwhal is classified as a mammal. Has a long spiral ivory tusk that is actually a sensitive front tooth."
+  },
+  {
+    "question": "What type of diet does a narwhal follow?",
+    "option1": "Herbivore",
+    "option2": "Omnivore",
+    "option3": "Carnivore",
+    "option4": "Filter feeder",
+    "ans": 3,
+    "definition": "A narwhal is a carnivore living in cold arctic waters near greenland and canada."
+  },
+  {
+    "question": "Which animal is famous for this trait: has a long spiral ivory tusk that is actually a sensitive front tooth?",
+    "option1": "Narwhal",
+    "option2": "Sloth",
+    "option3": "Platypus",
+    "option4": "Fennec fox",
+    "ans": 1,
+    "definition": "The narwhal is a mammal that has a long spiral ivory tusk that is actually a sensitive front tooth."
+  },
+  {
+    "question": "To which major animal group does the sea otter belong?",
+    "option1": "Bird",
+    "option2": "Amphibian",
+    "option3": "Reptile",
+    "option4": "Mammal",
+    "ans": 4,
+    "definition": "A sea otter is classified as a mammal. Uses flat rocks as tools on its chest to crack open hard clamshells."
+  },
+  {
+    "question": "What type of diet does a sea otter follow?",
+    "option1": "Herbivore",
+    "option2": "Carnivore",
+    "option3": "Filter feeder",
+    "option4": "Omnivore",
+    "ans": 2,
+    "definition": "A sea otter is a carnivore living in rocky kelp coasts of the northern pacific ocean."
+  },
+  {
+    "question": "Which animal is famous for this trait: uses flat rocks as tools on its chest to crack open hard clamshells?",
+    "option1": "Bat",
+    "option2": "Sea otter",
+    "option3": "Armadillo",
+    "option4": "Wombat",
+    "ans": 2,
+    "definition": "The sea otter is a mammal that uses flat rocks as tools on its chest to crack open hard clamshells."
+  },
+  {
+    "question": "To which major animal group does the emperor penguin belong?",
+    "option1": "Mammal",
+    "option2": "Reptile",
+    "option3": "Amphibian",
+    "option4": "Bird",
+    "ans": 4,
+    "definition": "A emperor penguin is classified as a bird. Fathers balance a single egg on their feet under a warm flap through winter."
+  },
+  {
+    "question": "What type of diet does a emperor penguin follow?",
+    "option1": "Omnivore",
+    "option2": "Filter feeder",
+    "option3": "Carnivore",
+    "option4": "Herbivore",
+    "ans": 3,
+    "definition": "A emperor penguin is a carnivore living in antarctic sea ice and freezing southern ocean."
+  },
+  {
+    "question": "Which animal is famous for this trait: fathers balance a single egg on their feet under a warm flap through winter?",
+    "option1": "Emperor penguin",
+    "option2": "Porcupine",
+    "option3": "Manatee",
+    "option4": "Chameleon",
+    "ans": 1,
+    "definition": "The emperor penguin is a bird that fathers balance a single egg on their feet under a warm flap through winter."
+  },
+  {
+    "question": "To which major animal group does the arctic fox belong?",
+    "option1": "Mammal",
+    "option2": "Reptile",
+    "option3": "Bird",
+    "option4": "Amphibian",
+    "ans": 1,
+    "definition": "A arctic fox is classified as a mammal. Turns snowy white in winter and brown-gray in summer for camouflage."
+  },
+  {
+    "question": "What type of diet does a arctic fox follow?",
+    "option1": "Carnivore",
+    "option2": "Filter feeder",
+    "option3": "Omnivore",
+    "option4": "Herbivore",
+    "ans": 3,
+    "definition": "A arctic fox is a omnivore living in tundra plains around the arctic circle."
+  },
+  {
+    "question": "Which animal is famous for this trait: turns snowy white in winter and brown-gray in summer for camouflage?",
+    "option1": "Beaver",
+    "option2": "Arctic fox",
+    "option3": "Salamander",
+    "option4": "Crocodile",
+    "ans": 2,
+    "definition": "The arctic fox is a mammal that turns snowy white in winter and brown-gray in summer for camouflage."
+  },
+  {
+    "question": "To which major animal group does the fennec fox belong?",
+    "option1": "Reptile",
+    "option2": "Bird",
+    "option3": "Amphibian",
+    "option4": "Mammal",
+    "ans": 4,
+    "definition": "A fennec fox is classified as a mammal. Has huge ears that release extra body heat and hear prey underground."
+  },
+  {
+    "question": "What type of diet does a fennec fox follow?",
+    "option1": "Herbivore",
+    "option2": "Carnivore",
+    "option3": "Filter feeder",
+    "option4": "Omnivore",
+    "ans": 4,
+    "definition": "A fennec fox is a omnivore living in sandy dunes of the sahara desert."
+  },
+  {
+    "question": "Which animal is famous for this trait: has huge ears that release extra body heat and hear prey underground?",
+    "option1": "Cheetah",
+    "option2": "Fennec fox",
+    "option3": "Polar bear",
+    "option4": "Hedgehog",
+    "ans": 2,
+    "definition": "The fennec fox is a mammal that has huge ears that release extra body heat and hear prey underground."
+  },
+  {
+    "question": "To which major animal group does the wombat belong?",
+    "option1": "Amphibian",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Reptile",
+    "ans": 3,
+    "definition": "A wombat is classified as a mammal. Digs tunnel systems with a backward-facing pouch and produces cube-shaped droppings."
+  },
+  {
+    "question": "What type of diet does a wombat follow?",
+    "option1": "Herbivore",
+    "option2": "Omnivore",
+    "option3": "Carnivore",
+    "option4": "Filter feeder",
+    "ans": 1,
+    "definition": "A wombat is a herbivore living in forests and burrows of southern australia."
+  },
+  {
+    "question": "Which animal is famous for this trait: digs tunnel systems with a backward-facing pouch and produces cube-shaped droppings?",
+    "option1": "Giraffe",
+    "option2": "Wombat",
+    "option3": "Gorilla",
+    "option4": "Honey badger",
+    "ans": 2,
+    "definition": "The wombat is a mammal that digs tunnel systems with a backward-facing pouch and produces cube-shaped droppings."
+  },
+  {
+    "question": "To which major animal group does the manatee belong?",
+    "option1": "Reptile",
+    "option2": "Bird",
+    "option3": "Mammal",
+    "option4": "Amphibian",
+    "ans": 3,
+    "definition": "A manatee is classified as a mammal. Gentle slow-moving 'sea cow' that grazes peacefully on underwater plants."
+  },
+  {
+    "question": "What type of diet does a manatee follow?",
+    "option1": "Filter feeder",
+    "option2": "Carnivore",
+    "option3": "Omnivore",
+    "option4": "Herbivore",
+    "ans": 4,
+    "definition": "A manatee is a herbivore living in warm coastal rivers and seagrass beds."
+  },
+  {
+    "question": "Which animal is famous for this trait: gentle slow-moving 'sea cow' that grazes peacefully on underwater plants?",
+    "option1": "Manatee",
+    "option2": "Orangutan",
+    "option3": "Capybara",
+    "option4": "Hippopotamus",
+    "ans": 1,
+    "definition": "The manatee is a mammal that gentle slow-moving 'sea cow' that grazes peacefully on underwater plants."
+  },
+  {
+    "question": "To which major animal group does the crocodile belong?",
+    "option1": "Amphibian",
+    "option2": "Mammal",
+    "option3": "Reptile",
+    "option4": "Bird",
+    "ans": 3,
+    "definition": "A crocodile is classified as a reptile. Has the strongest measured bite force of any living animal."
+  },
+  {
+    "question": "What type of diet does a crocodile follow?",
+    "option1": "Omnivore",
+    "option2": "Filter feeder",
+    "option3": "Herbivore",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "A crocodile is a carnivore living in tropical rivers, swamps, and estuaries."
+  },
+  {
+    "question": "Which animal is famous for this trait: has the strongest measured bite force of any living animal?",
+    "option1": "Koala",
+    "option2": "Crocodile",
+    "option3": "Platypus",
+    "option4": "Cobra",
+    "ans": 2,
+    "definition": "The crocodile is a reptile that has the strongest measured bite force of any living animal."
+  },
+  {
+    "question": "To which major animal group does the hedgehog belong?",
+    "option1": "Mammal",
+    "option2": "Reptile",
+    "option3": "Amphibian",
+    "option4": "Bird",
+    "ans": 1,
+    "definition": "A hedgehog is classified as a mammal. Rolls into a tight spiky ball when frightened by a predator."
+  },
+  {
+    "question": "What type of diet does a hedgehog follow?",
+    "option1": "Herbivore",
+    "option2": "Carnivore",
+    "option3": "Omnivore",
+    "option4": "Filter feeder",
+    "ans": 3,
+    "definition": "A hedgehog is a omnivore living in gardens, hedgerows, and woodlands."
+  },
+  {
+    "question": "Which animal is famous for this trait: rolls into a tight spiky ball when frightened by a predator?",
+    "option1": "Sloth",
+    "option2": "Hedgehog",
+    "option3": "Komodo dragon",
+    "option4": "Bat",
+    "ans": 2,
+    "definition": "The hedgehog is a mammal that rolls into a tight spiky ball when frightened by a predator."
+  },
+  {
+    "question": "To which major animal group does the honey badger belong?",
+    "option1": "Mammal",
+    "option2": "Bird",
+    "option3": "Amphibian",
+    "option4": "Reptile",
+    "ans": 1,
+    "definition": "A honey badger is classified as a mammal. Known for thick loose skin and fearless raids on bee hives."
+  },
+  {
+    "question": "What type of diet does a honey badger follow?",
+    "option1": "Carnivore",
+    "option2": "Herbivore",
+    "option3": "Filter feeder",
+    "option4": "Omnivore",
+    "ans": 4,
+    "definition": "A honey badger is a omnivore living in savannas and woodlands of africa and south asia."
+  },
+  {
+    "question": "Which animal is famous for this trait: known for thick loose skin and fearless raids on bee hives?",
+    "option1": "Galapagos tortoise",
+    "option2": "Chameleon",
+    "option3": "Honey badger",
+    "option4": "Armadillo",
+    "ans": 3,
+    "definition": "The honey badger is a mammal that known for thick loose skin and fearless raids on bee hives."
+  },
+  {
+    "question": "To which major animal group does the capybara belong?",
+    "option1": "Bird",
+    "option2": "Mammal",
+    "option3": "Amphibian",
+    "option4": "Reptile",
+    "ans": 2,
+    "definition": "A capybara is classified as a mammal. The largest living rodent in the world, great at swimming and diving."
+  },
+  {
+    "question": "What type of diet does a capybara follow?",
+    "option1": "Herbivore",
+    "option2": "Omnivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 1,
+    "definition": "A capybara is a herbivore living in riverbanks and wetlands of south america."
+  },
+  {
+    "question": "Which animal is famous for this trait: the largest living rodent in the world, great at swimming and diving?",
+    "option1": "Salamander",
+    "option2": "Porcupine",
+    "option3": "Axolotl",
+    "option4": "Capybara",
+    "ans": 4,
+    "definition": "The capybara is a mammal that the largest living rodent in the world, great at swimming and diving."
+  },
+  {
+    "question": "Which bird can dive through the air at over 300 km/h, making it the fastest animal on Earth?",
+    "option1": "Golden eagle",
+    "option2": "Peregrine falcon",
+    "option3": "Bald eagle",
+    "option4": "Ostrich",
+    "ans": 2,
+    "definition": "In a steep hunting dive called a stoop, the peregrine falcon reaches speeds above 320 km/h."
+  },
+  {
+    "question": "Which ocean fish is widely known as the fastest swimmer in the sea?",
+    "option1": "Clownfish",
+    "option2": "Seahorse",
+    "option3": "Sailfish",
+    "option4": "Goldfish",
+    "ans": 3,
+    "definition": "The sailfish can slice through ocean water at speeds around 110 km/h."
+  },
+  {
+    "question": "Which animal is the tallest living animal on land?",
+    "option1": "Giraffe",
+    "option2": "African elephant",
+    "option3": "Camel",
+    "option4": "Moose",
+    "ans": 1,
+    "definition": "Adult giraffes can stand over 5.5 meters tall thanks to their long legs and necks."
+  },
+  {
+    "question": "Which mammal is the only one that lays eggs besides the platypus?",
+    "option1": "Badger",
+    "option2": "Kangaroo",
+    "option3": "Armadillo",
+    "option4": "Echidna",
+    "ans": 4,
+    "definition": "Platypuses and echidnas are monotremes—the only living egg-laying mammals."
+  },
+  {
+    "question": "What does it mean if an animal is nocturnal?",
+    "option1": "It flies south in winter",
+    "option2": "It lives only underwater",
+    "option3": "It eats only tree bark",
+    "option4": "It is mostly active at night and sleeps during the day",
+    "ans": 4,
+    "definition": "Nocturnal animals like owls, bats, and foxes come out at night to hunt or forage safely."
+  },
+  {
+    "question": "What does it mean when an animal is warm-blooded?",
+    "option1": "It never needs to drink water",
+    "option2": "It only lives near volcanoes",
+    "option3": "Its body maintains a steady internal temperature regardless of weather",
+    "option4": "Its blood glows red at night",
+    "ans": 3,
+    "definition": "Mammals and birds are warm-blooded, keeping their body temperature steady in hot or cold weather."
+  },
+  {
+    "question": "Why do reptiles like lizards and turtles bask on sunny rocks in the morning?",
+    "option1": "They are cold-blooded and use sunlight to warm up their bodies",
+    "option2": "They are drying their fur",
+    "option3": "They are waiting for snow",
+    "option4": "They sleep with their eyes open",
+    "ans": 1,
+    "definition": "Cold-blooded animals absorb heat from their surroundings to get energy for moving and digesting food."
+  },
+  {
+    "question": "How many hearts does an octopus have?",
+    "option1": "Two",
+    "option2": "Three",
+    "option3": "One",
+    "option4": "Five",
+    "ans": 2,
+    "definition": "An octopus has three hearts: two pump blood to its gills and one pumps blood to the rest of its body."
+  },
+  {
+    "question": "Which sea creature can grow back a lost arm?",
+    "option1": "Seal",
+    "option2": "Dolphin",
+    "option3": "Penguin",
+    "option4": "Starfish (sea star)",
+    "ans": 4,
+    "definition": "Many starfish can regenerate a whole new arm if one is injured or bitten off."
+  },
+  {
+    "question": "Why do camels have wide, padded feet?",
+    "option1": "To keep from sinking into soft desert sand",
+    "option2": "To climb vertical icebergs",
+    "option3": "To swim across deep oceans",
+    "option4": "To dig deep underground burrows",
+    "ans": 1,
+    "definition": "A camel's broad, leathery pads spread out its weight so it walks smoothly over loose sand."
+  },
+  {
+    "question": "What is stored inside a camel's hump?",
+    "option1": "Buckets of liquid water",
+    "option2": "Air for floating",
+    "option3": "Fat, which provides energy when food is scarce",
+    "option4": "Sand for ballast",
+    "ans": 3,
+    "definition": "Camel humps store energy-rich fat, allowing camels to travel for days across dry deserts."
+  },
+  {
+    "question": "Which animal has fingerprints so similar to human fingerprints that they look alike under a microscope?",
+    "option1": "Panda",
+    "option2": "Koala",
+    "option3": "Kangaroo",
+    "option4": "Zebra",
+    "ans": 2,
+    "definition": "Koalas have ridges on their fingertips that help them grip smooth eucalyptus branches tightly."
+  },
+  {
+    "question": "How do bats navigate and find tiny flying insects in complete darkness?",
+    "option1": "Echolocation (bouncing sound waves)",
+    "option2": "Magnetic tails",
+    "option3": "Smelling clouds",
+    "option4": "Glowing green eyes",
+    "ans": 1,
+    "definition": "Bats send out high-pitched squeaks and listen to the echoes bouncing back from objects and moths."
+  },
+  {
+    "question": "Which large African mammal is actually the closest living relative to a hyrax and related to manatees?",
+    "option1": "Hippopotamus",
+    "option2": "Giraffe",
+    "option3": "Zebra",
+    "option4": "Elephant",
+    "ans": 4,
+    "definition": "Surprisingly, tiny rabbit-sized hyraxes share ancient ancestry with massive elephants and gentle manatees."
+  },
+  {
+    "question": "Why do flamingos turn pink instead of staying white or gray?",
+    "option1": "From sunburns in summer",
+    "option2": "From pigments in the shrimp and algae they eat",
+    "option3": "From swimming in warm mud",
+    "option4": "From sleeping on one leg",
+    "ans": 2,
+    "definition": "Flamingos hatch gray-white and turn pink because their food contains natural carotenoid pigments."
+  },
+  {
+    "question": "Which bird is famous for flying backward as well as hovering in mid-air?",
+    "option1": "Pelican",
+    "option2": "Flamingo",
+    "option3": "Hummingbird",
+    "option4": "Penguin",
+    "ans": 3,
+    "definition": "Hummingbirds beat their wings in a figure-eight motion up to dozens of times per second."
+  },
+  {
+    "question": "Which flightless bird from New Zealand has nostrils at the very tip of its long beak?",
+    "option1": "Emu",
+    "option2": "Cassowary",
+    "option3": "Kiwi",
+    "option4": "Ostrich",
+    "ans": 3,
+    "definition": "The kiwi uses a keen sense of smell at the tip of its beak to sniff out worms in forest soil."
+  },
+  {
+    "question": "Which animal has the longest neck relative to any land creature, yet has only seven neck bones just like humans?",
+    "option1": "Giraffe",
+    "option2": "Camel",
+    "option3": "Llama",
+    "option4": "Swan",
+    "ans": 1,
+    "definition": "Just like humans and mice, giraffes have seven neck vertebrae—each bone is simply huge!"
+  },
+  {
+    "question": "Which marine mammal carries its favorite stone in a pocket of skin under its arm to crack shellfish?",
+    "option1": "Beluga whale",
+    "option2": "Orca",
+    "option3": "Walrus",
+    "option4": "Sea otter",
+    "ans": 4,
+    "definition": "Sea otters keep favorite stones in loose skin pouches under their forelegs to use as hammers."
+  },
+  {
+    "question": "What makes a male peacock spread its giant, colorful tail feathers?",
+    "option1": "To cool down in snow",
+    "option2": "To attract a mate and look impressive",
+    "option3": "To swim faster in lakes",
+    "option4": "To fly across oceans",
+    "ans": 2,
+    "definition": "Peacocks fan out their dazzling eyed feathers in a display dance to attract peahens."
+  },
+  {
+    "question": "Which animal has black skin underneath thick, clear hollow hairs that look white in snow?",
+    "option1": "Snow leopard",
+    "option2": "Arctic hare",
+    "option3": "Polar bear",
+    "option4": "White tiger",
+    "ans": 3,
+    "definition": "A polar bear's black skin absorbs heat from sunlight while its hollow hairs trap warmth."
+  },
+  {
+    "question": "How do honeybees tell other bees in the hive where to find good flowers?",
+    "option1": "By performing a waggle dance",
+    "option2": "By clapping their legs",
+    "option3": "By painting leaves yellow",
+    "option4": "By singing loudly",
+    "ans": 1,
+    "definition": "Scout bees do a figure-eight waggle dance showing the direction and distance to nectar."
+  },
+  {
+    "question": "Which mammal can glide from tree to tree using a furry membrane stretched between its wrists and ankles?",
+    "option1": "Red fox",
+    "option2": "Flying squirrel",
+    "option3": "Badger",
+    "option4": "Hedgehog",
+    "ans": 2,
+    "definition": "Flying squirrels cannot flap like bats, but they glide smoothly up to 90 meters between tall trees."
+  },
+  {
+    "question": "Which insect goes through four stages: egg, larva, pupa, and adult?",
+    "option1": "Spider",
+    "option2": "Grasshopper",
+    "option3": "Earthworm",
+    "option4": "Butterfly",
+    "ans": 4,
+    "definition": "Butterflies, beetles, and bees undergo complete metamorphosis through those four stages."
+  },
+  {
+    "question": "Why aren't spiders classified as insects?",
+    "option1": "Spiders have backbones",
+    "option2": "Insects have no eyes",
+    "option3": "Spiders have 8 legs and 2 body parts, while insects have 6 legs and 3 body parts",
+    "option4": "Spiders breathe fire",
+    "ans": 3,
+    "definition": "Spiders are arachnids with eight legs, two main body sections, and no wings or antennae."
+  },
+  {
+    "question": "Which creature has a pouch on the father's belly where eggs are carried until babies hatch?",
+    "option1": "Octopus",
+    "option2": "Seahorse",
+    "option3": "Shark",
+    "option4": "Clownfish",
+    "ans": 2,
+    "definition": "Among seahorses, the male carries the fertilized eggs in his brood pouch until tiny seahorses emerge."
+  },
+  {
+    "question": "What is the largest living reptile on Earth today?",
+    "option1": "King cobra",
+    "option2": "Green iguana",
+    "option3": "Snapping turtle",
+    "option4": "Saltwater crocodile",
+    "ans": 4,
+    "definition": "Saltwater crocodiles can grow over 6 meters long and live in coastal rivers and oceans."
+  },
+  {
+    "question": "Which giant tortoise is famous for pulling its head and legs inside a hard shell for safety?",
+    "option1": "Land tortoise",
+    "option2": "Gecko",
+    "option3": "Chameleon",
+    "option4": "Salamander",
+    "ans": 1,
+    "definition": "A tortoise's domed bony shell acts as sturdy armor against hungry predators."
+  },
+  {
+    "question": "Which amphibian has dry, bumpy skin and usually lives farther from water than frogs?",
+    "option1": "Toad",
+    "option2": "Salamander",
+    "option3": "Newt",
+    "option4": "Axolotl",
+    "ans": 1,
+    "definition": "Toads are amphibians like frogs, but they have drier, warty skin and shorter legs for hopping."
+  },
+  {
+    "question": "Which African animal is the heaviest living land mammal?",
+    "option1": "African buffalo",
+    "option2": "White rhinoceros",
+    "option3": "Hippopotamus",
+    "option4": "African bush elephant",
+    "ans": 4,
+    "definition": "Adult African bush elephants can weigh over 6,000 kilograms—as much as several cars."
+  },
+  {
+    "question": "What is the name of the giant whale that has teeth and is the largest toothed predator on Earth?",
+    "option1": "Blue whale",
+    "option2": "Sperm whale",
+    "option3": "Right whale",
+    "option4": "Humpback whale",
+    "ans": 2,
+    "definition": "Unlike filter-feeding blue whales, sperm whales have big teeth and dive deep for giant squid."
+  },
+  {
+    "question": "Which striped member of the horse family lives wild in Africa and has unique stripe patterns like fingerprints?",
+    "option1": "Tapir",
+    "option2": "Donkey",
+    "option3": "Zebra",
+    "option4": "Mule",
+    "ans": 3,
+    "definition": "Every zebra has a one-of-a-kind stripe pattern that helps herd members recognize one another."
+  },
+  {
+    "question": "Which clever bird can solve multi-step puzzles and bend wire to hook food out of tubes?",
+    "option1": "Ostrich",
+    "option2": "Crow (and raven)",
+    "option3": "Flamingo",
+    "option4": "Penguin",
+    "ans": 2,
+    "definition": "Crows and ravens belong to the corvid family and are among the smartest animals on Earth."
+  },
+  {
+    "question": "What do giant pandas spend most of their day eating?",
+    "option1": "Bamboo",
+    "option2": "Fish",
+    "option3": "Apples and acorns",
+    "option4": "Insects",
+    "ans": 1,
+    "definition": "Giant pandas eat bamboo shoots and leaves for up to 12 hours every day."
+  },
+  {
+    "question": "Which spotted big cat is famous for hauling heavy prey high up into tree branches?",
+    "option1": "Puma",
+    "option2": "Cheetah",
+    "option3": "Lion",
+    "option4": "Leopard",
+    "ans": 4,
+    "definition": "Leopards are incredible climbers that drag food up trees so hyenas and lions cannot steal it."
+  },
+  {
+    "question": "Which big cat is the largest wild cat species in the world?",
+    "option1": "Snow leopard",
+    "option2": "Jaguar",
+    "option3": "Tiger",
+    "option4": "Lion",
+    "ans": 3,
+    "definition": "Siberian and Bengal tigers are the largest living cats, bigger even than lions."
+  },
+  {
+    "question": "Which big cat lives in rocky high mountains of Central Asia and Pakistan and uses a thick long tail for balance?",
+    "option1": "Snow leopard",
+    "option2": "Caracal",
+    "option3": "Lynx",
+    "option4": "Cheetah",
+    "ans": 1,
+    "definition": "The elusive snow leopard's fluffy tail helps it balance on steep cliffs and keeps its face warm."
+  },
+  {
+    "question": "Which nocturnal bird can turn its head about 270 degrees because its eyes are fixed straight forward?",
+    "option1": "Duck",
+    "option2": "Eagle",
+    "option3": "Owl",
+    "option4": "Sparrow",
+    "ans": 3,
+    "definition": "Owls have tube-shaped eyes that cannot roll sideways, so extra neck bones let them swivel their heads far around."
+  },
+  {
+    "question": "Which animal sleeps standing up much of the time using special locking joints in its legs?",
+    "option1": "Dog",
+    "option2": "Horse",
+    "option3": "Bear",
+    "option4": "Tiger",
+    "ans": 2,
+    "definition": "Horses can lock their leg ligaments to doze while standing, ready to run if danger approaches."
+  },
+  {
+    "question": "What does an anteater use to catch thousands of ants and termites every day?",
+    "option1": "Glowing antennae",
+    "option2": "Giant tusks",
+    "option3": "Sharp eagle claws",
+    "option4": "A super-long sticky tongue",
+    "ans": 4,
+    "definition": "A giant anteater has no teeth and flicks its sticky tongue up to 150 times a minute into anthills."
+  },
+  {
+    "question": "Which small mammal builds giant underground tunnel cities called 'towns' on North American grasslands?",
+    "option1": "Ferret",
+    "option2": "Hedgehog",
+    "option3": "Chipmunk",
+    "option4": "Prairie dog",
+    "ans": 4,
+    "definition": "Prairie dogs live in huge underground colonies and bark warning calls when hawks fly overhead."
+  },
+  {
+    "question": "Why do skunks spray a smelly liquid when cornered?",
+    "option1": "To attract butterflies",
+    "option2": "To defend themselves and drive predators away",
+    "option3": "To cool their paws",
+    "option4": "To mark clean water",
+    "ans": 2,
+    "definition": "A skunk's strong-smelling spray irritates predators' eyes and noses, giving the skunk time to escape."
+  },
+  {
+    "question": "Which mammal glides through eucalyptus trees using flaps of skin and eats sap and nectar?",
+    "option1": "Dingo",
+    "option2": "Platypus",
+    "option3": "Sugar glider",
+    "option4": "Wombat",
+    "ans": 3,
+    "definition": "Sugar gliders are tiny nocturnal Australian marsupials that glide smoothly between tall trees."
+  },
+  {
+    "question": "What is a marsupial?",
+    "option1": "A mammal whose tiny newborn grows inside a mother's pouch",
+    "option2": "A bird without feathers",
+    "option3": "A fish that walks on sand",
+    "option4": "A reptile with wings",
+    "ans": 1,
+    "definition": "Kangaroos, koalas, wombats, and opossums are marsupials that raise their young in pouches."
+  },
+  {
+    "question": "Which animal has three eyelids on each eye, including a clear one to keep blowing sand out?",
+    "option1": "Elephant",
+    "option2": "Camel",
+    "option3": "Giraffe",
+    "option4": "Zebra",
+    "ans": 2,
+    "definition": "Camels have long double eyelashes and a clear third eyelid that wipes away desert sand."
+  },
+  {
+    "question": "Which ocean animal uses ink clouds to confuse predators while escaping fast by jet propulsion?",
+    "option1": "Dolphin",
+    "option2": "Sea turtle",
+    "option3": "Squid (and octopus)",
+    "option4": "Lobster",
+    "ans": 3,
+    "definition": "Squid and octopuses squirt dark ink into the water to hide while zooming backward."
+  },
+  {
+    "question": "Which sea reptile returns to the exact sandy beach where it hatched to lay its own eggs?",
+    "option1": "Sea turtle",
+    "option2": "Alligator",
+    "option3": "Sea snake",
+    "option4": "Marine iguana",
+    "ans": 1,
+    "definition": "Female sea turtles travel thousands of kilometers back to their birth beaches to bury eggs in the sand."
+  },
+  {
+    "question": "How do whales and dolphins breathe air?",
+    "option1": "Through their tails",
+    "option2": "Through gills behind their fins",
+    "option3": "They do not breathe air",
+    "option4": "Through a blowhole on top of their heads",
+    "ans": 4,
+    "definition": "Whales and dolphins are mammals, so they surface regularly to inhale fresh air through their blowholes."
+  },
+  {
+    "question": "What do baleen whales like blue whales and humpbacks eat by straining seawater through comb-like plates?",
+    "option1": "Large sharks",
+    "option2": "Polar bears",
+    "option3": "Tiny krill and small fish",
+    "option4": "Seaweed rocks",
+    "ans": 3,
+    "definition": "Baleen plates act like giant strainers, trapping thousands of tiny shrimp-like krill in every gulp."
+  },
+  {
+    "question": "Which clever marine mammal is actually the largest member of the dolphin family?",
+    "option1": "Blue whale",
+    "option2": "Orca (killer whale)",
+    "option3": "Narwhal",
+    "option4": "Manatee",
+    "ans": 2,
+    "definition": "Even though it is called a killer whale, the black-and-white orca is the largest dolphin."
+  },
+  {
+    "question": "Which animal can sleep with one half of its brain awake so it can still swim up to breathe?",
+    "option1": "Sloth",
+    "option2": "Koala",
+    "option3": "Cow",
+    "option4": "Dolphin",
+    "ans": 4,
+    "definition": "Dolphins rest one side of their brain at a time so they stay alert for breathing and predators."
+  },
+  {
+    "question": "Which bird builds the largest tree nest, sometimes bigger than a small car?",
+    "option1": "Bald eagle",
+    "option2": "Robin",
+    "option3": "Hummingbird",
+    "option4": "Swallow",
+    "ans": 1,
+    "definition": "Bald eagles add sticks to the same eyrie nest year after year until it weighs over a ton."
+  },
+  {
+    "question": "Which bird migrates farther than any other animal—flying from the Arctic to the Antarctic and back every year?",
+    "option1": "Albatross",
+    "option2": "Arctic tern",
+    "option3": "Puffin",
+    "option4": "Emperor penguin",
+    "ans": 2,
+    "definition": "The Arctic tern travels tens of thousands of kilometers each year to enjoy two summers."
+  },
+  {
+    "question": "Which lizard can run right across the surface of water for short distances, earning the nickname 'Jesus Christ lizard'?",
+    "option1": "Komodo dragon",
+    "option2": "Gila monster",
+    "option3": "Basilisk lizard",
+    "option4": "Thorny devil",
+    "ans": 3,
+    "definition": "The green basilisk lizard slaps its fringed feet rapidly on water to stay above the surface."
+  },
+  {
+    "question": "Which African herbivore has large curved horns and lives in desert areas where it rarely needs to drink?",
+    "option1": "Oryx",
+    "option2": "Tapir",
+    "option3": "Moose",
+    "option4": "Hippo",
+    "ans": 1,
+    "definition": "Desert oryx get most of their moisture from the desert plants they eat at night."
+  },
+  {
+    "question": "Which animal has the thickest fur of any mammal, keeping it warm in icy ocean kelp forests without blubber?",
+    "option1": "Seal",
+    "option2": "Walrus",
+    "option3": "Polar bear",
+    "option4": "Sea otter",
+    "ans": 4,
+    "definition": "Sea otters have up to a million hairs per square inch—trapping warm air bubbles next to their skin."
+  },
+  {
+    "question": "Which animal has a long, flexible nose called a trunk containing tens of thousands of muscles?",
+    "option1": "Elephant",
+    "option2": "Anteater",
+    "option3": "Aardvark",
+    "option4": "Tapir",
+    "ans": 1,
+    "definition": "An elephant uses its muscular trunk to breathe, drink, hug, lift heavy logs, and pick tiny berries."
+  },
+  {
+    "question": "What do elephants use their large, thin ears for besides hearing?",
+    "option1": "Storing rainwater",
+    "option2": "Digging underground tunnels",
+    "option3": "Flapping them to cool down their blood in hot weather",
+    "option4": "Flying short distances",
+    "ans": 3,
+    "definition": "Blood vessels close to the skin in an elephant's big ears release extra body heat when flapped."
+  },
+  {
+    "question": "Which mammal is the fastest runner over long distances in North America, reaching nearly 90 km/h?",
+    "option1": "Black bear",
+    "option2": "Pronghorn",
+    "option3": "Bison",
+    "option4": "Moose",
+    "ans": 2,
+    "definition": "While cheetahs win short sprints, pronghorns can keep up very high speeds across open plains."
+  },
+  {
+    "question": "Which tiny beetle can lift objects hundreds of times heavier than its own body weight?",
+    "option1": "Firefly",
+    "option2": "Ladybug",
+    "option3": "Dragonfly",
+    "option4": "Dung beetle (rhinoceros beetle)",
+    "ans": 4,
+    "definition": "Strong rhinoceros and dung beetles are among the strongest animals on Earth relative to body size."
+  },
+  {
+    "question": "How do fireflies make glowing light in their abdomens on summer nights?",
+    "option1": "Through a chemical reaction called bioluminescence",
+    "option2": "By swallowing tiny sparks",
+    "option3": "By reflecting moonlight on glass wings",
+    "option4": "With tiny batteries",
+    "ans": 1,
+    "definition": "Fireflies mix oxygen with special body chemicals to create cool light without burning heat."
+  },
+  {
+    "question": "Which animal is famous for playing dead when a predator gets close?",
+    "option1": "Giraffe",
+    "option2": "Cheetah",
+    "option3": "Opossum",
+    "option4": "Kangaroo",
+    "ans": 3,
+    "definition": "An opossum may curl up, stop moving, and even emit a stale smell so predators lose interest."
+  },
+  {
+    "question": "Which mountain goat-antelope with corkscrew horns is the national animal of Pakistan?",
+    "option1": "Ibex",
+    "option2": "Markhor",
+    "option3": "Muskox",
+    "option4": "Chamois",
+    "ans": 2,
+    "definition": "The markhor climbs steep rocky cliffs in northern Pakistan and sports dramatic spiral horns."
+  },
+  {
+    "question": "Which river mammal lives in Pakistan's Indus River and navigates muddy waters using echolocation?",
+    "option1": "Beaver",
+    "option2": "Sea lion",
+    "option3": "Platypus",
+    "option4": "Indus river dolphin",
+    "ans": 4,
+    "definition": "The nearly blind Indus river dolphin uses clicking echoes to find fish in murky river currents."
+  },
+  {
+    "question": "Which animal does NOT belong to the mammal class?",
+    "option1": "Whale",
+    "option2": "Bat",
+    "option3": "Crocodile",
+    "option4": "Dolphin",
+    "ans": 3,
+    "definition": "Crocodiles are cold-blooded reptiles that lay leathery eggs, whereas whales, bats, and dolphins are mammals."
+  },
+  {
+    "question": "Which colorful tropical bird has a giant lightweight beak used to reach fruit and regulate body heat?",
+    "option1": "Swan",
+    "option2": "Crow",
+    "option3": "Penguin",
+    "option4": "Toucan",
+    "ans": 4,
+    "definition": "A toucan's huge hollow-framed beak lets it pluck berries from thin branches without tipping forward."
+  },
+  {
+    "question": "Which animal swallows small stones called gastroliths to help grind up tough plant food in its stomach?",
+    "option1": "Crocodile (and many birds)",
+    "option2": "Octopus",
+    "option3": "Frog",
+    "option4": "Bat",
+    "ans": 1,
+    "definition": "Birds and crocodiles swallow pebbles that act like millstones inside their muscular gizzards or stomachs."
+  },
+  {
+    "question": "What is the only continent where wild polar bears naturally live?",
+    "option1": "Antarctica",
+    "option2": "No single continent—mostly Arctic sea ice around North America, Europe, and Asia",
+    "option3": "Australia",
+    "option4": "South America",
+    "ans": 2,
+    "definition": "Polar bears live in the northern Arctic regions, NOT in Antarctica where penguins live."
+  },
+  {
+    "question": "Which wild member of the dog family lives in Australia and is famous for howling instead of barking?",
+    "option1": "Red fox",
+    "option2": "Jackal",
+    "option3": "Coyote",
+    "option4": "Dingo",
+    "ans": 4,
+    "definition": "Dingoes roam Australian deserts and woodlands and communicate with wolf-like howls."
+  },
+  {
+    "question": "Which tiny primate from Madagascar has huge eyes for seeing insects at night and a long middle finger for tapping wood?",
+    "option1": "Chimpanzee",
+    "option2": "Aye-aye",
+    "option3": "Gorilla",
+    "option4": "Baboon",
+    "ans": 2,
+    "definition": "The nocturnal aye-aye taps tree bark to listen for hollow tunnels and hooks grubs with its thin finger."
+  },
+  {
+    "question": "Which animal makes loud clicking noises under the ice and uses long ivory tusks to haul itself out of freezing water?",
+    "option1": "Walrus",
+    "option2": "Manatee",
+    "option3": "Penguin",
+    "option4": "Sea otter",
+    "ans": 1,
+    "definition": "Walruses use their long tusks like ice picks to pull their heavy bodies onto Arctic ice floes."
+  },
+  {
+    "question": "Which mammal builds a huge floating lodge of sticks with an underwater entrance to keep wolves out?",
+    "option1": "Raccoon",
+    "option2": "Badger",
+    "option3": "Beaver",
+    "option4": "Fox",
+    "ans": 3,
+    "definition": "Beavers dive underwater to enter their cozy dome-shaped lodges safely above water level."
+  },
+  {
+    "question": "Which bird has the longest wingspan of any living bird, soaring effortlessly over oceans for days?",
+    "option1": "Pelican",
+    "option2": "Bald eagle",
+    "option3": "Wandering albatross",
+    "option4": "Condor",
+    "ans": 3,
+    "definition": "A wandering albatross's wings can stretch over 3.5 meters from tip to tip!"
+  },
+  {
+    "question": "Which insect uses hollow tubes along its body called spiracles to breathe air instead of lungs?",
+    "option1": "Frog",
+    "option2": "Goldfish",
+    "option3": "Mouse",
+    "option4": "Grasshopper (and other insects)",
+    "ans": 4,
+    "definition": "Insects breathe through tiny side holes called spiracles that carry air straight into their bodies."
+  }
+]

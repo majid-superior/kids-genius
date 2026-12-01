@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "On which continent is the country of Japan located?",
+    "option1": "North America",
+    "option2": "Asia",
+    "option3": "Africa",
+    "option4": "Europe",
+    "ans": 2,
+    "definition": "Japan is located on the continent of Asia."
+  },
+  {
+    "question": "Which continent does India belong to?",
+    "option1": "North America",
+    "option2": "Oceania",
+    "option3": "Asia",
+    "option4": "Europe",
+    "ans": 3,
+    "definition": "India is located on the continent of Asia."
+  },
+  {
+    "question": "On which continent is the country of Pakistan located?",
+    "option1": "Asia",
+    "option2": "Oceania",
+    "option3": "Europe",
+    "option4": "South America",
+    "ans": 1,
+    "definition": "Pakistan is located on the continent of Asia."
+  },
+  {
+    "question": "Which continent does China belong to?",
+    "option1": "Oceania",
+    "option2": "North America",
+    "option3": "Asia",
+    "option4": "Europe",
+    "ans": 3,
+    "definition": "China is located on the continent of Asia."
+  },
+  {
+    "question": "On which continent is the country of Thailand located?",
+    "option1": "Asia",
+    "option2": "South America",
+    "option3": "Europe",
+    "option4": "North America",
+    "ans": 1,
+    "definition": "Thailand is located on the continent of Asia."
+  },
+  {
+    "question": "Which continent does South Korea belong to?",
+    "option1": "South America",
+    "option2": "Europe",
+    "option3": "Asia",
+    "option4": "Oceania",
+    "ans": 3,
+    "definition": "South Korea is located on the continent of Asia."
+  },
+  {
+    "question": "On which continent is the country of Indonesia located?",
+    "option1": "Asia",
+    "option2": "Europe",
+    "option3": "Oceania",
+    "option4": "North America",
+    "ans": 1,
+    "definition": "Indonesia is located on the continent of Asia."
+  },
+  {
+    "question": "Which continent does Saudi Arabia belong to?",
+    "option1": "North America",
+    "option2": "South America",
+    "option3": "Europe",
+    "option4": "Asia",
+    "ans": 4,
+    "definition": "Saudi Arabia is located on the continent of Asia."
+  },
+  {
+    "question": "On which continent is the country of Vietnam located?",
+    "option1": "North America",
+    "option2": "South America",
+    "option3": "Asia",
+    "option4": "Africa",
+    "ans": 3,
+    "definition": "Vietnam is located on the continent of Asia."
+  },
+  {
+    "question": "Which continent does Nepal belong to?",
+    "option1": "Asia",
+    "option2": "Africa",
+    "option3": "Oceania",
+    "option4": "North America",
+    "ans": 1,
+    "definition": "Nepal is located on the continent of Asia."
+  },
+  {
+    "question": "On which continent is the country of Mongolia located?",
+    "option1": "Africa",
+    "option2": "South America",
+    "option3": "Asia",
+    "option4": "Europe",
+    "ans": 3,
+    "definition": "Mongolia is located on the continent of Asia."
+  },
+  {
+    "question": "Which continent does Kazakhstan belong to?",
+    "option1": "Africa",
+    "option2": "South America",
+    "option3": "Asia",
+    "option4": "Oceania",
+    "ans": 3,
+    "definition": "Kazakhstan is located on the continent of Asia."
+  },
+  {
+    "question": "On which continent is the country of Egypt located?",
+    "option1": "Asia",
+    "option2": "South America",
+    "option3": "Africa",
+    "option4": "North America",
+    "ans": 3,
+    "definition": "Egypt is located on the continent of Africa."
+  },
+  {
+    "question": "Which continent does Kenya belong to?",
+    "option1": "North America",
+    "option2": "Europe",
+    "option3": "Asia",
+    "option4": "Africa",
+    "ans": 4,
+    "definition": "Kenya is located on the continent of Africa."
+  },
+  {
+    "question": "On which continent is the country of Nigeria located?",
+    "option1": "Oceania",
+    "option2": "South America",
+    "option3": "Africa",
+    "option4": "Europe",
+    "ans": 3,
+    "definition": "Nigeria is located on the continent of Africa."
+  },
+  {
+    "question": "Which continent does Morocco belong to?",
+    "option1": "North America",
+    "option2": "South America",
+    "option3": "Oceania",
+    "option4": "Africa",
+    "ans": 4,
+    "definition": "Morocco is located on the continent of Africa."
+  },
+  {
+    "question": "On which continent is the country of South Africa located?",
+    "option1": "Asia",
+    "option2": "South America",
+    "option3": "Africa",
+    "option4": "North America",
+    "ans": 3,
+    "definition": "South Africa is located on the continent of Africa."
+  },
+  {
+    "question": "Which continent does Ethiopia belong to?",
+    "option1": "Africa",
+    "option2": "North America",
+    "option3": "Oceania",
+    "option4": "Asia",
+    "ans": 1,
+    "definition": "Ethiopia is located on the continent of Africa."
+  },
+  {
+    "question": "On which continent is the country of Ghana located?",
+    "option1": "Africa",
+    "option2": "Asia",
+    "option3": "Oceania",
+    "option4": "North America",
+    "ans": 1,
+    "definition": "Ghana is located on the continent of Africa."
+  },
+  {
+    "question": "Which continent does Tanzania belong to?",
+    "option1": "Africa",
+    "option2": "South America",
+    "option3": "Asia",
+    "option4": "Europe",
+    "ans": 1,
+    "definition": "Tanzania is located on the continent of Africa."
+  },
+  {
+    "question": "On which continent is the country of Madagascar located?",
+    "option1": "Africa",
+    "option2": "Asia",
+    "option3": "Europe",
+    "option4": "Oceania",
+    "ans": 1,
+    "definition": "Madagascar is located on the continent of Africa."
+  },
+  {
+    "question": "Which continent does Algeria belong to?",
+    "option1": "Oceania",
+    "option2": "Europe",
+    "option3": "Africa",
+    "option4": "Asia",
+    "ans": 3,
+    "definition": "Algeria is located on the continent of Africa."
+  },
+  {
+    "question": "On which continent is the country of Senegal located?",
+    "option1": "South America",
+    "option2": "Africa",
+    "option3": "North America",
+    "option4": "Europe",
+    "ans": 2,
+    "definition": "Senegal is located on the continent of Africa."
+  },
+  {
+    "question": "Which continent does Uganda belong to?",
+    "option1": "Africa",
+    "option2": "South America",
+    "option3": "Europe",
+    "option4": "Oceania",
+    "ans": 1,
+    "definition": "Uganda is located on the continent of Africa."
+  },
+  {
+    "question": "On which continent is the country of France located?",
+    "option1": "North America",
+    "option2": "Oceania",
+    "option3": "Asia",
+    "option4": "Europe",
+    "ans": 4,
+    "definition": "France is located on the continent of Europe."
+  },
+  {
+    "question": "Which continent does Germany belong to?",
+    "option1": "Asia",
+    "option2": "Oceania",
+    "option3": "Africa",
+    "option4": "Europe",
+    "ans": 4,
+    "definition": "Germany is located on the continent of Europe."
+  },
+  {
+    "question": "On which continent is the country of Italy located?",
+    "option1": "North America",
+    "option2": "Oceania",
+    "option3": "Europe",
+    "option4": "Africa",
+    "ans": 3,
+    "definition": "Italy is located on the continent of Europe."
+  },
+  {
+    "question": "Which continent does Spain belong to?",
+    "option1": "South America",
+    "option2": "Oceania",
+    "option3": "Europe",
+    "option4": "Asia",
+    "ans": 3,
+    "definition": "Spain is located on the continent of Europe."
+  },
+  {
+    "question": "On which continent is the country of United Kingdom located?",
+    "option1": "Africa",
+    "option2": "South America",
+    "option3": "Europe",
+    "option4": "Asia",
+    "ans": 3,
+    "definition": "United Kingdom is located on the continent of Europe."
+  },
+  {
+    "question": "Which continent does Norway belong to?",
+    "option1": "North America",
+    "option2": "Europe",
+    "option3": "Asia",
+    "option4": "Oceania",
+    "ans": 2,
+    "definition": "Norway is located on the continent of Europe."
+  },
+  {
+    "question": "On which continent is the country of Greece located?",
+    "option1": "Europe",
+    "option2": "North America",
+    "option3": "Oceania",
+    "option4": "Africa",
+    "ans": 1,
+    "definition": "Greece is located on the continent of Europe."
+  },
+  {
+    "question": "Which continent does Poland belong to?",
+    "option1": "Asia",
+    "option2": "Europe",
+    "option3": "Oceania",
+    "option4": "South America",
+    "ans": 2,
+    "definition": "Poland is located on the continent of Europe."
+  },
+  {
+    "question": "On which continent is the country of Sweden located?",
+    "option1": "South America",
+    "option2": "Oceania",
+    "option3": "Asia",
+    "option4": "Europe",
+    "ans": 4,
+    "definition": "Sweden is located on the continent of Europe."
+  },
+  {
+    "question": "Which continent does Iceland belong to?",
+    "option1": "Africa",
+    "option2": "Europe",
+    "option3": "Asia",
+    "option4": "North America",
+    "ans": 2,
+    "definition": "Iceland is located on the continent of Europe."
+  },
+  {
+    "question": "On which continent is the country of Portugal located?",
+    "option1": "Asia",
+    "option2": "Oceania",
+    "option3": "Africa",
+    "option4": "Europe",
+    "ans": 4,
+    "definition": "Portugal is located on the continent of Europe."
+  },
+  {
+    "question": "Which continent does Switzerland belong to?",
+    "option1": "Europe",
+    "option2": "Africa",
+    "option3": "South America",
+    "option4": "North America",
+    "ans": 1,
+    "definition": "Switzerland is located on the continent of Europe."
+  },
+  {
+    "question": "On which continent is the country of Canada located?",
+    "option1": "Oceania",
+    "option2": "Africa",
+    "option3": "Asia",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Canada is located on the continent of North America."
+  },
+  {
+    "question": "Which continent does Mexico belong to?",
+    "option1": "Asia",
+    "option2": "Africa",
+    "option3": "South America",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Mexico is located on the continent of North America."
+  },
+  {
+    "question": "On which continent is the country of United States located?",
+    "option1": "Africa",
+    "option2": "North America",
+    "option3": "Asia",
+    "option4": "Oceania",
+    "ans": 2,
+    "definition": "United States is located on the continent of North America."
+  },
+  {
+    "question": "Which continent does Cuba belong to?",
+    "option1": "Asia",
+    "option2": "North America",
+    "option3": "Africa",
+    "option4": "Oceania",
+    "ans": 2,
+    "definition": "Cuba is located on the continent of North America."
+  },
+  {
+    "question": "On which continent is the country of Jamaica located?",
+    "option1": "Oceania",
+    "option2": "Asia",
+    "option3": "Europe",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Jamaica is located on the continent of North America."
+  },
+  {
+    "question": "Which continent does Costa Rica belong to?",
+    "option1": "Europe",
+    "option2": "North America",
+    "option3": "Asia",
+    "option4": "Oceania",
+    "ans": 2,
+    "definition": "Costa Rica is located on the continent of North America."
+  },
+  {
+    "question": "On which continent is the country of Panama located?",
+    "option1": "South America",
+    "option2": "Africa",
+    "option3": "Asia",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Panama is located on the continent of North America."
+  },
+  {
+    "question": "Which continent does Guatemala belong to?",
+    "option1": "Africa",
+    "option2": "Oceania",
+    "option3": "North America",
+    "option4": "South America",
+    "ans": 3,
+    "definition": "Guatemala is located on the continent of North America."
+  },
+  {
+    "question": "On which continent is the country of Brazil located?",
+    "option1": "Africa",
+    "option2": "South America",
+    "option3": "Asia",
+    "option4": "North America",
+    "ans": 2,
+    "definition": "Brazil is located on the continent of South America."
+  },
+  {
+    "question": "Which continent does Argentina belong to?",
+    "option1": "South America",
+    "option2": "Africa",
+    "option3": "Oceania",
+    "option4": "Europe",
+    "ans": 1,
+    "definition": "Argentina is located on the continent of South America."
+  },
+  {
+    "question": "On which continent is the country of Peru located?",
+    "option1": "Europe",
+    "option2": "Oceania",
+    "option3": "North America",
+    "option4": "South America",
+    "ans": 4,
+    "definition": "Peru is located on the continent of South America."
+  },
+  {
+    "question": "Which continent does Chile belong to?",
+    "option1": "Asia",
+    "option2": "South America",
+    "option3": "North America",
+    "option4": "Oceania",
+    "ans": 2,
+    "definition": "Chile is located on the continent of South America."
+  },
+  {
+    "question": "On which continent is the country of Colombia located?",
+    "option1": "North America",
+    "option2": "Oceania",
+    "option3": "South America",
+    "option4": "Asia",
+    "ans": 3,
+    "definition": "Colombia is located on the continent of South America."
+  },
+  {
+    "question": "Which continent does Ecuador belong to?",
+    "option1": "Oceania",
+    "option2": "Asia",
+    "option3": "South America",
+    "option4": "Europe",
+    "ans": 3,
+    "definition": "Ecuador is located on the continent of South America."
+  },
+  {
+    "question": "On which continent is the country of Uruguay located?",
+    "option1": "Africa",
+    "option2": "Oceania",
+    "option3": "South America",
+    "option4": "Europe",
+    "ans": 3,
+    "definition": "Uruguay is located on the continent of South America."
+  },
+  {
+    "question": "Which continent does Venezuela belong to?",
+    "option1": "Oceania",
+    "option2": "South America",
+    "option3": "Asia",
+    "option4": "North America",
+    "ans": 2,
+    "definition": "Venezuela is located on the continent of South America."
+  },
+  {
+    "question": "On which continent is the country of Australia located?",
+    "option1": "Africa",
+    "option2": "Oceania",
+    "option3": "South America",
+    "option4": "Europe",
+    "ans": 2,
+    "definition": "Australia is located on the continent of Oceania."
+  },
+  {
+    "question": "Which continent does New Zealand belong to?",
+    "option1": "Europe",
+    "option2": "Asia",
+    "option3": "South America",
+    "option4": "Oceania",
+    "ans": 4,
+    "definition": "New Zealand is located on the continent of Oceania."
+  },
+  {
+    "question": "On which continent is the country of Fiji located?",
+    "option1": "South America",
+    "option2": "Oceania",
+    "option3": "Asia",
+    "option4": "Europe",
+    "ans": 2,
+    "definition": "Fiji is located on the continent of Oceania."
+  },
+  {
+    "question": "Which continent does Papua New Guinea belong to?",
+    "option1": "Europe",
+    "option2": "Oceania",
+    "option3": "Asia",
+    "option4": "Africa",
+    "ans": 2,
+    "definition": "Papua New Guinea is located on the continent of Oceania."
+  },
+  {
+    "question": "On which continent is the country of Samoa located?",
+    "option1": "Africa",
+    "option2": "Asia",
+    "option3": "Oceania",
+    "option4": "North America",
+    "ans": 3,
+    "definition": "Samoa is located on the continent of Oceania."
+  },
+  {
+    "question": "Which continent does Tonga belong to?",
+    "option1": "South America",
+    "option2": "North America",
+    "option3": "Oceania",
+    "option4": "Europe",
+    "ans": 3,
+    "definition": "Tonga is located on the continent of Oceania."
+  },
+  {
+    "question": "Which country's national flag features a bright red maple leaf in the center?",
+    "option1": "United States",
+    "option2": "Canada",
+    "option3": "Japan",
+    "option4": "Switzerland",
+    "ans": 2,
+    "definition": "Canada's red-and-white flag has an 11-pointed red maple leaf at its center."
+  },
+  {
+    "question": "Which country's flag has a single red circle on a white background representing the sun?",
+    "option1": "China",
+    "option2": "South Korea",
+    "option3": "Bangladesh",
+    "option4": "Japan",
+    "ans": 4,
+    "definition": "Japan's flag is called Hinomaru ('circle of the sun')."
+  },
+  {
+    "question": "Which country's flag features a red circle on a dark green background?",
+    "option1": "Pakistan",
+    "option2": "Japan",
+    "option3": "Bangladesh",
+    "option4": "Nigeria",
+    "ans": 3,
+    "definition": "Bangladesh's flag shows a red sun disc over a green background symbolizing lush land."
+  },
+  {
+    "question": "Which country's flag is green and white with a white crescent moon and five-pointed star?",
+    "option1": "Malaysia",
+    "option2": "Turkey",
+    "option3": "Pakistan",
+    "option4": "Indonesia",
+    "ans": 3,
+    "definition": "Pakistan's flag has a white vertical stripe for minorities and a crescent and star on green."
+  },
+  {
+    "question": "Which country's flag is solid red with a white crescent moon and star?",
+    "option1": "Turkey",
+    "option2": "Egypt",
+    "option3": "Morocco",
+    "option4": "Pakistan",
+    "ans": 1,
+    "definition": "Turkey's flag displays a white crescent and five-pointed star on a bright red field."
+  },
+  {
+    "question": "Which country's flag is nicknamed the 'Stars and Stripes'?",
+    "option1": "United States",
+    "option2": "Australia",
+    "option3": "United Kingdom",
+    "option4": "Malaysia",
+    "ans": 1,
+    "definition": "The U.S. flag has 50 stars for its 50 states and 13 stripes for the original 13 colonies."
+  },
+  {
+    "question": "How many stars appear on the national flag of the United States?",
+    "option1": "50",
+    "option2": "52",
+    "option3": "13",
+    "option4": "48",
+    "ans": 1,
+    "definition": "Each of the 50 stars on the U.S. flag represents one of the 50 states."
+  },
+  {
+    "question": "What do the 13 stripes on the United States flag represent?",
+    "option1": "The 13 oceans",
+    "option2": "The original 13 colonies",
+    "option3": "The 13 largest cities",
+    "option4": "The 13 tallest mountains",
+    "ans": 2,
+    "definition": "The 13 red and white stripes stand for the 13 colonies that founded the nation."
+  },
+  {
+    "question": "What is the famous nickname of the United Kingdom's flag?",
+    "option1": "The Southern Cross",
+    "option2": "The Union Jack",
+    "option3": "The Tricolor",
+    "option4": "The Maple Banner",
+    "ans": 2,
+    "definition": "The Union Jack combines the crosses of St. George, St. Andrew, and St. Patrick."
+  },
+  {
+    "question": "Which country is famous for having the only national flag in the world that is NOT rectangular?",
+    "option1": "Sri Lanka",
+    "option2": "Bhutan",
+    "option3": "Nepal",
+    "option4": "Switzerland",
+    "ans": 3,
+    "definition": "Nepal's unique flag is shaped like two stacked triangles (pennants) symbolizing the Himalayas."
+  },
+  {
+    "question": "Which two national flags in the world are exact squares instead of wider rectangles?",
+    "option1": "Canada and Mexico",
+    "option2": "France and Italy",
+    "option3": "Japan and China",
+    "option4": "Switzerland and Vatican City",
+    "ans": 4,
+    "definition": "Switzerland and Vatican City are the only sovereign countries with square flags."
+  },
+  {
+    "question": "Which country's flag features a white cross on a bright red square?",
+    "option1": "Norway",
+    "option2": "Switzerland",
+    "option3": "Denmark",
+    "option4": "Austria",
+    "ans": 2,
+    "definition": "Switzerland's flag inspired the emblem of the Red Cross organization."
+  },
+  {
+    "question": "Which country's flag displays a blue 24-spoked wheel (Ashoka Chakra) in the center of white, saffron, and green stripes?",
+    "option1": "Niger",
+    "option2": "India",
+    "option3": "Ireland",
+    "option4": "Mexico",
+    "ans": 2,
+    "definition": "The 24-spoked Ashoka Chakra on India's flag represents law and continuous progress."
+  },
+  {
+    "question": "Which country's flag shows a cedar tree in the center of a white stripe between two red stripes?",
+    "option1": "Lebanon",
+    "option2": "Canada",
+    "option3": "Jordan",
+    "option4": "Cyprus",
+    "ans": 1,
+    "definition": "The green Lebanon cedar tree on Lebanon's flag symbolizes strength and eternity."
+  },
+  {
+    "question": "Which Himalayan kingdom has a white dragon holding jewels on a yellow-and-orange flag?",
+    "option1": "Thailand",
+    "option2": "Bhutan",
+    "option3": "Mongolia",
+    "option4": "Nepal",
+    "ans": 2,
+    "definition": "Bhutan's flag features Druk, the Thunder Dragon, as Bhutan is called the 'Land of the Thunder Dragon'."
+  },
+  {
+    "question": "Which country's flag features an eagle perched on a cactus holding a snake in the center?",
+    "option1": "Brazil",
+    "option2": "Mexico",
+    "option3": "Spain",
+    "option4": "Argentina",
+    "ans": 2,
+    "definition": "Mexico's coat of arms recalls the Aztec legend of founding Tenochtitlan."
+  },
+  {
+    "question": "Which South American country's flag features a yellow diamond and blue starry globe on green?",
+    "option1": "Brazil",
+    "option2": "Argentina",
+    "option3": "Chile",
+    "option4": "Colombia",
+    "ans": 1,
+    "definition": "Brazil's blue globe shows the night sky over Rio de Janeiro with the motto 'Ordem e Progresso'."
+  },
+  {
+    "question": "Which country's flag has a blue-and-red yin-yang symbol (Taegeuk) surrounded by four black trigrams?",
+    "option1": "South Korea",
+    "option2": "China",
+    "option3": "Vietnam",
+    "option4": "Japan",
+    "ans": 1,
+    "definition": "South Korea's flag is called Taegeukgi, symbolizing balance and harmony."
+  },
+  {
+    "question": "How many yellow stars appear in the top-left corner of China's red national flag?",
+    "option1": "One",
+    "option2": "Five",
+    "option3": "Twelve",
+    "option4": "Three",
+    "ans": 2,
+    "definition": "China's flag has one large yellow star surrounded by four smaller stars."
+  },
+  {
+    "question": "Which European country's flag has two equal horizontal stripes of blue on top and yellow on the bottom?",
+    "option1": "Greece",
+    "option2": "Poland",
+    "option3": "Ukraine",
+    "option4": "Sweden",
+    "ans": 3,
+    "definition": "Ukraine's blue stripe represents clear skies and the yellow stripe represents golden wheat fields."
+  },
+  {
+    "question": "Which Nordic country's flag has a yellow cross on a blue background?",
+    "option1": "Denmark",
+    "option2": "Sweden",
+    "option3": "Finland",
+    "option4": "Norway",
+    "ans": 2,
+    "definition": "Sweden's flag features a golden Nordic cross on a blue field."
+  },
+  {
+    "question": "Which country's flag features a blue Nordic cross on a white background?",
+    "option1": "Iceland",
+    "option2": "Greece",
+    "option3": "Finland",
+    "option4": "Sweden",
+    "ans": 3,
+    "definition": "Finland's flag uses blue for its thousands of lakes and white for winter snow."
+  },
+  {
+    "question": "Which country's flag is solid red with a white Nordic cross and is one of the oldest national flags still in use?",
+    "option1": "Switzerland",
+    "option2": "Denmark",
+    "option3": "Norway",
+    "option4": "Austria",
+    "ans": 2,
+    "definition": "Denmark's flag, called the Dannebrog, dates back centuries."
+  },
+  {
+    "question": "Which South American country's flag has light blue and white stripes with a golden Sun of May in the middle?",
+    "option1": "Argentina",
+    "option2": "Uruguay",
+    "option3": "Peru",
+    "option4": "Chile",
+    "ans": 1,
+    "definition": "Argentina's flag features the golden Sun of May between two light blue stripes."
+  },
+  {
+    "question": "Which South American country's flag has one white star inside a blue square in the top-left corner, plus white and red stripes?",
+    "option1": "Ecuador",
+    "option2": "Chile",
+    "option3": "Peru",
+    "option4": "Cuba",
+    "ans": 2,
+    "definition": "Chile's flag is known as 'La Estrella Solitaria' (The Lone Star)."
+  },
+  {
+    "question": "Which African country's flag has three vertical stripes: green, white, and green?",
+    "option1": "Nigeria",
+    "option2": "Italy",
+    "option3": "Ghana",
+    "option4": "Ireland",
+    "ans": 1,
+    "definition": "Nigeria's green stripes represent lush agriculture and white represents peace."
+  },
+  {
+    "question": "Which African country's flag features a black five-pointed star on red, yellow, and green horizontal stripes?",
+    "option1": "Egypt",
+    "option2": "Morocco",
+    "option3": "Ghana",
+    "option4": "Kenya",
+    "ans": 3,
+    "definition": "The black star on Ghana's flag is the Lodestar of African Freedom."
+  },
+  {
+    "question": "Which East African country's flag features a traditional Maasai shield and crossed spears?",
+    "option1": "Kenya",
+    "option2": "Uganda",
+    "option3": "Ethiopia",
+    "option4": "Tanzania",
+    "ans": 1,
+    "definition": "Kenya's flag displays a black, red, and white Maasai shield with two crossed spears."
+  },
+  {
+    "question": "Which country's flag features a golden lion holding a sword on a maroon panel next to orange and green stripes?",
+    "option1": "Myanmar",
+    "option2": "Bhutan",
+    "option3": "Cambodia",
+    "option4": "Sri Lanka",
+    "ans": 4,
+    "definition": "Sri Lanka's flag is famous for its golden lion symbol."
+  },
+  {
+    "question": "Which island nation in Oceania has the Union Jack in the corner and four red stars outlined in white for the Southern Cross?",
+    "option1": "Samoa",
+    "option2": "New Zealand",
+    "option3": "Australia",
+    "option4": "Fiji",
+    "ans": 2,
+    "definition": "New Zealand's flag shows four red stars, whereas Australia's has white stars including the large Commonwealth Star."
+  },
+  {
+    "question": "Which country's flag has the Union Jack in the corner and six white stars, including the seven-pointed Commonwealth Star?",
+    "option1": "New Zealand",
+    "option2": "United Kingdom",
+    "option3": "Canada",
+    "option4": "Australia",
+    "ans": 4,
+    "definition": "Australia's flag displays the Southern Cross and the seven-pointed Commonwealth Star."
+  },
+  {
+    "question": "Which European country's flag is a vertical tricolor of green, white, and red?",
+    "option1": "Spain",
+    "option2": "France",
+    "option3": "Italy",
+    "option4": "Germany",
+    "ans": 3,
+    "definition": "Italy's vertical green-white-red flag is called 'Il Tricolore'."
+  },
+  {
+    "question": "Which European country's flag is a vertical tricolor of blue, white, and red?",
+    "option1": "Belgium",
+    "option2": "France",
+    "option3": "Italy",
+    "option4": "Ireland",
+    "ans": 2,
+    "definition": "France's blue, white, and red tricolor became a famous symbol of the French Revolution."
+  },
+  {
+    "question": "Which country's flag has three horizontal stripes of black, red, and gold?",
+    "option1": "Russia",
+    "option2": "Austria",
+    "option3": "Belgium",
+    "option4": "Germany",
+    "ans": 4,
+    "definition": "Germany's flag features horizontal stripes of black, red, and gold."
+  },
+  {
+    "question": "Which European country's flag has three horizontal stripes of red, white, and red?",
+    "option1": "Austria",
+    "option2": "Indonesia",
+    "option3": "Switzerland",
+    "option4": "Poland",
+    "ans": 1,
+    "definition": "Austria's red-white-red flag is one of the oldest national banners in the world."
+  },
+  {
+    "question": "Which European country's flag has two horizontal stripes: white on top and red on the bottom?",
+    "option1": "Poland",
+    "option2": "Indonesia",
+    "option3": "Monaco",
+    "option4": "Singapore",
+    "ans": 1,
+    "definition": "Poland's flag is white over red, while Indonesia and Monaco have red over white."
+  },
+  {
+    "question": "Which country's flag has a single golden star in the center of a bright red background?",
+    "option1": "Vietnam",
+    "option2": "Morocco",
+    "option3": "Turkey",
+    "option4": "China",
+    "ans": 1,
+    "definition": "Vietnam's red flag has a large five-pointed golden star in the center."
+  },
+  {
+    "question": "Which North African country's flag is red with a green five-pointed star (pentagram) in the center?",
+    "option1": "Egypt",
+    "option2": "Tunisia",
+    "option3": "Morocco",
+    "option4": "Algeria",
+    "ans": 3,
+    "definition": "Morocco's flag features a green five-pointed star on a red background."
+  },
+  {
+    "question": "Which country's flag features a golden sun with 8 rays and three stars inside a white triangle?",
+    "option1": "Malaysia",
+    "option2": "Philippines",
+    "option3": "Thailand",
+    "option4": "Indonesia",
+    "ans": 2,
+    "definition": "The 8 sun rays on the Philippine flag represent the first eight provinces to rise for independence."
+  },
+  {
+    "question": "Which Southeast Asian country's flag has 14 red-and-white stripes plus a crescent and 14-pointed star on a blue corner?",
+    "option1": "Singapore",
+    "option2": "Thailand",
+    "option3": "United States",
+    "option4": "Malaysia",
+    "ans": 4,
+    "definition": "Malaysia's flag is called Jalur Gemilang ('Stripes of Glory')."
+  },
+  {
+    "question": "Which island nation's flag shows the silhouette of the entire island in orange above two olive branches on white?",
+    "option1": "Sri Lanka",
+    "option2": "Malta",
+    "option3": "Cyprus",
+    "option4": "Iceland",
+    "ans": 3,
+    "definition": "Cyprus's flag displays a copper-orange map of the island on a white background."
+  },
+  {
+    "question": "Which European country's flag has three horizontal stripes of white on top, blue in the middle, and red on the bottom?",
+    "option1": "Italy",
+    "option2": "Russia",
+    "option3": "Sweden",
+    "option4": "Germany",
+    "ans": 2,
+    "definition": "Russia's flag consists of three horizontal bands: white on top, blue in the middle, and red on the bottom."
+  },
+  {
+    "question": "Which Middle Eastern country's flag has red, white, and black horizontal stripes with a golden eagle in the center?",
+    "option1": "Egypt",
+    "option2": "Saudi Arabia",
+    "option3": "Jordan",
+    "option4": "Lebanon",
+    "ans": 1,
+    "definition": "Egypt's flag displays the golden Eagle of Saladin in the white center band."
+  },
+  {
+    "question": "Which country's flag features a sword and Arabic calligraphy on a solid green background?",
+    "option1": "Iran",
+    "option2": "Saudi Arabia",
+    "option3": "Pakistan",
+    "option4": "Oman",
+    "ans": 2,
+    "definition": "Saudi Arabia's green flag carries the Islamic declaration of faith above a white sword."
+  },
+  {
+    "question": "Which island country's flag has a green, white, and orange vertical tricolor?",
+    "option1": "Italy",
+    "option2": "Brazil",
+    "option3": "India",
+    "option4": "Ireland",
+    "ans": 4,
+    "definition": "Ireland's tricolor uses green, white, and orange."
+  },
+  {
+    "question": "Which Caribbean country's flag has a black triangle on the left and green and gold triangles formed by a diagonal yellow X?",
+    "option1": "Cuba",
+    "option2": "Bahamas",
+    "option3": "Jamaica",
+    "option4": "Haiti",
+    "ans": 3,
+    "definition": "Jamaica's flag is the only current national flag without red, white, or blue!"
+  },
+  {
+    "question": "Which is the ONLY current national flag in the world that contains NONE of the colors red, white, or blue?",
+    "option1": "Pakistan",
+    "option2": "Jamaica",
+    "option3": "Brazil",
+    "option4": "Saudi Arabia",
+    "ans": 2,
+    "definition": "Jamaica's flag uses only green, gold (yellow), and black."
+  },
+  {
+    "question": "Which country's flag features a white crescent and five white stars in the top-left red half over a white bottom half?",
+    "option1": "Singapore",
+    "option2": "Turkey",
+    "option3": "Indonesia",
+    "option4": "Malaysia",
+    "ans": 1,
+    "definition": "Singapore's flag has red over white with a crescent moon and five stars representing ideals like democracy and peace."
+  },
+  {
+    "question": "Which country's flag displays nine blue-and-white horizontal stripes with a white cross in the upper-left corner?",
+    "option1": "Finland",
+    "option2": "Uruguay",
+    "option3": "Greece",
+    "option4": "Argentina",
+    "ans": 3,
+    "definition": "Greece's flag has nine blue and white stripes matching the syllables of 'Freedom or Death'."
+  },
+  {
+    "question": "Which landlocked African country's flag has red, black, and yellow stripes with a grey crowned crane in a white circle?",
+    "option1": "Ghana",
+    "option2": "Nigeria",
+    "option3": "Kenya",
+    "option4": "Uganda",
+    "ans": 4,
+    "definition": "The grey crowned crane is Uganda's national bird and stands at the center of its flag."
+  },
+  {
+    "question": "Which European country's flag has vertical black, yellow, and red stripes?",
+    "option1": "France",
+    "option2": "Belgium",
+    "option3": "Romania",
+    "option4": "Germany",
+    "ans": 2,
+    "definition": "Belgium's flag uses vertical black, yellow, and red stripes, while Germany uses horizontal black, red, and gold."
+  },
+  {
+    "question": "Which European country's flag is split vertically into green and red with a golden armillary sphere and shield in the middle?",
+    "option1": "Spain",
+    "option2": "Portugal",
+    "option3": "Greece",
+    "option4": "Italy",
+    "ans": 2,
+    "definition": "Portugal's flag honors its age of maritime exploration with a golden navigational armillary sphere."
+  },
+  {
+    "question": "How many blue-and-white horizontal stripes appear on the flag of Greece?",
+    "option1": "Seven",
+    "option2": "Five",
+    "option3": "Nine",
+    "option4": "Thirteen",
+    "ans": 3,
+    "definition": "Greece's flag has five blue stripes and four white stripes, making nine in total."
+  },
+  {
+    "question": "Which country's flag features a green, yellow, and blue design with a golden bird of paradise?",
+    "option1": "Fiji",
+    "option2": "New Zealand",
+    "option3": "Papua New Guinea",
+    "option4": "Australia",
+    "ans": 3,
+    "definition": "Papua New Guinea's flag shows the Southern Cross and a Raggiana bird of paradise."
+  },
+  {
+    "question": "Which country's flag has green, white, and red horizontal stripes with a red emblem in the middle?",
+    "option1": "Turkey",
+    "option2": "Iraq",
+    "option3": "Syria",
+    "option4": "Iran",
+    "ans": 4,
+    "definition": "Iran's flag features green, white, and red horizontal bands."
+  },
+  {
+    "question": "Which country's flag has yellow, blue, and red horizontal stripes with a wider yellow stripe at the top?",
+    "option1": "Chile",
+    "option2": "Colombia",
+    "option3": "Peru",
+    "option4": "Brazil",
+    "ans": 2,
+    "definition": "Colombia's flag has a double-width yellow stripe above blue and red stripes."
+  },
+  {
+    "question": "Which South American country's flag has two vertical red stripes on the sides and a white stripe in the middle?",
+    "option1": "Peru",
+    "option2": "Chile",
+    "option3": "Brazil",
+    "option4": "Argentina",
+    "ans": 1,
+    "definition": "Peru's national flag features vertical red, white, and red bands."
+  },
+  {
+    "question": "Which Southeast Asian country's flag has five horizontal stripes: red, white, dark blue (double width), white, and red?",
+    "option1": "Vietnam",
+    "option2": "Cambodia",
+    "option3": "Thailand",
+    "option4": "Laos",
+    "ans": 3,
+    "definition": "Thailand's five-striped flag is called the Thong Trairong ('Tricolor')."
+  },
+  {
+    "question": "Which North African country's flag is green with a white crescent and star in the center, next to a white half?",
+    "option1": "Algeria",
+    "option2": "Egypt",
+    "option3": "Libya",
+    "option4": "Morocco",
+    "ans": 1,
+    "definition": "Algeria's flag pairs green and white halves with a red crescent and five-pointed star."
+  },
+  {
+    "question": "Which European country's flag has a white-bordered blue Nordic cross on a bright red background?",
+    "option1": "Finland",
+    "option2": "Sweden",
+    "option3": "Denmark",
+    "option4": "Norway",
+    "ans": 4,
+    "definition": "Norway's flag uses red, white, and blue arranged in a Nordic cross."
+  },
+  {
+    "question": "Which island nation's flag has a red-and-white Nordic cross on a deep blue background?",
+    "option1": "Denmark",
+    "option2": "Norway",
+    "option3": "Ireland",
+    "option4": "Iceland",
+    "ans": 4,
+    "definition": "Iceland's flag uses blue for the ocean and mountains, white for snow, and red for volcanic fire."
+  },
+  {
+    "question": "Which African country's flag features six colors: green, yellow, black, white, red, and blue forming a Y shape?",
+    "option1": "South Africa",
+    "option2": "Kenya",
+    "option3": "Nigeria",
+    "option4": "Egypt",
+    "ans": 1,
+    "definition": "South Africa's Y-shaped flag symbolizes diverse paths uniting into one nation."
+  },
+  {
+    "question": "Which Southeast Asian country's flag is red on top and white on the bottom, identical in stripe pattern to Monaco?",
+    "option1": "Singapore",
+    "option2": "Poland",
+    "option3": "Japan",
+    "option4": "Indonesia",
+    "ans": 4,
+    "definition": "Indonesia's flag (Sang Saka Merah Putih) is red over white, whereas Poland's is white over red."
+  },
+  {
+    "question": "Which Southeast Asian country's flag features the silhouette of the famous Angkor Wat temple in the center?",
+    "option1": "Vietnam",
+    "option2": "Cambodia",
+    "option3": "Thailand",
+    "option4": "Myanmar",
+    "ans": 2,
+    "definition": "Cambodia's flag proudly displays the temple of Angkor Wat in white on a red band."
+  },
+  {
+    "question": "Which European country's flag has a red-yellow-red horizontal design with a coat of arms slightly to the left?",
+    "option1": "Italy",
+    "option2": "Portugal",
+    "option3": "Spain",
+    "option4": "Germany",
+    "ans": 3,
+    "definition": "Spain's bright red and yellow flag is affectionately called 'La Rojigualda'."
+  },
+  {
+    "question": "Which South American country's flag has nine horizontal white-and-blue stripes with a golden Sun of May in the upper-left corner?",
+    "option1": "Argentina",
+    "option2": "Paraguay",
+    "option3": "Chile",
+    "option4": "Uruguay",
+    "ans": 4,
+    "definition": "Uruguay's flag has nine horizontal white and blue stripes and the golden Sun of May in the canton."
+  },
+  {
+    "question": "What is the official currency used in Japan?",
+    "option1": "Baht",
+    "option2": "Won",
+    "option3": "Yuan",
+    "option4": "Japanese Yen",
+    "ans": 4,
+    "definition": "The official currency of Japan is the Japanese Yen."
+  },
+  {
+    "question": "If you buy snacks in China, which currency do you pay with?",
+    "option1": "Won",
+    "option2": "Rupee",
+    "option3": "Chinese Yuan (Renminbi)",
+    "option4": "Yen",
+    "ans": 3,
+    "definition": "The official currency of China is the Chinese Yuan (Renminbi)."
+  },
+  {
+    "question": "What is the official currency used in United Kingdom?",
+    "option1": "Dollar",
+    "option2": "Pound Sterling",
+    "option3": "Euro",
+    "option4": "Franc",
+    "ans": 2,
+    "definition": "The official currency of United Kingdom is the Pound Sterling."
+  },
+  {
+    "question": "If you buy snacks in United States, which currency do you pay with?",
+    "option1": "Pound",
+    "option2": "Peso",
+    "option3": "U.S. Dollar",
+    "option4": "Euro",
+    "ans": 3,
+    "definition": "The official currency of United States is the U.S. Dollar."
+  },
+  {
+    "question": "What is the official currency used in France?",
+    "option1": "Euro",
+    "option2": "Mark",
+    "option3": "Franc",
+    "option4": "Pound",
+    "ans": 1,
+    "definition": "The official currency of France is the Euro."
+  },
+  {
+    "question": "If you buy snacks in Germany, which currency do you pay with?",
+    "option1": "Krona",
+    "option2": "Deutsche Mark",
+    "option3": "Pound",
+    "option4": "Euro",
+    "ans": 4,
+    "definition": "The official currency of Germany is the Euro."
+  },
+  {
+    "question": "What is the official currency used in Italy?",
+    "option1": "Pound",
+    "option2": "Franc",
+    "option3": "Lira",
+    "option4": "Euro",
+    "ans": 4,
+    "definition": "The official currency of Italy is the Euro."
+  },
+  {
+    "question": "If you buy snacks in Spain, which currency do you pay with?",
+    "option1": "Pound",
+    "option2": "Escudo",
+    "option3": "Peso",
+    "option4": "Euro",
+    "ans": 4,
+    "definition": "The official currency of Spain is the Euro."
+  },
+  {
+    "question": "What is the official currency used in Switzerland?",
+    "option1": "Krona",
+    "option2": "Euro",
+    "option3": "Pound",
+    "option4": "Swiss Franc",
+    "ans": 4,
+    "definition": "The official currency of Switzerland is the Swiss Franc."
+  },
+  {
+    "question": "If you buy snacks in India, which currency do you pay with?",
+    "option1": "Yen",
+    "option2": "Riyal",
+    "option3": "Taka",
+    "option4": "Indian Rupee",
+    "ans": 4,
+    "definition": "The official currency of India is the Indian Rupee."
+  },
+  {
+    "question": "What is the official currency used in Bangladesh?",
+    "option1": "Riyal",
+    "option2": "Rupee",
+    "option3": "Taka",
+    "option4": "Kyat",
+    "ans": 3,
+    "definition": "The official currency of Bangladesh is the Taka."
+  },
+  {
+    "question": "If you buy snacks in South Korea, which currency do you pay with?",
+    "option1": "Ringgit",
+    "option2": "Yen",
+    "option3": "Yuan",
+    "option4": "South Korean Won",
+    "ans": 4,
+    "definition": "The official currency of South Korea is the South Korean Won."
+  },
+  {
+    "question": "What is the official currency used in Thailand?",
+    "option1": "Baht",
+    "option2": "Ringgit",
+    "option3": "Dong",
+    "option4": "Peso",
+    "ans": 1,
+    "definition": "The official currency of Thailand is the Baht."
+  },
+  {
+    "question": "If you buy snacks in Malaysia, which currency do you pay with?",
+    "option1": "Ringgit",
+    "option2": "Dollar",
+    "option3": "Baht",
+    "option4": "Rupiah",
+    "ans": 1,
+    "definition": "The official currency of Malaysia is the Ringgit."
+  },
+  {
+    "question": "What is the official currency used in Indonesia?",
+    "option1": "Rupiah",
+    "option2": "Baht",
+    "option3": "Rupee",
+    "option4": "Ringgit",
+    "ans": 1,
+    "definition": "The official currency of Indonesia is the Rupiah."
+  },
+  {
+    "question": "If you buy snacks in United Arab Emirates, which currency do you pay with?",
+    "option1": "Rupee",
+    "option2": "Riyal",
+    "option3": "Dirham",
+    "option4": "Dinar",
+    "ans": 3,
+    "definition": "The official currency of United Arab Emirates is the Dirham."
+  },
+  {
+    "question": "What is the official currency used in Kuwait?",
+    "option1": "Kuwaiti Dinar",
+    "option2": "Dirham",
+    "option3": "Pound",
+    "option4": "Riyal",
+    "ans": 1,
+    "definition": "The official currency of Kuwait is the Kuwaiti Dinar."
+  },
+  {
+    "question": "If you buy snacks in Turkey, which currency do you pay with?",
+    "option1": "Riyal",
+    "option2": "Dinar",
+    "option3": "Turkish Lira",
+    "option4": "Euro",
+    "ans": 3,
+    "definition": "The official currency of Turkey is the Turkish Lira."
+  },
+  {
+    "question": "What is the official currency used in Egypt?",
+    "option1": "Egyptian Pound",
+    "option2": "Dirham",
+    "option3": "Dinar",
+    "option4": "Riyal",
+    "ans": 1,
+    "definition": "The official currency of Egypt is the Egyptian Pound."
+  },
+  {
+    "question": "If you buy snacks in Russia, which currency do you pay with?",
+    "option1": "Złoty",
+    "option2": "Ruble",
+    "option3": "Krona",
+    "option4": "Euro",
+    "ans": 2,
+    "definition": "The official currency of Russia is the Ruble."
+  },
+  {
+    "question": "What is the official currency used in Brazil?",
+    "option1": "Peso",
+    "option2": "Sol",
+    "option3": "Dollar",
+    "option4": "Brazilian Real",
+    "ans": 4,
+    "definition": "The official currency of Brazil is the Brazilian Real."
+  },
+  {
+    "question": "If you buy snacks in Mexico, which currency do you pay with?",
+    "option1": "Mexican Peso",
+    "option2": "Dollar",
+    "option3": "Euro",
+    "option4": "Real",
+    "ans": 1,
+    "definition": "The official currency of Mexico is the Mexican Peso."
+  },
+  {
+    "question": "What is the official currency used in Argentina?",
+    "option1": "Bolivar",
+    "option2": "Real",
+    "option3": "Argentine Peso",
+    "option4": "Sol",
+    "ans": 3,
+    "definition": "The official currency of Argentina is the Argentine Peso."
+  },
+  {
+    "question": "If you buy snacks in South Africa, which currency do you pay with?",
+    "option1": "Shilling",
+    "option2": "Rand",
+    "option3": "Naira",
+    "option4": "Pound",
+    "ans": 2,
+    "definition": "The official currency of South Africa is the Rand."
+  },
+  {
+    "question": "What is the official currency used in Nigeria?",
+    "option1": "Cedi",
+    "option2": "Shilling",
+    "option3": "Naira",
+    "option4": "Rand",
+    "ans": 3,
+    "definition": "The official currency of Nigeria is the Naira."
+  },
+  {
+    "question": "If you buy snacks in Kenya, which currency do you pay with?",
+    "option1": "Naira",
+    "option2": "Rand",
+    "option3": "Birr",
+    "option4": "Kenyan Shilling",
+    "ans": 4,
+    "definition": "The official currency of Kenya is the Kenyan Shilling."
+  },
+  {
+    "question": "What is the official currency used in Canada?",
+    "option1": "Peso",
+    "option2": "Pound",
+    "option3": "Franc",
+    "option4": "Canadian Dollar",
+    "ans": 4,
+    "definition": "The official currency of Canada is the Canadian Dollar."
+  },
+  {
+    "question": "If you buy snacks in Australia, which currency do you pay with?",
+    "option1": "Kiwi",
+    "option2": "Euro",
+    "option3": "Pound",
+    "option4": "Australian Dollar",
+    "ans": 4,
+    "definition": "The official currency of Australia is the Australian Dollar."
+  },
+  {
+    "question": "What is the official currency used in Sweden?",
+    "option1": "Euro",
+    "option2": "Franc",
+    "option3": "Swedish Krona",
+    "option4": "Pound",
+    "ans": 3,
+    "definition": "The official currency of Sweden is the Swedish Krona."
+  },
+  {
+    "question": "If you buy snacks in Norway, which currency do you pay with?",
+    "option1": "Pound",
+    "option2": "Euro",
+    "option3": "Norwegian Krone",
+    "option4": "Ruble",
+    "ans": 3,
+    "definition": "The official currency of Norway is the Norwegian Krone."
+  },
+  {
+    "question": "What is the official currency used in Poland?",
+    "option1": "Euro",
+    "option2": "Złoty",
+    "option3": "Koruna",
+    "option4": "Ruble",
+    "ans": 2,
+    "definition": "The official currency of Poland is the Złoty."
+  },
+  {
+    "question": "If you buy snacks in Vietnam, which currency do you pay with?",
+    "option1": "Dong",
+    "option2": "Yuan",
+    "option3": "Baht",
+    "option4": "Won",
+    "ans": 1,
+    "definition": "The official currency of Vietnam is the Dong."
+  },
+  {
+    "question": "What is the official currency used in Philippines?",
+    "option1": "Baht",
+    "option2": "Philippine Peso",
+    "option3": "Rupee",
+    "option4": "Ringgit",
+    "ans": 2,
+    "definition": "The official currency of Philippines is the Philippine Peso."
+  },
+  {
+    "question": "If you buy snacks in Sri Lanka, which currency do you pay with?",
+    "option1": "Taka",
+    "option2": "Sri Lankan Rupee",
+    "option3": "Ngultrum",
+    "option4": "Baht",
+    "ans": 2,
+    "definition": "The official currency of Sri Lanka is the Sri Lankan Rupee."
+  },
+  {
+    "question": "What is the official currency used in Iran?",
+    "option1": "Iranian Rial",
+    "option2": "Dinar",
+    "option3": "Lira",
+    "option4": "Dirham",
+    "ans": 1,
+    "definition": "The official currency of Iran is the Iranian Rial."
+  },
+  {
+    "question": "If you buy snacks in Qatar, which currency do you pay with?",
+    "option1": "Qatari Riyal",
+    "option2": "Lira",
+    "option3": "Dirham",
+    "option4": "Dinar",
+    "ans": 1,
+    "definition": "The official currency of Qatar is the Qatari Riyal."
+  },
+  {
+    "question": "What is the main official language spoken in Brazil?",
+    "option1": "French",
+    "option2": "Italian",
+    "option3": "Portuguese",
+    "option4": "Spanish",
+    "ans": 3,
+    "definition": "Portuguese is the main official language of Brazil."
+  },
+  {
+    "question": "What is the main official language spoken in Argentina?",
+    "option1": "German",
+    "option2": "Portuguese",
+    "option3": "Spanish",
+    "option4": "French",
+    "ans": 3,
+    "definition": "Spanish is the main official language of Argentina."
+  },
+  {
+    "question": "What is the main official language spoken in Mexico?",
+    "option1": "Italian",
+    "option2": "English",
+    "option3": "Portuguese",
+    "option4": "Spanish",
+    "ans": 4,
+    "definition": "Spanish is the main official language of Mexico."
+  },
+  {
+    "question": "What is the main official language spoken in France?",
+    "option1": "German",
+    "option2": "Dutch",
+    "option3": "French",
+    "option4": "Spanish",
+    "ans": 3,
+    "definition": "French is the main official language of France."
+  },
+  {
+    "question": "What is the main official language spoken in Japan?",
+    "option1": "Korean",
+    "option2": "Mandarin",
+    "option3": "Thai",
+    "option4": "Japanese",
+    "ans": 4,
+    "definition": "Japanese is the main official language of Japan."
+  },
+  {
+    "question": "What is the main official language spoken in South Korea?",
+    "option1": "Japanese",
+    "option2": "Korean",
+    "option3": "Vietnamese",
+    "option4": "Mandarin",
+    "ans": 2,
+    "definition": "Korean is the main official language of South Korea."
+  },
+  {
+    "question": "What is the main official language spoken in China?",
+    "option1": "Japanese",
+    "option2": "Mandarin Chinese",
+    "option3": "Malay",
+    "option4": "Korean",
+    "ans": 2,
+    "definition": "Mandarin Chinese is the main official language of China."
+  },
+  {
+    "question": "What is the main official language spoken in Egypt?",
+    "option1": "Arabic",
+    "option2": "Turkish",
+    "option3": "Greek",
+    "option4": "Persian",
+    "ans": 1,
+    "definition": "Arabic is the main official language of Egypt."
+  },
+  {
+    "question": "What is the main official language spoken in Saudi Arabia?",
+    "option1": "Arabic",
+    "option2": "Hindi",
+    "option3": "Urdu",
+    "option4": "Turkish",
+    "ans": 1,
+    "definition": "Arabic is the main official language of Saudi Arabia."
+  },
+  {
+    "question": "What is the main official language spoken in Iran?",
+    "option1": "Arabic",
+    "option2": "Turkish",
+    "option3": "Persian (Farsi)",
+    "option4": "Urdu",
+    "ans": 3,
+    "definition": "Persian (Farsi) is the main official language of Iran."
+  },
+  {
+    "question": "What is the main official language spoken in Turkey?",
+    "option1": "Arabic",
+    "option2": "Turkish",
+    "option3": "Persian",
+    "option4": "Greek",
+    "ans": 2,
+    "definition": "Turkish is the main official language of Turkey."
+  },
+  {
+    "question": "What is the main official language spoken in Germany?",
+    "option1": "German",
+    "option2": "Polish",
+    "option3": "French",
+    "option4": "Swedish",
+    "ans": 1,
+    "definition": "German is the main official language of Germany."
+  },
+  {
+    "question": "What is the main official language spoken in Austria?",
+    "option1": "Hungarian",
+    "option2": "Italian",
+    "option3": "Czech",
+    "option4": "German",
+    "ans": 4,
+    "definition": "German is the main official language of Austria."
+  },
+  {
+    "question": "What is the main official language spoken in Italy?",
+    "option1": "Latin",
+    "option2": "Portuguese",
+    "option3": "Spanish",
+    "option4": "Italian",
+    "ans": 4,
+    "definition": "Italian is the main official language of Italy."
+  },
+  {
+    "question": "What is the main official language spoken in Netherlands?",
+    "option1": "Dutch",
+    "option2": "Danish",
+    "option3": "German",
+    "option4": "Norwegian",
+    "ans": 1,
+    "definition": "Dutch is the main official language of Netherlands."
+  },
+  {
+    "question": "What is the main official language spoken in Portugal?",
+    "option1": "Spanish",
+    "option2": "Portuguese",
+    "option3": "French",
+    "option4": "Greek",
+    "ans": 2,
+    "definition": "Portuguese is the main official language of Portugal."
+  },
+  {
+    "question": "What is the main official language spoken in Russia?",
+    "option1": "Russian",
+    "option2": "Turkish",
+    "option3": "German",
+    "option4": "Polish",
+    "ans": 1,
+    "definition": "Russian is the main official language of Russia."
+  },
+  {
+    "question": "What is the main official language spoken in Greece?",
+    "option1": "Latin",
+    "option2": "Italian",
+    "option3": "Greek",
+    "option4": "Turkish",
+    "ans": 3,
+    "definition": "Greek is the main official language of Greece."
+  },
+  {
+    "question": "What is the main official language spoken in Bangladesh?",
+    "option1": "Nepali",
+    "option2": "Bengali",
+    "option3": "Urdu",
+    "option4": "Hindi",
+    "ans": 2,
+    "definition": "Bengali is the main official language of Bangladesh."
+  },
+  {
+    "question": "What is the main official language spoken in Thailand?",
+    "option1": "Khmer",
+    "option2": "Thai",
+    "option3": "Malay",
+    "option4": "Vietnamese",
+    "ans": 2,
+    "definition": "Thai is the main official language of Thailand."
+  },
+  {
+    "question": "What is the main official language spoken in Vietnam?",
+    "option1": "Thai",
+    "option2": "Tagalog",
+    "option3": "Mandarin",
+    "option4": "Vietnamese",
+    "ans": 4,
+    "definition": "Vietnamese is the main official language of Vietnam."
+  },
+  {
+    "question": "What is the main official language spoken in Kenya?",
+    "option1": "Swahili and English",
+    "option2": "Portuguese and Spanish",
+    "option3": "Hindi and Urdu",
+    "option4": "French and Arabic",
+    "ans": 1,
+    "definition": "Swahili and English is the main official language of Kenya."
+  },
+  {
+    "question": "What is the main official language spoken in Canada?",
+    "option1": "English and Dutch",
+    "option2": "French and German",
+    "option3": "English and Spanish",
+    "option4": "English and French",
+    "ans": 4,
+    "definition": "English and French is the main official language of Canada."
+  },
+  {
+    "question": "What is the main official language spoken in Poland?",
+    "option1": "Polish",
+    "option2": "Russian",
+    "option3": "Czech",
+    "option4": "German",
+    "ans": 1,
+    "definition": "Polish is the main official language of Poland."
+  },
+  {
+    "question": "What is the main official language spoken in Sweden?",
+    "option1": "Finnish",
+    "option2": "Dutch",
+    "option3": "German",
+    "option4": "Swedish",
+    "ans": 4,
+    "definition": "Swedish is the main official language of Sweden."
+  },
+  {
+    "question": "What is the main official language spoken in Colombia?",
+    "option1": "Italian",
+    "option2": "French",
+    "option3": "Portuguese",
+    "option4": "Spanish",
+    "ans": 4,
+    "definition": "Spanish is the main official language of Colombia."
+  },
+  {
+    "question": "What is the main official language spoken in Peru?",
+    "option1": "Spanish",
+    "option2": "French",
+    "option3": "Dutch",
+    "option4": "Portuguese",
+    "ans": 1,
+    "definition": "Spanish is the main official language of Peru."
+  },
+  {
+    "question": "What is the main official language spoken in Morocco?",
+    "option1": "Arabic and Amazigh (Berber)",
+    "option2": "Hindi and Urdu",
+    "option3": "Turkish and Greek",
+    "option4": "Portuguese and Italian",
+    "ans": 1,
+    "definition": "Arabic and Amazigh (Berber) is the main official language of Morocco."
+  },
+  {
+    "question": "What is the main official language spoken in Australia?",
+    "option1": "German",
+    "option2": "Dutch",
+    "option3": "French",
+    "option4": "English",
+    "ans": 4,
+    "definition": "English is the main official language of Australia."
+  },
+  {
+    "question": "What is the main official language spoken in Afghanistan?",
+    "option1": "Mandarin and Korean",
+    "option2": "Arabic and Turkish",
+    "option3": "Pashto and Dari",
+    "option4": "Hindi and Bengali",
+    "ans": 3,
+    "definition": "Pashto and Dari is the main official language of Afghanistan."
+  },
+  {
+    "question": "Which is the smallest independent country in the world by both area and population?",
+    "option1": "San Marino",
+    "option2": "Maldives",
+    "option3": "Vatican City",
+    "option4": "Monaco",
+    "ans": 3,
+    "definition": "Vatican City covers less than half a square kilometer inside Rome, Italy."
+  },
+  {
+    "question": "Which tiny country on the French Riviera is the second-smallest country in the world?",
+    "option1": "Monaco",
+    "option2": "Malta",
+    "option3": "Luxembourg",
+    "option4": "Singapore",
+    "ans": 1,
+    "definition": "Monaco is only about 2 square kilometers along the Mediterranean coast."
+  },
+  {
+    "question": "Which is the largest island in the world that is NOT a continent?",
+    "option1": "Greenland",
+    "option2": "Madagascar",
+    "option3": "Great Britain",
+    "option4": "Iceland",
+    "ans": 1,
+    "definition": "Greenland is the world's largest island, located in the North Atlantic and Arctic oceans."
+  },
+  {
+    "question": "Which country is the largest island nation in the world by area, made up of over 17,000 islands?",
+    "option1": "Philippines",
+    "option2": "Indonesia",
+    "option3": "Japan",
+    "option4": "United Kingdom",
+    "ans": 2,
+    "definition": "Indonesia is an archipelago of more than 17,000 islands stretching along the Equator."
+  },
+  {
+    "question": "Which Asian island country is made up of over 7,000 islands in the Pacific Ocean?",
+    "option1": "Philippines",
+    "option2": "Cyprus",
+    "option3": "Maldives",
+    "option4": "Sri Lanka",
+    "ans": 1,
+    "definition": "The Philippines is an archipelago of more than 7,000 islands."
+  },
+  {
+    "question": "Which country spans BOTH Europe and Asia across the Bosporus Strait?",
+    "option1": "Greece",
+    "option2": "Spain",
+    "option3": "Turkey",
+    "option4": "Italy",
+    "ans": 3,
+    "definition": "About 3% of Turkey lies in Europe and 97% lies in Asia."
+  },
+  {
+    "question": "Which African country also extends into Asia via the Sinai Peninsula?",
+    "option1": "Nigeria",
+    "option2": "Morocco",
+    "option3": "Egypt",
+    "option4": "Kenya",
+    "ans": 3,
+    "definition": "The Sinai Peninsula connects Egypt to Asia across the Suez Canal."
+  },
+  {
+    "question": "Which huge country stretches across both Eastern Europe and Northern Asia, covering 11 time zones?",
+    "option1": "China",
+    "option2": "Brazil",
+    "option3": "Russia",
+    "option4": "Canada",
+    "ans": 3,
+    "definition": "Russia is so wide that it spans 11 different time zones from Europe to the Pacific."
+  },
+  {
+    "question": "Which country is the largest country in South America by both area and population?",
+    "option1": "Colombia",
+    "option2": "Peru",
+    "option3": "Argentina",
+    "option4": "Brazil",
+    "ans": 4,
+    "definition": "Brazil covers nearly half of the South American continent."
+  },
+  {
+    "question": "Which country is the largest country in North America by land area?",
+    "option1": "United States",
+    "option2": "Mexico",
+    "option3": "Canada",
+    "option4": "Cuba",
+    "ans": 3,
+    "definition": "Canada is the second-largest country in the world after Russia."
+  },
+  {
+    "question": "Which country is the largest country in Africa by land area?",
+    "option1": "Algeria",
+    "option2": "Egypt",
+    "option3": "South Africa",
+    "option4": "Nigeria",
+    "ans": 1,
+    "definition": "Algeria is Africa's largest country by area, much of it covered by the Sahara Desert."
+  },
+  {
+    "question": "Which country has the largest population in Africa?",
+    "option1": "Kenya",
+    "option2": "Egypt",
+    "option3": "Nigeria",
+    "option4": "Ethiopia",
+    "ans": 3,
+    "definition": "Nigeria is Africa's most populous nation, home to over 200 million people."
+  },
+  {
+    "question": "Which country is nicknamed the 'Emerald Isle' because of its lush green countryside?",
+    "option1": "Ireland",
+    "option2": "Iceland",
+    "option3": "New Zealand",
+    "option4": "Scotland",
+    "ans": 1,
+    "definition": "Frequent gentle rain keeps Ireland green all year round, earning it the name 'Emerald Isle'."
+  },
+  {
+    "question": "Which island country in the North Atlantic is nicknamed the 'Land of Fire and Ice'?",
+    "option1": "Norway",
+    "option2": "Iceland",
+    "option3": "Greenland",
+    "option4": "Finland",
+    "ans": 2,
+    "definition": "Iceland has both active volcanoes ('fire') and giant glaciers ('ice')."
+  },
+  {
+    "question": "Which Scandinavian country is called the 'Land of the Midnight Sun' because summer daylight lasts 24 hours in its north?",
+    "option1": "Spain",
+    "option2": "Greece",
+    "option3": "Norway",
+    "option4": "Italy",
+    "ans": 3,
+    "definition": "Above the Arctic Circle in northern Norway, the sun does not set for weeks in summer."
+  },
+  {
+    "question": "Which Nordic country is nicknamed the 'Land of a Thousand Lakes' (actually having over 180,000 lakes)?",
+    "option1": "Denmark",
+    "option2": "Belgium",
+    "option3": "Finland",
+    "option4": "Netherlands",
+    "ans": 3,
+    "definition": "Finland is dotted with more than 180,000 lakes carved by ancient glaciers."
+  },
+  {
+    "question": "Which country's name comes from the Equator that passes right through it?",
+    "option1": "Bolivia",
+    "option2": "Ecuador",
+    "option3": "Chile",
+    "option4": "Uruguay",
+    "ans": 2,
+    "definition": "'Ecuador' is the Spanish word for 'Equator'."
+  },
+  {
+    "question": "Which country is both a country and an entire continent?",
+    "option1": "Australia",
+    "option2": "Greenland",
+    "option3": "New Zealand",
+    "option4": "Madagascar",
+    "ans": 1,
+    "definition": "Australia is the only nation that occupies an entire continent."
+  },
+  {
+    "question": "Which country has the most islands in the world—over 260,000—thanks to its coastline and lakes?",
+    "option1": "Sweden",
+    "option2": "Indonesia",
+    "option3": "Greece",
+    "option4": "Philippines",
+    "ans": 1,
+    "definition": "Sweden has around 267,570 islands, more than any other country."
+  },
+  {
+    "question": "Which landlocked country in the Himalayas has no coastline and is famous for Mount Everest?",
+    "option1": "Nepal",
+    "option2": "Bangladesh",
+    "option3": "Sri Lanka",
+    "option4": "Thailand",
+    "ans": 1,
+    "definition": "Nepal is landlocked between China and India in the Himalayas."
+  },
+  {
+    "question": "Which European country is completely landlocked in the Alps and famous for watches and chocolate?",
+    "option1": "Denmark",
+    "option2": "Italy",
+    "option3": "Portugal",
+    "option4": "Switzerland",
+    "ans": 4,
+    "definition": "Switzerland has no ocean coastline and borders France, Germany, Italy, Austria, and Liechtenstein."
+  },
+  {
+    "question": "Which South American country has NO ocean coastline because it is landlocked in the heart of the continent?",
+    "option1": "Chile",
+    "option2": "Peru",
+    "option3": "Brazil",
+    "option4": "Paraguay",
+    "ans": 4,
+    "definition": "Paraguay and Bolivia are the only two landlocked countries in South America."
+  },
+  {
+    "question": "Which country is famous for lowlands below sea level protected by dikes and windmills?",
+    "option1": "Netherlands",
+    "option2": "Austria",
+    "option3": "Norway",
+    "option4": "Switzerland",
+    "ans": 1,
+    "definition": "The name 'Netherlands' literally means 'Low Countries'."
+  },
+  {
+    "question": "Which huge island country off the southeastern coast of Africa is famous for lemurs and baobab trees?",
+    "option1": "Sri Lanka",
+    "option2": "Madagascar",
+    "option3": "Cuba",
+    "option4": "Iceland",
+    "ans": 2,
+    "definition": "Madagascar separated from Africa millions of years ago, creating unique wildlife like lemurs."
+  },
+  {
+    "question": "Which teardrop-shaped island country lies just southeast of India?",
+    "option1": "Mauritius",
+    "option2": "Madagascar",
+    "option3": "Sri Lanka",
+    "option4": "Maldives",
+    "ans": 3,
+    "definition": "Sri Lanka is separated from India by the shallow Palk Strait."
+  },
+  {
+    "question": "Which country consists of nearly 1,200 tiny coral islands in the Indian Ocean?",
+    "option1": "Maldives",
+    "option2": "Iceland",
+    "option3": "Fiji",
+    "option4": "Japan",
+    "ans": 1,
+    "definition": "The Maldives is the lowest-lying country in the world, made of coral atolls."
+  },
+  {
+    "question": "Which country borders both the Atlantic Ocean and the Pacific Ocean and holds the Panama Canal?",
+    "option1": "Paraguay",
+    "option2": "Panama",
+    "option3": "Uruguay",
+    "option4": "Ecuador",
+    "ans": 2,
+    "definition": "Panama forms the narrow land bridge (isthmus) between North and South America."
+  },
+  {
+    "question": "Which country has the longest coastline in the world?",
+    "option1": "Brazil",
+    "option2": "Canada",
+    "option3": "Australia",
+    "option4": "India",
+    "ans": 2,
+    "definition": "Canada's coastline stretches over 202,000 kilometers thanks to its thousands of northern islands."
+  },
+  {
+    "question": "Which continent contains the highest number of countries—54 nations?",
+    "option1": "Oceania",
+    "option2": "Europe",
+    "option3": "Africa",
+    "option4": "South America",
+    "ans": 3,
+    "definition": "Africa has 54 sovereign countries, more than any other continent."
+  },
+  {
+    "question": "Which continent has NO permanent countries or native human population?",
+    "option1": "Europe",
+    "option2": "Antarctica",
+    "option3": "Oceania",
+    "option4": "South America",
+    "ans": 2,
+    "definition": "Antarctica is governed by an international treaty and visited mainly by scientists."
+  },
+  {
+    "question": "Which two continents lie entirely in the Southern Hemisphere?",
+    "option1": "Europe and North America",
+    "option2": "Australia and Antarctica",
+    "option3": "South America and Africa",
+    "option4": "Africa and Asia",
+    "ans": 2,
+    "definition": "Australia and Antarctica are the only two continents wholly south of the Equator."
+  },
+  {
+    "question": "Which European country is shaped like a high-heeled boot kicking a ball (Sicily)?",
+    "option1": "Greece",
+    "option2": "France",
+    "option3": "Spain",
+    "option4": "Italy",
+    "ans": 4,
+    "definition": "On a world map, Italy famously resembles a tall boot extending into the Mediterranean Sea."
+  },
+  {
+    "question": "Which long, narrow South American country stretches down the western coast beside the Andes Mountains?",
+    "option1": "Brazil",
+    "option2": "Chile",
+    "option3": "Colombia",
+    "option4": "Uruguay",
+    "ans": 2,
+    "definition": "Chile is over 4,300 kilometers long from north to south, yet averages only about 180 kilometers wide."
+  },
+  {
+    "question": "Which country is known as the 'Gift of the Nile' because its civilization grew along the Nile River?",
+    "option1": "Morocco",
+    "option2": "Iraq",
+    "option3": "Greece",
+    "option4": "Egypt",
+    "ans": 4,
+    "definition": "The ancient Greek historian Herodotus called Egypt the 'Gift of the Nile'."
+  },
+  {
+    "question": "Which Central American country uses both the Balboa and the U.S. Dollar as its currency?",
+    "option1": "Panama",
+    "option2": "Brazil",
+    "option3": "Chile",
+    "option4": "Mexico",
+    "ans": 1,
+    "definition": "Panama uses both the Balboa and the U.S. Dollar."
+  },
+  {
+    "question": "Which country lies directly across the English Channel from southern England?",
+    "option1": "Italy",
+    "option2": "Germany",
+    "option3": "France",
+    "option4": "Spain",
+    "ans": 3,
+    "definition": "The Channel Tunnel (Chunnel) runs beneath the English Channel connecting England and France."
+  },
+  {
+    "question": "Which two countries share the longest undefended international land border in the world?",
+    "option1": "China and Russia",
+    "option2": "Brazil and Argentina",
+    "option3": "Canada and the United States",
+    "option4": "France and Germany",
+    "ans": 3,
+    "definition": "The border between Canada and the United States stretches 8,891 kilometers."
+  },
+  {
+    "question": "Which country in Southeast Asia is the ONLY one never colonized by a European power?",
+    "option1": "Malaysia",
+    "option2": "Philippines",
+    "option3": "Thailand",
+    "option4": "Vietnam",
+    "ans": 3,
+    "definition": "Thailand (formerly Siam) maintained its independence throughout the colonial era."
+  },
+  {
+    "question": "Which continent is home to both the world's highest mountain (Everest) and largest country by population (India)?",
+    "option1": "Europe",
+    "option2": "Africa",
+    "option3": "South America",
+    "option4": "Asia",
+    "ans": 4,
+    "definition": "Asia is the largest continent by both area and population."
+  },
+  {
+    "question": "Which country is made up of four main islands: Hokkaido, Honshu, Shikoku, and Kyushu?",
+    "option1": "United Kingdom",
+    "option2": "Japan",
+    "option3": "New Zealand",
+    "option4": "Indonesia",
+    "ans": 2,
+    "definition": "Japan's four largest islands form an arc off the eastern coast of Asia."
+  },
+  {
+    "question": "Which two main islands make up most of New Zealand?",
+    "option1": "The North Island and the South Island",
+    "option2": "Honshu and Hokkaido",
+    "option3": "Great Britain and Ireland",
+    "option4": "Sumatra and Java",
+    "ans": 1,
+    "definition": "New Zealand is divided mainly into the North Island and the South Island by the Cook Strait."
+  },
+  {
+    "question": "Which country's four constituent parts are England, Scotland, Wales, and Northern Ireland?",
+    "option1": "United Kingdom",
+    "option2": "Canada",
+    "option3": "Australia",
+    "option4": "Ireland",
+    "ans": 1,
+    "definition": "The United Kingdom unites England, Scotland, Wales, and Northern Ireland."
+  },
+  {
+    "question": "Which island nation in South Asia is world-famous for producing Ceylon tea?",
+    "option1": "Nepal",
+    "option2": "Bhutan",
+    "option3": "Sri Lanka",
+    "option4": "Laos",
+    "ans": 3,
+    "definition": "Sri Lanka is famous for growing Ceylon tea in its misty central highlands."
+  },
+  {
+    "question": "Which country in Central Asia is the largest landlocked country in the world?",
+    "option1": "Mongolia",
+    "option2": "Kazakhstan",
+    "option3": "Switzerland",
+    "option4": "Bolivia",
+    "ans": 2,
+    "definition": "Kazakhstan covers 2.7 million square kilometers without touching an open ocean."
+  },
+  {
+    "question": "Which country sits on the Iberian Peninsula alongside Spain?",
+    "option1": "Greece",
+    "option2": "France",
+    "option3": "Italy",
+    "option4": "Portugal",
+    "ans": 4,
+    "definition": "Spain and Portugal share the Iberian Peninsula in southwestern Europe."
+  },
+  {
+    "question": "Which country is famous for its fjords—deep, narrow ocean inlets carved by glaciers?",
+    "option1": "Egypt",
+    "option2": "Norway",
+    "option3": "Brazil",
+    "option4": "Thailand",
+    "ans": 2,
+    "definition": "Norway's western coastline is lined with dramatic fjords."
+  },
+  {
+    "question": "Which country lies south of the United States across the Rio Grande?",
+    "option1": "Peru",
+    "option2": "Mexico",
+    "option3": "Cuba",
+    "option4": "Canada",
+    "ans": 2,
+    "definition": "Mexico borders the southern United States and stretches down to Central America."
+  },
+  {
+    "question": "Which island country in the Caribbean is the largest island in the Caribbean Sea?",
+    "option1": "Bahamas",
+    "option2": "Barbados",
+    "option3": "Jamaica",
+    "option4": "Cuba",
+    "ans": 4,
+    "definition": "Cuba is the largest island in the Caribbean."
+  },
+  {
+    "question": "Which country in East Africa is home to both Mount Kenya and the Maasai Mara wildlife reserve?",
+    "option1": "Ghana",
+    "option2": "Egypt",
+    "option3": "Kenya",
+    "option4": "Morocco",
+    "ans": 3,
+    "definition": "Kenya is world-famous for its wildlife safaris and Rift Valley."
+  },
+  {
+    "question": "Which country in North Africa has both Atlantic and Mediterranean coastlines and is famous for the Atlas Mountains?",
+    "option1": "Kenya",
+    "option2": "Sudan",
+    "option3": "Morocco",
+    "option4": "Ethiopia",
+    "ans": 3,
+    "definition": "Morocco sits at the northwestern corner of Africa near the Strait of Gibraltar."
+  },
+  {
+    "question": "Which country in Oceania is famous for Māori culture, kiwis, and dramatic mountain fjords?",
+    "option1": "Fiji",
+    "option2": "Australia",
+    "option3": "Samoa",
+    "option4": "New Zealand",
+    "ans": 4,
+    "definition": "New Zealand's indigenous Polynesian people are the Māori."
+  },
+  {
+    "question": "In which country is the Suez Canal, linking the Mediterranean Sea and the Red Sea, located?",
+    "option1": "Turkey",
+    "option2": "Jordan",
+    "option3": "Egypt",
+    "option4": "Panama",
+    "ans": 3,
+    "definition": "The Suez Canal runs through Egypt, letting ships travel between Europe and Asia without circling Africa."
+  },
+  {
+    "question": "Which country lies on the Horn of Africa and has the longest coastline on mainland Africa?",
+    "option1": "Uganda",
+    "option2": "Somalia",
+    "option3": "Zambia",
+    "option4": "Mali",
+    "ans": 2,
+    "definition": "Somalia juts out into the Indian Ocean and Gulf of Aden on the Horn of Africa."
+  },
+  {
+    "question": "Which South American country sits on the Equator and owns the Galápagos Islands?",
+    "option1": "Ecuador",
+    "option2": "Argentina",
+    "option3": "Chile",
+    "option4": "Paraguay",
+    "ans": 1,
+    "definition": "The wildlife-rich Galápagos Islands belong to Ecuador."
+  },
+  {
+    "question": "Which European country is known as the 'Land of Tulips and Windmills'?",
+    "option1": "Austria",
+    "option2": "Finland",
+    "option3": "Belgium",
+    "option4": "Netherlands",
+    "ans": 4,
+    "definition": "The Netherlands is famous for tulip fields, historic windmills, and canals."
+  },
+  {
+    "question": "Which country is located on the southern tip of the African continent?",
+    "option1": "Morocco",
+    "option2": "Nigeria",
+    "option3": "South Africa",
+    "option4": "Egypt",
+    "ans": 3,
+    "definition": "South Africa sits at the southern end of Africa where the Atlantic and Indian oceans meet."
+  },
+  {
+    "question": "Which European country's flag has vertical blue, yellow, and red stripes, matching the flag of Chad?",
+    "option1": "Poland",
+    "option2": "Hungary",
+    "option3": "Romania",
+    "option4": "Bulgaria",
+    "ans": 3,
+    "definition": "Romania's flag features vertical blue, yellow, and red stripes."
+  },
+  {
+    "question": "Which Caribbean island nation's flag has aquamarine blue and gold horizontal stripes with a black triangle?",
+    "option1": "Bahamas",
+    "option2": "Jamaica",
+    "option3": "Cuba",
+    "option4": "Barbados",
+    "ans": 1,
+    "definition": "The Bahamas flag shows aquamarine for tropical seas, gold for sandy beaches, and black for unity."
+  },
+  {
+    "question": "Which small European principality lies in the Pyrenees Mountains between France and Spain?",
+    "option1": "Monaco",
+    "option2": "Luxembourg",
+    "option3": "Malta",
+    "option4": "Andorra",
+    "ans": 4,
+    "definition": "Andorra is one of Europe's smallest countries, nestled high in the Pyrenees."
+  },
+  {
+    "question": "Which tiny country is completely surrounded by the city of Rome in Italy?",
+    "option1": "Vatican City",
+    "option2": "San Marino",
+    "option3": "Andorra",
+    "option4": "Monaco",
+    "ans": 1,
+    "definition": "Vatican City is an independent enclave inside Rome."
+  },
+  {
+    "question": "Which tiny European republic is completely surrounded by northern Italy?",
+    "option1": "Monaco",
+    "option2": "Malta",
+    "option3": "San Marino",
+    "option4": "Andorra",
+    "ans": 3,
+    "definition": "San Marino is one of the world's oldest republics, perched atop Monte Titano."
+  },
+  {
+    "question": "Which tiny Alpine country sits between Switzerland and Austria and is doubly landlocked?",
+    "option1": "Luxembourg",
+    "option2": "Belgium",
+    "option3": "Liechtenstein",
+    "option4": "Denmark",
+    "ans": 3,
+    "definition": "Liechtenstein and Uzbekistan are the only two doubly landlocked countries in the world."
+  },
+  {
+    "question": "Which country in Central Asia is famous for historic Silk Road cities like Samarkand and Bukhara?",
+    "option1": "Uzbekistan",
+    "option2": "Azerbaijan",
+    "option3": "Kazakhstan",
+    "option4": "Mongolia",
+    "ans": 1,
+    "definition": "Samarkand and Bukhara in Uzbekistan are famous for turquoise-tiled domes and ancient bazaars."
+  },
+  {
+    "question": "Which South American country is named after Christopher Columbus?",
+    "option1": "Uruguay",
+    "option2": "Colombia",
+    "option3": "Ecuador",
+    "option4": "Bolivia",
+    "ans": 2,
+    "definition": "Colombia's name honors the explorer Christopher Columbus."
+  },
+  {
+    "question": "Which South American country is named after independence leader Simón Bolívar?",
+    "option1": "Chile",
+    "option2": "Peru",
+    "option3": "Bolivia",
+    "option4": "Brazil",
+    "ans": 3,
+    "definition": "Bolivia is named after Simón Bolívar, who helped liberate several South American nations."
+  },
+  {
+    "question": "Which country in Southeast Asia sits on the tip of the Malay Peninsula and is one of the world's few city-states?",
+    "option1": "Laos",
+    "option2": "Cambodia",
+    "option3": "Singapore",
+    "option4": "Brunei",
+    "ans": 3,
+    "definition": "Singapore is an island city-state known for clean green parks and busy shipping ports."
+  },
+  {
+    "question": "Which Himalayan country has the highest average elevation in the world at over 3,200 meters above sea level?",
+    "option1": "Bhutan",
+    "option2": "Maldives",
+    "option3": "Netherlands",
+    "option4": "Bangladesh",
+    "ans": 1,
+    "definition": "Bhutan sits almost entirely in the eastern Himalayas, making it the highest-elevation country on average."
+  },
+  {
+    "question": "Which country has the lowest average elevation in the world—less than 2 meters above sea level?",
+    "option1": "Switzerland",
+    "option2": "Maldives",
+    "option3": "Nepal",
+    "option4": "Bolivia",
+    "ans": 2,
+    "definition": "Made of low coral islands, the Maldives averages only about 1.5 meters above sea level."
+  }
+]

@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which device is required for the Internet connection?",
+    "option1": "Modem",
+    "option2": "Router",
+    "option3": "LAN Cable",
+    "option4": "Pen Drive",
+    "ans": 1,
+    "definition": "A modem is a device that connects computers to the internet by converting digital signals into a form that can travel over communication lines."
+  },
+  {
+    "question": "Which is the smallest planet in our solar system?",
+    "option1": "Mars",
+    "option2": "Mercury",
+    "option3": "Venus",
+    "option4": "Earth",
+    "ans": 2,
+    "definition": "Mercury is the smallest planet in our solar system and closest to the Sun."
+  },
+  {
+    "question": "What do we breathe in to stay alive?",
+    "option1": "Carbon dioxide",
+    "option2": "Oxygen",
+    "option3": "Nitrogen",
+    "option4": "Hydrogen",
+    "ans": 2,
+    "definition": "Humans need oxygen for respiration to keep the body alive and active."
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "option1": "Jupiter",
+    "option2": "Mars",
+    "option3": "Venus",
+    "option4": "Mercury",
+    "ans": 2,
+    "definition": "Mars is called the Red Planet because of its reddish surface due to iron oxide."
+  },
+  {
+    "question": "What is the boiling point of water?",
+    "option1": "50°C",
+    "option2": "100°C",
+    "option3": "150°C",
+    "option4": "200°C",
+    "ans": 2,
+    "definition": "Water boils at 100°C under normal conditions."
+  },
+  {
+    "question": "Which gas do plants release during photosynthesis?",
+    "option1": "Oxygen",
+    "option2": "Carbon dioxide",
+    "option3": "Nitrogen",
+    "option4": "Hydrogen",
+    "ans": 1,
+    "definition": "During photosynthesis, plants take in carbon dioxide and release oxygen."
+  },
+  {
+    "question": "Which organ pumps blood in the human body?",
+    "option1": "Brain",
+    "option2": "Lungs",
+    "option3": "Heart",
+    "option4": "Liver",
+    "ans": 3,
+    "definition": "The heart pumps blood throughout the body to supply oxygen and nutrients."
+  },
+  {
+    "question": "Which organ helps us to breathe?",
+    "option1": "Heart",
+    "option2": "Lungs",
+    "option3": "Stomach",
+    "option4": "Liver",
+    "ans": 2,
+    "definition": "The lungs help us breathe by taking in oxygen and releasing carbon dioxide."
+  },
+  {
+    "question": "What is H2O commonly known as?",
+    "option1": "Salt",
+    "option2": "Water",
+    "option3": "Oxygen",
+    "option4": "Hydrogen",
+    "ans": 2,
+    "definition": "H2O is the chemical formula of water, made of hydrogen and oxygen."
+  },
+  {
+    "question": "Which star do we see during the daytime?",
+    "option1": "Moon",
+    "option2": "Polaris",
+    "option3": "Sun",
+    "option4": "Venus",
+    "ans": 3,
+    "definition": "The Sun is the star we see during the day, providing light and heat to Earth."
+  },
+  {
+    "question": "Which vitamin do we get from sunlight?",
+    "option1": "Vitamin A",
+    "option2": "Vitamin B",
+    "option3": "Vitamin C",
+    "option4": "Vitamin D",
+    "ans": 4,
+    "definition": "Sunlight helps our body produce Vitamin D, which is important for strong bones."
+  },
+  {
+    "question": "Which organ is known as the control center of the body?",
+    "option1": "Brain",
+    "option2": "Heart",
+    "option3": "Liver",
+    "option4": "Stomach",
+    "ans": 1,
+    "definition": "The brain controls all body functions, thoughts, and movements."
+  },
+  {
+    "question": "Which organ helps us to see?",
+    "option1": "Eyes",
+    "option2": "Ears",
+    "option3": "Nose",
+    "option4": "Mouth",
+    "ans": 1,
+    "definition": "Eyes allow us to see and understand the world around us."
+  },
+  {
+    "question": "Which organ helps us to hear?",
+    "option1": "Eyes",
+    "option2": "Ears",
+    "option3": "Nose",
+    "option4": "Hands",
+    "ans": 2,
+    "definition": "Ears are the organs that help us hear sounds."
+  },
+  {
+    "question": "Which gas do humans breathe out?",
+    "option1": "Oxygen",
+    "option2": "Carbon dioxide",
+    "option3": "Nitrogen",
+    "option4": "Hydrogen",
+    "ans": 2,
+    "definition": "Humans exhale carbon dioxide after using oxygen in respiration."
+  },
+  {
+    "question": "What is the color of chlorophyll in plants?",
+    "option1": "Red",
+    "option2": "Green",
+    "option3": "Yellow",
+    "option4": "Blue",
+    "ans": 2,
+    "definition": "Chlorophyll is green and helps plants make food through photosynthesis."
+  },
+  {
+    "question": "Which part of the plant makes food?",
+    "option1": "Root",
+    "option2": "Stem",
+    "option3": "Leaf",
+    "option4": "Flower",
+    "ans": 3,
+    "definition": "Leaves make food for the plant using sunlight, carbon dioxide, and water."
+  },
+  {
+    "question": "Which is the hottest planet in the solar system?",
+    "option1": "Mercury",
+    "option2": "Venus",
+    "option3": "Mars",
+    "option4": "Jupiter",
+    "ans": 2,
+    "definition": "Venus is the hottest planet due to its thick atmosphere trapping heat."
+  },
+  {
+    "question": "Which is the largest planet in our solar system?",
+    "option1": "Earth",
+    "option2": "Saturn",
+    "option3": "Jupiter",
+    "option4": "Neptune",
+    "ans": 3,
+    "definition": "Jupiter is the largest planet in our solar system, mostly made of gas."
+  },
+  {
+    "question": "Which organ helps us to smell?",
+    "option1": "Ear",
+    "option2": "Mouth",
+    "option3": "Nose",
+    "option4": "Eyes",
+    "ans": 3,
+    "definition": "The nose helps us smell different scents and fragrances."
+  },
+  {
+    "question": "Which instrument is used to measure temperature?",
+    "option1": "Barometer",
+    "option2": "Thermometer",
+    "option3": "Speedometer",
+    "option4": "Compass",
+    "ans": 2,
+    "definition": "A thermometer measures temperature in Celsius or Fahrenheit."
+  },
+  {
+    "question": "Which planet is closest to Earth?",
+    "option1": "Mars",
+    "option2": "Venus",
+    "option3": "Jupiter",
+    "option4": "Saturn",
+    "ans": 2,
+    "definition": "Venus is the closest planet to Earth in our solar system."
+  },
+  {
+    "question": "What is the freezing point of water?",
+    "option1": "0°C",
+    "option2": "50°C",
+    "option3": "32°C",
+    "option4": "100°C",
+    "ans": 1,
+    "definition": "Water freezes at 0°C (32°F) under normal conditions."
+  },
+  {
+    "question": "Which part of the body helps us to taste food?",
+    "option1": "Nose",
+    "option2": "Tongue",
+    "option3": "Teeth",
+    "option4": "Stomach",
+    "ans": 2,
+    "definition": "The tongue has taste buds that help us taste sweet, sour, salty, and bitter."
+  },
+  {
+    "question": "Which sense organ helps us to feel touch?",
+    "option1": "Skin",
+    "option2": "Nose",
+    "option3": "Ear",
+    "option4": "Eye",
+    "ans": 1,
+    "definition": "Skin is the largest organ of the body and helps us sense touch, heat, and cold."
+  },
+  {
+    "question": "Which is the largest planet after Jupiter?",
+    "option1": "Venus",
+    "option2": "Saturn",
+    "option3": "Neptune",
+    "option4": "Earth",
+    "ans": 2,
+    "definition": "Saturn is the second largest planet in our solar system after Jupiter."
+  },
+  {
+    "question": "Which is the main source of light for Earth?",
+    "option1": "Moon",
+    "option2": "Stars",
+    "option3": "Sun",
+    "option4": "Electric Bulb",
+    "ans": 3,
+    "definition": "The Sun is the natural source of light and energy for Earth."
+  },
+  {
+    "question": "Which planet is known for its rings?",
+    "option1": "Jupiter",
+    "option2": "Uranus",
+    "option3": "Neptune",
+    "option4": "Saturn",
+    "ans": 4,
+    "definition": "Saturn is famous for its beautiful rings made of ice and rock."
+  },
+  {
+    "question": "Which vitamin is good for our eyes?",
+    "option1": "Vitamin A",
+    "option2": "Vitamin B",
+    "option3": "Vitamin C",
+    "option4": "Vitamin D",
+    "ans": 1,
+    "definition": "Vitamin A is important for good eyesight and healthy vision."
+  },
+  {
+    "question": "Which metal is used in making airplanes?",
+    "option1": "Iron",
+    "option2": "Aluminum",
+    "option3": "Gold",
+    "option4": "Copper",
+    "ans": 2,
+    "definition": "Aluminum is light and strong, making it suitable for airplanes."
+  },
+  {
+    "question": "Which is the coldest planet in the solar system?",
+    "option1": "Uranus",
+    "option2": "Neptune",
+    "option3": "Mars",
+    "option4": "Saturn",
+    "ans": 2,
+    "definition": "Neptune is the coldest planet due to its great distance from the Sun."
+  },
+  {
+    "question": "Which science tool is used for viewing tiny objects like cells and bacteria that cannot be seen with the naked eye?",
+    "option1": "Barometer",
+    "option2": "Compass",
+    "option3": "Beaker",
+    "option4": "Microscope",
+    "ans": 4,
+    "definition": "A microscope is used for viewing tiny objects like cells and bacteria that cannot be seen with the naked eye. Uses lenses to magnify microscopic specimens."
+  },
+  {
+    "question": "What is the main scientific purpose of a microscope?",
+    "option1": "Measuring how fast the wind is blowing",
+    "option2": "Measuring exact elapsed time during experiments or races",
+    "option3": "Comparing the mass of an object against standard known masses",
+    "option4": "Viewing tiny objects like cells and bacteria that cannot be seen with the naked eye",
+    "ans": 4,
+    "definition": "Scientists in biology lab use a microscope for viewing tiny objects like cells and bacteria that cannot be seen with the naked eye."
+  },
+  {
+    "question": "Which science tool is used for observing distant stars, moons, and planets in space?",
+    "option1": "Spring scale",
+    "option2": "Anemometer",
+    "option3": "Funnel",
+    "option4": "Telescope",
+    "ans": 4,
+    "definition": "A telescope is used for observing distant stars, moons, and planets in space. Collects light from faraway objects in the sky."
+  },
+  {
+    "question": "What is the main scientific purpose of a telescope?",
+    "option1": "Measuring the amount of moisture or humidity in the air",
+    "option2": "Detecting and recording vibrations from earthquakes",
+    "option3": "Measuring the exact volume of a liquid accurately",
+    "option4": "Observing distant stars, moons, and planets in space",
+    "ans": 4,
+    "definition": "Scientists in astronomy use a telescope for observing distant stars, moons, and planets in space."
+  },
+  {
+    "question": "Which science tool is used for listening to heartbeats and breathing sounds inside the body?",
+    "option1": "Balance scale",
+    "option2": "Hygrometer",
+    "option3": "Stethoscope",
+    "option4": "Dropper",
+    "ans": 3,
+    "definition": "A stethoscope is used for listening to heartbeats and breathing sounds inside the body. Doctors place it on a patient's chest."
+  },
+  {
+    "question": "What is the main scientific purpose of a stethoscope?",
+    "option1": "Holding, mixing, and heating liquids in a science lab",
+    "option2": "Showing which direction the wind is blowing from",
+    "option3": "Measuring the amount of rainfall in a place over time",
+    "option4": "Listening to heartbeats and breathing sounds inside the body",
+    "ans": 4,
+    "definition": "Scientists in medicine use a stethoscope for listening to heartbeats and breathing sounds inside the body."
+  },
+  {
+    "question": "Which science tool is used for measuring atmospheric air pressure to help predict weather?",
+    "option1": "Barometer",
+    "option2": "Magnifying glass",
+    "option3": "Graduated cylinder",
+    "option4": "Rain gauge",
+    "ans": 1,
+    "definition": "A barometer is used for measuring atmospheric air pressure to help predict weather. Air pressure drops before many storms."
+  },
+  {
+    "question": "What is the main scientific purpose of a barometer?",
+    "option1": "Producing a clean, controlled gas flame for heating substances in a lab",
+    "option2": "Pouring liquids or powders smoothly into a container with a narrow opening",
+    "option3": "Measuring atmospheric air pressure to help predict weather",
+    "option4": "Finding direction using Earth's magnetic field",
+    "ans": 3,
+    "definition": "Scientists in weather station use a barometer for measuring atmospheric air pressure to help predict weather."
+  },
+  {
+    "question": "Which science tool is used for measuring how fast the wind is blowing?",
+    "option1": "Stopwatch",
+    "option2": "Compass",
+    "option3": "Beaker",
+    "option4": "Anemometer",
+    "ans": 4,
+    "definition": "A anemometer is used for measuring how fast the wind is blowing. Has spinning cups that turn faster in stronger wind."
+  },
+  {
+    "question": "What is the main scientific purpose of a anemometer?",
+    "option1": "Adding liquids one tiny drop at a time",
+    "option2": "Measuring weight or pulling force in newtons",
+    "option3": "Measuring how fast the wind is blowing",
+    "option4": "Growing tiny microorganisms like bacteria on nutrient jelly",
+    "ans": 3,
+    "definition": "Scientists in meteorology use a anemometer for measuring how fast the wind is blowing."
+  },
+  {
+    "question": "Which science tool is used for measuring the amount of moisture or humidity in the air?",
+    "option1": "Spring scale",
+    "option2": "Funnel",
+    "option3": "Seismograph",
+    "option4": "Hygrometer",
+    "ans": 4,
+    "definition": "A hygrometer is used for measuring the amount of moisture or humidity in the air. Tracks how damp or dry the air feels."
+  },
+  {
+    "question": "What is the main scientific purpose of a hygrometer?",
+    "option1": "Measuring the amount of moisture or humidity in the air",
+    "option2": "Making small nearby objects like insects or print look larger",
+    "option3": "Measuring the electric current flowing through a circuit",
+    "option4": "Comparing the mass of an object against standard known masses",
+    "ans": 1,
+    "definition": "Scientists in weather monitoring use a hygrometer for measuring the amount of moisture or humidity in the air."
+  },
+  {
+    "question": "Which science tool is used for measuring the amount of rainfall in a place over time?",
+    "option1": "Wind vane",
+    "option2": "Dropper",
+    "option3": "Rain gauge",
+    "option4": "Balance scale",
+    "ans": 3,
+    "definition": "A rain gauge is used for measuring the amount of rainfall in a place over time. Collects rainwater in a marked cylinder."
+  },
+  {
+    "question": "What is the main scientific purpose of a rain gauge?",
+    "option1": "Measuring the amount of rainfall in a place over time",
+    "option2": "Measuring exact elapsed time during experiments or races",
+    "option3": "Measuring the electrical voltage across parts of a circuit",
+    "option4": "Measuring the exact volume of a liquid accurately",
+    "ans": 1,
+    "definition": "Scientists in weather tracking use a rain gauge for measuring the amount of rainfall in a place over time."
+  },
+  {
+    "question": "Which science tool is used for finding direction using earth's magnetic field?",
+    "option1": "Bunsen burner",
+    "option2": "Graduated cylinder",
+    "option3": "Magnifying glass",
+    "option4": "Compass",
+    "ans": 4,
+    "definition": "A compass is used for finding direction using earth's magnetic field. Its magnetic needle points toward magnetic north."
+  },
+  {
+    "question": "What is the main scientific purpose of a compass?",
+    "option1": "Holding, mixing, and heating liquids in a science lab",
+    "option2": "Splitting white light into the seven colors of the rainbow",
+    "option3": "Detecting and recording vibrations from earthquakes",
+    "option4": "Finding direction using Earth's magnetic field",
+    "ans": 4,
+    "definition": "Scientists in navigation use a compass for finding direction using earth's magnetic field."
+  },
+  {
+    "question": "Which science tool is used for measuring weight or pulling force in newtons?",
+    "option1": "Spring scale",
+    "option2": "Beaker",
+    "option3": "Petri dish",
+    "option4": "Stopwatch",
+    "ans": 1,
+    "definition": "A spring scale is used for measuring weight or pulling force in newtons. Stretches a spring when an object hangs from it."
+  },
+  {
+    "question": "What is the main scientific purpose of a spring scale?",
+    "option1": "Holding small amounts of liquids or chemicals during reactions",
+    "option2": "Showing which direction the wind is blowing from",
+    "option3": "Measuring weight or pulling force in newtons",
+    "option4": "Pouring liquids or powders smoothly into a container with a narrow opening",
+    "ans": 3,
+    "definition": "Scientists in physics experiments use a spring scale for measuring weight or pulling force in newtons."
+  },
+  {
+    "question": "Which science tool is used for comparing the mass of an object against standard known masses?",
+    "option1": "Ammeter",
+    "option2": "Funnel",
+    "option3": "Seismograph",
+    "option4": "Balance scale",
+    "ans": 4,
+    "definition": "A balance scale is used for comparing the mass of an object against standard known masses. Levels out when both pans hold equal mass."
+  },
+  {
+    "question": "What is the main scientific purpose of a balance scale?",
+    "option1": "Viewing tiny objects like cells and bacteria that cannot be seen with the naked eye",
+    "option2": "Producing a clean, controlled gas flame for heating substances in a lab",
+    "option3": "Comparing the mass of an object against standard known masses",
+    "option4": "Adding liquids one tiny drop at a time",
+    "ans": 3,
+    "definition": "Scientists in measuring mass use a balance scale for comparing the mass of an object against standard known masses."
+  },
+  {
+    "question": "Which science tool is used for measuring the exact volume of a liquid accurately?",
+    "option1": "Graduated cylinder",
+    "option2": "Voltmeter",
+    "option3": "Dropper",
+    "option4": "Wind vane",
+    "ans": 1,
+    "definition": "A graduated cylinder is used for measuring the exact volume of a liquid accurately. Tall narrow tube marked with milliliter lines."
+  },
+  {
+    "question": "What is the main scientific purpose of a graduated cylinder?",
+    "option1": "Observing distant stars, moons, and planets in space",
+    "option2": "Making small nearby objects like insects or print look larger",
+    "option3": "Growing tiny microorganisms like bacteria on nutrient jelly",
+    "option4": "Measuring the exact volume of a liquid accurately",
+    "ans": 4,
+    "definition": "Scientists in chemistry lab use a graduated cylinder for measuring the exact volume of a liquid accurately."
+  },
+  {
+    "question": "Which science tool is used for holding, mixing, and heating liquids in a science lab?",
+    "option1": "Beaker",
+    "option2": "Magnifying glass",
+    "option3": "Prism",
+    "option4": "Bunsen burner",
+    "ans": 1,
+    "definition": "A beaker is used for holding, mixing, and heating liquids in a science lab. Wide glass cup with a pouring lip."
+  },
+  {
+    "question": "What is the main scientific purpose of a beaker?",
+    "option1": "Measuring the electric current flowing through a circuit",
+    "option2": "Listening to heartbeats and breathing sounds inside the body",
+    "option3": "Holding, mixing, and heating liquids in a science lab",
+    "option4": "Measuring exact elapsed time during experiments or races",
+    "ans": 3,
+    "definition": "Scientists in chemistry experiments use a beaker for holding, mixing, and heating liquids in a science lab."
+  },
+  {
+    "question": "Which science tool is used for pouring liquids or powders smoothly into a container with a narrow opening?",
+    "option1": "Test tube",
+    "option2": "Petri dish",
+    "option3": "Stopwatch",
+    "option4": "Funnel",
+    "ans": 4,
+    "definition": "A funnel is used for pouring liquids or powders smoothly into a container with a narrow opening. Cone-shaped tool that prevents spills."
+  },
+  {
+    "question": "What is the main scientific purpose of a funnel?",
+    "option1": "Measuring atmospheric air pressure to help predict weather",
+    "option2": "Detecting and recording vibrations from earthquakes",
+    "option3": "Pouring liquids or powders smoothly into a container with a narrow opening",
+    "option4": "Measuring the electrical voltage across parts of a circuit",
+    "ans": 3,
+    "definition": "Scientists in lab pouring use a funnel for pouring liquids or powders smoothly into a container with a narrow opening."
+  },
+  {
+    "question": "Which science tool is used for adding liquids one tiny drop at a time?",
+    "option1": "Dropper",
+    "option2": "Seismograph",
+    "option3": "Ammeter",
+    "option4": "Microscope",
+    "ans": 1,
+    "definition": "A dropper is used for adding liquids one tiny drop at a time. Squeezing the rubber bulb draws up liquid."
+  },
+  {
+    "question": "What is the main scientific purpose of a dropper?",
+    "option1": "Measuring how fast the wind is blowing",
+    "option2": "Splitting white light into the seven colors of the rainbow",
+    "option3": "Showing which direction the wind is blowing from",
+    "option4": "Adding liquids one tiny drop at a time",
+    "ans": 4,
+    "definition": "Scientists in precise liquid transfer use a dropper for adding liquids one tiny drop at a time."
+  },
+  {
+    "question": "Which science tool is used for making small nearby objects like insects or print look larger?",
+    "option1": "Wind vane",
+    "option2": "Telescope",
+    "option3": "Magnifying glass",
+    "option4": "Voltmeter",
+    "ans": 3,
+    "definition": "A magnifying glass is used for making small nearby objects like insects or print look larger. Contains a single convex lens."
+  },
+  {
+    "question": "What is the main scientific purpose of a magnifying glass?",
+    "option1": "Making small nearby objects like insects or print look larger",
+    "option2": "Holding small amounts of liquids or chemicals during reactions",
+    "option3": "Measuring the amount of moisture or humidity in the air",
+    "option4": "Producing a clean, controlled gas flame for heating substances in a lab",
+    "ans": 1,
+    "definition": "Scientists in close-up observation use a magnifying glass for making small nearby objects like insects or print look larger."
+  },
+  {
+    "question": "Which science tool is used for measuring exact elapsed time during experiments or races?",
+    "option1": "Stethoscope",
+    "option2": "Prism",
+    "option3": "Stopwatch",
+    "option4": "Bunsen burner",
+    "ans": 3,
+    "definition": "A stopwatch is used for measuring exact elapsed time during experiments or races. Starts and stops at the press of a button."
+  },
+  {
+    "question": "What is the main scientific purpose of a stopwatch?",
+    "option1": "Growing tiny microorganisms like bacteria on nutrient jelly",
+    "option2": "Viewing tiny objects like cells and bacteria that cannot be seen with the naked eye",
+    "option3": "Measuring the amount of rainfall in a place over time",
+    "option4": "Measuring exact elapsed time during experiments or races",
+    "ans": 4,
+    "definition": "Scientists in timing experiments use a stopwatch for measuring exact elapsed time during experiments or races."
+  },
+  {
+    "question": "Which science tool is used for detecting and recording vibrations from earthquakes?",
+    "option1": "Seismograph",
+    "option2": "Barometer",
+    "option3": "Test tube",
+    "option4": "Petri dish",
+    "ans": 1,
+    "definition": "A seismograph is used for detecting and recording vibrations from earthquakes. Draws wavy lines when the ground shakes."
+  },
+  {
+    "question": "What is the main scientific purpose of a seismograph?",
+    "option1": "Observing distant stars, moons, and planets in space",
+    "option2": "Finding direction using Earth's magnetic field",
+    "option3": "Measuring the electric current flowing through a circuit",
+    "option4": "Detecting and recording vibrations from earthquakes",
+    "ans": 4,
+    "definition": "Scientists in earth science use a seismograph for detecting and recording vibrations from earthquakes."
+  },
+  {
+    "question": "Which science tool is used for showing which direction the wind is blowing from?",
+    "option1": "Anemometer",
+    "option2": "Wind vane",
+    "option3": "Ammeter",
+    "option4": "Microscope",
+    "ans": 2,
+    "definition": "A wind vane is used for showing which direction the wind is blowing from. Often shaped like an arrow mounted on a roof."
+  },
+  {
+    "question": "What is the main scientific purpose of a wind vane?",
+    "option1": "Measuring weight or pulling force in newtons",
+    "option2": "Listening to heartbeats and breathing sounds inside the body",
+    "option3": "Showing which direction the wind is blowing from",
+    "option4": "Measuring the electrical voltage across parts of a circuit",
+    "ans": 3,
+    "definition": "Scientists in weather observation use a wind vane for showing which direction the wind is blowing from."
+  },
+  {
+    "question": "Which science tool is used for producing a clean, controlled gas flame for heating substances in a lab?",
+    "option1": "Bunsen burner",
+    "option2": "Telescope",
+    "option3": "Voltmeter",
+    "option4": "Hygrometer",
+    "ans": 1,
+    "definition": "A bunsen burner is used for producing a clean, controlled gas flame for heating substances in a lab. Connects to a gas supply with an adjustable air hole."
+  },
+  {
+    "question": "What is the main scientific purpose of a bunsen burner?",
+    "option1": "Comparing the mass of an object against standard known masses",
+    "option2": "Producing a clean, controlled gas flame for heating substances in a lab",
+    "option3": "Splitting white light into the seven colors of the rainbow",
+    "option4": "Measuring atmospheric air pressure to help predict weather",
+    "ans": 2,
+    "definition": "Scientists in lab heating use a bunsen burner for producing a clean, controlled gas flame for heating substances in a lab."
+  },
+  {
+    "question": "Which science tool is used for growing tiny microorganisms like bacteria on nutrient jelly?",
+    "option1": "Stethoscope",
+    "option2": "Rain gauge",
+    "option3": "Petri dish",
+    "option4": "Prism",
+    "ans": 3,
+    "definition": "A petri dish is used for growing tiny microorganisms like bacteria on nutrient jelly. Shallow flat lidded dish made of glass or plastic."
+  },
+  {
+    "question": "What is the main scientific purpose of a petri dish?",
+    "option1": "Holding small amounts of liquids or chemicals during reactions",
+    "option2": "Measuring the exact volume of a liquid accurately",
+    "option3": "Measuring how fast the wind is blowing",
+    "option4": "Growing tiny microorganisms like bacteria on nutrient jelly",
+    "ans": 4,
+    "definition": "Scientists in microbiology use a petri dish for growing tiny microorganisms like bacteria on nutrient jelly."
+  },
+  {
+    "question": "Which science tool is used for measuring the electric current flowing through a circuit?",
+    "option1": "Ammeter",
+    "option2": "Compass",
+    "option3": "Test tube",
+    "option4": "Barometer",
+    "ans": 1,
+    "definition": "A ammeter is used for measuring the electric current flowing through a circuit. Measures electricity flow in amperes."
+  },
+  {
+    "question": "What is the main scientific purpose of a ammeter?",
+    "option1": "Holding, mixing, and heating liquids in a science lab",
+    "option2": "Measuring the electric current flowing through a circuit",
+    "option3": "Viewing tiny objects like cells and bacteria that cannot be seen with the naked eye",
+    "option4": "Measuring the amount of moisture or humidity in the air",
+    "ans": 2,
+    "definition": "Scientists in electrical circuits use a ammeter for measuring the electric current flowing through a circuit."
+  },
+  {
+    "question": "Which science tool is used for measuring the electrical voltage across parts of a circuit?",
+    "option1": "Voltmeter",
+    "option2": "Microscope",
+    "option3": "Anemometer",
+    "option4": "Spring scale",
+    "ans": 1,
+    "definition": "A voltmeter is used for measuring the electrical voltage across parts of a circuit. Checks electrical push in volts."
+  },
+  {
+    "question": "What is the main scientific purpose of a voltmeter?",
+    "option1": "Measuring the amount of rainfall in a place over time",
+    "option2": "Observing distant stars, moons, and planets in space",
+    "option3": "Pouring liquids or powders smoothly into a container with a narrow opening",
+    "option4": "Measuring the electrical voltage across parts of a circuit",
+    "ans": 4,
+    "definition": "Scientists in electronics use a voltmeter for measuring the electrical voltage across parts of a circuit."
+  },
+  {
+    "question": "Which science tool is used for splitting white light into the seven colors of the rainbow?",
+    "option1": "Hygrometer",
+    "option2": "Balance scale",
+    "option3": "Prism",
+    "option4": "Telescope",
+    "ans": 3,
+    "definition": "A prism is used for splitting white light into the seven colors of the rainbow. Triangular piece of glass that bends light rays."
+  },
+  {
+    "question": "What is the main scientific purpose of a prism?",
+    "option1": "Adding liquids one tiny drop at a time",
+    "option2": "Splitting white light into the seven colors of the rainbow",
+    "option3": "Finding direction using Earth's magnetic field",
+    "option4": "Listening to heartbeats and breathing sounds inside the body",
+    "ans": 2,
+    "definition": "Scientists in optics use a prism for splitting white light into the seven colors of the rainbow."
+  },
+  {
+    "question": "Which science tool is used for holding small amounts of liquids or chemicals during reactions?",
+    "option1": "Stethoscope",
+    "option2": "Rain gauge",
+    "option3": "Graduated cylinder",
+    "option4": "Test tube",
+    "ans": 4,
+    "definition": "A test tube is used for holding small amounts of liquids or chemicals during reactions. Slender glass tube rounded at the bottom."
+  },
+  {
+    "question": "What is the main scientific purpose of a test tube?",
+    "option1": "Measuring atmospheric air pressure to help predict weather",
+    "option2": "Measuring weight or pulling force in newtons",
+    "option3": "Holding small amounts of liquids or chemicals during reactions",
+    "option4": "Making small nearby objects like insects or print look larger",
+    "ans": 3,
+    "definition": "Scientists in lab testing use a test tube for holding small amounts of liquids or chemicals during reactions."
+  },
+  {
+    "question": "Which branch of science focuses on studying plants, trees, flowers, and how they grow?",
+    "option1": "Botany",
+    "option2": "Entomology",
+    "option3": "Astronomy",
+    "option4": "Chemistry",
+    "ans": 1,
+    "definition": "Botany is the branch of science that studies plants, trees, flowers, and how they grow."
+  },
+  {
+    "question": "What does a botanist mainly study?",
+    "option1": "Rocks, minerals, and the solid structure of Earth",
+    "option2": "Earthquakes and the waves that travel through Earth",
+    "option3": "Plants, trees, flowers, and how they grow",
+    "option4": "How living organisms interact with one another and their environment",
+    "ans": 3,
+    "definition": "A botanist works in botany and studies plants, trees, flowers, and how they grow."
+  },
+  {
+    "question": "Which branch of science focuses on studying animals, their bodies, and how they behave?",
+    "option1": "Ornithology",
+    "option2": "Zoology",
+    "option3": "Geology",
+    "option4": "Physics",
+    "ans": 2,
+    "definition": "Zoology is the branch of science that studies animals, their bodies, and how they behave."
+  },
+  {
+    "question": "What does a zoologist mainly study?",
+    "option1": "Fossils and ancient life such as dinosaurs",
+    "option2": "Microscopic organisms such as bacteria and viruses",
+    "option3": "Weather patterns, storms, and Earth's atmosphere",
+    "option4": "Animals, their bodies, and how they behave",
+    "ans": 4,
+    "definition": "A zoologist works in zoology and studies animals, their bodies, and how they behave."
+  },
+  {
+    "question": "Which branch of science focuses on studying stars, planets, moons, and outer space?",
+    "option1": "Astronomy",
+    "option2": "Seismology",
+    "option3": "Meteorology",
+    "option4": "Ecology",
+    "ans": 1,
+    "definition": "Astronomy is the branch of science that studies stars, planets, moons, and outer space."
+  },
+  {
+    "question": "What does a astronomer mainly study?",
+    "option1": "Light, reflection, lenses, and how vision works",
+    "option2": "All living things, from tiny cells to large whales",
+    "option3": "Oceans, sea currents, and deep-sea environments",
+    "option4": "Stars, planets, moons, and outer space",
+    "ans": 4,
+    "definition": "A astronomer works in astronomy and studies stars, planets, moons, and outer space."
+  },
+  {
+    "question": "Which branch of science focuses on studying rocks, minerals, and the solid structure of earth?",
+    "option1": "Paleontology",
+    "option2": "Geology",
+    "option3": "Microbiology",
+    "option4": "Biology",
+    "ans": 2,
+    "definition": "Geology is the branch of science that studies rocks, minerals, and the solid structure of earth."
+  },
+  {
+    "question": "What does a geologist mainly study?",
+    "option1": "Sound waves, echoes, and how sound travels",
+    "option2": "Matter, atoms, and how substances react and combine",
+    "option3": "Rocks, minerals, and the solid structure of Earth",
+    "option4": "Insects such as beetles, butterflies, and ants",
+    "ans": 3,
+    "definition": "A geologist works in geology and studies rocks, minerals, and the solid structure of earth."
+  },
+  {
+    "question": "Which branch of science focuses on studying weather patterns, storms, and earth's atmosphere?",
+    "option1": "Meteorology",
+    "option2": "Optics",
+    "option3": "Chemistry",
+    "option4": "Oceanography",
+    "ans": 1,
+    "definition": "Meteorology is the branch of science that studies weather patterns, storms, and earth's atmosphere."
+  },
+  {
+    "question": "What does a meteorologist mainly study?",
+    "option1": "Birds, their feathers, songs, and migration",
+    "option2": "Weather patterns, storms, and Earth's atmosphere",
+    "option3": "Energy, forces, motion, light, and electricity",
+    "option4": "Water movement, rivers, rainfall, and groundwater on Earth",
+    "ans": 2,
+    "definition": "A meteorologist works in meteorology and studies weather patterns, storms, and earth's atmosphere."
+  },
+  {
+    "question": "Which branch of science focuses on studying all living things, from tiny cells to large whales?",
+    "option1": "Acoustics",
+    "option2": "Entomology",
+    "option3": "Biology",
+    "option4": "Physics",
+    "ans": 3,
+    "definition": "Biology is the branch of science that studies all living things, from tiny cells to large whales."
+  },
+  {
+    "question": "What does a biologist mainly study?",
+    "option1": "Earthquakes and the waves that travel through Earth",
+    "option2": "How living organisms interact with one another and their environment",
+    "option3": "How traits like eye color are passed from parents to offspring",
+    "option4": "All living things, from tiny cells to large whales",
+    "ans": 4,
+    "definition": "A biologist works in biology and studies all living things, from tiny cells to large whales."
+  },
+  {
+    "question": "Which branch of science focuses on studying matter, atoms, and how substances react and combine?",
+    "option1": "Chemistry",
+    "option2": "Ecology",
+    "option3": "Ornithology",
+    "option4": "Hydrology",
+    "ans": 1,
+    "definition": "Chemistry is the branch of science that studies matter, atoms, and how substances react and combine."
+  },
+  {
+    "question": "What does a chemist mainly study?",
+    "option1": "Volcanoes, magma, and volcanic eruptions",
+    "option2": "Microscopic organisms such as bacteria and viruses",
+    "option3": "Matter, atoms, and how substances react and combine",
+    "option4": "Fossils and ancient life such as dinosaurs",
+    "ans": 3,
+    "definition": "A chemist works in chemistry and studies matter, atoms, and how substances react and combine."
+  },
+  {
+    "question": "Which branch of science focuses on studying energy, forces, motion, light, and electricity?",
+    "option1": "Paleontology",
+    "option2": "Seismology",
+    "option3": "Genetics",
+    "option4": "Physics",
+    "ans": 4,
+    "definition": "Physics is the branch of science that studies energy, forces, motion, light, and electricity."
+  },
+  {
+    "question": "What does a physicist mainly study?",
+    "option1": "Plants, trees, flowers, and how they grow",
+    "option2": "Energy, forces, motion, light, and electricity",
+    "option3": "Oceans, sea currents, and deep-sea environments",
+    "option4": "Light, reflection, lenses, and how vision works",
+    "ans": 2,
+    "definition": "A physicist works in physics and studies energy, forces, motion, light, and electricity."
+  },
+  {
+    "question": "Which branch of science focuses on studying how living organisms interact with one another and their environment?",
+    "option1": "Ecology",
+    "option2": "Oceanography",
+    "option3": "Microbiology",
+    "option4": "Volcanology",
+    "ans": 1,
+    "definition": "Ecology is the branch of science that studies how living organisms interact with one another and their environment."
+  },
+  {
+    "question": "What does a ecologist mainly study?",
+    "option1": "How living organisms interact with one another and their environment",
+    "option2": "Insects such as beetles, butterflies, and ants",
+    "option3": "Animals, their bodies, and how they behave",
+    "option4": "Sound waves, echoes, and how sound travels",
+    "ans": 1,
+    "definition": "A ecologist works in ecology and studies how living organisms interact with one another and their environment."
+  },
+  {
+    "question": "Which branch of science focuses on studying fossils and ancient life such as dinosaurs?",
+    "option1": "Botany",
+    "option2": "Paleontology",
+    "option3": "Entomology",
+    "option4": "Optics",
+    "ans": 2,
+    "definition": "Paleontology is the branch of science that studies fossils and ancient life such as dinosaurs."
+  },
+  {
+    "question": "What does a paleontologist mainly study?",
+    "option1": "Birds, their feathers, songs, and migration",
+    "option2": "Water movement, rivers, rainfall, and groundwater on Earth",
+    "option3": "Fossils and ancient life such as dinosaurs",
+    "option4": "Stars, planets, moons, and outer space",
+    "ans": 3,
+    "definition": "A paleontologist works in paleontology and studies fossils and ancient life such as dinosaurs."
+  },
+  {
+    "question": "Which branch of science focuses on studying oceans, sea currents, and deep-sea environments?",
+    "option1": "Ornithology",
+    "option2": "Zoology",
+    "option3": "Acoustics",
+    "option4": "Oceanography",
+    "ans": 4,
+    "definition": "Oceanography is the branch of science that studies oceans, sea currents, and deep-sea environments."
+  },
+  {
+    "question": "What does a oceanographer mainly study?",
+    "option1": "Oceans, sea currents, and deep-sea environments",
+    "option2": "Earthquakes and the waves that travel through Earth",
+    "option3": "Rocks, minerals, and the solid structure of Earth",
+    "option4": "How traits like eye color are passed from parents to offspring",
+    "ans": 1,
+    "definition": "A oceanographer works in oceanography and studies oceans, sea currents, and deep-sea environments."
+  },
+  {
+    "question": "Which branch of science focuses on studying insects such as beetles, butterflies, and ants?",
+    "option1": "Seismology",
+    "option2": "Astronomy",
+    "option3": "Entomology",
+    "option4": "Hydrology",
+    "ans": 3,
+    "definition": "Entomology is the branch of science that studies insects such as beetles, butterflies, and ants."
+  },
+  {
+    "question": "What does a entomologist mainly study?",
+    "option1": "Volcanoes, magma, and volcanic eruptions",
+    "option2": "Insects such as beetles, butterflies, and ants",
+    "option3": "Weather patterns, storms, and Earth's atmosphere",
+    "option4": "Microscopic organisms such as bacteria and viruses",
+    "ans": 2,
+    "definition": "A entomologist works in entomology and studies insects such as beetles, butterflies, and ants."
+  },
+  {
+    "question": "Which branch of science focuses on studying birds, their feathers, songs, and migration?",
+    "option1": "Geology",
+    "option2": "Microbiology",
+    "option3": "Genetics",
+    "option4": "Ornithology",
+    "ans": 4,
+    "definition": "Ornithology is the branch of science that studies birds, their feathers, songs, and migration."
+  },
+  {
+    "question": "What does a ornithologist mainly study?",
+    "option1": "All living things, from tiny cells to large whales",
+    "option2": "Birds, their feathers, songs, and migration",
+    "option3": "Plants, trees, flowers, and how they grow",
+    "option4": "Light, reflection, lenses, and how vision works",
+    "ans": 2,
+    "definition": "A ornithologist works in ornithology and studies birds, their feathers, songs, and migration."
+  },
+  {
+    "question": "Which branch of science focuses on studying earthquakes and the waves that travel through earth?",
+    "option1": "Seismology",
+    "option2": "Meteorology",
+    "option3": "Optics",
+    "option4": "Volcanology",
+    "ans": 1,
+    "definition": "Seismology is the branch of science that studies earthquakes and the waves that travel through earth."
+  },
+  {
+    "question": "What does a seismologist mainly study?",
+    "option1": "Matter, atoms, and how substances react and combine",
+    "option2": "Sound waves, echoes, and how sound travels",
+    "option3": "Animals, their bodies, and how they behave",
+    "option4": "Earthquakes and the waves that travel through Earth",
+    "ans": 4,
+    "definition": "A seismologist works in seismology and studies earthquakes and the waves that travel through earth."
+  },
+  {
+    "question": "Which branch of science focuses on studying microscopic organisms such as bacteria and viruses?",
+    "option1": "Biology",
+    "option2": "Acoustics",
+    "option3": "Microbiology",
+    "option4": "Botany",
+    "ans": 3,
+    "definition": "Microbiology is the branch of science that studies microscopic organisms such as bacteria and viruses."
+  },
+  {
+    "question": "What does a microbiologist mainly study?",
+    "option1": "Stars, planets, moons, and outer space",
+    "option2": "Microscopic organisms such as bacteria and viruses",
+    "option3": "Water movement, rivers, rainfall, and groundwater on Earth",
+    "option4": "Energy, forces, motion, light, and electricity",
+    "ans": 2,
+    "definition": "A microbiologist works in microbiology and studies microscopic organisms such as bacteria and viruses."
+  },
+  {
+    "question": "Which branch of science focuses on studying light, reflection, lenses, and how vision works?",
+    "option1": "Zoology",
+    "option2": "Chemistry",
+    "option3": "Hydrology",
+    "option4": "Optics",
+    "ans": 4,
+    "definition": "Optics is the branch of science that studies light, reflection, lenses, and how vision works."
+  },
+  {
+    "question": "What does a optical scientist mainly study?",
+    "option1": "How traits like eye color are passed from parents to offspring",
+    "option2": "How living organisms interact with one another and their environment",
+    "option3": "Light, reflection, lenses, and how vision works",
+    "option4": "Rocks, minerals, and the solid structure of Earth",
+    "ans": 3,
+    "definition": "A optical scientist works in optics and studies light, reflection, lenses, and how vision works."
+  },
+  {
+    "question": "Which branch of science focuses on studying sound waves, echoes, and how sound travels?",
+    "option1": "Acoustics",
+    "option2": "Genetics",
+    "option3": "Astronomy",
+    "option4": "Physics",
+    "ans": 1,
+    "definition": "Acoustics is the branch of science that studies sound waves, echoes, and how sound travels."
+  },
+  {
+    "question": "What does a acoustic scientist mainly study?",
+    "option1": "Weather patterns, storms, and Earth's atmosphere",
+    "option2": "Sound waves, echoes, and how sound travels",
+    "option3": "Fossils and ancient life such as dinosaurs",
+    "option4": "Volcanoes, magma, and volcanic eruptions",
+    "ans": 2,
+    "definition": "A acoustic scientist works in acoustics and studies sound waves, echoes, and how sound travels."
+  },
+  {
+    "question": "Which branch of science focuses on studying water movement, rivers, rainfall, and groundwater on earth?",
+    "option1": "Ecology",
+    "option2": "Volcanology",
+    "option3": "Hydrology",
+    "option4": "Geology",
+    "ans": 3,
+    "definition": "Hydrology is the branch of science that studies water movement, rivers, rainfall, and groundwater on earth."
+  },
+  {
+    "question": "What does a hydrologist mainly study?",
+    "option1": "Water movement, rivers, rainfall, and groundwater on Earth",
+    "option2": "All living things, from tiny cells to large whales",
+    "option3": "Plants, trees, flowers, and how they grow",
+    "option4": "Oceans, sea currents, and deep-sea environments",
+    "ans": 1,
+    "definition": "A hydrologist works in hydrology and studies water movement, rivers, rainfall, and groundwater on earth."
+  },
+  {
+    "question": "Which branch of science focuses on studying how traits like eye color are passed from parents to offspring?",
+    "option1": "Paleontology",
+    "option2": "Meteorology",
+    "option3": "Botany",
+    "option4": "Genetics",
+    "ans": 4,
+    "definition": "Genetics is the branch of science that studies how traits like eye color are passed from parents to offspring."
+  },
+  {
+    "question": "What does a geneticist mainly study?",
+    "option1": "How traits like eye color are passed from parents to offspring",
+    "option2": "Insects such as beetles, butterflies, and ants",
+    "option3": "Animals, their bodies, and how they behave",
+    "option4": "Matter, atoms, and how substances react and combine",
+    "ans": 1,
+    "definition": "A geneticist works in genetics and studies how traits like eye color are passed from parents to offspring."
+  },
+  {
+    "question": "Which branch of science focuses on studying volcanoes, magma, and volcanic eruptions?",
+    "option1": "Biology",
+    "option2": "Volcanology",
+    "option3": "Oceanography",
+    "option4": "Zoology",
+    "ans": 2,
+    "definition": "Volcanology is the branch of science that studies volcanoes, magma, and volcanic eruptions."
+  },
+  {
+    "question": "What does a volcanologist mainly study?",
+    "option1": "Stars, planets, moons, and outer space",
+    "option2": "Birds, their feathers, songs, and migration",
+    "option3": "Energy, forces, motion, light, and electricity",
+    "option4": "Volcanoes, magma, and volcanic eruptions",
+    "ans": 4,
+    "definition": "A volcanologist works in volcanology and studies volcanoes, magma, and volcanic eruptions."
+  },
+  {
+    "question": "Which substance is described as: reddish metal widely used for electrical wires because it conducts electricity well?",
+    "option1": "Mercury",
+    "option2": "Baking soda",
+    "option3": "Copper",
+    "option4": "Graphite",
+    "ans": 3,
+    "definition": "Copper is a reddish metal widely used for electrical wires because it conducts electricity well."
+  },
+  {
+    "question": "What is Copper especially well known for in everyday science and industry?",
+    "option1": "Electrical wiring",
+    "option2": "Seasoning and preserving food",
+    "option3": "Making steel and magnets",
+    "option4": "Windows and lab jars",
+    "ans": 1,
+    "definition": "Copper is widely known for electrical wiring because it is reddish metal widely used for electrical wires because it conducts electricity well."
+  },
+  {
+    "question": "Which substance is described as: hardest naturally occurring mineral on earth, made of carbon?",
+    "option1": "Helium",
+    "option2": "Nitrogen",
+    "option3": "Diamond",
+    "option4": "Vinegar",
+    "ans": 3,
+    "definition": "Diamond is a hardest naturally occurring mineral on earth, made of carbon."
+  },
+  {
+    "question": "What is Diamond especially well known for in everyday science and industry?",
+    "option1": "Coins and jewelry",
+    "option2": "Healthy bones and teeth",
+    "option3": "Glowing shop signs",
+    "option4": "Cutting and jewelry",
+    "ans": 4,
+    "definition": "Diamond is widely known for cutting and jewelry because it is hardest naturally occurring mineral on earth, made of carbon."
+  },
+  {
+    "question": "Which substance is described as: the only metal that is a liquid at normal room temperature?",
+    "option1": "Glass",
+    "option2": "Mercury",
+    "option3": "Iron",
+    "option4": "Sodium chloride",
+    "ans": 2,
+    "definition": "Mercury is a the only metal that is a liquid at normal room temperature."
+  },
+  {
+    "question": "What is Mercury especially well known for in everyday science and industry?",
+    "option1": "Mirrors and high-grade electronics",
+    "option2": "Computer chips and solar panels",
+    "option3": "Old-style thermometers",
+    "option4": "Tires and erasers",
+    "ans": 3,
+    "definition": "Mercury is widely known for old-style thermometers because it is the only metal that is a liquid at normal room temperature."
+  },
+  {
+    "question": "Which substance is described as: light, non-flammable gas used to make party balloons float?",
+    "option1": "Helium",
+    "option2": "Gold",
+    "option3": "Calcium",
+    "option4": "Neon",
+    "ans": 1,
+    "definition": "Helium is a light, non-flammable gas used to make party balloons float."
+  },
+  {
+    "question": "What is Helium especially well known for in everyday science and industry?",
+    "option1": "Pencil cores",
+    "option2": "Baking and fizzy science reactions",
+    "option3": "Hot light bulb filaments",
+    "option4": "Floating balloons",
+    "ans": 4,
+    "definition": "Helium is widely known for floating balloons because it is light, non-flammable gas used to make party balloons float."
+  },
+  {
+    "question": "Which substance is described as: magnetic metal used to make steel and carried in red blood cells?",
+    "option1": "Silicon",
+    "option2": "Iron",
+    "option3": "Rubber",
+    "option4": "Silver",
+    "ans": 2,
+    "definition": "Iron is a magnetic metal used to make steel and carried in red blood cells."
+  },
+  {
+    "question": "What is Iron especially well known for in everyday science and industry?",
+    "option1": "Making steel and magnets",
+    "option2": "Keeping pool water germ-free",
+    "option3": "Most of Earth's atmosphere",
+    "option4": "Cooking and acid-base tests",
+    "ans": 1,
+    "definition": "Iron is widely known for making steel and magnets because it is magnetic metal used to make steel and carried in red blood cells."
+  },
+  {
+    "question": "Which substance is described as: shiny yellow precious metal that does not rust or tarnish easily?",
+    "option1": "Graphite",
+    "option2": "Gold",
+    "option3": "Tungsten",
+    "option4": "Baking soda",
+    "ans": 2,
+    "definition": "Gold is a shiny yellow precious metal that does not rust or tarnish easily."
+  },
+  {
+    "question": "What is Gold especially well known for in everyday science and industry?",
+    "option1": "Windows and lab jars",
+    "option2": "Fog effects and super-cold shipping",
+    "option3": "Seasoning and preserving food",
+    "option4": "Coins and jewelry",
+    "ans": 4,
+    "definition": "Gold is widely known for coins and jewelry because it is shiny yellow precious metal that does not rust or tarnish easily."
+  },
+  {
+    "question": "Which substance is described as: flexible, stretchy material that blocks electricity and bounces well?",
+    "option1": "Vinegar",
+    "option2": "Nitrogen",
+    "option3": "Rubber",
+    "option4": "Chlorine",
+    "ans": 3,
+    "definition": "Rubber is a flexible, stretchy material that blocks electricity and bounces well."
+  },
+  {
+    "question": "What is Rubber especially well known for in everyday science and industry?",
+    "option1": "Healthy bones and teeth",
+    "option2": "Electrical wiring",
+    "option3": "Tires and erasers",
+    "option4": "Glowing shop signs",
+    "ans": 3,
+    "definition": "Rubber is widely known for tires and erasers because it is flexible, stretchy material that blocks electricity and bounces well."
+  },
+  {
+    "question": "Which substance is described as: soft black form of carbon mixed with clay to make pencil leads?",
+    "option1": "Glass",
+    "option2": "Graphite",
+    "option3": "Dry ice",
+    "option4": "Sodium chloride",
+    "ans": 2,
+    "definition": "Graphite is a soft black form of carbon mixed with clay to make pencil leads."
+  },
+  {
+    "question": "What is Graphite especially well known for in everyday science and industry?",
+    "option1": "Pencil cores",
+    "option2": "Cutting and jewelry",
+    "option3": "Mirrors and high-grade electronics",
+    "option4": "Computer chips and solar panels",
+    "ans": 1,
+    "definition": "Graphite is widely known for pencil cores because it is soft black form of carbon mixed with clay to make pencil leads."
+  },
+  {
+    "question": "Which substance is described as: the gas that makes up about 78 percent of earth's air?",
+    "option1": "Copper",
+    "option2": "Calcium",
+    "option3": "Neon",
+    "option4": "Nitrogen",
+    "ans": 4,
+    "definition": "Nitrogen is a the gas that makes up about 78 percent of earth's air."
+  },
+  {
+    "question": "What is Nitrogen especially well known for in everyday science and industry?",
+    "option1": "Hot light bulb filaments",
+    "option2": "Most of Earth's atmosphere",
+    "option3": "Baking and fizzy science reactions",
+    "option4": "Old-style thermometers",
+    "ans": 2,
+    "definition": "Nitrogen is widely known for most of earth's atmosphere because it is the gas that makes up about 78 percent of earth's air."
+  },
+  {
+    "question": "Which substance is described as: scientific chemical name for common table salt?",
+    "option1": "Sodium chloride",
+    "option2": "Diamond",
+    "option3": "Silicon",
+    "option4": "Silver",
+    "ans": 1,
+    "definition": "Sodium chloride is a scientific chemical name for common table salt."
+  },
+  {
+    "question": "What is Sodium chloride especially well known for in everyday science and industry?",
+    "option1": "Cooking and acid-base tests",
+    "option2": "Floating balloons",
+    "option3": "Keeping pool water germ-free",
+    "option4": "Seasoning and preserving food",
+    "ans": 4,
+    "definition": "Sodium chloride is widely known for seasoning and preserving food because it is scientific chemical name for common table salt."
+  },
+  {
+    "question": "Which substance is described as: mineral needed by our bodies to build strong bones and teeth?",
+    "option1": "Tungsten",
+    "option2": "Mercury",
+    "option3": "Calcium",
+    "option4": "Baking soda",
+    "ans": 3,
+    "definition": "Calcium is a mineral needed by our bodies to build strong bones and teeth."
+  },
+  {
+    "question": "What is Calcium especially well known for in everyday science and industry?",
+    "option1": "Healthy bones and teeth",
+    "option2": "Fog effects and super-cold shipping",
+    "option3": "Making steel and magnets",
+    "option4": "Windows and lab jars",
+    "ans": 1,
+    "definition": "Calcium is widely known for healthy bones and teeth because it is mineral needed by our bodies to build strong bones and teeth."
+  },
+  {
+    "question": "Which substance is described as: element made from sand that is used to build computer microchips?",
+    "option1": "Vinegar",
+    "option2": "Silicon",
+    "option3": "Chlorine",
+    "option4": "Helium",
+    "ans": 2,
+    "definition": "Silicon is a element made from sand that is used to build computer microchips."
+  },
+  {
+    "question": "What is Silicon especially well known for in everyday science and industry?",
+    "option1": "Glowing shop signs",
+    "option2": "Coins and jewelry",
+    "option3": "Computer chips and solar panels",
+    "option4": "Electrical wiring",
+    "ans": 3,
+    "definition": "Silicon is widely known for computer chips and solar panels because it is element made from sand that is used to build computer microchips."
+  },
+  {
+    "question": "Which substance is described as: white kitchen powder that fizzes and makes carbon dioxide when mixed with vinegar?",
+    "option1": "Glass",
+    "option2": "Iron",
+    "option3": "Dry ice",
+    "option4": "Baking soda",
+    "ans": 4,
+    "definition": "Baking soda is a white kitchen powder that fizzes and makes carbon dioxide when mixed with vinegar."
+  },
+  {
+    "question": "What is Baking soda especially well known for in everyday science and industry?",
+    "option1": "Mirrors and high-grade electronics",
+    "option2": "Tires and erasers",
+    "option3": "Baking and fizzy science reactions",
+    "option4": "Cutting and jewelry",
+    "ans": 3,
+    "definition": "Baking soda is widely known for baking and fizzy science reactions because it is white kitchen powder that fizzes and makes carbon dioxide when mixed with vinegar."
+  },
+  {
+    "question": "Which substance is described as: sour liquid containing acetic acid that reacts with baking soda?",
+    "option1": "Copper",
+    "option2": "Vinegar",
+    "option3": "Gold",
+    "option4": "Neon",
+    "ans": 2,
+    "definition": "Vinegar is a sour liquid containing acetic acid that reacts with baking soda."
+  },
+  {
+    "question": "What is Vinegar especially well known for in everyday science and industry?",
+    "option1": "Cooking and acid-base tests",
+    "option2": "Old-style thermometers",
+    "option3": "Pencil cores",
+    "option4": "Hot light bulb filaments",
+    "ans": 1,
+    "definition": "Vinegar is widely known for cooking and acid-base tests because it is sour liquid containing acetic acid that reacts with baking soda."
+  },
+  {
+    "question": "Which substance is described as: transparent solid made mainly by melting silica sand at very high heat?",
+    "option1": "Silver",
+    "option2": "Diamond",
+    "option3": "Rubber",
+    "option4": "Glass",
+    "ans": 4,
+    "definition": "Glass is a transparent solid made mainly by melting silica sand at very high heat."
+  },
+  {
+    "question": "What is Glass especially well known for in everyday science and industry?",
+    "option1": "Most of Earth's atmosphere",
+    "option2": "Windows and lab jars",
+    "option3": "Keeping pool water germ-free",
+    "option4": "Floating balloons",
+    "ans": 2,
+    "definition": "Glass is widely known for windows and lab jars because it is transparent solid made mainly by melting silica sand at very high heat."
+  },
+  {
+    "question": "Which substance is described as: gas that glows brightly reddish-orange inside electric glass signs?",
+    "option1": "Mercury",
+    "option2": "Graphite",
+    "option3": "Neon",
+    "option4": "Tungsten",
+    "ans": 3,
+    "definition": "Neon is a gas that glows brightly reddish-orange inside electric glass signs."
+  },
+  {
+    "question": "What is Neon especially well known for in everyday science and industry?",
+    "option1": "Making steel and magnets",
+    "option2": "Seasoning and preserving food",
+    "option3": "Fog effects and super-cold shipping",
+    "option4": "Glowing shop signs",
+    "ans": 4,
+    "definition": "Neon is widely known for glowing shop signs because it is gas that glows brightly reddish-orange inside electric glass signs."
+  },
+  {
+    "question": "Which substance is described as: shiny white metal that is the best natural conductor of electricity?",
+    "option1": "Silver",
+    "option2": "Nitrogen",
+    "option3": "Helium",
+    "option4": "Chlorine",
+    "ans": 1,
+    "definition": "Silver is a shiny white metal that is the best natural conductor of electricity."
+  },
+  {
+    "question": "What is Silver especially well known for in everyday science and industry?",
+    "option1": "Electrical wiring",
+    "option2": "Coins and jewelry",
+    "option3": "Healthy bones and teeth",
+    "option4": "Mirrors and high-grade electronics",
+    "ans": 4,
+    "definition": "Silver is widely known for mirrors and high-grade electronics because it is shiny white metal that is the best natural conductor of electricity."
+  },
+  {
+    "question": "Which substance is described as: metal with a very high melting point used as filaments in classic light bulbs?",
+    "option1": "Tungsten",
+    "option2": "Iron",
+    "option3": "Sodium chloride",
+    "option4": "Dry ice",
+    "ans": 1,
+    "definition": "Tungsten is a metal with a very high melting point used as filaments in classic light bulbs."
+  },
+  {
+    "question": "What is Tungsten especially well known for in everyday science and industry?",
+    "option1": "Tires and erasers",
+    "option2": "Hot light bulb filaments",
+    "option3": "Cutting and jewelry",
+    "option4": "Computer chips and solar panels",
+    "ans": 2,
+    "definition": "Tungsten is widely known for hot light bulb filaments because it is metal with a very high melting point used as filaments in classic light bulbs."
+  },
+  {
+    "question": "Which substance is described as: element added in tiny safe amounts to swimming pools to kill germs?",
+    "option1": "Calcium",
+    "option2": "Gold",
+    "option3": "Chlorine",
+    "option4": "Copper",
+    "ans": 3,
+    "definition": "Chlorine is a element added in tiny safe amounts to swimming pools to kill germs."
+  },
+  {
+    "question": "What is Chlorine especially well known for in everyday science and industry?",
+    "option1": "Baking and fizzy science reactions",
+    "option2": "Keeping pool water germ-free",
+    "option3": "Old-style thermometers",
+    "option4": "Pencil cores",
+    "ans": 2,
+    "definition": "Chlorine is widely known for keeping pool water germ-free because it is element added in tiny safe amounts to swimming pools to kill germs."
+  },
+  {
+    "question": "Which substance is described as: frozen solid form of carbon dioxide that turns straight into gas without melting?",
+    "option1": "Silicon",
+    "option2": "Diamond",
+    "option3": "Rubber",
+    "option4": "Dry ice",
+    "ans": 4,
+    "definition": "Dry ice is a frozen solid form of carbon dioxide that turns straight into gas without melting."
+  },
+  {
+    "question": "What is Dry ice especially well known for in everyday science and industry?",
+    "option1": "Fog effects and super-cold shipping",
+    "option2": "Cooking and acid-base tests",
+    "option3": "Floating balloons",
+    "option4": "Most of Earth's atmosphere",
+    "ans": 1,
+    "definition": "Dry ice is widely known for fog effects and super-cold shipping because it is frozen solid form of carbon dioxide that turns straight into gas without melting."
+  },
+  {
+    "question": "What is the first step scientists usually take when following the scientific method?",
+    "option1": "Throw away the data",
+    "option2": "Guess the final answer forever",
+    "option3": "Ask a question or make an observation",
+    "option4": "Publish a textbook",
+    "ans": 3,
+    "definition": "The scientific method begins by noticing something interesting and asking a clear question about it."
+  },
+  {
+    "question": "In an experiment, what do we call an educated guess that can be tested?",
+    "option1": "A fossil",
+    "option2": "A shadow",
+    "option3": "A telescope",
+    "option4": "A hypothesis",
+    "ans": 4,
+    "definition": "A hypothesis is a testable prediction about what you think will happen in an experiment."
+  },
+  {
+    "question": "What are the three main states of matter commonly found on Earth?",
+    "option1": "Solid, liquid, and gas",
+    "option2": "Hot, warm, and cold",
+    "option3": "Light, sound, and shadow",
+    "option4": "Metal, wood, and stone",
+    "ans": 1,
+    "definition": "Most everyday matter exists as a solid, a liquid, or a gas depending on temperature and pressure."
+  },
+  {
+    "question": "Which state of matter has a fixed shape and a fixed volume?",
+    "option1": "Liquid",
+    "option2": "Gas",
+    "option3": "Solid",
+    "option4": "Steam",
+    "ans": 3,
+    "definition": "A solid keeps its own shape and takes up a fixed amount of space because its particles are tightly packed."
+  },
+  {
+    "question": "Which state of matter takes the shape of its container while keeping the same volume?",
+    "option1": "Gas",
+    "option2": "Liquid",
+    "option3": "Solid",
+    "option4": "Crystal",
+    "ans": 2,
+    "definition": "Liquids flow to match the shape of their container, but their volume stays the same."
+  },
+  {
+    "question": "Which state of matter spreads out to fill all the space inside any closed container?",
+    "option1": "Gas",
+    "option2": "Solid",
+    "option3": "Liquid",
+    "option4": "Ice",
+    "ans": 1,
+    "definition": "Gas particles move freely and spread apart until they fill the entire container."
+  },
+  {
+    "question": "What do we call the process when liquid water heats up and turns into water vapor?",
+    "option1": "Melting",
+    "option2": "Evaporation",
+    "option3": "Freezing",
+    "option4": "Condensation",
+    "ans": 2,
+    "definition": "Evaporation happens when liquid water warms up and escapes into the air as invisible water vapor."
+  },
+  {
+    "question": "What process turns water vapor in the air back into tiny liquid water droplets on a cold glass?",
+    "option1": "Melting",
+    "option2": "Erosion",
+    "option3": "Evaporation",
+    "option4": "Condensation",
+    "ans": 4,
+    "definition": "Condensation occurs when warm water vapor cools down and changes back into liquid water droplets."
+  },
+  {
+    "question": "What is the process called when a solid turns directly into a gas without becoming a liquid first?",
+    "option1": "Freezing",
+    "option2": "Condensation",
+    "option3": "Sublimation",
+    "option4": "Filtration",
+    "ans": 3,
+    "definition": "Sublimation skips the liquid stage completely, just like dry ice turning straight into carbon dioxide gas."
+  },
+  {
+    "question": "What is the center of an atom called?",
+    "option1": "Electron",
+    "option2": "Orbit",
+    "option3": "Nucleus",
+    "option4": "Molecule",
+    "ans": 3,
+    "definition": "The nucleus sits at the center of an atom and contains protons and neutrons."
+  },
+  {
+    "question": "Which tiny particles carry a negative electric charge around an atom?",
+    "option1": "Neutrons",
+    "option2": "Electrons",
+    "option3": "Photons",
+    "option4": "Protons",
+    "ans": 2,
+    "definition": "Electrons have a negative charge and move around the positively charged nucleus of an atom."
+  },
+  {
+    "question": "What is formed when two or more atoms join tightly together chemically?",
+    "option1": "A crater",
+    "option2": "A magnet",
+    "option3": "A shadow",
+    "option4": "A molecule",
+    "ans": 4,
+    "definition": "A molecule is a group of two or more atoms bonded together, such as two hydrogen atoms and one oxygen atom in water."
+  },
+  {
+    "question": "What force pulls objects toward the center of the Earth?",
+    "option1": "Gravity",
+    "option2": "Friction",
+    "option3": "Magnetism",
+    "option4": "Static charge",
+    "ans": 1,
+    "definition": "Gravity is the invisible pulling force that keeps our feet on the ground and planets in orbit."
+  },
+  {
+    "question": "What force slows down a rolling ball when it rubs against grass or carpet?",
+    "option1": "Friction",
+    "option2": "Gravity",
+    "option3": "Electricity",
+    "option4": "Buoyancy",
+    "ans": 1,
+    "definition": "Friction happens when two surfaces rub against each other, slowing down moving objects."
+  },
+  {
+    "question": "Why do ice skates glide so easily across smooth ice?",
+    "option1": "Ice has no temperature",
+    "option2": "There is very little friction",
+    "option3": "Ice creates strong gravity",
+    "option4": "Skates are made of wood",
+    "ans": 2,
+    "definition": "Smooth ice creates very low friction against metal skate blades, letting skaters glide smoothly."
+  },
+  {
+    "question": "What upward force in water helps a boat or wooden toy float?",
+    "option1": "Gravity",
+    "option2": "Friction",
+    "option3": "Magnetism",
+    "option4": "Buoyancy",
+    "ans": 4,
+    "definition": "Buoyancy is the upward push from a liquid that helps less dense objects float."
+  },
+  {
+    "question": "Who discovered the laws of motion and gravity after observing how objects fall?",
+    "option1": "Thomas Edison",
+    "option2": "Louis Pasteur",
+    "option3": "Isaac Newton",
+    "option4": "Alexander Fleming",
+    "ans": 3,
+    "definition": "Sir Isaac Newton explained gravity and wrote the three famous laws of motion."
+  },
+  {
+    "question": "What does Newton's first law of motion say about a resting object if no net force pushes it?",
+    "option1": "It stays at rest",
+    "option2": "It speeds up forever",
+    "option3": "It floats into space",
+    "option4": "It turns into liquid",
+    "ans": 1,
+    "definition": "Inertia means an object at rest stays at rest unless an outside force acts on it."
+  },
+  {
+    "question": "Which planet takes the shortest time to travel once around the Sun?",
+    "option1": "Neptune",
+    "option2": "Saturn",
+    "option3": "Earth",
+    "option4": "Mercury",
+    "ans": 4,
+    "definition": "Mercury is closest to the Sun and finishes one orbit in only 88 Earth days."
+  },
+  {
+    "question": "How long does Earth take to make one full spin on its axis?",
+    "option1": "About 365 days",
+    "option2": "About 7 days",
+    "option3": "About 24 hours",
+    "option4": "About 30 days",
+    "ans": 3,
+    "definition": "Earth spins once every 24 hours, giving us one cycle of day and night."
+  },
+  {
+    "question": "What causes day and night on Earth?",
+    "option1": "The Moon blocking the Sun",
+    "option2": "Earth rotating on its axis",
+    "option3": "Clouds covering the sky",
+    "option4": "The Sun orbiting Earth",
+    "ans": 2,
+    "definition": "As Earth rotates, the side facing the Sun experiences daytime while the side facing away has night."
+  },
+  {
+    "question": "What mainly causes the four seasons on Earth?",
+    "option1": "Earth changing its size",
+    "option2": "Earth's tilted axis as it orbits the Sun",
+    "option3": "Stars moving closer",
+    "option4": "The Moon changing shape",
+    "ans": 2,
+    "definition": "Earth's axis is tilted at about 23.5 degrees, so different hemispheres receive more direct sunlight during different parts of the year."
+  },
+  {
+    "question": "Why does the Moon appear to shine brightly in the night sky?",
+    "option1": "It reflects light from the Sun",
+    "option2": "It burns like a giant star",
+    "option3": "It makes electricity",
+    "option4": "It is covered in glowing lava",
+    "ans": 1,
+    "definition": "The Moon does not make its own light; its surface reflects sunlight toward Earth."
+  },
+  {
+    "question": "What happens during a solar eclipse?",
+    "option1": "The Sun turns into a planet",
+    "option2": "Stars fall onto the Moon",
+    "option3": "Earth moves between the Sun and Mars",
+    "option4": "The Moon moves between the Sun and Earth",
+    "ans": 4,
+    "definition": "In a solar eclipse, the Moon passes directly between the Sun and Earth and casts a shadow on Earth."
+  },
+  {
+    "question": "What happens during a lunar eclipse?",
+    "option1": "Jupiter hides the Moon",
+    "option2": "The oceans freeze solid",
+    "option3": "Earth's shadow falls onto the Moon",
+    "option4": "The Moon blocks the Sun from Earth",
+    "ans": 3,
+    "definition": "During a lunar eclipse, Earth sits between the Sun and the Moon, casting its shadow across the Moon."
+  },
+  {
+    "question": "What is a galaxy made of?",
+    "option1": "Rainclouds above Earth",
+    "option2": "Rocks inside a volcano",
+    "option3": "Billions of stars, gas, and dust held together by gravity",
+    "option4": "Only one planet and one moon",
+    "ans": 3,
+    "definition": "A galaxy is a huge system of stars, gas, dust, and planets bound by gravity, like our Milky Way."
+  },
+  {
+    "question": "What is the name of the galaxy that contains our solar system?",
+    "option1": "The Milky Way",
+    "option2": "Orion",
+    "option3": "Polaris",
+    "option4": "Andromeda",
+    "ans": 1,
+    "definition": "Earth and our solar system belong to a spiral galaxy called the Milky Way."
+  },
+  {
+    "question": "Which star stays nearly fixed above Earth's North Pole and helps travelers find north?",
+    "option1": "Sirius",
+    "option2": "Polaris (the North Star)",
+    "option3": "Proxima Centauri",
+    "option4": "Betelgeuse",
+    "ans": 2,
+    "definition": "Polaris sits almost directly above Earth's North Pole, making it useful for nighttime navigation."
+  },
+  {
+    "question": "What is a shooting star actually made of?",
+    "option1": "A real star falling onto Earth",
+    "option2": "A comet landing in the ocean",
+    "option3": "A ball of lightning",
+    "option4": "A tiny piece of space rock burning up in Earth's atmosphere",
+    "ans": 4,
+    "definition": "A shooting star, or meteor, is a small space rock that glows brightly as air friction heats it in the sky."
+  },
+  {
+    "question": "What is the basic building block of all living organisms?",
+    "option1": "A crystal",
+    "option2": "A raindrop",
+    "option3": "A cell",
+    "option4": "A pebble",
+    "ans": 3,
+    "definition": "Every living thing, from bacteria to blue whales and oak trees, is made of one or more cells."
+  },
+  {
+    "question": "What is the green pigment inside plant leaves that absorbs sunlight?",
+    "option1": "Melanin",
+    "option2": "Hemoglobin",
+    "option3": "Calcium",
+    "option4": "Chlorophyll",
+    "ans": 4,
+    "definition": "Chlorophyll captures light energy from the Sun so plants can make food during photosynthesis."
+  },
+  {
+    "question": "Through which tiny openings on the underside of leaves do plants take in carbon dioxide?",
+    "option1": "Petals",
+    "option2": "Stomata",
+    "option3": "Roots",
+    "option4": "Bark",
+    "ans": 2,
+    "definition": "Stomata are microscopic pores on leaves that let gases like carbon dioxide enter and oxygen leave."
+  },
+  {
+    "question": "Which part of a plant anchors it in the soil and absorbs water and minerals?",
+    "option1": "Roots",
+    "option2": "Leaves",
+    "option3": "Petals",
+    "option4": "Seeds",
+    "ans": 1,
+    "definition": "Roots hold a plant firmly in the ground and soak up water and nutrients from the soil."
+  },
+  {
+    "question": "Which part of a flowering plant usually turns into a fruit containing seeds?",
+    "option1": "The stem",
+    "option2": "The flower",
+    "option3": "The root",
+    "option4": "The bark",
+    "ans": 2,
+    "definition": "After pollination, part of the flower develops into a fruit that protects the plant's seeds."
+  },
+  {
+    "question": "How do bees help flowering plants reproduce?",
+    "option1": "By carrying pollen from flower to flower",
+    "option2": "By watering the soil",
+    "option3": "By blocking sunlight",
+    "option4": "By eating all the roots",
+    "ans": 1,
+    "definition": "As bees gather nectar, pollen sticks to their bodies and moves to other flowers, helping seeds form."
+  },
+  {
+    "question": "What do we call an animal that eats only plants?",
+    "option1": "Omnivore",
+    "option2": "Decomposer",
+    "option3": "Herbivore",
+    "option4": "Carnivore",
+    "ans": 3,
+    "definition": "Herbivores, such as cows, rabbits, and deer, get all their energy by eating plants."
+  },
+  {
+    "question": "What do we call an animal that eats only other animals?",
+    "option1": "Producer",
+    "option2": "Omnivore",
+    "option3": "Herbivore",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "Carnivores, such as lions, hawks, and sharks, eat meat from other animals."
+  },
+  {
+    "question": "What do we call an animal that eats both plants and animals?",
+    "option1": "Autotroph",
+    "option2": "Carnivore",
+    "option3": "Herbivore",
+    "option4": "Omnivore",
+    "ans": 4,
+    "definition": "Omnivores, including bears, crows, and humans, eat both plant foods and animal foods."
+  },
+  {
+    "question": "What role do mushrooms and earthworms play when they break down dead leaves and logs?",
+    "option1": "Decomposers",
+    "option2": "Predators",
+    "option3": "Producers",
+    "option4": "Pollinators",
+    "ans": 1,
+    "definition": "Decomposers recycle dead plants and animals back into rich nutrients for the soil."
+  },
+  {
+    "question": "Why are green plants called producers in a food chain?",
+    "option1": "They hunt insects",
+    "option2": "They make their own food using sunlight",
+    "option3": "They store rainwater in caves",
+    "option4": "They live only in factories",
+    "ans": 2,
+    "definition": "Plants produce their own food through photosynthesis, forming the base of most food chains."
+  },
+  {
+    "question": "What is the complete change in body form as a caterpillar becomes a butterfly called?",
+    "option1": "Hibernation",
+    "option2": "Germination",
+    "option3": "Metamorphosis",
+    "option4": "Evaporation",
+    "ans": 3,
+    "definition": "Metamorphosis is the life-cycle transformation from egg to larva, pupa, and adult."
+  },
+  {
+    "question": "What do we call the sprouting of a seed into a tiny new plant?",
+    "option1": "Pollination",
+    "option2": "Germination",
+    "option3": "Migration",
+    "option4": "Photosynthesis",
+    "ans": 2,
+    "definition": "Germination begins when a seed gets water, warmth, and air and starts growing roots and a shoot."
+  },
+  {
+    "question": "What is the long winter sleep that animals like hedgehogs and ground squirrels enter to save energy?",
+    "option1": "Migration",
+    "option2": "Respiration",
+    "option3": "Hibernation",
+    "option4": "Camouflage",
+    "ans": 3,
+    "definition": "During hibernation, an animal's heartbeat and breathing slow way down so it can survive cold winters without eating."
+  },
+  {
+    "question": "What do we call the seasonal journey of birds or whales moving to warmer places?",
+    "option1": "Digestion",
+    "option2": "Condensation",
+    "option3": "Hibernation",
+    "option4": "Migration",
+    "ans": 4,
+    "definition": "Migration helps animals find warmer weather, food, and safe nesting spots as seasons change."
+  },
+  {
+    "question": "How does camouflage help animals in the wild?",
+    "option1": "It lets them blend in with their surroundings",
+    "option2": "It helps them breathe underwater",
+    "option3": "It turns plants into meat",
+    "option4": "It makes them swim faster",
+    "ans": 1,
+    "definition": "Camouflage hides animals from predators or helps predators sneak up on prey by matching nearby colors and patterns."
+  },
+  {
+    "question": "Which red protein in human blood carries oxygen from the lungs to the rest of the body?",
+    "option1": "Hemoglobin",
+    "option2": "Chlorophyll",
+    "option3": "Insulin",
+    "option4": "Keratin",
+    "ans": 1,
+    "definition": "Hemoglobin inside red blood cells picks up oxygen in the lungs and delivers it throughout the body."
+  },
+  {
+    "question": "Which tubes in the human body carry blood away from the heart?",
+    "option1": "Nerves",
+    "option2": "Arteries",
+    "option3": "Tendons",
+    "option4": "Veins",
+    "ans": 2,
+    "definition": "Arteries carry oxygen-rich blood away from the heart to organs and muscles."
+  },
+  {
+    "question": "Which tubes in the human body carry blood back toward the heart?",
+    "option1": "Windpipes",
+    "option2": "Ribs",
+    "option3": "Arteries",
+    "option4": "Veins",
+    "ans": 4,
+    "definition": "Veins return blood from the body back to the heart."
+  },
+  {
+    "question": "How many bones does a grown adult human skeleton have?",
+    "option1": "406",
+    "option2": "306",
+    "option3": "206",
+    "option4": "106",
+    "ans": 3,
+    "definition": "An adult human body has 206 bones that support the body and protect soft organs."
+  },
+  {
+    "question": "Which tough part of the skeleton protects the human brain?",
+    "option1": "The kneecap",
+    "option2": "The collarbone",
+    "option3": "The skull",
+    "option4": "The ribcage",
+    "ans": 3,
+    "definition": "The skull forms a hard bony helmet around the delicate brain."
+  },
+  {
+    "question": "Which cage of bones protects the heart and lungs?",
+    "option1": "The jawbone",
+    "option2": "The skull",
+    "option3": "The shinbone",
+    "option4": "The ribcage",
+    "ans": 4,
+    "definition": "The ribcage curves around the chest to shield the heart and lungs from injury."
+  },
+  {
+    "question": "What connects muscles to bones so our arms and legs can move?",
+    "option1": "Tendons",
+    "option2": "Glands",
+    "option3": "Veins",
+    "option4": "Nerves",
+    "ans": 1,
+    "definition": "Tendons are strong cords of tissue that attach muscles to bones."
+  },
+  {
+    "question": "Which acid in the human stomach helps break down food and kill germs?",
+    "option1": "Carbonic acid",
+    "option2": "Hydrochloric acid",
+    "option3": "Citric acid",
+    "option4": "Vinegar acid",
+    "ans": 2,
+    "definition": "The stomach makes hydrochloric acid to digest food and destroy harmful bacteria."
+  },
+  {
+    "question": "Which organ filters waste from the blood to make urine?",
+    "option1": "Lungs",
+    "option2": "Kidneys",
+    "option3": "Spleen",
+    "option4": "Ears",
+    "ans": 2,
+    "definition": "Humans have two kidneys that clean waste and extra water out of the blood."
+  },
+  {
+    "question": "What is the hardest substance in the human body, found on the outside of teeth?",
+    "option1": "Skin",
+    "option2": "Cartilage",
+    "option3": "Tooth enamel",
+    "option4": "Fingernails",
+    "ans": 3,
+    "definition": "Enamel is the tough mineral layer that protects the outside of your teeth when you chew."
+  },
+  {
+    "question": "What type of energy is stored inside food and batteries?",
+    "option1": "Light energy",
+    "option2": "Sound energy",
+    "option3": "Wind energy",
+    "option4": "Chemical energy",
+    "ans": 4,
+    "definition": "Chemical energy is stored in bonds inside food, fuel, and batteries until our bodies or devices use it."
+  },
+  {
+    "question": "What type of energy does a moving bicycle or rolling soccer ball have?",
+    "option1": "Kinetic energy",
+    "option2": "Stored chemical energy",
+    "option3": "Nuclear energy",
+    "option4": "Magnetic energy",
+    "ans": 1,
+    "definition": "Kinetic energy is the energy of motion—anything that is moving has kinetic energy."
+  },
+  {
+    "question": "What type of energy does a stretched rubber band or a rock sitting high on a cliff have?",
+    "option1": "Sound energy",
+    "option2": "Potential energy",
+    "option3": "Light energy",
+    "option4": "Electrical energy",
+    "ans": 2,
+    "definition": "Potential energy is stored energy ready to be released when an object moves or falls."
+  },
+  {
+    "question": "How does heat travel through a metal spoon sitting in a cup of hot soup?",
+    "option1": "Conduction",
+    "option2": "Radiation",
+    "option3": "Evaporation",
+    "option4": "Reflection",
+    "ans": 1,
+    "definition": "Conduction transfers heat directly from particle to particle through solid materials like metal."
+  },
+  {
+    "question": "Why do wooden or plastic handles on cooking pots stay cooler than metal pots?",
+    "option1": "They absorb gravity",
+    "option2": "They freeze the stove",
+    "option3": "They conduct heat faster",
+    "option4": "Wood and plastic are heat insulators",
+    "ans": 4,
+    "definition": "Insulators slow down heat flow, protecting your hands from getting burned."
+  },
+  {
+    "question": "How does heat from the Sun reach Earth across empty space?",
+    "option1": "Convection",
+    "option2": "Friction",
+    "option3": "Radiation",
+    "option4": "Conduction",
+    "ans": 3,
+    "definition": "Thermal radiation can travel through empty space as invisible waves without needing air or water."
+  },
+  {
+    "question": "What happens to warm air inside a room compared to cold air?",
+    "option1": "Neither can move",
+    "option2": "Both turn into ice",
+    "option3": "Warm air sinks and cold air rises",
+    "option4": "Warm air rises and cold air sinks",
+    "ans": 4,
+    "definition": "Warm air is lighter (less dense) so it rises upward, creating convection currents."
+  },
+  {
+    "question": "Which travels much faster: light or sound?",
+    "option1": "Neither travels in air",
+    "option2": "Sound",
+    "option3": "Light",
+    "option4": "They travel at the exact same speed",
+    "ans": 3,
+    "definition": "Light travels at nearly 300,000 kilometers per second, which is why we see lightning before we hear thunder."
+  },
+  {
+    "question": "Why do we hear an echo when we shout inside a large empty cave or canyon?",
+    "option1": "Sound freezes in the air",
+    "option2": "Sound waves bounce back off hard walls",
+    "option3": "Gravity pulls the voice underground",
+    "option4": "Light turns into sound",
+    "ans": 2,
+    "definition": "An echo happens when sound waves reflect off a hard, smooth surface and return to our ears."
+  },
+  {
+    "question": "What makes sound in the first place?",
+    "option1": "Vibrations",
+    "option2": "Gravity",
+    "option3": "Melting",
+    "option4": "Magnetism",
+    "ans": 1,
+    "definition": "Every sound begins when something vibrates back and forth, sending waves through air, water, or solids."
+  },
+  {
+    "question": "Can sound travel through completely empty outer space?",
+    "option1": "Yes, only at night",
+    "option2": "Yes, because stars echo",
+    "option3": "Yes, faster than light",
+    "option4": "No, because space has no air or matter to carry vibrations",
+    "ans": 4,
+    "definition": "Sound needs particles like air, water, or solid rock to vibrate, so it cannot travel through a vacuum."
+  },
+  {
+    "question": "What happens when light hits a flat mirror and bounces back toward your eyes?",
+    "option1": "Refraction",
+    "option2": "Reflection",
+    "option3": "Evaporation",
+    "option4": "Absorption",
+    "ans": 2,
+    "definition": "Reflection is the bouncing of light off a shiny surface like a mirror or calm water."
+  },
+  {
+    "question": "Why does a straw look bent when you place it in a glass of water?",
+    "option1": "Light bends as it moves from air into water (refraction)",
+    "option2": "The glass shrinks the straw",
+    "option3": "Magnets pull the straw",
+    "option4": "Water melts the plastic",
+    "ans": 1,
+    "definition": "Refraction bends light rays when they pass from one transparent material into another at an angle."
+  },
+  {
+    "question": "Why does a shadow form behind you on a sunny day?",
+    "option1": "Your shoes paint the ground dark",
+    "option2": "Air turns black behind people",
+    "option3": "Your body blocks the light from passing through",
+    "option4": "Gravity pulls light downward",
+    "ans": 3,
+    "definition": "An opaque object blocks straight light rays, leaving a dark shadow area behind it."
+  },
+  {
+    "question": "What do we call a material like clear window glass that lets almost all light pass through?",
+    "option1": "Transparent",
+    "option2": "Magnetic",
+    "option3": "Translucent",
+    "option4": "Opaque",
+    "ans": 1,
+    "definition": "Transparent materials allow light to pass straight through so you can see clearly to the other side."
+  },
+  {
+    "question": "What do we call a material like wood or brick that blocks all light?",
+    "option1": "Elastic",
+    "option2": "Transparent",
+    "option3": "Opaque",
+    "option4": "Translucent",
+    "ans": 3,
+    "definition": "Opaque materials do not let light pass through them, so they cast crisp shadows."
+  },
+  {
+    "question": "What do we call a material like frosted glass or wax paper that lets some light through but looks blurry?",
+    "option1": "Opaque",
+    "option2": "Translucent",
+    "option3": "Transparent",
+    "option4": "Conductive",
+    "ans": 2,
+    "definition": "Translucent materials scatter light as it passes through, so shapes on the other side look fuzzy."
+  },
+  {
+    "question": "What are the two ends of a bar magnet called?",
+    "option1": "Hot end and cold end",
+    "option2": "Positive pole and dark pole",
+    "option3": "East pole and west pole",
+    "option4": "North pole and south pole",
+    "ans": 4,
+    "definition": "Every magnet has a north pole and a south pole where its magnetic pull is strongest."
+  },
+  {
+    "question": "What happens when you bring two north poles of magnets close together?",
+    "option1": "They repel (push away from) each other",
+    "option2": "They melt",
+    "option3": "They lose all magnetism forever",
+    "option4": "They stick tightly together",
+    "ans": 1,
+    "definition": "Like magnetic poles repel each other, while opposite poles (north and south) attract."
+  },
+  {
+    "question": "Which common metals are strongly attracted to a magnet?",
+    "option1": "Plastic, glass, and wood",
+    "option2": "Iron, nickel, and cobalt",
+    "option3": "Gold, silver, and copper",
+    "option4": "Aluminum, lead, and tin",
+    "ans": 2,
+    "definition": "Only certain metals—especially iron, steel, nickel, and cobalt—are magnetic."
+  },
+  {
+    "question": "What kind of electricity makes a balloon stick to your hair after you rub it on a sweater?",
+    "option1": "Magnetic current",
+    "option2": "Hydro electricity",
+    "option3": "Solar electricity",
+    "option4": "Static electricity",
+    "ans": 4,
+    "definition": "Rubbing transfers tiny electric charges, creating static electricity that makes objects attract."
+  },
+  {
+    "question": "What must a simple electric circuit be in order for a light bulb to turn on?",
+    "option1": "Made entirely of rubber",
+    "option2": "Frozen in ice",
+    "option3": "A complete closed loop",
+    "option4": "An open broken path",
+    "ans": 3,
+    "definition": "Electric current can only flow continuously when a circuit forms an unbroken closed loop."
+  },
+  {
+    "question": "Why are electrical wires covered in plastic or rubber coating?",
+    "option1": "They make electricity smell nice",
+    "option2": "Plastic and rubber are insulators that keep us safe from shocks",
+    "option3": "They help water enter the wire",
+    "option4": "They turn wires into magnets",
+    "ans": 2,
+    "definition": "Insulating coverings stop electricity from escaping into your hands."
+  },
+  {
+    "question": "What simple machine uses a rigid bar resting on a turning point called a fulcrum?",
+    "option1": "A wheel",
+    "option2": "A screw",
+    "option3": "A pulley",
+    "option4": "A lever",
+    "ans": 4,
+    "definition": "Seesaws, crowbars, and scissors use levers to lift or cut things with less effort."
+  },
+  {
+    "question": "What simple machine uses a grooved wheel and a rope to lift heavy loads like flags or buckets?",
+    "option1": "A wedge",
+    "option2": "A ramp",
+    "option3": "A pulley",
+    "option4": "A spring",
+    "ans": 3,
+    "definition": "A pulley changes the direction of your pull and helps lift heavy weights more easily."
+  },
+  {
+    "question": "What simple machine is a slanted flat surface, such as a wheelchair ramp?",
+    "option1": "An inclined plane",
+    "option2": "A lever",
+    "option3": "A gear",
+    "option4": "A pulley",
+    "ans": 1,
+    "definition": "An inclined plane makes it easier to raise heavy objects by spreading the climb over a longer distance."
+  },
+  {
+    "question": "What simple machine has a sharp slanted edge used for splitting or cutting, such as an axe?",
+    "option1": "A magnet",
+    "option2": "A pulley",
+    "option3": "A wedge",
+    "option4": "A wheel and axle",
+    "ans": 3,
+    "definition": "A wedge pushes materials apart as force drives its thin edge forward."
+  },
+  {
+    "question": "What is the solid outer layer of Earth that we live and walk on called?",
+    "option1": "The mantle",
+    "option2": "The inner core",
+    "option3": "The magma pool",
+    "option4": "The crust",
+    "ans": 4,
+    "definition": "Earth's crust is the thin rocky outer shell covering continents and ocean floors."
+  },
+  {
+    "question": "Which layer of Earth lies directly beneath the crust and contains hot, slowly flowing rock?",
+    "option1": "The atmosphere",
+    "option2": "The mantle",
+    "option3": "The inner core",
+    "option4": "The ozone layer",
+    "ans": 2,
+    "definition": "The mantle is the thick middle layer between Earth's crust and outer core."
+  },
+  {
+    "question": "What is the hottest, solid metal center at the very heart of Earth?",
+    "option1": "The inner core",
+    "option2": "The crust",
+    "option3": "The mantle",
+    "option4": "The biosphere",
+    "ans": 1,
+    "definition": "Earth's inner core is a super-hot solid ball made mostly of iron and nickel."
+  },
+  {
+    "question": "What type of rock forms when hot melted magma or lava cools and hardens?",
+    "option1": "Chalk",
+    "option2": "Igneous rock",
+    "option3": "Metamorphic rock",
+    "option4": "Sedimentary rock",
+    "ans": 2,
+    "definition": "Igneous rocks like basalt and granite form from cooled molten rock."
+  },
+  {
+    "question": "What type of rock forms from layers of sand, mud, and shells pressed together over millions of years?",
+    "option1": "Metamorphic rock",
+    "option2": "Volcanic glass",
+    "option3": "Sedimentary rock",
+    "option4": "Igneous rock",
+    "ans": 3,
+    "definition": "Sedimentary rocks like sandstone and limestone build up in layers and often hold fossils."
+  },
+  {
+    "question": "What type of rock forms when existing rock is changed deep underground by intense heat and pressure?",
+    "option1": "Metamorphic rock",
+    "option2": "Sedimentary rock",
+    "option3": "Sandstone",
+    "option4": "Igneous rock",
+    "ans": 1,
+    "definition": "Marble and slate are metamorphic rocks transformed by heat and squeezing inside Earth."
+  },
+  {
+    "question": "What do we call the natural breaking down of rocks by wind, water, ice, and plant roots?",
+    "option1": "Condensation",
+    "option2": "Photosynthesis",
+    "option3": "Magnetism",
+    "option4": "Weathering",
+    "ans": 4,
+    "definition": "Weathering slowly breaks big rocks into smaller pebbles, sand, and soil."
+  },
+  {
+    "question": "What happens when wind, water, or ice carries broken bits of soil and rock away to a new place?",
+    "option1": "Respiration",
+    "option2": "Erosion",
+    "option3": "Reflection",
+    "option4": "Volcanism",
+    "ans": 2,
+    "definition": "Erosion moves weathered soil and rock fragments across landscapes via rivers, wind, or glaciers."
+  },
+  {
+    "question": "What gas in the upper atmosphere shields Earth from harmful ultraviolet rays from the Sun?",
+    "option1": "Helium",
+    "option2": "Methane",
+    "option3": "Argon",
+    "option4": "Ozone",
+    "ans": 4,
+    "definition": "The ozone layer acts like sunscreen for our planet by absorbing dangerous ultraviolet rays."
+  },
+  {
+    "question": "Why does the daytime sky usually look blue?",
+    "option1": "Air molecules scatter short blue wavelengths of sunlight more than red",
+    "option2": "Oceans paint the clouds blue",
+    "option3": "Ice crystals cover the Sun",
+    "option4": "Space is bright blue",
+    "ans": 1,
+    "definition": "Sunlight contains all colors, and Earth's air scatters blue light in every direction."
+  },
+  {
+    "question": "What causes thunder during a storm?",
+    "option1": "Heavy clouds crash like rocks",
+    "option2": "Raindrops bounce off airplanes",
+    "option3": "Lightning rapidly heats the air, making it expand with a loud boom",
+    "option4": "Wind whistles through trees",
+    "ans": 3,
+    "definition": "A lightning bolt heats nearby air intensely in a split second, creating a shock wave we hear as thunder."
+  },
+  {
+    "question": "Why should you never stand under a tall lone tree during a thunderstorm?",
+    "option1": "Roots push earthquakes upward",
+    "option2": "Trees block oxygen",
+    "option3": "Lightning tends to strike the tallest objects",
+    "option4": "Trees make rain turn to ice",
+    "ans": 3,
+    "definition": "Tall objects provide a shorter path for lightning bolts, making open tall trees dangerous in storms."
+  },
+  {
+    "question": "What happens when you mix oil and water in a clear jar?",
+    "option1": "Both turn into solid salt",
+    "option2": "Oil floats on top of water because they do not mix and oil is less dense",
+    "option3": "Oil dissolves completely into water",
+    "option4": "Water floats on top of oil",
+    "ans": 2,
+    "definition": "Oil and water do not mix, and oil is lighter per cupful (less dense), so it rests in a layer on top."
+  },
+  {
+    "question": "What is a solution in science?",
+    "option1": "A mixture where one substance dissolves evenly into another, like sugar in water",
+    "option2": "A broken beaker",
+    "option3": "A solid brick of iron",
+    "option4": "A dry pile of sand and pebbles",
+    "ans": 1,
+    "definition": "In a solution, dissolved particles spread evenly throughout the liquid and do not settle out."
+  },
+  {
+    "question": "How can you separate sand mixed in water in a science experiment?",
+    "option1": "Use a bar magnet",
+    "option2": "Freeze it and paint it",
+    "option3": "Shine a flashlight on it",
+    "option4": "Pour the mixture through filter paper",
+    "ans": 4,
+    "definition": "Filtration traps solid sand grains on the filter paper while clean water passes through."
+  },
+  {
+    "question": "Which scientist discovered penicillin, the first widely used antibiotic medicine?",
+    "option1": "Galileo Galilei",
+    "option2": "Alexander Fleming",
+    "option3": "Marie Curie",
+    "option4": "Albert Einstein",
+    "ans": 2,
+    "definition": "Alexander Fleming noticed in 1928 that a mold called Penicillium killed harmful bacteria."
+  },
+  {
+    "question": "Who discovered that heating milk kills harmful bacteria, a process named pasteurization?",
+    "option1": "Louis Pasteur",
+    "option2": "Charles Darwin",
+    "option3": "Isaac Newton",
+    "option4": "Nikola Tesla",
+    "ans": 1,
+    "definition": "Louis Pasteur showed that tiny germs cause spoilage and illness, leading to safe pasteurized milk."
+  }
+]

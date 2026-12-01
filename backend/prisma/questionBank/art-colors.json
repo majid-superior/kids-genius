@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which three colors are the traditional primary colors in painting?",
+    "option1": "Red, yellow, and blue",
+    "option2": "Black, white, and gray",
+    "option3": "Pink, brown, and turquoise",
+    "option4": "Orange, green, and purple",
+    "ans": 1,
+    "definition": "In traditional painting (RYB), red, yellow, and blue are called primary colors because you mix them to create other colors."
+  },
+  {
+    "question": "Which three colors are the secondary colors created by mixing two primary paint colors?",
+    "option1": "Red, yellow, and blue",
+    "option2": "Orange, green, and purple",
+    "option3": "Pink, gold, and silver",
+    "option4": "Black, white, and brown",
+    "ans": 2,
+    "definition": "Orange (red+yellow), green (yellow+blue), and purple (red+blue) are the three secondary colors on a painter's color wheel."
+  },
+  {
+    "question": "What color do you get when you mix red and yellow paint together?",
+    "option1": "Brown",
+    "option2": "Purple",
+    "option3": "Orange",
+    "option4": "Green",
+    "ans": 3,
+    "definition": "Mixing red and yellow paint creates orange, a bright warm secondary color."
+  },
+  {
+    "question": "What color do you get when you mix blue and yellow paint together?",
+    "option1": "Orange",
+    "option2": "Pink",
+    "option3": "Purple",
+    "option4": "Green",
+    "ans": 4,
+    "definition": "Blue and yellow paint blend together to make green, like leaves and grass."
+  },
+  {
+    "question": "What color do you get when you mix red and blue paint together?",
+    "option1": "Purple (violet)",
+    "option2": "Green",
+    "option3": "Yellow",
+    "option4": "Orange",
+    "ans": 1,
+    "definition": "Mixing red and blue paint produces purple or violet."
+  },
+  {
+    "question": "What happens when you mix red paint with white paint?",
+    "option1": "It makes dark brown",
+    "option2": "It makes pink (a tint of red)",
+    "option3": "It makes bright green",
+    "option4": "It turns gray",
+    "ans": 2,
+    "definition": "Adding white to any pure color makes a lighter version called a tint—red plus white makes pink!"
+  },
+  {
+    "question": "What happens when you mix black and white paint together?",
+    "option1": "It makes navy blue",
+    "option2": "It makes beige",
+    "option3": "It makes gray",
+    "option4": "It makes purple",
+    "ans": 3,
+    "definition": "Black and white are neutral colors that mix together to create different shades of gray."
+  },
+  {
+    "question": "What are the seven colors of a rainbow in order from outer edge to inner edge (ROYGBIV)?",
+    "option1": "Violet, blue, green, yellow, orange, red, brown",
+    "option2": "Red, yellow, orange, green, blue, violet, pink",
+    "option3": "Red, orange, green, yellow, blue, indigo, black",
+    "option4": "Red, orange, yellow, green, blue, indigo, violet",
+    "ans": 4,
+    "definition": "You can remember the seven rainbow colors in order with the name ROY G. BIV: Red, Orange, Yellow, Green, Blue, Indigo, Violet."
+  },
+  {
+    "question": "Which group of colors is known as 'warm colors' because they remind us of sun and fire?",
+    "option1": "Red, orange, and yellow",
+    "option2": "Blue, green, and purple",
+    "option3": "Silver, blue, and teal",
+    "option4": "Black, gray, and white",
+    "ans": 1,
+    "definition": "Warm colors—red, orange, and yellow—feel energetic and cozy like sunlight, campfires, and autumn leaves."
+  },
+  {
+    "question": "Which group of colors is known as 'cool colors' because they remind us of water, sky, and ice?",
+    "option1": "Yellow, pink, and peach",
+    "option2": "Blue, green, and purple",
+    "option3": "Red, orange, and yellow",
+    "option4": "Brown, gold, and red",
+    "ans": 2,
+    "definition": "Cool colors—blue, green, and purple—feel calm and refreshing like oceans, forests, and twilight skies."
+  },
+  {
+    "question": "What do artists call colors like black, white, gray, and brown that are not on the bright rainbow wheel?",
+    "option1": "Primary colors",
+    "option2": "Neon colors",
+    "option3": "Neutral colors",
+    "option4": "Tertiary colors",
+    "ans": 3,
+    "definition": "Neutral colors like black, white, gray, and brown pair easily with bright colors and add contrast or realism."
+  },
+  {
+    "question": "In art, what is a 'tint' of a color?",
+    "option1": "A color darkened by mixing it with black",
+    "option2": "A color drawn only with ink",
+    "option3": "A color mixed with green",
+    "option4": "A color lightened by mixing it with white",
+    "ans": 4,
+    "definition": "Artists make a tint by adding white to a hue, creating soft pastel tones like baby blue or light pink."
+  },
+  {
+    "question": "In art, what is a 'shade' of a color?",
+    "option1": "A color darkened by mixing it with black",
+    "option2": "A color lightened by adding water",
+    "option3": "A shiny metallic gold color",
+    "option4": "A color lightened with white",
+    "ans": 1,
+    "definition": "Adding black to a color creates a darker shade, such as maroon from red or navy from blue."
+  },
+  {
+    "question": "What are 'complementary colors' on a color wheel?",
+    "option1": "Colors made only with crayons",
+    "option2": "Two colors directly opposite each other that create strong contrast",
+    "option3": "Two shades of the exact same blue",
+    "option4": "Only black and white",
+    "ans": 2,
+    "definition": "Complementary pairs sit opposite each other on the color wheel and make each other pop vividly when placed side by side."
+  },
+  {
+    "question": "Which color is directly opposite red on the traditional painter's color wheel (its complement)?",
+    "option1": "Pink",
+    "option2": "Yellow",
+    "option3": "Green",
+    "option4": "Orange",
+    "ans": 3,
+    "definition": "Red and green are complementary colors—that is why bright red berries stand out so clearly against green leaves!"
+  },
+  {
+    "question": "Which color is the complement (opposite) of blue on the traditional color wheel?",
+    "option1": "Purple",
+    "option2": "Green",
+    "option3": "Black",
+    "option4": "Orange",
+    "ans": 4,
+    "definition": "Blue and orange sit opposite each other on the color wheel, creating bold contrast in sunsets and sports jerseys."
+  },
+  {
+    "question": "Which color is the complement (opposite) of yellow on the traditional color wheel?",
+    "option1": "Purple (violet)",
+    "option2": "Green",
+    "option3": "Red",
+    "option4": "Orange",
+    "ans": 1,
+    "definition": "Yellow and purple are complementary opposites on the color wheel."
+  },
+  {
+    "question": "How do artists create a 'tertiary' (or intermediate) color such as blue-green or red-orange?",
+    "option1": "By washing brushes in clean water",
+    "option2": "By mixing a primary color with a neighboring secondary color",
+    "option3": "By mixing black, white, and gray together",
+    "option4": "By painting on colored cardboard",
+    "ans": 2,
+    "definition": "Tertiary colors sit between primary and secondary colors on the wheel, such as yellow-green or red-violet."
+  },
+  {
+    "question": "Which three primary colors of LIGHT mix inside TV, phone, and computer screens?",
+    "option1": "Black, gray, and white",
+    "option2": "Orange, purple, and brown",
+    "option3": "Red, green, and blue (RGB)",
+    "option4": "Red, yellow, and blue (RYB)",
+    "ans": 3,
+    "definition": "Digital screens shine tiny red, green, and blue lights together (RGB), which blend into millions of colors—all three at full brightness make white light!"
+  },
+  {
+    "question": "Who painted the world-famous 'Mona Lisa' with her mysterious smile?",
+    "option1": "Pablo Picasso",
+    "option2": "Vincent van Gogh",
+    "option3": "Claude Monet",
+    "option4": "Leonardo da Vinci",
+    "ans": 4,
+    "definition": "Italian Renaissance master Leonardo da Vinci painted the Mona Lisa in the early 1500s; it hangs in the Louvre Museum in Paris."
+  },
+  {
+    "question": "Who painted 'The Starry Night,' showing swirling blue skies and glowing yellow stars over a quiet village?",
+    "option1": "Vincent van Gogh",
+    "option2": "Leonardo da Vinci",
+    "option3": "Michelangelo",
+    "option4": "Andy Warhol",
+    "ans": 1,
+    "definition": "Dutch artist Vincent van Gogh painted The Starry Night in 1889 using thick, expressive swirling brushstrokes."
+  },
+  {
+    "question": "Which Spanish artist co-founded Cubism, painting faces and objects from many angles using geometric shapes?",
+    "option1": "Frida Kahlo",
+    "option2": "Pablo Picasso",
+    "option3": "Claude Monet",
+    "option4": "Michelangelo",
+    "ans": 2,
+    "definition": "Pablo Picasso helped invent Cubism, breaking scenes into triangles, cubes, and bold angles."
+  },
+  {
+    "question": "Which French Impressionist artist is famous for painting outdoor scenes of 'Water Lilies' in his garden pond?",
+    "option1": "Leonardo da Vinci",
+    "option2": "Vincent van Gogh",
+    "option3": "Claude Monet",
+    "option4": "Salvador Dalí",
+    "ans": 3,
+    "definition": "Claude Monet loved painting outdoors at different times of day to capture changing light and shimmering water reflections."
+  },
+  {
+    "question": "Which Renaissance sculptor and painter carved the marble statue 'David' and painted the ceiling of the Sistine Chapel?",
+    "option1": "Andy Warhol",
+    "option2": "Claude Monet",
+    "option3": "Pablo Picasso",
+    "option4": "Michelangelo",
+    "ans": 4,
+    "definition": "Michelangelo Buonarroti spent four years painting hundreds of figures across the high ceiling of the Sistine Chapel."
+  },
+  {
+    "question": "Which Mexican painter is celebrated for colorful self-portraits inspired by Mexican folk art, nature, and animals?",
+    "option1": "Frida Kahlo",
+    "option2": "Georgia O'Keeffe",
+    "option3": "Claude Monet",
+    "option4": "Mary Cassatt",
+    "ans": 1,
+    "definition": "Frida Kahlo painted deeply personal self-portraits surrounded by tropical leaves, flowers, and pets."
+  },
+  {
+    "question": "Which Japanese printmaker created the famous woodblock print 'The Great Wave off Kanagawa'?",
+    "option1": "Henri Matisse",
+    "option2": "Katsushika Hokusai",
+    "option3": "Leonardo da Vinci",
+    "option4": "Pablo Picasso",
+    "ans": 2,
+    "definition": "Katsushika Hokusai created The Great Wave around 1831 as part of his Thirty-Six Views of Mount Fuji series."
+  },
+  {
+    "question": "Which French artist turned to 'painting with scissors' later in life, cutting bright colored paper into collages?",
+    "option1": "Rembrandt",
+    "option2": "Michelangelo",
+    "option3": "Henri Matisse",
+    "option4": "Vincent van Gogh",
+    "ans": 3,
+    "definition": "Henri Matisse cut bold shapes from painted paper to make joyful artworks like The Snail and Icarus."
+  },
+  {
+    "question": "Which American Pop Art artist made colorful repeating prints of everyday items like Campbell's Soup cans?",
+    "option1": "Claude Monet",
+    "option2": "Michelangelo",
+    "option3": "Leonardo da Vinci",
+    "option4": "Andy Warhol",
+    "ans": 4,
+    "definition": "Andy Warhol led Pop Art in the 1960s, turning soup cans, comic styles, and bright portraits into museum art."
+  },
+  {
+    "question": "Which American painter became famous for giant close-up paintings of flowers and desert skulls?",
+    "option1": "Georgia O'Keeffe",
+    "option2": "Vincent van Gogh",
+    "option3": "Pablo Picasso",
+    "option4": "Frida Kahlo",
+    "ans": 1,
+    "definition": "Georgia O'Keeffe zoomed in closely on flower petals and New Mexico desert landscapes so viewers noticed tiny details."
+  },
+  {
+    "question": "Which Pakistani artist is celebrated for bold modern calligraphy, sweeping murals, and illustrations of poetry?",
+    "option1": "Michelangelo",
+    "option2": "Sadequain",
+    "option3": "Andy Warhol",
+    "option4": "Claude Monet",
+    "ans": 2,
+    "definition": "Syed Sadequain Ahmed Naqvi created monumental murals and expressive Urdu and Arabic calligraphic art across Pakistan."
+  },
+  {
+    "question": "What wooden or metal stand holds a canvas upright while an artist paints?",
+    "option1": "A palette",
+    "option2": "A kiln",
+    "option3": "An easel",
+    "option4": "A chisel",
+    "ans": 3,
+    "definition": "An easel props up a painting canvas or drawing board at a comfortable angle while the artist works."
+  },
+  {
+    "question": "What flat board with a thumbhole do painters hold to squeeze out and mix paint colors?",
+    "option1": "A frame",
+    "option2": "A stencil",
+    "option3": "An easel",
+    "option4": "A palette",
+    "ans": 4,
+    "definition": "A paint palette gives artists a smooth surface to arrange blobs of paint and blend custom colors."
+  },
+  {
+    "question": "What special high-temperature oven bakes wet clay pottery until it becomes hard ceramic?",
+    "option1": "A kiln",
+    "option2": "A toaster",
+    "option3": "An easel",
+    "option4": "A loom",
+    "ans": 1,
+    "definition": "A kiln heats sculpted clay to very high temperatures so pots, mugs, and tiles turn strong and permanent."
+  },
+  {
+    "question": "What is the traditional Japanese art of folding flat square paper into animals, flowers, and shapes without glue or scissors?",
+    "option1": "Collage",
+    "option2": "Origami",
+    "option3": "Calligraphy",
+    "option4": "Mosaic",
+    "ans": 2,
+    "definition": "From 'ori' (folding) and 'kami' (paper), origami transforms a single sheet of paper into cranes, frogs, and stars."
+  },
+  {
+    "question": "What art form uses decorative, artistic handwriting with special pens or brushes?",
+    "option1": "Origami",
+    "option2": "Pottery",
+    "option3": "Calligraphy",
+    "option4": "Sculpture",
+    "ans": 3,
+    "definition": "Calligraphy means 'beautiful writing' and turns letters and scripts into flowing visual art."
+  },
+  {
+    "question": "What type of artwork is made by gluing small pieces of colored tile, glass, or stone into a pattern or picture?",
+    "option1": "Watercolor",
+    "option2": "Sketch",
+    "option3": "Origami",
+    "option4": "Mosaic",
+    "ans": 4,
+    "definition": "Ancient Romans and Islamic artists crafted dazzling mosaics by setting thousands of tiny colored tiles (tesserae) side by side."
+  },
+  {
+    "question": "What artwork is created by gluing cut paper, photos, fabric, and other flat scraps onto a backing sheet?",
+    "option1": "Collage",
+    "option2": "Etching",
+    "option3": "Fresco",
+    "option4": "Carving",
+    "ans": 1,
+    "definition": "From the French word 'coller' (to glue), a collage layers paper cutouts, magazine pictures, and textures into one image."
+  },
+  {
+    "question": "What do you call a painting or drawing of a person's face and expression?",
+    "option1": "A still life",
+    "option2": "A portrait",
+    "option3": "A seascape",
+    "option4": "A landscape",
+    "ans": 2,
+    "definition": "A portrait focuses on capturing a person's face, personality, and mood—and if the artist paints themselves, it is a self-portrait!"
+  },
+  {
+    "question": "What do you call a painting or drawing of natural outdoor scenery like mountains, trees, rivers, and skies?",
+    "option1": "A still life",
+    "option2": "A silhouette",
+    "option3": "A landscape",
+    "option4": "A portrait",
+    "ans": 3,
+    "definition": "A landscape shows outdoor views of nature or cities, while a seascape specifically shows the ocean or coast."
+  },
+  {
+    "question": "What do you call a painting of non-moving everyday objects arranged on a table, such as a bowl of fruit and a vase?",
+    "option1": "A self-portrait",
+    "option2": "An action comic",
+    "option3": "A landscape",
+    "option4": "A still life",
+    "ans": 4,
+    "definition": "A still life lets artists carefully study light, shadows, shapes, and colors on stationary objects like fruit, flowers, and jars."
+  },
+  {
+    "question": "What is a giant painting created directly on a wall or ceiling—often outdoors in a city or inside a public building?",
+    "option1": "A mural",
+    "option2": "A miniature",
+    "option3": "A bookmark",
+    "option4": "A stamp",
+    "ans": 1,
+    "definition": "Murals turn big walls into vibrant storytelling art for whole neighborhoods to enjoy."
+  },
+  {
+    "question": "What kind of art does NOT try to look like real-world objects, instead using colors, lines, and shapes to express feelings?",
+    "option1": "Photorealism",
+    "option2": "Abstract art",
+    "option3": "Architectural blueprint",
+    "option4": "Botanical illustration",
+    "ans": 2,
+    "definition": "Abstract art focuses on expressive color, rhythm, and geometry rather than copying exact realistic appearances."
+  },
+  {
+    "question": "What is a three-dimensional (3D) artwork made by carving stone or wood, modeling clay, or assembling metal?",
+    "option1": "A pencil sketch",
+    "option2": "A digital wallpaper",
+    "option3": "A sculpture",
+    "option4": "A watercolor wash",
+    "ans": 3,
+    "definition": "Unlike flat 2D paintings, a sculpture has height, width, and depth so you can walk all the way around it."
+  },
+  {
+    "question": "What drawing technique uses crisscross overlapping parallel pencil or pen lines to show darker shadows?",
+    "option1": "Tie-dye",
+    "option2": "Finger painting",
+    "option3": "Stamping",
+    "option4": "Cross-hatching",
+    "ans": 4,
+    "definition": "Cross-hatching layers intersecting lines close together to make shadows look deeper and objects look 3D."
+  },
+  {
+    "question": "What drawing technique builds up shading using hundreds of tiny ink or pencil dots?",
+    "option1": "Stippling (or pointillism in painting)",
+    "option2": "Origami",
+    "option3": "Smudging",
+    "option4": "Collage",
+    "ans": 1,
+    "definition": "Placing dots closer together creates darker shadows, while spacing dots apart creates bright highlights."
+  },
+  {
+    "question": "In a landscape drawing, what is the line where the earth or ocean seems to meet the sky?",
+    "option1": "The equator line",
+    "option2": "The horizon line",
+    "option3": "The baseline",
+    "option4": "The outline",
+    "ans": 2,
+    "definition": "The horizon line sits at the viewer's eye level and helps artists place distant mountains, buildings, and roads in perspective."
+  },
+  {
+    "question": "In drawing and painting, how do objects usually appear when they are farther away in the background?",
+    "option1": "Always neon pink",
+    "option2": "Much bigger and brighter",
+    "option3": "Smaller and less detailed",
+    "option4": "Upside down",
+    "ans": 3,
+    "definition": "Using perspective, distant trees and houses look smaller than objects close to us in the foreground."
+  },
+  {
+    "question": "What is 'symmetry' in art and design?",
+    "option1": "When paint drips off the paper",
+    "option2": "When only one color is used",
+    "option3": "When every line is scribbled randomly",
+    "option4": "When two halves of a design mirror each other evenly like butterfly wings",
+    "ans": 4,
+    "definition": "Symmetrical balance creates calm harmony—if you fold a symmetrical drawing down the center, both sides match."
+  },
+  {
+    "question": "What dark solid-colored outline shape looks like a shadow against a bright background?",
+    "option1": "A silhouette",
+    "option2": "A watercolor",
+    "option3": "A prism",
+    "option4": "A pastel",
+    "ans": 1,
+    "definition": "A silhouette shows the outer contour of a person, tree, or building filled in solid black or one dark color."
+  },
+  {
+    "question": "Which transparent paint is thinned with water and lets the white paper shine softly through the colors?",
+    "option1": "Thick oil paint",
+    "option2": "Watercolor",
+    "option3": "Charcoal stick",
+    "option4": "Clay slip",
+    "ans": 2,
+    "definition": "Watercolors are activated with water on a brush and dry into delicate, glowing, see-through washes."
+  },
+  {
+    "question": "Which fast-drying modern plastic-based paint can be used thick like oil paint or thinned with water?",
+    "option1": "Beeswax crayon",
+    "option2": "Chalk pastel",
+    "option3": "Acrylic paint",
+    "option4": "Graphite pencil",
+    "ans": 3,
+    "definition": "Acrylic paint dries quickly, cleans up with water while wet, and becomes water-resistant once dry."
+  },
+  {
+    "question": "What happens if you draw with white wax crayon on white paper and then paint over it with watercolor?",
+    "option1": "The crayon melts into steam",
+    "option2": "The watercolor turns into clay",
+    "option3": "The paper dissolves",
+    "option4": "The wax resists the paint and reveals a hidden white drawing",
+    "ans": 4,
+    "definition": "This fun technique is called wax resist—wax and water do not mix, so the paint slides right off the crayon lines!"
+  },
+  {
+    "question": "What spinning flat table do potters use to shape wet clay smoothly into round bowls and vases?",
+    "option1": "A potter's wheel",
+    "option2": "An easel stand",
+    "option3": "A bicycle rim",
+    "option4": "A Ferris wheel",
+    "ans": 1,
+    "definition": "As the potter's wheel spins, wet hands gently press and pull the clay upward into balanced bowls, cups, and jars."
+  },
+  {
+    "question": "What do you call a soft, powdery stick made of pigment that blends smoothly with fingers on paper?",
+    "option1": "Wood chisel",
+    "option2": "Chalk pastel",
+    "option3": "Palette knife",
+    "option4": "Ballpoint pen",
+    "ans": 2,
+    "definition": "Chalk pastels deliver velvety bright color and blend easily, though artists often spray fixative afterward so dust stays put."
+  },
+  {
+    "question": "What black drawing stick made from burnt wood twigs makes rich dark lines and velvety smoky shadows?",
+    "option1": "Origami paper",
+    "option2": "Tempera",
+    "option3": "Charcoal",
+    "option4": "Highlighter",
+    "ans": 3,
+    "definition": "Artists have used vine and compressed charcoal for centuries to sketch expressive portraits and dramatic shading."
+  },
+  {
+    "question": "What flat flexible metal blade tool helps painters mix paint on a palette or spread thick paint onto canvas?",
+    "option1": "A protractor",
+    "option2": "A pair of shears",
+    "option3": "A compass",
+    "option4": "A palette knife",
+    "ans": 4,
+    "definition": "Palette knives have no sharp cutting edge—they mix colors cleanly and apply textured strokes called impasto."
+  },
+  {
+    "question": "What woven heavy fabric stretched over a wooden frame do painters commonly paint on?",
+    "option1": "Canvas",
+    "option2": "Aluminum foil",
+    "option3": "Tissue paper",
+    "option4": "Sandpaper",
+    "ans": 1,
+    "definition": "Stretched cotton or linen canvas is primed with white gesso so acrylic and oil paints grip firmly."
+  },
+  {
+    "question": "What transparent glass wedge splits white sunlight into all the colors of the rainbow?",
+    "option1": "A magnifying mirror",
+    "option2": "A prism",
+    "option3": "A charcoal block",
+    "option4": "A palette",
+    "ans": 2,
+    "definition": "A glass prism bends (refracts) each wavelength of sunlight slightly differently, revealing the visible spectrum."
+  },
+  {
+    "question": "Which art element describes how something feels—or looks like it would feel—such as rough bark, soft fur, or bumpy brick?",
+    "option1": "Perimeter",
+    "option2": "Volume",
+    "option3": "Texture",
+    "option4": "Hue",
+    "ans": 3,
+    "definition": "Texture can be real (like thick bumpy paint or glued sand) or visual (drawn fur or wood grain on flat paper)."
+  },
+  {
+    "question": "What is a repeating decorative arrangement of shapes, lines, or colors—like stripes, polka dots, or checkerboards?",
+    "option1": "A shadow",
+    "option2": "A frame",
+    "option3": "A smudge",
+    "option4": "A pattern",
+    "ans": 4,
+    "definition": "Patterns repeat predictably, creating rhythm in textiles, Islamic tilework, wrapping paper, and paintings."
+  },
+  {
+    "question": "In comic books and cartoons, what small box holds a single scene of the story?",
+    "option1": "A panel",
+    "option2": "A kiln",
+    "option3": "A palette",
+    "option4": "A canvas",
+    "ans": 1,
+    "definition": "Comic artists arrange sequential panels across a page with speech bubbles to tell visual stories."
+  },
+  {
+    "question": "What curved white bubble with a tail pointing to a character shows what they are saying aloud in a comic?",
+    "option1": "A thought cloud",
+    "option2": "A speech bubble",
+    "option3": "A horizon line",
+    "option4": "A caption bar",
+    "ans": 2,
+    "definition": "A pointed tail indicates spoken dialogue, while a trail of small circles indicates a character's silent thoughts."
+  },
+  {
+    "question": "Why do artists make rough quick pencil 'sketches' before starting a big final painting?",
+    "option1": "To break their favorite pencil",
+    "option2": "To waste extra paper",
+    "option3": "To plan the composition, proportions, and ideas easily",
+    "option4": "To avoid using any colors later",
+    "ans": 3,
+    "definition": "Sketching lets artists test poses, layouts, and shapes freely before committing paint to the final artwork."
+  },
+  {
+    "question": "What is 'negative space' in an artwork?",
+    "option1": "Mistakes erased with rubber",
+    "option2": "The back side of the canvas",
+    "option3": "Only painting sad facial expressions",
+    "option4": "The empty background space around and between the main subjects",
+    "ans": 4,
+    "definition": "Positive space is the main subject (like a vase or tree), while negative space is the air and background shaping around it."
+  },
+  {
+    "question": "What does the art word 'hue' simply mean?",
+    "option1": "The pure name of a color, like red, blue, or green",
+    "option2": "How big the frame is",
+    "option3": "How thick the paper is",
+    "option4": "How wet the glue feels",
+    "ans": 1,
+    "definition": "Hue refers to the basic color family itself—before adding white, black, or gray."
+  },
+  {
+    "question": "What happens if you mix ALL three primary paint colors (red, yellow, and blue) together on your palette?",
+    "option1": "They turn sparkling pure white",
+    "option2": "They usually turn into a muddy brown or dark gray",
+    "option3": "They glow in the dark",
+    "option4": "They separate into rainbow stripes",
+    "ans": 2,
+    "definition": "Because paint pigments absorb light, mixing red, yellow, and blue absorbs most wavelengths and creates a dark brownish or muddy gray tone."
+  },
+  {
+    "question": "What craft uses a carved rubber, foam, or potato block dipped in ink to press repeated designs onto paper or cloth?",
+    "option1": "Oil painting",
+    "option2": "Glassblowing",
+    "option3": "Printmaking (stamping)",
+    "option4": "Pottery",
+    "ans": 3,
+    "definition": "Printmaking lets artists ink a carved surface once and press multiple matching copies—even books and posters began with printmaking!"
+  },
+  {
+    "question": "What traditional fabric-dyeing art ties rubber bands around white cloth before dipping it in colorful dyes?",
+    "option1": "Fresco",
+    "option2": "Cross-hatching",
+    "option3": "Mosaic",
+    "option4": "Tie-dye",
+    "ans": 4,
+    "definition": "Tightly tied areas resist the dye, leaving bursts of white spirals, stripes, and starbursts when untied."
+  },
+  {
+    "question": "Which art movement used tiny dots of pure unmixed paint placed side by side so the viewer's eye blends them from afar?",
+    "option1": "Pointillism",
+    "option2": "Origami",
+    "option3": "Cubism",
+    "option4": "Minimalism",
+    "ans": 1,
+    "definition": "Georges Seurat pioneered Pointillism in paintings like 'A Sunday Afternoon on the Island of La Grande Jatte.'"
+  },
+  {
+    "question": "Which Dutch painter created 'Girl with a Pearl Earring' and was a master of soft indoor window light?",
+    "option1": "Andy Warhol",
+    "option2": "Johannes Vermeer",
+    "option3": "Pablo Picasso",
+    "option4": "Jackson Pollock",
+    "ans": 2,
+    "definition": "Johannes Vermeer painted luminous everyday scenes illuminated by gentle daylight streaming through a side window."
+  },
+  {
+    "question": "Which American abstract artist became famous for 'action painting,' dripping and splattering paint onto giant floor canvases?",
+    "option1": "Claude Monet",
+    "option2": "Leonardo da Vinci",
+    "option3": "Jackson Pollock",
+    "option4": "Johannes Vermeer",
+    "ans": 3,
+    "definition": "Jackson Pollock danced around huge canvases laid on the floor, flinging rhythmic webs of paint with sticks and brushes."
+  },
+  {
+    "question": "What geometric art style is famous in traditional Islamic architecture, featuring repeating stars, polygons, and floral arabesques?",
+    "option1": "Cave painting",
+    "option2": "Action painting",
+    "option3": "Pop Art",
+    "option4": "Islamic geometric pattern art",
+    "ans": 4,
+    "definition": "Artists across Muslim civilizations used compasses and rulers to weave intricate symmetrical stars and tessellations across tiles and wood."
+  },
+  {
+    "question": "What is a 'tessellation' in art and math?",
+    "option1": "A pattern of shapes that fit together edge-to-edge with no gaps or overlaps",
+    "option2": "A wooden sculpture of an animal",
+    "option3": "A bright yellow neon sign",
+    "option4": "A torn piece of wet watercolor paper",
+    "ans": 1,
+    "definition": "Honeycombs, brick walls, and M.C. Escher's interlocking lizard drawings are famous examples of tessellations!"
+  },
+  {
+    "question": "Where are some of the oldest known human paintings—showing bison, horses, and handprints—found?",
+    "option1": "Inside modern skyscrapers",
+    "option2": "On ancient cave walls (such as Lascaux in France and Altamira in Spain)",
+    "option3": "In 20th-century comic books",
+    "option4": "On plastic lunchboxes",
+    "ans": 2,
+    "definition": "Prehistoric artists ground ochre, charcoal, and earth pigments to paint vivid animals on cave walls more than 15,000 years ago."
+  },
+  {
+    "question": "What natural gemstone shares its name with a deep rich blue-green color?",
+    "option1": "Amber",
+    "option2": "Onyx",
+    "option3": "Turquoise",
+    "option4": "Ruby",
+    "ans": 3,
+    "definition": "Turquoise is an opaque blue-green mineral treasured for jewelry and named for its vibrant ocean hue."
+  },
+  {
+    "question": "Which deep bright red color shares its name with a precious gemstone?",
+    "option1": "Amethyst",
+    "option2": "Emerald",
+    "option3": "Sapphire",
+    "option4": "Ruby",
+    "ans": 4,
+    "definition": "Rubies are glowing red gemstones, while emeralds are green, sapphires are blue, and amethysts are purple."
+  },
+  {
+    "question": "Which vivid green color shares its name with a sparkling green gemstone?",
+    "option1": "Emerald",
+    "option2": "Cobalt",
+    "option3": "Crimson",
+    "option4": "Indigo",
+    "ans": 1,
+    "definition": "Emerald green gets its name from the rare green emerald crystal."
+  },
+  {
+    "question": "Which pale yellow-orange pastel color is named after a fuzzy sweet summer fruit?",
+    "option1": "Charcoal",
+    "option2": "Peach",
+    "option3": "Slate",
+    "option4": "Navy",
+    "ans": 2,
+    "definition": "Soft pinkish-orange peach tones often appear in sunsets, blossoms, and pastel palettes."
+  },
+  {
+    "question": "Which soft light purple color is named after a sweet-smelling purple garden flower?",
+    "option1": "Maroon",
+    "option2": "Mustard",
+    "option3": "Lavender",
+    "option4": "Olive",
+    "ans": 3,
+    "definition": "Lavender is a pale, calming tint of violet named after fragrant lavender blossoms."
+  },
+  {
+    "question": "Why do school art rooms encourage keeping brushes resting upright with bristles UP after washing?",
+    "option1": "To sharpen the wooden tip",
+    "option2": "So water stays trapped inside the wooden handle",
+    "option3": "To make the paint dry inside the bristles",
+    "option4": "So the bristles keep their neat pointed shape and do not bend permanently",
+    "ans": 4,
+    "definition": "Leaving brushes standing tip-down in water jars bends bristles sideways and loosens the glue holding the handle."
+  },
+  {
+    "question": "What is the metal band wrapping around a paintbrush that holds the bristles onto the wooden handle called?",
+    "option1": "The ferrule",
+    "option2": "The easel",
+    "option3": "The chisel",
+    "option4": "The canvas",
+    "ans": 1,
+    "definition": "A paintbrush has three main parts: the wooden handle, the metal ferrule, and the soft bristles (tuft)."
+  },
+  {
+    "question": "What kind of drawing paper has a slightly rough, bumpy tooth that grabs chalk pastel and pencil graphite well?",
+    "option1": "Shiny wax paper",
+    "option2": "Textured paper (tooth)",
+    "option3": "Plastic wrap",
+    "option4": "Aluminum foil",
+    "ans": 2,
+    "definition": "Artists call tiny paper bumps 'tooth'—smooth paper works great for markers, while textured paper holds charcoal and watercolor."
+  },
+  {
+    "question": "What happens when an artist paints a 'wash' in watercolor?",
+    "option1": "Scrubbing the painting with soap",
+    "option2": "Drawing tiny dots with a pen",
+    "option3": "Brushing watery diluted paint smoothly across a large area such as a sky or ocean",
+    "option4": "Scraping thick clay off a table",
+    "ans": 3,
+    "definition": "A flat or graded watercolor wash lays down an even, glowing layer of color for backgrounds."
+  },
+  {
+    "question": "What happens when you paint wet watercolor onto paper that you already brushed with clean water?",
+    "option1": "The paint freezes into ice",
+    "option2": "The brush bristles fall off",
+    "option3": "Sharp ruler-straight dry lines appear",
+    "option4": "Wet-on-wet technique—the colors bloom softly with fuzzy edges",
+    "ans": 4,
+    "definition": "Wet-on-wet lets colors swirl and feather together effortlessly—perfect for fluffy clouds or soft flower petals."
+  },
+  {
+    "question": "In pottery, what thick muddy mixture of clay and water works like 'glue' to join two clay pieces together?",
+    "option1": "Slip",
+    "option2": "Pastel",
+    "option3": "Turpentine",
+    "option4": "Gesso",
+    "ans": 1,
+    "definition": "Potters scratch (score) both clay edges and brush on creamy clay slip so handles and ears stick securely."
+  },
+  {
+    "question": "What is the 'pinch pot' method when sculpting clay by hand?",
+    "option1": "Cutting flat clay pancakes with a knife",
+    "option2": "Pushing your thumb into a ball of clay and gently pinching the walls upward into a bowl",
+    "option3": "Rolling long snakes of clay into coils",
+    "option4": "Spinning clay on an electric wheel",
+    "ans": 2,
+    "definition": "Pinch pots are the simplest, oldest hand-building pottery method—great for making small cups and bowls."
+  },
+  {
+    "question": "What shiny glassy liquid do potters brush onto baked clay before a second kiln firing to make it waterproof and colorful?",
+    "option1": "Glue stick",
+    "option2": "Crayon wax",
+    "option3": "Glaze",
+    "option4": "Chalk dust",
+    "ans": 3,
+    "definition": "During the second kiln firing, glaze melts into a smooth, glass-like colorful coating so cups can safely hold water."
+  },
+  {
+    "question": "What is a 'muralist'?",
+    "option1": "An architect who builds bridges",
+    "option2": "A musician who plays only drums",
+    "option3": "A baker who decorates tiny cupcakes",
+    "option4": "An artist who designs and paints large-scale artworks directly on walls or ceilings",
+    "ans": 4,
+    "definition": "Famous muralists like Diego Rivera and Sadequain painted giant storytelling walls for whole communities."
+  },
+  {
+    "question": "Which art term describes making one part of an artwork stand out as the main center of attention?",
+    "option1": "Focal point (emphasis)",
+    "option2": "Symmetry",
+    "option3": "Background noise",
+    "option4": "Negative space",
+    "ans": 1,
+    "definition": "Artists use bright color, strong contrast, or leading lines to draw your eyes straight to the focal point."
+  },
+  {
+    "question": "What are 'overlapping' shapes used for in a drawing?",
+    "option1": "Making every object look flat and glued together",
+    "option2": "Placing one object partially in front of another to show depth and closeness",
+    "option3": "Turning warm colors cool",
+    "option4": "Erasing the whole page",
+    "ans": 2,
+    "definition": "When a tree overlaps part of a distant hill, our brain instantly understands the tree is closer to us."
+  },
+  {
+    "question": "In art class, what does 'primary' vs 'secondary' vs 'tertiary' tell us on a 12-part color wheel?",
+    "option1": "Which grade level is allowed to use it",
+    "option2": "How expensive the paint tube is",
+    "option3": "How many mixing steps away each color sits from red, yellow, and blue",
+    "option4": "How wet the paint is",
+    "ans": 3,
+    "definition": "The 12-hue wheel has 3 primaries, 3 secondaries, and 6 tertiaries arranged neatly in a rainbow circle."
+  },
+  {
+    "question": "What happens if you place bright yellow next to dark purple in a poster design?",
+    "option1": "They both turn gray immediately",
+    "option2": "They clash into solid black",
+    "option3": "They become completely invisible",
+    "option4": "They create high contrast, making lettering or shapes super easy to read from afar",
+    "ans": 4,
+    "definition": "Lightness contrast plus complementary hues make signs, book covers, and posters clear and eye-catching."
+  },
+  {
+    "question": "Which drawing tool comes in grades like 2H (hard, light line) and 6B (soft, dark, smudgy line)?",
+    "option1": "Graphite drawing pencils",
+    "option2": "Paint rollers",
+    "option3": "Plastic markers",
+    "option4": "Crayons",
+    "ans": 1,
+    "definition": "'H' stands for hard graphite (light crisp lines for sketching) and 'B' stands for black/soft graphite (dark rich shading)."
+  },
+  {
+    "question": "What is a 'blind contour drawing' exercise that art teachers love?",
+    "option1": "Painting with your eyes shut tight in a dark closet",
+    "option2": "Drawing the outline of an object in one continuous line while looking ONLY at the object, not your paper",
+    "option3": "Tracing a photograph with tracing paper",
+    "option4": "Coloring inside a printed coloring book",
+    "ans": 2,
+    "definition": "Blind contour drawing trains your eyes and hand to observe real shapes carefully instead of guessing from memory."
+  },
+  {
+    "question": "What is 'origami paper' (kami) usually shaped like before you begin folding?",
+    "option1": "A star",
+    "option2": "A long circle",
+    "option3": "An exact square",
+    "option4": "A three-sided triangle",
+    "ans": 3,
+    "definition": "Traditional origami starts with a crisp, flat square sheet colored on one or both sides."
+  },
+  {
+    "question": "What iconic origami figure is folded as a worldwide symbol of peace and hope?",
+    "option1": "The clay brick",
+    "option2": "The cardboard box",
+    "option3": "The paper airplane only",
+    "option4": "The paper crane",
+    "ans": 4,
+    "definition": "Inspired by Sadako Sasaki in Hiroshima, folding paper cranes became an international emblem of peace."
+  },
+  {
+    "question": "Which art museum in Paris, France, features a famous glass pyramid entrance and houses the Mona Lisa?",
+    "option1": "The Louvre",
+    "option2": "The Guggenheim",
+    "option3": "The Prado",
+    "option4": "The British Museum",
+    "ans": 1,
+    "definition": "The Louvre is the world's most visited art museum, displaying thousands of paintings and sculptures across history."
+  },
+  {
+    "question": "What is a 'gallery' or 'art museum'?",
+    "option1": "A factory that melts crayons",
+    "option2": "A space where paintings, sculptures, photos, and crafts are preserved and displayed for people to enjoy",
+    "option3": "A store that sells only hammers",
+    "option4": "An indoor basketball gym",
+    "ans": 2,
+    "definition": "Art museums protect priceless cultural treasures and let kids and adults discover creative ideas from every era."
+  },
+  {
+    "question": "What is 'stained glass' art often seen in historic windows?",
+    "option1": "Dirty kitchen windows painted with mud",
+    "option2": "Chalk drawings on sidewalks",
+    "option3": "Colored glass pieces fitted together with thin metal strips so sunlight glows through like jewels",
+    "option4": "Frosted plastic bags taped to doors",
+    "ans": 3,
+    "definition": "When sunlight shines through stained glass windows, brilliant ruby, sapphire, and gold patterns dance across the floor."
+  },
+  {
+    "question": "What traditional sidewalk art uses colored sticks on concrete pavement and washes safely away in the next rain?",
+    "option1": "Oil painting",
+    "option2": "Marble carving",
+    "option3": "Metal welding",
+    "option4": "Sidewalk chalk art",
+    "ans": 4,
+    "definition": "Temporary sidewalk chalk turns driveways and parks into bright outdoor galleries for everyone walking by."
+  },
+  {
+    "question": "What is 'architecture' as a visual art?",
+    "option1": "Designing buildings, bridges, and spaces that are both sturdy and beautiful to live in",
+    "option2": "Carving tiny erasers",
+    "option3": "Mixing watercolor skies",
+    "option4": "Folding tiny paper frogs",
+    "ans": 1,
+    "definition": "Architects blend engineering math with artistic shapes, light, and materials to craft homes, schools, and monuments."
+  },
+  {
+    "question": "Which art material is made from natural wax mixed with colored pigment and wrapped in paper sleeves for kids?",
+    "option1": "Oil paint tubes",
+    "option2": "Wax crayons",
+    "option3": "Charcoal sticks",
+    "option4": "Liquid glue",
+    "ans": 2,
+    "definition": "Crayons are non-toxic, easy to hold, and great for layering colors and wax-resist art projects!"
+  },
+  {
+    "question": "Why do artists paint white 'highlights' on curved apples, bubbles, or shiny glass jars?",
+    "option1": "Because they ran out of red paint",
+    "option2": "To cover up torn paper holes",
+    "option3": "To show where light reflects brightest, making flat 2D shapes look round and 3D",
+    "option4": "To flatten the picture",
+    "ans": 3,
+    "definition": "Pairing a bright highlight on the sunny side with a soft shadow on the opposite side gives objects realistic volume."
+  },
+  {
+    "question": "What is a 'color palette' when talking about a whole painting or movie?",
+    "option1": "The paintbrush bristles",
+    "option2": "The price tag on the frame",
+    "option3": "Only the wooden board with a thumbhole",
+    "option4": "The specific group of matching colors an artist chooses to set the mood",
+    "ans": 4,
+    "definition": "A calm snowy scene might use a cool blue-and-white color palette, while a festival poster uses warm vibrant hues."
+  },
+  {
+    "question": "Which famous painting style from South Asia (Pakistan & India) decorates buses, rickshaws, and trucks with vibrant flowers, peacocks, and poetry?",
+    "option1": "Truck art (Pakistani folk vehicle art)",
+    "option2": "Minimalism",
+    "option3": "Cave painting",
+    "option4": "Pointillism",
+    "ans": 1,
+    "definition": "Pakistani truck art turns everyday cargo trucks into rolling kaleidoscopes of hand-painted calligraphy, mirrors, and bright florals."
+  },
+  {
+    "question": "What does 'collage' artist Eric Carle famously create before cutting out caterpillars and animals for children's books?",
+    "option1": "Clay bricks",
+    "option2": "Hand-painted sheets of textured tissue paper",
+    "option3": "Digital 3D video games",
+    "option4": "Carved marble blocks",
+    "ans": 2,
+    "definition": "Eric Carle painted colorful patterns onto thin tissue paper, then cut and layered the shapes to illustrate 'The Very Hungry Caterpillar.'"
+  },
+  {
+    "question": "What do you call a quick drawing of a person made with simple lines showing action and pose?",
+    "option1": "A woodblock print",
+    "option2": "A still life",
+    "option3": "A gesture drawing (or stick-figure action sketch)",
+    "option4": "A mosaic tile",
+    "ans": 3,
+    "definition": "Gesture drawings take 30 to 60 seconds and capture lively movement like running, leaping, or dancing."
+  },
+  {
+    "question": "Why is cleaning your paint water jar often important when painting with watercolors?",
+    "option1": "Clean water turns paper into cardboard",
+    "option2": "Dirty water dries too fast",
+    "option3": "Clean water erases black ink",
+    "option4": "Dirty muddy water dulls bright yellow and light colors on your paper",
+    "ans": 4,
+    "definition": "Many watercolorists keep two jars of water—one for rinsing dirty brushes and one clean jar for mixing fresh bright hues!"
+  },
+  {
+    "question": "What is 'impasto' in painting?",
+    "option1": "Applying paint so thickly with a brush or palette knife that the brushstrokes stand up in 3D ridges",
+    "option2": "Painting only inside dark caves",
+    "option3": "Thinning paint until it looks like water",
+    "option4": "Drawing with a ruler and compass",
+    "ans": 1,
+    "definition": "Vincent van Gogh famously used impasto strokes so his swirling skies had real bumpy texture you can see from the side."
+  },
+  {
+    "question": "Which color sits between red and purple on the color wheel and looks like bright berries?",
+    "option1": "Chartreuse",
+    "option2": "Magenta (red-violet)",
+    "option3": "Teal",
+    "option4": "Amber",
+    "ans": 2,
+    "definition": "Magenta is a vivid tertiary hue blending red and violet, also used as one of the main inks in color printers!"
+  },
+  {
+    "question": "Which three ink colors (plus black) do modern color printers mix on white paper?",
+    "option1": "Red, green, and purple",
+    "option2": "Orange, brown, and silver",
+    "option3": "Cyan, magenta, and yellow (CMYK)",
+    "option4": "Pink, navy, and gold",
+    "ans": 3,
+    "definition": "Printers layer tiny dots of Cyan (sky blue), Magenta, Yellow, and Black (Key) to print colorful books and photos."
+  },
+  {
+    "question": "What do artists call a rough little thumbnail-sized sketch used to test layout ideas before drawing full size?",
+    "option1": "A collage border",
+    "option2": "A giant mural",
+    "option3": "A color wheel",
+    "option4": "A thumbnail sketch",
+    "ans": 4,
+    "definition": "Thumbnail sketches are tiny, fast boxes—no bigger than a sticky note—that help artists pick their strongest composition."
+  },
+  {
+    "question": "What is a 'seascape' painting?",
+    "option1": "An artwork focused on ocean waves, beaches, sailboats, or rocky coastlines",
+    "option2": "A portrait of a famous chef",
+    "option3": "A clay statue of a horse",
+    "option4": "A drawing of kitchen fruit",
+    "ans": 1,
+    "definition": "A seascape captures the movement, light, and mood of the sea and sky."
+  },
+  {
+    "question": "What is a 'cityscape' artwork?",
+    "option1": "A clay bowl",
+    "option2": "A picture showing city streets, bridges, skylines, and bustling buildings",
+    "option3": "A painting of desert sand dunes",
+    "option4": "A close-up drawing of a butterfly wing",
+    "ans": 2,
+    "definition": "Cityscapes celebrate urban architecture, streetlights, buses, and skylines."
+  },
+  {
+    "question": "What craft uses colorful yarn and a hooked needle or knitting needles to make scarves, hats, and blankets?",
+    "option1": "Woodblock printing",
+    "option2": "Origami folding",
+    "option3": "Crocheting or knitting",
+    "option4": "Stone carving",
+    "ans": 3,
+    "definition": "Crocheting uses one hooked needle while knitting uses two pointed needles to loop yarn into warm textiles."
+  },
+  {
+    "question": "What is 'pottery'?",
+    "option1": "Folding shiny squares of foil",
+    "option2": "Painting murals with spray cans",
+    "option3": "Carving ice blocks",
+    "option4": "The craft of shaping clay into useful or decorative vessels like bowls, mugs, and vases",
+    "ans": 4,
+    "definition": "Archaeologists study ancient pottery shards to learn how people cooked, traded, and decorated thousands of years ago."
+  },
+  {
+    "question": "Which famous Renaissance artist painted 'The Last Supper' and filled notebooks with flying-machine sketches?",
+    "option1": "Leonardo da Vinci",
+    "option2": "Claude Monet",
+    "option3": "Jackson Pollock",
+    "option4": "Andy Warhol",
+    "ans": 1,
+    "definition": "Leonardo da Vinci was both a brilliant painter and an inventor who studied birds, water currents, and human anatomy."
+  },
+  {
+    "question": "Which bright warm color is associated with caution signs, school buses, and sunny daffodils?",
+    "option1": "Charcoal",
+    "option2": "Yellow",
+    "option3": "Indigo",
+    "option4": "Teal",
+    "ans": 2,
+    "definition": "Bright yellow stands out fastest to the human eye, making it ideal for joyful sunflowers and high-visibility safety signs."
+  },
+  {
+    "question": "What tool helps artists draw perfectly straight lines and measure exact centimeters?",
+    "option1": "A potter's rib",
+    "option2": "A sponge",
+    "option3": "A ruler",
+    "option4": "A kneaded eraser",
+    "ans": 3,
+    "definition": "Rulers keep perspective horizon lines, comic panels, and geometric borders crisp and straight."
+  },
+  {
+    "question": "What tool with two hinged legs (one sharp point and one pencil) draws neat exact circles?",
+    "option1": "A palette knife",
+    "option2": "A paintbrush",
+    "option3": "A brayer roller",
+    "option4": "A drawing compass",
+    "ans": 4,
+    "definition": "Geometers and Islamic pattern artists rely on a compass to swing smooth circles and divide stars evenly."
+  },
+  {
+    "question": "What is 'rubbing' (frottage) in elementary art?",
+    "option1": "Placing paper over a bumpy leaf, coin, or bark and rubbing sideways with an unwrapped crayon to copy the texture",
+    "option2": "Rolling clay into snakes",
+    "option3": "Cutting snowflakes with scissors",
+    "option4": "Washing watercolor paper in a sink",
+    "ans": 1,
+    "definition": "Texture rubbings magically reveal the hidden veins of leaves and patterns of tree bark on paper!"
+  },
+  {
+    "question": "Why do water-based paints like tempera and watercolor dry faster when painted in thin layers?",
+    "option1": "Because brushes contain glue",
+    "option2": "Because the water evaporates quickly into the air and soaks slightly into paper",
+    "option3": "Because colors freeze in room air",
+    "option4": "Because sunlight turns water into wax",
+    "ans": 2,
+    "definition": "Thin washes dry in minutes so you can safely layer crisp details on top without colors turning muddy."
+  },
+  {
+    "question": "What is 'silhouette' art traditionally cut from in paper crafts?",
+    "option1": "Clear plastic wrap",
+    "option2": "Thick wooden planks",
+    "option3": "Solid black paper mounted against a crisp white or bright background",
+    "option4": "Heavy wet clay slabs",
+    "ans": 3,
+    "definition": "Before photography existed, silhouette artists snipped black paper portraits of profiles in minutes!"
+  },
+  {
+    "question": "Which cool bluish-purple hue sits between blue and violet in the rainbow (the 'I' in ROYGBIV)?",
+    "option1": "Coral",
+    "option2": "Amber",
+    "option3": "Olive",
+    "option4": "Indigo",
+    "ans": 4,
+    "definition": "Indigo is a deep midnight blue-violet color historically made as a prized natural dye from indigofera plants."
+  },
+  {
+    "question": "What happens when you paint a bright warm color in the center of a picture surrounded by cool blues and grays?",
+    "option1": "The warm color seems to pop forward right toward the viewer",
+    "option2": "The picture turns completely black and white",
+    "option3": "The warm color disappears completely",
+    "option4": "Cool colors melt the paper",
+    "ans": 1,
+    "definition": "Warm colors naturally appear to advance forward while cool colors recede gently into the background!"
+  },
+  {
+    "question": "When painting, what color is created by mixing Red + Yellow?",
+    "option1": "Green",
+    "option2": "Orange",
+    "option3": "Peach",
+    "option4": "Maroon (Dark Red)",
+    "ans": 2,
+    "definition": "Mixing Red + Yellow produces Orange, a secondary—Warm bright color seen in tangerines and pumpkins."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Orange?",
+    "option1": "Blue + White",
+    "option2": "Red + Purple",
+    "option3": "Red + Yellow",
+    "option4": "Red + Blue",
+    "ans": 3,
+    "definition": "Red + Yellow blends to create Orange (secondary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Blue + Yellow?",
+    "option1": "Brown",
+    "option2": "Pink",
+    "option3": "Navy Blue",
+    "option4": "Green",
+    "ans": 4,
+    "definition": "Mixing Blue + Yellow produces Green, a secondary—Cool refreshing color seen in leaves and emeralds."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Green?",
+    "option1": "Blue + Yellow",
+    "option2": "Blue + White",
+    "option3": "Orange + White",
+    "option4": "Purple + White",
+    "ans": 1,
+    "definition": "Blue + Yellow blends to create Green (secondary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Red + Blue?",
+    "option1": "Peach",
+    "option2": "Purple",
+    "option3": "Lavender",
+    "option4": "Sky Blue (Light Blue)",
+    "ans": 2,
+    "definition": "Mixing Red + Blue produces Purple, a secondary—Rich royal color seen in grapes and lavender."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Purple?",
+    "option1": "Black + White",
+    "option2": "Yellow + Orange",
+    "option3": "Red + Blue",
+    "option4": "Blue + Black",
+    "ans": 3,
+    "definition": "Red + Blue blends to create Purple (secondary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Red + White?",
+    "option1": "Yellow-Orange (Amber)",
+    "option2": "Orange",
+    "option3": "Gray",
+    "option4": "Pink",
+    "ans": 4,
+    "definition": "Mixing Red + White produces Pink, a tint—Soft light tint seen in cherry blossoms and flamingos."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Pink?",
+    "option1": "Red + White",
+    "option2": "Green + White",
+    "option3": "Red + Green (in small equal amounts)",
+    "option4": "Blue + Purple",
+    "ans": 1,
+    "definition": "Red + White blends to create Pink (tint)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Blue + White?",
+    "option1": "Pink",
+    "option2": "Sky Blue (Light Blue)",
+    "option3": "Mint Green",
+    "option4": "Yellow-Orange (Amber)",
+    "ans": 2,
+    "definition": "Mixing Blue + White produces Sky Blue (Light Blue), a tint—Airy pastel tint seen on clear daytime skies."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Sky Blue (Light Blue)?",
+    "option1": "Red + White",
+    "option2": "Black + White",
+    "option3": "Blue + White",
+    "option4": "Red + Green (in small equal amounts)",
+    "ans": 3,
+    "definition": "Blue + White blends to create Sky Blue (Light Blue) (tint)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Green + White?",
+    "option1": "Yellow-Orange (Amber)",
+    "option2": "Orange",
+    "option3": "Purple",
+    "option4": "Mint Green",
+    "ans": 4,
+    "definition": "Mixing Green + White produces Mint Green, a tint—Cool pale green tint."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Mint Green?",
+    "option1": "Green + White",
+    "option2": "Blue + Black",
+    "option3": "Red + Green (in small equal amounts)",
+    "option4": "Yellow + Green",
+    "ans": 1,
+    "definition": "Green + White blends to create Mint Green (tint)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Black + White?",
+    "option1": "Pink",
+    "option2": "Gray",
+    "option3": "Peach",
+    "option4": "Navy Blue",
+    "ans": 2,
+    "definition": "Mixing Black + White produces Gray, a neutral tint/shade—Balanced neutral color seen in storm clouds and pebbles."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Gray?",
+    "option1": "Purple + White",
+    "option2": "Red + White",
+    "option3": "Black + White",
+    "option4": "Red + Orange",
+    "ans": 3,
+    "definition": "Black + White blends to create Gray (neutral tint/shade)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Red + Black?",
+    "option1": "Gray",
+    "option2": "Yellow-Green (Chartreuse)",
+    "option3": "Blue-Violet (Indigo)",
+    "option4": "Maroon (Dark Red)",
+    "ans": 4,
+    "definition": "Mixing Red + Black produces Maroon (Dark Red), a shade—Deep dark red shade."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Maroon (Dark Red)?",
+    "option1": "Red + Black",
+    "option2": "Blue + Black",
+    "option3": "Red + White",
+    "option4": "Purple + White",
+    "ans": 1,
+    "definition": "Red + Black blends to create Maroon (Dark Red) (shade)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Blue + Black?",
+    "option1": "Blue-Violet (Indigo)",
+    "option2": "Navy Blue",
+    "option3": "Purple",
+    "option4": "Pink",
+    "ans": 2,
+    "definition": "Mixing Blue + Black produces Navy Blue, a shade—Deep midnight-like dark blue shade."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Navy Blue?",
+    "option1": "Red + Green (in small equal amounts)",
+    "option2": "Orange + White",
+    "option3": "Blue + Black",
+    "option4": "Red + Purple",
+    "ans": 3,
+    "definition": "Blue + Black blends to create Navy Blue (shade)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Yellow + Orange?",
+    "option1": "Pink",
+    "option2": "Maroon (Dark Red)",
+    "option3": "Mint Green",
+    "option4": "Yellow-Orange (Amber)",
+    "ans": 4,
+    "definition": "Mixing Yellow + Orange produces Yellow-Orange (Amber), a tertiary—Warm golden marigold hue."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Yellow-Orange (Amber)?",
+    "option1": "Yellow + Orange",
+    "option2": "Purple + White",
+    "option3": "Red + Blue",
+    "option4": "Blue + Black",
+    "ans": 1,
+    "definition": "Yellow + Orange blends to create Yellow-Orange (Amber) (tertiary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Red + Orange?",
+    "option1": "Sky Blue (Light Blue)",
+    "option2": "Red-Orange (Vermilion)",
+    "option3": "Peach",
+    "option4": "Gray",
+    "ans": 2,
+    "definition": "Mixing Red + Orange produces Red-Orange (Vermilion), a tertiary—Fiery coral-tomato hue."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Red-Orange (Vermilion)?",
+    "option1": "Blue + Yellow",
+    "option2": "Yellow + Green",
+    "option3": "Red + Orange",
+    "option4": "Red + White",
+    "ans": 3,
+    "definition": "Red + Orange blends to create Red-Orange (Vermilion) (tertiary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Blue + Green?",
+    "option1": "Maroon (Dark Red)",
+    "option2": "Green",
+    "option3": "Gray",
+    "option4": "Blue-Green (Teal/Turquoise)",
+    "ans": 4,
+    "definition": "Mixing Blue + Green produces Blue-Green (Teal/Turquoise), a tertiary—Tropical ocean-water hue."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Blue-Green (Teal/Turquoise)?",
+    "option1": "Blue + Green",
+    "option2": "Blue + Black",
+    "option3": "Yellow + Orange",
+    "option4": "Red + White",
+    "ans": 1,
+    "definition": "Blue + Green blends to create Blue-Green (Teal/Turquoise) (tertiary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Yellow + Green?",
+    "option1": "Red-Violet (Magenta)",
+    "option2": "Yellow-Green (Chartreuse)",
+    "option3": "Yellow-Orange (Amber)",
+    "option4": "Purple",
+    "ans": 2,
+    "definition": "Mixing Yellow + Green produces Yellow-Green (Chartreuse), a tertiary—Fresh lime-like spring leaf hue."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Yellow-Green (Chartreuse)?",
+    "option1": "Orange + White",
+    "option2": "Red + Green (in small equal amounts)",
+    "option3": "Yellow + Green",
+    "option4": "Red + Orange",
+    "ans": 3,
+    "definition": "Yellow + Green blends to create Yellow-Green (Chartreuse) (tertiary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Blue + Purple?",
+    "option1": "Orange",
+    "option2": "Navy Blue",
+    "option3": "Mint Green",
+    "option4": "Blue-Violet (Indigo)",
+    "ans": 4,
+    "definition": "Mixing Blue + Purple produces Blue-Violet (Indigo), a tertiary—Deep twilight sky hue."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Blue-Violet (Indigo)?",
+    "option1": "Blue + Purple",
+    "option2": "Purple + White",
+    "option3": "Red + Blue",
+    "option4": "Blue + White",
+    "ans": 1,
+    "definition": "Blue + Purple blends to create Blue-Violet (Indigo) (tertiary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Red + Purple?",
+    "option1": "Yellow-Green (Chartreuse)",
+    "option2": "Red-Violet (Magenta)",
+    "option3": "Brown",
+    "option4": "Purple",
+    "ans": 2,
+    "definition": "Mixing Red + Purple produces Red-Violet (Magenta), a tertiary—Vivid berry-plum hue."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Red-Violet (Magenta)?",
+    "option1": "Red + Orange",
+    "option2": "Blue + White",
+    "option3": "Red + Purple",
+    "option4": "Blue + Yellow",
+    "ans": 3,
+    "definition": "Red + Purple blends to create Red-Violet (Magenta) (tertiary)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Orange + White?",
+    "option1": "Brown",
+    "option2": "Purple",
+    "option3": "Green",
+    "option4": "Peach",
+    "ans": 4,
+    "definition": "Mixing Orange + White produces Peach, a tint—Gentle warm pastel color."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Peach?",
+    "option1": "Orange + White",
+    "option2": "Red + Orange",
+    "option3": "Yellow + Green",
+    "option4": "Blue + Purple",
+    "ans": 1,
+    "definition": "Orange + White blends to create Peach (tint)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Purple + White?",
+    "option1": "Orange",
+    "option2": "Lavender",
+    "option3": "Yellow-Orange (Amber)",
+    "option4": "Brown",
+    "ans": 2,
+    "definition": "Mixing Purple + White produces Lavender, a tint—Soft dreamy flower-like tint."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Lavender?",
+    "option1": "Orange + White",
+    "option2": "Yellow + Green",
+    "option3": "Purple + White",
+    "option4": "Blue + Yellow",
+    "ans": 3,
+    "definition": "Purple + White blends to create Lavender (tint)."
+  },
+  {
+    "question": "When painting, what color is created by mixing Red + Green (in small equal amounts)?",
+    "option1": "Blue-Green (Teal/Turquoise)",
+    "option2": "Navy Blue",
+    "option3": "Yellow-Green (Chartreuse)",
+    "option4": "Brown",
+    "ans": 4,
+    "definition": "Mixing Red + Green (in small equal amounts) produces Brown, a neutral earth tone—Mixing opposite complementary paints creates earthy browns."
+  },
+  {
+    "question": "Which two paint colors do artists mix together to make Brown?",
+    "option1": "Red + Green (in small equal amounts)",
+    "option2": "Red + Black",
+    "option3": "Blue + White",
+    "option4": "Orange + White",
+    "ans": 1,
+    "definition": "Red + Green (in small equal amounts) blends to create Brown (neutral earth tone)."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of an Easel?",
+    "option1": "Tracing or dabbing paint through a cut-out template to repeat neat shapes or letters",
+    "option2": "Holding a canvas or drawing board upright while an artist works",
+    "option3": "Drawing expressive dark lines and dramatic smoky shadows",
+    "option4": "Weaving yarn or thread over and under to make tapestries, scarves, and cloth",
+    "ans": 2,
+    "definition": "Artists use Easel (studio furniture) for holding a canvas or drawing board upright while an artist works; it often made of hinged wood or lightweight aluminum."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it often made of hinged wood or lightweight aluminum?",
+    "option1": "Calligraphy Nib Pen",
+    "option2": "Kiln",
+    "option3": "Easel",
+    "option4": "Oil Pastel",
+    "ans": 3,
+    "definition": "Easel is a studio furniture that often made of hinged wood or lightweight aluminum."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Paint Palette?",
+    "option1": "Baking clay creations at over 1,000 degrees Celsius into durable ceramic",
+    "option2": "Blending rich, slow-drying colors smoothly over days or weeks",
+    "option3": "Scooping, mixing, and spreading thick textured paint onto a canvas",
+    "option4": "Holding separate blobs of paint and providing space to mix new colors",
+    "ans": 4,
+    "definition": "Artists use Paint Palette (mixing surface) for holding separate blobs of paint and providing space to mix new colors; it traditionally shaped like a kidney bean with a thumbhole."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it traditionally shaped like a kidney bean with a thumbhole?",
+    "option1": "Paint Palette",
+    "option2": "Stencil",
+    "option3": "Chalk Pastel",
+    "option4": "Kneaded Eraser",
+    "ans": 1,
+    "definition": "Paint Palette is a mixing surface that traditionally shaped like a kidney bean with a thumbhole."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of Watercolor Paint?",
+    "option1": "Collecting daily drawings, color notes, and visual ideas in one bound book",
+    "option2": "Creating soft, transparent layers of color activated with water",
+    "option3": "Drawing expressive dark lines and dramatic smoky shadows",
+    "option4": "Creating thick downstrokes and thin upstrokes in decorative lettering",
+    "ans": 2,
+    "definition": "Artists use Watercolor Paint (paint medium) for creating soft, transparent layers of color activated with water; it allows white paper underneath to glow through each wash."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it allows white paper underneath to glow through each wash?",
+    "option1": "Acrylic Paint",
+    "option2": "Oil Paint",
+    "option3": "Watercolor Paint",
+    "option4": "Sketchbook",
+    "ans": 3,
+    "definition": "Watercolor Paint is a paint medium that allows white paper underneath to glow through each wash."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of Acrylic Paint?",
+    "option1": "Rolling an even thin layer of ink across a carved block for printmaking",
+    "option2": "Blending rich, slow-drying colors smoothly over days or weeks",
+    "option3": "Lifting graphite or charcoal gently without tearing paper or leaving crumbs",
+    "option4": "Painting bold, fast-drying colors that become water-resistant when dry",
+    "ans": 4,
+    "definition": "Artists use Acrylic Paint (paint medium) for painting bold, fast-drying colors that become water-resistant when dry; it cleans off brushes with soap and water before drying."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it cleans off brushes with soap and water before drying?",
+    "option1": "Acrylic Paint",
+    "option2": "Oil Paint",
+    "option3": "Paint Palette",
+    "option4": "Kneaded Eraser",
+    "ans": 1,
+    "definition": "Acrylic Paint is a paint medium that cleans off brushes with soap and water before drying."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of Oil Paint?",
+    "option1": "Drawing velvety matte colors that blend easily with fingers or tissue",
+    "option2": "Blending rich, slow-drying colors smoothly over days or weeks",
+    "option3": "Painting bold, fast-drying colors that become water-resistant when dry",
+    "option4": "Painting bright, washable, opaque classroom posters and crafts",
+    "ans": 2,
+    "definition": "Artists use Oil Paint (paint medium) for blending rich, slow-drying colors smoothly over days or weeks; it used by masters like Leonardo da Vinci and Vincent van Gogh."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it used by masters like Leonardo da Vinci and Vincent van Gogh?",
+    "option1": "Acrylic Paint",
+    "option2": "Loom",
+    "option3": "Oil Paint",
+    "option4": "Oil Pastel",
+    "ans": 3,
+    "definition": "Oil Paint is a paint medium that used by masters like Leonardo da Vinci and Vincent van Gogh."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of Tempera (Poster) Paint?",
+    "option1": "Creating soft, transparent layers of color activated with water",
+    "option2": "Collecting daily drawings, color notes, and visual ideas in one bound book",
+    "option3": "Scooping, mixing, and spreading thick textured paint onto a canvas",
+    "option4": "Painting bright, washable, opaque classroom posters and crafts",
+    "ans": 4,
+    "definition": "Artists use Tempera (Poster) Paint (paint medium) for painting bright, washable, opaque classroom posters and crafts; it kid-friendly water-based paint common in elementary schools."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it kid-friendly water-based paint common in elementary schools?",
+    "option1": "Tempera (Poster) Paint",
+    "option2": "Oil Paint",
+    "option3": "Paint Palette",
+    "option4": "Brayer (Ink Roller)",
+    "ans": 1,
+    "definition": "Tempera (Poster) Paint is a paint medium that kid-friendly water-based paint common in elementary schools."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of Charcoal?",
+    "option1": "Drawing velvety matte colors that blend easily with fingers or tissue",
+    "option2": "Drawing expressive dark lines and dramatic smoky shadows",
+    "option3": "Painting bold, fast-drying colors that become water-resistant when dry",
+    "option4": "Rolling an even thin layer of ink across a carved block for printmaking",
+    "ans": 2,
+    "definition": "Artists use Charcoal (dry drawing medium) for drawing expressive dark lines and dramatic smoky shadows; it made from carefully charred wooden twigs or compressed carbon."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it made from carefully charred wooden twigs or compressed carbon?",
+    "option1": "Oil Paint",
+    "option2": "Chalk Pastel",
+    "option3": "Charcoal",
+    "option4": "Palette Knife",
+    "ans": 3,
+    "definition": "Charcoal is a dry drawing medium that made from carefully charred wooden twigs or compressed carbon."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of an Oil Pastel?",
+    "option1": "Lifting graphite or charcoal gently without tearing paper or leaving crumbs",
+    "option2": "Tracing or dabbing paint through a cut-out template to repeat neat shapes or letters",
+    "option3": "Sculpting bowls, animals, and tiles that harden when fired in a kiln",
+    "option4": "Laying down creamy, bright, wax-and-oil colors that layer richly",
+    "ans": 4,
+    "definition": "Artists use Oil Pastel (dry drawing medium) for laying down creamy, bright, wax-and-oil colors that layer richly; it looks similar to a crayon but blends much more smoothly."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it looks similar to a crayon but blends much more smoothly?",
+    "option1": "Oil Pastel",
+    "option2": "Oil Paint",
+    "option3": "Watercolor Paint",
+    "option4": "Stencil",
+    "ans": 1,
+    "definition": "Oil Pastel is a dry drawing medium that looks similar to a crayon but blends much more smoothly."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Chalk Pastel?",
+    "option1": "Creating thick downstrokes and thin upstrokes in decorative lettering",
+    "option2": "Drawing velvety matte colors that blend easily with fingers or tissue",
+    "option3": "Weaving yarn or thread over and under to make tapestries, scarves, and cloth",
+    "option4": "Drawing expressive dark lines and dramatic smoky shadows",
+    "ans": 2,
+    "definition": "Artists use Chalk Pastel (dry drawing medium) for drawing velvety matte colors that blend easily with fingers or tissue; it creates soft powdery dust on textured paper."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it creates soft powdery dust on textured paper?",
+    "option1": "Kneaded Eraser",
+    "option2": "Paint Palette",
+    "option3": "Chalk Pastel",
+    "option4": "Palette Knife",
+    "ans": 3,
+    "definition": "Chalk Pastel is a dry drawing medium that creates soft powdery dust on textured paper."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Kneaded Eraser?",
+    "option1": "Tracing or dabbing paint through a cut-out template to repeat neat shapes or letters",
+    "option2": "Creating thick downstrokes and thin upstrokes in decorative lettering",
+    "option3": "Holding a canvas or drawing board upright while an artist works",
+    "option4": "Lifting graphite or charcoal gently without tearing paper or leaving crumbs",
+    "ans": 4,
+    "definition": "Artists use Kneaded Eraser (drawing tool) for lifting graphite or charcoal gently without tearing paper or leaving crumbs; it squishes like soft gray clay so you can pinch it into a point."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it squishes like soft gray clay so you can pinch it into a point?",
+    "option1": "Kneaded Eraser",
+    "option2": "Easel",
+    "option3": "Brayer (Ink Roller)",
+    "option4": "Sketchbook",
+    "ans": 1,
+    "definition": "Kneaded Eraser is a drawing tool that squishes like soft gray clay so you can pinch it into a point."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Palette Knife?",
+    "option1": "Drawing velvety matte colors that blend easily with fingers or tissue",
+    "option2": "Scooping, mixing, and spreading thick textured paint onto a canvas",
+    "option3": "Holding a canvas or drawing board upright while an artist works",
+    "option4": "Baking clay creations at over 1,000 degrees Celsius into durable ceramic",
+    "ans": 2,
+    "definition": "Artists use Palette Knife (painting tool) for scooping, mixing, and spreading thick textured paint onto a canvas; it has a springy flat metal blade with a rounded tip."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it has a springy flat metal blade with a rounded tip?",
+    "option1": "Oil Paint",
+    "option2": "Pottery Clay",
+    "option3": "Palette Knife",
+    "option4": "Paint Palette",
+    "ans": 3,
+    "definition": "Palette Knife is a painting tool that has a springy flat metal blade with a rounded tip."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of Pottery Clay?",
+    "option1": "Collecting daily drawings, color notes, and visual ideas in one bound book",
+    "option2": "Creating thick downstrokes and thin upstrokes in decorative lettering",
+    "option3": "Holding a canvas or drawing board upright while an artist works",
+    "option4": "Sculpting bowls, animals, and tiles that harden when fired in a kiln",
+    "ans": 4,
+    "definition": "Artists use Pottery Clay (sculpting material) for sculpting bowls, animals, and tiles that harden when fired in a kiln; it can be shaped using pinch, coil, slab, or wheel-throwing methods."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it can be shaped using pinch, coil, slab, or wheel-throwing methods?",
+    "option1": "Pottery Clay",
+    "option2": "Charcoal",
+    "option3": "Watercolor Paint",
+    "option4": "Loom",
+    "ans": 1,
+    "definition": "Pottery Clay is a sculpting material that can be shaped using pinch, coil, slab, or wheel-throwing methods."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Kiln?",
+    "option1": "Blending rich, slow-drying colors smoothly over days or weeks",
+    "option2": "Baking clay creations at over 1,000 degrees Celsius into durable ceramic",
+    "option3": "Drawing expressive dark lines and dramatic smoky shadows",
+    "option4": "Collecting daily drawings, color notes, and visual ideas in one bound book",
+    "ans": 2,
+    "definition": "Artists use Kiln (studio equipment) for baking clay creations at over 1,000 degrees Celsius into durable ceramic; it also melts glassy glaze coatings onto pottery for shiny colors."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it also melts glassy glaze coatings onto pottery for shiny colors?",
+    "option1": "Calligraphy Nib Pen",
+    "option2": "Chalk Pastel",
+    "option3": "Kiln",
+    "option4": "Oil Pastel",
+    "ans": 3,
+    "definition": "Kiln is a studio equipment that also melts glassy glaze coatings onto pottery for shiny colors."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Calligraphy Nib Pen?",
+    "option1": "Sculpting bowls, animals, and tiles that harden when fired in a kiln",
+    "option2": "Baking clay creations at over 1,000 degrees Celsius into durable ceramic",
+    "option3": "Painting bright, washable, opaque classroom posters and crafts",
+    "option4": "Creating thick downstrokes and thin upstrokes in decorative lettering",
+    "ans": 4,
+    "definition": "Artists use Calligraphy Nib Pen (lettering tool) for creating thick downstrokes and thin upstrokes in decorative lettering; it dips into liquid ink or uses an internal ink cartridge."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it dips into liquid ink or uses an internal ink cartridge?",
+    "option1": "Calligraphy Nib Pen",
+    "option2": "Sketchbook",
+    "option3": "Kiln",
+    "option4": "Acrylic Paint",
+    "ans": 1,
+    "definition": "Calligraphy Nib Pen is a lettering tool that dips into liquid ink or uses an internal ink cartridge."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Stencil?",
+    "option1": "Rolling an even thin layer of ink across a carved block for printmaking",
+    "option2": "Tracing or dabbing paint through a cut-out template to repeat neat shapes or letters",
+    "option3": "Collecting daily drawings, color notes, and visual ideas in one bound book",
+    "option4": "Scooping, mixing, and spreading thick textured paint onto a canvas",
+    "ans": 2,
+    "definition": "Artists use Stencil (craft tool) for tracing or dabbing paint through a cut-out template to repeat neat shapes or letters; it keeps paint neatly inside the cut-out opening."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it keeps paint neatly inside the cut-out opening?",
+    "option1": "Sketchbook",
+    "option2": "Chalk Pastel",
+    "option3": "Stencil",
+    "option4": "Watercolor Paint",
+    "ans": 3,
+    "definition": "Stencil is a craft tool that keeps paint neatly inside the cut-out opening."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Sketchbook?",
+    "option1": "Holding separate blobs of paint and providing space to mix new colors",
+    "option2": "Sculpting bowls, animals, and tiles that harden when fired in a kiln",
+    "option3": "Weaving yarn or thread over and under to make tapestries, scarves, and cloth",
+    "option4": "Collecting daily drawings, color notes, and visual ideas in one bound book",
+    "ans": 4,
+    "definition": "Artists use Sketchbook (paper supply) for collecting daily drawings, color notes, and visual ideas in one bound book; it helps artists practice observing the world every day."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it helps artists practice observing the world every day?",
+    "option1": "Sketchbook",
+    "option2": "Easel",
+    "option3": "Palette Knife",
+    "option4": "Kiln",
+    "ans": 1,
+    "definition": "Sketchbook is a paper supply that helps artists practice observing the world every day."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Brayer (Ink Roller)?",
+    "option1": "Tracing or dabbing paint through a cut-out template to repeat neat shapes or letters",
+    "option2": "Rolling an even thin layer of ink across a carved block for printmaking",
+    "option3": "Blending rich, slow-drying colors smoothly over days or weeks",
+    "option4": "Holding a canvas or drawing board upright while an artist works",
+    "ans": 2,
+    "definition": "Artists use Brayer (Ink Roller) (printmaking tool) for rolling an even thin layer of ink across a carved block for printmaking; it looks like a miniature handheld rolling pin."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it looks like a miniature handheld rolling pin?",
+    "option1": "Tempera (Poster) Paint",
+    "option2": "Palette Knife",
+    "option3": "Brayer (Ink Roller)",
+    "option4": "Pottery Clay",
+    "ans": 3,
+    "definition": "Brayer (Ink Roller) is a printmaking tool that looks like a miniature handheld rolling pin."
+  },
+  {
+    "question": "In an art studio, what is the main purpose of a Loom?",
+    "option1": "Rolling an even thin layer of ink across a carved block for printmaking",
+    "option2": "Laying down creamy, bright, wax-and-oil colors that layer richly",
+    "option3": "Scooping, mixing, and spreading thick textured paint onto a canvas",
+    "option4": "Weaving yarn or thread over and under to make tapestries, scarves, and cloth",
+    "ans": 4,
+    "definition": "Artists use Loom (fiber art tool) for weaving yarn or thread over and under to make tapestries, scarves, and cloth; it holds vertical warp threads tight while horizontal weft threads weave across."
+  },
+  {
+    "question": "Which art supply or tool is known for this trait: it holds vertical warp threads tight while horizontal weft threads weave across?",
+    "option1": "Loom",
+    "option2": "Brayer (Ink Roller)",
+    "option3": "Kneaded Eraser",
+    "option4": "Oil Pastel",
+    "ans": 1,
+    "definition": "Loom is a fiber art tool that holds vertical warp threads tight while horizontal weft threads weave across."
+  },
+  {
+    "question": "Which famous artist created the artwork \"Mona Lisa\"?",
+    "option1": "Michelangelo",
+    "option2": "Leonardo da Vinci",
+    "option3": "Claude Monet",
+    "option4": "Vincent van Gogh",
+    "ans": 2,
+    "definition": "Leonardo da Vinci created \"Mona Lisa\" (oil on poplar wood), showing a Renaissance portrait famous for her gentle mysterious smile."
+  },
+  {
+    "question": "What famous scene does \"Mona Lisa\" by Leonardo da Vinci depict?",
+    "option1": "Massive colorful biblical frescoes painted high overhead in Vatican City",
+    "option2": "Vibrant yellow bouquets painted in thick joyful brushstrokes",
+    "option3": "A Renaissance portrait famous for her gentle mysterious smile",
+    "option4": "A towering curling ocean wave framing distant Mount Fuji",
+    "ans": 3,
+    "definition": "\"Mona Lisa\" is admired worldwide for showing a Renaissance portrait famous for her gentle mysterious smile."
+  },
+  {
+    "question": "Which famous artwork by Leonardo da Vinci shows a Renaissance portrait famous for her gentle mysterious smile?",
+    "option1": "The Scream",
+    "option2": "The Starry Night",
+    "option3": "Sistine Chapel Ceiling",
+    "option4": "Mona Lisa",
+    "ans": 4,
+    "definition": "Leonardo da Vinci made \"Mona Lisa\" using oil on poplar wood."
+  },
+  {
+    "question": "Which famous artist created the artwork \"The Starry Night\"?",
+    "option1": "Vincent van Gogh",
+    "option2": "Salvador Dalí",
+    "option3": "Johannes Vermeer",
+    "option4": "Katsushika Hokusai",
+    "ans": 1,
+    "definition": "Vincent van Gogh created \"The Starry Night\" (oil on canvas), showing a swirling night sky filled with glowing golden stars and a tall cypress tree."
+  },
+  {
+    "question": "What famous scene does \"The Starry Night\" by Vincent van Gogh depict?",
+    "option1": "An expressive figure beneath a wavy fiery orange-red sunset sky",
+    "option2": "A swirling night sky filled with glowing golden stars and a tall cypress tree",
+    "option3": "A powerful black, white, and gray anti-war mural painted in dramatic Cubist shapes",
+    "option4": "A Renaissance portrait famous for her gentle mysterious smile",
+    "ans": 2,
+    "definition": "\"The Starry Night\" is admired worldwide for showing a swirling night sky filled with glowing golden stars and a tall cypress tree."
+  },
+  {
+    "question": "Which famous artwork by Vincent van Gogh shows a swirling night sky filled with glowing golden stars and a tall cypress tree?",
+    "option1": "The Great Wave off Kanagawa",
+    "option2": "Guernica",
+    "option3": "The Starry Night",
+    "option4": "Girl with a Pearl Earring",
+    "ans": 3,
+    "definition": "Vincent van Gogh made \"The Starry Night\" using oil on canvas."
+  },
+  {
+    "question": "Which famous artist created the artwork \"Sunflowers\"?",
+    "option1": "Claude Monet",
+    "option2": "Salvador Dalí",
+    "option3": "Pablo Picasso",
+    "option4": "Vincent van Gogh",
+    "ans": 4,
+    "definition": "Vincent van Gogh created \"Sunflowers\" (oil on canvas), showing vibrant yellow bouquets painted in thick joyful brushstrokes."
+  },
+  {
+    "question": "What famous scene does \"Sunflowers\" by Vincent van Gogh depict?",
+    "option1": "Vibrant yellow bouquets painted in thick joyful brushstrokes",
+    "option2": "A sunny park scene built entirely out of millions of tiny painted dots",
+    "option3": "A powerful black, white, and gray anti-war mural painted in dramatic Cubist shapes",
+    "option4": "A luminous portrait of a girl glancing over her shoulder in soft daylight",
+    "ans": 1,
+    "definition": "\"Sunflowers\" is admired worldwide for showing vibrant yellow bouquets painted in thick joyful brushstrokes."
+  },
+  {
+    "question": "Which famous artwork by Vincent van Gogh shows vibrant yellow bouquets painted in thick joyful brushstrokes?",
+    "option1": "Water Lilies",
+    "option2": "Sunflowers",
+    "option3": "Girl with a Pearl Earring",
+    "option4": "Campbell's Soup Cans",
+    "ans": 2,
+    "definition": "Vincent van Gogh made \"Sunflowers\" using oil on canvas."
+  },
+  {
+    "question": "Which famous artist created the artwork \"Water Lilies\"?",
+    "option1": "Johannes Vermeer",
+    "option2": "Michelangelo",
+    "option3": "Claude Monet",
+    "option4": "Leonardo da Vinci",
+    "ans": 3,
+    "definition": "Claude Monet created \"Water Lilies\" (oil on canvas), showing shimmering pond reflections painted in his garden at Giverny, France."
+  },
+  {
+    "question": "What famous scene does \"Water Lilies\" by Claude Monet depict?",
+    "option1": "Massive colorful biblical frescoes painted high overhead in Vatican City",
+    "option2": "Vibrant yellow bouquets painted in thick joyful brushstrokes",
+    "option3": "A luminous portrait of a girl glancing over her shoulder in soft daylight",
+    "option4": "Shimmering pond reflections painted in his garden at Giverny, France",
+    "ans": 4,
+    "definition": "\"Water Lilies\" is admired worldwide for showing shimmering pond reflections painted in his garden at Giverny, France."
+  },
+  {
+    "question": "Which famous artwork by Claude Monet shows shimmering pond reflections painted in his garden at Giverny, France?",
+    "option1": "Water Lilies",
+    "option2": "Sunflowers",
+    "option3": "Sistine Chapel Ceiling",
+    "option4": "The Starry Night",
+    "ans": 1,
+    "definition": "Claude Monet made \"Water Lilies\" using oil on canvas."
+  },
+  {
+    "question": "Which famous artist created the artwork \"Sistine Chapel Ceiling\"?",
+    "option1": "Georges Seurat",
+    "option2": "Michelangelo",
+    "option3": "Vincent van Gogh",
+    "option4": "Pablo Picasso",
+    "ans": 2,
+    "definition": "Michelangelo created \"Sistine Chapel Ceiling\" (fresco on plaster), showing massive colorful biblical frescoes painted high overhead in Vatican City."
+  },
+  {
+    "question": "What famous scene does \"Sistine Chapel Ceiling\" by Michelangelo depict?",
+    "option1": "A sunny park scene built entirely out of millions of tiny painted dots",
+    "option2": "An expressive figure beneath a wavy fiery orange-red sunset sky",
+    "option3": "Massive colorful biblical frescoes painted high overhead in Vatican City",
+    "option4": "A Renaissance portrait famous for her gentle mysterious smile",
+    "ans": 3,
+    "definition": "\"Sistine Chapel Ceiling\" is admired worldwide for showing massive colorful biblical frescoes painted high overhead in Vatican City."
+  },
+  {
+    "question": "Which famous artwork by Michelangelo shows massive colorful biblical frescoes painted high overhead in Vatican City?",
+    "option1": "Campbell's Soup Cans",
+    "option2": "Guernica",
+    "option3": "The Persistence of Memory",
+    "option4": "Sistine Chapel Ceiling",
+    "ans": 4,
+    "definition": "Michelangelo made \"Sistine Chapel Ceiling\" using fresco on plaster."
+  },
+  {
+    "question": "Which famous artist created the artwork \"The Great Wave off Kanagawa\"?",
+    "option1": "Katsushika Hokusai",
+    "option2": "Georges Seurat",
+    "option3": "Johannes Vermeer",
+    "option4": "Salvador Dalí",
+    "ans": 1,
+    "definition": "Katsushika Hokusai created \"The Great Wave off Kanagawa\" (Japanese woodblock print), showing a towering curling ocean wave framing distant Mount Fuji."
+  },
+  {
+    "question": "What famous scene does \"The Great Wave off Kanagawa\" by Katsushika Hokusai depict?",
+    "option1": "Shimmering pond reflections painted in his garden at Giverny, France",
+    "option2": "A towering curling ocean wave framing distant Mount Fuji",
+    "option3": "A Renaissance portrait famous for her gentle mysterious smile",
+    "option4": "A luminous portrait of a girl glancing over her shoulder in soft daylight",
+    "ans": 2,
+    "definition": "\"The Great Wave off Kanagawa\" is admired worldwide for showing a towering curling ocean wave framing distant Mount Fuji."
+  },
+  {
+    "question": "Which famous artwork by Katsushika Hokusai shows a towering curling ocean wave framing distant Mount Fuji?",
+    "option1": "Sunflowers",
+    "option2": "Campbell's Soup Cans",
+    "option3": "The Great Wave off Kanagawa",
+    "option4": "The Persistence of Memory",
+    "ans": 3,
+    "definition": "Katsushika Hokusai made \"The Great Wave off Kanagawa\" using Japanese woodblock print."
+  },
+  {
+    "question": "Which famous artist created the artwork \"Girl with a Pearl Earring\"?",
+    "option1": "Salvador Dalí",
+    "option2": "Claude Monet",
+    "option3": "Leonardo da Vinci",
+    "option4": "Johannes Vermeer",
+    "ans": 4,
+    "definition": "Johannes Vermeer created \"Girl with a Pearl Earring\" (oil on canvas), showing a luminous portrait of a girl glancing over her shoulder in soft daylight."
+  },
+  {
+    "question": "What famous scene does \"Girl with a Pearl Earring\" by Johannes Vermeer depict?",
+    "option1": "A luminous portrait of a girl glancing over her shoulder in soft daylight",
+    "option2": "Massive colorful biblical frescoes painted high overhead in Vatican City",
+    "option3": "Shimmering pond reflections painted in his garden at Giverny, France",
+    "option4": "Vibrant yellow bouquets painted in thick joyful brushstrokes",
+    "ans": 1,
+    "definition": "\"Girl with a Pearl Earring\" is admired worldwide for showing a luminous portrait of a girl glancing over her shoulder in soft daylight."
+  },
+  {
+    "question": "Which famous artwork by Johannes Vermeer shows a luminous portrait of a girl glancing over her shoulder in soft daylight?",
+    "option1": "The Starry Night",
+    "option2": "Girl with a Pearl Earring",
+    "option3": "Sistine Chapel Ceiling",
+    "option4": "Guernica",
+    "ans": 2,
+    "definition": "Johannes Vermeer made \"Girl with a Pearl Earring\" using oil on canvas."
+  },
+  {
+    "question": "Which famous artist created the artwork \"Campbell's Soup Cans\"?",
+    "option1": "Johannes Vermeer",
+    "option2": "Leonardo da Vinci",
+    "option3": "Andy Warhol",
+    "option4": "Michelangelo",
+    "ans": 3,
+    "definition": "Andy Warhol created \"Campbell's Soup Cans\" (synthetic polymer paint on canvas), showing 32 repeating Pop Art canvases celebrating everyday supermarket packaging."
+  },
+  {
+    "question": "What famous scene does \"Campbell's Soup Cans\" by Andy Warhol depict?",
+    "option1": "Massive colorful biblical frescoes painted high overhead in Vatican City",
+    "option2": "Dreamlike melting pocket watches draped over a Surrealist desert landscape",
+    "option3": "A luminous portrait of a girl glancing over her shoulder in soft daylight",
+    "option4": "32 repeating Pop Art canvases celebrating everyday supermarket packaging",
+    "ans": 4,
+    "definition": "\"Campbell's Soup Cans\" is admired worldwide for showing 32 repeating Pop Art canvases celebrating everyday supermarket packaging."
+  },
+  {
+    "question": "Which famous artwork by Andy Warhol shows 32 repeating Pop Art canvases celebrating everyday supermarket packaging?",
+    "option1": "Campbell's Soup Cans",
+    "option2": "Mona Lisa",
+    "option3": "Girl with a Pearl Earring",
+    "option4": "Water Lilies",
+    "ans": 1,
+    "definition": "Andy Warhol made \"Campbell's Soup Cans\" using synthetic polymer paint on canvas."
+  },
+  {
+    "question": "Which famous artist created the artwork \"The Persistence of Memory\"?",
+    "option1": "Pablo Picasso",
+    "option2": "Salvador Dalí",
+    "option3": "Katsushika Hokusai",
+    "option4": "Georges Seurat",
+    "ans": 2,
+    "definition": "Salvador Dalí created \"The Persistence of Memory\" (oil on canvas), showing dreamlike melting pocket watches draped over a Surrealist desert landscape."
+  },
+  {
+    "question": "What famous scene does \"The Persistence of Memory\" by Salvador Dalí depict?",
+    "option1": "32 repeating Pop Art canvases celebrating everyday supermarket packaging",
+    "option2": "A towering curling ocean wave framing distant Mount Fuji",
+    "option3": "Dreamlike melting pocket watches draped over a Surrealist desert landscape",
+    "option4": "An expressive figure beneath a wavy fiery orange-red sunset sky",
+    "ans": 3,
+    "definition": "\"The Persistence of Memory\" is admired worldwide for showing dreamlike melting pocket watches draped over a Surrealist desert landscape."
+  },
+  {
+    "question": "Which famous artwork by Salvador Dalí shows dreamlike melting pocket watches draped over a Surrealist desert landscape?",
+    "option1": "The Starry Night",
+    "option2": "Campbell's Soup Cans",
+    "option3": "Water Lilies",
+    "option4": "The Persistence of Memory",
+    "ans": 4,
+    "definition": "Salvador Dalí made \"The Persistence of Memory\" using oil on canvas."
+  },
+  {
+    "question": "Which famous artist created the artwork \"Guernica\"?",
+    "option1": "Pablo Picasso",
+    "option2": "Johannes Vermeer",
+    "option3": "Katsushika Hokusai",
+    "option4": "Michelangelo",
+    "ans": 1,
+    "definition": "Pablo Picasso created \"Guernica\" (oil on canvas), showing a powerful black, white, and gray anti-war mural painted in dramatic Cubist shapes."
+  },
+  {
+    "question": "What famous scene does \"Guernica\" by Pablo Picasso depict?",
+    "option1": "Vibrant yellow bouquets painted in thick joyful brushstrokes",
+    "option2": "A powerful black, white, and gray anti-war mural painted in dramatic Cubist shapes",
+    "option3": "An expressive figure beneath a wavy fiery orange-red sunset sky",
+    "option4": "Shimmering pond reflections painted in his garden at Giverny, France",
+    "ans": 2,
+    "definition": "\"Guernica\" is admired worldwide for showing a powerful black, white, and gray anti-war mural painted in dramatic Cubist shapes."
+  },
+  {
+    "question": "Which famous artwork by Pablo Picasso shows a powerful black, white, and gray anti-war mural painted in dramatic Cubist shapes?",
+    "option1": "The Great Wave off Kanagawa",
+    "option2": "The Persistence of Memory",
+    "option3": "Guernica",
+    "option4": "The Scream",
+    "ans": 3,
+    "definition": "Pablo Picasso made \"Guernica\" using oil on canvas."
+  },
+  {
+    "question": "Which famous artist created the artwork \"A Sunday Afternoon on the Island of La Grande Jatte\"?",
+    "option1": "Pablo Picasso",
+    "option2": "Edvard Munch",
+    "option3": "Michelangelo",
+    "option4": "Georges Seurat",
+    "ans": 4,
+    "definition": "Georges Seurat created \"A Sunday Afternoon on the Island of La Grande Jatte\" (Pointillist oil on canvas), showing a sunny park scene built entirely out of millions of tiny painted dots."
+  },
+  {
+    "question": "What famous scene does \"A Sunday Afternoon on the Island of La Grande Jatte\" by Georges Seurat depict?",
+    "option1": "A sunny park scene built entirely out of millions of tiny painted dots",
+    "option2": "Massive colorful biblical frescoes painted high overhead in Vatican City",
+    "option3": "A swirling night sky filled with glowing golden stars and a tall cypress tree",
+    "option4": "Vibrant yellow bouquets painted in thick joyful brushstrokes",
+    "ans": 1,
+    "definition": "\"A Sunday Afternoon on the Island of La Grande Jatte\" is admired worldwide for showing a sunny park scene built entirely out of millions of tiny painted dots."
+  },
+  {
+    "question": "Which famous artwork by Georges Seurat shows a sunny park scene built entirely out of millions of tiny painted dots?",
+    "option1": "The Great Wave off Kanagawa",
+    "option2": "A Sunday Afternoon on the Island of La Grande Jatte",
+    "option3": "The Persistence of Memory",
+    "option4": "Water Lilies",
+    "ans": 2,
+    "definition": "Georges Seurat made \"A Sunday Afternoon on the Island of La Grande Jatte\" using Pointillist oil on canvas."
+  },
+  {
+    "question": "Which famous artist created the artwork \"The Scream\"?",
+    "option1": "Salvador Dalí",
+    "option2": "Vincent van Gogh",
+    "option3": "Edvard Munch",
+    "option4": "Katsushika Hokusai",
+    "ans": 3,
+    "definition": "Edvard Munch created \"The Scream\" (oil, tempera, and pastel on cardboard), showing an expressive figure beneath a wavy fiery orange-red sunset sky."
+  },
+  {
+    "question": "What famous scene does \"The Scream\" by Edvard Munch depict?",
+    "option1": "Shimmering pond reflections painted in his garden at Giverny, France",
+    "option2": "32 repeating Pop Art canvases celebrating everyday supermarket packaging",
+    "option3": "A sunny park scene built entirely out of millions of tiny painted dots",
+    "option4": "An expressive figure beneath a wavy fiery orange-red sunset sky",
+    "ans": 4,
+    "definition": "\"The Scream\" is admired worldwide for showing an expressive figure beneath a wavy fiery orange-red sunset sky."
+  },
+  {
+    "question": "Which famous artwork by Edvard Munch shows an expressive figure beneath a wavy fiery orange-red sunset sky?",
+    "option1": "The Scream",
+    "option2": "The Great Wave off Kanagawa",
+    "option3": "The Persistence of Memory",
+    "option4": "Water Lilies",
+    "ans": 1,
+    "definition": "Edvard Munch made \"The Scream\" using oil, tempera, and pastel on cardboard."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A continuous mark—straight, wavy, zigzag, thick, or thin—that outlines shapes and guides the eye\"?",
+    "option1": "Color Wheel",
+    "option2": "Line",
+    "option3": "Value",
+    "option4": "Glossy Finish",
+    "ans": 2,
+    "definition": "In art, Line refers to: A continuous mark—straight, wavy, zigzag, thick, or thin—that outlines shapes and guides the eye."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A flat 2D enclosed area such as a geometric circle or an organic leaf outline\"?",
+    "option1": "Realism",
+    "option2": "Mobile (Kinetic Sculpture)",
+    "option3": "Shape",
+    "option4": "Fresco",
+    "ans": 3,
+    "definition": "In art, Shape refers to: A flat 2D enclosed area such as a geometric circle or an organic leaf outline."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A 3D object with height, width, and depth, such as a sphere, cube, or clay sculpture\"?",
+    "option1": "Mobile (Kinetic Sculpture)",
+    "option2": "Gradation (Gradient)",
+    "option3": "Color Wheel",
+    "option4": "Form",
+    "ans": 4,
+    "definition": "In art, Form refers to: A 3D object with height, width, and depth, such as a sphere, cube, or clay sculpture."
+  },
+  {
+    "question": "Which art term or style matches this description: \"How light or dark a color appears, from bright white highlights to deep black shadows\"?",
+    "option1": "Value",
+    "option2": "Vanishing Point",
+    "option3": "Asymmetry",
+    "option4": "Middle ground",
+    "ans": 1,
+    "definition": "In art, Value refers to: How light or dark a color appears, from bright white highlights to deep black shadows."
+  },
+  {
+    "question": "Which art term or style matches this description: \"Placing very different elements side by side—like dark next to light or bright next to dull—to make art pop\"?",
+    "option1": "Radial Symmetry",
+    "option2": "Contrast",
+    "option3": "Background",
+    "option4": "Surrealism",
+    "ans": 2,
+    "definition": "In art, Contrast refers to: Placing very different elements side by side—like dark next to light or bright next to dull—to make art pop."
+  },
+  {
+    "question": "Which art term or style matches this description: \"The part of a picture that looks closest to the viewer, usually near the bottom with the most detail\"?",
+    "option1": "Gradation (Gradient)",
+    "option2": "Color Wheel",
+    "option3": "Foreground",
+    "option4": "Realism",
+    "ans": 3,
+    "definition": "In art, Foreground refers to: The part of a picture that looks closest to the viewer, usually near the bottom with the most detail."
+  },
+  {
+    "question": "Which art term or style matches this description: \"The zone in a landscape between the close foreground and the distant background\"?",
+    "option1": "Glossy Finish",
+    "option2": "Line",
+    "option3": "Surrealism",
+    "option4": "Middle ground",
+    "ans": 4,
+    "definition": "In art, Middle ground refers to: The zone in a landscape between the close foreground and the distant background."
+  },
+  {
+    "question": "Which art term or style matches this description: \"The farthest area in a picture, such as distant mountains and sky\"?",
+    "option1": "Background",
+    "option2": "Mobile (Kinetic Sculpture)",
+    "option3": "Storyboard",
+    "option4": "Foreground",
+    "ans": 1,
+    "definition": "In art, Background refers to: The farthest area in a picture, such as distant mountains and sky."
+  },
+  {
+    "question": "Which art term or style matches this description: \"The spot on the horizon line where parallel train tracks or roads appear to meet in the distance\"?",
+    "option1": "Gradation (Gradient)",
+    "option2": "Vanishing Point",
+    "option3": "Storyboard",
+    "option4": "Form",
+    "ans": 2,
+    "definition": "In art, Vanishing Point refers to: The spot on the horizon line where parallel train tracks or roads appear to meet in the distance."
+  },
+  {
+    "question": "Which art term or style matches this description: \"The size relationship between parts of a drawing, such as a person's head compared to their body\"?",
+    "option1": "Glossy Finish",
+    "option2": "Line",
+    "option3": "Proportion",
+    "option4": "Matte Finish",
+    "ans": 3,
+    "definition": "In art, Proportion refers to: The size relationship between parts of a drawing, such as a person's head compared to their body."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A balanced design spreading evenly outward from a center point, like a starfish, wheel, or mandala\"?",
+    "option1": "Realism",
+    "option2": "Proportion",
+    "option3": "Fresco",
+    "option4": "Radial Symmetry",
+    "ans": 4,
+    "definition": "In art, Radial Symmetry refers to: A balanced design spreading evenly outward from a center point, like a starfish, wheel, or mandala."
+  },
+  {
+    "question": "Which art term or style matches this description: \"Visual balance where two sides look different—like one big tree balanced by three small rocks\"?",
+    "option1": "Asymmetry",
+    "option2": "Caricature",
+    "option3": "Mobile (Kinetic Sculpture)",
+    "option4": "Analogous Colors",
+    "ans": 1,
+    "definition": "In art, Asymmetry refers to: Visual balance where two sides look different—like one big tree balanced by three small rocks."
+  },
+  {
+    "question": "Which art term or style matches this description: \"An artwork painted using only tints, shades, and tones of a single color\"?",
+    "option1": "Background",
+    "option2": "Monochromatic",
+    "option3": "Self-Portrait",
+    "option4": "Value",
+    "ans": 2,
+    "definition": "In art, Monochromatic refers to: An artwork painted using only tints, shades, and tones of a single color."
+  },
+  {
+    "question": "Which art term or style matches this description: \"Colors sitting right next to each other on the color wheel, like blue, blue-green, and green\"?",
+    "option1": "Vanishing Point",
+    "option2": "Line",
+    "option3": "Analogous Colors",
+    "option4": "Monochromatic",
+    "ans": 3,
+    "definition": "In art, Analogous Colors refers to: Colors sitting right next to each other on the color wheel, like blue, blue-green, and green."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A wall-painting method where pigment is brushed onto fresh wet plaster so it dries right into the wall\"?",
+    "option1": "Foreground",
+    "option2": "Radial Symmetry",
+    "option3": "Caricature",
+    "option4": "Fresco",
+    "ans": 4,
+    "definition": "In art, Fresco refers to: A wall-painting method where pigment is brushed onto fresh wet plaster so it dries right into the wall."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A portrait artwork in which the artist paints, draws, or sculpts their own likeness\"?",
+    "option1": "Self-Portrait",
+    "option2": "Vanishing Point",
+    "option3": "Fresco",
+    "option4": "Mobile (Kinetic Sculpture)",
+    "ans": 1,
+    "definition": "In art, Self-Portrait refers to: A portrait artwork in which the artist paints, draws, or sculpts their own likeness."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A playful cartoon portrait that exaggerates a person's signature features for fun\"?",
+    "option1": "Analogous Colors",
+    "option2": "Caricature",
+    "option3": "Fresco",
+    "option4": "Self-Portrait",
+    "ans": 2,
+    "definition": "In art, Caricature refers to: A playful cartoon portrait that exaggerates a person's signature features for fun."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A sequence of quick sketch panels used to plan an animated movie or cartoon\"?",
+    "option1": "Mobile (Kinetic Sculpture)",
+    "option2": "Form",
+    "option3": "Storyboard",
+    "option4": "Matte Finish",
+    "ans": 3,
+    "definition": "In art, Storyboard refers to: A sequence of quick sketch panels used to plan an animated movie or cartoon."
+  },
+  {
+    "question": "Which art term or style matches this description: \"An art style using quick visible brushstrokes to capture fleeting outdoor sunlight and color\"?",
+    "option1": "Form",
+    "option2": "Color Wheel",
+    "option3": "Monochromatic",
+    "option4": "Impressionism",
+    "ans": 4,
+    "definition": "In art, Impressionism refers to: An art style using quick visible brushstrokes to capture fleeting outdoor sunlight and color."
+  },
+  {
+    "question": "Which art term or style matches this description: \"An art style that breaks objects into flat geometric facets and shows multiple angles at once\"?",
+    "option1": "Cubism",
+    "option2": "Pop Art",
+    "option3": "Line",
+    "option4": "Radial Symmetry",
+    "ans": 1,
+    "definition": "In art, Cubism refers to: An art style that breaks objects into flat geometric facets and shows multiple angles at once."
+  },
+  {
+    "question": "Which art term or style matches this description: \"An imaginative art style combining realistic objects in surprising, dreamlike ways\"?",
+    "option1": "Analogous Colors",
+    "option2": "Surrealism",
+    "option3": "Papier-mâché",
+    "option4": "Line",
+    "ans": 2,
+    "definition": "In art, Surrealism refers to: An imaginative art style combining realistic objects in surprising, dreamlike ways."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A bold, colorful style inspired by comic books, advertisements, and everyday products\"?",
+    "option1": "Line",
+    "option2": "Form",
+    "option3": "Pop Art",
+    "option4": "Storyboard",
+    "ans": 3,
+    "definition": "In art, Pop Art refers to: A bold, colorful style inspired by comic books, advertisements, and everyday products."
+  },
+  {
+    "question": "Which art term or style matches this description: \"An art style focused on showing ordinary people, places, and objects truthfully as they appear\"?",
+    "option1": "Storyboard",
+    "option2": "Impressionism",
+    "option3": "Value",
+    "option4": "Realism",
+    "ans": 4,
+    "definition": "In art, Realism refers to: An art style focused on showing ordinary people, places, and objects truthfully as they appear."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A sculpting craft using strips of newspaper dipped in paste layered over a balloon or frame\"?",
+    "option1": "Papier-mâché",
+    "option2": "Background",
+    "option3": "Radial Symmetry",
+    "option4": "Proportion",
+    "ans": 1,
+    "definition": "In art, Papier-mâché refers to: A sculpting craft using strips of newspaper dipped in paste layered over a balloon or frame."
+  },
+  {
+    "question": "Which art term or style matches this description: \"A sculpture that stands out from a flat background wall—like the raised faces on a coin\"?",
+    "option1": "Monochromatic",
+    "option2": "Relief Sculpture",
+    "option3": "Form",
+    "option4": "Fresco",
+    "ans": 2,
+    "definition": "In art, Relief Sculpture refers to: A sculpture that stands out from a flat background wall—like the raised faces on a coin."
+  }
+]

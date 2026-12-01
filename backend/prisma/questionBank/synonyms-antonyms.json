@@ -1,0 +1,2342 @@
+[
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"happy\"?",
+    "option1": "sleepy",
+    "option2": "angry",
+    "option3": "lonely",
+    "option4": "joyful",
+    "ans": 4,
+    "definition": "'Happy' and 'joyful' both mean feeling glad and cheerful."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"sad\"?",
+    "option1": "gloomy",
+    "option2": "brave",
+    "option3": "cheerful",
+    "option4": "excited",
+    "ans": 1,
+    "definition": "'Sad' and 'gloomy' both describe feeling down or unhappy."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"big\"?",
+    "option1": "narrow",
+    "option2": "tiny",
+    "option3": "short",
+    "option4": "enormous",
+    "ans": 4,
+    "definition": "'Big' and 'enormous' both describe something large in size."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"small\"?",
+    "option1": "heavy",
+    "option2": "huge",
+    "option3": "giant",
+    "option4": "tiny",
+    "ans": 4,
+    "definition": "'Small' and 'tiny' both mean little in size."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"fast\"?",
+    "option1": "gentle",
+    "option2": "sluggish",
+    "option3": "speedy",
+    "option4": "lazy",
+    "ans": 3,
+    "definition": "'Fast' and 'speedy' both mean moving quickly."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"slow\"?",
+    "option1": "swift",
+    "option2": "brisk",
+    "option3": "rapid",
+    "option4": "sluggish",
+    "ans": 4,
+    "definition": "'Slow' and 'sluggish' both mean moving without speed."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"smart\"?",
+    "option1": "clever",
+    "option2": "foolish",
+    "option3": "clumsy",
+    "option4": "sleepy",
+    "ans": 1,
+    "definition": "'Smart' and 'clever' both mean quick-thinking and bright."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"brave\"?",
+    "option1": "fearful",
+    "option2": "shy",
+    "option3": "weak",
+    "option4": "courageous",
+    "ans": 4,
+    "definition": "'Brave' and 'courageous' both describe facing fear with strength."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"scared\"?",
+    "option1": "bold",
+    "option2": "proud",
+    "option3": "frightened",
+    "option4": "calm",
+    "ans": 3,
+    "definition": "'Scared' and 'frightened' both mean feeling afraid."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"angry\"?",
+    "option1": "furious",
+    "option2": "kind",
+    "option3": "pleased",
+    "option4": "peaceful",
+    "ans": 1,
+    "definition": "'Angry' and 'furious' both mean feeling mad or upset."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"pretty\"?",
+    "option1": "rough",
+    "option2": "lovely",
+    "option3": "messy",
+    "option4": "ugly",
+    "ans": 2,
+    "definition": "'Pretty' and 'lovely' both mean pleasing to look at."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"loud\"?",
+    "option1": "noisy",
+    "option2": "silent",
+    "option3": "quiet",
+    "option4": "soft",
+    "ans": 1,
+    "definition": "'Loud' and 'noisy' both mean making a lot of sound."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"quiet\"?",
+    "option1": "shrill",
+    "option2": "rowdy",
+    "option3": "booming",
+    "option4": "silent",
+    "ans": 4,
+    "definition": "'Quiet' and 'silent' both mean making little or no sound."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"cold\"?",
+    "option1": "boiling",
+    "option2": "sunny",
+    "option3": "warm",
+    "option4": "chilly",
+    "ans": 4,
+    "definition": "'Cold' and 'chilly' both describe a low temperature."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"hot\"?",
+    "option1": "cool",
+    "option2": "freezing",
+    "option3": "icy",
+    "option4": "scorching",
+    "ans": 4,
+    "definition": "'Hot' and 'scorching' both mean very high heat."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"wet\"?",
+    "option1": "arid",
+    "option2": "soaked",
+    "option3": "dry",
+    "option4": "dusty",
+    "ans": 2,
+    "definition": "'Wet' and 'soaked' both mean covered in or filled with water."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"dry\"?",
+    "option1": "soggy",
+    "option2": "rainy",
+    "option3": "arid",
+    "option4": "damp",
+    "ans": 3,
+    "definition": "'Dry' and 'arid' both mean having very little moisture."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"hard\"?",
+    "option1": "difficult",
+    "option2": "plain",
+    "option3": "easy",
+    "option4": "simple",
+    "ans": 1,
+    "definition": "'Hard' and 'difficult' both mean not easy to do."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"easy\"?",
+    "option1": "complex",
+    "option2": "simple",
+    "option3": "tricky",
+    "option4": "tough",
+    "ans": 2,
+    "definition": "'Easy' and 'simple' both mean not hard to understand or do."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"funny\"?",
+    "option1": "grim",
+    "option2": "boring",
+    "option3": "serious",
+    "option4": "hilarious",
+    "ans": 4,
+    "definition": "'Funny' and 'hilarious' both describe something that makes you laugh."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"kind\"?",
+    "option1": "rude",
+    "option2": "gentle",
+    "option3": "cruel",
+    "option4": "harsh",
+    "ans": 2,
+    "definition": "'Kind' and 'gentle' both mean caring and soft-hearted."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"mean\"?",
+    "option1": "polite",
+    "option2": "generous",
+    "option3": "sweet",
+    "option4": "cruel",
+    "ans": 4,
+    "definition": "'Mean' and 'cruel' both mean unkind and hurtful."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"rich\"?",
+    "option1": "needy",
+    "option2": "wealthy",
+    "option3": "poor",
+    "option4": "broke",
+    "ans": 2,
+    "definition": "'Rich' and 'wealthy' both mean having a lot of money or resources."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"old\"?",
+    "option1": "ancient",
+    "option2": "modern",
+    "option3": "brand-new",
+    "option4": "young",
+    "ans": 1,
+    "definition": "'Old' and 'ancient' both describe something from a long time ago."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"new\"?",
+    "option1": "aged",
+    "option2": "modern",
+    "option3": "outdated",
+    "option4": "worn",
+    "ans": 2,
+    "definition": "'New' and 'modern' both refer to things made recently."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"clean\"?",
+    "option1": "stained",
+    "option2": "spotless",
+    "option3": "muddy",
+    "option4": "filthy",
+    "ans": 2,
+    "definition": "'Clean' and 'spotless' both mean free from dirt."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"dirty\"?",
+    "option1": "shiny",
+    "option2": "neat",
+    "option3": "tidy",
+    "option4": "filthy",
+    "ans": 4,
+    "definition": "'Dirty' and 'filthy' both mean covered in grime or mud."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"strong\"?",
+    "option1": "feeble",
+    "option2": "faint",
+    "option3": "fragile",
+    "option4": "powerful",
+    "ans": 4,
+    "definition": "'Strong' and 'powerful' both mean having great strength."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"weak\"?",
+    "option1": "feeble",
+    "option2": "tough",
+    "option3": "mighty",
+    "option4": "sturdy",
+    "ans": 1,
+    "definition": "'Weak' and 'feeble' both mean lacking strength."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"tired\"?",
+    "option1": "energetic",
+    "option2": "lively",
+    "option3": "exhausted",
+    "option4": "awake",
+    "ans": 3,
+    "definition": "'Tired' and 'exhausted' both mean needing rest or sleep."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"hungry\"?",
+    "option1": "stuffed",
+    "option2": "satisfied",
+    "option3": "full",
+    "option4": "starving",
+    "ans": 4,
+    "definition": "'Hungry' and 'starving' both mean really wanting food."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"begin\"?",
+    "option1": "quit",
+    "option2": "start",
+    "option3": "finish",
+    "option4": "stop",
+    "ans": 2,
+    "definition": "'Begin' and 'start' both mean to get going on something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"end\"?",
+    "option1": "launch",
+    "option2": "finish",
+    "option3": "create",
+    "option4": "open",
+    "ans": 2,
+    "definition": "'End' and 'finish' both mean to bring something to a close."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"help\"?",
+    "option1": "assist",
+    "option2": "hinder",
+    "option3": "bother",
+    "option4": "ignore",
+    "ans": 1,
+    "definition": "'Help' and 'assist' both mean lending a hand to someone."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"look\"?",
+    "option1": "glance",
+    "option2": "blink",
+    "option3": "sleep",
+    "option4": "hide",
+    "ans": 1,
+    "definition": "'Look' and 'glance' both mean using your eyes to see something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"run\"?",
+    "option1": "sprint",
+    "option2": "nap",
+    "option3": "sit",
+    "option4": "crawl",
+    "ans": 1,
+    "definition": "'Run' and 'sprint' both mean moving fast on your feet."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"jump\"?",
+    "option1": "leap",
+    "option2": "sink",
+    "option3": "kneel",
+    "option4": "rest",
+    "ans": 1,
+    "definition": "'Jump' and 'leap' both mean springing up off the ground."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"talk\"?",
+    "option1": "whisper",
+    "option2": "listen",
+    "option3": "chat",
+    "option4": "mute",
+    "ans": 3,
+    "definition": "'Talk' and 'chat' both mean having a friendly conversation."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"shout\"?",
+    "option1": "yell",
+    "option2": "hum",
+    "option3": "murmur",
+    "option4": "sigh",
+    "ans": 1,
+    "definition": "'Shout' and 'yell' both mean speaking in a very loud voice."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"cry\"?",
+    "option1": "weep",
+    "option2": "grin",
+    "option3": "giggle",
+    "option4": "cheer",
+    "ans": 1,
+    "definition": "'Cry' and 'weep' both mean shedding tears."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"laugh\"?",
+    "option1": "frown",
+    "option2": "groan",
+    "option3": "giggle",
+    "option4": "sob",
+    "ans": 3,
+    "definition": "'Laugh' and 'giggle' both express amusement with happy sounds."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"make\"?",
+    "option1": "destroy",
+    "option2": "break",
+    "option3": "create",
+    "option4": "ruin",
+    "ans": 3,
+    "definition": "'Make' and 'create' both mean building or producing something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"break\"?",
+    "option1": "mend",
+    "option2": "glue",
+    "option3": "repair",
+    "option4": "shatter",
+    "ans": 4,
+    "definition": "'Break' and 'shatter' both mean smashing into pieces."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"fix\"?",
+    "option1": "crack",
+    "option2": "spoil",
+    "option3": "repair",
+    "option4": "damage",
+    "ans": 3,
+    "definition": "'Fix' and 'repair' both mean making something broken work again."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"find\"?",
+    "option1": "lose",
+    "option2": "hide",
+    "option3": "misplace",
+    "option4": "discover",
+    "ans": 4,
+    "definition": "'Find' and 'discover' both mean coming across something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"hide\"?",
+    "option1": "conceal",
+    "option2": "display",
+    "option3": "reveal",
+    "option4": "show",
+    "ans": 1,
+    "definition": "'Hide' and 'conceal' both mean keeping something out of sight."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"show\"?",
+    "option1": "cover",
+    "option2": "bury",
+    "option3": "display",
+    "option4": "mask",
+    "ans": 3,
+    "definition": "'Show' and 'display' both mean letting others see something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"give\"?",
+    "option1": "hoard",
+    "option2": "donate",
+    "option3": "keep",
+    "option4": "steal",
+    "ans": 2,
+    "definition": "'Give' and 'donate' both mean handing something over freely."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"take\"?",
+    "option1": "grab",
+    "option2": "return",
+    "option3": "drop",
+    "option4": "offer",
+    "ans": 1,
+    "definition": "'Take' and 'grab' both mean picking up or holding something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"throw\"?",
+    "option1": "toss",
+    "option2": "hold",
+    "option3": "keep",
+    "option4": "catch",
+    "ans": 1,
+    "definition": "'Throw' and 'toss' both mean sending something through the air."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"catch\"?",
+    "option1": "miss",
+    "option2": "capture",
+    "option3": "drop",
+    "option4": "release",
+    "ans": 2,
+    "definition": "'Catch' and 'capture' both mean grabbing and holding on."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"choose\"?",
+    "option1": "skip",
+    "option2": "select",
+    "option3": "ignore",
+    "option4": "reject",
+    "ans": 2,
+    "definition": "'Choose' and 'select' both mean picking the one you want."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"ask\"?",
+    "option1": "answer",
+    "option2": "reply",
+    "option3": "tell",
+    "option4": "inquire",
+    "ans": 4,
+    "definition": "'Ask' and 'inquire' both mean requesting information."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"answer\"?",
+    "option1": "question",
+    "option2": "wonder",
+    "option3": "doubt",
+    "option4": "reply",
+    "ans": 4,
+    "definition": "'Answer' and 'reply' both mean responding to a question."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"learn\"?",
+    "option1": "skip",
+    "option2": "guess",
+    "option3": "study",
+    "option4": "forget",
+    "ans": 3,
+    "definition": "'Learn' and 'study' both involve gaining new knowledge."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"teach\"?",
+    "option1": "follow",
+    "option2": "confuse",
+    "option3": "instruct",
+    "option4": "copy",
+    "ans": 3,
+    "definition": "'Teach' and 'instruct' both mean helping others learn."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"hurry\"?",
+    "option1": "stroll",
+    "option2": "rush",
+    "option3": "dawdle",
+    "option4": "wait",
+    "ans": 2,
+    "definition": "'Hurry' and 'rush' both mean moving very quickly to save time."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"arrive\"?",
+    "option1": "depart",
+    "option2": "reach",
+    "option3": "leave",
+    "option4": "vanish",
+    "ans": 2,
+    "definition": "'Arrive' and 'reach' both mean getting to a destination."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"leave\"?",
+    "option1": "stay",
+    "option2": "return",
+    "option3": "depart",
+    "option4": "enter",
+    "ans": 3,
+    "definition": "'Leave' and 'depart' both mean going away from a place."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"build\"?",
+    "option1": "smash",
+    "option2": "tear",
+    "option3": "wreck",
+    "option4": "construct",
+    "ans": 4,
+    "definition": "'Build' and 'construct' both mean putting parts together."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"destroy\"?",
+    "option1": "mend",
+    "option2": "ruin",
+    "option3": "save",
+    "option4": "protect",
+    "ans": 2,
+    "definition": "'Destroy' and 'ruin' both mean damaging something completely."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"protect\"?",
+    "option1": "guard",
+    "option2": "attack",
+    "option3": "harm",
+    "option4": "risk",
+    "ans": 1,
+    "definition": "'Protect' and 'guard' both mean keeping someone or something safe."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"win\"?",
+    "option1": "fail",
+    "option2": "triumph",
+    "option3": "quit",
+    "option4": "lose",
+    "ans": 2,
+    "definition": "'Win' and 'triumph' both mean coming out victorious."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"love\"?",
+    "option1": "avoid",
+    "option2": "dislike",
+    "option3": "adore",
+    "option4": "hate",
+    "ans": 3,
+    "definition": "'Love' and 'adore' both mean caring deeply about someone or something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"true\"?",
+    "option1": "false",
+    "option2": "fake",
+    "option3": "wrong",
+    "option4": "accurate",
+    "ans": 4,
+    "definition": "'True' and 'accurate' both mean completely correct."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"safe\"?",
+    "option1": "risky",
+    "option2": "secure",
+    "option3": "wild",
+    "option4": "unsafe",
+    "ans": 2,
+    "definition": "'Safe' and 'secure' both mean protected from harm."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"dangerous\"?",
+    "option1": "gentle",
+    "option2": "risky",
+    "option3": "mild",
+    "option4": "harmless",
+    "ans": 2,
+    "definition": "'Dangerous' and 'risky' both warn that something might cause harm."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"bright\"?",
+    "option1": "radiant",
+    "option2": "dark",
+    "option3": "dim",
+    "option4": "gloomy",
+    "ans": 1,
+    "definition": "'Bright' and 'radiant' both mean shining with lots of light."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"dark\"?",
+    "option1": "glowing",
+    "option2": "clear",
+    "option3": "dim",
+    "option4": "sunny",
+    "ans": 3,
+    "definition": "'Dark' and 'dim' both describe a place with very little light."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"sharp\"?",
+    "option1": "pointed",
+    "option2": "round",
+    "option3": "blunt",
+    "option4": "flat",
+    "ans": 1,
+    "definition": "'Sharp' and 'pointed' both describe an edge or tip that can cut or poke."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"rough\"?",
+    "option1": "flat",
+    "option2": "bumpy",
+    "option3": "smooth",
+    "option4": "silky",
+    "ans": 2,
+    "definition": "'Rough' and 'bumpy' both describe an uneven surface."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"soft\"?",
+    "option1": "fluffy",
+    "option2": "hard",
+    "option3": "stiff",
+    "option4": "rocky",
+    "ans": 1,
+    "definition": "'Soft' and 'fluffy' both describe something cozy and gentle to touch."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"tall\"?",
+    "option1": "tiny",
+    "option2": "towering",
+    "option3": "short",
+    "option4": "low",
+    "ans": 2,
+    "definition": "'Tall' and 'towering' both describe great height."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"short\"?",
+    "option1": "endless",
+    "option2": "brief",
+    "option3": "long",
+    "option4": "tall",
+    "ans": 2,
+    "definition": "'Short' and 'brief' both mean lasting only a little time or length."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"wide\"?",
+    "option1": "thin",
+    "option2": "slim",
+    "option3": "narrow",
+    "option4": "broad",
+    "ans": 4,
+    "definition": "'Wide' and 'broad' both mean measuring a large distance side to side."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"full\"?",
+    "option1": "bare",
+    "option2": "packed",
+    "option3": "hollow",
+    "option4": "empty",
+    "ans": 2,
+    "definition": "'Full' and 'packed' both mean holding as much as possible."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"empty\"?",
+    "option1": "crowded",
+    "option2": "busy",
+    "option3": "vacant",
+    "option4": "full",
+    "ans": 3,
+    "definition": "'Empty' and 'vacant' both mean nothing or nobody is inside."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"near\"?",
+    "option1": "remote",
+    "option2": "distant",
+    "option3": "close",
+    "option4": "far",
+    "ans": 3,
+    "definition": "'Near' and 'close' both mean just a short distance away."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"far\"?",
+    "option1": "nearby",
+    "option2": "next",
+    "option3": "local",
+    "option4": "distant",
+    "ans": 4,
+    "definition": "'Far' and 'distant' both mean a long way away."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"early\"?",
+    "option1": "tardy",
+    "option2": "delayed",
+    "option3": "late",
+    "option4": "prompt",
+    "ans": 4,
+    "definition": "'Early' and 'prompt' both mean arriving on time or ahead of time."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"late\"?",
+    "option1": "tardy",
+    "option2": "early",
+    "option3": "punctual",
+    "option4": "quick",
+    "ans": 1,
+    "definition": "'Late' and 'tardy' both mean arriving after the expected time."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"rare\"?",
+    "option1": "common",
+    "option2": "ordinary",
+    "option3": "usual",
+    "option4": "uncommon",
+    "ans": 4,
+    "definition": "'Rare' and 'uncommon' both describe things that do not happen often."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"same\"?",
+    "option1": "unique",
+    "option2": "different",
+    "option3": "unlike",
+    "option4": "identical",
+    "ans": 4,
+    "definition": "'Same' and 'identical' both mean matching in every way."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"whole\"?",
+    "option1": "partial",
+    "option2": "half",
+    "option3": "complete",
+    "option4": "broken",
+    "ans": 3,
+    "definition": "'Whole' and 'complete' both mean having all parts together."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"messy\"?",
+    "option1": "untidy",
+    "option2": "orderly",
+    "option3": "neat",
+    "option4": "tidy",
+    "ans": 1,
+    "definition": "'Messy' and 'untidy' both mean cluttered and out of order."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"neat\"?",
+    "option1": "jumbled",
+    "option2": "tidy",
+    "option3": "messy",
+    "option4": "sloppy",
+    "ans": 2,
+    "definition": "'Neat' and 'tidy' both mean clean and neatly arranged."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"polite\"?",
+    "option1": "bossy",
+    "option2": "impolite",
+    "option3": "courteous",
+    "option4": "rude",
+    "ans": 3,
+    "definition": "'Polite' and 'courteous' both describe respectful manners."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"honest\"?",
+    "option1": "truthful",
+    "option2": "lying",
+    "option3": "unfair",
+    "option4": "sneaky",
+    "ans": 1,
+    "definition": "'Honest' and 'truthful' both mean always telling the truth."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"calm\"?",
+    "option1": "stormy",
+    "option2": "peaceful",
+    "option3": "nervous",
+    "option4": "frantic",
+    "ans": 2,
+    "definition": "'Calm' and 'peaceful' both describe a relaxed, quiet mood."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"excited\"?",
+    "option1": "thrilled",
+    "option2": "tired",
+    "option3": "dull",
+    "option4": "bored",
+    "ans": 1,
+    "definition": "'Excited' and 'thrilled' both mean full of eager happiness."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"famous\"?",
+    "option1": "hidden",
+    "option2": "well-known",
+    "option3": "secret",
+    "option4": "unknown",
+    "ans": 2,
+    "definition": "'Famous' and 'well-known' both mean recognized by many people."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"strange\"?",
+    "option1": "typical",
+    "option2": "common",
+    "option3": "unusual",
+    "option4": "normal",
+    "ans": 3,
+    "definition": "'Strange' and 'unusual' both describe something out of the ordinary."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"ordinary\"?",
+    "option1": "rare",
+    "option2": "special",
+    "option3": "weird",
+    "option4": "common",
+    "ans": 4,
+    "definition": "'Ordinary' and 'common' both mean everyday and normal."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"real\"?",
+    "option1": "genuine",
+    "option2": "pretend",
+    "option3": "phony",
+    "option4": "fake",
+    "ans": 1,
+    "definition": "'Real' and 'genuine' both mean authentic and not pretend."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"fake\"?",
+    "option1": "true",
+    "option2": "artificial",
+    "option3": "genuine",
+    "option4": "natural",
+    "ans": 2,
+    "definition": "'Fake' and 'artificial' both describe something made to imitate the real thing."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"giant\"?",
+    "option1": "miniature",
+    "option2": "petite",
+    "option3": "colossal",
+    "option4": "tiny",
+    "ans": 3,
+    "definition": "'Giant' and 'colossal' both mean unbelievably huge."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"tasty\"?",
+    "option1": "bitter",
+    "option2": "awful",
+    "option3": "gross",
+    "option4": "delicious",
+    "ans": 4,
+    "definition": "'Tasty' and 'delicious' both describe food with a great flavor."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"awful\"?",
+    "option1": "super",
+    "option2": "wonderful",
+    "option3": "terrible",
+    "option4": "lovely",
+    "ans": 3,
+    "definition": "'Awful' and 'terrible' both mean very bad or unpleasant."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"wonderful\"?",
+    "option1": "poor",
+    "option2": "horrible",
+    "option3": "marvelous",
+    "option4": "dreadful",
+    "ans": 3,
+    "definition": "'Wonderful' and 'marvelous' both mean amazing and delightful."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"sleepy\"?",
+    "option1": "lively",
+    "option2": "drowsy",
+    "option3": "awake",
+    "option4": "alert",
+    "ans": 2,
+    "definition": "'Sleepy' and 'drowsy' both mean ready to fall asleep."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"sick\"?",
+    "option1": "ill",
+    "option2": "healthy",
+    "option3": "fit",
+    "option4": "well",
+    "ans": 1,
+    "definition": "'Sick' and 'ill' both mean not feeling well."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"warm\"?",
+    "option1": "cozy",
+    "option2": "freezing",
+    "option3": "icy",
+    "option4": "frigid",
+    "ans": 1,
+    "definition": "'Warm' and 'cozy' both describe comfortable warmth."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"shiny\"?",
+    "option1": "glossy",
+    "option2": "flat",
+    "option3": "dull",
+    "option4": "rusty",
+    "ans": 1,
+    "definition": "'Shiny' and 'glossy' both describe surfaces that reflect light."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"sour\"?",
+    "option1": "mild",
+    "option2": "sweet",
+    "option3": "sugary",
+    "option4": "tart",
+    "ans": 4,
+    "definition": "'Sour' and 'tart' both describe the sharp taste of lemons."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"tough\"?",
+    "option1": "sturdy",
+    "option2": "flimsy",
+    "option3": "fragile",
+    "option4": "weak",
+    "ans": 1,
+    "definition": "'Tough' and 'sturdy' both describe something built to last."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"delicate\"?",
+    "option1": "fragile",
+    "option2": "strong",
+    "option3": "solid",
+    "option4": "chunky",
+    "ans": 1,
+    "definition": "'Delicate' and 'fragile' both describe things that break easily."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"eager\"?",
+    "option1": "lazy",
+    "option2": "bored",
+    "option3": "reluctant",
+    "option4": "keen",
+    "ans": 4,
+    "definition": "'Eager' and 'keen' both mean excited and ready to start."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"fearless\"?",
+    "option1": "scared",
+    "option2": "nervous",
+    "option3": "bold",
+    "option4": "timid",
+    "ans": 3,
+    "definition": "'Fearless' and 'bold' both mean daring and unafraid."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"timid\"?",
+    "option1": "shy",
+    "option2": "daring",
+    "option3": "loud",
+    "option4": "bold",
+    "ans": 1,
+    "definition": "'Timid' and 'shy' both describe someone quiet and easily startled."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"cheerful\"?",
+    "option1": "grumpy",
+    "option2": "merry",
+    "option3": "sour",
+    "option4": "sad",
+    "ans": 2,
+    "definition": "'Cheerful' and 'merry' both mean full of good spirits."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"grumpy\"?",
+    "option1": "sweet",
+    "option2": "cranky",
+    "option3": "glad",
+    "option4": "jolly",
+    "ans": 2,
+    "definition": "'Grumpy' and 'cranky' both mean in a bad, irritable mood."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"gigantic\"?",
+    "option1": "slight",
+    "option2": "tiny",
+    "option3": "mini",
+    "option4": "massive",
+    "ans": 4,
+    "definition": "'Gigantic' and 'massive' both mean very large and heavy."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"miniature\"?",
+    "option1": "wee",
+    "option2": "tall",
+    "option3": "giant",
+    "option4": "huge",
+    "ans": 1,
+    "definition": "'Miniature' and 'wee' both mean very small."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"glad\"?",
+    "option1": "mad",
+    "option2": "sorry",
+    "option3": "upset",
+    "option4": "pleased",
+    "ans": 4,
+    "definition": "'Glad' and 'pleased' both mean happy about something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"mad\"?",
+    "option1": "calm",
+    "option2": "cross",
+    "option3": "glad",
+    "option4": "happy",
+    "ans": 2,
+    "definition": "'Mad' and 'cross' both mean annoyed or angry."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"clever\"?",
+    "option1": "slow",
+    "option2": "clumsy",
+    "option3": "bright",
+    "option4": "confused",
+    "ans": 3,
+    "definition": "'Clever' and 'bright' both describe a quick, sharp mind."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"weird\"?",
+    "option1": "plain",
+    "option2": "normal",
+    "option3": "usual",
+    "option4": "odd",
+    "ans": 4,
+    "definition": "'Weird' and 'odd' both mean unusual or unexpected."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"stop\"?",
+    "option1": "go",
+    "option2": "race",
+    "option3": "halt",
+    "option4": "continue",
+    "ans": 3,
+    "definition": "'Stop' and 'halt' both mean coming to a complete standstill."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"keep\"?",
+    "option1": "waste",
+    "option2": "drop",
+    "option3": "lose",
+    "option4": "save",
+    "ans": 4,
+    "definition": "'Keep' and 'save' both mean holding onto something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"buy\"?",
+    "option1": "borrow",
+    "option2": "sell",
+    "option3": "purchase",
+    "option4": "trade",
+    "ans": 3,
+    "definition": "'Buy' and 'purchase' both mean paying money to get something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"say\"?",
+    "option1": "listen",
+    "option2": "read",
+    "option3": "hide",
+    "option4": "state",
+    "ans": 4,
+    "definition": "'Say' and 'state' both mean expressing something in words."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"leap\"?",
+    "option1": "sit",
+    "option2": "bound",
+    "option3": "slump",
+    "option4": "crawl",
+    "ans": 2,
+    "definition": "'Leap' and 'bound' both mean jumping forward or upward."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"crawl\"?",
+    "option1": "creep",
+    "option2": "gallop",
+    "option3": "soar",
+    "option4": "sprint",
+    "ans": 1,
+    "definition": "'Crawl' and 'creep' both mean moving slowly close to the ground."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"repair\"?",
+    "option1": "tear",
+    "option2": "smash",
+    "option3": "mend",
+    "option4": "crack",
+    "ans": 3,
+    "definition": "'Repair' and 'mend' both mean fixing something that was torn or broken."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"vanish\"?",
+    "option1": "appear",
+    "option2": "disappear",
+    "option3": "stay",
+    "option4": "arrive",
+    "ans": 2,
+    "definition": "'Vanish' and 'disappear' both mean going completely out of sight."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"observe\"?",
+    "option1": "miss",
+    "option2": "ignore",
+    "option3": "blink",
+    "option4": "watch",
+    "ans": 4,
+    "definition": "'Observe' and 'watch' both mean looking carefully at something."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"gather\"?",
+    "option1": "spill",
+    "option2": "collect",
+    "option3": "scatter",
+    "option4": "drop",
+    "ans": 2,
+    "definition": "'Gather' and 'collect' both mean bringing things together."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"scatter\"?",
+    "option1": "stack",
+    "option2": "collect",
+    "option3": "spread",
+    "option4": "pile",
+    "ans": 3,
+    "definition": "'Scatter' and 'spread' both mean sending things in many directions."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"damp\"?",
+    "option1": "parched",
+    "option2": "dusty",
+    "option3": "moist",
+    "option4": "dry",
+    "ans": 3,
+    "definition": "'Damp' and 'moist' both mean slightly wet."
+  },
+  {
+    "question": "Which word is a SYNONYM (means the same) for \"wise\"?",
+    "option1": "sensible",
+    "option2": "foolish",
+    "option3": "silly",
+    "option4": "rash",
+    "ans": 1,
+    "definition": "'Wise' and 'sensible' both describe making smart, thoughtful choices."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"hot\"?",
+    "option1": "bright",
+    "option2": "warm",
+    "option3": "spicy",
+    "option4": "cold",
+    "ans": 4,
+    "definition": "'Hot' and 'cold' are opposites describing temperature."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"day\"?",
+    "option1": "night",
+    "option2": "noon",
+    "option3": "sun",
+    "option4": "morning",
+    "ans": 1,
+    "definition": "'Day' is light time and 'night' is dark time—complete opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"up\"?",
+    "option1": "above",
+    "option2": "high",
+    "option3": "over",
+    "option4": "down",
+    "ans": 4,
+    "definition": "'Up' and 'down' point in opposite directions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"fast\"?",
+    "option1": "speedy",
+    "option2": "rapid",
+    "option3": "quick",
+    "option4": "slow",
+    "ans": 4,
+    "definition": "'Fast' and 'slow' are opposites describing speed."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"big\"?",
+    "option1": "tall",
+    "option2": "large",
+    "option3": "giant",
+    "option4": "small",
+    "ans": 4,
+    "definition": "'Big' and 'small' are opposites describing size."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"happy\"?",
+    "option1": "glad",
+    "option2": "joyful",
+    "option3": "sad",
+    "option4": "merry",
+    "ans": 3,
+    "definition": "'Happy' and 'sad' are opposite feelings."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"light\"?",
+    "option1": "dark",
+    "option2": "bright",
+    "option3": "sunny",
+    "option4": "clear",
+    "ans": 1,
+    "definition": "'Light' and 'dark' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"hard\"?",
+    "option1": "solid",
+    "option2": "rocky",
+    "option3": "soft",
+    "option4": "stiff",
+    "ans": 3,
+    "definition": "'Hard' and 'soft' are opposites describing how something feels."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"wet\"?",
+    "option1": "rainy",
+    "option2": "damp",
+    "option3": "soaked",
+    "option4": "dry",
+    "ans": 4,
+    "definition": "'Wet' and 'dry' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"clean\"?",
+    "option1": "pure",
+    "option2": "dirty",
+    "option3": "neat",
+    "option4": "tidy",
+    "ans": 2,
+    "definition": "'Clean' and 'dirty' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"loud\"?",
+    "option1": "shrill",
+    "option2": "quiet",
+    "option3": "noisy",
+    "option4": "booming",
+    "ans": 2,
+    "definition": "'Loud' and 'quiet' are opposites describing sound level."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"rich\"?",
+    "option1": "fancy",
+    "option2": "poor",
+    "option3": "golden",
+    "option4": "wealthy",
+    "ans": 2,
+    "definition": "'Rich' and 'poor' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"young\"?",
+    "option1": "little",
+    "option2": "new",
+    "option3": "fresh",
+    "option4": "old",
+    "ans": 4,
+    "definition": "'Young' and 'old' are opposites describing age."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"tall\"?",
+    "option1": "short",
+    "option2": "high",
+    "option3": "long",
+    "option4": "giant",
+    "ans": 1,
+    "definition": "'Tall' and 'short' are opposites describing height."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"wide\"?",
+    "option1": "narrow",
+    "option2": "thick",
+    "option3": "broad",
+    "option4": "open",
+    "ans": 1,
+    "definition": "'Wide' and 'narrow' are opposites describing width."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"thick\"?",
+    "option1": "heavy",
+    "option2": "wide",
+    "option3": "fat",
+    "option4": "thin",
+    "ans": 4,
+    "definition": "'Thick' and 'thin' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"heavy\"?",
+    "option1": "weighty",
+    "option2": "huge",
+    "option3": "light",
+    "option4": "solid",
+    "ans": 3,
+    "definition": "'Heavy' and 'light' are opposites describing weight."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"full\"?",
+    "option1": "brimming",
+    "option2": "packed",
+    "option3": "stuffed",
+    "option4": "empty",
+    "ans": 4,
+    "definition": "'Full' and 'empty' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"open\"?",
+    "option1": "unlocked",
+    "option2": "ajar",
+    "option3": "wide",
+    "option4": "closed",
+    "ans": 4,
+    "definition": "'Open' and 'closed' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"early\"?",
+    "option1": "soon",
+    "option2": "first",
+    "option3": "prompt",
+    "option4": "late",
+    "ans": 4,
+    "definition": "'Early' and 'late' are opposites describing time."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"near\"?",
+    "option1": "nearby",
+    "option2": "close",
+    "option3": "far",
+    "option4": "next",
+    "ans": 3,
+    "definition": "'Near' and 'far' are opposites describing distance."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"top\"?",
+    "option1": "roof",
+    "option2": "bottom",
+    "option3": "peak",
+    "option4": "summit",
+    "ans": 2,
+    "definition": "'Top' and 'bottom' are opposite ends."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"front\"?",
+    "option1": "face",
+    "option2": "first",
+    "option3": "ahead",
+    "option4": "back",
+    "ans": 4,
+    "definition": "'Front' and 'back' are opposite sides."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"inside\"?",
+    "option1": "under",
+    "option2": "within",
+    "option3": "indoors",
+    "option4": "outside",
+    "ans": 4,
+    "definition": "'Inside' and 'outside' are opposite locations."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"above\"?",
+    "option1": "over",
+    "option2": "below",
+    "option3": "high",
+    "option4": "upon",
+    "ans": 2,
+    "definition": "'Above' and 'below' are opposite positions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"win\"?",
+    "option1": "lose",
+    "option2": "beat",
+    "option3": "triumph",
+    "option4": "score",
+    "ans": 1,
+    "definition": "'Win' and 'lose' are opposite game outcomes."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"push\"?",
+    "option1": "shove",
+    "option2": "bump",
+    "option3": "press",
+    "option4": "pull",
+    "ans": 4,
+    "definition": "'Push' (away) and 'pull' (toward) are opposite forces."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"give\"?",
+    "option1": "take",
+    "option2": "donate",
+    "option3": "share",
+    "option4": "offer",
+    "ans": 1,
+    "definition": "'Give' and 'take' are opposite actions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"buy\"?",
+    "option1": "shop",
+    "option2": "sell",
+    "option3": "pay",
+    "option4": "spend",
+    "ans": 2,
+    "definition": "'Buy' and 'sell' are opposite actions in a store."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"laugh\"?",
+    "option1": "grin",
+    "option2": "giggle",
+    "option3": "smile",
+    "option4": "cry",
+    "ans": 4,
+    "definition": "'Laugh' and 'cry' are opposite expressions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"smile\"?",
+    "option1": "grin",
+    "option2": "cheer",
+    "option3": "beam",
+    "option4": "frown",
+    "ans": 4,
+    "definition": "'Smile' and 'frown' are opposite facial expressions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"asleep\"?",
+    "option1": "tired",
+    "option2": "dreaming",
+    "option3": "drowsy",
+    "option4": "awake",
+    "ans": 4,
+    "definition": "'Asleep' and 'awake' are opposite states."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"alive\"?",
+    "option1": "dead",
+    "option2": "active",
+    "option3": "living",
+    "option4": "breathing",
+    "ans": 1,
+    "definition": "'Alive' and 'dead' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"brave\"?",
+    "option1": "fearless",
+    "option2": "daring",
+    "option3": "bold",
+    "option4": "cowardly",
+    "ans": 4,
+    "definition": "'Brave' and 'cowardly' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"kind\"?",
+    "option1": "nice",
+    "option2": "cruel",
+    "option3": "gentle",
+    "option4": "caring",
+    "ans": 2,
+    "definition": "'Kind' and 'cruel' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"polite\"?",
+    "option1": "nice",
+    "option2": "rude",
+    "option3": "helpful",
+    "option4": "courteous",
+    "ans": 2,
+    "definition": "'Polite' and 'rude' describe opposite manners."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"honest\"?",
+    "option1": "sincere",
+    "option2": "truthful",
+    "option3": "dishonest",
+    "option4": "fair",
+    "ans": 3,
+    "definition": "'Honest' and 'dishonest' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"generous\"?",
+    "option1": "giving",
+    "option2": "selfish",
+    "option3": "sharing",
+    "option4": "kind",
+    "ans": 2,
+    "definition": "'Generous' (sharing) and 'selfish' (keeping all) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"patient\"?",
+    "option1": "quiet",
+    "option2": "calm",
+    "option3": "impatient",
+    "option4": "peaceful",
+    "ans": 3,
+    "definition": "'Patient' and 'impatient' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"careful\"?",
+    "option1": "careless",
+    "option2": "neat",
+    "option3": "cautious",
+    "option4": "safe",
+    "ans": 1,
+    "definition": "'Careful' and 'careless' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"safe\"?",
+    "option1": "guarded",
+    "option2": "secure",
+    "option3": "protected",
+    "option4": "dangerous",
+    "ans": 4,
+    "definition": "'Safe' and 'dangerous' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"strong\"?",
+    "option1": "tough",
+    "option2": "mighty",
+    "option3": "powerful",
+    "option4": "weak",
+    "ans": 4,
+    "definition": "'Strong' and 'weak' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"healthy\"?",
+    "option1": "fit",
+    "option2": "active",
+    "option3": "well",
+    "option4": "sick",
+    "ans": 4,
+    "definition": "'Healthy' and 'sick' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"smooth\"?",
+    "option1": "flat",
+    "option2": "even",
+    "option3": "rough",
+    "option4": "silky",
+    "ans": 3,
+    "definition": "'Smooth' and 'rough' are opposite textures."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"sharp\"?",
+    "option1": "spiky",
+    "option2": "dull",
+    "option3": "keen",
+    "option4": "pointed",
+    "ans": 2,
+    "definition": "'Sharp' and 'dull' are opposites for blades or pencils."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"sweet\"?",
+    "option1": "sour",
+    "option2": "yummy",
+    "option3": "ripe",
+    "option4": "sugary",
+    "ans": 1,
+    "definition": "'Sweet' (like honey) and 'sour' (like lemon) are opposite flavors."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"fresh\"?",
+    "option1": "crisp",
+    "option2": "new",
+    "option3": "stale",
+    "option4": "ripe",
+    "ans": 3,
+    "definition": "'Fresh' bread and 'stale' bread are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"raw\"?",
+    "option1": "plain",
+    "option2": "cold",
+    "option3": "uncooked",
+    "option4": "cooked",
+    "ans": 4,
+    "definition": "'Raw' and 'cooked' are opposites for food."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"neat\"?",
+    "option1": "tidy",
+    "option2": "messy",
+    "option3": "orderly",
+    "option4": "clean",
+    "ans": 2,
+    "definition": "'Neat' and 'messy' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"calm\"?",
+    "option1": "nervous",
+    "option2": "relaxed",
+    "option3": "quiet",
+    "option4": "peaceful",
+    "ans": 1,
+    "definition": "'Calm' and 'nervous' are opposite feelings."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"excited\"?",
+    "option1": "bored",
+    "option2": "happy",
+    "option3": "thrilled",
+    "option4": "eager",
+    "ans": 1,
+    "definition": "'Excited' and 'bored' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"proud\"?",
+    "option1": "glad",
+    "option2": "ashamed",
+    "option3": "boastful",
+    "option4": "pleased",
+    "ans": 2,
+    "definition": "'Proud' and 'ashamed' are opposite feelings."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"bright\"?",
+    "option1": "glowing",
+    "option2": "sunny",
+    "option3": "dim",
+    "option4": "clear",
+    "ans": 3,
+    "definition": "'Bright' and 'dim' are opposite levels of light."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"clear\"?",
+    "option1": "cloudy",
+    "option2": "sunny",
+    "option3": "pure",
+    "option4": "clean",
+    "ans": 1,
+    "definition": "'Clear' and 'cloudy' describe opposite skies or water."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"freeze\"?",
+    "option1": "ice",
+    "option2": "cool",
+    "option3": "chill",
+    "option4": "melt",
+    "ans": 4,
+    "definition": "'Freeze' (liquid to solid) and 'melt' (solid to liquid) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"float\"?",
+    "option1": "sink",
+    "option2": "drift",
+    "option3": "glide",
+    "option4": "swim",
+    "ans": 1,
+    "definition": "'Float' (stay on top) and 'sink' (drop down) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"rise\"?",
+    "option1": "fall",
+    "option2": "lift",
+    "option3": "soar",
+    "option4": "climb",
+    "ans": 1,
+    "definition": "'Rise' and 'fall' are opposite motions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"grow\"?",
+    "option1": "swell",
+    "option2": "expand",
+    "option3": "stretch",
+    "option4": "shrink",
+    "ans": 4,
+    "definition": "'Grow' (get bigger) and 'shrink' (get smaller) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"build\"?",
+    "option1": "destroy",
+    "option2": "create",
+    "option3": "make",
+    "option4": "fix",
+    "ans": 1,
+    "definition": "'Build' and 'destroy' are opposite actions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"fix\"?",
+    "option1": "break",
+    "option2": "repair",
+    "option3": "glue",
+    "option4": "mend",
+    "ans": 1,
+    "definition": "'Fix' and 'break' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"hide\"?",
+    "option1": "cover",
+    "option2": "mask",
+    "option3": "bury",
+    "option4": "reveal",
+    "ans": 4,
+    "definition": "'Hide' and 'reveal' (show) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"find\"?",
+    "option1": "lose",
+    "option2": "spot",
+    "option3": "keep",
+    "option4": "discover",
+    "ans": 1,
+    "definition": "'Find' and 'lose' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"remember\"?",
+    "option1": "forget",
+    "option2": "think",
+    "option3": "recall",
+    "option4": "know",
+    "ans": 1,
+    "definition": "'Remember' and 'forget' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"agree\"?",
+    "option1": "share",
+    "option2": "nod",
+    "option3": "accept",
+    "option4": "disagree",
+    "ans": 4,
+    "definition": "'Agree' and 'disagree' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"allow\"?",
+    "option1": "forbid",
+    "option2": "let",
+    "option3": "accept",
+    "option4": "permit",
+    "ans": 1,
+    "definition": "'Allow' and 'forbid' (ban) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"arrive\"?",
+    "option1": "depart",
+    "option2": "reach",
+    "option3": "enter",
+    "option4": "stay",
+    "ans": 1,
+    "definition": "'Arrive' and 'depart' (leave) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"enter\"?",
+    "option1": "join",
+    "option2": "visit",
+    "option3": "exit",
+    "option4": "walk",
+    "ans": 3,
+    "definition": "'Enter' (go in) and 'exit' (go out) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"begin\"?",
+    "option1": "launch",
+    "option2": "open",
+    "option3": "start",
+    "option4": "finish",
+    "ans": 4,
+    "definition": "'Begin' and 'finish' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"continue\"?",
+    "option1": "stop",
+    "option2": "keep",
+    "option3": "go",
+    "option4": "last",
+    "ans": 1,
+    "definition": "'Continue' and 'stop' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"include\"?",
+    "option1": "join",
+    "option2": "count",
+    "option3": "exclude",
+    "option4": "add",
+    "ans": 3,
+    "definition": "'Include' (put in) and 'exclude' (leave out) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"increase\"?",
+    "option1": "decrease",
+    "option2": "add",
+    "option3": "grow",
+    "option4": "raise",
+    "ans": 1,
+    "definition": "'Increase' (go up) and 'decrease' (go down) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"borrow\"?",
+    "option1": "keep",
+    "option2": "lend",
+    "option3": "ask",
+    "option4": "save",
+    "ans": 2,
+    "definition": "'Borrow' (take temporarily) and 'lend' (give temporarily) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"catch\"?",
+    "option1": "throw",
+    "option2": "grab",
+    "option3": "keep",
+    "option4": "hold",
+    "ans": 1,
+    "definition": "'Catch' and 'throw' are opposite actions in ball games."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"lead\"?",
+    "option1": "follow",
+    "option2": "show",
+    "option3": "steer",
+    "option4": "guide",
+    "ans": 1,
+    "definition": "'Lead' (go first) and 'follow' (go behind) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"love\"?",
+    "option1": "care",
+    "option2": "hate",
+    "option3": "adore",
+    "option4": "like",
+    "ans": 2,
+    "definition": "'Love' and 'hate' are opposite feelings."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"trust\"?",
+    "option1": "doubt",
+    "option2": "believe",
+    "option3": "hope",
+    "option4": "know",
+    "ans": 1,
+    "definition": "'Trust' and 'doubt' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"whisper\"?",
+    "option1": "mumble",
+    "option2": "sigh",
+    "option3": "murmur",
+    "option4": "shout",
+    "ans": 4,
+    "definition": "'Whisper' (very soft) and 'shout' (very loud) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"ancient\"?",
+    "option1": "aged",
+    "option2": "historic",
+    "option3": "old",
+    "option4": "modern",
+    "ans": 4,
+    "definition": "'Ancient' (very old) and 'modern' (new) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"permanent\"?",
+    "option1": "forever",
+    "option2": "lasting",
+    "option3": "steady",
+    "option4": "temporary",
+    "ans": 4,
+    "definition": "'Permanent' (lasting) and 'temporary' (short-time) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"common\"?",
+    "option1": "ordinary",
+    "option2": "usual",
+    "option3": "rare",
+    "option4": "plain",
+    "ans": 3,
+    "definition": "'Common' and 'rare' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"real\"?",
+    "option1": "actual",
+    "option2": "true",
+    "option3": "solid",
+    "option4": "fake",
+    "ans": 4,
+    "definition": "'Real' and 'fake' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"natural\"?",
+    "option1": "pure",
+    "option2": "artificial",
+    "option3": "wild",
+    "option4": "real",
+    "ans": 2,
+    "definition": "'Natural' (made by nature) and 'artificial' (human-made) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"simple\"?",
+    "option1": "plain",
+    "option2": "easy",
+    "option3": "complex",
+    "option4": "clear",
+    "ans": 3,
+    "definition": "'Simple' and 'complex' (complicated) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"easy\"?",
+    "option1": "simple",
+    "option2": "smooth",
+    "option3": "light",
+    "option4": "difficult",
+    "ans": 4,
+    "definition": "'Easy' and 'difficult' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"true\"?",
+    "option1": "right",
+    "option2": "exact",
+    "option3": "false",
+    "option4": "real",
+    "ans": 3,
+    "definition": "'True' and 'false' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"right\"?",
+    "option1": "true",
+    "option2": "correct",
+    "option3": "fair",
+    "option4": "wrong",
+    "ans": 4,
+    "definition": "'Right' and 'wrong' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"victory\"?",
+    "option1": "prize",
+    "option2": "success",
+    "option3": "defeat",
+    "option4": "win",
+    "ans": 3,
+    "definition": "'Victory' and 'defeat' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"peace\"?",
+    "option1": "war",
+    "option2": "harmony",
+    "option3": "calm",
+    "option4": "quiet",
+    "ans": 1,
+    "definition": "'Peace' and 'war' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"friend\"?",
+    "option1": "pal",
+    "option2": "enemy",
+    "option3": "partner",
+    "option4": "buddy",
+    "ans": 2,
+    "definition": "'Friend' and 'enemy' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"hero\"?",
+    "option1": "champion",
+    "option2": "helper",
+    "option3": "villain",
+    "option4": "star",
+    "ans": 3,
+    "definition": "'Hero' and 'villain' are opposite story roles."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"question\"?",
+    "option1": "riddle",
+    "option2": "ask",
+    "option3": "puzzle",
+    "option4": "answer",
+    "ans": 4,
+    "definition": "'Question' and 'answer' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"sunrise\"?",
+    "option1": "dawn",
+    "option2": "day",
+    "option3": "sunset",
+    "option4": "morning",
+    "ans": 3,
+    "definition": "'Sunrise' (morning) and 'sunset' (evening) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"summer\"?",
+    "option1": "warmth",
+    "option2": "winter",
+    "option3": "July",
+    "option4": "spring",
+    "ans": 2,
+    "definition": "'Summer' and 'winter' are opposite seasons."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"north\"?",
+    "option1": "up",
+    "option2": "east",
+    "option3": "south",
+    "option4": "west",
+    "ans": 3,
+    "definition": "'North' and 'south' are opposite compass directions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"east\"?",
+    "option1": "right",
+    "option2": "south",
+    "option3": "north",
+    "option4": "west",
+    "ans": 4,
+    "definition": "'East' and 'west' are opposite compass directions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"maximum\"?",
+    "option1": "largest",
+    "option2": "most",
+    "option3": "highest",
+    "option4": "minimum",
+    "ans": 4,
+    "definition": "'Maximum' (most) and 'minimum' (least) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"majority\"?",
+    "option1": "most",
+    "option2": "group",
+    "option3": "minority",
+    "option4": "crowd",
+    "ans": 3,
+    "definition": "'Majority' (larger part) and 'minority' (smaller part) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"public\"?",
+    "option1": "open",
+    "option2": "shared",
+    "option3": "private",
+    "option4": "common",
+    "ans": 3,
+    "definition": "'Public' (for everyone) and 'private' (personal) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"solid\"?",
+    "option1": "hard",
+    "option2": "liquid",
+    "option3": "firm",
+    "option4": "frozen",
+    "ans": 2,
+    "definition": "'Solid' and 'liquid' are opposite states of matter (like ice vs. water)."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"tame\"?",
+    "option1": "wild",
+    "option2": "gentle",
+    "option3": "pet",
+    "option4": "calm",
+    "ans": 1,
+    "definition": "'Tame' (gentle pet) and 'wild' (untamed in nature) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"giant\"?",
+    "option1": "tiny",
+    "option2": "large",
+    "option3": "huge",
+    "option4": "tall",
+    "ans": 1,
+    "definition": "'Giant' and 'tiny' are opposite sizes."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"straight\"?",
+    "option1": "flat",
+    "option2": "direct",
+    "option3": "crooked",
+    "option4": "even",
+    "ans": 3,
+    "definition": "'Straight' and 'crooked' (bent) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"tight\"?",
+    "option1": "loose",
+    "option2": "firm",
+    "option3": "close",
+    "option4": "snug",
+    "ans": 1,
+    "definition": "'Tight' and 'loose' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"humble\"?",
+    "option1": "shy",
+    "option2": "boastful",
+    "option3": "quiet",
+    "option4": "modest",
+    "ans": 2,
+    "definition": "'Humble' (modest) and 'boastful' (bragging) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"guilty\"?",
+    "option1": "caught",
+    "option2": "wrong",
+    "option3": "innocent",
+    "option4": "blame",
+    "ans": 3,
+    "definition": "'Guilty' and 'innocent' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"flexible\"?",
+    "option1": "stretchy",
+    "option2": "bendy",
+    "option3": "stiff",
+    "option4": "soft",
+    "ans": 3,
+    "definition": "'Flexible' (bendy) and 'stiff' (rigid) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"cheerful\"?",
+    "option1": "jolly",
+    "option2": "sunny",
+    "option3": "happy",
+    "option4": "gloomy",
+    "ans": 4,
+    "definition": "'Cheerful' and 'gloomy' are opposite moods."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"abundant\"?",
+    "option1": "scarce",
+    "option2": "plenty",
+    "option3": "extra",
+    "option4": "full",
+    "ans": 1,
+    "definition": "'Abundant' (plenty) and 'scarce' (very rare) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"noisy\"?",
+    "option1": "rowdy",
+    "option2": "silent",
+    "option3": "booming",
+    "option4": "loud",
+    "ans": 2,
+    "definition": "'Noisy' and 'silent' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"warm\"?",
+    "option1": "hot",
+    "option2": "cozy",
+    "option3": "sunny",
+    "option4": "chilly",
+    "ans": 4,
+    "definition": "'Warm' and 'chilly' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"tidy\"?",
+    "option1": "clean",
+    "option2": "untidy",
+    "option3": "neat",
+    "option4": "ordered",
+    "ans": 2,
+    "definition": "'Tidy' and 'untidy' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"forward\"?",
+    "option1": "front",
+    "option2": "backward",
+    "option3": "onward",
+    "option4": "ahead",
+    "ans": 2,
+    "definition": "'Forward' and 'backward' are opposite directions."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"always\"?",
+    "option1": "never",
+    "option2": "daily",
+    "option3": "often",
+    "option4": "forever",
+    "ans": 1,
+    "definition": "'Always' (every time) and 'never' (zero times) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"often\"?",
+    "option1": "usually",
+    "option2": "seldom",
+    "option3": "daily",
+    "option4": "always",
+    "ans": 2,
+    "definition": "'Often' (frequently) and 'seldom' (rarely) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"many\"?",
+    "option1": "lots",
+    "option2": "plenty",
+    "option3": "few",
+    "option4": "several",
+    "ans": 3,
+    "definition": "'Many' and 'few' are opposite amounts."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"more\"?",
+    "option1": "added",
+    "option2": "less",
+    "option3": "plus",
+    "option4": "extra",
+    "ans": 2,
+    "definition": "'More' and 'less' are opposite amounts."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"most\"?",
+    "option1": "best",
+    "option2": "least",
+    "option3": "biggest",
+    "option4": "largest",
+    "ans": 2,
+    "definition": "'Most' and 'least' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"best\"?",
+    "option1": "great",
+    "option2": "top",
+    "option3": "finest",
+    "option4": "worst",
+    "ans": 4,
+    "definition": "'Best' and 'worst' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"first\"?",
+    "option1": "front",
+    "option2": "last",
+    "option3": "early",
+    "option4": "start",
+    "ans": 2,
+    "definition": "'First' and 'last' are opposite positions in order."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"before\"?",
+    "option1": "after",
+    "option2": "ahead",
+    "option3": "early",
+    "option4": "prior",
+    "ans": 1,
+    "definition": "'Before' and 'after' are opposites in time."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"deep\"?",
+    "option1": "low",
+    "option2": "shallow",
+    "option3": "far",
+    "option4": "bottom",
+    "ans": 2,
+    "definition": "'Deep' and 'shallow' are opposites for water depth."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"sunny\"?",
+    "option1": "clear",
+    "option2": "bright",
+    "option3": "rainy",
+    "option4": "warm",
+    "ans": 3,
+    "definition": "'Sunny' and 'rainy' are opposite weather types."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"active\"?",
+    "option1": "quick",
+    "option2": "lively",
+    "option3": "busy",
+    "option4": "lazy",
+    "ans": 4,
+    "definition": "'Active' and 'lazy' are opposite ways of spending energy."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"bold\"?",
+    "option1": "loud",
+    "option2": "daring",
+    "option3": "shy",
+    "option4": "brave",
+    "ans": 3,
+    "definition": "'Bold' and 'shy' are opposite personality traits."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"helpful\"?",
+    "option1": "kind",
+    "option2": "helpless",
+    "option3": "strong",
+    "option4": "useful",
+    "ans": 2,
+    "definition": "'Helpful' and 'helpless' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"visible\"?",
+    "option1": "invisible",
+    "option2": "bright",
+    "option3": "seen",
+    "option4": "clear",
+    "ans": 1,
+    "definition": "'Visible' (can be seen) and 'invisible' (cannot be seen) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"possible\"?",
+    "option1": "real",
+    "option2": "likely",
+    "option3": "easy",
+    "option4": "impossible",
+    "ans": 4,
+    "definition": "'Possible' and 'impossible' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"kindness\"?",
+    "option1": "care",
+    "option2": "smile",
+    "option3": "love",
+    "option4": "cruelty",
+    "ans": 4,
+    "definition": "'Kindness' and 'cruelty' are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"motion\"?",
+    "option1": "speed",
+    "option2": "jump",
+    "option3": "stillness",
+    "option4": "race",
+    "ans": 3,
+    "definition": "'Motion' (moving) and 'stillness' (not moving) are opposites."
+  },
+  {
+    "question": "Which word is an ANTONYM (means the opposite) of \"ceiling\"?",
+    "option1": "floor",
+    "option2": "wall",
+    "option3": "roof",
+    "option4": "door",
+    "ans": 1,
+    "definition": "'Ceiling' (top) and 'floor' (bottom) are opposite parts of a room."
+  }
+]

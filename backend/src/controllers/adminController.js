@@ -42,6 +42,7 @@ export const getAdminAnalytics = async (_req, res, next) => {
       registeredAttempts,
       guestAttempts,
       allCategories,
+      activeQuestionsByCategory,
       attemptsByCategory,
       mixedAgg,
       allAttemptsScores,
@@ -71,11 +72,12 @@ export const getAdminAnalytics = async (_req, res, next) => {
         orderBy: { id: "asc" },
         include: {
           _count: { select: { questions: true } },
-          questions: {
-            where: { isActive: true },
-            select: { id: true },
-          },
         },
+      }),
+      prisma.question.groupBy({
+        by: ["categoryId"],
+        where: { isActive: true },
+        _count: { id: true },
       }),
       prisma.quizAttempt.groupBy({
         by: ["categoryId"],
@@ -141,6 +143,13 @@ export const getAdminAnalytics = async (_req, res, next) => {
       ])
     );
 
+    const activeQCountMap = new Map(
+      activeQuestionsByCategory.map((item) => [
+        item.categoryId,
+        item._count.id || 0,
+      ])
+    );
+
     const topicPerformance = [
       {
         id: "all",
@@ -164,7 +173,7 @@ export const getAdminAnalytics = async (_req, res, next) => {
           icon: cat.icon || "📚",
           isActive: cat.isActive,
           totalQuestions: cat._count.questions,
-          activeQuestions: cat.questions.length,
+          activeQuestions: activeQCountMap.get(cat.id) || 0,
           attemptsCount: stats.attemptsCount,
           avgPercentage: stats.avgPercentage,
         };
@@ -586,18 +595,25 @@ export const resetUserPasswordByAdmin = async (req, res, next) => {
 // 3. QUIZ TOPIC (CATEGORY) MANAGEMENT — SOFT ACTIVE/DEACTIVE ONLY
 export const listAdminCategories = async (_req, res, next) => {
   try {
-    const categories = await prisma.category.findMany({
-      orderBy: { id: "asc" },
-      include: {
-        _count: {
-          select: { questions: true, attempts: true },
+    const [categories, activeCounts] = await Promise.all([
+      prisma.category.findMany({
+        orderBy: { id: "asc" },
+        include: {
+          _count: {
+            select: { questions: true, attempts: true },
+          },
         },
-        questions: {
-          where: { isActive: true },
-          select: { id: true },
-        },
-      },
-    });
+      }),
+      prisma.question.groupBy({
+        by: ["categoryId"],
+        where: { isActive: true },
+        _count: { id: true },
+      }),
+    ]);
+
+    const activeCountMap = new Map(
+      activeCounts.map((row) => [row.categoryId, row._count.id || 0])
+    );
 
     const formatted = categories.map((cat) => ({
       id: cat.id,
@@ -606,7 +622,7 @@ export const listAdminCategories = async (_req, res, next) => {
       icon: cat.icon || "📚",
       isActive: cat.isActive,
       totalQuestions: cat._count.questions,
-      activeQuestions: cat.questions.length,
+      activeQuestions: activeCountMap.get(cat.id) || 0,
       attemptsCount: cat._count.attempts,
       createdAt: cat.createdAt,
       updatedAt: cat.updatedAt,

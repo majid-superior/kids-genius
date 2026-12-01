@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "In which country is the famous landmark Eiffel Tower located?",
+    "option1": "France",
+    "option2": "Belgium",
+    "option3": "Italy",
+    "option4": "Spain",
+    "ans": 1,
+    "definition": "Eiffel Tower is a celebrated landmark located in Paris, France."
+  },
+  {
+    "question": "Where in France can visitors find Eiffel Tower?",
+    "option1": "Brussels",
+    "option2": "Paris",
+    "option3": "Rome",
+    "option4": "London",
+    "ans": 2,
+    "definition": "Eiffel Tower stands in Paris, France."
+  },
+  {
+    "question": "What material is the Eiffel Tower primarily built from?",
+    "option1": "Wrought iron",
+    "option2": "Reinforced concrete",
+    "option3": "White marble",
+    "option4": "Red sandstone",
+    "ans": 1,
+    "definition": "Wrought iron is a key feature of Eiffel Tower in France."
+  },
+  {
+    "question": "Why was the Eiffel Tower originally built in 1889?",
+    "option1": "As a royal palace for King Louis XIV",
+    "option2": "As an ancient Roman temple",
+    "option3": "As the entrance arch for the 1889 World's Fair",
+    "option4": "As a lighthouse for ships",
+    "ans": 3,
+    "definition": "As the entrance arch for the 1889 World's Fair — this is an important fact about the history of Eiffel Tower."
+  },
+  {
+    "question": "In which country is the famous landmark Great Wall of China located?",
+    "option1": "South Korea",
+    "option2": "Mongolia",
+    "option3": "China",
+    "option4": "Japan",
+    "ans": 3,
+    "definition": "Great Wall of China is a celebrated landmark located in Northern China, China."
+  },
+  {
+    "question": "Where in China can visitors find Great Wall of China?",
+    "option1": "Western Thailand",
+    "option2": "Northern China",
+    "option3": "Central Japan",
+    "option4": "Southern India",
+    "ans": 2,
+    "definition": "Great Wall of China stands in Northern China, China."
+  },
+  {
+    "question": "Why was the Great Wall of China originally built across northern China?",
+    "option1": "To mark the Equator",
+    "option2": "To protect borders and trade routes from invasions",
+    "option3": "To serve as a royal swimming pool",
+    "option4": "To carry river water to cities",
+    "ans": 2,
+    "definition": "To protect borders and trade routes from invasions is a key feature of Great Wall of China in China."
+  },
+  {
+    "question": "Which material was commonly used along with stone to build parts of the Great Wall?",
+    "option1": "Brick and rammed earth",
+    "option2": "Solid gold",
+    "option3": "Ice blocks",
+    "option4": "Aluminum and glass",
+    "ans": 1,
+    "definition": "Brick and rammed earth — this is an important fact about the history of Great Wall of China."
+  },
+  {
+    "question": "In which country is the famous landmark Great Pyramid of Giza located?",
+    "option1": "Jordan",
+    "option2": "Egypt",
+    "option3": "Iraq",
+    "option4": "Morocco",
+    "ans": 2,
+    "definition": "Great Pyramid of Giza is a celebrated landmark located in Giza, Egypt."
+  },
+  {
+    "question": "Where in Egypt can visitors find Great Pyramid of Giza?",
+    "option1": "Alexandria",
+    "option2": "Luxor",
+    "option3": "Giza",
+    "option4": "Cairo's southern island",
+    "ans": 3,
+    "definition": "Great Pyramid of Giza stands in Giza, Egypt."
+  },
+  {
+    "question": "Who was the Great Pyramid of Giza built to serve as a tomb for?",
+    "option1": "Alexander the Great",
+    "option2": "Pharaoh Khufu",
+    "option3": "Julius Caesar",
+    "option4": "Emperor Shah Jahan",
+    "ans": 2,
+    "definition": "Pharaoh Khufu is a key feature of Great Pyramid of Giza in Egypt."
+  },
+  {
+    "question": "Which ancient status belongs uniquely to the Great Pyramid of Giza today?",
+    "option1": "The only surviving Wonder of the Ancient World",
+    "option2": "The tallest skyscraper on Earth",
+    "option3": "The youngest pyramid in Egypt",
+    "option4": "The only pyramid built of wood",
+    "ans": 1,
+    "definition": "The only surviving Wonder of the Ancient World — this is an important fact about the history of Great Pyramid of Giza."
+  },
+  {
+    "question": "In which country is the famous landmark Great Sphinx of Giza located?",
+    "option1": "Turkey",
+    "option2": "Sudan",
+    "option3": "Greece",
+    "option4": "Egypt",
+    "ans": 4,
+    "definition": "Great Sphinx of Giza is a celebrated landmark located in Giza, Egypt."
+  },
+  {
+    "question": "Where in Egypt can visitors find Great Sphinx of Giza?",
+    "option1": "Petra",
+    "option2": "Athens",
+    "option3": "Luxor",
+    "option4": "Giza",
+    "ans": 4,
+    "definition": "Great Sphinx of Giza stands in Giza, Egypt."
+  },
+  {
+    "question": "Which two creatures make up the shape of the Great Sphinx of Giza?",
+    "option1": "The body of a fish and the head of a lion",
+    "option2": "The body of a horse and the wings of a bird",
+    "option3": "The body of a bull and the head of an eagle",
+    "option4": "The body of a lion and the head of a human",
+    "ans": 4,
+    "definition": "The body of a lion and the head of a human is a key feature of Great Sphinx of Giza in Egypt."
+  },
+  {
+    "question": "What type of rock was the Great Sphinx carved directly out of?",
+    "option1": "Baked clay bricks",
+    "option2": "Black volcanic obsidian",
+    "option3": "Imported Italian marble",
+    "option4": "A single ridge of limestone bedrock",
+    "ans": 4,
+    "definition": "A single ridge of limestone bedrock — this is an important fact about the history of Great Sphinx of Giza."
+  },
+  {
+    "question": "In which country is the famous landmark Taj Mahal located?",
+    "option1": "Bangladesh",
+    "option2": "Nepal",
+    "option3": "India",
+    "option4": "Pakistan",
+    "ans": 3,
+    "definition": "Taj Mahal is a celebrated landmark located in Agra, India."
+  },
+  {
+    "question": "Where in India can visitors find Taj Mahal?",
+    "option1": "New Delhi",
+    "option2": "Jaipur",
+    "option3": "Mumbai",
+    "option4": "Agra",
+    "ans": 4,
+    "definition": "Taj Mahal stands in Agra, India."
+  },
+  {
+    "question": "What stone gives the Taj Mahal its famous gleaming look?",
+    "option1": "Blue slate",
+    "option2": "White marble",
+    "option3": "Red granite",
+    "option4": "Yellow limestone",
+    "ans": 2,
+    "definition": "White marble is a key feature of Taj Mahal in India."
+  },
+  {
+    "question": "Who commissioned the Taj Mahal in memory of his wife Mumtaz Mahal?",
+    "option1": "Mughal Emperor Shah Jahan",
+    "option2": "Akbar the Great",
+    "option3": "Sher Shah Suri",
+    "option4": "Emperor Ashoka",
+    "ans": 1,
+    "definition": "Mughal Emperor Shah Jahan — this is an important fact about the history of Taj Mahal."
+  },
+  {
+    "question": "In which country is the famous landmark Colosseum located?",
+    "option1": "Spain",
+    "option2": "Italy",
+    "option3": "France",
+    "option4": "Greece",
+    "ans": 2,
+    "definition": "Colosseum is a celebrated landmark located in Rome, Italy."
+  },
+  {
+    "question": "Where in Italy can visitors find Colosseum?",
+    "option1": "Athens",
+    "option2": "Milan",
+    "option3": "Rome",
+    "option4": "Venice",
+    "ans": 3,
+    "definition": "Colosseum stands in Rome, Italy."
+  },
+  {
+    "question": "What events were famously held inside Rome's ancient Colosseum?",
+    "option1": "Hot air balloon races",
+    "option2": "Gladiator contests and public spectacles",
+    "option3": "Ice hockey tournaments",
+    "option4": "Royal coronations",
+    "ans": 2,
+    "definition": "Gladiator contests and public spectacles is a key feature of Colosseum in Italy."
+  },
+  {
+    "question": "What geometric shape is the floor plan of the Colosseum?",
+    "option1": "An oval amphitheater",
+    "option2": "A straight wall",
+    "option3": "A square fortress",
+    "option4": "A triangle",
+    "ans": 1,
+    "definition": "An oval amphitheater — this is an important fact about the history of Colosseum."
+  },
+  {
+    "question": "In which country is the famous landmark Statue of Liberty located?",
+    "option1": "France",
+    "option2": "United Kingdom",
+    "option3": "Canada",
+    "option4": "United States",
+    "ans": 4,
+    "definition": "Statue of Liberty is a celebrated landmark located in New York City, United States."
+  },
+  {
+    "question": "Where in United States can visitors find Statue of Liberty?",
+    "option1": "Boston",
+    "option2": "San Francisco",
+    "option3": "Washington, D.C.",
+    "option4": "New York City",
+    "ans": 4,
+    "definition": "Statue of Liberty stands in New York City, United States."
+  },
+  {
+    "question": "Which country gifted the Statue of Liberty to the United States?",
+    "option1": "United Kingdom",
+    "option2": "Spain",
+    "option3": "France",
+    "option4": "Italy",
+    "ans": 3,
+    "definition": "France is a key feature of Statue of Liberty in United States."
+  },
+  {
+    "question": "Why does the Statue of Liberty appear green even though she is covered in copper?",
+    "option1": "She was painted green every year",
+    "option2": "Natural weathering formed a green patina over the copper",
+    "option3": "She is made of green marble",
+    "option4": "Moss grew over her stone",
+    "ans": 2,
+    "definition": "Natural weathering formed a green patina over the copper — this is an important fact about the history of Statue of Liberty."
+  },
+  {
+    "question": "In which country is the famous landmark Big Ben located?",
+    "option1": "France",
+    "option2": "Germany",
+    "option3": "United Kingdom",
+    "option4": "Ireland",
+    "ans": 3,
+    "definition": "Big Ben is a celebrated landmark located in London, United Kingdom."
+  },
+  {
+    "question": "Where in United Kingdom can visitors find Big Ben?",
+    "option1": "Manchester",
+    "option2": "London",
+    "option3": "Edinburgh",
+    "option4": "Dublin",
+    "ans": 2,
+    "definition": "Big Ben stands in London, United Kingdom."
+  },
+  {
+    "question": "In London's famous landmark, what does the nickname 'Big Ben' officially refer to?",
+    "option1": "The giant Great Bell inside Elizabeth Tower",
+    "option2": "The royal palace gate",
+    "option3": "The River Thames bridge",
+    "option4": "The Parliament basement",
+    "ans": 1,
+    "definition": "The giant Great Bell inside Elizabeth Tower is a key feature of Big Ben in United Kingdom."
+  },
+  {
+    "question": "Which famous London building is attached to Elizabeth Tower (Big Ben)?",
+    "option1": "The Palace of Westminster (Houses of Parliament)",
+    "option2": "Tower of London",
+    "option3": "British Museum",
+    "option4": "Buckingham Palace",
+    "ans": 1,
+    "definition": "The Palace of Westminster (Houses of Parliament) — this is an important fact about the history of Big Ben."
+  },
+  {
+    "question": "In which country is the famous landmark Sydney Opera House located?",
+    "option1": "United Kingdom",
+    "option2": "Australia",
+    "option3": "United States",
+    "option4": "New Zealand",
+    "ans": 2,
+    "definition": "Sydney Opera House is a celebrated landmark located in Sydney, Australia."
+  },
+  {
+    "question": "Where in Australia can visitors find Sydney Opera House?",
+    "option1": "Melbourne",
+    "option2": "Canberra",
+    "option3": "Auckland",
+    "option4": "Sydney",
+    "ans": 4,
+    "definition": "Sydney Opera House stands in Sydney, Australia."
+  },
+  {
+    "question": "What do the curved white roofs of the Sydney Opera House look like?",
+    "option1": "A medieval castle",
+    "option2": "Snowy mountain peaks",
+    "option3": "A giant pyramid",
+    "option4": "Giant billowing sails or shells",
+    "ans": 4,
+    "definition": "Giant billowing sails or shells is a key feature of Sydney Opera House in Australia."
+  },
+  {
+    "question": "Where is the Sydney Opera House located?",
+    "option1": "On Bennelong Point beside Sydney Harbour",
+    "option2": "In the Australian Outback",
+    "option3": "On a coral island in Fiji",
+    "option4": "In downtown Canberra",
+    "ans": 1,
+    "definition": "On Bennelong Point beside Sydney Harbour — this is an important fact about the history of Sydney Opera House."
+  },
+  {
+    "question": "In which country is the famous landmark Machu Picchu located?",
+    "option1": "Chile",
+    "option2": "Peru",
+    "option3": "Mexico",
+    "option4": "Brazil",
+    "ans": 2,
+    "definition": "Machu Picchu is a celebrated landmark located in Andes Mountains, Peru."
+  },
+  {
+    "question": "Where in Peru can visitors find Machu Picchu?",
+    "option1": "Yucatán Peninsula",
+    "option2": "Amazon Rainforest",
+    "option3": "Andes Mountains",
+    "option4": "Atacama Coast",
+    "ans": 3,
+    "definition": "Machu Picchu stands in Andes Mountains, Peru."
+  },
+  {
+    "question": "Which ancient civilization built the mountaintop citadel of Machu Picchu?",
+    "option1": "The Vikings",
+    "option2": "The Egyptians",
+    "option3": "The Romans",
+    "option4": "The Inca",
+    "ans": 4,
+    "definition": "The Inca is a key feature of Machu Picchu in Peru."
+  },
+  {
+    "question": "How did Inca builders fit the stones of Machu Picchu together so tightly?",
+    "option1": "By tying them with ropes",
+    "option2": "By cutting stones cleanly so they lock together without mortar",
+    "option3": "By gluing them with melted iron",
+    "option4": "By using plastic pegs",
+    "ans": 2,
+    "definition": "By cutting stones cleanly so they lock together without mortar — this is an important fact about the history of Machu Picchu."
+  },
+  {
+    "question": "In which country is the famous landmark Petra located?",
+    "option1": "Oman",
+    "option2": "Jordan",
+    "option3": "Egypt",
+    "option4": "Lebanon",
+    "ans": 2,
+    "definition": "Petra is a celebrated landmark located in Ma'an, Jordan."
+  },
+  {
+    "question": "Where in Jordan can visitors find Petra?",
+    "option1": "Amman",
+    "option2": "Cairo",
+    "option3": "Beirut",
+    "option4": "Ma'an",
+    "ans": 4,
+    "definition": "Petra stands in Ma'an, Jordan."
+  },
+  {
+    "question": "Why is the ancient city of Petra often called the 'Rose City'?",
+    "option1": "Its buildings are carved into pink and rose-red sandstone cliffs",
+    "option2": "It was built by Queen Rose",
+    "option3": "Millions of roses grow inside its caves",
+    "option4": "Its roofs are covered in pink paint",
+    "ans": 1,
+    "definition": "Its buildings are carved into pink and rose-red sandstone cliffs is a key feature of Petra in Jordan."
+  },
+  {
+    "question": "Which ancient Arab people carved Petra into desert canyons?",
+    "option1": "The Normans",
+    "option2": "The Nabataeans",
+    "option3": "The Aztecs",
+    "option4": "The Spartans",
+    "ans": 2,
+    "definition": "The Nabataeans — this is an important fact about the history of Petra."
+  },
+  {
+    "question": "In which country is the famous landmark Burj Khalifa located?",
+    "option1": "Saudi Arabia",
+    "option2": "United Arab Emirates",
+    "option3": "Qatar",
+    "option4": "Kuwait",
+    "ans": 2,
+    "definition": "Burj Khalifa is a celebrated landmark located in Dubai, United Arab Emirates."
+  },
+  {
+    "question": "Where in United Arab Emirates can visitors find Burj Khalifa?",
+    "option1": "Doha",
+    "option2": "Abu Dhabi",
+    "option3": "Dubai",
+    "option4": "Riyadh",
+    "ans": 3,
+    "definition": "Burj Khalifa stands in Dubai, United Arab Emirates."
+  },
+  {
+    "question": "What world record does the Burj Khalifa hold?",
+    "option1": "Tallest building in the world",
+    "option2": "Widest wooden bridge",
+    "option3": "Oldest stone pyramid",
+    "option4": "Deepest underground cave",
+    "ans": 1,
+    "definition": "Tallest building in the world is a key feature of Burj Khalifa in United Arab Emirates."
+  },
+  {
+    "question": "What desert flower inspired the Y-shaped base design of the Burj Khalifa?",
+    "option1": "A pine cone",
+    "option2": "A sunflower",
+    "option3": "A cactus",
+    "option4": "The spider lily (Hymenocallis)",
+    "ans": 4,
+    "definition": "The spider lily (Hymenocallis) — this is an important fact about the history of Burj Khalifa."
+  },
+  {
+    "question": "In which country is the famous landmark Badshahi Mosque located?",
+    "option1": "India",
+    "option2": "Pakistan",
+    "option3": "Turkey",
+    "option4": "Iran",
+    "ans": 2,
+    "definition": "Badshahi Mosque is a celebrated landmark located in Lahore, Pakistan."
+  },
+  {
+    "question": "Where in Pakistan can visitors find Badshahi Mosque?",
+    "option1": "Multan",
+    "option2": "Islamabad",
+    "option3": "Lahore",
+    "option4": "Karachi",
+    "ans": 3,
+    "definition": "Badshahi Mosque stands in Lahore, Pakistan."
+  },
+  {
+    "question": "Which Mughal emperor ordered the construction of Lahore's Badshahi Mosque in 1671?",
+    "option1": "Maharaja Ranjit Singh",
+    "option2": "Emperor Aurangzeb",
+    "option3": "Sher Shah Suri",
+    "option4": "Emperor Babur",
+    "ans": 2,
+    "definition": "Emperor Aurangzeb is a key feature of Badshahi Mosque in Pakistan."
+  },
+  {
+    "question": "What gives the Badshahi Mosque its rich red appearance?",
+    "option1": "Red copper sheets",
+    "option2": "Red sandstone walls inlaid with white marble",
+    "option3": "Painted brick",
+    "option4": "Volcanic basalt",
+    "ans": 2,
+    "definition": "Red sandstone walls inlaid with white marble — this is an important fact about the history of Badshahi Mosque."
+  },
+  {
+    "question": "In which country is the famous landmark Faisal Mosque located?",
+    "option1": "United Arab Emirates",
+    "option2": "Saudi Arabia",
+    "option3": "Pakistan",
+    "option4": "Bangladesh",
+    "ans": 3,
+    "definition": "Faisal Mosque is a celebrated landmark located in Islamabad, Pakistan."
+  },
+  {
+    "question": "Where in Pakistan can visitors find Faisal Mosque?",
+    "option1": "Karachi",
+    "option2": "Islamabad",
+    "option3": "Peshawar",
+    "option4": "Lahore",
+    "ans": 2,
+    "definition": "Faisal Mosque stands in Islamabad, Pakistan."
+  },
+  {
+    "question": "What traditional desert shelter inspired the tent-like roof of Faisal Mosque?",
+    "option1": "A Bedouin tent",
+    "option2": "A Mongol yurt",
+    "option3": "A Viking longhouse",
+    "option4": "A log cabin",
+    "ans": 1,
+    "definition": "A Bedouin tent is a key feature of Faisal Mosque in Pakistan."
+  },
+  {
+    "question": "Which mountain hills form the scenic backdrop behind Faisal Mosque?",
+    "option1": "The Andes",
+    "option2": "The Margalla Hills",
+    "option3": "The Rockies",
+    "option4": "The Alps",
+    "ans": 2,
+    "definition": "The Margalla Hills — this is an important fact about the history of Faisal Mosque."
+  },
+  {
+    "question": "In which country is the famous landmark Christ the Redeemer located?",
+    "option1": "Peru",
+    "option2": "Colombia",
+    "option3": "Brazil",
+    "option4": "Argentina",
+    "ans": 3,
+    "definition": "Christ the Redeemer is a celebrated landmark located in Rio de Janeiro, Brazil."
+  },
+  {
+    "question": "Where in Brazil can visitors find Christ the Redeemer?",
+    "option1": "São Paulo",
+    "option2": "Buenos Aires",
+    "option3": "Brasília",
+    "option4": "Rio de Janeiro",
+    "ans": 4,
+    "definition": "Christ the Redeemer stands in Rio de Janeiro, Brazil."
+  },
+  {
+    "question": "Atop which mountain in Rio de Janeiro does Christ the Redeemer stand?",
+    "option1": "Mount Corcovado",
+    "option2": "Table Mountain",
+    "option3": "Mount Fuji",
+    "option4": "Mount Olympus",
+    "ans": 1,
+    "definition": "Mount Corcovado is a key feature of Christ the Redeemer in Brazil."
+  },
+  {
+    "question": "What stone covers the outer surface of the Christ the Redeemer statue?",
+    "option1": "Gold leaf",
+    "option2": "Millions of triangular soapstone tiles",
+    "option3": "Green bronze",
+    "option4": "Red brick",
+    "ans": 2,
+    "definition": "Millions of triangular soapstone tiles — this is an important fact about the history of Christ the Redeemer."
+  },
+  {
+    "question": "In which country is the famous landmark Mount Rushmore located?",
+    "option1": "United States",
+    "option2": "Mexico",
+    "option3": "Australia",
+    "option4": "Canada",
+    "ans": 1,
+    "definition": "Mount Rushmore is a celebrated landmark located in South Dakota, United States."
+  },
+  {
+    "question": "Where in United States can visitors find Mount Rushmore?",
+    "option1": "Texas",
+    "option2": "New York",
+    "option3": "South Dakota",
+    "option4": "California",
+    "ans": 3,
+    "definition": "Mount Rushmore stands in South Dakota, United States."
+  },
+  {
+    "question": "How many U.S. presidents have their faces carved into Mount Rushmore?",
+    "option1": "Two",
+    "option2": "Six",
+    "option3": "Four",
+    "option4": "Ten",
+    "ans": 3,
+    "definition": "Four is a key feature of Mount Rushmore in United States."
+  },
+  {
+    "question": "Which four U.S. presidents are carved into Mount Rushmore?",
+    "option1": "Jefferson, Franklin, Hamilton, and Adams",
+    "option2": "Lincoln, Grant, Eisenhower, and Truman",
+    "option3": "Washington, Adams, Kennedy, and Obama",
+    "option4": "Washington, Jefferson, Theodore Roosevelt, and Lincoln",
+    "ans": 4,
+    "definition": "Washington, Jefferson, Theodore Roosevelt, and Lincoln — this is an important fact about the history of Mount Rushmore."
+  },
+  {
+    "question": "In which country is the famous landmark Golden Gate Bridge located?",
+    "option1": "Australia",
+    "option2": "United Kingdom",
+    "option3": "United States",
+    "option4": "Canada",
+    "ans": 3,
+    "definition": "Golden Gate Bridge is a celebrated landmark located in San Francisco, United States."
+  },
+  {
+    "question": "Where in United States can visitors find Golden Gate Bridge?",
+    "option1": "Chicago",
+    "option2": "Los Angeles",
+    "option3": "Seattle",
+    "option4": "San Francisco",
+    "ans": 4,
+    "definition": "Golden Gate Bridge stands in San Francisco, United States."
+  },
+  {
+    "question": "What famous color is the Golden Gate Bridge painted in?",
+    "option1": "Bright Gold",
+    "option2": "Deep Blue",
+    "option3": "International Orange",
+    "option4": "Emerald Green",
+    "ans": 3,
+    "definition": "International Orange is a key feature of Golden Gate Bridge in United States."
+  },
+  {
+    "question": "What body of water does the Golden Gate Bridge span?",
+    "option1": "The Hudson River",
+    "option2": "The Mississippi River",
+    "option3": "The strait connecting San Francisco Bay to the Pacific Ocean",
+    "option4": "Lake Michigan",
+    "ans": 3,
+    "definition": "The strait connecting San Francisco Bay to the Pacific Ocean — this is an important fact about the history of Golden Gate Bridge."
+  },
+  {
+    "question": "In which country is the famous landmark Angkor Wat located?",
+    "option1": "Vietnam",
+    "option2": "Laos",
+    "option3": "Thailand",
+    "option4": "Cambodia",
+    "ans": 4,
+    "definition": "Angkor Wat is a celebrated landmark located in Siem Reap, Cambodia."
+  },
+  {
+    "question": "Where in Cambodia can visitors find Angkor Wat?",
+    "option1": "Bangkok",
+    "option2": "Siem Reap",
+    "option3": "Phnom Penh",
+    "option4": "Hanoi",
+    "ans": 2,
+    "definition": "Angkor Wat stands in Siem Reap, Cambodia."
+  },
+  {
+    "question": "What distinction does Angkor Wat hold among religious monuments worldwide?",
+    "option1": "The oldest wooden church",
+    "option2": "The largest religious monument in the world",
+    "option3": "The highest temple in Antarctica",
+    "option4": "The smallest stone shrine",
+    "ans": 2,
+    "definition": "The largest religious monument in the world is a key feature of Angkor Wat in Cambodia."
+  },
+  {
+    "question": "Where does an image of Angkor Wat famously appear today?",
+    "option1": "On the flag of Laos",
+    "option2": "On the flag of Thailand",
+    "option3": "On the national flag of Cambodia",
+    "option4": "On the U.S. dollar bill",
+    "ans": 3,
+    "definition": "On the national flag of Cambodia — this is an important fact about the history of Angkor Wat."
+  },
+  {
+    "question": "In which country is the famous landmark Stonehenge located?",
+    "option1": "United Kingdom",
+    "option2": "Ireland",
+    "option3": "France",
+    "option4": "Norway",
+    "ans": 1,
+    "definition": "Stonehenge is a celebrated landmark located in Wiltshire, United Kingdom."
+  },
+  {
+    "question": "Where in United Kingdom can visitors find Stonehenge?",
+    "option1": "London",
+    "option2": "Cardiff",
+    "option3": "Edinburgh",
+    "option4": "Wiltshire",
+    "ans": 4,
+    "definition": "Stonehenge stands in Wiltshire, United Kingdom."
+  },
+  {
+    "question": "How are the massive standing stones of Stonehenge arranged?",
+    "option1": "Inside an underground cave",
+    "option2": "In concentric circles and horseshoe patterns",
+    "option3": "As a tall skyscraper",
+    "option4": "In a straight wall across England",
+    "ans": 2,
+    "definition": "In concentric circles and horseshoe patterns is a key feature of Stonehenge in United Kingdom."
+  },
+  {
+    "question": "What celestial events do the stones of Stonehenge align with?",
+    "option1": "The summer and winter solstices",
+    "option2": "The orbit of Mars",
+    "option3": "Solar eclipses only",
+    "option4": "The full moon every week",
+    "ans": 1,
+    "definition": "The summer and winter solstices — this is an important fact about the history of Stonehenge."
+  },
+  {
+    "question": "In which country is the famous landmark Leaning Tower of Pisa located?",
+    "option1": "Spain",
+    "option2": "Greece",
+    "option3": "Italy",
+    "option4": "France",
+    "ans": 3,
+    "definition": "Leaning Tower of Pisa is a celebrated landmark located in Pisa, Italy."
+  },
+  {
+    "question": "Where in Italy can visitors find Leaning Tower of Pisa?",
+    "option1": "Venice",
+    "option2": "Pisa",
+    "option3": "Naples",
+    "option4": "Rome",
+    "ans": 2,
+    "definition": "Leaning Tower of Pisa stands in Pisa, Italy."
+  },
+  {
+    "question": "Why does the Leaning Tower of Pisa tilt to one side?",
+    "option1": "The architect wanted a slide",
+    "option2": "Its foundation was built on soft, unstable clay and sand",
+    "option3": "Heavy winds blew it over",
+    "option4": "An earthquake pushed it sideways in 1990",
+    "ans": 2,
+    "definition": "Its foundation was built on soft, unstable clay and sand is a key feature of Leaning Tower of Pisa in Italy."
+  },
+  {
+    "question": "What was the Leaning Tower of Pisa originally built to be?",
+    "option1": "A train station",
+    "option2": "A lighthouse for ships",
+    "option3": "A freestanding bell tower (campanile) for a cathedral",
+    "option4": "An ancient grain warehouse",
+    "ans": 3,
+    "definition": "A freestanding bell tower (campanile) for a cathedral — this is an important fact about the history of Leaning Tower of Pisa."
+  },
+  {
+    "question": "In which country is the famous landmark Parthenon located?",
+    "option1": "Egypt",
+    "option2": "Italy",
+    "option3": "Turkey",
+    "option4": "Greece",
+    "ans": 4,
+    "definition": "Parthenon is a celebrated landmark located in Athens, Greece."
+  },
+  {
+    "question": "Where in Greece can visitors find Parthenon?",
+    "option1": "Sparta",
+    "option2": "Rome",
+    "option3": "Thessaloniki",
+    "option4": "Athens",
+    "ans": 4,
+    "definition": "Parthenon stands in Athens, Greece."
+  },
+  {
+    "question": "Which Greek goddess was the Parthenon temple built to honor?",
+    "option1": "Hera, queen of the gods",
+    "option2": "Artemis, goddess of the hunt",
+    "option3": "Aphrodite, goddess of love",
+    "option4": "Athena, goddess of wisdom",
+    "ans": 4,
+    "definition": "Athena, goddess of wisdom is a key feature of Parthenon in Greece."
+  },
+  {
+    "question": "On which rocky hill in Athens does the Parthenon stand?",
+    "option1": "Mount Etna",
+    "option2": "The Palatine Hill",
+    "option3": "Castle Rock",
+    "option4": "The Acropolis",
+    "ans": 4,
+    "definition": "The Acropolis — this is an important fact about the history of Parthenon."
+  },
+  {
+    "question": "In which country is the famous landmark Alhambra located?",
+    "option1": "Portugal",
+    "option2": "Morocco",
+    "option3": "Italy",
+    "option4": "Spain",
+    "ans": 4,
+    "definition": "Alhambra is a celebrated landmark located in Granada, Spain."
+  },
+  {
+    "question": "Where in Spain can visitors find Alhambra?",
+    "option1": "Lisbon",
+    "option2": "Granada",
+    "option3": "Madrid",
+    "option4": "Barcelona",
+    "ans": 2,
+    "definition": "Alhambra stands in Granada, Spain."
+  },
+  {
+    "question": "What artistic style is the Alhambra palace famous for?",
+    "option1": "Viking wood carvings",
+    "option2": "Intricate Islamic geometric tilework, arches, and courtyards",
+    "option3": "Log cabins",
+    "option4": "Steel skyscrapers",
+    "ans": 2,
+    "definition": "Intricate Islamic geometric tilework, arches, and courtyards is a key feature of Alhambra in Spain."
+  },
+  {
+    "question": "Which mountain range rises behind the Alhambra in Granada?",
+    "option1": "The Himalayas",
+    "option2": "The Andes",
+    "option3": "The Sierra Nevada",
+    "option4": "The Rockies",
+    "ans": 3,
+    "definition": "The Sierra Nevada — this is an important fact about the history of Alhambra."
+  },
+  {
+    "question": "In which country is the famous landmark Hagia Sophia located?",
+    "option1": "Greece",
+    "option2": "Iran",
+    "option3": "Turkey",
+    "option4": "Egypt",
+    "ans": 3,
+    "definition": "Hagia Sophia is a celebrated landmark located in Istanbul, Turkey."
+  },
+  {
+    "question": "Where in Turkey can visitors find Hagia Sophia?",
+    "option1": "Ankara",
+    "option2": "Athens",
+    "option3": "Izmir",
+    "option4": "Istanbul",
+    "ans": 4,
+    "definition": "Hagia Sophia stands in Istanbul, Turkey."
+  },
+  {
+    "question": "What architectural feature made Hagia Sophia famous when completed in 537 CE?",
+    "option1": "Its massive central dome that seemed to float on light",
+    "option2": "Its underground subway",
+    "option3": "Its glass elevator",
+    "option4": "Its wooden drawbridge",
+    "ans": 1,
+    "definition": "Its massive central dome that seemed to float on light is a key feature of Hagia Sophia in Turkey."
+  },
+  {
+    "question": "Which emperor ordered the building of Hagia Sophia in Constantinople?",
+    "option1": "Pharaoh Ramesses II",
+    "option2": "Charlemagne",
+    "option3": "Julius Caesar",
+    "option4": "Byzantine Emperor Justinian I",
+    "ans": 4,
+    "definition": "Byzantine Emperor Justinian I — this is an important fact about the history of Hagia Sophia."
+  },
+  {
+    "question": "In which country is the famous landmark Chichén Itzá located?",
+    "option1": "Guatemala",
+    "option2": "Peru",
+    "option3": "Brazil",
+    "option4": "Mexico",
+    "ans": 4,
+    "definition": "Chichén Itzá is a celebrated landmark located in Yucatán Peninsula, Mexico."
+  },
+  {
+    "question": "Where in Mexico can visitors find Chichén Itzá?",
+    "option1": "Lima",
+    "option2": "Yucatán Peninsula",
+    "option3": "Cusco",
+    "option4": "Mexico City",
+    "ans": 2,
+    "definition": "Chichén Itzá stands in Yucatán Peninsula, Mexico."
+  },
+  {
+    "question": "What shadow illusion appears on the pyramid of El Castillo at Chichén Itzá during the equinoxes?",
+    "option1": "A feathered serpent appears to slither down the steps",
+    "option2": "A giant eagle flies across the plaza",
+    "option3": "A rainbow rings the summit",
+    "option4": "The pyramid disappears completely",
+    "ans": 1,
+    "definition": "A feathered serpent appears to slither down the steps is a key feature of Chichén Itzá in Mexico."
+  },
+  {
+    "question": "Which ancient civilization built the city of Chichén Itzá?",
+    "option1": "The Inca",
+    "option2": "The Romans",
+    "option3": "The Sumerians",
+    "option4": "The Maya",
+    "ans": 4,
+    "definition": "The Maya — this is an important fact about the history of Chichén Itzá."
+  },
+  {
+    "question": "In which country is the famous landmark Brandenburg Gate located?",
+    "option1": "Austria",
+    "option2": "Germany",
+    "option3": "France",
+    "option4": "Poland",
+    "ans": 2,
+    "definition": "Brandenburg Gate is a celebrated landmark located in Berlin, Germany."
+  },
+  {
+    "question": "Where in Germany can visitors find Brandenburg Gate?",
+    "option1": "Vienna",
+    "option2": "Berlin",
+    "option3": "Frankfurt",
+    "option4": "Munich",
+    "ans": 2,
+    "definition": "Brandenburg Gate stands in Berlin, Germany."
+  },
+  {
+    "question": "What statue sits on top of the Brandenburg Gate in Berlin?",
+    "option1": "A golden eagle holding a globe",
+    "option2": "A spinning windmill",
+    "option3": "A chariot pulled by four horses (Quadriga)",
+    "option4": "A stone lion",
+    "ans": 3,
+    "definition": "A chariot pulled by four horses (Quadriga) is a key feature of Brandenburg Gate in Germany."
+  },
+  {
+    "question": "What historic barrier once stood right beside the Brandenburg Gate until 1989?",
+    "option1": "The Western Wall",
+    "option2": "The Berlin Wall",
+    "option3": "Hadrian's Wall",
+    "option4": "The Great Wall",
+    "ans": 2,
+    "definition": "The Berlin Wall — this is an important fact about the history of Brandenburg Gate."
+  },
+  {
+    "question": "In which country is the famous landmark Sagrada Família located?",
+    "option1": "Italy",
+    "option2": "Spain",
+    "option3": "Portugal",
+    "option4": "France",
+    "ans": 2,
+    "definition": "Sagrada Família is a celebrated landmark located in Barcelona, Spain."
+  },
+  {
+    "question": "Where in Spain can visitors find Sagrada Família?",
+    "option1": "Madrid",
+    "option2": "Seville",
+    "option3": "Barcelona",
+    "option4": "Rome",
+    "ans": 3,
+    "definition": "Sagrada Família stands in Barcelona, Spain."
+  },
+  {
+    "question": "Which famous Catalan architect designed the Sagrada Família?",
+    "option1": "Gustave Eiffel",
+    "option2": "Antoni Gaudí",
+    "option3": "Leonardo da Vinci",
+    "option4": "Michelangelo",
+    "ans": 2,
+    "definition": "Antoni Gaudí is a key feature of Sagrada Família in Spain."
+  },
+  {
+    "question": "What is remarkable about the construction timeline of the Sagrada Família?",
+    "option1": "It floats on water",
+    "option2": "Construction began in 1882 and has continued for over 140 years",
+    "option3": "It was built by ancient Romans",
+    "option4": "It was built in only 30 days",
+    "ans": 2,
+    "definition": "Construction began in 1882 and has continued for over 140 years — this is an important fact about the history of Sagrada Família."
+  },
+  {
+    "question": "In which country is the famous landmark Tower Bridge located?",
+    "option1": "United Kingdom",
+    "option2": "Ireland",
+    "option3": "France",
+    "option4": "Netherlands",
+    "ans": 1,
+    "definition": "Tower Bridge is a celebrated landmark located in London, United Kingdom."
+  },
+  {
+    "question": "Where in United Kingdom can visitors find Tower Bridge?",
+    "option1": "Manchester",
+    "option2": "London",
+    "option3": "Paris",
+    "option4": "Edinburgh",
+    "ans": 2,
+    "definition": "Tower Bridge stands in London, United Kingdom."
+  },
+  {
+    "question": "How does Tower Bridge let tall ships pass underneath it on the River Thames?",
+    "option1": "The towers spin around",
+    "option2": "Ships are lifted over by cranes",
+    "option3": "Its middle roadway opens upward like two giant seesaws (bascule bridge)",
+    "option4": "The whole bridge sinks underwater",
+    "ans": 3,
+    "definition": "Its middle roadway opens upward like two giant seesaws (bascule bridge) is a key feature of Tower Bridge in United Kingdom."
+  },
+  {
+    "question": "Which river does Tower Bridge cross?",
+    "option1": "The River Seine",
+    "option2": "The River Thames",
+    "option3": "The Nile River",
+    "option4": "The Danube River",
+    "ans": 2,
+    "definition": "The River Thames — this is an important fact about the history of Tower Bridge."
+  },
+  {
+    "question": "In which country is the famous landmark Louvre Museum located?",
+    "option1": "Spain",
+    "option2": "Italy",
+    "option3": "France",
+    "option4": "United Kingdom",
+    "ans": 3,
+    "definition": "Louvre Museum is a celebrated landmark located in Paris, France."
+  },
+  {
+    "question": "Where in France can visitors find Louvre Museum?",
+    "option1": "Paris",
+    "option2": "London",
+    "option3": "Madrid",
+    "option4": "Rome",
+    "ans": 1,
+    "definition": "Louvre Museum stands in Paris, France."
+  },
+  {
+    "question": "What eye-catching modern structure marks the main courtyard entrance of the Louvre?",
+    "option1": "A marble lighthouse",
+    "option2": "A spinning Ferris wheel",
+    "option3": "A giant wooden horse",
+    "option4": "A large glass and metal pyramid",
+    "ans": 4,
+    "definition": "A large glass and metal pyramid is a key feature of Louvre Museum in France."
+  },
+  {
+    "question": "Which world-famous painting by Leonardo da Vinci hangs inside the Louvre?",
+    "option1": "The Scream",
+    "option2": "The Mona Lisa",
+    "option3": "Girl with a Pearl Earring",
+    "option4": "The Starry Night",
+    "ans": 2,
+    "definition": "The Mona Lisa — this is an important fact about the history of Louvre Museum."
+  },
+  {
+    "question": "In which country is the famous landmark Saint Basil's Cathedral located?",
+    "option1": "Ukraine",
+    "option2": "Russia",
+    "option3": "Finland",
+    "option4": "Poland",
+    "ans": 2,
+    "definition": "Saint Basil's Cathedral is a celebrated landmark located in Moscow, Russia."
+  },
+  {
+    "question": "Where in Russia can visitors find Saint Basil's Cathedral?",
+    "option1": "Kyiv",
+    "option2": "Warsaw",
+    "option3": "Saint Petersburg",
+    "option4": "Moscow",
+    "ans": 4,
+    "definition": "Saint Basil's Cathedral stands in Moscow, Russia."
+  },
+  {
+    "question": "What colorful feature makes Saint Basil's Cathedral instantly recognizable?",
+    "option1": "Its glass skyscrapers",
+    "option2": "Its flat grass roof",
+    "option3": "Its bright, swirling onion-shaped domes",
+    "option4": "Its pink marble arches",
+    "ans": 3,
+    "definition": "Its bright, swirling onion-shaped domes is a key feature of Saint Basil's Cathedral in Russia."
+  },
+  {
+    "question": "Which famous public square in Moscow does Saint Basil's Cathedral stand on?",
+    "option1": "Tiananmen Square",
+    "option2": "Times Square",
+    "option3": "Trafalgar Square",
+    "option4": "Red Square",
+    "ans": 4,
+    "definition": "Red Square — this is an important fact about the history of Saint Basil's Cathedral."
+  },
+  {
+    "question": "In which country is the famous landmark Forbidden City located?",
+    "option1": "China",
+    "option2": "Japan",
+    "option3": "Vietnam",
+    "option4": "South Korea",
+    "ans": 1,
+    "definition": "Forbidden City is a celebrated landmark located in Beijing, China."
+  },
+  {
+    "question": "Where in China can visitors find Forbidden City?",
+    "option1": "Tokyo",
+    "option2": "Shanghai",
+    "option3": "Xi'an",
+    "option4": "Beijing",
+    "ans": 4,
+    "definition": "Forbidden City stands in Beijing, China."
+  },
+  {
+    "question": "Why was the Forbidden City given that name?",
+    "option1": "Nobody knew where it was located",
+    "option2": "It was made of invisible glass",
+    "option3": "It was hidden underwater",
+    "option4": "Ordinary people were forbidden from entering without the emperor's permission",
+    "ans": 4,
+    "definition": "Ordinary people were forbidden from entering without the emperor's permission is a key feature of Forbidden City in China."
+  },
+  {
+    "question": "Which two Chinese dynasties ruled from the Forbidden City?",
+    "option1": "The Ming and Qing dynasties",
+    "option2": "The Gupta and Mughal dynasties",
+    "option3": "The Tudor and Stuart dynasties",
+    "option4": "The Inca and Maya dynasties",
+    "ans": 1,
+    "definition": "The Ming and Qing dynasties — this is an important fact about the history of Forbidden City."
+  },
+  {
+    "question": "In which country is the famous landmark Terracotta Army located?",
+    "option1": "China",
+    "option2": "Thailand",
+    "option3": "Mongolia",
+    "option4": "Japan",
+    "ans": 1,
+    "definition": "Terracotta Army is a celebrated landmark located in Xi'an, China."
+  },
+  {
+    "question": "Where in China can visitors find Terracotta Army?",
+    "option1": "Seoul",
+    "option2": "Beijing",
+    "option3": "Hong Kong",
+    "option4": "Xi'an",
+    "ans": 4,
+    "definition": "Terracotta Army stands in Xi'an, China."
+  },
+  {
+    "question": "What material are the thousands of life-sized soldiers of the Terracotta Army made from?",
+    "option1": "Baked clay (terracotta)",
+    "option2": "Solid silver",
+    "option3": "Carved ivory",
+    "option4": "Cast iron",
+    "ans": 1,
+    "definition": "Baked clay (terracotta) is a key feature of Terracotta Army in China."
+  },
+  {
+    "question": "Who were the Terracotta Warriors buried to guard in the afterlife?",
+    "option1": "Genghis Khan",
+    "option2": "China's first emperor, Qin Shi Huang",
+    "option3": "Marco Polo",
+    "option4": "Confucius",
+    "ans": 2,
+    "definition": "China's first emperor, Qin Shi Huang — this is an important fact about the history of Terracotta Army."
+  },
+  {
+    "question": "In which country is the famous landmark Minar-e-Pakistan located?",
+    "option1": "Afghanistan",
+    "option2": "India",
+    "option3": "Pakistan",
+    "option4": "Bangladesh",
+    "ans": 3,
+    "definition": "Minar-e-Pakistan is a celebrated landmark located in Lahore, Pakistan."
+  },
+  {
+    "question": "Where in Pakistan can visitors find Minar-e-Pakistan?",
+    "option1": "Lahore",
+    "option2": "Islamabad",
+    "option3": "Quetta",
+    "option4": "Karachi",
+    "ans": 1,
+    "definition": "Minar-e-Pakistan stands in Lahore, Pakistan."
+  },
+  {
+    "question": "What historic 1940 event does Minar-e-Pakistan commemorate?",
+    "option1": "The discovery of Mohenjo-daro",
+    "option2": "The opening of the Karakoram Highway",
+    "option3": "The passing of the Lahore Resolution",
+    "option4": "The first Olympics in Asia",
+    "ans": 3,
+    "definition": "The passing of the Lahore Resolution is a key feature of Minar-e-Pakistan in Pakistan."
+  },
+  {
+    "question": "In which public park in Lahore does Minar-e-Pakistan stand?",
+    "option1": "Fatima Jinnah Park",
+    "option2": "Greater Iqbal Park",
+    "option3": "Jinnah Park",
+    "option4": "Shalimar Gardens",
+    "ans": 2,
+    "definition": "Greater Iqbal Park — this is an important fact about the history of Minar-e-Pakistan."
+  },
+  {
+    "question": "In which country is the famous landmark Petronas Towers located?",
+    "option1": "Thailand",
+    "option2": "Malaysia",
+    "option3": "Singapore",
+    "option4": "Indonesia",
+    "ans": 2,
+    "definition": "Petronas Towers is a celebrated landmark located in Kuala Lumpur, Malaysia."
+  },
+  {
+    "question": "Where in Malaysia can visitors find Petronas Towers?",
+    "option1": "Singapore",
+    "option2": "Jakarta",
+    "option3": "Kuala Lumpur",
+    "option4": "Bangkok",
+    "ans": 3,
+    "definition": "Petronas Towers stands in Kuala Lumpur, Malaysia."
+  },
+  {
+    "question": "What connects the 41st and 42nd floors of the Petronas Twin Towers?",
+    "option1": "A train tunnel",
+    "option2": "A waterfall slide",
+    "option3": "A wooden rope ladder",
+    "option4": "A two-story Skybridge",
+    "ans": 4,
+    "definition": "A two-story Skybridge is a key feature of Petronas Towers in Malaysia."
+  },
+  {
+    "question": "What record did the Petronas Towers hold from 1998 to 2004?",
+    "option1": "Tallest buildings in the world",
+    "option2": "Smallest museum",
+    "option3": "Oldest skyscrapers",
+    "option4": "Widest suspension bridge",
+    "ans": 1,
+    "definition": "Tallest buildings in the world — this is an important fact about the history of Petronas Towers."
+  },
+  {
+    "question": "In which country is the famous landmark Marina Bay Sands located?",
+    "option1": "Singapore",
+    "option2": "Japan",
+    "option3": "Malaysia",
+    "option4": "China",
+    "ans": 1,
+    "definition": "Marina Bay Sands is a celebrated landmark located in Singapore, Singapore."
+  },
+  {
+    "question": "What unusual structure rests across the tops of Marina Bay Sands' three hotel towers?",
+    "option1": "A space rocket launchpad",
+    "option2": "A giant boat-shaped SkyPark with an infinity pool",
+    "option3": "A medieval windmill",
+    "option4": "A golden pyramid",
+    "ans": 2,
+    "definition": "A giant boat-shaped SkyPark with an infinity pool is a key feature of Marina Bay Sands in Singapore."
+  },
+  {
+    "question": "How many main hotel towers support the Marina Bay Sands SkyPark?",
+    "option1": "Three",
+    "option2": "Two",
+    "option3": "Seven",
+    "option4": "Five",
+    "ans": 1,
+    "definition": "Three — this is an important fact about the history of Marina Bay Sands."
+  },
+  {
+    "question": "In which country is the famous landmark Borobudur located?",
+    "option1": "Thailand",
+    "option2": "Sri Lanka",
+    "option3": "Indonesia",
+    "option4": "Cambodia",
+    "ans": 3,
+    "definition": "Borobudur is a celebrated landmark located in Central Java, Indonesia."
+  },
+  {
+    "question": "Where in Indonesia can visitors find Borobudur?",
+    "option1": "Central Java",
+    "option2": "Siem Reap",
+    "option3": "Bangkok",
+    "option4": "Bali",
+    "ans": 1,
+    "definition": "Borobudur stands in Central Java, Indonesia."
+  },
+  {
+    "question": "Which religion's largest temple in the world is Borobudur?",
+    "option1": "Buddhism",
+    "option2": "Greek mythology",
+    "option3": "Norse mythology",
+    "option4": "Zoroastrianism",
+    "ans": 1,
+    "definition": "Buddhism is a key feature of Borobudur in Indonesia."
+  },
+  {
+    "question": "From above, what shape do the stepped stone terraces of Borobudur form?",
+    "option1": "A five-pointed star",
+    "option2": "A giant sacred mandala",
+    "option3": "A crescent moon",
+    "option4": "A long ship",
+    "ans": 2,
+    "definition": "A giant sacred mandala — this is an important fact about the history of Borobudur."
+  },
+  {
+    "question": "In which country is the famous landmark CN Tower located?",
+    "option1": "United Kingdom",
+    "option2": "Canada",
+    "option3": "United States",
+    "option4": "Australia",
+    "ans": 2,
+    "definition": "CN Tower is a celebrated landmark located in Toronto, Canada."
+  },
+  {
+    "question": "Where in Canada can visitors find CN Tower?",
+    "option1": "Montreal",
+    "option2": "Vancouver",
+    "option3": "Toronto",
+    "option4": "Ottawa",
+    "ans": 3,
+    "definition": "CN Tower stands in Toronto, Canada."
+  },
+  {
+    "question": "Which thrilling feature lets visitors look straight down from the CN Tower's observation deck?",
+    "option1": "A strong glass floor",
+    "option2": "A rope swing",
+    "option3": "A giant slide to the street",
+    "option4": "An open trampoline",
+    "ans": 1,
+    "definition": "A strong glass floor is a key feature of CN Tower in Canada."
+  },
+  {
+    "question": "Near which Great Lake does the CN Tower stand?",
+    "option1": "Lake Michigan",
+    "option2": "Lake Superior",
+    "option3": "Lake Ontario",
+    "option4": "Lake Baikal",
+    "ans": 3,
+    "definition": "Lake Ontario — this is an important fact about the history of CN Tower."
+  },
+  {
+    "question": "In which country is the famous landmark Empire State Building located?",
+    "option1": "Germany",
+    "option2": "Canada",
+    "option3": "United Kingdom",
+    "option4": "United States",
+    "ans": 4,
+    "definition": "Empire State Building is a celebrated landmark located in New York City, United States."
+  },
+  {
+    "question": "Where in United States can visitors find Empire State Building?",
+    "option1": "Chicago",
+    "option2": "Miami",
+    "option3": "New York City",
+    "option4": "Los Angeles",
+    "ans": 3,
+    "definition": "Empire State Building stands in New York City, United States."
+  },
+  {
+    "question": "How many stories tall is the Empire State Building?",
+    "option1": "25 stories",
+    "option2": "50 stories",
+    "option3": "210 stories",
+    "option4": "102 stories",
+    "ans": 4,
+    "definition": "102 stories is a key feature of Empire State Building in United States."
+  },
+  {
+    "question": "What architectural style is the Empire State Building famous for?",
+    "option1": "Tudor",
+    "option2": "Baroque",
+    "option3": "Art Deco",
+    "option4": "Ancient Egyptian",
+    "ans": 3,
+    "definition": "Art Deco — this is an important fact about the history of Empire State Building."
+  },
+  {
+    "question": "In which country is the famous landmark Gateway Arch located?",
+    "option1": "Canada",
+    "option2": "Australia",
+    "option3": "United States",
+    "option4": "France",
+    "ans": 3,
+    "definition": "Gateway Arch is a celebrated landmark located in St. Louis, United States."
+  },
+  {
+    "question": "Where in United States can visitors find Gateway Arch?",
+    "option1": "Denver",
+    "option2": "Dallas",
+    "option3": "St. Louis",
+    "option4": "New York City",
+    "ans": 3,
+    "definition": "Gateway Arch stands in St. Louis, United States."
+  },
+  {
+    "question": "What metal covers the gleaming surface of the Gateway Arch?",
+    "option1": "Bronze",
+    "option2": "Stainless steel",
+    "option3": "Gold",
+    "option4": "Copper",
+    "ans": 2,
+    "definition": "Stainless steel is a key feature of Gateway Arch in United States."
+  },
+  {
+    "question": "What historic movement does the Gateway Arch symbolize?",
+    "option1": "The Gold Rush in Alaska",
+    "option2": "The Space Race to Mars",
+    "option3": "The westward expansion of the United States",
+    "option4": "The building of the Panama Canal",
+    "ans": 3,
+    "definition": "The westward expansion of the United States — this is an important fact about the history of Gateway Arch."
+  },
+  {
+    "question": "In which country is the famous landmark Neuschwanstein Castle located?",
+    "option1": "France",
+    "option2": "Switzerland",
+    "option3": "Austria",
+    "option4": "Germany",
+    "ans": 4,
+    "definition": "Neuschwanstein Castle is a celebrated landmark located in Bavaria, Germany."
+  },
+  {
+    "question": "Where in Germany can visitors find Neuschwanstein Castle?",
+    "option1": "Bavaria",
+    "option2": "Zurich",
+    "option3": "Berlin",
+    "option4": "Vienna",
+    "ans": 1,
+    "definition": "Neuschwanstein Castle stands in Bavaria, Germany."
+  },
+  {
+    "question": "Which king built the fairytale Neuschwanstein Castle in the Bavarian Alps?",
+    "option1": "King Henry VIII",
+    "option2": "King Arthur",
+    "option3": "Emperor Napoleon",
+    "option4": "King Ludwig II of Bavaria",
+    "ans": 4,
+    "definition": "King Ludwig II of Bavaria is a key feature of Neuschwanstein Castle in Germany."
+  },
+  {
+    "question": "What famous theme park landmark was partly inspired by Neuschwanstein Castle?",
+    "option1": "Big Ben",
+    "option2": "Sleeping Beauty Castle at Disneyland",
+    "option3": "The Eiffel Tower",
+    "option4": "The Space Needle",
+    "ans": 2,
+    "definition": "Sleeping Beauty Castle at Disneyland — this is an important fact about the history of Neuschwanstein Castle."
+  },
+  {
+    "question": "In which country is the famous landmark Pantheon located?",
+    "option1": "Italy",
+    "option2": "Turkey",
+    "option3": "Spain",
+    "option4": "Greece",
+    "ans": 1,
+    "definition": "Pantheon is a celebrated landmark located in Rome, Italy."
+  },
+  {
+    "question": "Where in Italy can visitors find Pantheon?",
+    "option1": "Florence",
+    "option2": "Venice",
+    "option3": "Athens",
+    "option4": "Rome",
+    "ans": 4,
+    "definition": "Pantheon stands in Rome, Italy."
+  },
+  {
+    "question": "What is the open circular hole at the very top of the Pantheon's dome called?",
+    "option1": "A turret",
+    "option2": "A chimney",
+    "option3": "An oculus",
+    "option4": "A spire",
+    "ans": 3,
+    "definition": "An oculus is a key feature of Pantheon in Italy."
+  },
+  {
+    "question": "What construction record does the Roman Pantheon dome still hold today?",
+    "option1": "Deepest brick well",
+    "option2": "Largest stained-glass wall",
+    "option3": "World's largest unreinforced solid concrete dome",
+    "option4": "Tallest wooden spire",
+    "ans": 3,
+    "definition": "World's largest unreinforced solid concrete dome — this is an important fact about the history of Pantheon."
+  },
+  {
+    "question": "In which country is the famous landmark Trevi Fountain located?",
+    "option1": "France",
+    "option2": "Greece",
+    "option3": "Spain",
+    "option4": "Italy",
+    "ans": 4,
+    "definition": "Trevi Fountain is a celebrated landmark located in Rome, Italy."
+  },
+  {
+    "question": "Where in Italy can visitors find Trevi Fountain?",
+    "option1": "Milan",
+    "option2": "Madrid",
+    "option3": "Rome",
+    "option4": "Paris",
+    "ans": 3,
+    "definition": "Trevi Fountain stands in Rome, Italy."
+  },
+  {
+    "question": "According to tradition, what happens if you toss a coin over your shoulder into the Trevi Fountain?",
+    "option1": "The water turns gold",
+    "option2": "A secret door opens",
+    "option3": "It ensures you will return to Rome one day",
+    "option4": "You get free pizza for a year",
+    "ans": 3,
+    "definition": "It ensures you will return to Rome one day is a key feature of Trevi Fountain in Italy."
+  },
+  {
+    "question": "Which Roman sea god stands in a shell chariot at the center of the Trevi Fountain?",
+    "option1": "Oceanus",
+    "option2": "Apollo",
+    "option3": "Zeus",
+    "option4": "Mars",
+    "ans": 1,
+    "definition": "Oceanus — this is an important fact about the history of Trevi Fountain."
+  },
+  {
+    "question": "In which country is the famous landmark Palace of Versailles located?",
+    "option1": "United Kingdom",
+    "option2": "Austria",
+    "option3": "France",
+    "option4": "Germany",
+    "ans": 3,
+    "definition": "Palace of Versailles is a celebrated landmark located in Versailles, France."
+  },
+  {
+    "question": "Where in France can visitors find Palace of Versailles?",
+    "option1": "Versailles",
+    "option2": "Lyon",
+    "option3": "Marseille",
+    "option4": "Nice",
+    "ans": 1,
+    "definition": "Palace of Versailles stands in Versailles, France."
+  },
+  {
+    "question": "Which dazzling room inside the Palace of Versailles has 357 mirrors?",
+    "option1": "The Hall of Mirrors",
+    "option2": "The Silver Ballroom",
+    "option3": "The Gold Library",
+    "option4": "The Crystal Kitchen",
+    "ans": 1,
+    "definition": "The Hall of Mirrors is a key feature of Palace of Versailles in France."
+  },
+  {
+    "question": "Which French monarch transformed Versailles into a grand royal palace?",
+    "option1": "Napoleon Bonaparte",
+    "option2": "Joan of Arc",
+    "option3": "King Louis XIV (the Sun King)",
+    "option4": "Gustave Eiffel",
+    "ans": 3,
+    "definition": "King Louis XIV (the Sun King) — this is an important fact about the history of Palace of Versailles."
+  },
+  {
+    "question": "In which country is the famous landmark Mont-Saint-Michel located?",
+    "option1": "United Kingdom",
+    "option2": "France",
+    "option3": "Ireland",
+    "option4": "Spain",
+    "ans": 2,
+    "definition": "Mont-Saint-Michel is a celebrated landmark located in Normandy, France."
+  },
+  {
+    "question": "Where in France can visitors find Mont-Saint-Michel?",
+    "option1": "Normandy",
+    "option2": "Paris",
+    "option3": "Bordeaux",
+    "option4": "Nice",
+    "ans": 1,
+    "definition": "Mont-Saint-Michel stands in Normandy, France."
+  },
+  {
+    "question": "What happens around Mont-Saint-Michel when the ocean tide rises?",
+    "option1": "A volcano erupts",
+    "option2": "The bridge folds up",
+    "option3": "The abbey floats away",
+    "option4": "The rocky mount turns into an island surrounded by water",
+    "ans": 4,
+    "definition": "The rocky mount turns into an island surrounded by water is a key feature of Mont-Saint-Michel in France."
+  },
+  {
+    "question": "What historic building crowns the top of Mont-Saint-Michel?",
+    "option1": "A medieval Benedictine abbey",
+    "option2": "A Roman colosseum",
+    "option3": "A Greek lighthouse",
+    "option4": "A modern airport",
+    "ans": 1,
+    "definition": "A medieval Benedictine abbey — this is an important fact about the history of Mont-Saint-Michel."
+  },
+  {
+    "question": "In which country is the famous landmark Moai Statues located?",
+    "option1": "Peru",
+    "option2": "Mexico",
+    "option3": "Chile",
+    "option4": "New Zealand",
+    "ans": 3,
+    "definition": "Moai Statues is a celebrated landmark located in Easter Island (Rapa Nui), Chile."
+  },
+  {
+    "question": "Where in Chile can visitors find Moai Statues?",
+    "option1": "Cusco",
+    "option2": "Santiago",
+    "option3": "Easter Island (Rapa Nui)",
+    "option4": "Auckland",
+    "ans": 3,
+    "definition": "Moai Statues stands in Easter Island (Rapa Nui), Chile."
+  },
+  {
+    "question": "What part of the Moai statues is visible above ground, though many also have buried torsos?",
+    "option1": "Wings made of feathers",
+    "option2": "Tall golden crowns",
+    "option3": "Giant carved stone heads",
+    "option4": "Wheels on carts",
+    "ans": 3,
+    "definition": "Giant carved stone heads is a key feature of Moai Statues in Chile."
+  },
+  {
+    "question": "Who carved the nearly 1,000 Moai statues on Rapa Nui?",
+    "option1": "The Maya",
+    "option2": "The Ancient Egyptians",
+    "option3": "The Polynesian Rapa Nui people",
+    "option4": "The Vikings",
+    "ans": 3,
+    "definition": "The Polynesian Rapa Nui people — this is an important fact about the history of Moai Statues."
+  },
+  {
+    "question": "In which country is the famous landmark Uluru located?",
+    "option1": "South Africa",
+    "option2": "Australia",
+    "option3": "India",
+    "option4": "United States",
+    "ans": 2,
+    "definition": "Uluru is a celebrated landmark located in Northern Territory, Australia."
+  },
+  {
+    "question": "Where in Australia can visitors find Uluru?",
+    "option1": "Sydney",
+    "option2": "Northern Territory",
+    "option3": "Perth",
+    "option4": "Brisbane",
+    "ans": 2,
+    "definition": "Uluru stands in Northern Territory, Australia."
+  },
+  {
+    "question": "What kind of natural formation is Uluru (Ayers Rock)?",
+    "option1": "A glacier of blue ice",
+    "option2": "An active snowy volcano",
+    "option3": "A coral island",
+    "option4": "A massive red sandstone monolith",
+    "ans": 4,
+    "definition": "A massive red sandstone monolith is a key feature of Uluru in Australia."
+  },
+  {
+    "question": "Why does Uluru appear to change color at sunrise and sunset?",
+    "option1": "The angle of sunlight reflects differently off the iron-rich sandstone",
+    "option2": "Workers shine colored spotlights on it",
+    "option3": "Rain washes paint onto it",
+    "option4": "Lava glows inside it",
+    "ans": 1,
+    "definition": "The angle of sunlight reflects differently off the iron-rich sandstone — this is an important fact about the history of Uluru."
+  },
+  {
+    "question": "In which country is the famous landmark Blue Mosque located?",
+    "option1": "Egypt",
+    "option2": "Turkey",
+    "option3": "Morocco",
+    "option4": "Iran",
+    "ans": 2,
+    "definition": "Blue Mosque is a celebrated landmark located in Istanbul, Turkey."
+  },
+  {
+    "question": "Where in Turkey can visitors find Blue Mosque?",
+    "option1": "Cairo",
+    "option2": "Tehran",
+    "option3": "Ankara",
+    "option4": "Istanbul",
+    "ans": 4,
+    "definition": "Blue Mosque stands in Istanbul, Turkey."
+  },
+  {
+    "question": "Why is Istanbul's Sultan Ahmed Mosque known worldwide as the Blue Mosque?",
+    "option1": "Its outer domes are painted sky blue",
+    "option2": "It sits underwater in the sea",
+    "option3": "Its interior is lined with over 20,000 hand-painted blue tiles",
+    "option4": "Blue lights shine from the roof",
+    "ans": 3,
+    "definition": "Its interior is lined with over 20,000 hand-painted blue tiles is a key feature of Blue Mosque in Turkey."
+  },
+  {
+    "question": "How many tall slender minarets surround the Blue Mosque?",
+    "option1": "Six",
+    "option2": "Twelve",
+    "option3": "Two",
+    "option4": "Four",
+    "ans": 1,
+    "definition": "Six — this is an important fact about the history of Blue Mosque."
+  },
+  {
+    "question": "In which country is the famous landmark Sheikh Zayed Grand Mosque located?",
+    "option1": "Oman",
+    "option2": "United Arab Emirates",
+    "option3": "Qatar",
+    "option4": "Saudi Arabia",
+    "ans": 2,
+    "definition": "Sheikh Zayed Grand Mosque is a celebrated landmark located in Abu Dhabi, United Arab Emirates."
+  },
+  {
+    "question": "Where in United Arab Emirates can visitors find Sheikh Zayed Grand Mosque?",
+    "option1": "Abu Dhabi",
+    "option2": "Muscat",
+    "option3": "Dubai",
+    "option4": "Doha",
+    "ans": 1,
+    "definition": "Sheikh Zayed Grand Mosque stands in Abu Dhabi, United Arab Emirates."
+  },
+  {
+    "question": "How many white marble domes crown the Sheikh Zayed Grand Mosque?",
+    "option1": "200 domes",
+    "option2": "82 domes",
+    "option3": "4 domes",
+    "option4": "12 domes",
+    "ans": 2,
+    "definition": "82 domes is a key feature of Sheikh Zayed Grand Mosque in United Arab Emirates."
+  },
+  {
+    "question": "Which world record is held by the main prayer hall carpet inside Sheikh Zayed Grand Mosque?",
+    "option1": "The oldest wooden door",
+    "option2": "The tallest stone minaret",
+    "option3": "The heaviest silver bell",
+    "option4": "One of the largest hand-knotted carpets in the world",
+    "ans": 4,
+    "definition": "One of the largest hand-knotted carpets in the world — this is an important fact about the history of Sheikh Zayed Grand Mosque."
+  },
+  {
+    "question": "In which country is the famous landmark Great Mosque of Djenné located?",
+    "option1": "Kenya",
+    "option2": "Morocco",
+    "option3": "Egypt",
+    "option4": "Mali",
+    "ans": 4,
+    "definition": "Great Mosque of Djenné is a celebrated landmark located in Djenné, Mali."
+  },
+  {
+    "question": "Where in Mali can visitors find Great Mosque of Djenné?",
+    "option1": "Cairo",
+    "option2": "Bamako",
+    "option3": "Djenné",
+    "option4": "Timbuktu",
+    "ans": 3,
+    "definition": "Great Mosque of Djenné stands in Djenné, Mali."
+  },
+  {
+    "question": "What natural material is the Great Mosque of Djenné built from?",
+    "option1": "Solid cedar logs",
+    "option2": "Polished white marble",
+    "option3": "Reinforced steel",
+    "option4": "Sun-baked mud bricks and mud plaster (banco)",
+    "ans": 4,
+    "definition": "Sun-baked mud bricks and mud plaster (banco) is a key feature of Great Mosque of Djenné in Mali."
+  },
+  {
+    "question": "What annual community festival keeps the Great Mosque of Djenné smooth and strong?",
+    "option1": "Painting the walls bright gold",
+    "option2": "The Crépissage, when townspeople replaster the walls together with fresh mud",
+    "option3": "Wrapping the roof in silk",
+    "option4": "Washing it with ocean water",
+    "ans": 2,
+    "definition": "The Crépissage, when townspeople replaster the walls together with fresh mud — this is an important fact about the history of Great Mosque of Djenné."
+  },
+  {
+    "question": "In which country is the famous landmark Table Mountain located?",
+    "option1": "South Africa",
+    "option2": "Australia",
+    "option3": "Morocco",
+    "option4": "Kenya",
+    "ans": 1,
+    "definition": "Table Mountain is a celebrated landmark located in Cape Town, South Africa."
+  },
+  {
+    "question": "Where in South Africa can visitors find Table Mountain?",
+    "option1": "Nairobi",
+    "option2": "Durban",
+    "option3": "Cape Town",
+    "option4": "Johannesburg",
+    "ans": 3,
+    "definition": "Table Mountain stands in Cape Town, South Africa."
+  },
+  {
+    "question": "Why is the mountain overlooking Cape Town called Table Mountain?",
+    "option1": "It is shaped like a chair",
+    "option2": "Kings ate dinner on it",
+    "option3": "Its summit is remarkably flat, like a tabletop",
+    "option4": "It holds a giant stone table",
+    "ans": 3,
+    "definition": "Its summit is remarkably flat, like a tabletop is a key feature of Table Mountain in South Africa."
+  },
+  {
+    "question": "What nickname is given to the cloud layer that often drapes over Table Mountain?",
+    "option1": "The 'tablecloth'",
+    "option2": "The 'blanket'",
+    "option3": "The 'halo'",
+    "option4": "The 'waterfall'",
+    "ans": 1,
+    "definition": "The 'tablecloth' — this is an important fact about the history of Table Mountain."
+  },
+  {
+    "question": "In which country is the famous landmark Red Fort located?",
+    "option1": "Nepal",
+    "option2": "India",
+    "option3": "Pakistan",
+    "option4": "Iran",
+    "ans": 2,
+    "definition": "Red Fort is a celebrated landmark located in Delhi, India."
+  },
+  {
+    "question": "Where in India can visitors find Red Fort?",
+    "option1": "Agra",
+    "option2": "Delhi",
+    "option3": "Mumbai",
+    "option4": "Jaipur",
+    "ans": 2,
+    "definition": "Red Fort stands in Delhi, India."
+  },
+  {
+    "question": "What stone gives Delhi's Red Fort (Lal Qila) its name?",
+    "option1": "Red sandstone",
+    "option2": "Terracotta clay",
+    "option3": "Red coral",
+    "option4": "Pink marble",
+    "ans": 1,
+    "definition": "Red sandstone is a key feature of Red Fort in India."
+  },
+  {
+    "question": "Which Mughal emperor built the Red Fort in 1638 when moving his capital to Delhi?",
+    "option1": "Tipu Sultan",
+    "option2": "Humayun",
+    "option3": "Babur",
+    "option4": "Shah Jahan",
+    "ans": 4,
+    "definition": "Shah Jahan — this is an important fact about the history of Red Fort."
+  },
+  {
+    "question": "In which country is the famous landmark Lotus Temple located?",
+    "option1": "Thailand",
+    "option2": "Japan",
+    "option3": "India",
+    "option4": "China",
+    "ans": 3,
+    "definition": "Lotus Temple is a celebrated landmark located in New Delhi, India."
+  },
+  {
+    "question": "Where in India can visitors find Lotus Temple?",
+    "option1": "Mumbai",
+    "option2": "New Delhi",
+    "option3": "Kolkata",
+    "option4": "Kathmandu",
+    "ans": 2,
+    "definition": "Lotus Temple stands in New Delhi, India."
+  },
+  {
+    "question": "What flower inspired the 27 marble-clad petals of the Lotus Temple?",
+    "option1": "A blooming lotus flower",
+    "option2": "A sunflower",
+    "option3": "A tulip",
+    "option4": "A red rose",
+    "ans": 1,
+    "definition": "A blooming lotus flower is a key feature of Lotus Temple in India."
+  },
+  {
+    "question": "Who is welcome to pray or meditate inside the Bahá'í Lotus Temple?",
+    "option1": "People of every religion and background",
+    "option2": "Only royal family members",
+    "option3": "Only residents of Agra",
+    "option4": "Only architects",
+    "ans": 1,
+    "definition": "People of every religion and background — this is an important fact about the history of Lotus Temple."
+  },
+  {
+    "question": "In which country is the famous landmark Hawa Mahal located?",
+    "option1": "Egypt",
+    "option2": "Morocco",
+    "option3": "Pakistan",
+    "option4": "India",
+    "ans": 4,
+    "definition": "Hawa Mahal is a celebrated landmark located in Jaipur, India."
+  },
+  {
+    "question": "Where in India can visitors find Hawa Mahal?",
+    "option1": "Udaipur",
+    "option2": "Jaipur",
+    "option3": "New Delhi",
+    "option4": "Agra",
+    "ans": 2,
+    "definition": "Hawa Mahal stands in Jaipur, India."
+  },
+  {
+    "question": "What does the name 'Hawa Mahal' translate to in English?",
+    "option1": "Palace of Winds",
+    "option2": "Tower of Stars",
+    "option3": "Palace of Mirrors",
+    "option4": "Garden of Roses",
+    "ans": 1,
+    "definition": "Palace of Winds is a key feature of Hawa Mahal in India."
+  },
+  {
+    "question": "Why does Hawa Mahal have 953 tiny latticed windows (jharokhas)?",
+    "option1": "To hold 953 bird cages",
+    "option2": "To fire cannons",
+    "option3": "To collect rainwater",
+    "option4": "To let cool breezes flow through and allow royal women to watch street life unseen",
+    "ans": 4,
+    "definition": "To let cool breezes flow through and allow royal women to watch street life unseen — this is an important fact about the history of Hawa Mahal."
+  },
+  {
+    "question": "In which country is the famous landmark Fushimi Inari Shrine located?",
+    "option1": "China",
+    "option2": "South Korea",
+    "option3": "Thailand",
+    "option4": "Japan",
+    "ans": 4,
+    "definition": "Fushimi Inari Shrine is a celebrated landmark located in Kyoto, Japan."
+  },
+  {
+    "question": "Where in Japan can visitors find Fushimi Inari Shrine?",
+    "option1": "Tokyo",
+    "option2": "Seoul",
+    "option3": "Osaka",
+    "option4": "Kyoto",
+    "ans": 4,
+    "definition": "Fushimi Inari Shrine stands in Kyoto, Japan."
+  },
+  {
+    "question": "What lines the mountain hiking trails of Fushimi Inari Shrine in Kyoto?",
+    "option1": "Rows of giant stone lions",
+    "option2": "Golden pyramids",
+    "option3": "Thousands of bright vermilion-red torii gates",
+    "option4": "Marble Roman columns",
+    "ans": 3,
+    "definition": "Thousands of bright vermilion-red torii gates is a key feature of Fushimi Inari Shrine in Japan."
+  },
+  {
+    "question": "Which animal messenger is depicted in statues throughout Fushimi Inari Shrine?",
+    "option1": "The eagle",
+    "option2": "The panda",
+    "option3": "The elephant",
+    "option4": "The fox (kitsune)",
+    "ans": 4,
+    "definition": "The fox (kitsune) — this is an important fact about the history of Fushimi Inari Shrine."
+  },
+  {
+    "question": "In which country is the famous landmark Himeji Castle located?",
+    "option1": "Vietnam",
+    "option2": "Japan",
+    "option3": "South Korea",
+    "option4": "China",
+    "ans": 2,
+    "definition": "Himeji Castle is a celebrated landmark located in Himeji, Japan."
+  },
+  {
+    "question": "Where in Japan can visitors find Himeji Castle?",
+    "option1": "Himeji",
+    "option2": "Nara",
+    "option3": "Sapporo",
+    "option4": "Tokyo",
+    "ans": 1,
+    "definition": "Himeji Castle stands in Himeji, Japan."
+  },
+  {
+    "question": "What graceful bird inspired Himeji Castle's nickname?",
+    "option1": "The Swan",
+    "option2": "The Golden Eagle",
+    "option3": "The Peacock",
+    "option4": "The White Heron (Egret)",
+    "ans": 4,
+    "definition": "The White Heron (Egret) is a key feature of Himeji Castle in Japan."
+  },
+  {
+    "question": "Why is Himeji Castle's survival since the 1600s so special?",
+    "option1": "It is built completely underground",
+    "option2": "It was moved to an island",
+    "option3": "It is made of solid titanium",
+    "option4": "It survived earthquakes and wars without ever being destroyed",
+    "ans": 4,
+    "definition": "It survived earthquakes and wars without ever being destroyed — this is an important fact about the history of Himeji Castle."
+  },
+  {
+    "question": "In which country is the famous landmark Panama Canal located?",
+    "option1": "Egypt",
+    "option2": "Colombia",
+    "option3": "Mexico",
+    "option4": "Panama",
+    "ans": 4,
+    "definition": "Panama Canal is a celebrated landmark located in Panama, Panama."
+  },
+  {
+    "question": "Which two oceans does the Panama Canal connect?",
+    "option1": "The Indian Ocean and the Arctic Ocean",
+    "option2": "The Pacific Ocean and the Indian Ocean",
+    "option3": "The Atlantic Ocean and the Pacific Ocean",
+    "option4": "The Atlantic Ocean and the Arctic Ocean",
+    "ans": 3,
+    "definition": "The Atlantic Ocean and the Pacific Ocean is a key feature of Panama Canal in Panama."
+  },
+  {
+    "question": "How does the Panama Canal raise and lower ships over hilly land?",
+    "option1": "Using giant water-filled chambers called locks",
+    "option2": "With helicopters",
+    "option3": "Through an underwater tunnel",
+    "option4": "On giant wooden wheels",
+    "ans": 1,
+    "definition": "Using giant water-filled chambers called locks — this is an important fact about the history of Panama Canal."
+  },
+  {
+    "question": "In which country is the famous landmark Hoover Dam located?",
+    "option1": "Canada",
+    "option2": "Mexico",
+    "option3": "United States",
+    "option4": "Brazil",
+    "ans": 3,
+    "definition": "Hoover Dam is a celebrated landmark located in Nevada-Arizona border, United States."
+  },
+  {
+    "question": "Where in United States can visitors find Hoover Dam?",
+    "option1": "Florida coast",
+    "option2": "Nevada-Arizona border",
+    "option3": "Texas-Oklahoma border",
+    "option4": "New York-Canada border",
+    "ans": 2,
+    "definition": "Hoover Dam stands in Nevada-Arizona border, United States."
+  },
+  {
+    "question": "Which mighty river was dammed to create the Hoover Dam?",
+    "option1": "The Colorado River",
+    "option2": "The Amazon River",
+    "option3": "The Columbia River",
+    "option4": "The Mississippi River",
+    "ans": 1,
+    "definition": "The Colorado River is a key feature of Hoover Dam in United States."
+  },
+  {
+    "question": "What huge man-made reservoir formed behind the Hoover Dam?",
+    "option1": "Lake Titicaca",
+    "option2": "Lake Mead",
+    "option3": "Lake Superior",
+    "option4": "Lake Victoria",
+    "ans": 2,
+    "definition": "Lake Mead — this is an important fact about the history of Hoover Dam."
+  },
+  {
+    "question": "In which country is the famous landmark Space Needle located?",
+    "option1": "United Kingdom",
+    "option2": "Japan",
+    "option3": "Canada",
+    "option4": "United States",
+    "ans": 4,
+    "definition": "Space Needle is a celebrated landmark located in Seattle, United States."
+  },
+  {
+    "question": "Where in United States can visitors find Space Needle?",
+    "option1": "San Francisco",
+    "option2": "Seattle",
+    "option3": "Portland",
+    "option4": "Chicago",
+    "ans": 2,
+    "definition": "Space Needle stands in Seattle, United States."
+  },
+  {
+    "question": "For which event was Seattle's Space Needle built in 1962?",
+    "option1": "The 1962 World's Fair",
+    "option2": "The U.S. Bicentennial",
+    "option3": "The 1984 Summer Olympics",
+    "option4": "The Moon landing",
+    "ans": 1,
+    "definition": "The 1962 World's Fair is a key feature of Space Needle in United States."
+  },
+  {
+    "question": "What futuristic shape tops the Space Needle?",
+    "option1": "A giant clock face",
+    "option2": "A flying-saucer-shaped observation deck",
+    "option3": "A golden dome",
+    "option4": "A stone pyramid",
+    "ans": 2,
+    "definition": "A flying-saucer-shaped observation deck — this is an important fact about the history of Space Needle."
+  },
+  {
+    "question": "In which country is the famous landmark Buckingham Palace located?",
+    "option1": "France",
+    "option2": "United Kingdom",
+    "option3": "Spain",
+    "option4": "Ireland",
+    "ans": 2,
+    "definition": "Buckingham Palace is a celebrated landmark located in London, United Kingdom."
+  },
+  {
+    "question": "Where in United Kingdom can visitors find Buckingham Palace?",
+    "option1": "Oxford",
+    "option2": "London",
+    "option3": "Liverpool",
+    "option4": "Edinburgh",
+    "ans": 2,
+    "definition": "Buckingham Palace stands in London, United Kingdom."
+  },
+  {
+    "question": "What famous ceremony takes place outside Buckingham Palace?",
+    "option1": "A weekly boat race",
+    "option2": "Tossing coins into a well",
+    "option3": "A lantern parade",
+    "option4": "The Changing of the Guard",
+    "ans": 4,
+    "definition": "The Changing of the Guard is a key feature of Buckingham Palace in United Kingdom."
+  },
+  {
+    "question": "Who uses Buckingham Palace as an official royal residence?",
+    "option1": "The British monarch",
+    "option2": "The Prime Minister of Canada",
+    "option3": "The President of France",
+    "option4": "The Pope",
+    "ans": 1,
+    "definition": "The British monarch — this is an important fact about the history of Buckingham Palace."
+  },
+  {
+    "question": "In which historic city is the Dome of the Rock located?",
+    "option1": "Baghdad",
+    "option2": "Istanbul",
+    "option3": "Jerusalem",
+    "option4": "Cairo",
+    "ans": 3,
+    "definition": "Dome of the Rock is a celebrated landmark located in Old City of Jerusalem."
+  },
+  {
+    "question": "What shimmering feature crowns the Dome of the Rock?",
+    "option1": "A glass pyramid",
+    "option2": "A gleaming gold-covered dome",
+    "option3": "A tall steel spire",
+    "option4": "A thatched roof",
+    "ans": 2,
+    "definition": "A gleaming gold-covered dome is a key feature of Dome of the Rock in Jerusalem."
+  },
+  {
+    "question": "What decorative art style covers the outer walls of the Dome of the Rock?",
+    "option1": "Colorful blue, green, and gold ceramic tiles and calligraphy",
+    "option2": "Red brick arches",
+    "option3": "Plain gray concrete",
+    "option4": "Carved wooden logs",
+    "ans": 1,
+    "definition": "Colorful blue, green, and gold ceramic tiles and calligraphy — this is an important fact about the history of Dome of the Rock."
+  },
+  {
+    "question": "In which country is the famous landmark Rohtas Fort located?",
+    "option1": "Pakistan",
+    "option2": "Afghanistan",
+    "option3": "Iran",
+    "option4": "India",
+    "ans": 1,
+    "definition": "Rohtas Fort is a celebrated landmark located in Jhelum, Punjab, Pakistan."
+  },
+  {
+    "question": "Where in Pakistan can visitors find Rohtas Fort?",
+    "option1": "Quetta",
+    "option2": "Jhelum, Punjab",
+    "option3": "Peshawar",
+    "option4": "Karachi",
+    "ans": 2,
+    "definition": "Rohtas Fort stands in Jhelum, Punjab, Pakistan."
+  },
+  {
+    "question": "Which ruler built the massive 16th-century Rohtas Fort in Punjab?",
+    "option1": "Alexander the Great",
+    "option2": "Emperor Babur",
+    "option3": "King Ashoka",
+    "option4": "Sher Shah Suri",
+    "ans": 4,
+    "definition": "Sher Shah Suri is a key feature of Rohtas Fort in Pakistan."
+  },
+  {
+    "question": "Why was Rohtas Fort recognized as a UNESCO World Heritage Site?",
+    "option1": "It sits on an ocean island",
+    "option2": "It contains ancient Egyptian tombs",
+    "option3": "It is built entirely of ice",
+    "option4": "Its enormous stone walls and gates were never captured by force",
+    "ans": 4,
+    "definition": "Its enormous stone walls and gates were never captured by force — this is an important fact about the history of Rohtas Fort."
+  },
+  {
+    "question": "Which landmark in Paris was once a medieval fortress and royal palace before becoming the world's largest art museum?",
+    "option1": "The Louvre Museum",
+    "option2": "Notre-Dame Cathedral",
+    "option3": "The Eiffel Tower",
+    "option4": "The Arc de Triomphe",
+    "ans": 1,
+    "definition": "The Louvre began as a 12th-century fortress before opening as a public museum in 1793."
+  },
+  {
+    "question": "Which famous Gothic cathedral in Paris stands on an island in the River Seine?",
+    "option1": "Westminster Abbey",
+    "option2": "Sagrada Família",
+    "option3": "Saint Basil's Cathedral",
+    "option4": "Notre-Dame de Paris",
+    "ans": 4,
+    "definition": "Notre-Dame de Paris sits on the Île de la Cité in the middle of the River Seine."
+  },
+  {
+    "question": "Which 16th-century landmark in Agra, India, stands alongside the Yamuna River?",
+    "option1": "Hawa Mahal",
+    "option2": "Lotus Temple",
+    "option3": "Taj Mahal",
+    "option4": "Gateway of India",
+    "ans": 3,
+    "definition": "The Taj Mahal sits on the southern bank of the Yamuna River in Agra."
+  },
+  {
+    "question": "Which historic monument in Washington, D.C., is a tall white marble obelisk honoring the first U.S. president?",
+    "option1": "Lincoln Memorial",
+    "option2": "Mount Rushmore",
+    "option3": "Washington Monument",
+    "option4": "Gateway Arch",
+    "ans": 3,
+    "definition": "The Washington Monument is a 169-meter marble obelisk honoring George Washington."
+  },
+  {
+    "question": "Which famous memorial in Washington, D.C., features a giant seated marble statue of the 16th U.S. president?",
+    "option1": "Lincoln Memorial",
+    "option2": "Empire State Building",
+    "option3": "Statue of Liberty",
+    "option4": "Space Needle",
+    "ans": 1,
+    "definition": "The Lincoln Memorial honors Abraham Lincoln at the western end of the National Mall."
+  },
+  {
+    "question": "Which grand arch in Paris honors those who fought and died for France?",
+    "option1": "Brandenburg Gate",
+    "option2": "Gateway Arch",
+    "option3": "Arc de Triomphe",
+    "option4": "Tower Bridge",
+    "ans": 3,
+    "definition": "The Arc de Triomphe stands at the center of Place Charles de Gaulle in Paris."
+  },
+  {
+    "question": "Which famous bridge in Sydney, Australia, is affectionately nicknamed 'The Coathanger' because of its steel arch?",
+    "option1": "Brooklyn Bridge",
+    "option2": "Sydney Harbour Bridge",
+    "option3": "Golden Gate Bridge",
+    "option4": "Tower Bridge",
+    "ans": 2,
+    "definition": "Sydney Harbour Bridge's sweeping steel arch earned it the friendly nickname 'The Coathanger'."
+  },
+  {
+    "question": "Which famous suspension bridge connects Manhattan and Brooklyn in New York City?",
+    "option1": "Sydney Harbour Bridge",
+    "option2": "Tower Bridge",
+    "option3": "Golden Gate Bridge",
+    "option4": "Brooklyn Bridge",
+    "ans": 4,
+    "definition": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world at the time."
+  },
+  {
+    "question": "Which monument in Karachi, Pakistan, is the white marble resting place of Quaid-e-Azam Muhammad Ali Jinnah?",
+    "option1": "Minar-e-Pakistan",
+    "option2": "Badshahi Mosque",
+    "option3": "Rohtas Fort",
+    "option4": "Mazar-e-Quaid",
+    "ans": 4,
+    "definition": "Mazar-e-Quaid in Karachi is the iconic white marble mausoleum of Pakistan's founder."
+  },
+  {
+    "question": "Which historic fort in Lahore, Pakistan, sits right across from the Badshahi Mosque?",
+    "option1": "Red Fort",
+    "option2": "Edinburgh Castle",
+    "option3": "Lahore Fort (Shahi Qila)",
+    "option4": "Rohtas Fort",
+    "ans": 3,
+    "definition": "Lahore Fort stands next to the Badshahi Mosque and contains the famous Sheesh Mahal (Palace of Mirrors)."
+  },
+  {
+    "question": "Which gleaming golden Sikh temple in Amritsar, India, sits in the middle of a sacred pool?",
+    "option1": "The Lotus Temple",
+    "option2": "The Golden Temple (Harmandir Sahib)",
+    "option3": "Taj Mahal",
+    "option4": "Hawa Mahal",
+    "ans": 2,
+    "definition": "The Golden Temple in Amritsar is covered in gold leaf and surrounded by the Amrit Sarovar pool."
+  },
+  {
+    "question": "Which ancient stone monument in Delhi, India, is famous for surviving over 1,600 years without rusting?",
+    "option1": "The Qutub Minar",
+    "option2": "The Red Fort",
+    "option3": "The Gateway of India",
+    "option4": "The Iron Pillar of Delhi",
+    "ans": 4,
+    "definition": "The Iron Pillar of Delhi's special iron composition created a thin protective layer that prevented rust."
+  },
+  {
+    "question": "Which famous landmark in London once served as a royal palace, fortress, and prison and today guards the Crown Jewels?",
+    "option1": "Tower of London",
+    "option2": "Buckingham Palace",
+    "option3": "British Museum",
+    "option4": "Big Ben",
+    "ans": 1,
+    "definition": "The Tower of London is guarded by the Yeoman Warders (Beefeaters) and houses the Crown Jewels."
+  },
+  {
+    "question": "Which historic castle in Scotland perches atop an extinct volcanic rock called Castle Rock?",
+    "option1": "Edinburgh Castle",
+    "option2": "Windsor Castle",
+    "option3": "Himeji Castle",
+    "option4": "Neuschwanstein Castle",
+    "ans": 1,
+    "definition": "Edinburgh Castle sits high above Scotland's capital on volcanic Castle Rock."
+  },
+  {
+    "question": "Which ancient city in southern Italy was buried and preserved under volcanic ash from Mount Vesuvius in 79 CE?",
+    "option1": "Petra",
+    "option2": "Pompeii",
+    "option3": "Athens",
+    "option4": "Sparta",
+    "ans": 2,
+    "definition": "Volcanic ash from Mount Vesuvius buried Pompeii, preserving streets, bakeries, and mosaics."
+  },
+  {
+    "question": "Which ancient temple in Rome was built with a hole in the roof to let sunlight and rain enter?",
+    "option1": "The Colosseum",
+    "option2": "The Parthenon",
+    "option3": "The Pantheon",
+    "option4": "The Alhambra",
+    "ans": 3,
+    "definition": "The Pantheon's open oculus lets sunlight stream inside and drains rainwater through tiny floor holes."
+  },
+  {
+    "question": "Which ancient stone wall in northern England was built by the Romans to mark their northern frontier?",
+    "option1": "Hadrian's Wall",
+    "option2": "The Great Wall",
+    "option3": "The Berlin Wall",
+    "option4": "The Western Wall",
+    "ans": 1,
+    "definition": "Emperor Hadrian ordered Hadrian's Wall built across northern Britain around 122 CE."
+  },
+  {
+    "question": "Which massive white marble monument in Kolkata, India, honors Queen Victoria and now serves as a museum?",
+    "option1": "Lotus Temple",
+    "option2": "Victoria Memorial",
+    "option3": "Taj Mahal",
+    "option4": "Gateway of India",
+    "ans": 2,
+    "definition": "The Victoria Memorial in Kolkata is surrounded by gardens and holds a large museum collection."
+  },
+  {
+    "question": "Which coastal arch monument in Mumbai, India, overlooks the Arabian Sea?",
+    "option1": "Gateway of India",
+    "option2": "Brandenburg Gate",
+    "option3": "Arc de Triomphe",
+    "option4": "Gateway Arch",
+    "ans": 1,
+    "definition": "Completed in 1924, the basalt Gateway of India stands at Mumbai's harbor."
+  },
+  {
+    "question": "Which monumental gate in New Delhi honors Indian soldiers and sits at the heart of the city?",
+    "option1": "Hawa Mahal",
+    "option2": "Red Fort",
+    "option3": "Taj Mahal",
+    "option4": "India Gate",
+    "ans": 4,
+    "definition": "India Gate is a 42-meter sandstone memorial arch in New Delhi."
+  },
+  {
+    "question": "Which sacred site in Saudi Arabia contains the cube-shaped Kaaba at its center?",
+    "option1": "Masjid al-Haram in Mecca",
+    "option2": "Alhambra in Granada",
+    "option3": "Blue Mosque in Istanbul",
+    "option4": "Faisal Mosque in Islamabad",
+    "ans": 1,
+    "definition": "Masjid al-Haram in Mecca is the holiest mosque in Islam, surrounding the Kaaba."
+  }
+]

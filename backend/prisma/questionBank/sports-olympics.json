@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "How many players are on a standard soccer (football) team on the field?",
+    "option1": "11",
+    "option2": "9",
+    "option3": "7",
+    "option4": "5",
+    "ans": 1,
+    "definition": "Each soccer team plays with 11 players on the field, including 1 goalkeeper and 10 outfield players."
+  },
+  {
+    "question": "How many players are on a basketball team on the court at one time?",
+    "option1": "11",
+    "option2": "5",
+    "option3": "7",
+    "option4": "6",
+    "ans": 2,
+    "definition": "In basketball, each team has 5 players on the court at a time working together to score in the hoop."
+  },
+  {
+    "question": "How many players are on a cricket team on the field?",
+    "option1": "9",
+    "option2": "10",
+    "option3": "11",
+    "option4": "12",
+    "ans": 3,
+    "definition": "A cricket team has 11 players, including batters, bowlers, and a wicketkeeper."
+  },
+  {
+    "question": "How many players are on an indoor volleyball team on the court?",
+    "option1": "5",
+    "option2": "4",
+    "option3": "8",
+    "option4": "6",
+    "ans": 4,
+    "definition": "Standard indoor volleyball is played with 6 players on each side of the net."
+  },
+  {
+    "question": "How many players per team play on the field in baseball?",
+    "option1": "9",
+    "option2": "7",
+    "option3": "6",
+    "option4": "11",
+    "ans": 1,
+    "definition": "A baseball team has 9 defensive players on the field, including the pitcher and catcher."
+  },
+  {
+    "question": "How many players are on a beach volleyball team?",
+    "option1": "6",
+    "option2": "2",
+    "option3": "3",
+    "option4": "4",
+    "ans": 2,
+    "definition": "Beach volleyball is played on sand with just 2 players on each team."
+  },
+  {
+    "question": "How many rings are on the Olympic flag?",
+    "option1": "7",
+    "option2": "6",
+    "option3": "5",
+    "option4": "4",
+    "ans": 3,
+    "definition": "The Olympic flag has 5 interlocking rings representing the union of the five inhabited continents."
+  },
+  {
+    "question": "What are the five colors of the Olympic rings?",
+    "option1": "Red, white, blue, green, and purple",
+    "option2": "Orange, purple, pink, blue, and white",
+    "option3": "Gold, silver, bronze, black, and white",
+    "option4": "Blue, yellow, black, green, and red",
+    "ans": 4,
+    "definition": "The five Olympic rings are blue, yellow, black, green, and red on a white background."
+  },
+  {
+    "question": "Which country hosted the very first Ancient Olympic Games?",
+    "option1": "Greece",
+    "option2": "France",
+    "option3": "Italy",
+    "option4": "Egypt",
+    "ans": 1,
+    "definition": "The Ancient Olympic Games began in Olympia, Greece, nearly 3,000 years ago."
+  },
+  {
+    "question": "In which city were the first Modern Olympic Games held in 1896?",
+    "option1": "Rome",
+    "option2": "Athens",
+    "option3": "Paris",
+    "option4": "London",
+    "ans": 2,
+    "definition": "The first Modern Olympic Games took place in Athens, Greece, in 1896."
+  },
+  {
+    "question": "How often are the Summer Olympic Games normally held?",
+    "option1": "Every 5 years",
+    "option2": "Every 2 years",
+    "option3": "Every 4 years",
+    "option4": "Every year",
+    "ans": 3,
+    "definition": "The Summer Olympics are held once every 4 years, and the Winter Olympics also happen every 4 years in between."
+  },
+  {
+    "question": "What medal is awarded to the first-place winner at the Olympics?",
+    "option1": "Silver",
+    "option2": "Platinum",
+    "option3": "Bronze",
+    "option4": "Gold",
+    "ans": 4,
+    "definition": "First-place Olympic champions receive a gold medal, second place gets silver, and third place gets bronze."
+  },
+  {
+    "question": "What medal is awarded for third place at the Olympics?",
+    "option1": "Bronze",
+    "option2": "Copper",
+    "option3": "Gold",
+    "option4": "Silver",
+    "ans": 1,
+    "definition": "Third-place finishers at the Olympic Games earn the bronze medal."
+  },
+  {
+    "question": "What is carried from Greece to the host city before the Olympic Games begin?",
+    "option1": "A golden soccer ball",
+    "option2": "The Olympic torch",
+    "option3": "The Olympic trophy",
+    "option4": "The Olympic bell",
+    "ans": 2,
+    "definition": "The Olympic flame is lit in Olympia, Greece, and carried by runners in a torch relay to the host stadium."
+  },
+  {
+    "question": "Which Games are held for athletes with physical or visual disabilities right after the Olympics?",
+    "option1": "The Winter Cup",
+    "option2": "The Junior Games",
+    "option3": "The Paralympic Games",
+    "option4": "The World Relay",
+    "ans": 3,
+    "definition": "The Paralympic Games showcase elite athletes with disabilities competing in summer and winter sports."
+  },
+  {
+    "question": "In tennis, what special word is used to mean a score of zero?",
+    "option1": "Blank",
+    "option2": "Empty",
+    "option3": "Zero",
+    "option4": "Love",
+    "ans": 4,
+    "definition": "In tennis, a score of 0 is called 'love,' likely coming from the French word 'l'oeuf' meaning 'egg' because an egg looks like a zero."
+  },
+  {
+    "question": "In tennis, what is it called when a serve lands in and the receiver cannot touch it?",
+    "option1": "An ace",
+    "option2": "A dunk",
+    "option3": "A goal",
+    "option4": "A strike",
+    "ans": 1,
+    "definition": "An ace is a legal serve that the opponent cannot reach or touch with their racket."
+  },
+  {
+    "question": "Which famous tennis tournament is played on grass courts in London?",
+    "option1": "The US Open",
+    "option2": "Wimbledon",
+    "option3": "The Australian Open",
+    "option4": "The French Open",
+    "ans": 2,
+    "definition": "Wimbledon is the oldest tennis tournament in the world and is famously played on green grass courts."
+  },
+  {
+    "question": "Which Grand Slam tennis tournament is played on red clay courts in Paris?",
+    "option1": "The Australian Open",
+    "option2": "The US Open",
+    "option3": "The French Open",
+    "option4": "Wimbledon",
+    "ans": 3,
+    "definition": "The French Open, also called Roland-Garros, is played on slow red clay courts in Paris."
+  },
+  {
+    "question": "In badminton, what feathered or plastic object do players hit over the net?",
+    "option1": "Puck",
+    "option2": "Tennis ball",
+    "option3": "Ping-pong ball",
+    "option4": "Shuttlecock",
+    "ans": 4,
+    "definition": "Badminton players hit a lightweight shuttlecock, often nicknamed a birdie, back and forth over the net."
+  },
+  {
+    "question": "In soccer, which player is the only one allowed to use their hands inside the penalty box?",
+    "option1": "Goalkeeper",
+    "option2": "Midfielder",
+    "option3": "Defender",
+    "option4": "Striker",
+    "ans": 1,
+    "definition": "Only the goalkeeper may use their hands to catch or block the ball, and only inside their own penalty area."
+  },
+  {
+    "question": "In soccer, what does a referee show when a player commits a serious foul and must leave the match?",
+    "option1": "A yellow card",
+    "option2": "A red card",
+    "option3": "A green flag",
+    "option4": "A blue whistle",
+    "ans": 2,
+    "definition": "A red card means the player is sent off the field for the rest of the match and cannot be replaced."
+  },
+  {
+    "question": "In soccer, what does a yellow card mean?",
+    "option1": "Extra time",
+    "option2": "A bonus goal",
+    "option3": "An official warning",
+    "option4": "A player substitution",
+    "ans": 3,
+    "definition": "A yellow card is a caution or warning from the referee; two yellow cards in one match equal a red card."
+  },
+  {
+    "question": "What is the biggest international soccer tournament held every four years?",
+    "option1": "The Stanley Cup",
+    "option2": "The Super Bowl",
+    "option3": "The Tour de France",
+    "option4": "The FIFA World Cup",
+    "ans": 4,
+    "definition": "The FIFA World Cup brings national soccer teams from around the world together every four years."
+  },
+  {
+    "question": "How long is a standard adult soccer match (not counting stoppage or extra time)?",
+    "option1": "90 minutes",
+    "option2": "120 minutes",
+    "option3": "45 minutes",
+    "option4": "60 minutes",
+    "ans": 1,
+    "definition": "A standard soccer match has two 45-minute halves, making 90 minutes of regular playing time."
+  },
+  {
+    "question": "In soccer, what is it called when a player scores three goals in a single game?",
+    "option1": "A grand slam",
+    "option2": "A hat-trick",
+    "option3": "A century",
+    "option4": "A triple play",
+    "ans": 2,
+    "definition": "Scoring three goals in one soccer match (or three wickets in three balls in cricket) is called a hat-trick."
+  },
+  {
+    "question": "In cricket, how many runs is a shot that crosses the boundary rope after bouncing on the ground?",
+    "option1": "2 runs",
+    "option2": "1 run",
+    "option3": "4 runs",
+    "option4": "6 runs",
+    "ans": 3,
+    "definition": "When a cricket ball hits the ground and then crosses the boundary, the batting team scores 4 runs."
+  },
+  {
+    "question": "In cricket, how many runs is a hit that flies over the boundary without touching the ground?",
+    "option1": "5 runs",
+    "option2": "8 runs",
+    "option3": "4 runs",
+    "option4": "6 runs",
+    "ans": 4,
+    "definition": "A clean hit over the boundary rope on the full scores 6 runs, often called a 'six.'"
+  },
+  {
+    "question": "In cricket, how many legal deliveries (balls) are in one standard over?",
+    "option1": "6",
+    "option2": "8",
+    "option3": "4",
+    "option4": "10",
+    "ans": 1,
+    "definition": "One over in cricket consists of 6 legal balls bowled by the same bowler from one end."
+  },
+  {
+    "question": "In cricket, what are the three vertical wooden poles behind the batter called?",
+    "option1": "Goals",
+    "option2": "Stumps",
+    "option3": "Pins",
+    "option4": "Hurdles",
+    "ans": 2,
+    "definition": "The three wooden poles topped by two small bails are called stumps, forming the wicket."
+  },
+  {
+    "question": "In cricket, what is a score of 100 runs by a single batter called?",
+    "option1": "A marathon",
+    "option2": "A home run",
+    "option3": "A century",
+    "option4": "A hat-trick",
+    "ans": 3,
+    "definition": "When a cricket batter scores 100 runs in one innings, it is celebrated as a century."
+  },
+  {
+    "question": "In cricket, which fielder wears padded gloves and stands directly behind the stumps?",
+    "option1": "Umpire",
+    "option2": "Bowler",
+    "option3": "Captain",
+    "option4": "Wicketkeeper",
+    "ans": 4,
+    "definition": "The wicketkeeper crouches behind the stumps to catch balls missed by the batter and help get batters out."
+  },
+  {
+    "question": "In basketball, how many points is a shot made from beyond the curved three-point line?",
+    "option1": "3 points",
+    "option2": "2 points",
+    "option3": "1 point",
+    "option4": "4 points",
+    "ans": 1,
+    "definition": "Shots made from behind the three-point arc count for 3 points, while closer shots count for 2."
+  },
+  {
+    "question": "In basketball, how many points is each free throw worth?",
+    "option1": "3 points",
+    "option2": "1 point",
+    "option3": "2 points",
+    "option4": "5 points",
+    "ans": 2,
+    "definition": "Each successful free throw shot from the foul line adds 1 point to the team's score."
+  },
+  {
+    "question": "In basketball, what skill means bouncing the ball continuously on the floor while moving?",
+    "option1": "Bowling",
+    "option2": "Serving",
+    "option3": "Dribbling",
+    "option4": "Tackling",
+    "ans": 3,
+    "definition": "Players must dribble—bounce the ball with one hand—when walking or running with the ball in basketball."
+  },
+  {
+    "question": "How high above the floor is a standard basketball hoop?",
+    "option1": "15 feet (4.6 meters)",
+    "option2": "20 feet (6.1 meters)",
+    "option3": "6 feet (1.8 meters)",
+    "option4": "10 feet (3.05 meters)",
+    "ans": 4,
+    "definition": "Regulation basketball hoops are mounted 10 feet (3.05 meters) above the court floor."
+  },
+  {
+    "question": "In basketball, what violation happens if a player walks or runs while holding the ball without dribbling?",
+    "option1": "Traveling",
+    "option2": "Checkmate",
+    "option3": "Strikeout",
+    "option4": "Offside",
+    "ans": 1,
+    "definition": "Taking too many steps without bouncing the ball is called traveling, and the other team gets the ball."
+  },
+  {
+    "question": "In baseball, what happens when a batter hits the ball over the outfield fence in fair territory?",
+    "option1": "An own goal",
+    "option2": "A home run",
+    "option3": "A strikeout",
+    "option4": "A penalty kick",
+    "ans": 2,
+    "definition": "A home run lets the batter and any runners on base jog around all four bases to score runs."
+  },
+  {
+    "question": "In baseball, how many strikes make a strikeout?",
+    "option1": "2",
+    "option2": "5",
+    "option3": "3",
+    "option4": "4",
+    "ans": 3,
+    "definition": "If a batter gets 3 strikes before hitting the ball or earning a walk, they are out by strikeout."
+  },
+  {
+    "question": "In baseball, how many bases does a runner touch in order to score one run?",
+    "option1": "2",
+    "option2": "3",
+    "option3": "5",
+    "option4": "4",
+    "ans": 4,
+    "definition": "A runner touches first, second, and third base before returning to home plate—4 bases in total."
+  },
+  {
+    "question": "Which flat black disc is hit across the ice in ice hockey?",
+    "option1": "Puck",
+    "option2": "Shuttlecock",
+    "option3": "Marble",
+    "option4": "Baton",
+    "ans": 1,
+    "definition": "Ice hockey players use curved sticks to pass and shoot a hard rubber disc called a puck."
+  },
+  {
+    "question": "How many players per team are on the field in field hockey?",
+    "option1": "8",
+    "option2": "11",
+    "option3": "5",
+    "option4": "6",
+    "ans": 2,
+    "definition": "Just like soccer and cricket, field hockey is played with 11 players per team on the field."
+  },
+  {
+    "question": "In field hockey, which side of the stick may players use to hit the ball?",
+    "option1": "Either side",
+    "option2": "Only the handle",
+    "option3": "Only the flat side",
+    "option4": "Only the rounded back side",
+    "ans": 3,
+    "definition": "Field hockey rules allow players to touch the ball only with the flat left side of the stick."
+  },
+  {
+    "question": "What is the approximate distance of an Olympic marathon race?",
+    "option1": "100 meters",
+    "option2": "5 kilometers (3.1 miles)",
+    "option3": "10 kilometers (6.2 miles)",
+    "option4": "42.2 kilometers (26.2 miles)",
+    "ans": 4,
+    "definition": "A marathon is a long-distance running race of 42.195 kilometers, or 26.2 miles."
+  },
+  {
+    "question": "In a relay race, what stick-shaped object do runners pass to the next teammate?",
+    "option1": "A baton",
+    "option2": "A whistle",
+    "option3": "A racket",
+    "option4": "A mallet",
+    "ans": 1,
+    "definition": "Relay teammates run one leg each and pass a hollow tube called a baton inside the exchange zone."
+  },
+  {
+    "question": "Which track event requires runners to leap over barriers placed along the track?",
+    "option1": "Shot put",
+    "option2": "Hurdles",
+    "option3": "Discus",
+    "option4": "Javelin",
+    "ans": 2,
+    "definition": "In hurdle races, sprinters jump cleanly over raised barriers without slowing down."
+  },
+  {
+    "question": "Which field event involves throwing a heavy metal ball as far as possible?",
+    "option1": "Pole vault",
+    "option2": "High jump",
+    "option3": "Shot put",
+    "option4": "Long jump",
+    "ans": 3,
+    "definition": "In shot put, athletes push ('put') a heavy metal sphere from their shoulder across a throwing sector."
+  },
+  {
+    "question": "Which field event uses a long flexible pole to help athletes jump over a very high bar?",
+    "option1": "Triple jump",
+    "option2": "Hammer throw",
+    "option3": "Hurdles",
+    "option4": "Pole vault",
+    "ans": 4,
+    "definition": "Pole vaulters sprint with a long flexible pole, plant it in a box, and soar over a high crossbar."
+  },
+  {
+    "question": "What is the shortest outdoor sprint race in the Summer Olympics?",
+    "option1": "100 meters",
+    "option2": "800 meters",
+    "option3": "400 meters",
+    "option4": "1,500 meters",
+    "ans": 1,
+    "definition": "The 100-meter dash is the shortest outdoor Olympic track race and crowns the world's fastest sprinter."
+  },
+  {
+    "question": "Which swimming stroke is usually the fastest and lets swimmers choose any style, commonly front crawl?",
+    "option1": "Butterfly",
+    "option2": "Freestyle",
+    "option3": "Backstroke",
+    "option4": "Breaststroke",
+    "ans": 2,
+    "definition": "Freestyle allows any stroke, and swimmers almost always use the front crawl because it is the fastest."
+  },
+  {
+    "question": "Which swimming stroke is the only competitive stroke swum on your back?",
+    "option1": "Butterfly",
+    "option2": "Breaststroke",
+    "option3": "Backstroke",
+    "option4": "Freestyle",
+    "ans": 3,
+    "definition": "In backstroke, swimmers face the sky or ceiling and flutter-kick while rotating their arms backward."
+  },
+  {
+    "question": "Which swimming stroke moves both arms forward over the water together while doing a dolphin kick?",
+    "option1": "Sidestroke",
+    "option2": "Backstroke",
+    "option3": "Breaststroke",
+    "option4": "Butterfly",
+    "ans": 4,
+    "definition": "The butterfly stroke uses a simultaneous double-arm swing over the water paired with a dolphin kick."
+  },
+  {
+    "question": "How long is a standard Olympic-size swimming pool?",
+    "option1": "50 meters",
+    "option2": "100 meters",
+    "option3": "10 meters",
+    "option4": "25 meters",
+    "ans": 1,
+    "definition": "An Olympic-size swimming pool measures exactly 50 meters long and usually has 8 or 10 lanes."
+  },
+  {
+    "question": "Why do competitive swimmers wear goggles in the pool?",
+    "option1": "To swim faster with their ears",
+    "option2": "To see clearly underwater and protect their eyes",
+    "option3": "To keep their feet warm",
+    "option4": "To float higher",
+    "ans": 2,
+    "definition": "Goggles protect swimmers' eyes from pool chlorine and help them see the lane lines and wall turns clearly."
+  },
+  {
+    "question": "In gymnastics, what narrow raised beam do gymnasts walk, leap, and flip on?",
+    "option1": "Pommel horse",
+    "option2": "Uneven bars",
+    "option3": "Balance beam",
+    "option4": "Vault",
+    "ans": 3,
+    "definition": "The balance beam is only about 10 centimeters (4 inches) wide, testing balance, grace, and focus."
+  },
+  {
+    "question": "Why do gymnasts rub white chalk on their hands before using bars or rings?",
+    "option1": "To cool down their fingers",
+    "option2": "To paint the equipment",
+    "option3": "To make their hands smell nice",
+    "option4": "To improve grip and keep hands dry",
+    "ans": 4,
+    "definition": "Gymnastics chalk absorbs sweat so hands do not slip off the bars, rings, or vault."
+  },
+  {
+    "question": "In table tennis (ping pong), how many points are normally needed to win one game?",
+    "option1": "11 points",
+    "option2": "5 points",
+    "option3": "30 points",
+    "option4": "50 points",
+    "ans": 1,
+    "definition": "A standard table tennis game goes to 11 points, and the winner must lead by at least 2 points."
+  },
+  {
+    "question": "In boxing, what protective gear do boxers wear inside their mouth?",
+    "option1": "A helmet visor",
+    "option2": "A mouthguard",
+    "option3": "Earplugs",
+    "option4": "Shin guards",
+    "ans": 2,
+    "definition": "Boxers wear a fitted mouthguard to cushion blows and protect their teeth and jaw."
+  },
+  {
+    "question": "How many total squares are on a standard chess board?",
+    "option1": "32",
+    "option2": "48",
+    "option3": "64",
+    "option4": "100",
+    "ans": 3,
+    "definition": "A chessboard is an 8 by 8 grid of alternating light and dark squares, totaling 64 squares."
+  },
+  {
+    "question": "How many chess pieces does each player start with at the beginning of a game?",
+    "option1": "8",
+    "option2": "12",
+    "option3": "32",
+    "option4": "16",
+    "ans": 4,
+    "definition": "Each chess player begins with 16 pieces: 8 pawns, 2 rooks, 2 knights, 2 bishops, 1 queen, and 1 king."
+  },
+  {
+    "question": "Which is the most important chess piece that must be protected from checkmate?",
+    "option1": "The king",
+    "option2": "The knight",
+    "option3": "The rook",
+    "option4": "The queen",
+    "ans": 1,
+    "definition": "The goal of chess is to trap the opponent's king so it cannot escape capture, which is called checkmate."
+  },
+  {
+    "question": "Which is the most powerful attacking piece in chess, able to move any distance straight or diagonally?",
+    "option1": "The king",
+    "option2": "The queen",
+    "option3": "The pawn",
+    "option4": "The knight",
+    "ans": 2,
+    "definition": "The queen can move horizontally, vertically, or diagonally as many open squares as she wants."
+  },
+  {
+    "question": "Which chess piece moves in an L-shape and is the only piece allowed to jump over other pieces?",
+    "option1": "The pawn",
+    "option2": "The bishop",
+    "option3": "The knight",
+    "option4": "The rook",
+    "ans": 3,
+    "definition": "The knight leaps two squares in one direction and one square to the side, jumping right over other pieces."
+  },
+  {
+    "question": "Which chess piece can only move diagonally along squares of the same color?",
+    "option1": "The rook",
+    "option2": "The knight",
+    "option3": "The queen",
+    "option4": "The bishop",
+    "ans": 4,
+    "definition": "Each bishop travels diagonally across the board and stays on either light or dark squares the whole game."
+  },
+  {
+    "question": "Which chess piece looks like a castle tower and moves in straight lines forward, backward, or sideways?",
+    "option1": "The rook",
+    "option2": "The bishop",
+    "option3": "The pawn",
+    "option4": "The knight",
+    "ans": 1,
+    "definition": "The rook glides along ranks (rows) and files (columns) in straight horizontal or vertical lines."
+  },
+  {
+    "question": "What happens in chess when a player's king is not in check, but they have no legal moves left?",
+    "option1": "Checkmate (a win)",
+    "option2": "Stalemate (a draw)",
+    "option3": "En passant",
+    "option4": "Castling",
+    "ans": 2,
+    "definition": "A stalemate ends the game in a tie (draw) because the player has no legal move and their king is not under attack."
+  },
+  {
+    "question": "What special chess move happens when a pawn reaches the far opposite end of the board?",
+    "option1": "The pawn leaves the board",
+    "option2": "The game instantly ends",
+    "option3": "Promotion to another piece, usually a queen",
+    "option4": "The pawn moves backward",
+    "ans": 3,
+    "definition": "When a pawn reaches the last row, it promotes into a queen, rook, bishop, or knight."
+  },
+  {
+    "question": "What does good sportsmanship mean when you lose a close game?",
+    "option1": "Throwing your equipment on the ground",
+    "option2": "Refusing to play again",
+    "option3": "Blaming your teammates",
+    "option4": "Congratulating the winner politely and shaking hands",
+    "ans": 4,
+    "definition": "Good sportsmanship means showing respect to opponents, officials, and teammates whether you win or lose."
+  },
+  {
+    "question": "Why should athletes warm up and stretch lightly before playing a sport?",
+    "option1": "To prepare muscles and help prevent injuries",
+    "option2": "To skip learning the rules",
+    "option3": "To tire themselves out early",
+    "option4": "To make the game take longer",
+    "ans": 1,
+    "definition": "Warming up raises your heart rate gradually and loosens muscles, lowering the risk of sprains or pulls."
+  },
+  {
+    "question": "Why do soccer players wear shin guards under their socks?",
+    "option1": "To keep grass out of their hair",
+    "option2": "To protect their lower legs from accidental kicks",
+    "option3": "To kick the ball twice as far",
+    "option4": "To make their shoes heavier",
+    "ans": 2,
+    "definition": "Shin guards cushion the front of the lower leg against hard kicks or collisions during play."
+  },
+  {
+    "question": "What is the Olympic motto 'Faster, Higher, Stronger - Together' meant to encourage?",
+    "option1": "Winning at all costs without rules",
+    "option2": "Competing only by yourself",
+    "option3": "Trying your personal best and uniting in friendship",
+    "option4": "Never resting after exercise",
+    "ans": 3,
+    "definition": "The Olympic motto celebrates striving for excellence while promoting unity and friendship among athletes."
+  },
+  {
+    "question": "Who helped revive the Modern Olympic Games in the 1890s?",
+    "option1": "Leonardo da Vinci",
+    "option2": "Neil Armstrong",
+    "option3": "James Naismith",
+    "option4": "Pierre de Coubertin",
+    "ans": 4,
+    "definition": "French educator Pierre de Coubertin founded the International Olympic Committee in 1894 to revive the Games."
+  },
+  {
+    "question": "Who invented the game of basketball in 1891 using peach baskets?",
+    "option1": "James Naismith",
+    "option2": "George Washington",
+    "option3": "Babe Ruth",
+    "option4": "Usain Bolt",
+    "ans": 1,
+    "definition": "Dr. James Naismith created basketball in Springfield, Massachusetts, as an indoor winter sport for students."
+  },
+  {
+    "question": "Which sprinter from Jamaica won eight Olympic gold medals and holds the 100m world record?",
+    "option1": "Roger Federer",
+    "option2": "Usain Bolt",
+    "option3": "Michael Phelps",
+    "option4": "Lionel Messi",
+    "ans": 2,
+    "definition": "Usain Bolt is nicknamed 'Lightning Bolt' and ran the 100 meters in a world-record 9.58 seconds."
+  },
+  {
+    "question": "Which American swimmer won a record 28 Olympic medals, including 23 golds?",
+    "option1": "Jesse Owens",
+    "option2": "Simone Biles",
+    "option3": "Michael Phelps",
+    "option4": "Usain Bolt",
+    "ans": 3,
+    "definition": "Michael Phelps is the most decorated Olympian in history with 28 Olympic medals in swimming."
+  },
+  {
+    "question": "Which famous gymnast has won more World and Olympic medals than any other gymnast in history?",
+    "option1": "Serena Williams",
+    "option2": "Lindsey Vonn",
+    "option3": "Mia Hamm",
+    "option4": "Simone Biles",
+    "ans": 4,
+    "definition": "Simone Biles is famous for incredible power, flips, and consistency across floor, vault, beam, and all-around."
+  },
+  {
+    "question": "Which sport uses clubs to hit a small dimpled ball into a series of 18 holes?",
+    "option1": "Golf",
+    "option2": "Polo",
+    "option3": "Cricket",
+    "option4": "Bowling",
+    "ans": 1,
+    "definition": "In golf, players try to sink the ball into each of the 18 holes on a course using as few strokes as possible."
+  },
+  {
+    "question": "In bowling, what is it called when you knock down all 10 pins with your first ball in a frame?",
+    "option1": "A gutter ball",
+    "option2": "A strike",
+    "option3": "A foul",
+    "option4": "A spare",
+    "ans": 2,
+    "definition": "Knocking down all 10 pins on the first roll is a strike; clearing them in two rolls is called a spare."
+  },
+  {
+    "question": "In archery, what equipment is used to shoot arrows toward a circular target?",
+    "option1": "A paddle",
+    "option2": "A racket",
+    "option3": "A bow",
+    "option4": "A bat",
+    "ans": 3,
+    "definition": "Archers pull back the string of a bow to launch feathered arrows at a ringed target."
+  },
+  {
+    "question": "Which winter sport involves gliding down snowy mountains on two long flat runners?",
+    "option1": "Figure skating",
+    "option2": "Curling",
+    "option3": "Bobsled",
+    "option4": "Alpine skiing",
+    "ans": 4,
+    "definition": "In alpine skiing, skiers wear two skis strapped to boots and carve turns down snowy slopes."
+  },
+  {
+    "question": "Which Winter Olympic sport involves sliding heavy granite stones on ice toward a target while teammates sweep?",
+    "option1": "Curling",
+    "option2": "Biathlon",
+    "option3": "Speed skating",
+    "option4": "Luge",
+    "ans": 1,
+    "definition": "In curling, players sweep the ice with brooms to control the speed and curl of heavy polished stones."
+  },
+  {
+    "question": "Which Winter Olympic sport combines cross-country skiing and rifle target shooting?",
+    "option1": "Triathlon",
+    "option2": "Biathlon",
+    "option3": "Pentathlon",
+    "option4": "Decathlon",
+    "ans": 2,
+    "definition": "The biathlon tests both endurance and calm aim as athletes ski long trails and stop to shoot targets."
+  },
+  {
+    "question": "Which three sports make up a triathlon?",
+    "option1": "Jumping, throwing, and sprinting",
+    "option2": "Rowing, boxing, and fencing",
+    "option3": "Swimming, cycling, and running",
+    "option4": "Skiing, skating, and curling",
+    "ans": 3,
+    "definition": "Triathletes swim first, then ride a bicycle, and finish with a running race."
+  },
+  {
+    "question": "In track and field, how many different events do athletes compete in during a decathlon?",
+    "option1": "12",
+    "option2": "5",
+    "option3": "7",
+    "option4": "10",
+    "ans": 4,
+    "definition": "The prefix 'deca-' means ten, so a decathlon tests athletes across 10 track and field events over two days."
+  },
+  {
+    "question": "In fencing, what protective mesh gear covers the fencer's face and head?",
+    "option1": "A fencing mask",
+    "option2": "A swim cap",
+    "option3": "Safety goggles",
+    "option4": "A batting helmet",
+    "ans": 1,
+    "definition": "Fencers wear a strong wire-mesh mask and padded jacket so blade touches are completely safe."
+  },
+  {
+    "question": "In karate and judo, what colored belt usually shows a beginner level?",
+    "option1": "Black belt",
+    "option2": "White belt",
+    "option3": "Red belt",
+    "option4": "Brown belt",
+    "ans": 2,
+    "definition": "Martial arts students typically begin with a white belt and earn darker belts as they practice and advance."
+  },
+  {
+    "question": "Which sport is known as 'the beautiful game' around the world?",
+    "option1": "Baseball",
+    "option2": "Golf",
+    "option3": "Soccer (Association football)",
+    "option4": "Ice hockey",
+    "ans": 3,
+    "definition": "Soccer is played in nearly every country on Earth and is affectionately called 'the beautiful game.'"
+  },
+  {
+    "question": "What is the main job of a referee or umpire in any sport?",
+    "option1": "To score goals for the home team",
+    "option2": "To cheer only for the winning side",
+    "option3": "To carry the team's water bottles",
+    "option4": "To enforce the rules fairly and keep the game safe",
+    "ans": 4,
+    "definition": "Referees and umpires stay neutral, watch the action closely, and make sure everyone follows the rules."
+  },
+  {
+    "question": "In cycling, what famous three-week bicycle race takes place mostly in France?",
+    "option1": "The Tour de France",
+    "option2": "The America's Cup",
+    "option3": "The Davis Cup",
+    "option4": "The Indy 500",
+    "ans": 1,
+    "definition": "The Tour de France is the world's most famous multi-stage bicycle race, covering mountains and flat roads."
+  },
+  {
+    "question": "In rowing, what do athletes use to push their long narrow boat through the water?",
+    "option1": "Poles",
+    "option2": "Oars",
+    "option3": "Sails",
+    "option4": "Fins",
+    "ans": 2,
+    "definition": "Rowers sit facing backward and pull long oars through the water to propel their shell forward."
+  },
+  {
+    "question": "In table tennis, what keeps the ball from flying off the middle of the table?",
+    "option1": "A glass wall",
+    "option2": "A wooden fence",
+    "option3": "A low center net",
+    "option4": "A tall hoop",
+    "ans": 3,
+    "definition": "A 15.25 cm high net stretches across the middle of the table, and players must hit the ball over it."
+  },
+  {
+    "question": "In cricket, what happens if a bowler bowls the ball and hits the batter's stumps?",
+    "option1": "The batter gets 6 bonus runs",
+    "option2": "The bowler leaves the field",
+    "option3": "The game ends immediately",
+    "option4": "The batter is out (bowled)",
+    "ans": 4,
+    "definition": "If the ball knocks the bails off the stumps directly from the bowler's delivery, the batter is 'bowled' out."
+  },
+  {
+    "question": "In cricket, what is a 'duck'?",
+    "option1": "When a batter is out after scoring zero runs",
+    "option2": "A fast spin delivery",
+    "option3": "A boundary worth 4 runs",
+    "option4": "A rainy break in play",
+    "ans": 1,
+    "definition": "Scoring zero runs before getting out is nicknamed a 'duck' because a 0 looks like a duck's egg."
+  },
+  {
+    "question": "In tennis, what is the score called when both players have 40 points and need two straight points to win the game?",
+    "option1": "Let",
+    "option2": "Deuce",
+    "option3": "Tiebreak",
+    "option4": "Match point",
+    "ans": 2,
+    "definition": "When a tennis game reaches 40-40, it is called 'deuce,' and a player must win by two consecutive points."
+  },
+  {
+    "question": "In volleyball, how many times may a team touch the ball before sending it back over the net?",
+    "option1": "Only 1 time",
+    "option2": "Unlimited times",
+    "option3": "Up to 3 times",
+    "option4": "Up to 6 times",
+    "ans": 3,
+    "definition": "A volleyball team has up to 3 hits—typically a bump, a set, and a spike—to return the ball over the net."
+  },
+  {
+    "question": "What is the name of the three-step volleyball attack where one player passes, the next sets, and the third hits hard downward?",
+    "option1": "Check",
+    "option2": "Bunt",
+    "option3": "Dunk",
+    "option4": "Spike",
+    "ans": 4,
+    "definition": "A spike is a powerful downward hit over the net designed to land the ball on the opponent's court."
+  },
+  {
+    "question": "Why should bicycle riders and skateboarders always wear a helmet?",
+    "option1": "To protect their head and brain in case of a fall",
+    "option2": "To pedal faster uphill",
+    "option3": "To hear traffic quieter",
+    "option4": "To look taller on the street",
+    "ans": 1,
+    "definition": "A properly fitted helmet absorbs impact and greatly reduces the risk of serious head injuries."
+  },
+  {
+    "question": "In basketball, what do you call passing the ball so a teammate immediately scores?",
+    "option1": "A rebound",
+    "option2": "An assist",
+    "option3": "A turnover",
+    "option4": "A block",
+    "ans": 2,
+    "definition": "An assist rewards unselfish teamwork when one player passes directly to a teammate who scores."
+  },
+  {
+    "question": "In basketball, what is it called when a player grabs the ball after a missed shot?",
+    "option1": "A travel",
+    "option2": "A foul",
+    "option3": "A rebound",
+    "option4": "A steal",
+    "ans": 3,
+    "definition": "Catching the ball off the rim or backboard after a missed shot is called a rebound."
+  },
+  {
+    "question": "Which sport uses a large wooden mallet to hit balls through metal hoops on grass?",
+    "option1": "Handball",
+    "option2": "Squash",
+    "option3": "Rugby",
+    "option4": "Croquet",
+    "ans": 4,
+    "definition": "In croquet, players use long-handled mallets to tap colored balls through wire arches called hoops."
+  },
+  {
+    "question": "Which team sport is played with an oval ball that players carry, pass backward, and kick through H-shaped posts?",
+    "option1": "Rugby",
+    "option2": "Badminton",
+    "option3": "Volleyball",
+    "option4": "Water polo",
+    "ans": 1,
+    "definition": "In rugby, players run forward with an oval ball but can only pass the ball sideways or backward to teammates."
+  },
+  {
+    "question": "Which Olympic water sport is similar to soccer and handball played while treading water in a pool?",
+    "option1": "Surfing",
+    "option2": "Water polo",
+    "option3": "Kayaking",
+    "option4": "Synchronized diving",
+    "ans": 2,
+    "definition": "Water polo players swim continuously without touching the pool bottom while passing a ball and shooting at a goal."
+  },
+  {
+    "question": "In figure skating, what is a jump where the skater spins around in the air and lands backward on one skate?",
+    "option1": "A belly flop",
+    "option2": "A somersault",
+    "option3": "An Axel (or single/double/triple jump)",
+    "option4": "A slap shot",
+    "ans": 3,
+    "definition": "Figure skaters perform jumps like the Axel, Lutz, and Salchow, rotating in midair before landing smoothly on one blade."
+  },
+  {
+    "question": "What does it mean to show respect for an injured player during a sports match?",
+    "option1": "Telling them to run faster",
+    "option2": "Laughing from the bench",
+    "option3": "Continuing to score while they sit down",
+    "option4": "Pausing play so they can safely get help",
+    "ans": 4,
+    "definition": "True sportsmanship puts safety and kindness first—players pause play and check that an injured athlete is okay."
+  },
+  {
+    "question": "In baseball or softball, what is a gentle tap of the ball instead of a full swing called?",
+    "option1": "A bunt",
+    "option2": "A smash",
+    "option3": "A volley",
+    "option4": "A curveball",
+    "ans": 1,
+    "definition": "When bunting, the batter holds the bat steady in front of the plate to tap the ball softly into the infield."
+  },
+  {
+    "question": "Which sport made its Olympic debut at Tokyo 2020 alongside surfing and sport climbing?",
+    "option1": "Swimming",
+    "option2": "Skateboarding",
+    "option3": "Boxing",
+    "option4": "Gymnastics",
+    "ans": 2,
+    "definition": "Skateboarding, surfing, and sport climbing all joined the Summer Olympic program for the first time at Tokyo 2020."
+  },
+  {
+    "question": "In which sport do athletes race down an icy track on a small sled lying feet-first on their backs?",
+    "option1": "Ice dancing",
+    "option2": "Ski jumping",
+    "option3": "Luge",
+    "option4": "Snowboarding",
+    "ans": 3,
+    "definition": "Luge athletes lie flat on their backs, feet first, steering fast sleds down banked ice chutes."
+  },
+  {
+    "question": "What do swimmers touch at the end of a race to stop their official electronic timer?",
+    "option1": "The lane rope",
+    "option2": "The lifeguard chair",
+    "option3": "The starting block",
+    "option4": "The touchpad on the pool wall",
+    "ans": 4,
+    "definition": "Pressure-sensitive electronic touchpads on the wall record swimmers' exact times down to hundredths of a second."
+  },
+  {
+    "question": "Which Pakistani squash legend won a record 10 British Open titles and 6 World Open titles?",
+    "option1": "Jahangir Khan",
+    "option2": "Imran Khan",
+    "option3": "Wasim Akram",
+    "option4": "Babar Azam",
+    "ans": 1,
+    "definition": "Jahangir Khan is famous worldwide for winning 555 consecutive squash matches, one of the longest winning streaks in sports."
+  },
+  {
+    "question": "Which sport is Pakistan's official national sport?",
+    "option1": "Cricket",
+    "option2": "Field hockey",
+    "option3": "Badminton",
+    "option4": "Tennis",
+    "ans": 2,
+    "definition": "Field hockey is Pakistan's national sport, and Pakistan has won the Men's Hockey World Cup a record four times."
+  },
+  {
+    "question": "In squash, how do players hit the small rubber ball?",
+    "option1": "Into pockets on a green table",
+    "option2": "Through a hoop on a pole",
+    "option3": "Off the front wall inside a four-walled court",
+    "option4": "Over a tall outdoor net",
+    "ans": 3,
+    "definition": "Two squash players take turns striking the ball against the front wall before it bounces twice."
+  },
+  {
+    "question": "Which sport is played on a green felt table using a cue stick to knock numbered balls into pockets?",
+    "option1": "Table tennis",
+    "option2": "Bowling",
+    "option3": "Air hockey",
+    "option4": "Billiards (or pool)",
+    "ans": 4,
+    "definition": "In pool and snooker, players use a long wooden cue stick to strike the cue ball and sink target balls into six pockets."
+  },
+  {
+    "question": "Why do runners wear lightweight running shoes with cushioned soles?",
+    "option1": "To absorb shock and support their feet on hard ground",
+    "option2": "To slide effortlessly on ice",
+    "option3": "To swim faster in deep pools",
+    "option4": "To make louder footsteps",
+    "ans": 1,
+    "definition": "Cushioned running shoes soften the impact of each stride, protecting knees, ankles, and feet."
+  },
+  {
+    "question": "In soccer, what is a 'corner kick' awarded for?",
+    "option1": "When halftime ends",
+    "option2": "When the defending team last touches the ball before it crosses their own goal line",
+    "option3": "When the goalkeeper catches a pass",
+    "option4": "When a player scores from midfield",
+    "ans": 2,
+    "definition": "If the defenders knock the ball behind their own goal line (without a goal), the attacking team kicks it from the corner flag."
+  },
+  {
+    "question": "In soccer, what is a 'penalty kick' awarded for?",
+    "option1": "Wearing mismatched socks",
+    "option2": "Kicking the ball over the sideline",
+    "option3": "A foul committed by the defending team inside their own penalty box",
+    "option4": "Passing backward to a teammate",
+    "ans": 3,
+    "definition": "A penalty kick gives the attacking player a one-on-one shot from the penalty spot against only the goalkeeper."
+  },
+  {
+    "question": "In cricket, what is a 'no-ball'?",
+    "option1": "A hit that lands in the crowd",
+    "option2": "A caught ball by the wicketkeeper",
+    "option3": "A match canceled for rain",
+    "option4": "An illegal delivery, such as when the bowler steps past the front crease",
+    "ans": 4,
+    "definition": "A no-ball gives the batting team an extra run and an extra ball to face in the over."
+  },
+  {
+    "question": "What is the main purpose of hydration—drinking water—during sports?",
+    "option1": "To replace sweat and keep muscles and the brain working well",
+    "option2": "To make running slower",
+    "option3": "To replace warm-up stretches",
+    "option4": "To wash shoes after practice",
+    "ans": 1,
+    "definition": "Sweating cools your body down, so drinking water helps prevent tiredness, cramps, and overheating."
+  },
+  {
+    "question": "What key equipment is used when playing Soccer (Football)?",
+    "option1": "A white cotton uniform called a gi and a colored belt",
+    "option2": "A round leather or synthetic ball and shin guards",
+    "option3": "A grippy yellow ball and numbered ear-guard caps",
+    "option4": "Wrist grips, hand chalk, and springy mats",
+    "ans": 2,
+    "definition": "Soccer (Football) requires a round leather or synthetic ball and shin guards so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Soccer (Football) traditionally played or competed?",
+    "option1": "A smooth flat table divided by a miniature net",
+    "option2": "An arena fitted with floor mats, vault, bars, and beam",
+    "option3": "A grassy pitch with two rectangular goal nets",
+    "option4": "A sand or hardwood court split by a high net",
+    "ans": 3,
+    "definition": "Soccer (Football) takes place on a grassy pitch with two rectangular goal nets."
+  },
+  {
+    "question": "Which main skill or movement best describes how Soccer (Football) is played?",
+    "option1": "Aiming steadily and releasing arrows toward the bullseye",
+    "option2": "Hitting the ball over the net before it bounces twice",
+    "option3": "Bowling, batting, and fielding to score runs and take wickets",
+    "option4": "Kicking and passing the ball with feet without using hands",
+    "ans": 4,
+    "definition": "Athletes in Soccer (Football) focus on kicking and passing the ball with feet without using hands."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Soccer (Football)?",
+    "option1": "Kicking the ball completely across the opponent's goal line",
+    "option2": "Sinking shots worth 1, 2, or 3 points",
+    "option3": "Receiving judges' scores for trick difficulty, flow, and style",
+    "option4": "Reaching the top hold fastest or climbing highest on the wall",
+    "ans": 1,
+    "definition": "In Soccer (Football), success comes from kicking the ball completely across the opponent's goal line."
+  },
+  {
+    "question": "What key equipment is used when playing Cricket?",
+    "option1": "Polished granite stones, brooms, and one slippery slider shoe",
+    "option2": "A flat wooden bat, a hard leather ball, and wooden stumps",
+    "option3": "A sturdy woven uniform called a judogi and a belt",
+    "option4": "Spiked running shoes, batons, hurdles, and throwing implements",
+    "ans": 2,
+    "definition": "Cricket requires a flat wooden bat, a hard leather ball, and wooden stumps so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Cricket traditionally played or competed?",
+    "option1": "A calm 2,000-meter straight lake or river course",
+    "option2": "An indoor court with a tall center net",
+    "option3": "An oval grass field with a 22-yard central pitch",
+    "option4": "A 50-meter Olympic pool with numbered lanes",
+    "ans": 3,
+    "definition": "Cricket takes place on an oval grass field with a 22-yard central pitch."
+  },
+  {
+    "question": "Which main skill or movement best describes how Cricket is played?",
+    "option1": "Dribbling, passing, and shooting upward through a hoop",
+    "option2": "Bumping, setting, and spiking the ball in the air",
+    "option3": "Paddling out and standing up to carve along moving waves",
+    "option4": "Bowling, batting, and fielding to score runs and take wickets",
+    "ans": 4,
+    "definition": "Athletes in Cricket focus on bowling, batting, and fielding to score runs and take wickets."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Cricket?",
+    "option1": "Running between the wickets or hitting boundaries",
+    "option2": "Kicking the ball completely across the opponent's goal line",
+    "option3": "Completing 18 holes in the fewest total strokes",
+    "option4": "Touching the opponent's valid target area to light an electronic score",
+    "ans": 1,
+    "definition": "In Cricket, success comes from running between the wickets or hitting boundaries."
+  },
+  {
+    "question": "What key equipment is used when playing Basketball?",
+    "option1": "An oval leather ball and optional padded scrum caps",
+    "option2": "An orange bounced ball and two elevated hoops with nets",
+    "option3": "A soft inflated ball and knee pads",
+    "option4": "A sturdy woven uniform called a judogi and a belt",
+    "ans": 2,
+    "definition": "Basketball requires an orange bounced ball and two elevated hoops with nets so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Basketball traditionally played or competed?",
+    "option1": "A polished wooden or synthetic lane",
+    "option2": "A large grassy course with fairways, bunkers, and greens",
+    "option3": "A rectangular hardwood court",
+    "option4": "Open roads, mountain trails, or an oval velodrome track",
+    "ans": 3,
+    "definition": "Basketball takes place on a rectangular hardwood court."
+  },
+  {
+    "question": "Which main skill or movement best describes how Basketball is played?",
+    "option1": "Pedaling fast while drafting and climbing hills",
+    "option2": "Propelling through water using strokes like freestyle and butterfly",
+    "option3": "Sliding heavy stones gently and sweeping ice ahead of them",
+    "option4": "Dribbling, passing, and shooting upward through a hoop",
+    "ans": 4,
+    "definition": "Athletes in Basketball focus on dribbling, passing, and shooting upward through a hoop."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Basketball?",
+    "option1": "Sinking shots worth 1, 2, or 3 points",
+    "option2": "Crossing the finish line bow-first in the fastest time",
+    "option3": "Completing 18 holes in the fewest total strokes",
+    "option4": "Finishing the distance first or posting the fastest time trial",
+    "ans": 1,
+    "definition": "In Basketball, success comes from sinking shots worth 1, 2, or 3 points."
+  },
+  {
+    "question": "What key equipment is used when playing Tennis?",
+    "option1": "A blunted sword (foil, epee, or saber), wire mask, and jacket",
+    "option2": "Stringed rackets and a fuzzy yellow ball",
+    "option3": "Long oars and a sleek narrow boat called a shell",
+    "option4": "A sturdy woven uniform called a judogi and a belt",
+    "ans": 2,
+    "definition": "Tennis requires stringed rackets and a fuzzy yellow ball so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Tennis traditionally played or competed?",
+    "option1": "Open roads, mountain trails, or an oval velodrome track",
+    "option2": "A quiet tabletop with a two-button game clock",
+    "option3": "A court divided by a net with grass, clay, or hard surface",
+    "option4": "A rectangular hardwood court",
+    "ans": 3,
+    "definition": "Tennis takes place on a court divided by a net with grass, clay, or hard surface."
+  },
+  {
+    "question": "Which main skill or movement best describes how Tennis is played?",
+    "option1": "Performing flips, balances, and swings with strength and control",
+    "option2": "Sprinting, distance running, jumping, and throwing",
+    "option3": "Aiming steadily and releasing arrows toward the bullseye",
+    "option4": "Hitting the ball over the net before it bounces twice",
+    "ans": 4,
+    "definition": "Athletes in Tennis focus on hitting the ball over the net before it bounces twice."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Tennis?",
+    "option1": "Winning points counted as 15, 30, 40, and game",
+    "option2": "Placing your stones closer to the center button than your opponent",
+    "option3": "Knocking down all ten pins for strikes and spares",
+    "option4": "Touching the opponent's valid target area to light an electronic score",
+    "ans": 1,
+    "definition": "In Tennis, success comes from winning points counted as 15, 30, 40, and game."
+  },
+  {
+    "question": "What key equipment is used when playing Badminton?",
+    "option1": "Goggles, a swim cap, and a streamlined swimsuit",
+    "option2": "Lightweight rackets and a feathered or nylon shuttlecock",
+    "option3": "A blunted sword (foil, epee, or saber), wire mask, and jacket",
+    "option4": "Long oars and a sleek narrow boat called a shell",
+    "ans": 2,
+    "definition": "Badminton requires lightweight rackets and a feathered or nylon shuttlecock so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Badminton traditionally played or competed?",
+    "option1": "A polished wooden or synthetic lane",
+    "option2": "A long narrow strip called a piste",
+    "option3": "An indoor court with a tall center net",
+    "option4": "A square roped ring",
+    "ans": 3,
+    "definition": "Badminton takes place on an indoor court with a tall center net."
+  },
+  {
+    "question": "Which main skill or movement best describes how Badminton is played?",
+    "option1": "Paddling out and standing up to carve along moving waves",
+    "option2": "Pulling oars in rhythm while facing backward",
+    "option3": "Performing flips, balances, and swings with strength and control",
+    "option4": "Rallying a shuttlecock back and forth without letting it touch the floor",
+    "ans": 4,
+    "definition": "Athletes in Badminton focus on rallying a shuttlecock back and forth without letting it touch the floor."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Badminton?",
+    "option1": "Winning rallies up to 21 points per game",
+    "option2": "Running between the wickets or hitting boundaries",
+    "option3": "Grounding the ball in the try zone or kicking between the posts",
+    "option4": "Crossing the finish line bow-first in the fastest time",
+    "ans": 1,
+    "definition": "In Badminton, success comes from winning rallies up to 21 points per game."
+  },
+  {
+    "question": "What key equipment is used when playing Table Tennis?",
+    "option1": "Spiked running shoes, batons, hurdles, and throwing implements",
+    "option2": "Small rubber-coated paddles and a light hollow 40mm ball",
+    "option3": "Stringed rackets and a fuzzy yellow ball",
+    "option4": "Polished granite stones, brooms, and one slippery slider shoe",
+    "ans": 2,
+    "definition": "Table Tennis requires small rubber-coated paddles and a light hollow 40mm ball so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Table Tennis traditionally played or competed?",
+    "option1": "A quiet tabletop with a two-button game clock",
+    "option2": "A frozen ice rink surrounded by boards",
+    "option3": "A smooth flat table divided by a miniature net",
+    "option4": "An arena fitted with floor mats, vault, bars, and beam",
+    "ans": 3,
+    "definition": "Table Tennis takes place on a smooth flat table divided by a miniature net."
+  },
+  {
+    "question": "Which main skill or movement best describes how Table Tennis is played?",
+    "option1": "Bowling, batting, and fielding to score runs and take wickets",
+    "option2": "Performing flips, balances, and swings with strength and control",
+    "option3": "Rallying a shuttlecock back and forth without letting it touch the floor",
+    "option4": "Bouncing quick, spin-filled shots across a tabletop",
+    "ans": 4,
+    "definition": "Athletes in Table Tennis focus on bouncing quick, spin-filled shots across a tabletop."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Table Tennis?",
+    "option1": "Winning fast-paced rallies to reach 11 points",
+    "option2": "Crossing the finish line bow-first in the fastest time",
+    "option3": "Touching the wall first in the shortest time",
+    "option4": "Throwing the ball past the goalie into the floating net",
+    "ans": 1,
+    "definition": "In Table Tennis, success comes from winning fast-paced rallies to reach 11 points."
+  },
+  {
+    "question": "What key equipment is used when playing Volleyball?",
+    "option1": "A white cotton uniform called a gi and a colored belt",
+    "option2": "A soft inflated ball and knee pads",
+    "option3": "A blunted sword (foil, epee, or saber), wire mask, and jacket",
+    "option4": "A curved bow, string, quiver, and fletched arrows",
+    "ans": 2,
+    "definition": "Volleyball requires a soft inflated ball and knee pads so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Volleyball traditionally played or competed?",
+    "option1": "A court divided by a net with grass, clay, or hard surface",
+    "option2": "A frozen ice rink surrounded by boards",
+    "option3": "A sand or hardwood court split by a high net",
+    "option4": "A 400-meter oval running track surrounding a grassy infield",
+    "ans": 3,
+    "definition": "Volleyball takes place on a sand or hardwood court split by a high net."
+  },
+  {
+    "question": "Which main skill or movement best describes how Volleyball is played?",
+    "option1": "Practicing disciplined blocks, kicks, punches, and forms (kata)",
+    "option2": "Bouncing quick, spin-filled shots across a tabletop",
+    "option3": "Dribbling, passing, and shooting upward through a hoop",
+    "option4": "Bumping, setting, and spiking the ball in the air",
+    "ans": 4,
+    "definition": "Athletes in Volleyball focus on bumping, setting, and spiking the ball in the air."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Volleyball?",
+    "option1": "Grounding the ball on the opponent's side of the court",
+    "option2": "Receiving judges' scores for trick difficulty, flow, and style",
+    "option3": "Winning points counted as 15, 30, 40, and game",
+    "option4": "Grounding the ball in the try zone or kicking between the posts",
+    "ans": 1,
+    "definition": "In Volleyball, success comes from grounding the ball on the opponent's side of the court."
+  },
+  {
+    "question": "What key equipment is used when playing Baseball?",
+    "option1": "Spiked running shoes, batons, hurdles, and throwing implements",
+    "option2": "A round bat, leather fielding gloves, and a white stitched ball",
+    "option3": "An 8x8 checkered board and 32 carved pieces",
+    "option4": "A buoyant surfboard with fins and a safety ankle leash",
+    "ans": 2,
+    "definition": "Baseball requires a round bat, leather fielding gloves, and a white stitched ball so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Baseball traditionally played or competed?",
+    "option1": "A padded dojo mat",
+    "option2": "A large grassy course with fairways, bunkers, and greens",
+    "option3": "A diamond-shaped infield with four bases and an outfield",
+    "option4": "A smooth flat table divided by a miniature net",
+    "ans": 3,
+    "definition": "Baseball takes place on a diamond-shaped infield with four bases and an outfield."
+  },
+  {
+    "question": "Which main skill or movement best describes how Baseball is played?",
+    "option1": "Rallying a shuttlecock back and forth without letting it touch the floor",
+    "option2": "Dribbling, passing, and shooting upward through a hoop",
+    "option3": "Paddling out and standing up to carve along moving waves",
+    "option4": "Pitching, hitting, and running around bases counter-clockwise",
+    "ans": 4,
+    "definition": "Athletes in Baseball focus on pitching, hitting, and running around bases counter-clockwise."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Baseball?",
+    "option1": "Touching first, second, third, and home plate safely",
+    "option2": "Knocking down all ten pins for strikes and spares",
+    "option3": "Hitting as close to the center bullseye as possible",
+    "option4": "Finishing the distance first or posting the fastest time trial",
+    "ans": 1,
+    "definition": "In Baseball, success comes from touching first, second, third, and home plate safely."
+  },
+  {
+    "question": "What key equipment is used when playing Ice Hockey?",
+    "option1": "Long oars and a sleek narrow boat called a shell",
+    "option2": "Curved sticks, ice skates, helmets, and a vulcanized rubber puck",
+    "option3": "A white cotton uniform called a gi and a colored belt",
+    "option4": "Stringed rackets and a fuzzy yellow ball",
+    "ans": 2,
+    "definition": "Ice Hockey requires curved sticks, ice skates, helmets, and a vulcanized rubber puck so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Ice Hockey traditionally played or competed?",
+    "option1": "A long sheet of pebbled ice with circular targets",
+    "option2": "A grassy pitch with two rectangular goal nets",
+    "option3": "A frozen ice rink surrounded by boards",
+    "option4": "Open roads, mountain trails, or an oval velodrome track",
+    "ans": 3,
+    "definition": "Ice Hockey takes place on a frozen ice rink surrounded by boards."
+  },
+  {
+    "question": "Which main skill or movement best describes how Ice Hockey is played?",
+    "option1": "Running forward while passing only sideways or backward",
+    "option2": "Dribbling, passing, and shooting upward through a hoop",
+    "option3": "Hitting the ball over the net before it bounces twice",
+    "option4": "Skating fast and passing a puck toward a netted goal",
+    "ans": 4,
+    "definition": "Athletes in Ice Hockey focus on skating fast and passing a puck toward a netted goal."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Ice Hockey?",
+    "option1": "Shooting the puck past the goalie into the net",
+    "option2": "Grounding the ball in the try zone or kicking between the posts",
+    "option3": "Winning fast-paced rallies to reach 11 points",
+    "option4": "Throwing the ball past the goalie into the floating net",
+    "ans": 1,
+    "definition": "In Ice Hockey, success comes from shooting the puck past the goalie into the net."
+  },
+  {
+    "question": "What key equipment is used when playing Field Hockey?",
+    "option1": "Spiked running shoes, batons, hurdles, and throwing implements",
+    "option2": "A hooked stick with one flat side and a small hard ball",
+    "option3": "A lightweight bicycle, aerodynamic helmet, and clipped shoes",
+    "option4": "A grippy yellow ball and numbered ear-guard caps",
+    "ans": 2,
+    "definition": "Field Hockey requires a hooked stick with one flat side and a small hard ball so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Field Hockey traditionally played or competed?",
+    "option1": "A square roped ring",
+    "option2": "A polished wooden or synthetic lane",
+    "option3": "An artificial turf or grass field",
+    "option4": "A padded dojo mat",
+    "ans": 3,
+    "definition": "Field Hockey takes place on an artificial turf or grass field."
+  },
+  {
+    "question": "Which main skill or movement best describes how Field Hockey is played?",
+    "option1": "Balancing and performing ollies, flips, and smooth turns",
+    "option2": "Rallying a shuttlecock back and forth without letting it touch the floor",
+    "option3": "Propelling through water using strokes like freestyle and butterfly",
+    "option4": "Dribbling and passing a ball only with the flat side of a stick",
+    "ans": 4,
+    "definition": "Athletes in Field Hockey focus on dribbling and passing a ball only with the flat side of a stick."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Field Hockey?",
+    "option1": "Shooting the ball into the goal from inside the shooting circle",
+    "option2": "Recording the fastest race time or farthest jump or throw",
+    "option3": "Hitting as close to the center bullseye as possible",
+    "option4": "Winning points counted as 15, 30, 40, and game",
+    "ans": 1,
+    "definition": "In Field Hockey, success comes from shooting the ball into the goal from inside the shooting circle."
+  },
+  {
+    "question": "What key equipment is used when playing Boxing?",
+    "option1": "A hooked stick with one flat side and a small hard ball",
+    "option2": "Padded gloves, a mouthguard, and soft-soled boots",
+    "option3": "A heavy three-holed ball and special rental shoes",
+    "option4": "Lightweight rackets and a feathered or nylon shuttlecock",
+    "ans": 2,
+    "definition": "Boxing requires padded gloves, a mouthguard, and soft-soled boots so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Boxing traditionally played or competed?",
+    "option1": "A polished wooden or synthetic lane",
+    "option2": "An oval grass field with a 22-yard central pitch",
+    "option3": "A square roped ring",
+    "option4": "A quiet tabletop with a two-button game clock",
+    "ans": 3,
+    "definition": "Boxing takes place on a square roped ring."
+  },
+  {
+    "question": "Which main skill or movement best describes how Boxing is played?",
+    "option1": "Practicing disciplined blocks, kicks, punches, and forms (kata)",
+    "option2": "Bouncing quick, spin-filled shots across a tabletop",
+    "option3": "Using balance and leverage for safe throws and holds",
+    "option4": "Throwing guarded punches and dodging with quick footwork",
+    "ans": 4,
+    "definition": "Athletes in Boxing focus on throwing guarded punches and dodging with quick footwork."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Boxing?",
+    "option1": "Landing clean punches over timed rounds",
+    "option2": "Crossing the finish line bow-first in the fastest time",
+    "option3": "Delivering checkmate to the opponent's king",
+    "option4": "Knocking down all ten pins for strikes and spares",
+    "ans": 1,
+    "definition": "In Boxing, success comes from landing clean punches over timed rounds."
+  },
+  {
+    "question": "What key equipment is used when playing Swimming?",
+    "option1": "Spiked running shoes, batons, hurdles, and throwing implements",
+    "option2": "Goggles, a swim cap, and a streamlined swimsuit",
+    "option3": "Wrist grips, hand chalk, and springy mats",
+    "option4": "A lightweight bicycle, aerodynamic helmet, and clipped shoes",
+    "ans": 2,
+    "definition": "Swimming requires goggles, a swim cap, and a streamlined swimsuit so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Swimming traditionally played or competed?",
+    "option1": "Tall indoor or outdoor walls studded with colorful holds",
+    "option2": "Open roads, mountain trails, or an oval velodrome track",
+    "option3": "A 50-meter Olympic pool with numbered lanes",
+    "option4": "A grassy pitch with H-shaped goalposts",
+    "ans": 3,
+    "definition": "Swimming takes place on a 50-meter Olympic pool with numbered lanes."
+  },
+  {
+    "question": "Which main skill or movement best describes how Swimming is played?",
+    "option1": "Running forward while passing only sideways or backward",
+    "option2": "Thinking ahead to trap the opponent's king",
+    "option3": "Lunging and parrying with quick swordsmanship",
+    "option4": "Propelling through water using strokes like freestyle and butterfly",
+    "ans": 4,
+    "definition": "Athletes in Swimming focus on propelling through water using strokes like freestyle and butterfly."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Swimming?",
+    "option1": "Touching the wall first in the shortest time",
+    "option2": "Winning fast-paced rallies to reach 11 points",
+    "option3": "Earning points for clean, controlled techniques without harming opponents",
+    "option4": "Touching first, second, third, and home plate safely",
+    "ans": 1,
+    "definition": "In Swimming, success comes from touching the wall first in the shortest time."
+  },
+  {
+    "question": "What key equipment is used when playing Gymnastics?",
+    "option1": "Stringed rackets and a fuzzy yellow ball",
+    "option2": "Wrist grips, hand chalk, and springy mats",
+    "option3": "A white cotton uniform called a gi and a colored belt",
+    "option4": "An 8x8 checkered board and 32 carved pieces",
+    "ans": 2,
+    "definition": "Gymnastics requires wrist grips, hand chalk, and springy mats so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Gymnastics traditionally played or competed?",
+    "option1": "A padded dojo mat",
+    "option2": "A grassy pitch with two rectangular goal nets",
+    "option3": "An arena fitted with floor mats, vault, bars, and beam",
+    "option4": "A smooth flat table divided by a miniature net",
+    "ans": 3,
+    "definition": "Gymnastics takes place on an arena fitted with floor mats, vault, bars, and beam."
+  },
+  {
+    "question": "Which main skill or movement best describes how Gymnastics is played?",
+    "option1": "Driving, chipping, and putting a ball into small ground cups",
+    "option2": "Running forward while passing only sideways or backward",
+    "option3": "Sliding heavy stones gently and sweeping ice ahead of them",
+    "option4": "Performing flips, balances, and swings with strength and control",
+    "ans": 4,
+    "definition": "Athletes in Gymnastics focus on performing flips, balances, and swings with strength and control."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Gymnastics?",
+    "option1": "Earning high points from judges for neat, steady routines",
+    "option2": "Executing a clean throw called an ippon onto the opponent's back",
+    "option3": "Placing your stones closer to the center button than your opponent",
+    "option4": "Landing clean punches over timed rounds",
+    "ans": 1,
+    "definition": "In Gymnastics, success comes from earning high points from judges for neat, steady routines."
+  },
+  {
+    "question": "What key equipment is used when playing Archery?",
+    "option1": "A round leather or synthetic ball and shin guards",
+    "option2": "A curved bow, string, quiver, and fletched arrows",
+    "option3": "Padded gloves, a mouthguard, and soft-soled boots",
+    "option4": "Extra-wide long skis, a helmet, and a wind-catching suit",
+    "ans": 2,
+    "definition": "Archery requires a curved bow, string, quiver, and fletched arrows so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Archery traditionally played or competed?",
+    "option1": "Tall indoor or outdoor walls studded with colorful holds",
+    "option2": "An indoor court with a tall center net",
+    "option3": "An outdoor range with colorful circular targets",
+    "option4": "Ocean waves breaking near a coastline",
+    "ans": 3,
+    "definition": "Archery takes place on an outdoor range with colorful circular targets."
+  },
+  {
+    "question": "Which main skill or movement best describes how Archery is played?",
+    "option1": "Using balance and leverage for safe throws and holds",
+    "option2": "Paddling out and standing up to carve along moving waves",
+    "option3": "Bumping, setting, and spiking the ball in the air",
+    "option4": "Aiming steadily and releasing arrows toward the bullseye",
+    "ans": 4,
+    "definition": "Athletes in Archery focus on aiming steadily and releasing arrows toward the bullseye."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Archery?",
+    "option1": "Hitting as close to the center bullseye as possible",
+    "option2": "Riding waves with balance, speed, and tricky turns",
+    "option3": "Winning points counted as 15, 30, 40, and game",
+    "option4": "Earning points for clean, controlled techniques without harming opponents",
+    "ans": 1,
+    "definition": "In Archery, success comes from hitting as close to the center bullseye as possible."
+  },
+  {
+    "question": "What key equipment is used when playing Golf?",
+    "option1": "A round bat, leather fielding gloves, and a white stitched ball",
+    "option2": "A bag of numbered metal and wooden clubs and dimpled balls",
+    "option3": "A white cotton uniform called a gi and a colored belt",
+    "option4": "Polished granite stones, brooms, and one slippery slider shoe",
+    "ans": 2,
+    "definition": "Golf requires a bag of numbered metal and wooden clubs and dimpled balls so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Golf traditionally played or competed?",
+    "option1": "A court divided by a net with grass, clay, or hard surface",
+    "option2": "Tall indoor or outdoor walls studded with colorful holds",
+    "option3": "A large grassy course with fairways, bunkers, and greens",
+    "option4": "A polished wooden or synthetic lane",
+    "ans": 3,
+    "definition": "Golf takes place on a large grassy course with fairways, bunkers, and greens."
+  },
+  {
+    "question": "Which main skill or movement best describes how Golf is played?",
+    "option1": "Balancing and performing ollies, flips, and smooth turns",
+    "option2": "Gliding down a ramp and soaring through the air in a V-shape",
+    "option3": "Paddling out and standing up to carve along moving waves",
+    "option4": "Driving, chipping, and putting a ball into small ground cups",
+    "ans": 4,
+    "definition": "Athletes in Golf focus on driving, chipping, and putting a ball into small ground cups."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Golf?",
+    "option1": "Completing 18 holes in the fewest total strokes",
+    "option2": "Knocking down all ten pins for strikes and spares",
+    "option3": "Throwing the ball past the goalie into the floating net",
+    "option4": "Touching first, second, third, and home plate safely",
+    "ans": 1,
+    "definition": "In Golf, success comes from completing 18 holes in the fewest total strokes."
+  },
+  {
+    "question": "What key equipment is used when playing Bowling?",
+    "option1": "Goggles, a swim cap, and a streamlined swimsuit",
+    "option2": "A heavy three-holed ball and special rental shoes",
+    "option3": "Wrist grips, hand chalk, and springy mats",
+    "option4": "A round leather or synthetic ball and shin guards",
+    "ans": 2,
+    "definition": "Bowling requires a heavy three-holed ball and special rental shoes so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Bowling traditionally played or competed?",
+    "option1": "An arena fitted with floor mats, vault, bars, and beam",
+    "option2": "A grassy pitch with two rectangular goal nets",
+    "option3": "A polished wooden or synthetic lane",
+    "option4": "A smooth flat table divided by a miniature net",
+    "ans": 3,
+    "definition": "Bowling takes place on a polished wooden or synthetic lane."
+  },
+  {
+    "question": "Which main skill or movement best describes how Bowling is played?",
+    "option1": "Rallying a shuttlecock back and forth without letting it touch the floor",
+    "option2": "Thinking ahead to trap the opponent's king",
+    "option3": "Dribbling, passing, and shooting upward through a hoop",
+    "option4": "Rolling a heavy ball smoothly to knock down ten standing pins",
+    "ans": 4,
+    "definition": "Athletes in Bowling focus on rolling a heavy ball smoothly to knock down ten standing pins."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Bowling?",
+    "option1": "Knocking down all ten pins for strikes and spares",
+    "option2": "Sinking shots worth 1, 2, or 3 points",
+    "option3": "Combining distance points with judges' style scores",
+    "option4": "Winning rallies up to 21 points per game",
+    "ans": 1,
+    "definition": "In Bowling, success comes from knocking down all ten pins for strikes and spares."
+  },
+  {
+    "question": "What key equipment is used when playing Fencing?",
+    "option1": "Long oars and a sleek narrow boat called a shell",
+    "option2": "A blunted sword (foil, epee, or saber), wire mask, and jacket",
+    "option3": "An 8x8 checkered board and 32 carved pieces",
+    "option4": "Grippy climbing shoes, chalk bag, harness, and safety ropes",
+    "ans": 2,
+    "definition": "Fencing requires a blunted sword (foil, epee, or saber), wire mask, and jacket so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Fencing traditionally played or competed?",
+    "option1": "A concrete skatepark with bowls, ramps, and rails",
+    "option2": "An artificial turf or grass field",
+    "option3": "A long narrow strip called a piste",
+    "option4": "Tall indoor or outdoor walls studded with colorful holds",
+    "ans": 3,
+    "definition": "Fencing takes place on a long narrow strip called a piste."
+  },
+  {
+    "question": "Which main skill or movement best describes how Fencing is played?",
+    "option1": "Sliding heavy stones gently and sweeping ice ahead of them",
+    "option2": "Running forward while passing only sideways or backward",
+    "option3": "Practicing disciplined blocks, kicks, punches, and forms (kata)",
+    "option4": "Lunging and parrying with quick swordsmanship",
+    "ans": 4,
+    "definition": "Athletes in Fencing focus on lunging and parrying with quick swordsmanship."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Fencing?",
+    "option1": "Touching the opponent's valid target area to light an electronic score",
+    "option2": "Grounding the ball in the try zone or kicking between the posts",
+    "option3": "Shooting the puck past the goalie into the net",
+    "option4": "Reaching the top hold fastest or climbing highest on the wall",
+    "ans": 1,
+    "definition": "In Fencing, success comes from touching the opponent's valid target area to light an electronic score."
+  },
+  {
+    "question": "What key equipment is used when playing Rowing?",
+    "option1": "A flat wooden bat, a hard leather ball, and wooden stumps",
+    "option2": "Long oars and a sleek narrow boat called a shell",
+    "option3": "Spiked running shoes, batons, hurdles, and throwing implements",
+    "option4": "Stringed rackets and a fuzzy yellow ball",
+    "ans": 2,
+    "definition": "Rowing requires long oars and a sleek narrow boat called a shell so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Rowing traditionally played or competed?",
+    "option1": "A smooth flat table divided by a miniature net",
+    "option2": "A grassy pitch with two rectangular goal nets",
+    "option3": "A calm 2,000-meter straight lake or river course",
+    "option4": "Ocean waves breaking near a coastline",
+    "ans": 3,
+    "definition": "Rowing takes place on a calm 2,000-meter straight lake or river course."
+  },
+  {
+    "question": "Which main skill or movement best describes how Rowing is played?",
+    "option1": "Hitting the ball over the net before it bounces twice",
+    "option2": "Lunging and parrying with quick swordsmanship",
+    "option3": "Practicing disciplined blocks, kicks, punches, and forms (kata)",
+    "option4": "Pulling oars in rhythm while facing backward",
+    "ans": 4,
+    "definition": "Athletes in Rowing focus on pulling oars in rhythm while facing backward."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Rowing?",
+    "option1": "Crossing the finish line bow-first in the fastest time",
+    "option2": "Kicking the ball completely across the opponent's goal line",
+    "option3": "Sinking shots worth 1, 2, or 3 points",
+    "option4": "Finishing the distance first or posting the fastest time trial",
+    "ans": 1,
+    "definition": "In Rowing, success comes from crossing the finish line bow-first in the fastest time."
+  },
+  {
+    "question": "What key equipment is used when playing Cycling?",
+    "option1": "Wrist grips, hand chalk, and springy mats",
+    "option2": "A lightweight bicycle, aerodynamic helmet, and clipped shoes",
+    "option3": "Padded gloves, a mouthguard, and soft-soled boots",
+    "option4": "Stringed rackets and a fuzzy yellow ball",
+    "ans": 2,
+    "definition": "Cycling requires a lightweight bicycle, aerodynamic helmet, and clipped shoes so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Cycling traditionally played or competed?",
+    "option1": "A quiet tabletop with a two-button game clock",
+    "option2": "A sand or hardwood court split by a high net",
+    "option3": "Open roads, mountain trails, or an oval velodrome track",
+    "option4": "Tall indoor or outdoor walls studded with colorful holds",
+    "ans": 3,
+    "definition": "Cycling takes place on open roads, mountain trails, or an oval velodrome track."
+  },
+  {
+    "question": "Which main skill or movement best describes how Cycling is played?",
+    "option1": "Performing flips, balances, and swings with strength and control",
+    "option2": "Dribbling, passing, and shooting upward through a hoop",
+    "option3": "Bumping, setting, and spiking the ball in the air",
+    "option4": "Pedaling fast while drafting and climbing hills",
+    "ans": 4,
+    "definition": "Athletes in Cycling focus on pedaling fast while drafting and climbing hills."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Cycling?",
+    "option1": "Finishing the distance first or posting the fastest time trial",
+    "option2": "Running between the wickets or hitting boundaries",
+    "option3": "Kicking the ball completely across the opponent's goal line",
+    "option4": "Reaching the top hold fastest or climbing highest on the wall",
+    "ans": 1,
+    "definition": "In Cycling, success comes from finishing the distance first or posting the fastest time trial."
+  },
+  {
+    "question": "What key equipment is used when playing Curling?",
+    "option1": "A curved bow, string, quiver, and fletched arrows",
+    "option2": "Polished granite stones, brooms, and one slippery slider shoe",
+    "option3": "Extra-wide long skis, a helmet, and a wind-catching suit",
+    "option4": "An 8x8 checkered board and 32 carved pieces",
+    "ans": 2,
+    "definition": "Curling requires polished granite stones, brooms, and one slippery slider shoe so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Curling traditionally played or competed?",
+    "option1": "An arena fitted with floor mats, vault, bars, and beam",
+    "option2": "Open roads, mountain trails, or an oval velodrome track",
+    "option3": "A long sheet of pebbled ice with circular targets",
+    "option4": "A sand or hardwood court split by a high net",
+    "ans": 3,
+    "definition": "Curling takes place on a long sheet of pebbled ice with circular targets."
+  },
+  {
+    "question": "Which main skill or movement best describes how Curling is played?",
+    "option1": "Pedaling fast while drafting and climbing hills",
+    "option2": "Driving, chipping, and putting a ball into small ground cups",
+    "option3": "Dribbling, passing, and shooting upward through a hoop",
+    "option4": "Sliding heavy stones gently and sweeping ice ahead of them",
+    "ans": 4,
+    "definition": "Athletes in Curling focus on sliding heavy stones gently and sweeping ice ahead of them."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Curling?",
+    "option1": "Placing your stones closer to the center button than your opponent",
+    "option2": "Landing clean punches over timed rounds",
+    "option3": "Winning fast-paced rallies to reach 11 points",
+    "option4": "Recording the fastest race time or farthest jump or throw",
+    "ans": 1,
+    "definition": "In Curling, success comes from placing your stones closer to the center button than your opponent."
+  },
+  {
+    "question": "What key equipment is used when playing Ski Jumping?",
+    "option1": "A grippy yellow ball and numbered ear-guard caps",
+    "option2": "Extra-wide long skis, a helmet, and a wind-catching suit",
+    "option3": "A soft inflated ball and knee pads",
+    "option4": "A round leather or synthetic ball and shin guards",
+    "ans": 2,
+    "definition": "Ski Jumping requires extra-wide long skis, a helmet, and a wind-catching suit so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Ski Jumping traditionally played or competed?",
+    "option1": "A sand or hardwood court split by a high net",
+    "option2": "An outdoor range with colorful circular targets",
+    "option3": "A steep snowy ramp overlooking a landing hill",
+    "option4": "Open roads, mountain trails, or an oval velodrome track",
+    "ans": 3,
+    "definition": "Ski Jumping takes place on a steep snowy ramp overlooking a landing hill."
+  },
+  {
+    "question": "Which main skill or movement best describes how Ski Jumping is played?",
+    "option1": "Rallying a shuttlecock back and forth without letting it touch the floor",
+    "option2": "Performing flips, balances, and swings with strength and control",
+    "option3": "Lunging and parrying with quick swordsmanship",
+    "option4": "Gliding down a ramp and soaring through the air in a V-shape",
+    "ans": 4,
+    "definition": "Athletes in Ski Jumping focus on gliding down a ramp and soaring through the air in a V-shape."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Ski Jumping?",
+    "option1": "Combining distance points with judges' style scores",
+    "option2": "Touching first, second, third, and home plate safely",
+    "option3": "Shooting the ball into the goal from inside the shooting circle",
+    "option4": "Reaching the top hold fastest or climbing highest on the wall",
+    "ans": 1,
+    "definition": "In Ski Jumping, success comes from combining distance points with judges' style scores."
+  },
+  {
+    "question": "What key equipment is used when playing Water Polo?",
+    "option1": "A blunted sword (foil, epee, or saber), wire mask, and jacket",
+    "option2": "A grippy yellow ball and numbered ear-guard caps",
+    "option3": "Curved sticks, ice skates, helmets, and a vulcanized rubber puck",
+    "option4": "Padded gloves, a mouthguard, and soft-soled boots",
+    "ans": 2,
+    "definition": "Water Polo requires a grippy yellow ball and numbered ear-guard caps so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Water Polo traditionally played or competed?",
+    "option1": "A calm 2,000-meter straight lake or river course",
+    "option2": "A long narrow strip called a piste",
+    "option3": "A deep pool with floating goals at both ends",
+    "option4": "A padded dojo mat",
+    "ans": 3,
+    "definition": "Water Polo takes place on a deep pool with floating goals at both ends."
+  },
+  {
+    "question": "Which main skill or movement best describes how Water Polo is played?",
+    "option1": "Driving, chipping, and putting a ball into small ground cups",
+    "option2": "Sliding heavy stones gently and sweeping ice ahead of them",
+    "option3": "Performing flips, balances, and swings with strength and control",
+    "option4": "Treading water constantly while passing and shooting one-handed",
+    "ans": 4,
+    "definition": "Athletes in Water Polo focus on treading water constantly while passing and shooting one-handed."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Water Polo?",
+    "option1": "Throwing the ball past the goalie into the floating net",
+    "option2": "Winning rallies up to 21 points per game",
+    "option3": "Completing 18 holes in the fewest total strokes",
+    "option4": "Combining distance points with judges' style scores",
+    "ans": 1,
+    "definition": "In Water Polo, success comes from throwing the ball past the goalie into the floating net."
+  },
+  {
+    "question": "What key equipment is used when playing Rugby?",
+    "option1": "Lightweight rackets and a feathered or nylon shuttlecock",
+    "option2": "An oval leather ball and optional padded scrum caps",
+    "option3": "A white cotton uniform called a gi and a colored belt",
+    "option4": "A soft inflated ball and knee pads",
+    "ans": 2,
+    "definition": "Rugby requires an oval leather ball and optional padded scrum caps so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Rugby traditionally played or competed?",
+    "option1": "A long narrow strip called a piste",
+    "option2": "A long sheet of pebbled ice with circular targets",
+    "option3": "A grassy pitch with H-shaped goalposts",
+    "option4": "An artificial turf or grass field",
+    "ans": 3,
+    "definition": "Rugby takes place on a grassy pitch with H-shaped goalposts."
+  },
+  {
+    "question": "Which main skill or movement best describes how Rugby is played?",
+    "option1": "Aiming steadily and releasing arrows toward the bullseye",
+    "option2": "Pitching, hitting, and running around bases counter-clockwise",
+    "option3": "Scaling vertical and overhanging walls using finger and foot strength",
+    "option4": "Running forward while passing only sideways or backward",
+    "ans": 4,
+    "definition": "Athletes in Rugby focus on running forward while passing only sideways or backward."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Rugby?",
+    "option1": "Grounding the ball in the try zone or kicking between the posts",
+    "option2": "Reaching the top hold fastest or climbing highest on the wall",
+    "option3": "Earning high points from judges for neat, steady routines",
+    "option4": "Throwing the ball past the goalie into the floating net",
+    "ans": 1,
+    "definition": "In Rugby, success comes from grounding the ball in the try zone or kicking between the posts."
+  },
+  {
+    "question": "What key equipment is used when playing Chess?",
+    "option1": "A hooked stick with one flat side and a small hard ball",
+    "option2": "An 8x8 checkered board and 32 carved pieces",
+    "option3": "Polished granite stones, brooms, and one slippery slider shoe",
+    "option4": "A heavy three-holed ball and special rental shoes",
+    "ans": 2,
+    "definition": "Chess requires an 8x8 checkered board and 32 carved pieces so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Chess traditionally played or competed?",
+    "option1": "A large grassy course with fairways, bunkers, and greens",
+    "option2": "A sand or hardwood court split by a high net",
+    "option3": "A quiet tabletop with a two-button game clock",
+    "option4": "A diamond-shaped infield with four bases and an outfield",
+    "ans": 3,
+    "definition": "Chess takes place on a quiet tabletop with a two-button game clock."
+  },
+  {
+    "question": "Which main skill or movement best describes how Chess is played?",
+    "option1": "Throwing guarded punches and dodging with quick footwork",
+    "option2": "Dribbling, passing, and shooting upward through a hoop",
+    "option3": "Kicking and passing the ball with feet without using hands",
+    "option4": "Thinking ahead to trap the opponent's king",
+    "ans": 4,
+    "definition": "Athletes in Chess focus on thinking ahead to trap the opponent's king."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Chess?",
+    "option1": "Delivering checkmate to the opponent's king",
+    "option2": "Touching the wall first in the shortest time",
+    "option3": "Shooting the puck past the goalie into the net",
+    "option4": "Hitting as close to the center bullseye as possible",
+    "ans": 1,
+    "definition": "In Chess, success comes from delivering checkmate to the opponent's king."
+  },
+  {
+    "question": "What key equipment is used when playing Track and Field?",
+    "option1": "Padded gloves, a mouthguard, and soft-soled boots",
+    "option2": "Spiked running shoes, batons, hurdles, and throwing implements",
+    "option3": "A white cotton uniform called a gi and a colored belt",
+    "option4": "A grippy yellow ball and numbered ear-guard caps",
+    "ans": 2,
+    "definition": "Track and Field requires spiked running shoes, batons, hurdles, and throwing implements so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Track and Field traditionally played or competed?",
+    "option1": "An indoor court with a tall center net",
+    "option2": "A polished wooden or synthetic lane",
+    "option3": "A 400-meter oval running track surrounding a grassy infield",
+    "option4": "A frozen ice rink surrounded by boards",
+    "ans": 3,
+    "definition": "Track and Field takes place on a 400-meter oval running track surrounding a grassy infield."
+  },
+  {
+    "question": "Which main skill or movement best describes how Track and Field is played?",
+    "option1": "Bowling, batting, and fielding to score runs and take wickets",
+    "option2": "Treading water constantly while passing and shooting one-handed",
+    "option3": "Paddling out and standing up to carve along moving waves",
+    "option4": "Sprinting, distance running, jumping, and throwing",
+    "ans": 4,
+    "definition": "Athletes in Track and Field focus on sprinting, distance running, jumping, and throwing."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Track and Field?",
+    "option1": "Recording the fastest race time or farthest jump or throw",
+    "option2": "Shooting the ball into the goal from inside the shooting circle",
+    "option3": "Receiving judges' scores for trick difficulty, flow, and style",
+    "option4": "Throwing the ball past the goalie into the floating net",
+    "ans": 1,
+    "definition": "In Track and Field, success comes from recording the fastest race time or farthest jump or throw."
+  },
+  {
+    "question": "What key equipment is used when playing Karate?",
+    "option1": "A curved bow, string, quiver, and fletched arrows",
+    "option2": "A white cotton uniform called a gi and a colored belt",
+    "option3": "A flat wooden bat, a hard leather ball, and wooden stumps",
+    "option4": "A lightweight bicycle, aerodynamic helmet, and clipped shoes",
+    "ans": 2,
+    "definition": "Karate requires a white cotton uniform called a gi and a colored belt so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Karate traditionally played or competed?",
+    "option1": "A 400-meter oval running track surrounding a grassy infield",
+    "option2": "A polished wooden or synthetic lane",
+    "option3": "A padded dojo mat",
+    "option4": "A rectangular hardwood court",
+    "ans": 3,
+    "definition": "Karate takes place on a padded dojo mat."
+  },
+  {
+    "question": "Which main skill or movement best describes how Karate is played?",
+    "option1": "Sprinting, distance running, jumping, and throwing",
+    "option2": "Dribbling, passing, and shooting upward through a hoop",
+    "option3": "Dribbling and passing a ball only with the flat side of a stick",
+    "option4": "Practicing disciplined blocks, kicks, punches, and forms (kata)",
+    "ans": 4,
+    "definition": "Athletes in Karate focus on practicing disciplined blocks, kicks, punches, and forms (kata)."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Karate?",
+    "option1": "Earning points for clean, controlled techniques without harming opponents",
+    "option2": "Delivering checkmate to the opponent's king",
+    "option3": "Winning fast-paced rallies to reach 11 points",
+    "option4": "Winning points counted as 15, 30, 40, and game",
+    "ans": 1,
+    "definition": "In Karate, success comes from earning points for clean, controlled techniques without harming opponents."
+  },
+  {
+    "question": "What key equipment is used when playing Skateboarding?",
+    "option1": "A flat wooden bat, a hard leather ball, and wooden stumps",
+    "option2": "A wooden deck with grip tape, four wheels, helmet, and pads",
+    "option3": "Long oars and a sleek narrow boat called a shell",
+    "option4": "An 8x8 checkered board and 32 carved pieces",
+    "ans": 2,
+    "definition": "Skateboarding requires a wooden deck with grip tape, four wheels, helmet, and pads so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Skateboarding traditionally played or competed?",
+    "option1": "Tall indoor or outdoor walls studded with colorful holds",
+    "option2": "A frozen ice rink surrounded by boards",
+    "option3": "A concrete skatepark with bowls, ramps, and rails",
+    "option4": "A smooth flat table divided by a miniature net",
+    "ans": 3,
+    "definition": "Skateboarding takes place on a concrete skatepark with bowls, ramps, and rails."
+  },
+  {
+    "question": "Which main skill or movement best describes how Skateboarding is played?",
+    "option1": "Sliding heavy stones gently and sweeping ice ahead of them",
+    "option2": "Bumping, setting, and spiking the ball in the air",
+    "option3": "Bouncing quick, spin-filled shots across a tabletop",
+    "option4": "Balancing and performing ollies, flips, and smooth turns",
+    "ans": 4,
+    "definition": "Athletes in Skateboarding focus on balancing and performing ollies, flips, and smooth turns."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Skateboarding?",
+    "option1": "Receiving judges' scores for trick difficulty, flow, and style",
+    "option2": "Earning points for clean, controlled techniques without harming opponents",
+    "option3": "Finishing the distance first or posting the fastest time trial",
+    "option4": "Knocking down all ten pins for strikes and spares",
+    "ans": 1,
+    "definition": "In Skateboarding, success comes from receiving judges' scores for trick difficulty, flow, and style."
+  },
+  {
+    "question": "What key equipment is used when playing Surfing?",
+    "option1": "A lightweight bicycle, aerodynamic helmet, and clipped shoes",
+    "option2": "A buoyant surfboard with fins and a safety ankle leash",
+    "option3": "A sturdy woven uniform called a judogi and a belt",
+    "option4": "Curved sticks, ice skates, helmets, and a vulcanized rubber puck",
+    "ans": 2,
+    "definition": "Surfing requires a buoyant surfboard with fins and a safety ankle leash so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Surfing traditionally played or competed?",
+    "option1": "A sand or hardwood court split by a high net",
+    "option2": "A deep pool with floating goals at both ends",
+    "option3": "Ocean waves breaking near a coastline",
+    "option4": "A quiet tabletop with a two-button game clock",
+    "ans": 3,
+    "definition": "Surfing takes place on ocean waves breaking near a coastline."
+  },
+  {
+    "question": "Which main skill or movement best describes how Surfing is played?",
+    "option1": "Sliding heavy stones gently and sweeping ice ahead of them",
+    "option2": "Performing flips, balances, and swings with strength and control",
+    "option3": "Dribbling and passing a ball only with the flat side of a stick",
+    "option4": "Paddling out and standing up to carve along moving waves",
+    "ans": 4,
+    "definition": "Athletes in Surfing focus on paddling out and standing up to carve along moving waves."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Surfing?",
+    "option1": "Riding waves with balance, speed, and tricky turns",
+    "option2": "Kicking the ball completely across the opponent's goal line",
+    "option3": "Running between the wickets or hitting boundaries",
+    "option4": "Winning fast-paced rallies to reach 11 points",
+    "ans": 1,
+    "definition": "In Surfing, success comes from riding waves with balance, speed, and tricky turns."
+  },
+  {
+    "question": "What key equipment is used when playing Sport Climbing?",
+    "option1": "Curved sticks, ice skates, helmets, and a vulcanized rubber puck",
+    "option2": "Grippy climbing shoes, chalk bag, harness, and safety ropes",
+    "option3": "A bag of numbered metal and wooden clubs and dimpled balls",
+    "option4": "A heavy three-holed ball and special rental shoes",
+    "ans": 2,
+    "definition": "Sport Climbing requires grippy climbing shoes, chalk bag, harness, and safety ropes so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Sport Climbing traditionally played or competed?",
+    "option1": "A frozen ice rink surrounded by boards",
+    "option2": "A long narrow strip called a piste",
+    "option3": "Tall indoor or outdoor walls studded with colorful holds",
+    "option4": "A large grassy course with fairways, bunkers, and greens",
+    "ans": 3,
+    "definition": "Sport Climbing takes place on tall indoor or outdoor walls studded with colorful holds."
+  },
+  {
+    "question": "Which main skill or movement best describes how Sport Climbing is played?",
+    "option1": "Lunging and parrying with quick swordsmanship",
+    "option2": "Treading water constantly while passing and shooting one-handed",
+    "option3": "Rallying a shuttlecock back and forth without letting it touch the floor",
+    "option4": "Scaling vertical and overhanging walls using finger and foot strength",
+    "ans": 4,
+    "definition": "Athletes in Sport Climbing focus on scaling vertical and overhanging walls using finger and foot strength."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Sport Climbing?",
+    "option1": "Reaching the top hold fastest or climbing highest on the wall",
+    "option2": "Grounding the ball on the opponent's side of the court",
+    "option3": "Finishing the distance first or posting the fastest time trial",
+    "option4": "Executing a clean throw called an ippon onto the opponent's back",
+    "ans": 1,
+    "definition": "In Sport Climbing, success comes from reaching the top hold fastest or climbing highest on the wall."
+  },
+  {
+    "question": "What key equipment is used when playing Judo?",
+    "option1": "A grippy yellow ball and numbered ear-guard caps",
+    "option2": "A sturdy woven uniform called a judogi and a belt",
+    "option3": "An orange bounced ball and two elevated hoops with nets",
+    "option4": "A wooden deck with grip tape, four wheels, helmet, and pads",
+    "ans": 2,
+    "definition": "Judo requires a sturdy woven uniform called a judogi and a belt so players can play safely and follow official rules."
+  },
+  {
+    "question": "Where is Judo traditionally played or competed?",
+    "option1": "A padded dojo mat",
+    "option2": "An indoor court with a tall center net",
+    "option3": "A soft tatami mat area",
+    "option4": "An outdoor range with colorful circular targets",
+    "ans": 3,
+    "definition": "Judo takes place on a soft tatami mat area."
+  },
+  {
+    "question": "Which main skill or movement best describes how Judo is played?",
+    "option1": "Practicing disciplined blocks, kicks, punches, and forms (kata)",
+    "option2": "Treading water constantly while passing and shooting one-handed",
+    "option3": "Driving, chipping, and putting a ball into small ground cups",
+    "option4": "Using balance and leverage for safe throws and holds",
+    "ans": 4,
+    "definition": "Athletes in Judo focus on using balance and leverage for safe throws and holds."
+  },
+  {
+    "question": "How do athletes or teams win points or victories in Judo?",
+    "option1": "Executing a clean throw called an ippon onto the opponent's back",
+    "option2": "Recording the fastest race time or farthest jump or throw",
+    "option3": "Shooting the puck past the goalie into the net",
+    "option4": "Touching the wall first in the shortest time",
+    "ans": 1,
+    "definition": "In Judo, success comes from executing a clean throw called an ippon onto the opponent's back."
+  },
+  {
+    "question": "Which sports or Olympic term means \"Carrying the Olympic flame from Olympia in Greece to the Games' opening ceremony\"?",
+    "option1": "Cool-down",
+    "option2": "Olympic Torch Relay",
+    "option3": "Drafting",
+    "option4": "Underdog",
+    "ans": 2,
+    "definition": "Olympic Torch Relay (Olympic traditions): Carrying the Olympic flame from Olympia in Greece to the Games' opening ceremony."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The festive parade of nations and lighting of the cauldron that begins the Olympic Games\"?",
+    "option1": "Grand Slam",
+    "option2": "Bullpen",
+    "option3": "Opening Ceremony",
+    "option4": "Stamina (Endurance)",
+    "ans": 3,
+    "definition": "Opening Ceremony (Olympic traditions): The festive parade of nations and lighting of the cauldron that begins the Olympic Games."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The celebration where athletes march together and the Olympic flame is extinguished\"?",
+    "option1": "Underdog",
+    "option2": "Drafting",
+    "option3": "Slam Dunk",
+    "option4": "Closing Ceremony",
+    "ans": 4,
+    "definition": "Closing Ceremony (Olympic traditions): The celebration where athletes march together and the Olympic flame is extinguished."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The prize awarded to the first-place champion in an Olympic event\"?",
+    "option1": "Gold Medal",
+    "option2": "Check",
+    "option3": "Bullpen",
+    "option4": "Teamwork",
+    "ans": 1,
+    "definition": "Gold Medal (Olympic awards): The prize awarded to the first-place champion in an Olympic event."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The prize awarded to the second-place finisher in an Olympic event\"?",
+    "option1": "Personal Best",
+    "option2": "Silver Medal",
+    "option3": "False Start",
+    "option4": "Closing Ceremony",
+    "ans": 2,
+    "definition": "Silver Medal (Olympic awards): The prize awarded to the second-place finisher in an Olympic event."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The prize awarded to the third-place finisher in an Olympic event\"?",
+    "option1": "Timeout",
+    "option2": "Teamwork",
+    "option3": "Bronze Medal",
+    "option4": "Bullpen",
+    "ans": 3,
+    "definition": "Bronze Medal (Olympic awards): The prize awarded to the third-place finisher in an Olympic event."
+  },
+  {
+    "question": "Which sports or Olympic term means \"An athlete's fastest time, highest score, or farthest mark ever achieved\"?",
+    "option1": "Home Advantage",
+    "option2": "Bronze Medal",
+    "option3": "Gold Medal",
+    "option4": "Personal Best",
+    "ans": 4,
+    "definition": "Personal Best (Sports training): An athlete's fastest time, highest score, or farthest mark ever achieved."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The best verified performance ever officially achieved anywhere on Earth in an event\"?",
+    "option1": "World Record",
+    "option2": "Photo Finish",
+    "option3": "Overtime",
+    "option4": "Stamina (Endurance)",
+    "ans": 1,
+    "definition": "World Record (Sports achievements): The best verified performance ever officially achieved anywhere on Earth in an event."
+  },
+  {
+    "question": "Which sports or Olympic term means \"When racers cross the finish line so close together that high-speed cameras decide the winner\"?",
+    "option1": "Bronze Medal",
+    "option2": "Photo Finish",
+    "option3": "Overtime",
+    "option4": "Slam Dunk",
+    "ans": 2,
+    "definition": "Photo Finish (Racing): When racers cross the finish line so close together that high-speed cameras decide the winner."
+  },
+  {
+    "question": "Which sports or Olympic term means \"Moving before the starting gun or whistle sounds in a race\"?",
+    "option1": "Agility",
+    "option2": "Opening Ceremony",
+    "option3": "False Start",
+    "option4": "Velodrome",
+    "ans": 3,
+    "definition": "False Start (Racing): Moving before the starting gun or whistle sounds in a race."
+  },
+  {
+    "question": "Which sports or Olympic term means \"An extra round or scoring rule used to pick a winner when scores are equal\"?",
+    "option1": "False Start",
+    "option2": "Header",
+    "option3": "Yorker",
+    "option4": "Tiebreaker",
+    "ans": 4,
+    "definition": "Tiebreaker (Sports rules): An extra round or scoring rule used to pick a winner when scores are equal."
+  },
+  {
+    "question": "Which sports or Olympic term means \"Extra playing time added when a match ends in a tie and needs a winner\"?",
+    "option1": "Overtime",
+    "option2": "Teamwork",
+    "option3": "Drafting",
+    "option4": "Personal Best",
+    "ans": 1,
+    "definition": "Overtime (Sports rules): Extra playing time added when a match ends in a tie and needs a winner."
+  },
+  {
+    "question": "Which sports or Olympic term means \"Replacing one active player on the field or court with a teammate from the bench\"?",
+    "option1": "Clean Sheet",
+    "option2": "Substitution",
+    "option3": "Alley-oop",
+    "option4": "Drop Shot",
+    "ans": 2,
+    "definition": "Substitution (Team sports): Replacing one active player on the field or court with a teammate from the bench."
+  },
+  {
+    "question": "Which sports or Olympic term means \"A short pause in the game called by a coach or player to rest and discuss strategy\"?",
+    "option1": "Dig",
+    "option2": "Slam Dunk",
+    "option3": "Timeout",
+    "option4": "Overtime",
+    "ans": 3,
+    "definition": "Timeout (Team sports): A short pause in the game called by a coach or player to rest and discuss strategy."
+  },
+  {
+    "question": "Which sports or Olympic term means \"A team leader chosen to speak with officials and encourage teammates\"?",
+    "option1": "Home Advantage",
+    "option2": "Closing Ceremony",
+    "option3": "Drop Shot",
+    "option4": "Captain",
+    "ans": 4,
+    "definition": "Captain (Team sports): A team leader chosen to speak with officials and encourage teammates."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The mentor who teaches skills, plans practice drills, and guides team strategy\"?",
+    "option1": "Coach",
+    "option2": "World Record",
+    "option3": "Maiden Over",
+    "option4": "Bicycle Kick",
+    "ans": 1,
+    "definition": "Coach (Team sports): The mentor who teaches skills, plans practice drills, and guides team strategy."
+  },
+  {
+    "question": "Which sports or Olympic term means \"Gentle walking and stretching after exercise to help the heart rate return to normal\"?",
+    "option1": "Tiebreaker",
+    "option2": "Cool-down",
+    "option3": "Drafting",
+    "option4": "Alley-oop",
+    "ans": 2,
+    "definition": "Cool-down (Sports fitness): Gentle walking and stretching after exercise to help the heart rate return to normal."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The ability to change direction quickly while staying balanced and in control\"?",
+    "option1": "Personal Best",
+    "option2": "Castling",
+    "option3": "Agility",
+    "option4": "Fair Play",
+    "ans": 3,
+    "definition": "Agility (Sports fitness): The ability to change direction quickly while staying balanced and in control."
+  },
+  {
+    "question": "Which sports or Olympic term means \"The ability to keep exercising steadily for a long time without giving up\"?",
+    "option1": "Silver Medal",
+    "option2": "False Start",
+    "option3": "Grand Slam",
+    "option4": "Stamina (Endurance)",
+    "ans": 4,
+    "definition": "Stamina (Endurance) (Sports fitness): The ability to keep exercising steadily for a long time without giving up."
+  },
+  {
+    "question": "Which sports or Olympic term means \"Cooperating, passing, and supporting one another so the whole group succeeds\"?",
+    "option1": "Teamwork",
+    "option2": "Captain",
+    "option3": "Home Advantage",
+    "option4": "Personal Best",
+    "ans": 1,
+    "definition": "Teamwork (Sportsmanship): Cooperating, passing, and supporting one another so the whole group succeeds."
+  },
+  {
+    "question": "Which sports or Olympic term means \"Following the rules honestly even when the referee is not looking\"?",
+    "option1": "Maiden Over",
+    "option2": "Fair Play",
+    "option3": "Castling",
+    "option4": "Alley-oop",
+    "ans": 2,
+    "definition": "Fair Play (Sportsmanship): Following the rules honestly even when the referee is not looking."
+  }
+]

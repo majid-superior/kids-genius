@@ -1,12 +1,13 @@
 import prisma from "../lib/prisma.js";
 
-function shuffleQuestions(items) {
-  const copy = [...items];
-  for (let i = copy.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
+function pickRandomIds(ids, limit) {
+  const copy = [...ids];
+  const take = Math.min(limit, copy.length);
+  for (let i = 0; i < take; i++) {
+    const j = i + Math.floor(Math.random() * (copy.length - i));
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
-  return copy;
+  return copy.slice(0, take);
 }
 
 export const getQuestions = async (req, res, next) => {
@@ -53,8 +54,26 @@ export const getQuestions = async (req, res, next) => {
       where.categoryId = category.id;
     }
 
-    const questions = await prisma.question.findMany({
+    // Fetch only lightweight integer IDs first, then load full data for only the selected round
+    const idRows = await prisma.question.findMany({
       where,
+      select: { id: true },
+    });
+
+    if (idRows.length === 0) {
+      return res.status(200).json({
+        success: true,
+        data: [],
+      });
+    }
+
+    const pickedIds = pickRandomIds(
+      idRows.map((r) => r.id),
+      limit
+    );
+
+    const fetched = await prisma.question.findMany({
+      where: { id: { in: pickedIds } },
       select: {
         id: true,
         question: true,
@@ -74,7 +93,9 @@ export const getQuestions = async (req, res, next) => {
       },
     });
 
-    const selected = shuffleQuestions(questions).slice(0, limit);
+    // Preserve randomized order
+    const byId = new Map(fetched.map((q) => [q.id, q]));
+    const selected = pickedIds.map((id) => byId.get(id)).filter(Boolean);
 
     return res.status(200).json({
       success: true,

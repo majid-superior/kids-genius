@@ -32,6 +32,7 @@ const Quiz = () => {
   const [categories, setCategories] = useState([]);
   const [categoriesLoading, setCategoriesLoading] = useState(true);
   const [categoriesError, setCategoriesError] = useState("");
+  const [topicSearch, setTopicSearch] = useState("");
 
   const [selectedCategory, setSelectedCategory] = useState(ALL_TOPICS);
   const [quizQuestions, setQuizQuestions] = useState([]);
@@ -264,6 +265,15 @@ const Quiz = () => {
     0
   );
 
+  const trimmedTopicSearch = topicSearch.trim().toLowerCase();
+  const filteredCategories = trimmedTopicSearch
+    ? categories.filter(
+        (cat) =>
+          cat.name.toLowerCase().includes(trimmedTopicSearch) ||
+          cat.slug.toLowerCase().includes(trimmedTopicSearch)
+      )
+    : categories;
+
   // 1. CATEGORY SELECTION VIEW
   if (stage === "select") {
     return (
@@ -456,43 +466,85 @@ const Quiz = () => {
           )}
 
           {!categoriesLoading && !categoriesError && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5 xl:gap-6">
-              <button
-                type="button"
-                onClick={() => startQuiz(ALL_TOPICS)}
-                className="flex flex-col items-center justify-center p-6 bg-yellow-100 hover:bg-yellow-200 border-2 border-yellow-400 rounded-2xl shadow-md hover:shadow-lg transition cursor-pointer"
-              >
-                <span className="text-5xl mb-3" aria-hidden="true">
-                  {ALL_TOPICS.icon}
-                </span>
-                <span className="text-2xl xl:text-3xl font-bold text-gray-900">
-                  {ALL_TOPICS.name}
-                </span>
-                <span className="text-lg text-gray-700 mt-1">
-                  {totalQuestionsCount > 0
-                    ? `${totalQuestionsCount} Questions`
-                    : "Mixed Quiz"}
-                </span>
-              </button>
+            <div className="space-y-6">
+              {categories.length > 6 && (
+                <div className="max-w-xl mx-auto">
+                  <label htmlFor="quiz-topic-search" className="visually-hidden">
+                    Search quiz topics
+                  </label>
+                  <div className="relative">
+                    <input
+                      id="quiz-topic-search"
+                      type="search"
+                      value={topicSearch}
+                      onChange={(e) => setTopicSearch(e.target.value)}
+                      placeholder={`Search ${categories.length} topics (e.g. Space, Math, Dinosaurs)...`}
+                      className="form-control w-full rounded-2xl border-2 border-blue-300 bg-blue-50/40 px-5 py-3.5 text-lg xl:text-xl text-gray-900 placeholder:text-gray-500 focus:bg-white"
+                    />
+                  </div>
+                  <p className="text-sm text-gray-600 mt-2">
+                    Showing <strong>{filteredCategories.length}</strong> of{" "}
+                    <strong>{categories.length}</strong> topics (
+                    {totalQuestionsCount.toLocaleString()} total questions)
+                  </p>
+                </div>
+              )}
 
-              {categories.map((cat) => (
-                <button
-                  key={cat.id}
-                  type="button"
-                  onClick={() => startQuiz(cat)}
-                  className="flex flex-col items-center justify-center p-6 bg-blue-50 hover:bg-blue-100 border-2 border-blue-300 rounded-2xl shadow-md hover:shadow-lg transition cursor-pointer"
-                >
-                  <span className="text-5xl mb-3" aria-hidden="true">
-                    {cat.icon || "📚"}
-                  </span>
-                  <span className="text-2xl xl:text-3xl font-bold text-gray-900">
-                    {cat.name}
-                  </span>
-                  <span className="text-lg text-gray-600 mt-1">
-                    {cat.questionCount ?? 0} Questions
-                  </span>
-                </button>
-              ))}
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5 xl:gap-6">
+                {!trimmedTopicSearch && (
+                  <button
+                    type="button"
+                    onClick={() => startQuiz(ALL_TOPICS)}
+                    className="flex flex-col items-center justify-center p-6 bg-yellow-100 hover:bg-yellow-200 border-2 border-yellow-400 rounded-2xl shadow-md hover:shadow-lg transition cursor-pointer"
+                  >
+                    <span className="text-5xl mb-3" aria-hidden="true">
+                      {ALL_TOPICS.icon}
+                    </span>
+                    <span className="text-2xl xl:text-3xl font-bold text-gray-900">
+                      {ALL_TOPICS.name}
+                    </span>
+                    <span className="text-lg text-gray-700 mt-1">
+                      {totalQuestionsCount > 0
+                        ? `${totalQuestionsCount.toLocaleString()} Questions`
+                        : "Mixed Quiz"}
+                    </span>
+                  </button>
+                )}
+
+                {filteredCategories.map((cat) => (
+                  <button
+                    key={cat.id}
+                    type="button"
+                    onClick={() => startQuiz(cat)}
+                    className="flex flex-col items-center justify-center p-6 bg-blue-50 hover:bg-blue-100 border-2 border-blue-300 rounded-2xl shadow-md hover:shadow-lg transition cursor-pointer"
+                  >
+                    <span className="text-5xl mb-3" aria-hidden="true">
+                      {cat.icon || "📚"}
+                    </span>
+                    <span className="text-2xl xl:text-3xl font-bold text-gray-900">
+                      {cat.name}
+                    </span>
+                    <span className="text-lg text-gray-600 mt-1">
+                      {(cat.questionCount ?? 0).toLocaleString()} Questions
+                    </span>
+                  </button>
+                ))}
+              </div>
+
+              {filteredCategories.length === 0 && (
+                <div className="py-8 text-center">
+                  <p className="text-xl text-gray-700 mb-3">
+                    No quiz topics found matching &ldquo;{topicSearch}&rdquo;.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setTopicSearch("")}
+                    className="px-5 py-2.5 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-black font-bold text-lg cursor-pointer"
+                  >
+                    Show All {categories.length} Topics
+                  </button>
+                </div>
+              )}
             </div>
           )}
         </div>

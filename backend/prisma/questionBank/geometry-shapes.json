@@ -1,0 +1,2315 @@
+[
+  {
+    "question": "What is the name of a polygon with 3 sides?",
+    "option1": "Quadrilateral",
+    "option2": "Hexagon",
+    "option3": "Pentagon",
+    "option4": "Triangle",
+    "ans": 4,
+    "definition": "A 3-sided polygon is called a triangle."
+  },
+  {
+    "question": "How many vertices (corners) does a triangle have?",
+    "option1": "4",
+    "option2": "6",
+    "option3": "5",
+    "option4": "3",
+    "ans": 4,
+    "definition": "Every polygon has the same number of vertices as sides, so a triangle has 3 vertices."
+  },
+  {
+    "question": "What is the sum of the interior angles of a triangle?",
+    "option1": "270°",
+    "option2": "180°",
+    "option3": "360°",
+    "option4": "90°",
+    "ans": 2,
+    "definition": "The interior angles of any triangle always add up to 180 degrees."
+  },
+  {
+    "question": "How many sides does a quadrilateral have?",
+    "option1": "6",
+    "option2": "4",
+    "option3": "5",
+    "option4": "3",
+    "ans": 2,
+    "definition": "A quadrilateral is a flat polygon with 4 straight sides and 4 vertices."
+  },
+  {
+    "question": "What is the name of a polygon with 4 sides?",
+    "option1": "Triangle",
+    "option2": "Quadrilateral",
+    "option3": "Hexagon",
+    "option4": "Pentagon",
+    "ans": 2,
+    "definition": "A 4-sided polygon is called a quadrilateral."
+  },
+  {
+    "question": "How many vertices (corners) does a quadrilateral have?",
+    "option1": "4",
+    "option2": "6",
+    "option3": "5",
+    "option4": "3",
+    "ans": 1,
+    "definition": "Every polygon has the same number of vertices as sides, so a quadrilateral has 4 vertices."
+  },
+  {
+    "question": "What is the sum of the interior angles of a quadrilateral?",
+    "option1": "90°",
+    "option2": "360°",
+    "option3": "180°",
+    "option4": "270°",
+    "ans": 2,
+    "definition": "The interior angles of any quadrilateral always add up to 360 degrees."
+  },
+  {
+    "question": "What is the name of a polygon with 5 sides?",
+    "option1": "Quadrilateral",
+    "option2": "Pentagon",
+    "option3": "Hexagon",
+    "option4": "Triangle",
+    "ans": 2,
+    "definition": "A 5-sided polygon is called a pentagon."
+  },
+  {
+    "question": "How many vertices (corners) does a pentagon have?",
+    "option1": "5",
+    "option2": "4",
+    "option3": "7",
+    "option4": "6",
+    "ans": 1,
+    "definition": "Every polygon has the same number of vertices as sides, so a pentagon has 5 vertices."
+  },
+  {
+    "question": "What is the sum of the interior angles of a pentagon?",
+    "option1": "270°",
+    "option2": "540°",
+    "option3": "180°",
+    "option4": "90°",
+    "ans": 2,
+    "definition": "The interior angles of any pentagon always add up to 540 degrees."
+  },
+  {
+    "question": "How many sides does a hexagon have?",
+    "option1": "5",
+    "option2": "6",
+    "option3": "8",
+    "option4": "7",
+    "ans": 2,
+    "definition": "A hexagon is a flat polygon with 6 straight sides and 6 vertices."
+  },
+  {
+    "question": "What is the name of a polygon with 6 sides?",
+    "option1": "Quadrilateral",
+    "option2": "Pentagon",
+    "option3": "Triangle",
+    "option4": "Hexagon",
+    "ans": 4,
+    "definition": "A 6-sided polygon is called a hexagon."
+  },
+  {
+    "question": "How many vertices (corners) does a hexagon have?",
+    "option1": "5",
+    "option2": "6",
+    "option3": "7",
+    "option4": "8",
+    "ans": 2,
+    "definition": "Every polygon has the same number of vertices as sides, so a hexagon has 6 vertices."
+  },
+  {
+    "question": "What is the sum of the interior angles of a hexagon?",
+    "option1": "270°",
+    "option2": "180°",
+    "option3": "90°",
+    "option4": "720°",
+    "ans": 4,
+    "definition": "The interior angles of any hexagon always add up to 720 degrees."
+  },
+  {
+    "question": "How many sides does a heptagon have?",
+    "option1": "8",
+    "option2": "7",
+    "option3": "9",
+    "option4": "6",
+    "ans": 2,
+    "definition": "A heptagon is a flat polygon with 7 straight sides and 7 vertices."
+  },
+  {
+    "question": "What is the name of a polygon with 7 sides?",
+    "option1": "Pentagon",
+    "option2": "Heptagon",
+    "option3": "Quadrilateral",
+    "option4": "Triangle",
+    "ans": 2,
+    "definition": "A 7-sided polygon is called a heptagon."
+  },
+  {
+    "question": "How many vertices (corners) does a heptagon have?",
+    "option1": "8",
+    "option2": "7",
+    "option3": "6",
+    "option4": "9",
+    "ans": 2,
+    "definition": "Every polygon has the same number of vertices as sides, so a heptagon has 7 vertices."
+  },
+  {
+    "question": "How many sides does a octagon have?",
+    "option1": "10",
+    "option2": "7",
+    "option3": "8",
+    "option4": "9",
+    "ans": 3,
+    "definition": "A octagon is a flat polygon with 8 straight sides and 8 vertices."
+  },
+  {
+    "question": "What is the name of a polygon with 8 sides?",
+    "option1": "Pentagon",
+    "option2": "Quadrilateral",
+    "option3": "Octagon",
+    "option4": "Triangle",
+    "ans": 3,
+    "definition": "A 8-sided polygon is called a octagon."
+  },
+  {
+    "question": "How many vertices (corners) does a octagon have?",
+    "option1": "9",
+    "option2": "10",
+    "option3": "7",
+    "option4": "8",
+    "ans": 4,
+    "definition": "Every polygon has the same number of vertices as sides, so a octagon has 8 vertices."
+  },
+  {
+    "question": "How many sides does a nonagon have?",
+    "option1": "9",
+    "option2": "8",
+    "option3": "10",
+    "option4": "11",
+    "ans": 1,
+    "definition": "A nonagon is a flat polygon with 9 straight sides and 9 vertices."
+  },
+  {
+    "question": "What is the name of a polygon with 9 sides?",
+    "option1": "Triangle",
+    "option2": "Quadrilateral",
+    "option3": "Pentagon",
+    "option4": "Nonagon",
+    "ans": 4,
+    "definition": "A 9-sided polygon is called a nonagon."
+  },
+  {
+    "question": "How many vertices (corners) does a nonagon have?",
+    "option1": "10",
+    "option2": "8",
+    "option3": "11",
+    "option4": "9",
+    "ans": 4,
+    "definition": "Every polygon has the same number of vertices as sides, so a nonagon has 9 vertices."
+  },
+  {
+    "question": "How many sides does a decagon have?",
+    "option1": "12",
+    "option2": "10",
+    "option3": "11",
+    "option4": "9",
+    "ans": 2,
+    "definition": "A decagon is a flat polygon with 10 straight sides and 10 vertices."
+  },
+  {
+    "question": "What is the name of a polygon with 10 sides?",
+    "option1": "Pentagon",
+    "option2": "Triangle",
+    "option3": "Decagon",
+    "option4": "Quadrilateral",
+    "ans": 3,
+    "definition": "A 10-sided polygon is called a decagon."
+  },
+  {
+    "question": "How many vertices (corners) does a decagon have?",
+    "option1": "10",
+    "option2": "11",
+    "option3": "9",
+    "option4": "12",
+    "ans": 1,
+    "definition": "Every polygon has the same number of vertices as sides, so a decagon has 10 vertices."
+  },
+  {
+    "question": "How many sides does a dodecagon have?",
+    "option1": "12",
+    "option2": "11",
+    "option3": "13",
+    "option4": "14",
+    "ans": 1,
+    "definition": "A dodecagon is a flat polygon with 12 straight sides and 12 vertices."
+  },
+  {
+    "question": "What is the name of a polygon with 12 sides?",
+    "option1": "Pentagon",
+    "option2": "Quadrilateral",
+    "option3": "Dodecagon",
+    "option4": "Triangle",
+    "ans": 3,
+    "definition": "A 12-sided polygon is called a dodecagon."
+  },
+  {
+    "question": "How many vertices (corners) does a dodecagon have?",
+    "option1": "14",
+    "option2": "12",
+    "option3": "11",
+    "option4": "13",
+    "ans": 2,
+    "definition": "Every polygon has the same number of vertices as sides, so a dodecagon has 12 vertices."
+  },
+  {
+    "question": "What type of triangle has all three sides of equal length?",
+    "option1": "Right triangle",
+    "option2": "Scalene triangle",
+    "option3": "Isosceles triangle",
+    "option4": "Equilateral triangle",
+    "ans": 4,
+    "definition": "An equilateral triangle has 3 equal sides and 3 equal 60° angles."
+  },
+  {
+    "question": "What type of triangle has exactly two sides of equal length?",
+    "option1": "Scalene triangle",
+    "option2": "Isosceles triangle",
+    "option3": "Equilateral triangle",
+    "option4": "Obtuse triangle",
+    "ans": 2,
+    "definition": "An isosceles triangle has 2 equal sides and 2 equal base angles."
+  },
+  {
+    "question": "What type of triangle has three sides all of different lengths?",
+    "option1": "Square",
+    "option2": "Scalene triangle",
+    "option3": "Isosceles triangle",
+    "option4": "Equilateral triangle",
+    "ans": 2,
+    "definition": "A scalene triangle has no equal sides and no equal angles."
+  },
+  {
+    "question": "What type of triangle has one 90-degree angle?",
+    "option1": "Right triangle",
+    "option2": "Equilateral triangle",
+    "option3": "Obtuse triangle",
+    "option4": "Acute triangle",
+    "ans": 1,
+    "definition": "A right triangle has one right angle measuring exactly 90°."
+  },
+  {
+    "question": "Each angle in an equilateral triangle measures how many degrees?",
+    "option1": "60°",
+    "option2": "90°",
+    "option3": "120°",
+    "option4": "45°",
+    "ans": 1,
+    "definition": "Since 180° ÷ 3 = 60°, each angle in an equilateral triangle is 60°."
+  },
+  {
+    "question": "Which shape has 4 equal sides, 4 right angles, and 4 lines of symmetry?",
+    "option1": "Trapezoid",
+    "option2": "Square",
+    "option3": "Rhombus",
+    "option4": "Rectangle",
+    "ans": 2,
+    "definition": "A square has 4 equal sides, four 90° angles, and 4 lines of symmetry."
+  },
+  {
+    "question": "Which quadrilateral has opposite sides equal and four right angles, but adjacent sides can be different lengths?",
+    "option1": "Trapezoid",
+    "option2": "Kite",
+    "option3": "Rectangle",
+    "option4": "Rhombus",
+    "ans": 3,
+    "definition": "A rectangle has 4 right angles and opposite sides that are equal and parallel."
+  },
+  {
+    "question": "Which diamond-like quadrilateral has 4 equal sides without needing right angles?",
+    "option1": "Rectangle",
+    "option2": "Trapezoid",
+    "option3": "Rhombus",
+    "option4": "Pentagon",
+    "ans": 3,
+    "definition": "A rhombus has 4 equal sides and opposite angles that are equal."
+  },
+  {
+    "question": "Which quadrilateral has exactly one pair of parallel sides?",
+    "option1": "Parallelogram",
+    "option2": "Square",
+    "option3": "Rhombus",
+    "option4": "Trapezoid",
+    "ans": 4,
+    "definition": "A trapezoid (also called trapezium) has one pair of parallel sides."
+  },
+  {
+    "question": "Which quadrilateral has two pairs of parallel sides?",
+    "option1": "Triangle",
+    "option2": "Parallelogram",
+    "option3": "Pentagon",
+    "option4": "Trapezoid",
+    "ans": 2,
+    "definition": "A parallelogram has opposite sides parallel and equal in length."
+  },
+  {
+    "question": "What shape is a standard stop sign?",
+    "option1": "Octagon",
+    "option2": "Hexagon",
+    "option3": "Pentagon",
+    "option4": "Heptagon",
+    "ans": 1,
+    "definition": "A stop sign has 8 sides, making it an octagon."
+  },
+  {
+    "question": "What shape are the cells in a bee's honeycomb?",
+    "option1": "Square",
+    "option2": "Pentagon",
+    "option3": "Octagon",
+    "option4": "Hexagon",
+    "ans": 4,
+    "definition": "Honeycomb cells are regular hexagons with 6 sides, fitting together with no gaps."
+  },
+  {
+    "question": "How many diagonals does a rectangle have?",
+    "option1": "4",
+    "option2": "2",
+    "option3": "6",
+    "option4": "1",
+    "ans": 2,
+    "definition": "A rectangle has 2 diagonals connecting opposite corners."
+  },
+  {
+    "question": "How many diagonals does a triangle have?",
+    "option1": "3",
+    "option2": "1",
+    "option3": "2",
+    "option4": "0",
+    "ans": 4,
+    "definition": "A triangle has 0 diagonals because every vertex already connects to the other two vertices by sides."
+  },
+  {
+    "question": "What do you call a polygon where all sides and all angles are equal?",
+    "option1": "Regular polygon",
+    "option2": "Irregular polygon",
+    "option3": "Open shape",
+    "option4": "Scalene polygon",
+    "ans": 1,
+    "definition": "A regular polygon has equal side lengths and equal interior angles."
+  },
+  {
+    "question": "Which shape is an oval, like a stretched circle?",
+    "option1": "Cube",
+    "option2": "Rhombus",
+    "option3": "Cylinder",
+    "option4": "Ellipse",
+    "ans": 4,
+    "definition": "An ellipse is a smooth curved oval shape with no corners."
+  },
+  {
+    "question": "Which 2D shape has 4 sides, 2 pairs of equal adjacent sides, and looks like a flying toy?",
+    "option1": "Kite",
+    "option2": "Square",
+    "option3": "Hexagon",
+    "option4": "Trapezoid",
+    "ans": 1,
+    "definition": "A kite has two pairs of adjacent sides that are equal in length."
+  },
+  {
+    "question": "How many right angles does a rectangle have?",
+    "option1": "6",
+    "option2": "4",
+    "option3": "2",
+    "option4": "3",
+    "ans": 2,
+    "definition": "All 4 corners of a rectangle are right angles (90° each)."
+  },
+  {
+    "question": "What is a straight line joining two opposite corners of a square called?",
+    "option1": "Diagonal",
+    "option2": "Radius",
+    "option3": "Perimeter",
+    "option4": "Edge",
+    "ans": 1,
+    "definition": "A diagonal connects two corners of a polygon that are not next to each other."
+  },
+  {
+    "question": "If a shape is closed and made only of straight line segments, what is it called?",
+    "option1": "Polygon",
+    "option2": "Sphere",
+    "option3": "Circle",
+    "option4": "Curve",
+    "ans": 1,
+    "definition": "A polygon is a flat, closed shape made of straight line segments."
+  },
+  {
+    "question": "A slice of pizza usually looks most like which 2D shape?",
+    "option1": "Triangle",
+    "option2": "Octagon",
+    "option3": "Rectangle",
+    "option4": "Square",
+    "ans": 1,
+    "definition": "A pizza slice has 3 edges/corners, resembling a triangle (sector)."
+  },
+  {
+    "question": "A standard sheet of notebook paper is shaped like a:",
+    "option1": "Rectangle",
+    "option2": "Triangle",
+    "option3": "Rhombus",
+    "option4": "Square",
+    "ans": 1,
+    "definition": "Notebook paper has 4 right angles and opposite equal sides, making it a rectangle."
+  },
+  {
+    "question": "How many sides does a crescent moon shape have?",
+    "option1": "3 straight sides",
+    "option2": "6 straight sides",
+    "option3": "4 straight sides",
+    "option4": "2 curved edges",
+    "ans": 4,
+    "definition": "A crescent is bounded by two curved arcs, not straight polygon sides."
+  },
+  {
+    "question": "What shape is formed by cutting a square diagonally in half?",
+    "option1": "Two circles",
+    "option2": "Two rectangles",
+    "option3": "Two pentagons",
+    "option4": "Two right triangles",
+    "ans": 4,
+    "definition": "Cutting a square from corner to corner creates two right triangles."
+  },
+  {
+    "question": "How many faces does a cube have?",
+    "option1": "6",
+    "option2": "5",
+    "option3": "8",
+    "option4": "7",
+    "ans": 1,
+    "definition": "A cube has 6 flat faces."
+  },
+  {
+    "question": "How many edges does a cube have?",
+    "option1": "15",
+    "option2": "12",
+    "option3": "14",
+    "option4": "10",
+    "ans": 2,
+    "definition": "A cube has 12 straight edges where faces meet."
+  },
+  {
+    "question": "How many vertices (corners) does a cube have?",
+    "option1": "8",
+    "option2": "9",
+    "option3": "10",
+    "option4": "7",
+    "ans": 1,
+    "definition": "A cube has 8 vertices (corner points)."
+  },
+  {
+    "question": "How many faces does a rectangular prism have?",
+    "option1": "7",
+    "option2": "6",
+    "option3": "5",
+    "option4": "8",
+    "ans": 2,
+    "definition": "A rectangular prism has 6 flat faces."
+  },
+  {
+    "question": "How many edges does a rectangular prism have?",
+    "option1": "10",
+    "option2": "12",
+    "option3": "15",
+    "option4": "14",
+    "ans": 2,
+    "definition": "A rectangular prism has 12 straight edges where faces meet."
+  },
+  {
+    "question": "How many vertices (corners) does a rectangular prism have?",
+    "option1": "8",
+    "option2": "9",
+    "option3": "10",
+    "option4": "7",
+    "ans": 1,
+    "definition": "A rectangular prism has 8 vertices (corner points)."
+  },
+  {
+    "question": "How many faces does a square pyramid have?",
+    "option1": "6",
+    "option2": "5",
+    "option3": "4",
+    "option4": "7",
+    "ans": 2,
+    "definition": "A square pyramid has 5 flat faces."
+  },
+  {
+    "question": "How many edges does a square pyramid have?",
+    "option1": "6",
+    "option2": "8",
+    "option3": "11",
+    "option4": "10",
+    "ans": 2,
+    "definition": "A square pyramid has 8 straight edges where faces meet."
+  },
+  {
+    "question": "How many vertices (corners) does a square pyramid have?",
+    "option1": "4",
+    "option2": "6",
+    "option3": "5",
+    "option4": "7",
+    "ans": 3,
+    "definition": "A square pyramid has 5 vertices (corner points)."
+  },
+  {
+    "question": "How many faces does a triangular pyramid have?",
+    "option1": "5",
+    "option2": "3",
+    "option3": "4",
+    "option4": "6",
+    "ans": 3,
+    "definition": "A triangular pyramid has 4 flat faces."
+  },
+  {
+    "question": "How many edges does a triangular pyramid have?",
+    "option1": "8",
+    "option2": "9",
+    "option3": "6",
+    "option4": "4",
+    "ans": 3,
+    "definition": "A triangular pyramid has 6 straight edges where faces meet."
+  },
+  {
+    "question": "How many vertices (corners) does a triangular pyramid have?",
+    "option1": "6",
+    "option2": "4",
+    "option3": "3",
+    "option4": "5",
+    "ans": 2,
+    "definition": "A triangular pyramid has 4 vertices (corner points)."
+  },
+  {
+    "question": "How many faces does a triangular prism have?",
+    "option1": "7",
+    "option2": "5",
+    "option3": "4",
+    "option4": "6",
+    "ans": 2,
+    "definition": "A triangular prism has 5 flat faces."
+  },
+  {
+    "question": "How many edges does a triangular prism have?",
+    "option1": "7",
+    "option2": "11",
+    "option3": "12",
+    "option4": "9",
+    "ans": 4,
+    "definition": "A triangular prism has 9 straight edges where faces meet."
+  },
+  {
+    "question": "How many vertices (corners) does a triangular prism have?",
+    "option1": "5",
+    "option2": "7",
+    "option3": "8",
+    "option4": "6",
+    "ans": 4,
+    "definition": "A triangular prism has 6 vertices (corner points)."
+  },
+  {
+    "question": "How many faces does a pentagonal prism have?",
+    "option1": "6",
+    "option2": "9",
+    "option3": "8",
+    "option4": "7",
+    "ans": 4,
+    "definition": "A pentagonal prism has 7 flat faces."
+  },
+  {
+    "question": "How many edges does a pentagonal prism have?",
+    "option1": "18",
+    "option2": "13",
+    "option3": "15",
+    "option4": "17",
+    "ans": 3,
+    "definition": "A pentagonal prism has 15 straight edges where faces meet."
+  },
+  {
+    "question": "How many vertices (corners) does a pentagonal prism have?",
+    "option1": "12",
+    "option2": "11",
+    "option3": "10",
+    "option4": "9",
+    "ans": 3,
+    "definition": "A pentagonal prism has 10 vertices (corner points)."
+  },
+  {
+    "question": "How many faces does a hexagonal prism have?",
+    "option1": "9",
+    "option2": "7",
+    "option3": "8",
+    "option4": "10",
+    "ans": 3,
+    "definition": "A hexagonal prism has 8 flat faces."
+  },
+  {
+    "question": "How many edges does a hexagonal prism have?",
+    "option1": "16",
+    "option2": "20",
+    "option3": "21",
+    "option4": "18",
+    "ans": 4,
+    "definition": "A hexagonal prism has 18 straight edges where faces meet."
+  },
+  {
+    "question": "How many vertices (corners) does a hexagonal prism have?",
+    "option1": "14",
+    "option2": "12",
+    "option3": "13",
+    "option4": "11",
+    "ans": 2,
+    "definition": "A hexagonal prism has 12 vertices (corner points)."
+  },
+  {
+    "question": "Which 3D shape is shaped like a basketball or globe and has no flat faces?",
+    "option1": "Cone",
+    "option2": "Sphere",
+    "option3": "Cube",
+    "option4": "Cylinder",
+    "ans": 2,
+    "definition": "A sphere is a completely round 3D ball shape with 0 flat faces, 0 edges, and 0 vertices."
+  },
+  {
+    "question": "Which 3D shape has 2 circular flat faces and 1 curved surface, like a soup can?",
+    "option1": "Sphere",
+    "option2": "Cylinder",
+    "option3": "Cone",
+    "option4": "Cube",
+    "ans": 2,
+    "definition": "A cylinder has two flat circle bases connected by a curved side."
+  },
+  {
+    "question": "Which 3D shape has 1 circular flat base and comes to a point at the top?",
+    "option1": "Sphere",
+    "option2": "Cylinder",
+    "option3": "Cone",
+    "option4": "Pyramid",
+    "ans": 3,
+    "definition": "A cone has 1 flat circle face, 1 curved surface, and 1 apex point."
+  },
+  {
+    "question": "How many flat faces does a sphere have?",
+    "option1": "1",
+    "option2": "2",
+    "option3": "0",
+    "option4": "4",
+    "ans": 3,
+    "definition": "A sphere is completely round and has 0 flat faces."
+  },
+  {
+    "question": "How many flat circular faces does a cylinder have?",
+    "option1": "3",
+    "option2": "1",
+    "option3": "0",
+    "option4": "2",
+    "ans": 4,
+    "definition": "A cylinder has a circular top and a circular bottom, making 2 flat faces."
+  },
+  {
+    "question": "How many flat faces does a cone have?",
+    "option1": "0",
+    "option2": "2",
+    "option3": "3",
+    "option4": "1",
+    "ans": 4,
+    "definition": "A cone has 1 flat circular base at the bottom."
+  },
+  {
+    "question": "What shape are all 6 faces of a cube?",
+    "option1": "Rectangles",
+    "option2": "Circles",
+    "option3": "Triangles",
+    "option4": "Squares",
+    "ans": 4,
+    "definition": "Every face of a cube is an identical square."
+  },
+  {
+    "question": "Which 3D shape does a party hat look like?",
+    "option1": "Cone",
+    "option2": "Cylinder",
+    "option3": "Prism",
+    "option4": "Sphere",
+    "ans": 1,
+    "definition": "A party hat has a circular bottom and narrows to a point, just like a cone."
+  },
+  {
+    "question": "Which 3D shape does a cardboard shoebox look like?",
+    "option1": "Cone",
+    "option2": "Triangular prism",
+    "option3": "Rectangular prism",
+    "option4": "Pyramid",
+    "ans": 3,
+    "definition": "A shoebox has 6 rectangular faces, making it a rectangular prism."
+  },
+  {
+    "question": "Which 3D shape does an ice cream cone look like?",
+    "option1": "Sphere",
+    "option2": "Cube",
+    "option3": "Cone",
+    "option4": "Cylinder",
+    "ans": 3,
+    "definition": "An ice cream cone has a circular opening and tapers to a point."
+  },
+  {
+    "question": "Which 3D shape does a roll of paper towels look like?",
+    "option1": "Pyramid",
+    "option2": "Cylinder",
+    "option3": "Cone",
+    "option4": "Sphere",
+    "ans": 2,
+    "definition": "A paper towel roll is shaped like a cylinder."
+  },
+  {
+    "question": "Which 3D shape does a marble or orange look like?",
+    "option1": "Cone",
+    "option2": "Circle",
+    "option3": "Sphere",
+    "option4": "Cylinder",
+    "ans": 3,
+    "definition": "A marble is a 3D round object called a sphere."
+  },
+  {
+    "question": "How many vertices does a cylinder have?",
+    "option1": "0",
+    "option2": "4",
+    "option3": "8",
+    "option4": "2",
+    "ans": 1,
+    "definition": "A cylinder has no sharp corners (vertices) because its bases are smooth circles."
+  },
+  {
+    "question": "What is a flat 2D pattern that can be folded into a 3D shape called?",
+    "option1": "A net",
+    "option2": "A chord",
+    "option3": "A ray",
+    "option4": "A tangent",
+    "ans": 1,
+    "definition": "A net is an unfolded 2D pattern that folds up to form a 3D solid."
+  },
+  {
+    "question": "What 3D shape is formed when you fold a net made of 6 identical squares?",
+    "option1": "Cube",
+    "option2": "Cone",
+    "option3": "Cylinder",
+    "option4": "Square pyramid",
+    "ans": 1,
+    "definition": "Six equal squares fold together to make a cube."
+  },
+  {
+    "question": "What 3D shape is formed by a net with 1 square and 4 triangles?",
+    "option1": "Triangular prism",
+    "option2": "Cube",
+    "option3": "Cylinder",
+    "option4": "Square pyramid",
+    "ans": 4,
+    "definition": "The square forms the base and the 4 triangles meet at the top point to form a square pyramid."
+  },
+  {
+    "question": "What 3D shape is formed by a net with 2 triangles and 3 rectangles?",
+    "option1": "Triangular prism",
+    "option2": "Cone",
+    "option3": "Cube",
+    "option4": "Square pyramid",
+    "ans": 1,
+    "definition": "The 2 triangles form the ends and the 3 rectangles wrap the sides of a triangular prism."
+  },
+  {
+    "question": "How many edges does a sphere have?",
+    "option1": "1",
+    "option2": "0",
+    "option3": "2",
+    "option4": "4",
+    "ans": 2,
+    "definition": "A sphere has a smooth curved surface with 0 edges."
+  },
+  {
+    "question": "What 2D shape do you see if you look straight down at the flat base of a cone?",
+    "option1": "Circle",
+    "option2": "Oval",
+    "option3": "Square",
+    "option4": "Triangle",
+    "ans": 1,
+    "definition": "The base of a cone is a circle."
+  },
+  {
+    "question": "Which 3D shape has 4 triangular faces, including its base?",
+    "option1": "Cube",
+    "option2": "Triangular pyramid",
+    "option3": "Square pyramid",
+    "option4": "Triangular prism",
+    "ans": 2,
+    "definition": "A triangular pyramid (tetrahedron) has 4 triangular faces."
+  },
+  {
+    "question": "How many faces of a square pyramid are triangles?",
+    "option1": "2",
+    "option2": "4",
+    "option3": "5",
+    "option4": "3",
+    "ans": 2,
+    "definition": "A square pyramid has 1 square base and 4 triangular side faces."
+  },
+  {
+    "question": "Which 3D shape can roll smoothly in any direction?",
+    "option1": "Sphere",
+    "option2": "Pyramid",
+    "option3": "Triangular prism",
+    "option4": "Cube",
+    "ans": 1,
+    "definition": "A sphere has no flat faces or edges, so it rolls in every direction."
+  },
+  {
+    "question": "A globe of Earth is a model of which 3D shape?",
+    "option1": "Cone",
+    "option2": "Cylinder",
+    "option3": "Sphere",
+    "option4": "Cuboid",
+    "ans": 3,
+    "definition": "Earth and globes are shaped like spheres."
+  },
+  {
+    "question": "Which 3D shape can stack on top of another one just like it AND roll on its side?",
+    "option1": "Cone",
+    "option2": "Sphere",
+    "option3": "Cylinder",
+    "option4": "Cube",
+    "ans": 3,
+    "definition": "A cylinder rolls on its curved side and stacks flat on its circular ends."
+  },
+  {
+    "question": "What is the point at the very top of a cone or pyramid called?",
+    "option1": "Base",
+    "option2": "Perimeter",
+    "option3": "Apex",
+    "option4": "Diameter",
+    "ans": 3,
+    "definition": "The highest vertex opposite the base of a cone or pyramid is called the apex."
+  },
+  {
+    "question": "Which 3D shape has 6 faces, 12 edges, and 8 vertices, where not all edges have to be equal?",
+    "option1": "Rectangular prism",
+    "option2": "Cylinder",
+    "option3": "Square pyramid",
+    "option4": "Triangular prism",
+    "ans": 1,
+    "definition": "A rectangular prism (cuboid) has 6 rectangular faces, 12 edges, and 8 vertices."
+  },
+  {
+    "question": "What 2D shape do you get when you slice a cylinder parallel to its circular base?",
+    "option1": "Pentagon",
+    "option2": "Rectangle",
+    "option3": "Triangle",
+    "option4": "Circle",
+    "ans": 4,
+    "definition": "Cutting parallel to the circular base reveals another circle."
+  },
+  {
+    "question": "How many total faces does a pentagonal prism have?",
+    "option1": "8",
+    "option2": "5",
+    "option3": "6",
+    "option4": "7",
+    "ans": 4,
+    "definition": "It has 2 pentagonal bases and 5 rectangular side faces: 2 + 5 = 7 faces."
+  },
+  {
+    "question": "What 3D shape is shaped like a donut?",
+    "option1": "Sphere",
+    "option2": "Torus",
+    "option3": "Cylinder",
+    "option4": "Cone",
+    "ans": 2,
+    "definition": "A ring or donut-shaped 3D figure is called a torus."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 3 cm?",
+    "option1": "12 cm",
+    "option2": "9 cm",
+    "option3": "6 cm",
+    "option4": "16 cm",
+    "ans": 1,
+    "definition": "Perimeter of a square = 4 × side = 4 × 3 = 12 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 5 cm?",
+    "option1": "20 cm",
+    "option2": "24 cm",
+    "option3": "25 cm",
+    "option4": "10 cm",
+    "ans": 1,
+    "definition": "Perimeter of a square = 4 × side = 4 × 5 = 20 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 7 cm?",
+    "option1": "49 cm",
+    "option2": "28 cm",
+    "option3": "32 cm",
+    "option4": "14 cm",
+    "ans": 2,
+    "definition": "Perimeter of a square = 4 × side = 4 × 7 = 28 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 8 cm?",
+    "option1": "64 cm",
+    "option2": "32 cm",
+    "option3": "16 cm",
+    "option4": "36 cm",
+    "ans": 2,
+    "definition": "Perimeter of a square = 4 × side = 4 × 8 = 32 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 9 cm?",
+    "option1": "18 cm",
+    "option2": "81 cm",
+    "option3": "40 cm",
+    "option4": "36 cm",
+    "ans": 4,
+    "definition": "Perimeter of a square = 4 × side = 4 × 9 = 36 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 11 cm?",
+    "option1": "121 cm",
+    "option2": "22 cm",
+    "option3": "48 cm",
+    "option4": "44 cm",
+    "ans": 4,
+    "definition": "Perimeter of a square = 4 × side = 4 × 11 = 44 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 12 cm?",
+    "option1": "48 cm",
+    "option2": "52 cm",
+    "option3": "144 cm",
+    "option4": "24 cm",
+    "ans": 1,
+    "definition": "Perimeter of a square = 4 × side = 4 × 12 = 48 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 15 cm?",
+    "option1": "30 cm",
+    "option2": "225 cm",
+    "option3": "64 cm",
+    "option4": "60 cm",
+    "ans": 4,
+    "definition": "Perimeter of a square = 4 × side = 4 × 15 = 60 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 20 cm?",
+    "option1": "400 cm",
+    "option2": "80 cm",
+    "option3": "84 cm",
+    "option4": "40 cm",
+    "ans": 2,
+    "definition": "Perimeter of a square = 4 × side = 4 × 20 = 80 cm."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 25 cm?",
+    "option1": "100 cm",
+    "option2": "625 cm",
+    "option3": "104 cm",
+    "option4": "50 cm",
+    "ans": 1,
+    "definition": "Perimeter of a square = 4 × side = 4 × 25 = 100 cm."
+  },
+  {
+    "question": "A square has a perimeter of 16 cm. What is the length of one side?",
+    "option1": "4 cm",
+    "option2": "3 cm",
+    "option3": "8 cm",
+    "option4": "6 cm",
+    "ans": 1,
+    "definition": "All 4 sides of a square are equal, so divide the perimeter by 4: 16 ÷ 4 = 4 cm."
+  },
+  {
+    "question": "A square has a perimeter of 20 cm. What is the length of one side?",
+    "option1": "5 cm",
+    "option2": "10 cm",
+    "option3": "4 cm",
+    "option4": "7 cm",
+    "ans": 1,
+    "definition": "All 4 sides of a square are equal, so divide the perimeter by 4: 20 ÷ 4 = 5 cm."
+  },
+  {
+    "question": "A square has a perimeter of 24 cm. What is the length of one side?",
+    "option1": "8 cm",
+    "option2": "5 cm",
+    "option3": "12 cm",
+    "option4": "6 cm",
+    "ans": 4,
+    "definition": "All 4 sides of a square are equal, so divide the perimeter by 4: 24 ÷ 4 = 6 cm."
+  },
+  {
+    "question": "A square has a perimeter of 32 cm. What is the length of one side?",
+    "option1": "10 cm",
+    "option2": "8 cm",
+    "option3": "7 cm",
+    "option4": "16 cm",
+    "ans": 2,
+    "definition": "All 4 sides of a square are equal, so divide the perimeter by 4: 32 ÷ 4 = 8 cm."
+  },
+  {
+    "question": "A square has a perimeter of 36 cm. What is the length of one side?",
+    "option1": "8 cm",
+    "option2": "9 cm",
+    "option3": "18 cm",
+    "option4": "11 cm",
+    "ans": 2,
+    "definition": "All 4 sides of a square are equal, so divide the perimeter by 4: 36 ÷ 4 = 9 cm."
+  },
+  {
+    "question": "A square has a perimeter of 44 cm. What is the length of one side?",
+    "option1": "13 cm",
+    "option2": "10 cm",
+    "option3": "11 cm",
+    "option4": "22 cm",
+    "ans": 3,
+    "definition": "All 4 sides of a square are equal, so divide the perimeter by 4: 44 ÷ 4 = 11 cm."
+  },
+  {
+    "question": "A square has a perimeter of 48 cm. What is the length of one side?",
+    "option1": "11 cm",
+    "option2": "24 cm",
+    "option3": "14 cm",
+    "option4": "12 cm",
+    "ans": 4,
+    "definition": "All 4 sides of a square are equal, so divide the perimeter by 4: 48 ÷ 4 = 12 cm."
+  },
+  {
+    "question": "A square has a perimeter of 60 cm. What is the length of one side?",
+    "option1": "30 cm",
+    "option2": "17 cm",
+    "option3": "14 cm",
+    "option4": "15 cm",
+    "ans": 4,
+    "definition": "All 4 sides of a square are equal, so divide the perimeter by 4: 60 ÷ 4 = 15 cm."
+  },
+  {
+    "question": "A rectangle is 6 cm long and 3 cm wide. What is its perimeter?",
+    "option1": "18 cm",
+    "option2": "16 cm",
+    "option3": "9 cm",
+    "option4": "20 cm",
+    "ans": 1,
+    "definition": "Perimeter of a rectangle = 2 × (6 + 3) = 2 × 9 = 18 cm."
+  },
+  {
+    "question": "A rectangle is 8 cm long and 4 cm wide. What is its perimeter?",
+    "option1": "26 cm",
+    "option2": "24 cm",
+    "option3": "12 cm",
+    "option4": "32 cm",
+    "ans": 2,
+    "definition": "Perimeter of a rectangle = 2 × (8 + 4) = 2 × 12 = 24 cm."
+  },
+  {
+    "question": "A rectangle is 9 cm long and 5 cm wide. What is its perimeter?",
+    "option1": "28 cm",
+    "option2": "45 cm",
+    "option3": "14 cm",
+    "option4": "30 cm",
+    "ans": 1,
+    "definition": "Perimeter of a rectangle = 2 × (9 + 5) = 2 × 14 = 28 cm."
+  },
+  {
+    "question": "A rectangle is 10 cm long and 4 cm wide. What is its perimeter?",
+    "option1": "30 cm",
+    "option2": "40 cm",
+    "option3": "14 cm",
+    "option4": "28 cm",
+    "ans": 4,
+    "definition": "Perimeter of a rectangle = 2 × (10 + 4) = 2 × 14 = 28 cm."
+  },
+  {
+    "question": "A rectangle is 12 cm long and 5 cm wide. What is its perimeter?",
+    "option1": "60 cm",
+    "option2": "17 cm",
+    "option3": "34 cm",
+    "option4": "36 cm",
+    "ans": 3,
+    "definition": "Perimeter of a rectangle = 2 × (12 + 5) = 2 × 17 = 34 cm."
+  },
+  {
+    "question": "A rectangle is 7 cm long and 2 cm wide. What is its perimeter?",
+    "option1": "14 cm",
+    "option2": "20 cm",
+    "option3": "18 cm",
+    "option4": "9 cm",
+    "ans": 3,
+    "definition": "Perimeter of a rectangle = 2 × (7 + 2) = 2 × 9 = 18 cm."
+  },
+  {
+    "question": "A rectangle is 11 cm long and 6 cm wide. What is its perimeter?",
+    "option1": "66 cm",
+    "option2": "34 cm",
+    "option3": "36 cm",
+    "option4": "17 cm",
+    "ans": 2,
+    "definition": "Perimeter of a rectangle = 2 × (11 + 6) = 2 × 17 = 34 cm."
+  },
+  {
+    "question": "A rectangle is 15 cm long and 5 cm wide. What is its perimeter?",
+    "option1": "40 cm",
+    "option2": "20 cm",
+    "option3": "75 cm",
+    "option4": "42 cm",
+    "ans": 1,
+    "definition": "Perimeter of a rectangle = 2 × (15 + 5) = 2 × 20 = 40 cm."
+  },
+  {
+    "question": "A rectangle is 14 cm long and 6 cm wide. What is its perimeter?",
+    "option1": "84 cm",
+    "option2": "40 cm",
+    "option3": "20 cm",
+    "option4": "42 cm",
+    "ans": 2,
+    "definition": "Perimeter of a rectangle = 2 × (14 + 6) = 2 × 20 = 40 cm."
+  },
+  {
+    "question": "A rectangle is 13 cm long and 7 cm wide. What is its perimeter?",
+    "option1": "91 cm",
+    "option2": "42 cm",
+    "option3": "20 cm",
+    "option4": "40 cm",
+    "ans": 4,
+    "definition": "Perimeter of a rectangle = 2 × (13 + 7) = 2 × 20 = 40 cm."
+  },
+  {
+    "question": "A rectangle is 20 cm long and 8 cm wide. What is its perimeter?",
+    "option1": "28 cm",
+    "option2": "58 cm",
+    "option3": "160 cm",
+    "option4": "56 cm",
+    "ans": 4,
+    "definition": "Perimeter of a rectangle = 2 × (20 + 8) = 2 × 28 = 56 cm."
+  },
+  {
+    "question": "A rectangle is 16 cm long and 9 cm wide. What is its perimeter?",
+    "option1": "144 cm",
+    "option2": "52 cm",
+    "option3": "25 cm",
+    "option4": "50 cm",
+    "ans": 4,
+    "definition": "Perimeter of a rectangle = 2 × (16 + 9) = 2 × 25 = 50 cm."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 5 cm, 6 cm, and 7 cm?",
+    "option1": "18 cm",
+    "option2": "21 cm",
+    "option3": "16 cm",
+    "option4": "30 cm",
+    "ans": 1,
+    "definition": "Add all three sides together: 5 + 6 + 7 = 18 cm."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 4 cm, 7 cm, and 8 cm?",
+    "option1": "28 cm",
+    "option2": "22 cm",
+    "option3": "19 cm",
+    "option4": "17 cm",
+    "ans": 3,
+    "definition": "Add all three sides together: 4 + 7 + 8 = 19 cm."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 6 cm, 8 cm, and 10 cm?",
+    "option1": "24 cm",
+    "option2": "22 cm",
+    "option3": "48 cm",
+    "option4": "27 cm",
+    "ans": 1,
+    "definition": "Add all three sides together: 6 + 8 + 10 = 24 cm."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 9 cm, 9 cm, and 9 cm?",
+    "option1": "25 cm",
+    "option2": "30 cm",
+    "option3": "81 cm",
+    "option4": "27 cm",
+    "ans": 4,
+    "definition": "Add all three sides together: 9 + 9 + 9 = 27 cm."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 10 cm, 12 cm, and 14 cm?",
+    "option1": "120 cm",
+    "option2": "39 cm",
+    "option3": "36 cm",
+    "option4": "34 cm",
+    "ans": 3,
+    "definition": "Add all three sides together: 10 + 12 + 14 = 36 cm."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 7 cm, 7 cm, and 5 cm?",
+    "option1": "22 cm",
+    "option2": "49 cm",
+    "option3": "19 cm",
+    "option4": "17 cm",
+    "ans": 3,
+    "definition": "Add all three sides together: 7 + 7 + 5 = 19 cm."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 8 cm, 11 cm, and 13 cm?",
+    "option1": "88 cm",
+    "option2": "35 cm",
+    "option3": "32 cm",
+    "option4": "30 cm",
+    "ans": 3,
+    "definition": "Add all three sides together: 8 + 11 + 13 = 32 cm."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 12 cm, 12 cm, and 12 cm?",
+    "option1": "34 cm",
+    "option2": "36 cm",
+    "option3": "144 cm",
+    "option4": "39 cm",
+    "ans": 2,
+    "definition": "Add all three sides together: 12 + 12 + 12 = 36 cm."
+  },
+  {
+    "question": "An equilateral triangle has a perimeter of 27 cm. How long is each side?",
+    "option1": "12 cm",
+    "option2": "18 cm",
+    "option3": "3 cm",
+    "option4": "9 cm",
+    "ans": 4,
+    "definition": "An equilateral triangle has 3 equal sides: 27 ÷ 3 = 9 cm."
+  },
+  {
+    "question": "A regular pentagon has sides of length 6 cm. What is its perimeter?",
+    "option1": "30 cm",
+    "option2": "36 cm",
+    "option3": "12 cm",
+    "option4": "24 cm",
+    "ans": 1,
+    "definition": "A pentagon has 5 equal sides: 5 × 6 = 30 cm."
+  },
+  {
+    "question": "A regular hexagon has sides of length 7 cm. What is its perimeter?",
+    "option1": "14 cm",
+    "option2": "35 cm",
+    "option3": "42 cm",
+    "option4": "49 cm",
+    "ans": 3,
+    "definition": "A hexagon has 6 equal sides: 6 × 7 = 42 cm."
+  },
+  {
+    "question": "A regular octagon has sides of length 5 cm. What is its perimeter?",
+    "option1": "45 cm",
+    "option2": "30 cm",
+    "option3": "35 cm",
+    "option4": "40 cm",
+    "ans": 4,
+    "definition": "An octagon has 8 equal sides: 8 × 5 = 40 cm."
+  },
+  {
+    "question": "A regular hexagon has a perimeter of 54 cm. How long is each side?",
+    "option1": "6 cm",
+    "option2": "9 cm",
+    "option3": "10 cm",
+    "option4": "8 cm",
+    "ans": 2,
+    "definition": "Divide by 6 equal sides: 54 ÷ 6 = 9 cm."
+  },
+  {
+    "question": "A rectangle has a perimeter of 30 cm and a length of 10 cm. What is its width?",
+    "option1": "5 cm",
+    "option2": "15 cm",
+    "option3": "10 cm",
+    "option4": "20 cm",
+    "ans": 1,
+    "definition": "Two lengths take 20 cm, leaving 10 cm for two widths, so width = 10 ÷ 2 = 5 cm."
+  },
+  {
+    "question": "What does the word 'perimeter' mean?",
+    "option1": "The total distance around the outside of a shape",
+    "option2": "The longest diagonal",
+    "option3": "The space inside a shape",
+    "option4": "The number of corners",
+    "ans": 1,
+    "definition": "Perimeter is the total length around the outer edge of a shape."
+  },
+  {
+    "question": "What is the area of a square with side length 3 cm?",
+    "option1": "6 sq cm",
+    "option2": "12 sq cm",
+    "option3": "13 sq cm",
+    "option4": "9 sq cm",
+    "ans": 4,
+    "definition": "Area of a square = side × side = 3 × 3 = 9 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 4 cm?",
+    "option1": "16 sq cm",
+    "option2": "8 sq cm",
+    "option3": "20 sq cm",
+    "option4": "12 sq cm",
+    "ans": 1,
+    "definition": "Area of a square = side × side = 4 × 4 = 16 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 5 cm?",
+    "option1": "30 sq cm",
+    "option2": "10 sq cm",
+    "option3": "25 sq cm",
+    "option4": "20 sq cm",
+    "ans": 3,
+    "definition": "Area of a square = side × side = 5 × 5 = 25 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 6 cm?",
+    "option1": "42 sq cm",
+    "option2": "12 sq cm",
+    "option3": "36 sq cm",
+    "option4": "24 sq cm",
+    "ans": 3,
+    "definition": "Area of a square = side × side = 6 × 6 = 36 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 7 cm?",
+    "option1": "56 sq cm",
+    "option2": "28 sq cm",
+    "option3": "49 sq cm",
+    "option4": "14 sq cm",
+    "ans": 3,
+    "definition": "Area of a square = side × side = 7 × 7 = 49 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 8 cm?",
+    "option1": "72 sq cm",
+    "option2": "64 sq cm",
+    "option3": "32 sq cm",
+    "option4": "16 sq cm",
+    "ans": 2,
+    "definition": "Area of a square = side × side = 8 × 8 = 64 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 9 cm?",
+    "option1": "90 sq cm",
+    "option2": "18 sq cm",
+    "option3": "81 sq cm",
+    "option4": "36 sq cm",
+    "ans": 3,
+    "definition": "Area of a square = side × side = 9 × 9 = 81 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 10 cm?",
+    "option1": "100 sq cm",
+    "option2": "20 sq cm",
+    "option3": "110 sq cm",
+    "option4": "40 sq cm",
+    "ans": 1,
+    "definition": "Area of a square = side × side = 10 × 10 = 100 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 11 cm?",
+    "option1": "44 sq cm",
+    "option2": "22 sq cm",
+    "option3": "132 sq cm",
+    "option4": "121 sq cm",
+    "ans": 4,
+    "definition": "Area of a square = side × side = 11 × 11 = 121 square cm."
+  },
+  {
+    "question": "What is the area of a square with side length 12 cm?",
+    "option1": "24 sq cm",
+    "option2": "156 sq cm",
+    "option3": "48 sq cm",
+    "option4": "144 sq cm",
+    "ans": 4,
+    "definition": "Area of a square = side × side = 12 × 12 = 144 square cm."
+  },
+  {
+    "question": "A square has an area of 16 sq cm. What is the length of each side?",
+    "option1": "4 cm",
+    "option2": "3 cm",
+    "option3": "8 cm",
+    "option4": "6 cm",
+    "ans": 1,
+    "definition": "Since 4 × 4 = 16, each side of the square is 4 cm."
+  },
+  {
+    "question": "A square has an area of 25 sq cm. What is the length of each side?",
+    "option1": "5 cm",
+    "option2": "6.25 cm",
+    "option3": "4 cm",
+    "option4": "7 cm",
+    "ans": 1,
+    "definition": "Since 5 × 5 = 25, each side of the square is 5 cm."
+  },
+  {
+    "question": "A square has an area of 36 sq cm. What is the length of each side?",
+    "option1": "5 cm",
+    "option2": "8 cm",
+    "option3": "9 cm",
+    "option4": "6 cm",
+    "ans": 4,
+    "definition": "Since 6 × 6 = 36, each side of the square is 6 cm."
+  },
+  {
+    "question": "A square has an area of 49 sq cm. What is the length of each side?",
+    "option1": "7 cm",
+    "option2": "9 cm",
+    "option3": "6 cm",
+    "option4": "12.25 cm",
+    "ans": 1,
+    "definition": "Since 7 × 7 = 49, each side of the square is 7 cm."
+  },
+  {
+    "question": "A square has an area of 64 sq cm. What is the length of each side?",
+    "option1": "8 cm",
+    "option2": "10 cm",
+    "option3": "16 cm",
+    "option4": "7 cm",
+    "ans": 1,
+    "definition": "Since 8 × 8 = 64, each side of the square is 8 cm."
+  },
+  {
+    "question": "A square has an area of 81 sq cm. What is the length of each side?",
+    "option1": "8 cm",
+    "option2": "9 cm",
+    "option3": "20.25 cm",
+    "option4": "11 cm",
+    "ans": 2,
+    "definition": "Since 9 × 9 = 81, each side of the square is 9 cm."
+  },
+  {
+    "question": "A square has an area of 100 sq cm. What is the length of each side?",
+    "option1": "12 cm",
+    "option2": "10 cm",
+    "option3": "25 cm",
+    "option4": "9 cm",
+    "ans": 2,
+    "definition": "Since 10 × 10 = 100, each side of the square is 10 cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 5 cm long and 3 cm wide?",
+    "option1": "15 sq cm",
+    "option2": "8 sq cm",
+    "option3": "20 sq cm",
+    "option4": "16 sq cm",
+    "ans": 1,
+    "definition": "Area of a rectangle = length × width = 5 × 3 = 15 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 6 cm long and 4 cm wide?",
+    "option1": "10 sq cm",
+    "option2": "30 sq cm",
+    "option3": "20 sq cm",
+    "option4": "24 sq cm",
+    "ans": 4,
+    "definition": "Area of a rectangle = length × width = 6 × 4 = 24 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 7 cm long and 5 cm wide?",
+    "option1": "35 sq cm",
+    "option2": "24 sq cm",
+    "option3": "42 sq cm",
+    "option4": "12 sq cm",
+    "ans": 1,
+    "definition": "Area of a rectangle = length × width = 7 × 5 = 35 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 8 cm long and 3 cm wide?",
+    "option1": "22 sq cm",
+    "option2": "32 sq cm",
+    "option3": "24 sq cm",
+    "option4": "11 sq cm",
+    "ans": 3,
+    "definition": "Area of a rectangle = length × width = 8 × 3 = 24 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 9 cm long and 4 cm wide?",
+    "option1": "13 sq cm",
+    "option2": "45 sq cm",
+    "option3": "26 sq cm",
+    "option4": "36 sq cm",
+    "ans": 4,
+    "definition": "Area of a rectangle = length × width = 9 × 4 = 36 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 10 cm long and 6 cm wide?",
+    "option1": "60 sq cm",
+    "option2": "32 sq cm",
+    "option3": "70 sq cm",
+    "option4": "16 sq cm",
+    "ans": 1,
+    "definition": "Area of a rectangle = length × width = 10 × 6 = 60 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 12 cm long and 4 cm wide?",
+    "option1": "32 sq cm",
+    "option2": "16 sq cm",
+    "option3": "60 sq cm",
+    "option4": "48 sq cm",
+    "ans": 4,
+    "definition": "Area of a rectangle = length × width = 12 × 4 = 48 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 11 cm long and 5 cm wide?",
+    "option1": "66 sq cm",
+    "option2": "32 sq cm",
+    "option3": "16 sq cm",
+    "option4": "55 sq cm",
+    "ans": 4,
+    "definition": "Area of a rectangle = length × width = 11 × 5 = 55 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 8 cm long and 6 cm wide?",
+    "option1": "28 sq cm",
+    "option2": "56 sq cm",
+    "option3": "48 sq cm",
+    "option4": "14 sq cm",
+    "ans": 3,
+    "definition": "Area of a rectangle = length × width = 8 × 6 = 48 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 9 cm long and 7 cm wide?",
+    "option1": "63 sq cm",
+    "option2": "32 sq cm",
+    "option3": "72 sq cm",
+    "option4": "16 sq cm",
+    "ans": 1,
+    "definition": "Area of a rectangle = length × width = 9 × 7 = 63 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 12 cm long and 5 cm wide?",
+    "option1": "17 sq cm",
+    "option2": "34 sq cm",
+    "option3": "72 sq cm",
+    "option4": "60 sq cm",
+    "ans": 4,
+    "definition": "Area of a rectangle = length × width = 12 × 5 = 60 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 15 cm long and 4 cm wide?",
+    "option1": "38 sq cm",
+    "option2": "60 sq cm",
+    "option3": "75 sq cm",
+    "option4": "19 sq cm",
+    "ans": 2,
+    "definition": "Area of a rectangle = length × width = 15 × 4 = 60 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 14 cm long and 3 cm wide?",
+    "option1": "34 sq cm",
+    "option2": "17 sq cm",
+    "option3": "42 sq cm",
+    "option4": "56 sq cm",
+    "ans": 3,
+    "definition": "Area of a rectangle = length × width = 14 × 3 = 42 square cm."
+  },
+  {
+    "question": "What is the area of a rectangle that is 10 cm long and 9 cm wide?",
+    "option1": "19 sq cm",
+    "option2": "38 sq cm",
+    "option3": "90 sq cm",
+    "option4": "100 sq cm",
+    "ans": 3,
+    "definition": "Area of a rectangle = length × width = 10 × 9 = 90 square cm."
+  },
+  {
+    "question": "A rectangle has an area of 40 sq cm and a length of 8 cm. What is its width?",
+    "option1": "7 cm",
+    "option2": "32 cm",
+    "option3": "6 cm",
+    "option4": "5 cm",
+    "ans": 4,
+    "definition": "Width = area ÷ length = 40 ÷ 8 = 5 cm."
+  },
+  {
+    "question": "A rectangle has an area of 36 sq cm and a length of 9 cm. What is its width?",
+    "option1": "6 cm",
+    "option2": "27 cm",
+    "option3": "5 cm",
+    "option4": "4 cm",
+    "ans": 4,
+    "definition": "Width = area ÷ length = 36 ÷ 9 = 4 cm."
+  },
+  {
+    "question": "A rectangle has an area of 54 sq cm and a length of 9 cm. What is its width?",
+    "option1": "45 cm",
+    "option2": "7 cm",
+    "option3": "6 cm",
+    "option4": "8 cm",
+    "ans": 3,
+    "definition": "Width = area ÷ length = 54 ÷ 9 = 6 cm."
+  },
+  {
+    "question": "A rectangle has an area of 48 sq cm and a length of 8 cm. What is its width?",
+    "option1": "8 cm",
+    "option2": "6 cm",
+    "option3": "40 cm",
+    "option4": "7 cm",
+    "ans": 2,
+    "definition": "Width = area ÷ length = 48 ÷ 8 = 6 cm."
+  },
+  {
+    "question": "A rectangle has an area of 60 sq cm and a length of 12 cm. What is its width?",
+    "option1": "5 cm",
+    "option2": "7 cm",
+    "option3": "48 cm",
+    "option4": "6 cm",
+    "ans": 1,
+    "definition": "Width = area ÷ length = 60 ÷ 12 = 5 cm."
+  },
+  {
+    "question": "A rectangle has an area of 72 sq cm and a length of 9 cm. What is its width?",
+    "option1": "9 cm",
+    "option2": "8 cm",
+    "option3": "10 cm",
+    "option4": "63 cm",
+    "ans": 2,
+    "definition": "Width = area ÷ length = 72 ÷ 9 = 8 cm."
+  },
+  {
+    "question": "A triangle has a base of 6 cm and a height of 4 cm. What is its area?",
+    "option1": "16 sq cm",
+    "option2": "12 sq cm",
+    "option3": "24 sq cm",
+    "option4": "10 sq cm",
+    "ans": 2,
+    "definition": "Area of a triangle = (base × height) ÷ 2 = (6 × 4) ÷ 2 = 12 square cm."
+  },
+  {
+    "question": "A triangle has a base of 8 cm and a height of 5 cm. What is its area?",
+    "option1": "40 sq cm",
+    "option2": "20 sq cm",
+    "option3": "24 sq cm",
+    "option4": "13 sq cm",
+    "ans": 2,
+    "definition": "Area of a triangle = (base × height) ÷ 2 = (8 × 5) ÷ 2 = 20 square cm."
+  },
+  {
+    "question": "A triangle has a base of 10 cm and a height of 6 cm. What is its area?",
+    "option1": "30 sq cm",
+    "option2": "60 sq cm",
+    "option3": "16 sq cm",
+    "option4": "34 sq cm",
+    "ans": 1,
+    "definition": "Area of a triangle = (base × height) ÷ 2 = (10 × 6) ÷ 2 = 30 square cm."
+  },
+  {
+    "question": "A triangle has a base of 12 cm and a height of 5 cm. What is its area?",
+    "option1": "34 sq cm",
+    "option2": "17 sq cm",
+    "option3": "60 sq cm",
+    "option4": "30 sq cm",
+    "ans": 4,
+    "definition": "Area of a triangle = (base × height) ÷ 2 = (12 × 5) ÷ 2 = 30 square cm."
+  },
+  {
+    "question": "A triangle has a base of 8 cm and a height of 7 cm. What is its area?",
+    "option1": "32 sq cm",
+    "option2": "15 sq cm",
+    "option3": "28 sq cm",
+    "option4": "56 sq cm",
+    "ans": 3,
+    "definition": "Area of a triangle = (base × height) ÷ 2 = (8 × 7) ÷ 2 = 28 square cm."
+  },
+  {
+    "question": "A triangle has a base of 10 cm and a height of 8 cm. What is its area?",
+    "option1": "80 sq cm",
+    "option2": "18 sq cm",
+    "option3": "44 sq cm",
+    "option4": "40 sq cm",
+    "ans": 4,
+    "definition": "Area of a triangle = (base × height) ÷ 2 = (10 × 8) ÷ 2 = 40 square cm."
+  },
+  {
+    "question": "A triangle has a base of 14 cm and a height of 4 cm. What is its area?",
+    "option1": "56 sq cm",
+    "option2": "18 sq cm",
+    "option3": "28 sq cm",
+    "option4": "32 sq cm",
+    "ans": 3,
+    "definition": "Area of a triangle = (base × height) ÷ 2 = (14 × 4) ÷ 2 = 28 square cm."
+  },
+  {
+    "question": "What does the word 'area' measure?",
+    "option1": "The amount of flat surface inside a 2D shape",
+    "option2": "The weight of an object",
+    "option3": "The distance around the edge",
+    "option4": "The number of edges",
+    "ans": 1,
+    "definition": "Area tells us how much space covers the inside of a flat shape, measured in square units."
+  },
+  {
+    "question": "What kind of angle measures less than 90 degrees?",
+    "option1": "Straight angle",
+    "option2": "Right angle",
+    "option3": "Acute angle",
+    "option4": "Obtuse angle",
+    "ans": 3,
+    "definition": "An acute angle is sharp and measures between 0° and 90°."
+  },
+  {
+    "question": "What kind of angle measures exactly 90 degrees?",
+    "option1": "Acute angle",
+    "option2": "Right angle",
+    "option3": "Straight angle",
+    "option4": "Obtuse angle",
+    "ans": 2,
+    "definition": "A right angle forms a square corner measuring exactly 90°."
+  },
+  {
+    "question": "What kind of angle measures between 90 and 180 degrees?",
+    "option1": "Right angle",
+    "option2": "Obtuse angle",
+    "option3": "Acute angle",
+    "option4": "Straight angle",
+    "ans": 2,
+    "definition": "An obtuse angle is wider than a right angle (90°) and less than a straight line (180°)."
+  },
+  {
+    "question": "What kind of angle measures exactly 180 degrees?",
+    "option1": "Right angle",
+    "option2": "Acute angle",
+    "option3": "Straight angle",
+    "option4": "Reflex angle",
+    "ans": 3,
+    "definition": "A 180° angle forms a straight line and is called a straight angle."
+  },
+  {
+    "question": "What kind of angle measures more than 180 degrees and less than 360 degrees?",
+    "option1": "Obtuse angle",
+    "option2": "Acute angle",
+    "option3": "Reflex angle",
+    "option4": "Right angle",
+    "ans": 3,
+    "definition": "A reflex angle bends past a straight line, between 180° and 360°."
+  },
+  {
+    "question": "How many degrees are in one full turn (a complete circle)?",
+    "option1": "180°",
+    "option2": "360°",
+    "option3": "90°",
+    "option4": "270°",
+    "ans": 2,
+    "definition": "A full circle turn measures 360 degrees."
+  },
+  {
+    "question": "An angle of 45° is what type of angle?",
+    "option1": "Straight angle",
+    "option2": "Obtuse angle",
+    "option3": "Acute angle",
+    "option4": "Right angle",
+    "ans": 3,
+    "definition": "Because 45° is less than 90°, it is an acute angle."
+  },
+  {
+    "question": "An angle of 125° is what type of angle?",
+    "option1": "Acute angle",
+    "option2": "Straight angle",
+    "option3": "Obtuse angle",
+    "option4": "Right angle",
+    "ans": 3,
+    "definition": "Because 125° is between 90° and 180°, it is an obtuse angle."
+  },
+  {
+    "question": "An angle of 89° is what type of angle?",
+    "option1": "Straight angle",
+    "option2": "Right angle",
+    "option3": "Obtuse angle",
+    "option4": "Acute angle",
+    "ans": 4,
+    "definition": "Even though it is close to 90°, 89° is still less than 90°, so it is acute."
+  },
+  {
+    "question": "An angle of 95° is what type of angle?",
+    "option1": "Reflex angle",
+    "option2": "Obtuse angle",
+    "option3": "Acute angle",
+    "option4": "Right angle",
+    "ans": 2,
+    "definition": "Because 95° is greater than 90° and less than 180°, it is obtuse."
+  },
+  {
+    "question": "What tool is used to measure angles in degrees?",
+    "option1": "Compass",
+    "option2": "Protractor",
+    "option3": "Ruler",
+    "option4": "Scale",
+    "ans": 2,
+    "definition": "A protractor is a half-circle or full-circle tool used to measure angles in degrees."
+  },
+  {
+    "question": "Two angles form a right angle (90°). If one angle is 35°, what is the other?",
+    "option1": "55°",
+    "option2": "65°",
+    "option3": "45°",
+    "option4": "145°",
+    "ans": 1,
+    "definition": "Complementary angles add to 90°: 90° - 35° = 55°."
+  },
+  {
+    "question": "Two angles form a right angle (90°). If one angle is 62°, what is the other?",
+    "option1": "38°",
+    "option2": "28°",
+    "option3": "118°",
+    "option4": "18°",
+    "ans": 2,
+    "definition": "Complementary angles add to 90°: 90° - 62° = 28°."
+  },
+  {
+    "question": "Two angles form a straight line (180°). If one angle is 110°, what is the other?",
+    "option1": "70°",
+    "option2": "60°",
+    "option3": "80°",
+    "option4": "90°",
+    "ans": 1,
+    "definition": "Supplementary angles add to 180°: 180° - 110° = 70°."
+  },
+  {
+    "question": "Two angles form a straight line (180°). If one angle is 55°, what is the other?",
+    "option1": "35°",
+    "option2": "115°",
+    "option3": "125°",
+    "option4": "135°",
+    "ans": 3,
+    "definition": "Supplementary angles add to 180°: 180° - 55° = 125°."
+  },
+  {
+    "question": "A triangle has angles of 50° and 60°. What is the third angle?",
+    "option1": "70°",
+    "option2": "80°",
+    "option3": "90°",
+    "option4": "60°",
+    "ans": 1,
+    "definition": "Angles in a triangle add to 180°: 180 - (50 + 60) = 70°."
+  },
+  {
+    "question": "A triangle has angles of 90° and 45°. What is the third angle?",
+    "option1": "45°",
+    "option2": "35°",
+    "option3": "60°",
+    "option4": "55°",
+    "ans": 1,
+    "definition": "180 - (90 + 45) = 45°."
+  },
+  {
+    "question": "A triangle has angles of 100° and 30°. What is the third angle?",
+    "option1": "50°",
+    "option2": "70°",
+    "option3": "40°",
+    "option4": "60°",
+    "ans": 1,
+    "definition": "180 - (100 + 30) = 50°."
+  },
+  {
+    "question": "At 3 o'clock, what angle do the hour and minute hands make?",
+    "option1": "120° (obtuse angle)",
+    "option2": "45° (acute angle)",
+    "option3": "180° (straight angle)",
+    "option4": "90° (right angle)",
+    "ans": 4,
+    "definition": "At 3:00, one hand points straight up to 12 and the other points to 3, forming a 90° right angle."
+  },
+  {
+    "question": "At 6 o'clock, what angle do the hour and minute hands make?",
+    "option1": "90° (right angle)",
+    "option2": "120° (obtuse angle)",
+    "option3": "180° (straight angle)",
+    "option4": "60° (acute angle)",
+    "ans": 3,
+    "definition": "At 6:00, the hands point in opposite directions (12 and 6), making a 180° straight angle."
+  },
+  {
+    "question": "At 2 o'clock, what type of angle do the clock hands make?",
+    "option1": "Acute angle (60°)",
+    "option2": "Straight angle (180°)",
+    "option3": "Right angle (90°)",
+    "option4": "Obtuse angle (120°)",
+    "ans": 1,
+    "definition": "Each hour mark is 30°, so 2 hours apart is 60°, which is an acute angle."
+  },
+  {
+    "question": "At 4 o'clock, what type of angle do the clock hands make?",
+    "option1": "Right angle (90°)",
+    "option2": "Acute angle (60°)",
+    "option3": "Obtuse angle (120°)",
+    "option4": "Straight angle (180°)",
+    "ans": 3,
+    "definition": "4 hours × 30° = 120°, which is an obtuse angle."
+  },
+  {
+    "question": "What do you call two lines on a flat surface that stay the same distance apart and never meet?",
+    "option1": "Perpendicular lines",
+    "option2": "Curved lines",
+    "option3": "Intersecting lines",
+    "option4": "Parallel lines",
+    "ans": 4,
+    "definition": "Parallel lines run side by side forever without ever crossing."
+  },
+  {
+    "question": "What do you call two lines that cross each other at a 90-degree right angle?",
+    "option1": "Perpendicular lines",
+    "option2": "Parallel lines",
+    "option3": "Diagonal lines",
+    "option4": "Tangent lines",
+    "ans": 1,
+    "definition": "Perpendicular lines meet to form four 90° right angles."
+  },
+  {
+    "question": "Train tracks are a real-life example of what kind of lines?",
+    "option1": "Perpendicular lines",
+    "option2": "Parallel lines",
+    "option3": "Triangles",
+    "option4": "Intersecting rays",
+    "ans": 2,
+    "definition": "Train rails stay the same distance apart and never cross, just like parallel lines."
+  },
+  {
+    "question": "The letter T has two lines that meet at a right angle. What kind of lines are they?",
+    "option1": "Curved lines",
+    "option2": "Oblique lines",
+    "option3": "Parallel lines",
+    "option4": "Perpendicular lines",
+    "ans": 4,
+    "definition": "The top bar and vertical stem of T meet at 90°, making them perpendicular."
+  },
+  {
+    "question": "What do you call a straight path that has two endpoints?",
+    "option1": "Ray",
+    "option2": "Vertex",
+    "option3": "Line segment",
+    "option4": "Line",
+    "ans": 3,
+    "definition": "A line segment has a clear start point and end point."
+  },
+  {
+    "question": "What do you call a straight path that starts at one endpoint and goes on forever in one direction?",
+    "option1": "Angle",
+    "option2": "Ray",
+    "option3": "Chord",
+    "option4": "Line segment",
+    "ans": 2,
+    "definition": "A ray has one endpoint and extends endlessly in one direction, like a beam of light."
+  },
+  {
+    "question": "What do you call the corner point where two rays meet to form an angle?",
+    "option1": "Edge",
+    "option2": "Radius",
+    "option3": "Face",
+    "option4": "Vertex",
+    "ans": 4,
+    "definition": "The shared endpoint where two sides or rays meet is called a vertex."
+  },
+  {
+    "question": "How many lines of symmetry does a square have?",
+    "option1": "8",
+    "option2": "2",
+    "option3": "1",
+    "option4": "4",
+    "ans": 4,
+    "definition": "A square can be folded in half vertically, horizontally, and along both diagonals: 4 lines."
+  },
+  {
+    "question": "How many lines of symmetry does a non-square rectangle have?",
+    "option1": "4",
+    "option2": "1",
+    "option3": "2",
+    "option4": "0",
+    "ans": 3,
+    "definition": "A rectangle has 2 lines of symmetry (vertical and horizontal through the middle), not diagonal."
+  },
+  {
+    "question": "How many lines of symmetry does an equilateral triangle have?",
+    "option1": "6",
+    "option2": "3",
+    "option3": "1",
+    "option4": "2",
+    "ans": 2,
+    "definition": "An equilateral triangle has 3 lines of symmetry, one from each corner to the opposite midpoint."
+  },
+  {
+    "question": "How many lines of symmetry does a regular hexagon have?",
+    "option1": "4",
+    "option2": "6",
+    "option3": "3",
+    "option4": "12",
+    "ans": 2,
+    "definition": "A regular polygon has as many lines of symmetry as sides, so a regular hexagon has 6."
+  },
+  {
+    "question": "How many lines of symmetry does a circle have?",
+    "option1": "4",
+    "option2": "Infinite",
+    "option3": "8",
+    "option4": "1",
+    "ans": 2,
+    "definition": "Any line drawn straight through the center of a circle is a line of symmetry, so there are infinitely many."
+  },
+  {
+    "question": "How many lines of symmetry does a scalene triangle have?",
+    "option1": "3",
+    "option2": "0",
+    "option3": "2",
+    "option4": "1",
+    "ans": 2,
+    "definition": "Because all three sides are different lengths, a scalene triangle cannot be folded symmetrically."
+  },
+  {
+    "question": "Which capital letter has a vertical line of symmetry: A, F, G, or R?",
+    "option1": "F",
+    "option2": "G",
+    "option3": "R",
+    "option4": "A",
+    "ans": 4,
+    "definition": "If you fold the letter A down the middle vertically, both halves match."
+  },
+  {
+    "question": "Which capital letter has a horizontal line of symmetry: E, L, N, or Z?",
+    "option1": "Z",
+    "option2": "N",
+    "option3": "E",
+    "option4": "L",
+    "ans": 3,
+    "definition": "If you fold E across the middle horizontally, the top and bottom halves match."
+  },
+  {
+    "question": "What do we call two shapes that are the exact same size and shape?",
+    "option1": "Obtuse",
+    "option2": "Congruent",
+    "option3": "Perpendicular",
+    "option4": "Parallel",
+    "ans": 2,
+    "definition": "Congruent shapes match perfectly in both size and shape."
+  },
+  {
+    "question": "What do we call the distance all the way around the outside of a circle?",
+    "option1": "Chord",
+    "option2": "Diameter",
+    "option3": "Radius",
+    "option4": "Circumference",
+    "ans": 4,
+    "definition": "The perimeter of a circle has a special name: circumference."
+  },
+  {
+    "question": "What is a straight line segment from the center of a circle to any point on its edge?",
+    "option1": "Tangent",
+    "option2": "Radius",
+    "option3": "Diameter",
+    "option4": "Circumference",
+    "ans": 2,
+    "definition": "The radius goes from the center to the edge of a circle."
+  },
+  {
+    "question": "What is a straight line segment that passes through the center of a circle with both ends on the edge?",
+    "option1": "Diameter",
+    "option2": "Radius",
+    "option3": "Arc",
+    "option4": "Sector",
+    "ans": 1,
+    "definition": "The diameter goes all the way across the circle through the center and equals twice the radius."
+  },
+  {
+    "question": "If a circle has a radius of 6 cm, what is its diameter?",
+    "option1": "12 cm",
+    "option2": "3 cm",
+    "option3": "24 cm",
+    "option4": "6 cm",
+    "ans": 1,
+    "definition": "Diameter = 2 × radius = 2 × 6 = 12 cm."
+  },
+  {
+    "question": "If a circle has a radius of 9 cm, what is its diameter?",
+    "option1": "4.5 cm",
+    "option2": "18 cm",
+    "option3": "9 cm",
+    "option4": "27 cm",
+    "ans": 2,
+    "definition": "Diameter = 2 × 9 = 18 cm."
+  },
+  {
+    "question": "If a circle has a diameter of 14 cm, what is its radius?",
+    "option1": "7 cm",
+    "option2": "14 cm",
+    "option3": "3.5 cm",
+    "option4": "28 cm",
+    "ans": 1,
+    "definition": "Radius = diameter ÷ 2 = 14 ÷ 2 = 7 cm."
+  },
+  {
+    "question": "If a circle has a diameter of 20 cm, what is its radius?",
+    "option1": "5 cm",
+    "option2": "40 cm",
+    "option3": "20 cm",
+    "option4": "10 cm",
+    "ans": 4,
+    "definition": "Radius = 20 ÷ 2 = 10 cm."
+  },
+  {
+    "question": "If a circle has a radius of 15 cm, what is its diameter?",
+    "option1": "7.5 cm",
+    "option2": "15 cm",
+    "option3": "30 cm",
+    "option4": "45 cm",
+    "ans": 3,
+    "definition": "Diameter = 2 × 15 = 30 cm."
+  },
+  {
+    "question": "If a circle has a diameter of 26 cm, what is its radius?",
+    "option1": "14 cm",
+    "option2": "52 cm",
+    "option3": "12 cm",
+    "option4": "13 cm",
+    "ans": 4,
+    "definition": "Radius = 26 ÷ 2 = 13 cm."
+  },
+  {
+    "question": "What do you call a tool with a sharp point and a pencil used for drawing circles?",
+    "option1": "Protractor",
+    "option2": "Ruler",
+    "option3": "Compass",
+    "option4": "Set square",
+    "ans": 3,
+    "definition": "A drawing compass holds a pencil at a fixed radius to draw accurate circles."
+  },
+  {
+    "question": "What is a curved part of a circle's edge called?",
+    "option1": "Edge",
+    "option2": "Vertex",
+    "option3": "Arc",
+    "option4": "Chord",
+    "ans": 3,
+    "definition": "Any connected curved portion of a circle's circumference is an arc."
+  },
+  {
+    "question": "What is a straight line connecting any two points on a circle?",
+    "option1": "Chord",
+    "option2": "Ray",
+    "option3": "Arc",
+    "option4": "Radius",
+    "ans": 1,
+    "definition": "A chord connects two points on a circle; the longest chord goes through the center and is the diameter."
+  },
+  {
+    "question": "What happens when you slide a shape without turning or flipping it?",
+    "option1": "Rotation",
+    "option2": "Symmetry",
+    "option3": "Reflection",
+    "option4": "Translation",
+    "ans": 4,
+    "definition": "Sliding a shape to a new position without rotating or flipping it is called a translation."
+  },
+  {
+    "question": "What happens when you flip a shape over a line like a mirror?",
+    "option1": "Area",
+    "option2": "Reflection",
+    "option3": "Rotation",
+    "option4": "Translation",
+    "ans": 2,
+    "definition": "Flipping a shape across a mirror line creates a reflection."
+  },
+  {
+    "question": "What happens when you turn a shape around a fixed center point?",
+    "option1": "Perimeter",
+    "option2": "Translation",
+    "option3": "Rotation",
+    "option4": "Reflection",
+    "ans": 3,
+    "definition": "Turning a shape clockwise or counterclockwise around a point is a rotation."
+  },
+  {
+    "question": "How many quadrants are in a standard coordinate grid?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "2",
+    "option4": "6",
+    "ans": 2,
+    "definition": "The x-axis and y-axis cross to divide a coordinate plane into 4 quadrants."
+  },
+  {
+    "question": "In the coordinate pair (3, 5), which number tells you how far right to move along the x-axis?",
+    "option1": "5",
+    "option2": "8",
+    "option3": "2",
+    "option4": "3",
+    "ans": 4,
+    "definition": "In (x, y), the first number (3) is the x-coordinate, showing horizontal distance."
+  },
+  {
+    "question": "What is the coordinate of the origin where the x-axis and y-axis cross?",
+    "option1": "(0, 1)",
+    "option2": "(1, 1)",
+    "option3": "(0, 0)",
+    "option4": "(1, 0)",
+    "ans": 3,
+    "definition": "The origin is the starting point (0, 0) on a coordinate grid."
+  },
+  {
+    "question": "Which shapes always have 4 right angles?",
+    "option1": "Triangles and pentagons",
+    "option2": "Rhombuses and trapezoids",
+    "option3": "Squares and rectangles",
+    "option4": "Circles and ovals",
+    "ans": 3,
+    "definition": "Both squares and rectangles always have four 90° right angles."
+  },
+  {
+    "question": "A half of a circle is called a:",
+    "option1": "Quadrant",
+    "option2": "Sphere",
+    "option3": "Semicircle",
+    "option4": "Ellipse",
+    "ans": 3,
+    "definition": "Semi means half, so half of a circle is a semicircle."
+  },
+  {
+    "question": "A quarter of a circle is called a:",
+    "option1": "Semicircle",
+    "option2": "Diameter",
+    "option3": "Quadrant",
+    "option4": "Chord",
+    "ans": 3,
+    "definition": "A quarter (1/4) of a circle is a quadrant, with a 90° central angle."
+  },
+  {
+    "question": "If you rotate a shape 180°, what fraction of a full turn did it make?",
+    "option1": "Full turn",
+    "option2": "1/4 turn",
+    "option3": "1/2 turn",
+    "option4": "1/3 turn",
+    "ans": 3,
+    "definition": "180° is half of 360°, so it is a half turn."
+  },
+  {
+    "question": "If you rotate a shape 90°, what fraction of a full turn did it make?",
+    "option1": "1/2 turn",
+    "option2": "1/3 turn",
+    "option3": "3/4 turn",
+    "option4": "1/4 turn",
+    "ans": 4,
+    "definition": "90° is one-fourth of 360°, so it is a quarter turn."
+  },
+  {
+    "question": "In a regular polygon, if all sides are 4 cm and the perimeter is 28 cm, what shape is it?",
+    "option1": "Pentagon",
+    "option2": "Octagon",
+    "option3": "Heptagon",
+    "option4": "Hexagon",
+    "ans": 3,
+    "definition": "28 ÷ 4 = 7 sides, and a 7-sided polygon is a heptagon."
+  },
+  {
+    "question": "How many degrees are the three angles of any triangle added together?",
+    "option1": "180°",
+    "option2": "90°",
+    "option3": "360°",
+    "option4": "270°",
+    "ans": 1,
+    "definition": "The three angles inside every triangle always add up to 180°."
+  },
+  {
+    "question": "Which 2D shape has NO straight sides and NO vertices?",
+    "option1": "Square",
+    "option2": "Triangle",
+    "option3": "Circle",
+    "option4": "Pentagon",
+    "ans": 3,
+    "definition": "A circle is formed by a single continuous curve with 0 straight sides and 0 corners."
+  }
+]

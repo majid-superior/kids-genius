@@ -1,0 +1,2342 @@
+[
+  {
+    "question": "Which spelling is correct for a person you like and trust?",
+    "option1": "friend",
+    "option2": "friand",
+    "option3": "frend",
+    "option4": "freind",
+    "ans": 1,
+    "definition": "Remember: 'I' before 'E'—a true fr-I-end stays to the end!"
+  },
+  {
+    "question": "Which spelling is correct for a word explaining why something happens?",
+    "option1": "because",
+    "option2": "becaus",
+    "option3": "becoze",
+    "option4": "becuase",
+    "ans": 1,
+    "definition": "Spell 'because' carefully: b-e-c-a-u-s-e."
+  },
+  {
+    "question": "Which spelling is correct for the day of the week after Tuesday?",
+    "option1": "Wednsday",
+    "option2": "Wensday",
+    "option3": "Wedensday",
+    "option4": "Wednesday",
+    "ans": 4,
+    "definition": "'Wednesday' has a silent 'd' after 'e': Wed-nes-day."
+  },
+  {
+    "question": "Which spelling is correct for the second month of the year?",
+    "option1": "February",
+    "option2": "Febuary",
+    "option3": "Feburary",
+    "option4": "Febrary",
+    "ans": 1,
+    "definition": "'February' has an 'r' in the middle: Feb-ru-ary."
+  },
+  {
+    "question": "Which spelling is correct for a quiet place filled with books to borrow?",
+    "option1": "liberry",
+    "option2": "libary",
+    "option3": "library",
+    "option4": "librery",
+    "ans": 3,
+    "definition": "Don't drop the first 'r' in 'library': li-brar-y."
+  },
+  {
+    "question": "Which spelling is correct for to keep two things apart?",
+    "option1": "seperate",
+    "option2": "separate",
+    "option3": "separete",
+    "option4": "seprate",
+    "ans": 2,
+    "definition": "There is 'a rat' in sep-a-rat-e!"
+  },
+  {
+    "question": "Which spelling is correct for something unexpected that amazes you?",
+    "option1": "suprise",
+    "option2": "suprize",
+    "option3": "surprise",
+    "option4": "surprize",
+    "ans": 3,
+    "definition": "'Surprise' keeps both 'r's: sur-prise."
+  },
+  {
+    "question": "Which spelling is correct for to think something is true?",
+    "option1": "belive",
+    "option2": "believe",
+    "option3": "beleive",
+    "option4": "beleave",
+    "ans": 2,
+    "definition": "Remember 'i before e except after c': b-e-l-i-e-v-e."
+  },
+  {
+    "question": "Which spelling is correct for to get something that was sent to you?",
+    "option1": "recieve",
+    "option2": "receive",
+    "option3": "receve",
+    "option4": "receeve",
+    "ans": 2,
+    "definition": "After 'c', write 'e' before 'i': r-e-c-e-i-v-e."
+  },
+  {
+    "question": "Which spelling is correct for someone who lives next door to you?",
+    "option1": "naybor",
+    "option2": "nieghbor",
+    "option3": "neighbor",
+    "option4": "neighbore",
+    "ans": 3,
+    "definition": "'Neighbor' uses 'ei' sounding like 'ay': n-e-i-g-h-b-o-r."
+  },
+  {
+    "question": "Which spelling is correct for a bushy-tailed animal that gathers acorns?",
+    "option1": "sqirrel",
+    "option2": "squirrell",
+    "option3": "squirel",
+    "option4": "squirrel",
+    "ans": 4,
+    "definition": "'Squirrel' has a double 'r' and a single 'l': s-q-u-i-r-r-e-l."
+  },
+  {
+    "question": "Which spelling is correct for an insect with colorful wings?",
+    "option1": "butterflie",
+    "option2": "buterfly",
+    "option3": "butterfly",
+    "option4": "butturfly",
+    "ans": 3,
+    "definition": "'Butterfly' combines 'butter' (with double 't') and 'fly'."
+  },
+  {
+    "question": "Which spelling is correct for a giant prehistoric reptile?",
+    "option1": "dinosour",
+    "option2": "dinosor",
+    "option3": "dynosaur",
+    "option4": "dinosaur",
+    "ans": 4,
+    "definition": "'Dinosaur' ends with '-saur': d-i-n-o-s-a-u-r."
+  },
+  {
+    "question": "Which spelling is correct for something you hold to stay dry in the rain?",
+    "option1": "umberella",
+    "option2": "umbrela",
+    "option3": "umbrellah",
+    "option4": "umbrella",
+    "ans": 4,
+    "definition": "'Umbrella' has double 'l': u-m-b-r-e-l-l-a."
+  },
+  {
+    "question": "Which spelling is correct for a sweet treat made from cocoa beans?",
+    "option1": "chocolat",
+    "option2": "chocalate",
+    "option3": "choclate",
+    "option4": "chocolate",
+    "ans": 4,
+    "definition": "Remember the silent 'o' in the middle: cho-co-late."
+  },
+  {
+    "question": "Which spelling is correct for a two-wheeled vehicle you pedal?",
+    "option1": "bycicle",
+    "option2": "bicycle",
+    "option3": "bicicle",
+    "option4": "bicycel",
+    "ans": 2,
+    "definition": "'Bi' (two) + 'cycle' (wheels) makes b-i-c-y-c-l-e."
+  },
+  {
+    "question": "Which spelling is correct for a very tall landform with a peak?",
+    "option1": "mountian",
+    "option2": "mountain",
+    "option3": "mountin",
+    "option4": "mountan",
+    "ans": 2,
+    "definition": "'Mountain' ends with '-tain': m-o-u-n-t-a-i-n."
+  },
+  {
+    "question": "Which spelling is correct for land completely surrounded by water?",
+    "option1": "eysland",
+    "option2": "island",
+    "option3": "iland",
+    "option4": "islend",
+    "ans": 2,
+    "definition": "'Island' has a silent 's' right after 'i': i-s-l-a-n-d."
+  },
+  {
+    "question": "Which spelling is correct for a person trained to travel into space?",
+    "option1": "astronot",
+    "option2": "astronaught",
+    "option3": "astronaut",
+    "option4": "astranaut",
+    "ans": 3,
+    "definition": "'Astro' (star) + 'naut' (sailor) spells a-s-t-r-o-n-a-u-t."
+  },
+  {
+    "question": "Which spelling is correct for the largest land mammal with a long trunk?",
+    "option1": "elefant",
+    "option2": "eliphant",
+    "option3": "elephent",
+    "option4": "elephant",
+    "ans": 4,
+    "definition": "The 'f' sound in 'elephant' is spelled with 'ph': e-l-e-p-h-a-n-t."
+  },
+  {
+    "question": "Which spelling is correct for the tallest animal with a spotted long neck?",
+    "option1": "giraff",
+    "option2": "jiraffe",
+    "option3": "girafe",
+    "option4": "giraffe",
+    "ans": 4,
+    "definition": "'Giraffe' starts with 'g', has double 'f', and ends in silent 'e'."
+  },
+  {
+    "question": "Which spelling is correct for a large reptile that lives near rivers?",
+    "option1": "crockodile",
+    "option2": "crocodil",
+    "option3": "crocadile",
+    "option4": "crocodile",
+    "ans": 4,
+    "definition": "'Crocodile' is spelled c-r-o-c-o-d-i-l-e."
+  },
+  {
+    "question": "Which spelling is correct for the one you like best of all?",
+    "option1": "favorite",
+    "option2": "favrite",
+    "option3": "favarite",
+    "option4": "faverite",
+    "ans": 1,
+    "definition": "Keep the silent 'o' in the middle: f-a-v-o-r-i-t-e."
+  },
+  {
+    "question": "Which spelling is correct for not the same as another?",
+    "option1": "diffrent",
+    "option2": "different",
+    "option3": "differant",
+    "option4": "diferent",
+    "ans": 2,
+    "definition": "'Different' has double 'f' and '-ent' at the end."
+  },
+  {
+    "question": "Which spelling is correct for very pleasing and lovely to look at?",
+    "option1": "beautifull",
+    "option2": "beautifel",
+    "option3": "beutiful",
+    "option4": "beautiful",
+    "ans": 4,
+    "definition": "'Beautiful' starts with 'beau-' and ends with single 'l' (-ful)."
+  },
+  {
+    "question": "Which spelling is correct for unique or meant for a particular purpose?",
+    "option1": "specail",
+    "option2": "special",
+    "option3": "speshal",
+    "option4": "spacial",
+    "ans": 2,
+    "definition": "'Special' uses '-cial' to make the 'shul' sound."
+  },
+  {
+    "question": "Which spelling is correct for the study of nature and how the world works?",
+    "option1": "science",
+    "option2": "sience",
+    "option3": "scienze",
+    "option4": "scince",
+    "ans": 1,
+    "definition": "'Science' begins with 'sc': s-c-i-e-n-c-e."
+  },
+  {
+    "question": "Which spelling is correct for a sweet food eaten after dinner?",
+    "option1": "dessart",
+    "option2": "desart",
+    "option3": "dessert",
+    "option4": "deserrt",
+    "ans": 3,
+    "definition": "Sweet 'dessert' has two 's's (think 'Strawberry Shortcake')!"
+  },
+  {
+    "question": "Which spelling is correct for the part of your body where food goes?",
+    "option1": "stomack",
+    "option2": "stomache",
+    "option3": "stummach",
+    "option4": "stomach",
+    "ans": 4,
+    "definition": "'Stomach' ends with 'ch' making a 'k' sound."
+  },
+  {
+    "question": "Which spelling is correct for body tissue that helps you move and lift things?",
+    "option1": "mussle",
+    "option2": "muscle",
+    "option3": "muscel",
+    "option4": "muskle",
+    "ans": 2,
+    "definition": "'Muscle' has a silent 'c': m-u-s-c-l-e."
+  },
+  {
+    "question": "Which spelling is correct for gold coins, jewels, or something very valuable?",
+    "option1": "treasur",
+    "option2": "treasure",
+    "option3": "trezhure",
+    "option4": "tresure",
+    "ans": 2,
+    "definition": "'Treasure' uses 'ea' for the short 'e' sound and 's' for 'zh'."
+  },
+  {
+    "question": "Which spelling is correct for a strong stone building where royalty lived?",
+    "option1": "casle",
+    "option2": "cassel",
+    "option3": "castle",
+    "option4": "castel",
+    "ans": 3,
+    "definition": "'Castle' has a silent 't' in the middle: c-a-s-t-l-e."
+  },
+  {
+    "question": "Which spelling is correct for to blow air through your lips to make a clear sound?",
+    "option1": "wistle",
+    "option2": "whistel",
+    "option3": "whistle",
+    "option4": "whissel",
+    "ans": 3,
+    "definition": "'Whistle' begins with 'wh' and has a silent 't'."
+  },
+  {
+    "question": "Which spelling is correct for the fall season when leaves drop from trees?",
+    "option1": "autmn",
+    "option2": "autum",
+    "option3": "awtumn",
+    "option4": "autumn",
+    "ans": 4,
+    "definition": "'Autumn' ends with a silent 'n': a-u-t-u-m-n."
+  },
+  {
+    "question": "Which spelling is correct for a rubber bag filled with air or helium?",
+    "option1": "baloon",
+    "option2": "balloone",
+    "option3": "balloon",
+    "option4": "ballon",
+    "ans": 3,
+    "definition": "'Balloon' has two 'l's and two 'o's: b-a-l-l-o-o-n."
+  },
+  {
+    "question": "Which spelling is correct for a chart showing days, weeks, and months?",
+    "option1": "callendar",
+    "option2": "calandar",
+    "option3": "calendar",
+    "option4": "calender",
+    "ans": 3,
+    "definition": "'Calendar' ends with '-ar', not '-er'."
+  },
+  {
+    "question": "Which spelling is correct for a place where people buy and eat meals?",
+    "option1": "restaraunt",
+    "option2": "restuarant",
+    "option3": "restaurant",
+    "option4": "resturant",
+    "ans": 3,
+    "definition": "Think 'rest-au-rant': r-e-s-t-a-u-r-a-n-t."
+  },
+  {
+    "question": "Which spelling is correct for a steady repeated beat in music?",
+    "option1": "rhythem",
+    "option2": "rithm",
+    "option3": "rhythm",
+    "option4": "rythm",
+    "ans": 3,
+    "definition": "'Rhythm' has no regular vowels—just 'y' and two 'h's!"
+  },
+  {
+    "question": "Which spelling is correct for a machine that sucks up dust from floors?",
+    "option1": "vaccuum",
+    "option2": "vacume",
+    "option3": "vacuum",
+    "option4": "vacum",
+    "ans": 3,
+    "definition": "'Vacuum' has one 'c' and two 'u's: v-a-c-u-u-m."
+  },
+  {
+    "question": "Which spelling is correct for completely needed or required?",
+    "option1": "necesary",
+    "option2": "necessary",
+    "option3": "neccesary",
+    "option4": "neccessary",
+    "ans": 2,
+    "definition": "One Collar, two Socks: one 'c' and two 's's in 'necessary'."
+  },
+  {
+    "question": "Which spelling is correct for how tall someone or something is?",
+    "option1": "heigth",
+    "option2": "hight",
+    "option3": "hieght",
+    "option4": "height",
+    "ans": 4,
+    "definition": "'Height' is spelled h-e-i-g-h-t."
+  },
+  {
+    "question": "Which spelling is correct for how heavy an object is?",
+    "option1": "wieght",
+    "option2": "waight",
+    "option3": "weigt",
+    "option4": "weight",
+    "ans": 4,
+    "definition": "'Weight' uses 'eigh' just like 'eight'."
+  },
+  {
+    "question": "Which spelling is correct for making very little noise?",
+    "option1": "quiit",
+    "option2": "qiet",
+    "option3": "quiet",
+    "option4": "quyet",
+    "ans": 3,
+    "definition": "'Quiet' has two syllables (qui-et) and ends in '-et'."
+  },
+  {
+    "question": "Which spelling is correct for the outside conditions like rain, wind, or sunshine?",
+    "option1": "waether",
+    "option2": "weather",
+    "option3": "weathur",
+    "option4": "wether",
+    "ans": 2,
+    "definition": "Rain or shine 'weather' has 'ea': w-e-a-t-h-e-r."
+  },
+  {
+    "question": "Which spelling is correct for the muscle in your mouth used for tasting?",
+    "option1": "tongue",
+    "option2": "tong",
+    "option3": "tounge",
+    "option4": "tung",
+    "ans": 1,
+    "definition": "'Tongue' ends with '-gue': t-o-n-g-u-e."
+  },
+  {
+    "question": "Which spelling is correct for a person who serves in an army?",
+    "option1": "soldger",
+    "option2": "soldier",
+    "option3": "solider",
+    "option4": "soljer",
+    "ans": 2,
+    "definition": "'Soldier' uses '-dier' at the end: s-o-l-d-i-e-r."
+  },
+  {
+    "question": "Which spelling is correct for a long trip from one place to another?",
+    "option1": "journee",
+    "option2": "jurney",
+    "option3": "journey",
+    "option4": "journy",
+    "ans": 3,
+    "definition": "'Journey' uses 'our' and ends in '-ey'."
+  },
+  {
+    "question": "Which spelling is correct for something secret or hard to explain?",
+    "option1": "mystary",
+    "option2": "mystery",
+    "option3": "mystry",
+    "option4": "mistery",
+    "ans": 2,
+    "definition": "'Mystery' starts with 'my-' and ends with '-ery'."
+  },
+  {
+    "question": "Which spelling is correct for a vow to do or not do something?",
+    "option1": "promice",
+    "option2": "promiss",
+    "option3": "promise",
+    "option4": "pramise",
+    "ans": 3,
+    "definition": "'Promise' ends with '-ise': p-r-o-m-i-s-e."
+  },
+  {
+    "question": "Which spelling is correct for a reply to a question?",
+    "option1": "answer",
+    "option2": "answar",
+    "option3": "answre",
+    "option4": "anser",
+    "ans": 1,
+    "definition": "'Answer' has a silent 'w': a-n-s-w-e-r."
+  },
+  {
+    "question": "Which spelling is correct for to make happy sounds when something is funny?",
+    "option1": "laff",
+    "option2": "laught",
+    "option3": "laugh",
+    "option4": "lagh",
+    "ans": 3,
+    "definition": "'Laugh' uses 'au' and 'gh' (making the 'f' sound)."
+  },
+  {
+    "question": "Which spelling is correct for as much as you need?",
+    "option1": "enogh",
+    "option2": "enought",
+    "option3": "enough",
+    "option4": "enuff",
+    "ans": 3,
+    "definition": "'Enough' ends with '-ough' sounding like 'uff'."
+  },
+  {
+    "question": "Which spelling is correct for bumpy and not smooth?",
+    "option1": "rough",
+    "option2": "rouph",
+    "option3": "rogh",
+    "option4": "ruff",
+    "ans": 1,
+    "definition": "'Rough' is spelled r-o-u-g-h."
+  },
+  {
+    "question": "Which spelling is correct for direct with no curves or bends?",
+    "option1": "straight",
+    "option2": "straght",
+    "option3": "straigt",
+    "option4": "strait",
+    "ans": 1,
+    "definition": "'Straight' (not curved) has silent 'gh': s-t-r-a-i-g-h-t."
+  },
+  {
+    "question": "Which spelling is correct for grabbed something moving through the air?",
+    "option1": "caugh",
+    "option2": "caught",
+    "option3": "caut",
+    "option4": "cought",
+    "ans": 2,
+    "definition": "'Caught' is spelled c-a-u-g-h-t."
+  },
+  {
+    "question": "Which spelling is correct for used your mind to think about something?",
+    "option1": "thaut",
+    "option2": "thot",
+    "option3": "thought",
+    "option4": "thougth",
+    "ans": 3,
+    "definition": "'Thought' is spelled t-h-o-u-g-h-t."
+  },
+  {
+    "question": "Which spelling is correct for the room in a house where food is cooked?",
+    "option1": "kichen",
+    "option2": "kitschen",
+    "option3": "kitchin",
+    "option4": "kitchen",
+    "ans": 4,
+    "definition": "'Kitchen' uses '-tch' in the middle and ends with '-en'."
+  },
+  {
+    "question": "Which spelling is correct for two slices of bread with filling in between?",
+    "option1": "sandwhich",
+    "option2": "sandwich",
+    "option3": "sandwitch",
+    "option4": "sanwich",
+    "ans": 2,
+    "definition": "'Sandwich' has a silent 'd' and ends with '-wich'."
+  },
+  {
+    "question": "Which spelling is correct for an edible plant part like a carrot or broccoli?",
+    "option1": "vegetabel",
+    "option2": "vegetable",
+    "option3": "vegtable",
+    "option4": "vegitable",
+    "ans": 2,
+    "definition": "Think 'veg-e-table': v-e-g-e-t-a-b-l-e."
+  },
+  {
+    "question": "Which spelling is correct for a place where doctors and nurses care for sick people?",
+    "option1": "hospitl",
+    "option2": "hospital",
+    "option3": "hospitel",
+    "option4": "hosptial",
+    "ans": 2,
+    "definition": "'Hospital' ends with '-al': h-o-s-p-i-t-a-l."
+  },
+  {
+    "question": "Which spelling is correct for a living creature such as a dog, bird, or whale?",
+    "option1": "animel",
+    "option2": "animul",
+    "option3": "anamal",
+    "option4": "animal",
+    "ans": 4,
+    "definition": "'Animal' is spelled a-n-i-m-a-l."
+  },
+  {
+    "question": "Which spelling is correct for a wooden writing tool with graphite inside?",
+    "option1": "pencle",
+    "option2": "pencel",
+    "option3": "pencil",
+    "option4": "pensil",
+    "ans": 3,
+    "definition": "'Pencil' uses a soft 'c' before 'i': p-e-n-c-i-l."
+  },
+  {
+    "question": "Which spelling is correct for a round shape with no corners?",
+    "option1": "circel",
+    "option2": "cirle",
+    "option3": "sercle",
+    "option4": "circle",
+    "ans": 4,
+    "definition": "'Circle' starts with soft 'c', then 'ir', then '-cle'."
+  },
+  {
+    "question": "Which spelling is correct for the color made by mixing red and yellow?",
+    "option1": "ornge",
+    "option2": "orenge",
+    "option3": "orang",
+    "option4": "orange",
+    "ans": 4,
+    "definition": "'Orange' ends with a silent 'e': o-r-a-n-g-e."
+  },
+  {
+    "question": "Which spelling is correct for the color made by mixing red and blue?",
+    "option1": "purple",
+    "option2": "perple",
+    "option3": "purpel",
+    "option4": "purpul",
+    "ans": 1,
+    "definition": "'Purple' uses 'ur' and ends in '-ple'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"knight\"?",
+    "option1": "t",
+    "option2": "g",
+    "option3": "n",
+    "option4": "k",
+    "ans": 4,
+    "definition": "In 'knight', the opening 'k' (and 'gh') is silent; it sounds like 'night'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"knee\"?",
+    "option1": "k",
+    "option2": "r",
+    "option3": "e",
+    "option4": "n",
+    "ans": 1,
+    "definition": "The 'k' before 'n' in 'knee' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"knife\"?",
+    "option1": "f",
+    "option2": "k",
+    "option3": "i",
+    "option4": "n",
+    "ans": 2,
+    "definition": "Words starting with 'kn-' like 'knife' have a silent 'k'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"knock\"?",
+    "option1": "k",
+    "option2": "n",
+    "option3": "c",
+    "option4": "o",
+    "ans": 1,
+    "definition": "The first 'k' in 'knock' is silent, so it sounds like 'nock'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"know\"?",
+    "option1": "w",
+    "option2": "k",
+    "option3": "o",
+    "option4": "n",
+    "ans": 2,
+    "definition": "In 'know', the opening 'k' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"write\"?",
+    "option1": "w",
+    "option2": "t",
+    "option3": "i",
+    "option4": "r",
+    "ans": 1,
+    "definition": "Words starting with 'wr-' like 'write' have a silent 'w'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"wrist\"?",
+    "option1": "r",
+    "option2": "w",
+    "option3": "t",
+    "option4": "s",
+    "ans": 2,
+    "definition": "The 'w' at the start of 'wrist' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"wrap\"?",
+    "option1": "a",
+    "option2": "w",
+    "option3": "r",
+    "option4": "p",
+    "ans": 2,
+    "definition": "In 'wrap', the opening 'w' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"wrong\"?",
+    "option1": "g",
+    "option2": "n",
+    "option3": "w",
+    "option4": "r",
+    "ans": 3,
+    "definition": "The 'w' before 'r' in 'wrong' is not pronounced."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"climb\"?",
+    "option1": "b",
+    "option2": "c",
+    "option3": "l",
+    "option4": "m",
+    "ans": 1,
+    "definition": "In words ending with '-mb' like 'climb', the 'b' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"lamb\"?",
+    "option1": "m",
+    "option2": "b",
+    "option3": "a",
+    "option4": "l",
+    "ans": 2,
+    "definition": "You don't hear the 'b' at the end of 'lamb'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"thumb\"?",
+    "option1": "h",
+    "option2": "t",
+    "option3": "b",
+    "option4": "m",
+    "ans": 3,
+    "definition": "The final 'b' in 'thumb' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"comb\"?",
+    "option1": "m",
+    "option2": "c",
+    "option3": "b",
+    "option4": "o",
+    "ans": 3,
+    "definition": "In 'comb', the 'b' at the end is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"crumb\"?",
+    "option1": "m",
+    "option2": "b",
+    "option3": "c",
+    "option4": "r",
+    "ans": 2,
+    "definition": "The final 'b' in 'crumb' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"listen\"?",
+    "option1": "s",
+    "option2": "n",
+    "option3": "t",
+    "option4": "l",
+    "ans": 3,
+    "definition": "In 'listen', the 't' in the middle is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"fasten\"?",
+    "option1": "t",
+    "option2": "s",
+    "option3": "f",
+    "option4": "n",
+    "ans": 1,
+    "definition": "Just like 'listen', 'fasten' has a silent 't'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"hour\"?",
+    "option1": "h",
+    "option2": "o",
+    "option3": "u",
+    "option4": "r",
+    "ans": 1,
+    "definition": "The opening 'h' in 'hour' is silent, making it sound like 'our'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"honest\"?",
+    "option1": "n",
+    "option2": "h",
+    "option3": "t",
+    "option4": "o",
+    "ans": 2,
+    "definition": "The 'h' at the beginning of 'honest' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"ghost\"?",
+    "option1": "h",
+    "option2": "g",
+    "option3": "s",
+    "option4": "t",
+    "ans": 1,
+    "definition": "In 'ghost', the 'h' after 'g' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"rhyme\"?",
+    "option1": "y",
+    "option2": "h",
+    "option3": "r",
+    "option4": "m",
+    "ans": 2,
+    "definition": "In 'rhyme', the 'h' after 'r' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"sign\"?",
+    "option1": "n",
+    "option2": "i",
+    "option3": "g",
+    "option4": "s",
+    "ans": 3,
+    "definition": "In 'sign', the 'g' before 'n' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"gnome\"?",
+    "option1": "m",
+    "option2": "n",
+    "option3": "g",
+    "option4": "o",
+    "ans": 3,
+    "definition": "The 'g' before 'n' at the start of 'gnome' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"gnat\"?",
+    "option1": "g",
+    "option2": "a",
+    "option3": "n",
+    "option4": "t",
+    "ans": 1,
+    "definition": "'Gnat' begins with a silent 'g', sounding like 'nat'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"half\"?",
+    "option1": "f",
+    "option2": "h",
+    "option3": "a",
+    "option4": "l",
+    "ans": 4,
+    "definition": "In 'half', the 'l' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"chalk\"?",
+    "option1": "c",
+    "option2": "l",
+    "option3": "k",
+    "option4": "a",
+    "ans": 2,
+    "definition": "The 'l' in 'chalk' is silent before 'k'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"walk\"?",
+    "option1": "k",
+    "option2": "w",
+    "option3": "a",
+    "option4": "l",
+    "ans": 4,
+    "definition": "You do not pronounce the 'l' in 'walk'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"calm\"?",
+    "option1": "c",
+    "option2": "l",
+    "option3": "m",
+    "option4": "a",
+    "ans": 2,
+    "definition": "In 'calm', the 'l' before 'm' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"palm\"?",
+    "option1": "a",
+    "option2": "m",
+    "option3": "p",
+    "option4": "l",
+    "ans": 4,
+    "definition": "In 'palm', the 'l' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"column\"?",
+    "option1": "m",
+    "option2": "c",
+    "option3": "l",
+    "option4": "n",
+    "ans": 4,
+    "definition": "Words ending in '-mn' like 'column' have a silent 'n'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"sword\"?",
+    "option1": "w",
+    "option2": "d",
+    "option3": "s",
+    "option4": "o",
+    "ans": 1,
+    "definition": "In 'sword', the 'w' is silent, so it rhymes with 'board'."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"scene\"?",
+    "option1": "e",
+    "option2": "s",
+    "option3": "c",
+    "option4": "n",
+    "ans": 3,
+    "definition": "The 'c' after 's' in 'scene' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"scissors\"?",
+    "option1": "r",
+    "option2": "s",
+    "option3": "o",
+    "option4": "c",
+    "ans": 4,
+    "definition": "The 'c' right after the first 's' in 'scissors' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"yolk\"?",
+    "option1": "y",
+    "option2": "l",
+    "option3": "k",
+    "option4": "o",
+    "ans": 2,
+    "definition": "In 'yolk' (the yellow part of an egg), the 'l' is silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"psalm\"?",
+    "option1": "s",
+    "option2": "a",
+    "option3": "p",
+    "option4": "m",
+    "ans": 3,
+    "definition": "In 'psalm', both the opening 'p' and the 'l' are silent."
+  },
+  {
+    "question": "Which letter is SILENT when you say the word \"debt\"?",
+    "option1": "d",
+    "option2": "e",
+    "option3": "t",
+    "option4": "b",
+    "ans": 4,
+    "definition": "In 'debt', the 'b' is silent, so it sounds like 'det'."
+  },
+  {
+    "question": "What does the prefix 'un-' mean in 'unhappy' and 'unlock'?",
+    "option1": "before",
+    "option2": "full of",
+    "option3": "not / opposite of",
+    "option4": "again",
+    "ans": 3,
+    "definition": "The prefix 'un-' means 'not' or reverses an action (like unlock)."
+  },
+  {
+    "question": "What does the prefix 're-' mean in 'rewrite' and 'rebuild'?",
+    "option1": "under",
+    "option2": "not",
+    "option3": "wrongly",
+    "option4": "again",
+    "ans": 4,
+    "definition": "'Re-' means 'again' or 'back'—to rewrite is to write again."
+  },
+  {
+    "question": "What does the prefix 'pre-' mean in 'preview' and 'preheat'?",
+    "option1": "after",
+    "option2": "without",
+    "option3": "before",
+    "option4": "twice",
+    "ans": 3,
+    "definition": "'Pre-' means 'before'—preheating warms the oven before baking."
+  },
+  {
+    "question": "What does the prefix 'dis-' mean in 'disagree' and 'dislike'?",
+    "option1": "together",
+    "option2": "always",
+    "option3": "not / opposite of",
+    "option4": "again",
+    "ans": 3,
+    "definition": "'Dis-' makes a word mean the opposite, like not agreeing."
+  },
+  {
+    "question": "What does the prefix 'mis-' mean in 'misspell' and 'mistake'?",
+    "option1": "wrongly",
+    "option2": "above",
+    "option3": "early",
+    "option4": "carefully",
+    "ans": 1,
+    "definition": "'Mis-' means 'wrongly' or 'badly'—misspelling is spelling wrongly."
+  },
+  {
+    "question": "What does the prefix 'bi-' mean in 'bicycle'?",
+    "option1": "three",
+    "option2": "one",
+    "option3": "ten",
+    "option4": "two",
+    "ans": 4,
+    "definition": "'Bi-' means 'two', because a bicycle has two wheels."
+  },
+  {
+    "question": "What does the prefix 'tri-' mean in 'tricycle' and 'triangle'?",
+    "option1": "two",
+    "option2": "four",
+    "option3": "five",
+    "option4": "three",
+    "ans": 4,
+    "definition": "'Tri-' means 'three'—a triangle has three sides and a tricycle has three wheels."
+  },
+  {
+    "question": "What does the prefix 'sub-' mean in 'submarine'?",
+    "option1": "under",
+    "option2": "over",
+    "option3": "fast",
+    "option4": "around",
+    "ans": 1,
+    "definition": "'Sub-' means 'under' or 'below'—a submarine travels under the sea."
+  },
+  {
+    "question": "Which word means 'to tie again'?",
+    "option1": "pretie",
+    "option2": "mistie",
+    "option3": "retie",
+    "option4": "untie",
+    "ans": 3,
+    "definition": "Adding 're-' to 'tie' gives 'retie', meaning to tie again."
+  },
+  {
+    "question": "Which word means 'not fair'?",
+    "option1": "refair",
+    "option2": "unfair",
+    "option3": "prefair",
+    "option4": "disfair",
+    "ans": 2,
+    "definition": "The prefix 'un-' attaches to 'fair' to make 'unfair'."
+  },
+  {
+    "question": "Which word means 'a test given BEFORE learning a lesson'?",
+    "option1": "mistest",
+    "option2": "retest",
+    "option3": "untest",
+    "option4": "pretest",
+    "ans": 4,
+    "definition": "'Pre-' means before, so a 'pretest' comes before the unit."
+  },
+  {
+    "question": "Which word means 'not polite'?",
+    "option1": "impolite",
+    "option2": "repolite",
+    "option3": "prepolite",
+    "option4": "unpolite",
+    "ans": 1,
+    "definition": "Before 'p', we use the prefix 'im-' to mean 'not': 'impolite'."
+  },
+  {
+    "question": "Which word means 'not possible'?",
+    "option1": "impossible",
+    "option2": "dispossible",
+    "option3": "unpossible",
+    "option4": "mispossible",
+    "ans": 1,
+    "definition": "'Im-' means 'not' before words starting with 'p', forming 'impossible'."
+  },
+  {
+    "question": "Which word means 'to vanish out of sight'?",
+    "option1": "reappear",
+    "option2": "disappear",
+    "option3": "preappear",
+    "option4": "misappear",
+    "ans": 2,
+    "definition": "'Dis-' reverses 'appear', creating 'disappear'."
+  },
+  {
+    "question": "Which word means 'to read something a second time'?",
+    "option1": "unread",
+    "option2": "preread",
+    "option3": "reread",
+    "option4": "misread",
+    "ans": 3,
+    "definition": "'Re-' + 'read' = 'reread', meaning to read again."
+  },
+  {
+    "question": "Which word means 'to understand someone the wrong way'?",
+    "option1": "misunderstand",
+    "option2": "preunderstand",
+    "option3": "disunderstand",
+    "option4": "reunderstand",
+    "ans": 1,
+    "definition": "'Mis-' means wrongly, so 'misunderstand' means to understand wrongly."
+  },
+  {
+    "question": "Which word means 'not safe'?",
+    "option1": "resafe",
+    "option2": "presafe",
+    "option3": "unsafe",
+    "option4": "missafe",
+    "ans": 3,
+    "definition": "Adding 'un-' to 'safe' makes 'unsafe' (not safe)."
+  },
+  {
+    "question": "Which word means 'never stopping'?",
+    "option1": "nonstop",
+    "option2": "misstop",
+    "option3": "restop",
+    "option4": "prestop",
+    "ans": 1,
+    "definition": "'Non-' means 'not' or 'without', so 'nonstop' means without stopping."
+  },
+  {
+    "question": "Which word means 'words or ideas that make no sense'?",
+    "option1": "nonsense",
+    "option2": "resense",
+    "option3": "presense",
+    "option4": "missense",
+    "ans": 1,
+    "definition": "'Non-' + 'sense' = 'nonsense'."
+  },
+  {
+    "question": "Which word means 'to heat an oven before putting food inside'?",
+    "option1": "reheat",
+    "option2": "preheat",
+    "option3": "misheat",
+    "option4": "unheat",
+    "ans": 2,
+    "definition": "'Pre-' means before, so 'preheat' means heat beforehand."
+  },
+  {
+    "question": "Which word means 'not honest'?",
+    "option1": "rehonest",
+    "option2": "prehonest",
+    "option3": "mishonest",
+    "option4": "dishonest",
+    "ans": 4,
+    "definition": "Use 'dis-' with 'honest' to form 'dishonest'."
+  },
+  {
+    "question": "Which word means 'to open a door using a key'?",
+    "option1": "prelock",
+    "option2": "unlock",
+    "option3": "mislock",
+    "option4": "relock",
+    "ans": 2,
+    "definition": "'Un-' reverses the action of locking: 'unlock'."
+  },
+  {
+    "question": "Which word means 'not able to wait calmly'?",
+    "option1": "impatient",
+    "option2": "unpatient",
+    "option3": "repatient",
+    "option4": "dispatient",
+    "ans": 1,
+    "definition": "Before 'p', 'im-' means 'not', forming 'impatient'."
+  },
+  {
+    "question": "Which word means 'a movie shown in short clips BEFORE it comes out'?",
+    "option1": "preview",
+    "option2": "review",
+    "option3": "misview",
+    "option4": "unview",
+    "ans": 1,
+    "definition": "'Pre-' (before) + 'view' (see) = 'preview'."
+  },
+  {
+    "question": "Which word means 'to play a song or video again'?",
+    "option1": "misplay",
+    "option2": "replay",
+    "option3": "unplay",
+    "option4": "preplay",
+    "ans": 2,
+    "definition": "'Re-' + 'play' = 'replay', meaning play again."
+  },
+  {
+    "question": "What does the prefix 'super-' mean in 'superhero'?",
+    "option1": "opposite",
+    "option2": "tiny",
+    "option3": "above or extra great",
+    "option4": "under",
+    "ans": 3,
+    "definition": "'Super-' means above, beyond, or extraordinarily strong."
+  },
+  {
+    "question": "What does the prefix 'un-' do to the word 'kind' in 'unkind'?",
+    "option1": "turns it into 'before kind'",
+    "option2": "turns it into 'not kind'",
+    "option3": "turns it into 'very kind'",
+    "option4": "turns it into 'kind again'",
+    "ans": 2,
+    "definition": "'Un-' negates 'kind', making it mean 'not kind'."
+  },
+  {
+    "question": "Which prefix would you add to 'pack' to mean 'take clothes out of a suitcase'?",
+    "option1": "un-",
+    "option2": "re-",
+    "option3": "mis-",
+    "option4": "pre-",
+    "ans": 1,
+    "definition": "'Unpack' means to empty out what was packed."
+  },
+  {
+    "question": "Which prefix would you add to 'cycle' to mean 'use materials again'?",
+    "option1": "un-",
+    "option2": "pre-",
+    "option3": "dis-",
+    "option4": "re-",
+    "ans": 4,
+    "definition": "'Recycle' uses 're-' to mean bringing materials back into use again."
+  },
+  {
+    "question": "Which word means 'a train that runs on a single rail'?",
+    "option1": "trirail",
+    "option2": "subrail",
+    "option3": "monorail",
+    "option4": "birail",
+    "ans": 3,
+    "definition": "The prefix 'mono-' means 'one' or 'single'."
+  },
+  {
+    "question": "Which word means 'a giant animal with three horns on its face'?",
+    "option1": "Uniceratops",
+    "option2": "Biceratops",
+    "option3": "Triceratops",
+    "option4": "Subceratops",
+    "ans": 3,
+    "definition": "'Tri-' means three—Triceratops had three horns!"
+  },
+  {
+    "question": "What does the prefix 'over-' mean in 'oversleep'?",
+    "option1": "too much",
+    "option2": "not enough",
+    "option3": "again",
+    "option4": "before",
+    "ans": 1,
+    "definition": "'Over-' often means 'too much'—oversleeping means sleeping too long."
+  },
+  {
+    "question": "What does the prefix 'under-' mean in 'underground'?",
+    "option1": "below",
+    "option2": "across",
+    "option3": "above",
+    "option4": "again",
+    "ans": 1,
+    "definition": "'Under-' means beneath or below the surface."
+  },
+  {
+    "question": "Which word means 'to behave badly'?",
+    "option1": "misbehave",
+    "option2": "rebehave",
+    "option3": "prebehave",
+    "option4": "unbehave",
+    "ans": 1,
+    "definition": "'Mis-' means badly or wrongly, so 'misbehave' means behave badly."
+  },
+  {
+    "question": "Which word means 'to wrap a present again'?",
+    "option1": "rewrap",
+    "option2": "miswrap",
+    "option3": "prewrap",
+    "option4": "unwrap",
+    "ans": 1,
+    "definition": "'Re-' means again, so 'rewrap' means wrap again."
+  },
+  {
+    "question": "What does the suffix '-ful' mean in 'colorful' and 'helpful'?",
+    "option1": "not",
+    "option2": "before",
+    "option3": "without",
+    "option4": "full of",
+    "ans": 4,
+    "definition": "The suffix '-ful' means 'full of'—helpful means full of help."
+  },
+  {
+    "question": "What does the suffix '-less' mean in 'fearless' and 'careless'?",
+    "option1": "without",
+    "option2": "more",
+    "option3": "full of",
+    "option4": "again",
+    "ans": 1,
+    "definition": "'-less' means 'without'—fearless means without fear."
+  },
+  {
+    "question": "What does the suffix '-er' mean in 'teacher' and 'baker'?",
+    "option1": "opposite of",
+    "option2": "a person who does an action",
+    "option3": "without",
+    "option4": "the most",
+    "ans": 2,
+    "definition": "Adding '-er' to a verb often names a person who does that job."
+  },
+  {
+    "question": "What does the suffix '-ly' usually show in words like 'quickly' and 'softly'?",
+    "option1": "more than one",
+    "option2": "without",
+    "option3": "in the past",
+    "option4": "how something is done",
+    "ans": 4,
+    "definition": "'-ly' turns many adjectives into adverbs showing how an action happens."
+  },
+  {
+    "question": "What does the suffix '-ness' do in 'kindness' and 'happiness'?",
+    "option1": "shows past tense",
+    "option2": "means 'without'",
+    "option3": "means 'before'",
+    "option4": "turns an adjective into a noun (state of being)",
+    "ans": 4,
+    "definition": "'-ness' creates a noun describing a quality or state of being."
+  },
+  {
+    "question": "Which word means 'without any clouds'?",
+    "option1": "cloudness",
+    "option2": "cloudless",
+    "option3": "cloudly",
+    "option4": "cloudful",
+    "ans": 2,
+    "definition": "Add '-less' (without) to 'cloud' to make 'cloudless'."
+  },
+  {
+    "question": "Which word means 'full of joy'?",
+    "option1": "joyer",
+    "option2": "joyness",
+    "option3": "joyful",
+    "option4": "joyless",
+    "ans": 3,
+    "definition": "Add '-ful' (full of) to 'joy' to make 'joyful'."
+  },
+  {
+    "question": "Which word means 'someone who paints pictures'?",
+    "option1": "painter",
+    "option2": "paintness",
+    "option3": "paintless",
+    "option4": "paintful",
+    "ans": 1,
+    "definition": "Adding '-er' to 'paint' names a person who paints: 'painter'."
+  },
+  {
+    "question": "Which word means 'in a brave way'?",
+    "option1": "braver",
+    "option2": "braveful",
+    "option3": "bravely",
+    "option4": "braveless",
+    "ans": 3,
+    "definition": "Adding '-ly' to 'brave' creates the adverb 'bravely'."
+  },
+  {
+    "question": "Which word means 'the state of being dark'?",
+    "option1": "darkness",
+    "option2": "darkless",
+    "option3": "darkly",
+    "option4": "darkful",
+    "ans": 1,
+    "definition": "Adding '-ness' to 'dark' makes the noun 'darkness'."
+  },
+  {
+    "question": "Which word means 'able to be washed'?",
+    "option1": "washable",
+    "option2": "washless",
+    "option3": "washness",
+    "option4": "washful",
+    "ans": 1,
+    "definition": "The suffix '-able' means 'able to be'—washable means able to be washed."
+  },
+  {
+    "question": "Which word means 'full of care and attention'?",
+    "option1": "carely",
+    "option2": "carer",
+    "option3": "careless",
+    "option4": "careful",
+    "ans": 4,
+    "definition": "'Careful' means full of care."
+  },
+  {
+    "question": "Which word means 'not paying attention or without care'?",
+    "option1": "careable",
+    "option2": "careless",
+    "option3": "careness",
+    "option4": "careful",
+    "ans": 2,
+    "definition": "'Careless' means without care."
+  },
+  {
+    "question": "Which word means 'the feeling of being sad'?",
+    "option1": "sadly",
+    "option2": "sadful",
+    "option3": "sadless",
+    "option4": "sadness",
+    "ans": 4,
+    "definition": "Add '-ness' to 'sad' to name the feeling: 'sadness'."
+  },
+  {
+    "question": "Which word means 'in a gentle way'?",
+    "option1": "gentleness",
+    "option2": "gentleful",
+    "option3": "gentleless",
+    "option4": "gently",
+    "ans": 4,
+    "definition": "Drop the final 'e' in 'gentle' and add 'y' to make 'gently'."
+  },
+  {
+    "question": "Which word means 'causing great wonder'?",
+    "option1": "wonderly",
+    "option2": "wonderness",
+    "option3": "wonderful",
+    "option4": "wonderless",
+    "ans": 3,
+    "definition": "'-ful' combines with 'wonder' to make 'wonderful'."
+  },
+  {
+    "question": "Which word means 'able to be enjoyed'?",
+    "option1": "enjoyless",
+    "option2": "enjoyly",
+    "option3": "enjoyness",
+    "option4": "enjoyable",
+    "ans": 4,
+    "definition": "Add '-able' to 'enjoy' to form 'enjoyable'."
+  },
+  {
+    "question": "Which word means 'without making a sound'?",
+    "option1": "soundness",
+    "option2": "sounder",
+    "option3": "soundful",
+    "option4": "soundless",
+    "ans": 4,
+    "definition": "'Sound' + '-less' = 'soundless'."
+  },
+  {
+    "question": "Which word means 'a person who builds things'?",
+    "option1": "buildly",
+    "option2": "buildful",
+    "option3": "builder",
+    "option4": "buildless",
+    "ans": 3,
+    "definition": "'Build' + '-er' = 'builder'."
+  },
+  {
+    "question": "Which word means 'the feeling of being excited'?",
+    "option1": "exciter",
+    "option2": "exciteless",
+    "option3": "excitement",
+    "option4": "exciteful",
+    "ans": 3,
+    "definition": "The suffix '-ment' turns the verb 'excite' into the noun 'excitement'."
+  },
+  {
+    "question": "Which word means 'with zero mistakes or without flaws'?",
+    "option1": "flawful",
+    "option2": "flawly",
+    "option3": "flawness",
+    "option4": "flawless",
+    "ans": 4,
+    "definition": "'Flaw' + '-less' = 'flawless'."
+  },
+  {
+    "question": "Which word means 'full of hope'?",
+    "option1": "hopeness",
+    "option2": "hopely",
+    "option3": "hopeless",
+    "option4": "hopeful",
+    "ans": 4,
+    "definition": "'Hope' + '-ful' = 'hopeful'."
+  },
+  {
+    "question": "Which word means 'in a neat way'?",
+    "option1": "neatful",
+    "option2": "neatly",
+    "option3": "neatless",
+    "option4": "neatness",
+    "ans": 2,
+    "definition": "'Neat' + '-ly' = 'neatly'."
+  },
+  {
+    "question": "Which word means 'someone who reads a lot'?",
+    "option1": "reader",
+    "option2": "readness",
+    "option3": "readful",
+    "option4": "readless",
+    "ans": 1,
+    "definition": "'Read' + '-er' = 'reader'."
+  },
+  {
+    "question": "Which word means 'the quality of being gentle and friendly'?",
+    "option1": "kindly",
+    "option2": "kindful",
+    "option3": "kindness",
+    "option4": "kindless",
+    "ans": 3,
+    "definition": "'Kind' + '-ness' = 'kindness'."
+  },
+  {
+    "question": "Which word means 'able to be bent without breaking'?",
+    "option1": "bendly",
+    "option2": "bendful",
+    "option3": "bendless",
+    "option4": "bendable",
+    "ans": 4,
+    "definition": "'-able' means capable of being bent."
+  },
+  {
+    "question": "Which word means 'without any home'?",
+    "option1": "homeness",
+    "option2": "homeless",
+    "option3": "homely",
+    "option4": "homeful",
+    "ans": 2,
+    "definition": "'Home' + '-less' = 'homeless'."
+  },
+  {
+    "question": "Which word means 'full of power and strength'?",
+    "option1": "powerful",
+    "option2": "powerless",
+    "option3": "powerness",
+    "option4": "powerly",
+    "ans": 1,
+    "definition": "'Power' + '-ful' = 'powerful'."
+  },
+  {
+    "question": "Which word means 'in a loud way'?",
+    "option1": "loudly",
+    "option2": "loudness",
+    "option3": "loudless",
+    "option4": "loudful",
+    "ans": 1,
+    "definition": "'Loud' + '-ly' = 'loudly'."
+  },
+  {
+    "question": "Which word means 'the state of being weak'?",
+    "option1": "weakless",
+    "option2": "weakness",
+    "option3": "weakly",
+    "option4": "weakful",
+    "ans": 2,
+    "definition": "'Weak' + '-ness' = 'weakness'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"sun + flower\"?",
+    "option1": "sunleaf",
+    "option2": "flowertree",
+    "option3": "sunforest",
+    "option4": "sunflower",
+    "ans": 4,
+    "definition": "'Sun' + 'flower' forms 'sunflower', a tall yellow flower that turns toward the sun."
+  },
+  {
+    "question": "Which compound word is formed by joining \"rain + bow\"?",
+    "option1": "raincoat",
+    "option2": "sunbow",
+    "option3": "raindrop",
+    "option4": "rainbow",
+    "ans": 4,
+    "definition": "'Rain' + 'bow' makes 'rainbow', the colorful arc seen after rain."
+  },
+  {
+    "question": "Which compound word is formed by joining \"tooth + brush\"?",
+    "option1": "toothpaste",
+    "option2": "toothbrush",
+    "option3": "hairbrush",
+    "option4": "toothpick",
+    "ans": 2,
+    "definition": "'Tooth' + 'brush' makes 'toothbrush'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"back + pack\"?",
+    "option1": "backpack",
+    "option2": "bookbag",
+    "option3": "backyard",
+    "option4": "lunchbox",
+    "ans": 1,
+    "definition": "'Back' + 'pack' makes 'backpack', a bag carried on your back."
+  },
+  {
+    "question": "Which compound word is formed by joining \"star + fish\"?",
+    "option1": "seahorse",
+    "option2": "starfish",
+    "option3": "goldfish",
+    "option4": "jellyfish",
+    "ans": 2,
+    "definition": "'Star' + 'fish' forms 'starfish', an ocean animal shaped like a star."
+  },
+  {
+    "question": "Which compound word is formed by joining \"jelly + fish\"?",
+    "option1": "jellyfish",
+    "option2": "catfish",
+    "option3": "starfish",
+    "option4": "shellfish",
+    "ans": 1,
+    "definition": "'Jelly' + 'fish' forms 'jellyfish'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"play + ground\"?",
+    "option1": "playground",
+    "option2": "classroom",
+    "option3": "backyard",
+    "option4": "playhouse",
+    "ans": 1,
+    "definition": "'Play' + 'ground' makes 'playground'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"class + room\"?",
+    "option1": "hallway",
+    "option2": "playroom",
+    "option3": "classroom",
+    "option4": "bedroom",
+    "ans": 3,
+    "definition": "'Class' + 'room' makes 'classroom'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"note + book\"?",
+    "option1": "notebook",
+    "option2": "storybook",
+    "option3": "bookmark",
+    "option4": "textbook",
+    "ans": 1,
+    "definition": "'Note' + 'book' forms 'notebook'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"pan + cake\"?",
+    "option1": "cheesecake",
+    "option2": "shortcake",
+    "option3": "pancake",
+    "option4": "cupcake",
+    "ans": 3,
+    "definition": "'Pan' + 'cake' makes 'pancake', cooked in a flat pan."
+  },
+  {
+    "question": "Which compound word is formed by joining \"cup + cake\"?",
+    "option1": "cupcake",
+    "option2": "birthday cake",
+    "option3": "teacup",
+    "option4": "pancake",
+    "ans": 1,
+    "definition": "'Cup' + 'cake' forms 'cupcake'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"water + melon\"?",
+    "option1": "muskmelon",
+    "option2": "watermelon",
+    "option3": "waterfall",
+    "option4": "waterlily",
+    "ans": 2,
+    "definition": "'Water' + 'melon' makes 'watermelon', a juicy summer fruit."
+  },
+  {
+    "question": "Which compound word is formed by joining \"lady + bug\"?",
+    "option1": "grasshopper",
+    "option2": "firefly",
+    "option3": "ladybug",
+    "option4": "dragonfly",
+    "ans": 3,
+    "definition": "'Lady' + 'bug' forms 'ladybug', a small red beetle with spots."
+  },
+  {
+    "question": "Which compound word is formed by joining \"grass + hopper\"?",
+    "option1": "ladybug",
+    "option2": "grasshopper",
+    "option3": "treehopper",
+    "option4": "greenhouse",
+    "ans": 2,
+    "definition": "'Grass' + 'hopper' forms 'grasshopper'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"fire + fly\"?",
+    "option1": "campfire",
+    "option2": "butterfly",
+    "option3": "firefly",
+    "option4": "dragonfly",
+    "ans": 3,
+    "definition": "'Fire' + 'fly' makes 'firefly', an insect that glows at night."
+  },
+  {
+    "question": "Which compound word is formed by joining \"moon + light\"?",
+    "option1": "flashlight",
+    "option2": "starlight",
+    "option3": "sunlight",
+    "option4": "moonlight",
+    "ans": 4,
+    "definition": "'Moon' + 'light' makes 'moonlight'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"water + fall\"?",
+    "option1": "waterfront",
+    "option2": "snowfall",
+    "option3": "rainfall",
+    "option4": "waterfall",
+    "ans": 4,
+    "definition": "'Water' + 'fall' makes 'waterfall'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"snow + ball\"?",
+    "option1": "snowflake",
+    "option2": "snowfall",
+    "option3": "snowball",
+    "option4": "snowman",
+    "ans": 3,
+    "definition": "'Snow' + 'ball' forms 'snowball'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"tree + house\"?",
+    "option1": "greenhouse",
+    "option2": "birdhouse",
+    "option3": "doghouse",
+    "option4": "treehouse",
+    "ans": 4,
+    "definition": "'Tree' + 'house' makes 'treehouse'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"bird + house\"?",
+    "option1": "treehouse",
+    "option2": "birdbath",
+    "option3": "birdhouse",
+    "option4": "doghouse",
+    "ans": 3,
+    "definition": "'Bird' + 'house' makes 'birdhouse'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"rain + coat\"?",
+    "option1": "rainbow",
+    "option2": "raincoat",
+    "option3": "overcoat",
+    "option4": "raindrop",
+    "ans": 2,
+    "definition": "'Rain' + 'coat' makes 'raincoat'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"sun + glasses\"?",
+    "option1": "sunshine",
+    "option2": "sunscreen",
+    "option3": "sunglasses",
+    "option4": "eyeglasses",
+    "ans": 3,
+    "definition": "'Sun' + 'glasses' forms 'sunglasses'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"pop + corn\"?",
+    "option1": "popcorn",
+    "option2": "cornmeal",
+    "option3": "sweetcorn",
+    "option4": "corncob",
+    "ans": 1,
+    "definition": "'Pop' + 'corn' forms 'popcorn'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"foot + ball\"?",
+    "option1": "baseball",
+    "option2": "basketball",
+    "option3": "footprint",
+    "option4": "football",
+    "ans": 4,
+    "definition": "'Foot' + 'ball' forms 'football'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"bed + room\"?",
+    "option1": "bathroom",
+    "option2": "bedtime",
+    "option3": "classroom",
+    "option4": "bedroom",
+    "ans": 4,
+    "definition": "'Bed' + 'room' makes 'bedroom'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"sand + box\"?",
+    "option1": "sandbox",
+    "option2": "sandcastle",
+    "option3": "lunchbox",
+    "option4": "mailbox",
+    "ans": 1,
+    "definition": "'Sand' + 'box' makes 'sandbox'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"mail + box\"?",
+    "option1": "mailman",
+    "option2": "mailbox",
+    "option3": "toolbox",
+    "option4": "sandbox",
+    "ans": 2,
+    "definition": "'Mail' + 'box' makes 'mailbox'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"book + mark\"?",
+    "option1": "notebook",
+    "option2": "bookworm",
+    "option3": "bookmark",
+    "option4": "bookshelf",
+    "ans": 3,
+    "definition": "'Book' + 'mark' makes 'bookmark'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"flash + light\"?",
+    "option1": "daylight",
+    "option2": "sunlight",
+    "option3": "moonlight",
+    "option4": "flashlight",
+    "ans": 4,
+    "definition": "'Flash' + 'light' makes 'flashlight'."
+  },
+  {
+    "question": "Which compound word is formed by joining \"key + board\"?",
+    "option1": "blackboard",
+    "option2": "skateboards",
+    "option3": "keyboard",
+    "option4": "whiteboard",
+    "ans": 3,
+    "definition": "'Key' + 'board' makes 'keyboard'."
+  },
+  {
+    "question": "Choose the correct homophone: \"The students hung ___ paintings on the bulletin board.\"",
+    "option1": "theirs",
+    "option2": "they're",
+    "option3": "their",
+    "option4": "there",
+    "ans": 3,
+    "definition": "'Their' shows ownership—the paintings belong to the students."
+  },
+  {
+    "question": "Choose the correct homophone: \"Put the wet umbrellas over ___ by the door.\"",
+    "option1": "there",
+    "option2": "they",
+    "option3": "their",
+    "option4": "they're",
+    "ans": 1,
+    "definition": "'There' refers to a place."
+  },
+  {
+    "question": "Choose the correct homophone: \"I ate ___ much birthday cake and now I am full!\"",
+    "option1": "too",
+    "option2": "tow",
+    "option3": "two",
+    "option4": "to",
+    "ans": 1,
+    "definition": "'Too' means 'excessively' or 'also'."
+  },
+  {
+    "question": "Choose the correct homophone: \"We spotted ___ colorful toucans in the rainforest.\"",
+    "option1": "toe",
+    "option2": "too",
+    "option3": "two",
+    "option4": "to",
+    "ans": 3,
+    "definition": "'Two' is the number 2."
+  },
+  {
+    "question": "Choose the correct homophone: \"Please walk ___ the front office quietly.\"",
+    "option1": "to",
+    "option2": "tew",
+    "option3": "too",
+    "option4": "two",
+    "ans": 1,
+    "definition": "'To' shows direction toward a place."
+  },
+  {
+    "question": "Choose the correct homophone: \"Did you ___ the owl hooting in the pine tree?\"",
+    "option1": "here",
+    "option2": "hare",
+    "option3": "hear",
+    "option4": "hair",
+    "ans": 3,
+    "definition": "'Hear' uses your ears; remember 'h-EAR'."
+  },
+  {
+    "question": "Choose the correct homophone: \"Come right ___ and look at this shiny beetle!\"",
+    "option1": "hare",
+    "option2": "hear",
+    "option3": "here",
+    "option4": "hair",
+    "ans": 3,
+    "definition": "'Here' means in this spot."
+  },
+  {
+    "question": "Choose the correct homophone: \"We sailed across the calm blue ___.\"",
+    "option1": "she",
+    "option2": "sea",
+    "option3": "see",
+    "option4": "cee",
+    "ans": 2,
+    "definition": "'Sea' is a large body of salt water."
+  },
+  {
+    "question": "Choose the correct homophone: \"Can you ___ the tiny bird perched on that branch?\"",
+    "option1": "seed",
+    "option2": "see",
+    "option3": "sea",
+    "option4": "she",
+    "ans": 2,
+    "definition": "'See' means to look with your eyes."
+  },
+  {
+    "question": "Choose the correct homophone: \"We need two cups of ___ to bake the loaves of bread.\"",
+    "option1": "flow",
+    "option2": "floor",
+    "option3": "flower",
+    "option4": "flour",
+    "ans": 4,
+    "definition": "'Flour' is the powder used in baking; 'flower' blooms in a garden."
+  },
+  {
+    "question": "Choose the correct homophone: \"A yellow bee landed on the purple ___.\"",
+    "option1": "flew",
+    "option2": "floor",
+    "option3": "flour",
+    "option4": "flower",
+    "ans": 4,
+    "definition": "A 'flower' is the colorful blossom of a plant."
+  },
+  {
+    "question": "Choose the correct homophone: \"The brave ___ wore shining armor.\"",
+    "option1": "knight",
+    "option2": "nite",
+    "option3": "night",
+    "option4": "knit",
+    "ans": 1,
+    "definition": "A 'knight' (with silent 'k') is a medieval warrior."
+  },
+  {
+    "question": "Choose the correct homophone: \"Stars twinkle brightly in the dark ___ sky.\"",
+    "option1": "night",
+    "option2": "neat",
+    "option3": "knit",
+    "option4": "knight",
+    "ans": 1,
+    "definition": "'Night' is the dark time between sunset and sunrise."
+  },
+  {
+    "question": "Choose the correct homophone: \"Please ___ your name neatly at the top of the page.\"",
+    "option1": "wright",
+    "option2": "right",
+    "option3": "write",
+    "option4": "rite",
+    "ans": 3,
+    "definition": "'Write' means to put letters or words on paper."
+  },
+  {
+    "question": "Choose the correct homophone: \"Turn ___ at the traffic light to reach the park.\"",
+    "option1": "wright",
+    "option2": "right",
+    "option3": "write",
+    "option4": "rite",
+    "ans": 2,
+    "definition": "'Right' is the direction opposite left (or means correct)."
+  },
+  {
+    "question": "Choose the correct homophone: \"I ate a sweet, juicy ___ for my afternoon snack.\"",
+    "option1": "pair",
+    "option2": "pear",
+    "option3": "pare",
+    "option4": "pier",
+    "ans": 2,
+    "definition": "A 'pear' is a green or yellow fruit."
+  },
+  {
+    "question": "Choose the correct homophone: \"She bought a new ___ of running shoes.\"",
+    "option1": "pear",
+    "option2": "pare",
+    "option3": "pair",
+    "option4": "pier",
+    "ans": 3,
+    "definition": "A 'pair' is a matching set of two things."
+  },
+  {
+    "question": "Choose the correct homophone: \"Please pass me a ___ of warm apple pie.\"",
+    "option1": "pace",
+    "option2": "peace",
+    "option3": "piece",
+    "option4": "peas",
+    "ans": 3,
+    "definition": "A 'piece' is a portion or slice; remember 'a PIEce of pie'!"
+  },
+  {
+    "question": "Choose the correct homophone: \"The quiet park was filled with ___ and calm.\"",
+    "option1": "piece",
+    "option2": "peas",
+    "option3": "peel",
+    "option4": "peace",
+    "ans": 4,
+    "definition": "'Peace' means quiet harmony without fighting."
+  },
+  {
+    "question": "Choose the correct homophone: \"The happy puppy wagged its fluffy ___.\"",
+    "option1": "tale",
+    "option2": "tall",
+    "option3": "tail",
+    "option4": "tell",
+    "ans": 3,
+    "definition": "A 'tail' grows at the back of an animal; a 'tale' is a story."
+  },
+  {
+    "question": "Choose the correct homophone: \"Grandpa told us an exciting fairy ___ before bedtime.\"",
+    "option1": "tile",
+    "option2": "tail",
+    "option3": "tale",
+    "option4": "tall",
+    "ans": 3,
+    "definition": "A 'tale' is an imaginary story."
+  },
+  {
+    "question": "Choose the correct homophone: \"There are seven days in one ___.\"",
+    "option1": "wake",
+    "option2": "week",
+    "option3": "weak",
+    "option4": "wick",
+    "ans": 2,
+    "definition": "A 'week' is seven days; 'weak' means not strong."
+  },
+  {
+    "question": "Choose the correct homophone: \"Let's ___ at the library entrance at three o'clock.\"",
+    "option1": "mete",
+    "option2": "mitt",
+    "option3": "meet",
+    "option4": "meat",
+    "ans": 3,
+    "definition": "'Meet' means to get together with someone."
+  },
+  {
+    "question": "Choose the correct homophone: \"A gentle breeze pushed our boat's white ___.\"",
+    "option1": "sale",
+    "option2": "seal",
+    "option3": "sail",
+    "option4": "soil",
+    "ans": 3,
+    "definition": "A 'sail' catches the wind on a boat."
+  },
+  {
+    "question": "Choose the correct homophone: \"My new ___ backpack matches the ocean.\"",
+    "option1": "blue",
+    "option2": "blur",
+    "option3": "blow",
+    "option4": "blew",
+    "ans": 1,
+    "definition": "'Blue' is the color; 'blew' is the past tense of blow."
+  },
+  {
+    "question": "Choose the correct homophone: \"The strong autumn wind ___ the yellow leaves across the yard.\"",
+    "option1": "blew",
+    "option2": "glue",
+    "option3": "blow",
+    "option4": "blue",
+    "ans": 1,
+    "definition": "'Blew' is the past tense of 'blow'."
+  },
+  {
+    "question": "Choose the correct homophone: \"I ___ how to tie my shoelaces when I was five.\"",
+    "option1": "new",
+    "option2": "gnu",
+    "option3": "now",
+    "option4": "knew",
+    "ans": 4,
+    "definition": "'Knew' is the past tense of 'know'."
+  },
+  {
+    "question": "Choose the correct homophone: \"Look at my shiny ___ watercolor paint set!\"",
+    "option1": "knew",
+    "option2": "new",
+    "option3": "no",
+    "option4": "gnu",
+    "ans": 2,
+    "definition": "'New' means brand new or recently made."
+  },
+  {
+    "question": "Choose the correct homophone: \"The squirrel climbed through a tiny ___ in the fence.\"",
+    "option1": "hole",
+    "option2": "whole",
+    "option3": "hold",
+    "option4": "hall",
+    "ans": 1,
+    "definition": "A 'hole' is an opening; 'whole' means complete or entire."
+  },
+  {
+    "question": "Choose the correct homophone: \"He ate the ___ apple except for the core!\"",
+    "option1": "hole",
+    "option2": "hall",
+    "option3": "whoa",
+    "option4": "whole",
+    "ans": 4,
+    "definition": "'Whole' means all of something, the entire piece."
+  },
+  {
+    "question": "What does the vocabulary word \"curious\" mean?",
+    "option1": "refusing to share",
+    "option2": "very sleepy",
+    "option3": "afraid of the dark",
+    "option4": "eager to learn or know more",
+    "ans": 4,
+    "definition": "Being 'curious' means wanting to explore, ask questions, and learn new things."
+  },
+  {
+    "question": "What does the vocabulary word \"generous\" mean?",
+    "option1": "selfish and greedy",
+    "option2": "loud and noisy",
+    "option3": "tiny and weak",
+    "option4": "happy to share and give to others",
+    "ans": 4,
+    "definition": "A 'generous' person gladly shares what they have with others."
+  },
+  {
+    "question": "What does the vocabulary word \"fragile\" mean?",
+    "option1": "easily broken or damaged",
+    "option2": "very heavy",
+    "option3": "as hard as steel",
+    "option4": "brightly colored",
+    "ans": 1,
+    "definition": "'Fragile' things, like glass ornaments or eggshells, must be handled gently."
+  },
+  {
+    "question": "What does the vocabulary word \"nocturnal\" mean?",
+    "option1": "active mostly at night",
+    "option2": "living underwater",
+    "option3": "eating only plants",
+    "option4": "sleeping all winter",
+    "ans": 1,
+    "definition": "'Nocturnal' animals like owls and bats wake up at night and sleep by day."
+  },
+  {
+    "question": "What does the vocabulary word \"enormous\" mean?",
+    "option1": "too small to see",
+    "option2": "extremely large or huge",
+    "option3": "fast as lightning",
+    "option4": "quiet as a mouse",
+    "ans": 2,
+    "definition": "'Enormous' means huge—bigger than ordinary size."
+  },
+  {
+    "question": "What does the vocabulary word \"cautious\" mean?",
+    "option1": "always running fast",
+    "option2": "forgetting everything",
+    "option3": "acting without thinking",
+    "option4": "very careful to avoid danger",
+    "ans": 4,
+    "definition": "Being 'cautious' means looking both ways and staying safe."
+  },
+  {
+    "question": "What does the vocabulary word \"hibernate\" mean?",
+    "option1": "to build a bird nest",
+    "option2": "to hunt in packs",
+    "option3": "to fly south for summer",
+    "option4": "to spend the winter in a deep sleep",
+    "ans": 4,
+    "definition": "Bears and hedgehogs 'hibernate' to save energy when winter food is scarce."
+  },
+  {
+    "question": "What does the vocabulary word \"migrate\" mean?",
+    "option1": "to store acorns in trees",
+    "option2": "to dig underground tunnels",
+    "option3": "to change skin color",
+    "option4": "to travel from one region to another each season",
+    "ans": 4,
+    "definition": "Many birds and monarch butterflies 'migrate' to warmer places before winter."
+  },
+  {
+    "question": "What does the vocabulary word \"habitat\" mean?",
+    "option1": "the natural home of an animal or plant",
+    "option2": "a type of winter coat",
+    "option3": "a game played indoors",
+    "option4": "a tool for measuring rain",
+    "ans": 1,
+    "definition": "A 'habitat' provides food, water, and shelter—like a pond for a frog."
+  },
+  {
+    "question": "What does the vocabulary word \"telescope\" mean?",
+    "option1": "a device for checking heartbeats",
+    "option2": "a tool for measuring temperature",
+    "option3": "an instrument used to see distant stars and planets",
+    "option4": "a machine that prints books",
+    "ans": 3,
+    "definition": "Astronomers look through a 'telescope' to view objects far away in space."
+  },
+  {
+    "question": "What does the vocabulary word \"fossil\" mean?",
+    "option1": "a freshly picked leaf",
+    "option2": "a puddle of rainwater",
+    "option3": "the preserved trace or bone of an ancient living thing",
+    "option4": "a brand-new toy",
+    "ans": 3,
+    "definition": "'Fossils' in rock give scientists clues about dinosaurs and ancient life."
+  },
+  {
+    "question": "What does the vocabulary word \"volunteer\" mean?",
+    "option1": "a person who offers to help without getting paid",
+    "option2": "someone who breaks rules",
+    "option3": "a person who buys groceries",
+    "option4": "a sleepy passenger",
+    "ans": 1,
+    "definition": "A 'volunteer' freely gives their time to help others or their community."
+  },
+  {
+    "question": "What does the vocabulary word \"disguise\" mean?",
+    "option1": "a loud whistle",
+    "option2": "a trophy for winning",
+    "option3": "something worn to hide who you really are",
+    "option4": "a type of breakfast",
+    "ans": 3,
+    "definition": "A 'disguise' changes how someone looks—like a mask or costume."
+  },
+  {
+    "question": "What does the vocabulary word \"grateful\" mean?",
+    "option1": "feeling thankful for something good",
+    "option2": "feeling bored and grumpy",
+    "option3": "feeling very cold",
+    "option4": "wanting more toys",
+    "ans": 1,
+    "definition": "When you say 'thank you' from the heart, you feel 'grateful'."
+  },
+  {
+    "question": "What does the vocabulary word \"determined\" mean?",
+    "option1": "having made a firm decision not to give up",
+    "option2": "unsure what to choose",
+    "option3": "always daydreaming",
+    "option4": "ready to quit quickly",
+    "ans": 1,
+    "definition": "A 'determined' kid keeps trying even when a puzzle is tricky."
+  },
+  {
+    "question": "What does the vocabulary word \"honest\" mean?",
+    "option1": "always late",
+    "option2": "truthful and fair, never lying or cheating",
+    "option3": "easily scared",
+    "option4": "tricky and sneaky",
+    "ans": 2,
+    "definition": "An 'honest' person tells the truth even when it is hard."
+  },
+  {
+    "question": "What does the vocabulary word \"patient\" mean?",
+    "option1": "dropping things",
+    "option2": "rushing ahead of everyone",
+    "option3": "shouting loudly",
+    "option4": "able to wait calmly without getting upset",
+    "ans": 4,
+    "definition": "Being 'patient' means waiting your turn calmly."
+  },
+  {
+    "question": "What does the vocabulary word \"ancient\" mean?",
+    "option1": "found in a fridge",
+    "option2": "very old, from thousands of years ago",
+    "option3": "made yesterday",
+    "option4": "shiny and plastic",
+    "ans": 2,
+    "definition": "The pyramids of Egypt are 'ancient' structures built thousands of years ago."
+  },
+  {
+    "question": "What does the vocabulary word \"vanished\" mean?",
+    "option1": "grew twice as big",
+    "option2": "disappeared suddenly out of sight",
+    "option3": "painted bright red",
+    "option4": "arrived on time",
+    "ans": 2,
+    "definition": "When the magician waved her wand, the coin 'vanished'."
+  },
+  {
+    "question": "What does the vocabulary word \"creative\" mean?",
+    "option1": "copying someone else",
+    "option2": "sleeping all day",
+    "option3": "hiding under beds",
+    "option4": "good at imagining and making new things",
+    "ans": 4,
+    "definition": "A 'creative' mind invents stories, drawings, songs, or clever solutions."
+  },
+  {
+    "question": "What does the vocabulary word \"harvest\" mean?",
+    "option1": "to build a tall fence",
+    "option2": "to water dry grass",
+    "option3": "to plant tiny seeds",
+    "option4": "to gather ripe crops from fields or gardens",
+    "ans": 4,
+    "definition": "Farmers 'harvest' wheat, corn, and apples when they are ripe."
+  },
+  {
+    "question": "What does the vocabulary word \"shelter\" mean?",
+    "option1": "a bowl of soup",
+    "option2": "a strong gust of wind",
+    "option3": "a safe place that protects from weather or danger",
+    "option4": "a pair of scissors",
+    "ans": 3,
+    "definition": "A tent, a burrow, or a house can serve as 'shelter' from rain and cold."
+  },
+  {
+    "question": "What does the vocabulary word \"rescue\" mean?",
+    "option1": "to hide a lost toy",
+    "option2": "to race down a hill",
+    "option3": "to ignore a cry for help",
+    "option4": "to save someone or something from danger",
+    "ans": 4,
+    "definition": "Firefighters 'rescue' people and pets from dangerous situations."
+  },
+  {
+    "question": "What does the vocabulary word \"journey\" mean?",
+    "option1": "a short nap",
+    "option2": "a loud sneeze",
+    "option3": "a math equation",
+    "option4": "a trip from one place to another",
+    "ans": 4,
+    "definition": "Traveling across mountains or across a country is a 'journey'."
+  },
+  {
+    "question": "What does the vocabulary word \"brilliant\" mean?",
+    "option1": "dull and boring",
+    "option2": "very bright, shining, or extremely smart",
+    "option3": "slow and sleepy",
+    "option4": "dim and muddy",
+    "ans": 2,
+    "definition": "'Brilliant' can describe shining sunlight or a very clever idea."
+  },
+  {
+    "question": "What does the vocabulary word \"energetic\" mean?",
+    "option1": "full of pep, strength, and lively motion",
+    "option2": "quiet and still",
+    "option3": "too tired to move",
+    "option4": "afraid to jump",
+    "ans": 1,
+    "definition": "Puppies are 'energetic' when they bounce around ready to play."
+  },
+  {
+    "question": "What does the vocabulary word \"polite\" mean?",
+    "option1": "pushing in line",
+    "option2": "talking with a full mouth",
+    "option3": "showing good manners and respect for others",
+    "option4": "slamming doors",
+    "ans": 3,
+    "definition": "Saying 'please' and 'thank you' is 'polite'."
+  },
+  {
+    "question": "What does the vocabulary word \"passenger\" mean?",
+    "option1": "the owner of a bicycle shop",
+    "option2": "someone riding in a car, bus, train, or plane who is not driving",
+    "option3": "the pilot of a jet",
+    "option4": "a traffic signal",
+    "ans": 2,
+    "definition": "If you sit in the back seat while Mom drives, you are a 'passenger'."
+  },
+  {
+    "question": "What does the vocabulary word \"orbit\" mean?",
+    "option1": "a deep ocean trench",
+    "option2": "the curved path a planet or moon takes around a larger body",
+    "option3": "a loud explosion",
+    "option4": "a rocky mountain peak",
+    "ans": 2,
+    "definition": "Earth travels in an 'orbit' around the Sun once every year."
+  },
+  {
+    "question": "What does the vocabulary word \"recycle\" mean?",
+    "option1": "to turn used materials like paper or plastic into new products",
+    "option2": "to bury old toys",
+    "option3": "to throw trash in a river",
+    "option4": "to burn fallen leaves",
+    "ans": 1,
+    "definition": "When we 'recycle' cans and bottles, they can be made into useful new items."
+  },
+  {
+    "question": "What does the vocabulary word \"whisper\" mean?",
+    "option1": "to yell across a field",
+    "option2": "to clap your hands",
+    "option3": "to sing into a microphone",
+    "option4": "to speak very softly using your breath",
+    "ans": 4,
+    "definition": "In a quiet library, we 'whisper' so we don't disturb readers."
+  },
+  {
+    "question": "What does the vocabulary word \"celebrate\" mean?",
+    "option1": "to complain about chores",
+    "option2": "to cancel a party",
+    "option3": "to forget a birthday",
+    "option4": "to do something special and joyful for an important event",
+    "ans": 4,
+    "definition": "Families 'celebrate' birthdays, holidays, and achievements together."
+  },
+  {
+    "question": "What does the vocabulary word \"treasure\" mean?",
+    "option1": "worthless garbage",
+    "option2": "a rainy Monday",
+    "option3": "a broken shoelace",
+    "option4": "a collection of valuable things or something deeply loved",
+    "ans": 4,
+    "definition": "A chest of gold or cherished family memories can be a 'treasure'."
+  },
+  {
+    "question": "What does the vocabulary word \"gravity\" mean?",
+    "option1": "the sound of thunder",
+    "option2": "the heat inside an oven",
+    "option3": "the invisible force that pulls objects toward Earth",
+    "option4": "the light from a lamp",
+    "ans": 3,
+    "definition": "'Gravity' keeps our feet on the ground and makes dropped apples fall."
+  },
+  {
+    "question": "What does the vocabulary word \"adventure\" mean?",
+    "option1": "staring at a wall",
+    "option2": "washing dirty dishes",
+    "option3": "an exciting, unusual experience or exploration",
+    "option4": "waiting in traffic",
+    "ans": 3,
+    "definition": "Exploring a new forest trail or sailing a boat can be a great 'adventure'."
+  }
+]

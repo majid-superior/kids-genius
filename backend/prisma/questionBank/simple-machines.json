@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What is a force in physics?",
+    "option1": "A type of bright light",
+    "option2": "A chemical element",
+    "option3": "A push or a pull acting on an object",
+    "option4": "A silent sound wave",
+    "ans": 3,
+    "definition": "Every force is either a push or a pull that can start, stop, speed up, slow down, or turn an object."
+  },
+  {
+    "question": "Which force pulls every dropped apple, ball, and raindrop toward the center of Earth?",
+    "option1": "Static electricity",
+    "option2": "Friction",
+    "option3": "Magnetism",
+    "option4": "Gravity",
+    "ans": 4,
+    "definition": "Gravity is the invisible pulling force between objects with mass; Earth's gravity pulls everything downward toward its center."
+  },
+  {
+    "question": "Which force slows down a rolling soccer ball across thick grass and eventually stops it?",
+    "option1": "Light reflection",
+    "option2": "Friction",
+    "option3": "Buoyancy",
+    "option4": "Gravity pulling upward",
+    "ans": 2,
+    "definition": "Friction is a rubbing force between surfaces moving against each other that opposes motion and slows objects down."
+  },
+  {
+    "question": "Why do icy sidewalks make people slip much more easily than rough concrete sidewalks?",
+    "option1": "Smooth ice creates very little friction under your shoes",
+    "option2": "Ice turns off Earth's gravity",
+    "option3": "Ice pushes feet forward with air",
+    "option4": "Concrete acts like a magnet on sneakers",
+    "ans": 1,
+    "definition": "Rough concrete grips your shoe soles with high friction, whereas smooth wet ice has very low friction."
+  },
+  {
+    "question": "Why do mechanics put grease or oil on bicycle chains and door hinges?",
+    "option1": "To turn the chain into plastic",
+    "option2": "To make metal magnetic",
+    "option3": "To reduce friction so metal parts slide smoothly and wear out less",
+    "option4": "To increase friction and stop the wheels",
+    "ans": 3,
+    "definition": "Lubricants like oil and grease coat moving surfaces, cutting down rubbing friction and heat."
+  },
+  {
+    "question": "What happens when you rub your palms together fast on a chilly morning?",
+    "option1": "Friction turns your motion energy into heat, warming your hands",
+    "option2": "Your palms freeze colder",
+    "option3": "Friction makes your hands lighter",
+    "option4": "Gravity turns into electricity",
+    "ans": 1,
+    "definition": "Friction between rubbing surfaces converts kinetic (motion) energy into thermal (heat) energy."
+  },
+  {
+    "question": "What is the main job of ANY simple machine?",
+    "option1": "To create energy out of nothing",
+    "option2": "To run on gasoline and batteries",
+    "option3": "To destroy gravity completely",
+    "option4": "To make work easier by changing the size or direction of a force",
+    "ans": 4,
+    "definition": "Simple machines have few or no moving parts and help us lift, split, fasten, or move loads with less effort."
+  },
+  {
+    "question": "How many classic simple machines are taught in science?",
+    "option1": "Three (solid, liquid, gas)",
+    "option2": "Six (lever, pulley, wheel and axle, inclined plane, wedge, screw)",
+    "option3": "Ten (including computers and radios)",
+    "option4": "Two (battery and wire)",
+    "ans": 2,
+    "definition": "The six classical simple machines are the lever, wheel and axle, pulley, inclined plane, wedge, and screw."
+  },
+  {
+    "question": "In science, what is 'work' when you push a shopping cart across a store?",
+    "option1": "Using a force to move an object over a distance",
+    "option2": "Thinking quietly at a desk",
+    "option3": "Holding a heavy backpack completely still",
+    "option4": "Sleeping after school",
+    "ans": 1,
+    "definition": "Scientific work happens only when a force moves an object in the direction of the force."
+  },
+  {
+    "question": "What is the fixed turning point (pivot) that a lever rests and balances on?",
+    "option1": "Axle",
+    "option2": "Fulcrum",
+    "option3": "Wedge",
+    "option4": "Thread",
+    "ans": 2,
+    "definition": "A lever is a stiff bar that pivots around a fixed point called the fulcrum."
+  },
+  {
+    "question": "On a playground seesaw, where is the fulcrum located?",
+    "option1": "Inside the handlebars",
+    "option2": "At the very top of the slide",
+    "option3": "In the middle between the two riders",
+    "option4": "Under only one seat at the far end",
+    "ans": 3,
+    "definition": "A seesaw is a first-class lever with the fulcrum right in the center between the effort and the load."
+  },
+  {
+    "question": "If a heavier adult and a lighter child want to balance on a seesaw, where should the heavier adult sit?",
+    "option1": "At the very outer tip of the board",
+    "option2": "Off the seesaw completely",
+    "option3": "Standing behind the child",
+    "option4": "Closer to the center fulcrum",
+    "ans": 4,
+    "definition": "Moving the heavier weight closer to the fulcrum reduces its turning force so a lighter rider farther out can balance it."
+  },
+  {
+    "question": "When using a crowbar or seesaw to lift a heavy rock, where should you place the fulcrum to use the LEAST effort?",
+    "option1": "As close to the heavy rock (load) as possible",
+    "option2": "On top of the rock",
+    "option3": "As far from the rock as possible",
+    "option4": "Right under your own hands",
+    "ans": 1,
+    "definition": "A longer effort arm and shorter load arm multiply your pushing force, making the heavy rock easier to lift."
+  },
+  {
+    "question": "Which class of lever has the FULCRUM in the middle, like a pair of scissors or seesaw?",
+    "option1": "Third-class lever",
+    "option2": "Second-class lever",
+    "option3": "First-class lever",
+    "option4": "Fourth-class lever",
+    "ans": 3,
+    "definition": "In a first-class lever, the fulcrum sits between the effort and the load (examples: seesaw, crowbar, scissors)."
+  },
+  {
+    "question": "Which class of lever has the LOAD in the middle between the fulcrum and effort, like a wheelbarrow or nutcracker?",
+    "option1": "Zero-class lever",
+    "option2": "Second-class lever",
+    "option3": "First-class lever",
+    "option4": "Third-class lever",
+    "ans": 2,
+    "definition": "In a wheelbarrow, the wheel is the fulcrum at the front, the dirt load sits in the middle, and you lift at the handles."
+  },
+  {
+    "question": "Which class of lever has the EFFORT in the middle between the fulcrum and load, like tweezers, a broom, or your forearm?",
+    "option1": "Inclined lever",
+    "option2": "Second-class lever",
+    "option3": "First-class lever",
+    "option4": "Third-class lever",
+    "ans": 4,
+    "definition": "Tweezers, brooms, and fishing rods are third-class levers—they trade extra force for greater speed and distance at the tip."
+  },
+  {
+    "question": "Why does a wheelbarrow make carrying heavy bricks much easier than carrying them in your arms?",
+    "option1": "Its wheel reduces ground friction and its lever design shares the weight at the axle",
+    "option2": "It turns bricks into lighter foam",
+    "option3": "It makes bricks weigh zero kilograms",
+    "option4": "It uses invisible magnets in the dirt",
+    "ans": 1,
+    "definition": "A wheelbarrow combines two simple machines: a second-class lever and a wheel and axle!"
+  },
+  {
+    "question": "What is a pulley made of?",
+    "option1": "A sharp metal triangle",
+    "option2": "A grooved wheel with a rope, belt, or cable running around it",
+    "option3": "A slanted wooden board",
+    "option4": "A spiral nail",
+    "ans": 2,
+    "definition": "A pulley uses a grooved wheel and rope to lift loads or change the direction of your pull."
+  },
+  {
+    "question": "How does a single fixed pulley at the top of a flagpole help you raise a flag?",
+    "option1": "It cuts the weight of the flag in half",
+    "option2": "It uses electricity from the pole",
+    "option3": "It changes the direction of your force so you pull DOWN to make the flag go UP",
+    "option4": "It shrinks the rope automatically",
+    "ans": 3,
+    "definition": "Pulling downward lets you use your body weight comfortably while lifting the flag upward."
+  },
+  {
+    "question": "How does a movable pulley (or a multi-pulley block and tackle) help lift a heavy engine?",
+    "option1": "It makes the rope disappear",
+    "option2": "It freezes the engine in midair",
+    "option3": "It turns gravity sideways",
+    "option4": "Multiple rope sections share the weight, so you pull with much less force over a longer rope distance",
+    "ans": 4,
+    "definition": "Adding pulleys splits the load across supporting ropes, multiplying your lifting force while requiring you to pull more rope."
+  },
+  {
+    "question": "Which simple machine helps construction cranes lift giant steel beams high into the sky?",
+    "option1": "Pencil sharpener",
+    "option2": "Wedge",
+    "option3": "Pulley system",
+    "option4": "Seesaw",
+    "ans": 3,
+    "definition": "Cranes use strong cables and pulley wheels (sheaves) to lift heavy loads safely with controlled force."
+  },
+  {
+    "question": "How does an inclined plane (ramp) make loading a heavy box into a moving truck easier?",
+    "option1": "It drops the truck lower underground",
+    "option2": "You push with less force over a longer gentle distance instead of lifting straight up",
+    "option3": "It cancels all friction completely",
+    "option4": "It makes the box smaller",
+    "ans": 2,
+    "definition": "An inclined plane spreads the work of raising an object over a longer slanted path, reducing the force needed at each step."
+  },
+  {
+    "question": "Which ramp is easier to walk or roll a wheelchair up: a long gentle ramp or a short steep ramp?",
+    "option1": "A short steep ramp",
+    "option2": "A vertical ladder",
+    "option3": "Both feel identical",
+    "option4": "A long gentle ramp",
+    "ans": 4,
+    "definition": "A gentler slope increases the distance slightly and lowers the push force needed to climb to the same height."
+  },
+  {
+    "question": "Why do roads going up steep mountains wind back and forth in switchbacks instead of going straight up?",
+    "option1": "Winding roads act like gentle inclined planes so cars can climb safely with less force",
+    "option2": "Because steering wheels cannot go straight",
+    "option3": "To make trips take longer on purpose",
+    "option4": "To avoid sunlight on tires",
+    "ans": 1,
+    "definition": "Mountain switchbacks flatten the slope, acting as a long inclined plane for vehicles and hikers."
+  },
+  {
+    "question": "What is a wedge?",
+    "option1": "A rope over a pulley",
+    "option2": "Two inclined planes placed back-to-back that taper to a sharp edge to split or cut things",
+    "option3": "A wheel spinning on a rod",
+    "option4": "A flat table with four legs",
+    "ans": 2,
+    "definition": "A wedge pushes downward force outward to the sides—perfect for splitting wood (axe), slicing food (knife), or holding doors (doorstop)."
+  },
+  {
+    "question": "Which parts of your own body act like built-in wedges when you bite into a crisp apple?",
+    "option1": "Your sharp front teeth (incisors)",
+    "option2": "Your elbows",
+    "option3": "Your kneecaps",
+    "option4": "Your ears",
+    "ans": 1,
+    "definition": "Front incisor teeth are shaped like tiny wedges that slice cleanly into food when you bite."
+  },
+  {
+    "question": "Which simple machine is actually an inclined plane wrapped in a spiral around a cylinder?",
+    "option1": "Wheel and axle",
+    "option2": "Lever",
+    "option3": "Screw",
+    "option4": "Pulley",
+    "ans": 3,
+    "definition": "Look closely at a screw or jar lid—the spiral ridges (threads) form a continuous inclined plane wrapped around a post!"
+  },
+  {
+    "question": "How does a screw hold two pieces of wood together much more tightly than a smooth nail?",
+    "option1": "Screws are softer than paper",
+    "option2": "Screws are magnetized to wood",
+    "option3": "Screws melt the wood into glue",
+    "option4": "Its spiral threads grip deep into the wood fibers",
+    "ans": 4,
+    "definition": "The helical threads bite into wood and create huge gripping friction so the screw does not slide straight back out."
+  },
+  {
+    "question": "What happens when you twist the screw-top lid onto a peanut butter jar?",
+    "option1": "The jar lid turns into a pulley",
+    "option2": "Air pushes the lid upward",
+    "option3": "Turning motion becomes downward clamping force, sealing the lid tightly",
+    "option4": "The glass turns into rubber",
+    "ans": 3,
+    "definition": "Jar lids have screw threads that pull the cap down tightly against the rim as you turn it."
+  },
+  {
+    "question": "What is a wheel and axle?",
+    "option1": "A larger wheel attached firmly to a smaller central shaft (axle) so both turn together",
+    "option2": "A rope tied to a brick",
+    "option3": "A slanted plank on stairs",
+    "option4": "Two sharp blades hinged together",
+    "ans": 1,
+    "definition": "Turning the large outer wheel a wider circle produces a stronger turning force at the smaller inner axle."
+  },
+  {
+    "question": "Why is it much easier to open a door by turning a round doorknob than by trying to twist the thin metal shaft inside?",
+    "option1": "Doorknobs contain small batteries",
+    "option2": "Thin shafts are glued shut",
+    "option3": "Doorknobs repel gravity",
+    "option4": "The wide doorknob acts as a wheel, multiplying the turning force on the thin axle",
+    "ans": 4,
+    "definition": "The doorknob's larger radius gives you mechanical advantage over the smaller inner spindle (axle)."
+  },
+  {
+    "question": "How does a screwdriver act as a wheel and axle?",
+    "option1": "The shaft spins without the handle",
+    "option2": "Your hand turns the wide handle (wheel), which twists the thin metal shaft (axle) with greater force",
+    "option3": "The tip splits wood like a ramp",
+    "option4": "The handle slides straight like a pulley",
+    "ans": 2,
+    "definition": "A wide screwdriver handle multiplies your twisting force on the thin blade turning the screw."
+  },
+  {
+    "question": "What are gears?",
+    "option1": "Sharp knives used for chopping",
+    "option2": "Wheels with teeth around their edges that lock together to transfer spinning motion and force",
+    "option3": "Flat wooden ramps with stairs",
+    "option4": "Heavy chains hung on walls",
+    "ans": 2,
+    "definition": "Meshing gear teeth prevent slipping and let one turning wheel drive another at a chosen speed and direction."
+  },
+  {
+    "question": "If Gear A turns CLOCKWISE and meshes directly with Gear B next to it, which way does Gear B turn?",
+    "option1": "Counterclockwise (the opposite direction)",
+    "option2": "It locks and never moves",
+    "option3": "Up and down only",
+    "option4": "Clockwise (the same direction)",
+    "ans": 1,
+    "definition": "When two meshed gears push against each other's teeth, they always spin in opposite directions."
+  },
+  {
+    "question": "If a LARGE gear with 40 teeth drives a SMALL gear with 10 teeth, what happens to the small gear?",
+    "option1": "Both gears stop moving",
+    "option2": "The small gear spins 4 times slower",
+    "option3": "The small gear spins 4 times faster than the large gear",
+    "option4": "The small gear shrinks",
+    "ans": 3,
+    "definition": "One turn of a 40-tooth gear pushes 40 teeth past the mesh, spinning a 10-tooth gear 4 full turns!"
+  },
+  {
+    "question": "What is a compound machine?",
+    "option1": "A machine only found in chemistry labs",
+    "option2": "A broken lever",
+    "option3": "A machine that uses zero moving parts",
+    "option4": "A machine made by combining two or more simple machines working together",
+    "ans": 4,
+    "definition": "Everyday tools like scissors, bicycles, wheelbarrows, and can openers combine several simple machines."
+  },
+  {
+    "question": "Which TWO simple machines work together in a pair of scissors?",
+    "option1": "Two levers (handles) and two wedges (sharp blades)",
+    "option2": "Two screws and a wheel",
+    "option3": "A pulley and an inclined plane",
+    "option4": "A gear and a ramp",
+    "ans": 1,
+    "definition": "Scissors pivot at a center screw fulcrum like first-class levers, while their sharp blades slice paper like wedges."
+  },
+  {
+    "question": "Which simple machines can you find on a normal bicycle?",
+    "option1": "Only a single wooden wedge",
+    "option2": "No simple machines at all",
+    "option3": "Wheels and axles, levers (brakes/pedals), gears/pulley-like chain drive, and screws",
+    "option4": "Only an inclined plane",
+    "ans": 3,
+    "definition": "A bicycle is a fantastic compound machine packing wheels & axles, levers, gears, and screws together!"
+  },
+  {
+    "question": "Why do heavy dump trucks and sports cars have grooved rubber treads on their tires?",
+    "option1": "To make tires silent in mud",
+    "option2": "To float on lakes",
+    "option3": "To eliminate all friction on wet roads",
+    "option4": "To grip the road with friction and channel water away so tires do not skid",
+    "ans": 4,
+    "definition": "Tire treads increase grip and push rain aside so rubber keeps high friction against the pavement."
+  },
+  {
+    "question": "Why do skiers wax the bottoms of their skis?",
+    "option1": "To make skis heavier",
+    "option2": "To reduce friction with the snow so they glide faster",
+    "option3": "To turn snow into mud",
+    "option4": "To stick tightly to snowbanks",
+    "ans": 2,
+    "definition": "Smooth ski wax lowers sliding friction between the ski base and snow crystals."
+  },
+  {
+    "question": "What kind of force opposes a falling skydiver when a parachute opens wide?",
+    "option1": "Nuclear pull",
+    "option2": "Air resistance (a type of fluid friction)",
+    "option3": "Magnetic repulsion",
+    "option4": "Static cling",
+    "ans": 2,
+    "definition": "Air resistance pushes upward against the wide parachute canopy, slowing the skydiver safely down."
+  },
+  {
+    "question": "Why is a rolling suitcase with wheels much easier to move across an airport than dragging a flat box?",
+    "option1": "Airports have tilted magnetic floors",
+    "option2": "Wheels erase the weight inside the suitcase",
+    "option3": "Sliding boxes attract gravity",
+    "option4": "Rolling friction is much smaller than sliding friction",
+    "ans": 4,
+    "definition": "Wheels roll over tiny bumps instead of scraping across them, dramatically reducing friction."
+  },
+  {
+    "question": "What unit do scientists use to measure the strength of a force?",
+    "option1": "Watt (W)",
+    "option2": "Degree Celsius (°C)",
+    "option3": "Newton (N)",
+    "option4": "Liter (L)",
+    "ans": 3,
+    "definition": "Force is measured in Newtons (N), named in honor of scientist Sir Isaac Newton."
+  },
+  {
+    "question": "What tool in a science classroom uses a stretchy spring to measure pulling force in Newtons?",
+    "option1": "Spring scale",
+    "option2": "Thermometer",
+    "option3": "Compass",
+    "option4": "Graduated cylinder",
+    "ans": 1,
+    "definition": "A spring scale stretches farther when pulled harder, showing the force directly in Newtons."
+  },
+  {
+    "question": "What happens to a stationary soccer ball if balanced equal forces push on it from opposite sides at the same time?",
+    "option1": "It turns inside out",
+    "option2": "It shoots straight upward",
+    "option3": "It stays still because the forces cancel each other out",
+    "option4": "It rolls twice as fast",
+    "ans": 3,
+    "definition": "Balanced forces have zero net force, so an object at rest stays at rest."
+  },
+  {
+    "question": "In a game of tug-of-war, when does the ribbon in the middle start moving toward one team?",
+    "option1": "When gravity stops",
+    "option2": "When both teams pull with the exact same force",
+    "option3": "When nobody holds the rope",
+    "option4": "When unbalanced forces occur—one team pulls harder than the other",
+    "ans": 4,
+    "definition": "Unbalanced forces cause an object to accelerate and move in the direction of the stronger net force."
+  },
+  {
+    "question": "What is inertia?",
+    "option1": "The sticky glue on tape",
+    "option2": "An object's tendency to keep doing what it is already doing—staying still or keeping moving—unless a force changes it",
+    "option3": "The heat inside a campfire",
+    "option4": "The pitch of a drum",
+    "ans": 2,
+    "definition": "Newton's First Law describes inertia: still objects stay still and moving objects keep moving unless acted on by an outside force."
+  },
+  {
+    "question": "Why should you always wear a seatbelt in a moving car?",
+    "option1": "If the car stops suddenly, your inertia keeps your body moving forward unless the seatbelt holds you safely",
+    "option2": "Seatbelts make the engine burn less fuel",
+    "option3": "Seatbelts increase radio volume",
+    "option4": "Seatbelts stop tires from spinning",
+    "ans": 1,
+    "definition": "Because of inertia, a sudden stop throws unbuckled passengers forward—a seatbelt provides the safe stopping force."
+  },
+  {
+    "question": "Which simple machine is a doorstop wedge doing when pushed under a wooden door?",
+    "option1": "Lifting the roof upward",
+    "option2": "Spinning the hinges like a motor",
+    "option3": "Pulling the door closed with ropes",
+    "option4": "Using friction and its slanted wedge shape to jam tightly and hold the door open",
+    "ans": 4,
+    "definition": "A doorstop is a wedge that squeezes tightly between the door bottom and floor so friction holds the door in place."
+  },
+  {
+    "question": "Which simple machine helps you raise and lower mini-blinds on a classroom window?",
+    "option1": "Pulley",
+    "option2": "Wedge",
+    "option3": "Screw",
+    "option4": "Inclined plane",
+    "ans": 1,
+    "definition": "Pulling down on the blind cord runs over tiny pulleys at the top to lift the slats up."
+  },
+  {
+    "question": "Which simple machine is a playground slide?",
+    "option1": "Pulley",
+    "option2": "Inclined plane",
+    "option3": "Lever",
+    "option4": "Screw",
+    "ans": 2,
+    "definition": "A slide is a smooth inclined plane that lets gravity glide you safely down from top to bottom."
+  },
+  {
+    "question": "Which simple machine is an axe head used for chopping logs?",
+    "option1": "Wheel and axle",
+    "option2": "Screw",
+    "option3": "Wedge",
+    "option4": "Pulley",
+    "ans": 3,
+    "definition": "The sharp tapered head of an axe is a wedge that pushes wood fibers apart as it drives downward."
+  },
+  {
+    "question": "Which simple machine is the steering wheel of a school bus?",
+    "option1": "Pulley",
+    "option2": "Inclined plane",
+    "option3": "Wheel and axle",
+    "option4": "Wedge",
+    "ans": 3,
+    "definition": "Turning the wide steering wheel rotates the steering shaft (axle) to turn the bus wheels easily."
+  },
+  {
+    "question": "Which simple machine is a spiral staircase winding around a central pole?",
+    "option1": "First-class lever",
+    "option2": "Screw (a spiral inclined plane)",
+    "option3": "Wedge",
+    "option4": "Fixed pulley",
+    "ans": 2,
+    "definition": "A spiral staircase winds upward around a column just like the spiral ramp of a screw."
+  },
+  {
+    "question": "Which simple machine is a bottle opener lifting a metal soda cap?",
+    "option1": "Lever (second-class lever)",
+    "option2": "Wheel and axle",
+    "option3": "Pulley",
+    "option4": "Inclined plane",
+    "ans": 1,
+    "definition": "The tip rests on top of the cap as the fulcrum, the crimped edge under the cap is the load, and your hand pulls the handle."
+  },
+  {
+    "question": "Which simple machine is the metal tip of a pushpin or sewing needle?",
+    "option1": "Pulley",
+    "option2": "Gear",
+    "option3": "Wheel and axle",
+    "option4": "Wedge",
+    "ans": 4,
+    "definition": "A needle or pin tapers to a sharp point—a tiny wedge that parts cloth or cork fibers easily."
+  },
+  {
+    "question": "Why does a claw hammer make pulling a bent nail out of a board much easier than yanking with bare fingers?",
+    "option1": "The hammer acts like a slide",
+    "option2": "The rubber grip magnetizes the nail",
+    "option3": "The hammer melts the wood slightly",
+    "option4": "The curved hammer head acts as a fulcrum for a lever, multiplying your pulling force",
+    "ans": 4,
+    "definition": "Pivoting the hammer head on the wood creates a strong first-class lever with a long handle."
+  },
+  {
+    "question": "When you turn the crank on a manual wall-mounted pencil sharpener, which simple machine are you mainly using?",
+    "option1": "A seesaw lever",
+    "option2": "A doorstop",
+    "option3": "Wheel and axle (plus spiral wedge blades inside)",
+    "option4": "A flagpole pulley",
+    "ans": 3,
+    "definition": "Your hand swings the crank in a big circle (wheel) to turn the sharpening shaft (axle) inside."
+  },
+  {
+    "question": "In an old-fashioned water well, how does a crank handle attached to a roller bring up a heavy bucket?",
+    "option1": "It uses an inclined ramp underwater",
+    "option2": "It combines a wheel and axle (crank) with a rope pulley action",
+    "option3": "It freezes water into ice cubes",
+    "option4": "It uses static electricity",
+    "ans": 2,
+    "definition": "Turning the wide crank handle winds rope tightly around the thinner wooden cylinder axle to raise the bucket."
+  },
+  {
+    "question": "Why do bicycles have different-sized gears near the pedals and rear wheel?",
+    "option1": "To let riders trade pedaling speed for climbing power on hills",
+    "option2": "To replace the brakes",
+    "option3": "To change the color of the frame",
+    "option4": "To make the tires look decorative",
+    "ans": 1,
+    "definition": "Shifting to a gear that gives more pedal turns per wheel turn makes steep hills much easier to climb."
+  },
+  {
+    "question": "What does 'mechanical advantage' mean for a simple machine?",
+    "option1": "How many times the machine multiplies the force you put in",
+    "option2": "How expensive the machine costs in a store",
+    "option3": "How loud the machine sounds",
+    "option4": "How many batteries it holds",
+    "ans": 1,
+    "definition": "If a lever or pulley lets you lift a 100 N box using only 25 N of effort, its mechanical advantage is 4."
+  },
+  {
+    "question": "If a ramp gives you mechanical advantage so you push with HALF the force, what must increase in exchange?",
+    "option1": "The gravity on Earth",
+    "option2": "The distance you push the object",
+    "option3": "The weight of the object",
+    "option4": "The size of the box",
+    "ans": 2,
+    "definition": "Simple machines never create free work—reducing your force means pushing or pulling over a longer distance."
+  },
+  {
+    "question": "What kind of lever is your forearm when you lift a water bottle by bending your elbow?",
+    "option1": "Wheel and axle",
+    "option2": "First-class lever",
+    "option3": "Second-class lever",
+    "option4": "Third-class lever (elbow is fulcrum, bicep pulls in the middle, bottle is the load at your hand)",
+    "ans": 4,
+    "definition": "Your bicep muscle attaches just in front of your elbow joint, pulling in the middle to move your hand quickly."
+  },
+  {
+    "question": "What kind of lever are you using when you stand up on your tiptoes?",
+    "option1": "Screw",
+    "option2": "Third-class lever",
+    "option3": "Second-class lever (toes are fulcrum, body weight is in the middle, calf muscles pull up at the heel)",
+    "option4": "Pulley",
+    "ans": 3,
+    "definition": "Rising onto your toes puts the ball of your foot as the fulcrum, your body weight as the load, and calf muscle pull at the heel."
+  },
+  {
+    "question": "How do ball bearings inside skateboard wheels and fidget spinners help them spin so long?",
+    "option1": "They blow compressed air sideways",
+    "option2": "Smooth steel balls roll instead of scraping, greatly reducing friction",
+    "option3": "They magnetize the sidewalk",
+    "option4": "They hold batteries inside",
+    "ans": 2,
+    "definition": "Ball bearings replace sliding friction between the wheel and axle with smooth rolling motion."
+  },
+  {
+    "question": "What happens to a falling feather vs. a bowling ball in a giant vacuum tube with NO air inside?",
+    "option1": "The feather floats upward forever",
+    "option2": "The bowling ball falls ten times faster",
+    "option3": "Neither object moves at all",
+    "option4": "Both fall at the exact same speed and land together",
+    "ans": 4,
+    "definition": "Without air resistance slowing the feather, gravity accelerates all objects at the same rate regardless of mass!"
+  },
+  {
+    "question": "Why does a crumpled ball of paper fall faster in your classroom than a flat sheet of the same paper?",
+    "option1": "Flat paper has negative gravity",
+    "option2": "Crumpling makes paper weigh more",
+    "option3": "The crumpled ball pushes against much less air resistance",
+    "option4": "Crumpled paper is magnetic",
+    "ans": 3,
+    "definition": "Both weigh the same, but the flat sheet catches a wide cushion of air underneath it, increasing air resistance."
+  },
+  {
+    "question": "What simple machine is the base of an ordinary light bulb that twists into a socket?",
+    "option1": "Screw",
+    "option2": "Pulley",
+    "option3": "Seesaw",
+    "option4": "Wedge",
+    "ans": 1,
+    "definition": "The spiral metal ridges on a standard bulb base act like a screw, twisting securely into the lamp socket."
+  },
+  {
+    "question": "Which simple machine helps a farmer's metal plow slice open packed soil?",
+    "option1": "Wheel and axle",
+    "option2": "Pulley",
+    "option3": "Screw",
+    "option4": "Wedge",
+    "ans": 4,
+    "definition": "The pointed blade of a plow is a wedge that splits and turns soil aside."
+  },
+  {
+    "question": "Which simple machine is a ship's bow (pointed front) similar to as it parts ocean water?",
+    "option1": "Wedge",
+    "option2": "Screw",
+    "option3": "Pulley",
+    "option4": "Lever",
+    "ans": 1,
+    "definition": "The V-shaped bow acts like a wedge, slicing smoothly through water instead of slamming flat against waves."
+  },
+  {
+    "question": "How does a C-clamp or bench vise hold wood tightly on a workbench?",
+    "option1": "Magnets stick to the wood",
+    "option2": "A screw turns inside it to apply strong squeezing force",
+    "option3": "A spring pulley drops weights on it",
+    "option4": "Air suction pulls the table",
+    "ans": 2,
+    "definition": "Turning the handle rotates a screw thread that presses the jaws tightly together."
+  },
+  {
+    "question": "Which simple machine is the rolling pin used to flatten pizza dough?",
+    "option1": "Wedge",
+    "option2": "Pulley",
+    "option3": "Wheel and axle",
+    "option4": "Screw",
+    "ans": 3,
+    "definition": "The wide wooden roller spins smoothly around the inner axle handles you hold."
+  },
+  {
+    "question": "Which simple machine is a pair of tweezers picking up a tiny bead?",
+    "option1": "Inclined plane",
+    "option2": "Lever (a pair of third-class levers)",
+    "option3": "Wheel and axle",
+    "option4": "Pulley",
+    "ans": 2,
+    "definition": "The joined back end is the fulcrum, your fingers squeeze effort in the middle, and the tips hold the bead."
+  },
+  {
+    "question": "What happens if you grease the handle of a heavy suitcase instead of the wheels?",
+    "option1": "Your hands slip because you lowered friction where you NEED grip!",
+    "option2": "The suitcase gets lighter",
+    "option3": "The wheels spin twice as fast",
+    "option4": "The zipper opens itself",
+    "ans": 1,
+    "definition": "Friction is helpful where we need grip—like shoe soles, brakes, and handles—and unhelpful where parts slide inside machines."
+  },
+  {
+    "question": "Where do bicycle hand brakes USE friction on purpose to keep riders safe?",
+    "option1": "Air shoots out of the pedals",
+    "option2": "Oil drips onto the tires",
+    "option3": "Rubber brake pads squeeze against the spinning wheel rim",
+    "option4": "Magnets pull the handlebars up",
+    "ans": 3,
+    "definition": "Squeezing the brake lever presses high-friction pads against the rim, turning motion into heat and stopping the bike."
+  },
+  {
+    "question": "Which simple machine is a skateboard ramp at a park?",
+    "option1": "Screw",
+    "option2": "Wedge",
+    "option3": "Pulley",
+    "option4": "Inclined plane",
+    "ans": 4,
+    "definition": "A ramp is an inclined plane connecting lower and higher ground smoothly."
+  },
+  {
+    "question": "Why does a long wrench loosen a stuck bolt much easier than a short wrench?",
+    "option1": "Short wrenches spin backward",
+    "option2": "Long wrenches heat up the bolt",
+    "option3": "A longer handle increases your lever arm, multiplying your turning force",
+    "option4": "Long wrenches are always magnetized",
+    "ans": 3,
+    "definition": "Applying force farther from the pivot (bolt) produces greater torque (turning power)."
+  },
+  {
+    "question": "What is the turning force produced by a wrench or lever called in physics?",
+    "option1": "Torque",
+    "option2": "Voltage",
+    "option3": "Pitch",
+    "option4": "Density",
+    "ans": 1,
+    "definition": "Torque measures how strongly a force twists or rotates an object around a pivot point."
+  },
+  {
+    "question": "Which simple machine is an escalator at a shopping mall most closely related to?",
+    "option1": "A corkscrew",
+    "option2": "A sharp wedge",
+    "option3": "A seesaw lever",
+    "option4": "Inclined plane (with moving steps driven by gears and chains)",
+    "ans": 4,
+    "definition": "An escalator moves passengers steadily up a slanted inclined plane from one floor to the next."
+  },
+  {
+    "question": "Why are ship propellers and airplane propellers shaped with twisted blades?",
+    "option1": "They work as static magnets",
+    "option2": "They act like rotating screws pushing through water or air",
+    "option3": "They stop friction completely",
+    "option4": "They act like flat seesaws",
+    "ans": 2,
+    "definition": "Propellers have angled blades arranged like a screw thread, pulling a boat or plane forward as they spin."
+  },
+  {
+    "question": "What happens when a book sits still on top of a flat desk?",
+    "option1": "Gravity pulls it down and the desk pushes up with an equal supporting force",
+    "option2": "Only magnetism holds it there",
+    "option3": "Gravity pushes it sideways",
+    "option4": "No forces act on the book at all",
+    "ans": 1,
+    "definition": "Balanced forces keep the book still: Earth's downward gravity equals the desk's upward normal force."
+  },
+  {
+    "question": "Which surface would let a toy car roll the FARTHEST after one gentle push?",
+    "option1": "Thick fluffy carpet",
+    "option2": "Gravel driveway",
+    "option3": "Deep sandbox sand",
+    "option4": "Smooth polished tile floor",
+    "ans": 4,
+    "definition": "Smooth tile creates the least rolling friction, so the car keeps moving much farther before stopping."
+  },
+  {
+    "question": "What simple machine is inside a hand-cranked eggbeater to make the beaters spin fast?",
+    "option1": "Doorstop blocks",
+    "option2": "Inclined ramps",
+    "option3": "Gears (along with a wheel-and-axle crank)",
+    "option4": "Wedges and screws",
+    "ans": 3,
+    "definition": "A large crank gear turns smaller gears attached to the beaters, making them whirl around rapidly."
+  },
+  {
+    "question": "Why does a sharp knife cut a tomato easily while a dull butter knife squishes it?",
+    "option1": "Sharp knives melt tomato skin",
+    "option2": "A sharp edge concentrates all your pushing force onto a tiny area like a thin wedge",
+    "option3": "Sharp knives weigh ten kilograms",
+    "option4": "Dull knives are made of rubber",
+    "ans": 2,
+    "definition": "A narrower wedge edge focuses force into high pressure, slicing cleanly through food."
+  },
+  {
+    "question": "What simple machine is the sloped gangplank used to walk onto a boat or load cargo?",
+    "option1": "Screw",
+    "option2": "Pulley",
+    "option3": "Inclined plane",
+    "option4": "First-class lever",
+    "ans": 3,
+    "definition": "A gangplank is a slanted board—an inclined plane—bridging the dock and the boat."
+  },
+  {
+    "question": "Why do mountain climbers and rock climbers dust their hands with chalk?",
+    "option1": "To attract iron inside rocks",
+    "option2": "To decrease gravity",
+    "option3": "To make their hands slippery like ice",
+    "option4": "To dry sweat and INCREASE friction so their fingers do not slip off rock holds",
+    "ans": 4,
+    "definition": "Dry chalk absorbs moisture and boosts friction between skin and rock for a safer grip."
+  },
+  {
+    "question": "What happens when you push a swing in the playground at just the right moment each time?",
+    "option1": "Friction pushes you higher",
+    "option2": "Repeated pushes add energy and make the swing go higher",
+    "option3": "The chains shrink shorter",
+    "option4": "Gravity reverses direction",
+    "ans": 2,
+    "definition": "Adding small pushes in rhythm transfers extra kinetic and potential energy into the swinging motion."
+  },
+  {
+    "question": "What simple machine is a wooden or plastic ramp leading up to a front porch?",
+    "option1": "Inclined plane",
+    "option2": "Gear",
+    "option3": "Pulley",
+    "option4": "Wedge",
+    "ans": 1,
+    "definition": "Porch ramps are inclined planes that make entry accessible for wheelchairs, strollers, and carts."
+  },
+  {
+    "question": "Which of these is a compound machine found in almost every school desk or classroom?",
+    "option1": "A wooden block",
+    "option2": "A glass marble",
+    "option3": "A stapler (lever + wedge staples)",
+    "option4": "A rubber eraser",
+    "ans": 3,
+    "definition": "A stapler uses a lever arm you press down plus sharp wedge-pointed metal staples that pierce paper."
+  },
+  {
+    "question": "In a mechanical analog wall clock, what transfers the steady ticking motion from one hand to another?",
+    "option1": "Meshing gears of different sizes",
+    "option2": "Doorstops",
+    "option3": "Tiny water pumps",
+    "option4": "Inclined ramps",
+    "ans": 1,
+    "definition": "Precision gear ratios let one gear spin 60 times faster (seconds) than another (minutes), and 12 times faster than the hour hand."
+  },
+  {
+    "question": "If three gears sit in a row (Gear 1 -> Gear 2 -> Gear 3) and Gear 1 spins clockwise, which way does Gear 3 spin?",
+    "option1": "Counterclockwise",
+    "option2": "Clockwise (the same direction as Gear 1)",
+    "option3": "It locks up",
+    "option4": "Back and forth only",
+    "ans": 2,
+    "definition": "Gear 2 reverses Gear 1 (counterclockwise), and Gear 3 reverses Gear 2 right back to clockwise!"
+  },
+  {
+    "question": "What is an 'idler gear' placed between two other gears?",
+    "option1": "A broken gear with no teeth",
+    "option2": "A wedge under a wheel",
+    "option3": "A rubber tire for bicycles",
+    "option4": "A middle gear used to make the first and third gears spin in the same direction",
+    "ans": 4,
+    "definition": "Adding an idler gear reverses direction once more so input and output gears rotate the same way."
+  },
+  {
+    "question": "Why do heavy dump trucks use thick steel jackscrews or hydraulic cylinders to tip their beds up?",
+    "option1": "To reduce tire rubber",
+    "option2": "To multiply a small engine force into enough lifting power to raise tons of gravel",
+    "option3": "To stop gravity on the truck",
+    "option4": "To turn gravel into dust",
+    "ans": 2,
+    "definition": "Mechanical and hydraulic lifting systems give huge mechanical advantage for heavy construction work."
+  },
+  {
+    "question": "Which simple machines combine inside a handheld rotary can opener?",
+    "option1": "Only a flagpole pulley",
+    "option2": "None—it uses magnets",
+    "option3": "Only an inclined plane",
+    "option4": "Wheel and axle (crank), gears, lever (handles), and wedge (cutting wheel)",
+    "ans": 4,
+    "definition": "A rotary can opener is a classic compound machine combining four simple machines at once!"
+  },
+  {
+    "question": "Why do soccer players wear cleats (shoes with studs on the soles) on grassy fields?",
+    "option1": "To dig into turf and increase friction so players can sprint and turn without slipping",
+    "option2": "To glide like ice skates",
+    "option3": "To make shoes lighter than air",
+    "option4": "To bounce ten meters high",
+    "ans": 1,
+    "definition": "Cleats boost traction (friction) on grass and mud during quick starts and stops."
+  },
+  {
+    "question": "What happens if you try to push a heavy wooden crate across sandpaper vs. across smooth waxed wood?",
+    "option1": "It is easier on sandpaper because grit rolls like wheels",
+    "option2": "Both take zero force",
+    "option3": "It takes much more force on sandpaper because rough bumps create high friction",
+    "option4": "Sandpaper deletes gravity",
+    "ans": 3,
+    "definition": "Microscopic peaks and valleys on rough surfaces catch against each other, increasing sliding friction."
+  },
+  {
+    "question": "Why are submarines, speedboats, and dolphins all shaped smoothly and pointed at the front?",
+    "option1": "Flat walls swim faster underwater",
+    "option2": "Streamlined shapes cut through water smoothly with much less water resistance (drag)",
+    "option3": "Pointed fronts increase drag to slow down",
+    "option4": "Streamlined shapes float into space",
+    "ans": 2,
+    "definition": "Streamlining reduces fluid friction (drag) in water and air, saving energy and boosting speed."
+  },
+  {
+    "question": "What happens to your MASS if you travel from Earth to the Moon?",
+    "option1": "Your mass stays the exact same, even though your weight becomes six times smaller",
+    "option2": "Your atoms vanish",
+    "option3": "Your mass becomes six times bigger",
+    "option4": "Your mass shrinks to zero",
+    "ans": 1,
+    "definition": "Mass measures how much matter is in you (constant everywhere), while weight is gravity's pull on that mass."
+  },
+  {
+    "question": "Why can astronauts jump much higher on the Moon than on Earth?",
+    "option1": "The Moon has strong upward magnets",
+    "option2": "Moon dust pushes people upward",
+    "option3": "The Moon has about one-sixth of Earth's gravity pulling them back down",
+    "option4": "Spacesuits are filled with helium",
+    "ans": 3,
+    "definition": "Because the Moon has less mass than Earth, its gravitational pull is much weaker."
+  },
+  {
+    "question": "Which simple machine do you use when lifting a spoonful of soup from a bowl to your mouth?",
+    "option1": "Inclined plane",
+    "option2": "Pulley",
+    "option3": "Screw",
+    "option4": "Lever (your hand and arm pivot at the elbow and wrist)",
+    "ans": 4,
+    "definition": "Your spoon and forearm work together as a third-class lever moving food smoothly upward."
+  },
+  {
+    "question": "What simple machine is the sloped roof of a house designed like so rain and snow slide right off?",
+    "option1": "Inclined plane",
+    "option2": "Wheel and axle",
+    "option3": "Screw",
+    "option4": "Pulley",
+    "ans": 1,
+    "definition": "A slanted roof acts like two inclined planes meeting at a ridge so water and snow slide downward easily."
+  },
+  {
+    "question": "Why does a long-handled pair of garden loppers cut thick tree branches much easier than short kitchen scissors?",
+    "option1": "Short scissors have no fulcrum",
+    "option2": "Tree branches soften near plastic",
+    "option3": "Long handles use batteries",
+    "option4": "Long handles give a huge lever arm, multiplying your squeezing force at the short blades",
+    "ans": 4,
+    "definition": "A long effort arm pushing a short load arm near the fulcrum creates powerful cutting leverage."
+  },
+  {
+    "question": "Which simple machine helps hold up a window washer's hanging scaffold outside a tall building?",
+    "option1": "Screw",
+    "option2": "Seesaw",
+    "option3": "Pulley system",
+    "option4": "Wedge",
+    "ans": 3,
+    "definition": "Strong ropes and multi-wheel pulleys let window washers raise and lower platforms safely along skyscrapers."
+  },
+  {
+    "question": "Why do bowling lanes coat the wooden boards with a thin layer of smooth oil?",
+    "option1": "To make pins magnetic",
+    "option2": "To reduce friction so heavy bowling balls glide fast down the lane",
+    "option3": "To stop balls halfway down the lane",
+    "option4": "To increase friction and heat",
+    "ans": 2,
+    "definition": "Lane oil reduces sliding friction, letting bowlers spin and roll balls smoothly toward the pins."
+  },
+  {
+    "question": "When you tighten a nut onto a threaded metal bolt with a wrench, which TWO simple machines are working together?",
+    "option1": "A pulley and a ramp",
+    "option2": "A lever (wrench) and a screw (threaded bolt)",
+    "option3": "A gear and a slide",
+    "option4": "Two wedges",
+    "ans": 2,
+    "definition": "The long wrench multiplies your turning force like a lever while the bolt's spiral screw threads pull tightly."
+  },
+  {
+    "question": "Why are skateboards, bikes, and scooters much easier to ride on paved asphalt than on thick beach sand?",
+    "option1": "Asphalt pushes wheels from behind",
+    "option2": "Sand magnetizes rubber wheels",
+    "option3": "Soft sand sinks under the wheels and creates huge rolling friction",
+    "option4": "Asphalt has zero gravity",
+    "ans": 3,
+    "definition": "Hard smooth pavement keeps wheel contact tiny, whereas soft sand deforms and drags heavily against wheels."
+  },
+  {
+    "question": "Which part of a wheelbarrow is the fulcrum?",
+    "option1": "The middle dirt bucket",
+    "option2": "The rider's shoes",
+    "option3": "The back handles",
+    "option4": "The front wheel and axle touching the ground",
+    "ans": 4,
+    "definition": "When you lift the handles, the whole wheelbarrow pivots around the front wheel's axle."
+  },
+  {
+    "question": "What happens if you try to spin a heavy merry-go-round by pushing right near its center pole instead of at its outer rim?",
+    "option1": "It feels much harder to spin because you shortened your lever arm",
+    "option2": "It turns the opposite way",
+    "option3": "It spins twice as fast",
+    "option4": "It lifts off the ground",
+    "ans": 1,
+    "definition": "Pushing at the outer edge gives maximum distance from the pivot, producing much greater turning torque."
+  },
+  {
+    "question": "Which simple machine is built into the spiral metal cap of a reusable aluminum water bottle?",
+    "option1": "Screw",
+    "option2": "Wedge",
+    "option3": "Pulley",
+    "option4": "Inclined ramp",
+    "ans": 1,
+    "definition": "Twisting the bottle cap engages spiral screw threads that clamp the rubber seal tightly against leaks."
+  },
+  {
+    "question": "How does a wedge-shaped rubber doorstop keep working even when someone gently nudges the door?",
+    "option1": "A hidden magnet snaps onto the carpet",
+    "option2": "The rubber freezes the door",
+    "option3": "The nudge squeezes the slanted wedge tighter under the door, increasing friction against the floor",
+    "option4": "Gravity turns sideways",
+    "ans": 3,
+    "definition": "Any push toward closing drives the door further up the tiny wedge slope, clamping it tighter!"
+  },
+  {
+    "question": "What simple machine is a boat's rudder wheel connected to its steering drum?",
+    "option1": "Screw",
+    "option2": "Wheel and axle",
+    "option3": "Wedge",
+    "option4": "Inclined plane",
+    "ans": 2,
+    "definition": "Turning the ship's wide spoked wheel turns a smaller central axle drum to swing the rudder."
+  },
+  {
+    "question": "Why do heavy-duty moving boxes often sit on a flat rolling cart (dolly) with four caster wheels?",
+    "option1": "Dollies use battery motors inside",
+    "option2": "Cardboard repels tile floors",
+    "option3": "Caster wheels make boxes weightless",
+    "option4": "Wheels swap heavy sliding friction for easy rolling motion",
+    "ans": 4,
+    "definition": "Putting a heavy couch or box stack on wheels lets one person roll it smoothly across floors."
+  },
+  {
+    "question": "Which force keeps planets orbiting around the Sun instead of flying straight off into deep space?",
+    "option1": "Air resistance",
+    "option2": "Gravity",
+    "option3": "Friction",
+    "option4": "Static electricity",
+    "ans": 2,
+    "definition": "The Sun's immense gravitational pull bends planets' straight-line motion into steady orbits."
+  },
+  {
+    "question": "What kind of friction acts between two touching objects that are NOT moving yet, like a heavy sofa before it begins to slide?",
+    "option1": "Static friction",
+    "option2": "Rolling friction",
+    "option3": "Fluid friction",
+    "option4": "Air drag",
+    "ans": 1,
+    "definition": "Static friction holds stationary objects in place—once you push hard enough to break it free, sliding friction takes over."
+  },
+  {
+    "question": "Which of the six simple machines best describes a seesaw?",
+    "option1": "Pulley",
+    "option2": "Wheel and axle",
+    "option3": "Lever",
+    "option4": "Wedge",
+    "ans": 3,
+    "definition": "A seesaw works as a lever—it pivots on a central fulcrum so two riders balance or lift each other."
+  },
+  {
+    "question": "How does a seesaw make work easier as a lever?",
+    "option1": "It pivots near the tip to pry heavy boards or nails loose with extra force",
+    "option2": "It creates a long snowy slant down a mountainside",
+    "option3": "It loops rope over a grooved wheel at the top to change pull direction",
+    "option4": "It pivots on a central fulcrum so two riders balance or lift each other",
+    "ans": 4,
+    "definition": "During a playground balance board, a seesaw pivots on a central fulcrum so two riders balance or lift each other."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a seesaw?",
+    "option1": "A playground balance board",
+    "option2": "Opening a bedroom door",
+    "option3": "Hauling soil in a garden",
+    "option4": "Picking up a tiny splinter or craft bead",
+    "ans": 1,
+    "definition": "A seesaw is a lever handy for a playground balance board."
+  },
+  {
+    "question": "Which of the six simple machines best describes a flagpole rope wheel?",
+    "option1": "Lever",
+    "option2": "Wedge",
+    "option3": "Pulley",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A flagpole rope wheel works as a pulley—it loops rope over a grooved wheel at the top to change pull direction."
+  },
+  {
+    "question": "How does a flagpole rope wheel make work easier as a pulley?",
+    "option1": "It pivots at your top hand while your lower hand sweeps the bristles far",
+    "option2": "It loops rope over a grooved wheel at the top to change pull direction",
+    "option3": "It multiplies hand turning force on the central steering column",
+    "option4": "It cuts and lifts wood shavings up spiral flutes as it spins",
+    "ans": 2,
+    "definition": "During raising a school flag from the ground, a flagpole rope wheel loops rope over a grooved wheel at the top to change pull direction."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a flagpole rope wheel?",
+    "option1": "Propping open a classroom door",
+    "option2": "Cutting construction paper in art class",
+    "option3": "Casting a fishing line into a pond",
+    "option4": "Raising a school flag from the ground",
+    "ans": 4,
+    "definition": "A flagpole rope wheel is a pulley handy for raising a school flag from the ground."
+  },
+  {
+    "question": "Which of the six simple machines best describes a wheelchair ramp?",
+    "option1": "Inclined plane",
+    "option2": "Wedge",
+    "option3": "Pulley",
+    "option4": "Screw",
+    "ans": 1,
+    "definition": "A wheelchair ramp works as a inclined plane—it spreads a vertical climb over a gentle slanted slope."
+  },
+  {
+    "question": "How does a wheelchair ramp make work easier as a inclined plane?",
+    "option1": "It pinches two joined arms together for delicate control at the tips",
+    "option2": "It turns a wide handle to twist a narrow shaft and drive screws",
+    "option3": "It spreads a vertical climb over a gentle slanted slope",
+    "option4": "It slices into snowdrifts and pushes snow off to the sides of the road",
+    "ans": 3,
+    "definition": "During rolling smoothly up into a building, a wheelchair ramp spreads a vertical climb over a gentle slanted slope."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a wheelchair ramp?",
+    "option1": "A playground balance board",
+    "option2": "Carving wooden furniture joints",
+    "option3": "Walking up to a second-story bedroom",
+    "option4": "Rolling smoothly up into a building",
+    "ans": 4,
+    "definition": "A wheelchair ramp is a inclined plane handy for rolling smoothly up into a building."
+  },
+  {
+    "question": "Which of the six simple machines best describes a wood-splitting axe?",
+    "option1": "Wheel and axle",
+    "option2": "Wedge",
+    "option3": "Pulley",
+    "option4": "Lever",
+    "ans": 2,
+    "definition": "A wood-splitting axe works as a wedge—it drives a sharp V-shaped head downward to split wood apart."
+  },
+  {
+    "question": "How does a wood-splitting axe make work easier as a wedge?",
+    "option1": "It rolls a smooth cylinder around inner handles to flatten dough",
+    "option2": "It concentrates downward push on a thin blade to slice food",
+    "option3": "It drives a sharp V-shaped head downward to split wood apart",
+    "option4": "It slides under a door and jams tightly to stop it from swinging shut",
+    "ans": 3,
+    "definition": "During chopping campfire logs, a wood-splitting axe drives a sharp V-shaped head downward to split wood apart."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a wood-splitting axe?",
+    "option1": "Raising a school flag from the ground",
+    "option2": "Riding between floors in a hotel",
+    "option3": "Carving wooden furniture joints",
+    "option4": "Chopping campfire logs",
+    "ans": 4,
+    "definition": "A wood-splitting axe is a wedge handy for chopping campfire logs."
+  },
+  {
+    "question": "Which of the six simple machines best describes a jar lid?",
+    "option1": "Screw",
+    "option2": "Wheel and axle",
+    "option3": "Pulley",
+    "option4": "Wedge",
+    "ans": 1,
+    "definition": "A jar lid works as a screw—it uses spiral threads to twist down tight and seal the rim."
+  },
+  {
+    "question": "How does a jar lid make work easier as a screw?",
+    "option1": "It pivots near your bottom hand to whip the long flexible tip fast",
+    "option2": "It uses spiral threads to twist down tight and seal the rim",
+    "option3": "It cuts and lifts wood shavings up spiral flutes as it spins",
+    "option4": "It provides a smooth slanted surface from a ladder top to the ground",
+    "ans": 2,
+    "definition": "During closing a jam or pickle jar, a jar lid uses spiral threads to twist down tight and seal the rim."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a jar lid?",
+    "option1": "Sweeping crumbs off a kitchen floor",
+    "option2": "Hauling soil in a garden",
+    "option3": "Closing a jam or pickle jar",
+    "option4": "Hanging artwork on a bulletin board",
+    "ans": 3,
+    "definition": "A jar lid is a screw handy for closing a jam or pickle jar."
+  },
+  {
+    "question": "Which of the six simple machines best describes a doorknob?",
+    "option1": "Lever",
+    "option2": "Wheel and axle",
+    "option3": "Wedge",
+    "option4": "Screw",
+    "ans": 2,
+    "definition": "A doorknob works as a wheel and axle—it lets your hand turn a wide knob to twist the thin latch shaft inside."
+  },
+  {
+    "question": "How does a doorknob make work easier as a wheel and axle?",
+    "option1": "It lets your hand turn a wide knob to twist the thin latch shaft inside",
+    "option2": "It turns a wide handle to twist a narrow shaft and drive screws",
+    "option3": "It lets movers roll heavy fridges up gradually instead of lifting straight up",
+    "option4": "It spreads a vertical climb over a gentle slanted slope",
+    "ans": 1,
+    "definition": "During opening a bedroom door, a doorknob lets your hand turn a wide knob to twist the thin latch shaft inside."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a doorknob?",
+    "option1": "Climbing up inside a lighthouse tower",
+    "option2": "Clearing winter streets",
+    "option3": "Riding high above an amusement park",
+    "option4": "Opening a bedroom door",
+    "ans": 4,
+    "definition": "A doorknob is a wheel and axle handy for opening a bedroom door."
+  },
+  {
+    "question": "Which of the six simple machines best describes a wheelbarrow?",
+    "option1": "Wedge",
+    "option2": "Screw",
+    "option3": "Pulley",
+    "option4": "Lever",
+    "ans": 4,
+    "definition": "A wheelbarrow works as a lever—it lifts heavy dirt in the tray between the front wheel fulcrum and handles."
+  },
+  {
+    "question": "How does a wheelbarrow make work easier as a lever?",
+    "option1": "It lifts heavy dirt in the tray between the front wheel fulcrum and handles",
+    "option2": "It sweeps a crank handle around to spin cutter blades inside",
+    "option3": "It turns a wide handle connected to a central valve stem",
+    "option4": "It multiplies hand turning force on the central steering column",
+    "ans": 1,
+    "definition": "During hauling soil in a garden, a wheelbarrow lifts heavy dirt in the tray between the front wheel fulcrum and handles."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a wheelbarrow?",
+    "option1": "Sharpening wooden pencils at school",
+    "option2": "Hauling soil in a garden",
+    "option3": "Carving wooden furniture joints",
+    "option4": "Rolling smoothly up into a building",
+    "ans": 2,
+    "definition": "A wheelbarrow is a lever handy for hauling soil in a garden."
+  },
+  {
+    "question": "Which of the six simple machines best describes a kitchen knife?",
+    "option1": "Wheel and axle",
+    "option2": "Screw",
+    "option3": "Wedge",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A kitchen knife works as a wedge—it concentrates downward push on a thin blade to slice food."
+  },
+  {
+    "question": "How does a kitchen knife make work easier as a wedge?",
+    "option1": "It pushes a beveled sharp edge into wood or stone to carve chips",
+    "option2": "It concentrates downward push on a thin blade to slice food",
+    "option3": "It slides under a door and jams tightly to stop it from swinging shut",
+    "option4": "It pivots near the tip to pry heavy boards or nails loose with extra force",
+    "ans": 2,
+    "definition": "During cutting carrots or bread, a kitchen knife concentrates downward push on a thin blade to slice food."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a kitchen knife?",
+    "option1": "Closing a jam or pickle jar",
+    "option2": "Casting a fishing line into a pond",
+    "option3": "Letting morning sunlight into a room",
+    "option4": "Cutting carrots or bread",
+    "ans": 4,
+    "definition": "A kitchen knife is a wedge handy for cutting carrots or bread."
+  },
+  {
+    "question": "Which of the six simple machines best describes a corkscrew?",
+    "option1": "Pulley",
+    "option2": "Lever",
+    "option3": "Screw",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A corkscrew works as a screw—it twists a spiral metal helix deep into a cork to pull it out."
+  },
+  {
+    "question": "How does a corkscrew make work easier as a screw?",
+    "option1": "It twists a spiral metal helix deep into a cork to pull it out",
+    "option2": "It uses multiple grooved wheels and steel cable to lift massive beams",
+    "option3": "It pivots against the boat edge or your upper hand to push water backward",
+    "option4": "It creates a long snowy slant down a mountainside",
+    "ans": 1,
+    "definition": "During opening a corked bottle, a corkscrew twists a spiral metal helix deep into a cork to pull it out."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a corkscrew?",
+    "option1": "Opening a corked bottle",
+    "option2": "Lifting supplies on a steep trail",
+    "option3": "Gliding downhill on winter skis",
+    "option4": "Walking up to a second-story bedroom",
+    "ans": 1,
+    "definition": "A corkscrew is a screw handy for opening a corked bottle."
+  },
+  {
+    "question": "Which of the six simple machines best describes a steering wheel?",
+    "option1": "Pulley",
+    "option2": "Inclined plane",
+    "option3": "Wedge",
+    "option4": "Wheel and axle",
+    "ans": 4,
+    "definition": "A steering wheel works as a wheel and axle—it multiplies hand turning force on the central steering column."
+  },
+  {
+    "question": "How does a steering wheel make work easier as a wheel and axle?",
+    "option1": "It cuts spiral grooves into timber so it grips tightly without pulling out",
+    "option2": "It multiplies hand turning force on the central steering column",
+    "option3": "It winds stepped ramps in a tight helix around a center post",
+    "option4": "It pivots near the tip to pry heavy boards or nails loose with extra force",
+    "ans": 2,
+    "definition": "During guiding a car or bus around turns, a steering wheel multiplies hand turning force on the central steering column."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a steering wheel?",
+    "option1": "Opening a bedroom door",
+    "option2": "Casting a fishing line into a pond",
+    "option3": "Guiding a car or bus around turns",
+    "option4": "Rolling smoothly up into a building",
+    "ans": 3,
+    "definition": "A steering wheel is a wheel and axle handy for guiding a car or bus around turns."
+  },
+  {
+    "question": "Which of the six simple machines best describes a playground slide?",
+    "option1": "Inclined plane",
+    "option2": "Pulley",
+    "option3": "Wedge",
+    "option4": "Lever",
+    "ans": 1,
+    "definition": "A playground slide works as a inclined plane—it provides a smooth slanted surface from a ladder top to the ground."
+  },
+  {
+    "question": "How does a playground slide make work easier as a inclined plane?",
+    "option1": "It parts woven threads cleanly with its sharp slender point",
+    "option2": "It uses small overhead wheels so pulling down raises the blinds up",
+    "option3": "It spins a threaded rod to press metal jaws tightly together",
+    "option4": "It provides a smooth slanted surface from a ladder top to the ground",
+    "ans": 4,
+    "definition": "During sliding down at recess, a playground slide provides a smooth slanted surface from a ladder top to the ground."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a playground slide?",
+    "option1": "Casting a fishing line into a pond",
+    "option2": "Sliding down at recess",
+    "option3": "Pedaling to school",
+    "option4": "Sharpening wooden pencils at school",
+    "ans": 2,
+    "definition": "A playground slide is a inclined plane handy for sliding down at recess."
+  },
+  {
+    "question": "Which of the six simple machines best describes a window blinds cord?",
+    "option1": "Wheel and axle",
+    "option2": "Screw",
+    "option3": "Pulley",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A window blinds cord works as a pulley—it uses small overhead wheels so pulling down raises the blinds up."
+  },
+  {
+    "question": "How does a window blinds cord make work easier as a pulley?",
+    "option1": "It uses small overhead wheels so pulling down raises the blinds up",
+    "option2": "It turns a wide handle connected to a central valve stem",
+    "option3": "It turns smoothly around its central hub axle so riders roll far effortlessly",
+    "option4": "It pinches two joined arms together for delicate control at the tips",
+    "ans": 1,
+    "definition": "During letting morning sunlight into a room, a window blinds cord uses small overhead wheels so pulling down raises the blinds up."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a window blinds cord?",
+    "option1": "Propping open a classroom door",
+    "option2": "Hauling soil in a garden",
+    "option3": "Gliding along a smooth sidewalk",
+    "option4": "Letting morning sunlight into a room",
+    "ans": 4,
+    "definition": "A window blinds cord is a pulley handy for letting morning sunlight into a room."
+  },
+  {
+    "question": "Which of the six simple machines best describes a doorstop?",
+    "option1": "Wheel and axle",
+    "option2": "Screw",
+    "option3": "Wedge",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A doorstop works as a wedge—it slides under a door and jams tightly to stop it from swinging shut."
+  },
+  {
+    "question": "How does a doorstop make work easier as a wedge?",
+    "option1": "It rolls a smooth cylinder around inner handles to flatten dough",
+    "option2": "It slides under a door and jams tightly to stop it from swinging shut",
+    "option3": "It creates a long snowy slant down a mountainside",
+    "option4": "It pivots two blade handles at a center screw to slice cleanly",
+    "ans": 2,
+    "definition": "During propping open a classroom door, a doorstop slides under a door and jams tightly to stop it from swinging shut."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a doorstop?",
+    "option1": "Slicing pizza into triangles",
+    "option2": "Gliding along a smooth sidewalk",
+    "option3": "Propping open a classroom door",
+    "option4": "Making chapatis or cookie dough",
+    "ans": 3,
+    "definition": "A doorstop is a wedge handy for propping open a classroom door."
+  },
+  {
+    "question": "Which of the six simple machines best describes a screwdriver?",
+    "option1": "Wedge",
+    "option2": "Wheel and axle",
+    "option3": "Pulley",
+    "option4": "Lever",
+    "ans": 2,
+    "definition": "A screwdriver works as a wheel and axle—it turns a wide handle to twist a narrow shaft and drive screws."
+  },
+  {
+    "question": "How does a screwdriver make work easier as a wheel and axle?",
+    "option1": "It turns a wide handle to twist a narrow shaft and drive screws",
+    "option2": "It drives a sharp V-shaped head downward to split wood apart",
+    "option3": "It uses multiple grooved wheels and steel cable to lift massive beams",
+    "option4": "It creates a long snowy slant down a mountainside",
+    "ans": 1,
+    "definition": "During tightening a loose desk hinge, a screwdriver turns a wide handle to twist a narrow shaft and drive screws."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a screwdriver?",
+    "option1": "Opening a bedroom door",
+    "option2": "Walking up to a second-story bedroom",
+    "option3": "Packing a moving van",
+    "option4": "Tightening a loose desk hinge",
+    "ans": 4,
+    "definition": "A screwdriver is a wheel and axle handy for tightening a loose desk hinge."
+  },
+  {
+    "question": "Which of the six simple machines best describes a crowbar?",
+    "option1": "Pulley",
+    "option2": "Wheel and axle",
+    "option3": "Lever",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A crowbar works as a lever—it pivots near the tip to pry heavy boards or nails loose with extra force."
+  },
+  {
+    "question": "How does a crowbar make work easier as a lever?",
+    "option1": "It pivots near the tip to pry heavy boards or nails loose with extra force",
+    "option2": "It slices into snowdrifts and pushes snow off to the sides of the road",
+    "option3": "It provides a smooth slanted surface from a ladder top to the ground",
+    "option4": "It hooks under a metal cap while resting on top to pry it off",
+    "ans": 1,
+    "definition": "During opening a nailed wooden crate, a crowbar pivots near the tip to pry heavy boards or nails loose with extra force."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a crowbar?",
+    "option1": "Closing a jam or pickle jar",
+    "option2": "Opening a nailed wooden crate",
+    "option3": "Walking up to a second-story bedroom",
+    "option4": "Turning tap water on and off",
+    "ans": 2,
+    "definition": "A crowbar is a lever handy for opening a nailed wooden crate."
+  },
+  {
+    "question": "Which of the six simple machines best describes a bottle cap (twist-off)?",
+    "option1": "Wedge",
+    "option2": "Pulley",
+    "option3": "Inclined plane",
+    "option4": "Screw",
+    "ans": 4,
+    "definition": "A bottle cap (twist-off) works as a screw—it uses internal spiral grooves to grip the bottle neck tightly."
+  },
+  {
+    "question": "How does a bottle cap (twist-off) make work easier as a screw?",
+    "option1": "It turns smoothly around its central hub axle so riders roll far effortlessly",
+    "option2": "It twists spiral metal threads securely into a lamp socket",
+    "option3": "It uses internal spiral grooves to grip the bottle neck tightly",
+    "option4": "It pushes a beveled sharp edge into wood or stone to carve chips",
+    "ans": 3,
+    "definition": "During sealing a fizzy drink bottle, a bottle cap (twist-off) uses internal spiral grooves to grip the bottle neck tightly."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a bottle cap (twist-off)?",
+    "option1": "Building a sturdy bookshelf",
+    "option2": "Climbing up inside a lighthouse tower",
+    "option3": "Cutting carrots or bread",
+    "option4": "Sealing a fizzy drink bottle",
+    "ans": 4,
+    "definition": "A bottle cap (twist-off) is a screw handy for sealing a fizzy drink bottle."
+  },
+  {
+    "question": "Which of the six simple machines best describes a construction crane cable system?",
+    "option1": "Screw",
+    "option2": "Pulley",
+    "option3": "Wheel and axle",
+    "option4": "Wedge",
+    "ans": 2,
+    "definition": "A construction crane cable system works as a pulley—it uses multiple grooved wheels and steel cable to lift massive beams."
+  },
+  {
+    "question": "How does a construction crane cable system make work easier as a pulley?",
+    "option1": "It uses multiple grooved wheels and steel cable to lift massive beams",
+    "option2": "It slides under a door and jams tightly to stop it from swinging shut",
+    "option3": "It slices down into packed soil with its tapered metal blade",
+    "option4": "It squeezes a nut in the middle between the hinged fulcrum and handles",
+    "ans": 1,
+    "definition": "During building tall skyscrapers, a construction crane cable system uses multiple grooved wheels and steel cable to lift massive beams."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a construction crane cable system?",
+    "option1": "Sharpening wooden pencils at school",
+    "option2": "Gliding along a smooth sidewalk",
+    "option3": "Hanging artwork on a bulletin board",
+    "option4": "Building tall skyscrapers",
+    "ans": 4,
+    "definition": "A construction crane cable system is a pulley handy for building tall skyscrapers."
+  },
+  {
+    "question": "Which of the six simple machines best describes a ferris wheel?",
+    "option1": "Wheel and axle",
+    "option2": "Pulley",
+    "option3": "Lever",
+    "option4": "Screw",
+    "ans": 1,
+    "definition": "A ferris wheel works as a wheel and axle—it rotates a huge passenger wheel around a strong central hub axle."
+  },
+  {
+    "question": "How does a ferris wheel make work easier as a wheel and axle?",
+    "option1": "It lifts heavy dirt in the tray between the front wheel fulcrum and handles",
+    "option2": "It rotates a huge passenger wheel around a strong central hub axle",
+    "option3": "It uses a tiny pointed spike to pierce corkboard with light thumb pressure",
+    "option4": "It spreads a vertical climb over a gentle slanted slope",
+    "ans": 2,
+    "definition": "During riding high above an amusement park, a ferris wheel rotates a huge passenger wheel around a strong central hub axle."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a ferris wheel?",
+    "option1": "Making chapatis or cookie dough",
+    "option2": "Sliding down at recess",
+    "option3": "Riding high above an amusement park",
+    "option4": "Letting morning sunlight into a room",
+    "ans": 3,
+    "definition": "A ferris wheel is a wheel and axle handy for riding high above an amusement park."
+  },
+  {
+    "question": "Which of the six simple machines best describes a chisel?",
+    "option1": "Wedge",
+    "option2": "Inclined plane",
+    "option3": "Pulley",
+    "option4": "Wheel and axle",
+    "ans": 1,
+    "definition": "A chisel works as a wedge—it pushes a beveled sharp edge into wood or stone to carve chips."
+  },
+  {
+    "question": "How does a chisel make work easier as a wedge?",
+    "option1": "It creates a long snowy slant down a mountainside",
+    "option2": "It pushes a beveled sharp edge into wood or stone to carve chips",
+    "option3": "It uses spiral threads to twist down tight and seal the rim",
+    "option4": "It slices into snowdrifts and pushes snow off to the sides of the road",
+    "ans": 2,
+    "definition": "During carving wooden furniture joints, a chisel pushes a beveled sharp edge into wood or stone to carve chips."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a chisel?",
+    "option1": "Pedaling to school",
+    "option2": "Propping open a classroom door",
+    "option3": "Slicing pizza into triangles",
+    "option4": "Carving wooden furniture joints",
+    "ans": 4,
+    "definition": "A chisel is a wedge handy for carving wooden furniture joints."
+  },
+  {
+    "question": "Which of the six simple machines best describes a nutcracker?",
+    "option1": "Screw",
+    "option2": "Wheel and axle",
+    "option3": "Lever",
+    "option4": "Pulley",
+    "ans": 3,
+    "definition": "A nutcracker works as a lever—it squeezes a nut in the middle between the hinged fulcrum and handles."
+  },
+  {
+    "question": "How does a nutcracker make work easier as a lever?",
+    "option1": "It squeezes a nut in the middle between the hinged fulcrum and handles",
+    "option2": "It breaks a slanted climb into flat steps up to the next floor",
+    "option3": "It pinches two joined arms together for delicate control at the tips",
+    "option4": "It spins a threaded rod to press metal jaws tightly together",
+    "ans": 1,
+    "definition": "During cracking hard walnut shells, a nutcracker squeezes a nut in the middle between the hinged fulcrum and handles."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a nutcracker?",
+    "option1": "Walking up to a second-story bedroom",
+    "option2": "Fastening fence planks",
+    "option3": "Opening a nailed wooden crate",
+    "option4": "Cracking hard walnut shells",
+    "ans": 4,
+    "definition": "A nutcracker is a lever handy for cracking hard walnut shells."
+  },
+  {
+    "question": "Which of the six simple machines best describes a flight of stairs?",
+    "option1": "Wedge",
+    "option2": "Wheel and axle",
+    "option3": "Inclined plane",
+    "option4": "Lever",
+    "ans": 3,
+    "definition": "A flight of stairs works as a inclined plane—it breaks a slanted climb into flat steps up to the next floor."
+  },
+  {
+    "question": "How does a flight of stairs make work easier as a inclined plane?",
+    "option1": "It rolls a smooth cylinder around inner handles to flatten dough",
+    "option2": "It breaks a slanted climb into flat steps up to the next floor",
+    "option3": "It lifts heavy dirt in the tray between the front wheel fulcrum and handles",
+    "option4": "It sweeps a crank handle around to spin cutter blades inside",
+    "ans": 2,
+    "definition": "During walking up to a second-story bedroom, a flight of stairs breaks a slanted climb into flat steps up to the next floor."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a flight of stairs?",
+    "option1": "Opening a bedroom door",
+    "option2": "Casting a fishing line into a pond",
+    "option3": "Propping open a classroom door",
+    "option4": "Walking up to a second-story bedroom",
+    "ans": 4,
+    "definition": "A flight of stairs is a inclined plane handy for walking up to a second-story bedroom."
+  },
+  {
+    "question": "Which of the six simple machines best describes a light bulb screw base?",
+    "option1": "Lever",
+    "option2": "Screw",
+    "option3": "Wheel and axle",
+    "option4": "Wedge",
+    "ans": 2,
+    "definition": "A light bulb screw base works as a screw—it twists spiral metal threads securely into a lamp socket."
+  },
+  {
+    "question": "How does a light bulb screw base make work easier as a screw?",
+    "option1": "It parts woven threads cleanly with its sharp slender point",
+    "option2": "It turns smoothly around its central hub axle so riders roll far effortlessly",
+    "option3": "It twists spiral metal threads securely into a lamp socket",
+    "option4": "It loops rope over a grooved wheel at the top to change pull direction",
+    "ans": 3,
+    "definition": "During replacing a ceiling bulb, a light bulb screw base twists spiral metal threads securely into a lamp socket."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a light bulb screw base?",
+    "option1": "Replacing a ceiling bulb",
+    "option2": "Stitching a button onto a coat",
+    "option3": "Gliding downhill on winter skis",
+    "option4": "Carving wooden furniture joints",
+    "ans": 1,
+    "definition": "A light bulb screw base is a screw handy for replacing a ceiling bulb."
+  },
+  {
+    "question": "Which of the six simple machines best describes a broom?",
+    "option1": "Wheel and axle",
+    "option2": "Lever",
+    "option3": "Screw",
+    "option4": "Inclined plane",
+    "ans": 2,
+    "definition": "A broom works as a lever—it pivots at your top hand while your lower hand sweeps the bristles far."
+  },
+  {
+    "question": "How does a broom make work easier as a lever?",
+    "option1": "It winds stepped ramps in a tight helix around a center post",
+    "option2": "It cuts spiral grooves into timber so it grips tightly without pulling out",
+    "option3": "It pivots at your top hand while your lower hand sweeps the bristles far",
+    "option4": "It slides under a door and jams tightly to stop it from swinging shut",
+    "ans": 3,
+    "definition": "During sweeping crumbs off a kitchen floor, a broom pivots at your top hand while your lower hand sweeps the bristles far."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a broom?",
+    "option1": "Sweeping crumbs off a kitchen floor",
+    "option2": "Cracking hard walnut shells",
+    "option3": "Opening a corked bottle",
+    "option4": "Opening a nailed wooden crate",
+    "ans": 1,
+    "definition": "A broom is a lever handy for sweeping crumbs off a kitchen floor."
+  },
+  {
+    "question": "Which of the six simple machines best describes a pushpin?",
+    "option1": "Inclined plane",
+    "option2": "Lever",
+    "option3": "Pulley",
+    "option4": "Wedge",
+    "ans": 4,
+    "definition": "A pushpin works as a wedge—it uses a tiny pointed spike to pierce corkboard with light thumb pressure."
+  },
+  {
+    "question": "How does a pushpin make work easier as a wedge?",
+    "option1": "It guides a rope smoothly over a wheel to haul gear bags up cliffs",
+    "option2": "It turns smoothly around its central hub axle so riders roll far effortlessly",
+    "option3": "It creates a long snowy slant down a mountainside",
+    "option4": "It uses a tiny pointed spike to pierce corkboard with light thumb pressure",
+    "ans": 4,
+    "definition": "During hanging artwork on a bulletin board, a pushpin uses a tiny pointed spike to pierce corkboard with light thumb pressure."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a pushpin?",
+    "option1": "Lifting supplies on a steep trail",
+    "option2": "Hanging artwork on a bulletin board",
+    "option3": "Popping a crimped soda cap",
+    "option4": "Gliding along a smooth sidewalk",
+    "ans": 2,
+    "definition": "A pushpin is a wedge handy for hanging artwork on a bulletin board."
+  },
+  {
+    "question": "Which of the six simple machines best describes a pizza cutter?",
+    "option1": "Screw",
+    "option2": "Lever",
+    "option3": "Wheel and axle",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A pizza cutter works as a wheel and axle—it rolls a sharp wheel cleanly across hot crust on a handle axle."
+  },
+  {
+    "question": "How does a pizza cutter make work easier as a wheel and axle?",
+    "option1": "It rolls a sharp wheel cleanly across hot crust on a handle axle",
+    "option2": "It concentrates downward push on a thin blade to slice food",
+    "option3": "It lifts heavy dirt in the tray between the front wheel fulcrum and handles",
+    "option4": "It pivots against the boat edge or your upper hand to push water backward",
+    "ans": 1,
+    "definition": "During slicing pizza into triangles, a pizza cutter rolls a sharp wheel cleanly across hot crust on a handle axle."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a pizza cutter?",
+    "option1": "Rolling smoothly up into a building",
+    "option2": "Slicing pizza into triangles",
+    "option3": "Cracking hard walnut shells",
+    "option4": "A playground balance board",
+    "ans": 2,
+    "definition": "A pizza cutter is a wheel and axle handy for slicing pizza into triangles."
+  },
+  {
+    "question": "Which of the six simple machines best describes a c-clamp?",
+    "option1": "Wedge",
+    "option2": "Wheel and axle",
+    "option3": "Lever",
+    "option4": "Screw",
+    "ans": 4,
+    "definition": "A c-clamp works as a screw—it spins a threaded rod to press metal jaws tightly together."
+  },
+  {
+    "question": "How does a c-clamp make work easier as a screw?",
+    "option1": "It concentrates downward push on a thin blade to slice food",
+    "option2": "It pushes a beveled sharp edge into wood or stone to carve chips",
+    "option3": "It spins a threaded rod to press metal jaws tightly together",
+    "option4": "It lifts heavy dirt in the tray between the front wheel fulcrum and handles",
+    "ans": 3,
+    "definition": "During holding glued wood while it dries, a c-clamp spins a threaded rod to press metal jaws tightly together."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a c-clamp?",
+    "option1": "Holding glued wood while it dries",
+    "option2": "Picking up a tiny splinter or craft bead",
+    "option3": "Popping a crimped soda cap",
+    "option4": "Riding between floors in a hotel",
+    "ans": 1,
+    "definition": "A c-clamp is a screw handy for holding glued wood while it dries."
+  },
+  {
+    "question": "Which of the six simple machines best describes a rock-climbing pulley carabiner?",
+    "option1": "Pulley",
+    "option2": "Inclined plane",
+    "option3": "Screw",
+    "option4": "Wheel and axle",
+    "ans": 1,
+    "definition": "A rock-climbing pulley carabiner works as a pulley—it guides a rope smoothly over a wheel to haul gear bags up cliffs."
+  },
+  {
+    "question": "How does a rock-climbing pulley carabiner make work easier as a pulley?",
+    "option1": "It uses multiple grooved wheels and steel cable to lift massive beams",
+    "option2": "It guides a rope smoothly over a wheel to haul gear bags up cliffs",
+    "option3": "It lets your hand turn a wide knob to twist the thin latch shaft inside",
+    "option4": "It rotates a huge passenger wheel around a strong central hub axle",
+    "ans": 2,
+    "definition": "During lifting supplies on a steep trail, a rock-climbing pulley carabiner guides a rope smoothly over a wheel to haul gear bags up cliffs."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a rock-climbing pulley carabiner?",
+    "option1": "Gliding along a smooth sidewalk",
+    "option2": "Letting morning sunlight into a room",
+    "option3": "Lifting supplies on a steep trail",
+    "option4": "Driving up to a hill station",
+    "ans": 3,
+    "definition": "A rock-climbing pulley carabiner is a pulley handy for lifting supplies on a steep trail."
+  },
+  {
+    "question": "Which of the six simple machines best describes a boat paddle / oar?",
+    "option1": "Wedge",
+    "option2": "Inclined plane",
+    "option3": "Wheel and axle",
+    "option4": "Lever",
+    "ans": 4,
+    "definition": "A boat paddle / oar works as a lever—it pivots against the boat edge or your upper hand to push water backward."
+  },
+  {
+    "question": "How does a boat paddle / oar make work easier as a lever?",
+    "option1": "It uses small overhead wheels so pulling down raises the blinds up",
+    "option2": "It pivots against the boat edge or your upper hand to push water backward",
+    "option3": "It hooks under a metal cap while resting on top to pry it off",
+    "option4": "It pivots near your bottom hand to whip the long flexible tip fast",
+    "ans": 2,
+    "definition": "During rowing a canoe across a lake, a boat paddle / oar pivots against the boat edge or your upper hand to push water backward."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a boat paddle / oar?",
+    "option1": "A playground balance board",
+    "option2": "Opening a nailed wooden crate",
+    "option3": "Rolling smoothly up into a building",
+    "option4": "Rowing a canoe across a lake",
+    "ans": 4,
+    "definition": "A boat paddle / oar is a lever handy for rowing a canoe across a lake."
+  },
+  {
+    "question": "Which of the six simple machines best describes a loading truck ramp?",
+    "option1": "Inclined plane",
+    "option2": "Wedge",
+    "option3": "Screw",
+    "option4": "Pulley",
+    "ans": 1,
+    "definition": "A loading truck ramp works as a inclined plane—it lets movers roll heavy fridges up gradually instead of lifting straight up."
+  },
+  {
+    "question": "How does a loading truck ramp make work easier as a inclined plane?",
+    "option1": "It pivots at your top hand while your lower hand sweeps the bristles far",
+    "option2": "It rolls on its curved head to pry nails straight out of boards",
+    "option3": "It lets movers roll heavy fridges up gradually instead of lifting straight up",
+    "option4": "It slides under a door and jams tightly to stop it from swinging shut",
+    "ans": 3,
+    "definition": "During packing a moving van, a loading truck ramp lets movers roll heavy fridges up gradually instead of lifting straight up."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a loading truck ramp?",
+    "option1": "Packing a moving van",
+    "option2": "Opening a bedroom door",
+    "option3": "Turning tap water on and off",
+    "option4": "Hauling soil in a garden",
+    "ans": 1,
+    "definition": "A loading truck ramp is a inclined plane handy for packing a moving van."
+  },
+  {
+    "question": "Which of the six simple machines best describes a rolling pin?",
+    "option1": "Screw",
+    "option2": "Lever",
+    "option3": "Wheel and axle",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A rolling pin works as a wheel and axle—it rolls a smooth cylinder around inner handles to flatten dough."
+  },
+  {
+    "question": "How does a rolling pin make work easier as a wheel and axle?",
+    "option1": "It breaks a slanted climb into flat steps up to the next floor",
+    "option2": "It pivots at your top hand while your lower hand sweeps the bristles far",
+    "option3": "It spins a threaded rod to press metal jaws tightly together",
+    "option4": "It rolls a smooth cylinder around inner handles to flatten dough",
+    "ans": 4,
+    "definition": "During making chapatis or cookie dough, a rolling pin rolls a smooth cylinder around inner handles to flatten dough."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a rolling pin?",
+    "option1": "Sealing a fizzy drink bottle",
+    "option2": "Making chapatis or cookie dough",
+    "option3": "Sliding down at recess",
+    "option4": "Propping open a classroom door",
+    "ans": 2,
+    "definition": "A rolling pin is a wheel and axle handy for making chapatis or cookie dough."
+  },
+  {
+    "question": "Which of the six simple machines best describes a nail (carpentry)?",
+    "option1": "Screw",
+    "option2": "Pulley",
+    "option3": "Lever",
+    "option4": "Wedge",
+    "ans": 4,
+    "definition": "A nail (carpentry) works as a wedge—it pushes wood fibers apart with its pointed tip when hammered."
+  },
+  {
+    "question": "How does a nail (carpentry) make work easier as a wedge?",
+    "option1": "It loops rope over a grooved wheel at the top to change pull direction",
+    "option2": "It rolls on its curved head to pry nails straight out of boards",
+    "option3": "It pushes wood fibers apart with its pointed tip when hammered",
+    "option4": "It spreads a vertical climb over a gentle slanted slope",
+    "ans": 3,
+    "definition": "During fastening fence planks, a nail (carpentry) pushes wood fibers apart with its pointed tip when hammered."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a nail (carpentry)?",
+    "option1": "Fastening fence planks",
+    "option2": "Hauling soil in a garden",
+    "option3": "A playground balance board",
+    "option4": "Holding glued wood while it dries",
+    "ans": 1,
+    "definition": "A nail (carpentry) is a wedge handy for fastening fence planks."
+  },
+  {
+    "question": "Which of the six simple machines best describes a manual pencil sharpener crank?",
+    "option1": "Screw",
+    "option2": "Wheel and axle",
+    "option3": "Wedge",
+    "option4": "Pulley",
+    "ans": 2,
+    "definition": "A manual pencil sharpener crank works as a wheel and axle—it sweeps a crank handle around to spin cutter blades inside."
+  },
+  {
+    "question": "How does a manual pencil sharpener crank make work easier as a wheel and axle?",
+    "option1": "It sweeps a crank handle around to spin cutter blades inside",
+    "option2": "It twists spiral metal threads securely into a lamp socket",
+    "option3": "It slices into snowdrifts and pushes snow off to the sides of the road",
+    "option4": "It pivots at your top hand while your lower hand sweeps the bristles far",
+    "ans": 1,
+    "definition": "During sharpening wooden pencils at school, a manual pencil sharpener crank sweeps a crank handle around to spin cutter blades inside."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a manual pencil sharpener crank?",
+    "option1": "Driving up to a hill station",
+    "option2": "Rolling smoothly up into a building",
+    "option3": "Sharpening wooden pencils at school",
+    "option4": "Opening a nailed wooden crate",
+    "ans": 3,
+    "definition": "A manual pencil sharpener crank is a wheel and axle handy for sharpening wooden pencils at school."
+  },
+  {
+    "question": "Which of the six simple machines best describes a pair of tweezers?",
+    "option1": "Wedge",
+    "option2": "Pulley",
+    "option3": "Wheel and axle",
+    "option4": "Lever",
+    "ans": 4,
+    "definition": "A pair of tweezers works as a lever—it pinches two joined arms together for delicate control at the tips."
+  },
+  {
+    "question": "How does a pair of tweezers make work easier as a lever?",
+    "option1": "It spins freely around a metal truck axle to cut ground friction",
+    "option2": "It pinches two joined arms together for delicate control at the tips",
+    "option3": "It hooks under a metal cap while resting on top to pry it off",
+    "option4": "It twists spiral metal threads securely into a lamp socket",
+    "ans": 2,
+    "definition": "During picking up a tiny splinter or craft bead, a pair of tweezers pinches two joined arms together for delicate control at the tips."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a pair of tweezers?",
+    "option1": "Letting morning sunlight into a room",
+    "option2": "Picking up a tiny splinter or craft bead",
+    "option3": "Clearing winter streets",
+    "option4": "Hauling soil in a garden",
+    "ans": 2,
+    "definition": "A pair of tweezers is a lever handy for picking up a tiny splinter or craft bead."
+  },
+  {
+    "question": "Which of the six simple machines best describes a spiral staircase?",
+    "option1": "Lever",
+    "option2": "Wheel and axle",
+    "option3": "Screw",
+    "option4": "Wedge",
+    "ans": 3,
+    "definition": "A spiral staircase works as a screw—it winds stepped ramps in a tight helix around a center post."
+  },
+  {
+    "question": "How does a spiral staircase make work easier as a screw?",
+    "option1": "It turns a wide handle connected to a central valve stem",
+    "option2": "It runs steel cables over top sheaves to lift cabins smoothly",
+    "option3": "It slides under a door and jams tightly to stop it from swinging shut",
+    "option4": "It winds stepped ramps in a tight helix around a center post",
+    "ans": 4,
+    "definition": "During climbing up inside a lighthouse tower, a spiral staircase winds stepped ramps in a tight helix around a center post."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a spiral staircase?",
+    "option1": "Climbing up inside a lighthouse tower",
+    "option2": "Picking up a tiny splinter or craft bead",
+    "option3": "Popping a crimped soda cap",
+    "option4": "Riding between floors in a hotel",
+    "ans": 1,
+    "definition": "A spiral staircase is a screw handy for climbing up inside a lighthouse tower."
+  },
+  {
+    "question": "Which of the six simple machines best describes a snowplow blade?",
+    "option1": "Pulley",
+    "option2": "Lever",
+    "option3": "Wedge",
+    "option4": "Screw",
+    "ans": 3,
+    "definition": "A snowplow blade works as a wedge—it slices into snowdrifts and pushes snow off to the sides of the road."
+  },
+  {
+    "question": "How does a snowplow blade make work easier as a wedge?",
+    "option1": "It spins freely around a metal truck axle to cut ground friction",
+    "option2": "It slices into snowdrifts and pushes snow off to the sides of the road",
+    "option3": "It runs steel cables over top sheaves to lift cabins smoothly",
+    "option4": "It multiplies hand turning force on the central steering column",
+    "ans": 2,
+    "definition": "During clearing winter streets, a snowplow blade slices into snowdrifts and pushes snow off to the sides of the road."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a snowplow blade?",
+    "option1": "Clearing winter streets",
+    "option2": "Making chapatis or cookie dough",
+    "option3": "Carving wooden furniture joints",
+    "option4": "Propping open a classroom door",
+    "ans": 1,
+    "definition": "A snowplow blade is a wedge handy for clearing winter streets."
+  },
+  {
+    "question": "Which of the six simple machines best describes a water faucet knob?",
+    "option1": "Screw",
+    "option2": "Pulley",
+    "option3": "Inclined plane",
+    "option4": "Wheel and axle",
+    "ans": 4,
+    "definition": "A water faucet knob works as a wheel and axle—it turns a wide handle connected to a central valve stem."
+  },
+  {
+    "question": "How does a water faucet knob make work easier as a wheel and axle?",
+    "option1": "It provides a smooth slanted surface from a ladder top to the ground",
+    "option2": "It rolls a smooth cylinder around inner handles to flatten dough",
+    "option3": "It twists spiral metal threads securely into a lamp socket",
+    "option4": "It turns a wide handle connected to a central valve stem",
+    "ans": 4,
+    "definition": "During turning tap water on and off, a water faucet knob turns a wide handle connected to a central valve stem."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a water faucet knob?",
+    "option1": "Opening a corked bottle",
+    "option2": "Stitching a button onto a coat",
+    "option3": "Turning tap water on and off",
+    "option4": "Fastening fence planks",
+    "ans": 3,
+    "definition": "A water faucet knob is a wheel and axle handy for turning tap water on and off."
+  },
+  {
+    "question": "Which of the six simple machines best describes a pair of scissors?",
+    "option1": "Lever",
+    "option2": "Wedge",
+    "option3": "Pulley",
+    "option4": "Screw",
+    "ans": 1,
+    "definition": "A pair of scissors works as a lever—it pivots two blade handles at a center screw to slice cleanly."
+  },
+  {
+    "question": "How does a pair of scissors make work easier as a lever?",
+    "option1": "It turns a wide handle to twist a narrow shaft and drive screws",
+    "option2": "It pivots two blade handles at a center screw to slice cleanly",
+    "option3": "It uses gentle long curves so cars climb steep mountains safely",
+    "option4": "It twists spiral metal threads securely into a lamp socket",
+    "ans": 2,
+    "definition": "During cutting construction paper in art class, a pair of scissors pivots two blade handles at a center screw to slice cleanly."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a pair of scissors?",
+    "option1": "Pedaling to school",
+    "option2": "Climbing up inside a lighthouse tower",
+    "option3": "Sharpening wooden pencils at school",
+    "option4": "Cutting construction paper in art class",
+    "ans": 4,
+    "definition": "A pair of scissors is a lever handy for cutting construction paper in art class."
+  },
+  {
+    "question": "Which of the six simple machines best describes a winding mountain road?",
+    "option1": "Inclined plane",
+    "option2": "Wedge",
+    "option3": "Lever",
+    "option4": "Screw",
+    "ans": 1,
+    "definition": "A winding mountain road works as a inclined plane—it uses gentle long curves so cars climb steep mountains safely."
+  },
+  {
+    "question": "How does a winding mountain road make work easier as a inclined plane?",
+    "option1": "It rotates a huge passenger wheel around a strong central hub axle",
+    "option2": "It uses gentle long curves so cars climb steep mountains safely",
+    "option3": "It multiplies hand turning force on the central steering column",
+    "option4": "It pivots near the tip to pry heavy boards or nails loose with extra force",
+    "ans": 2,
+    "definition": "During driving up to a hill station, a winding mountain road uses gentle long curves so cars climb steep mountains safely."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a winding mountain road?",
+    "option1": "Fixing a wooden birdhouse",
+    "option2": "Picking up a tiny splinter or craft bead",
+    "option3": "Driving up to a hill station",
+    "option4": "Turning tap water on and off",
+    "ans": 3,
+    "definition": "A winding mountain road is a inclined plane handy for driving up to a hill station."
+  },
+  {
+    "question": "Which of the six simple machines best describes a sewing needle?",
+    "option1": "Pulley",
+    "option2": "Lever",
+    "option3": "Inclined plane",
+    "option4": "Wedge",
+    "ans": 4,
+    "definition": "A sewing needle works as a wedge—it parts woven threads cleanly with its sharp slender point."
+  },
+  {
+    "question": "How does a sewing needle make work easier as a wedge?",
+    "option1": "It creates a long snowy slant down a mountainside",
+    "option2": "It parts woven threads cleanly with its sharp slender point",
+    "option3": "It winds stepped ramps in a tight helix around a center post",
+    "option4": "It guides a rope smoothly over a wheel to haul gear bags up cliffs",
+    "ans": 2,
+    "definition": "During stitching a button onto a coat, a sewing needle parts woven threads cleanly with its sharp slender point."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a sewing needle?",
+    "option1": "Stitching a button onto a coat",
+    "option2": "Fixing a wooden birdhouse",
+    "option3": "Building a sturdy bookshelf",
+    "option4": "Packing a moving van",
+    "ans": 1,
+    "definition": "A sewing needle is a wedge handy for stitching a button onto a coat."
+  },
+  {
+    "question": "Which of the six simple machines best describes a fishing rod?",
+    "option1": "Screw",
+    "option2": "Wedge",
+    "option3": "Lever",
+    "option4": "Inclined plane",
+    "ans": 3,
+    "definition": "A fishing rod works as a lever—it pivots near your bottom hand to whip the long flexible tip fast."
+  },
+  {
+    "question": "How does a fishing rod make work easier as a lever?",
+    "option1": "It drives a sharp V-shaped head downward to split wood apart",
+    "option2": "It turns a wide handle to twist a narrow shaft and drive screws",
+    "option3": "It pivots near your bottom hand to whip the long flexible tip fast",
+    "option4": "It runs steel cables over top sheaves to lift cabins smoothly",
+    "ans": 3,
+    "definition": "During casting a fishing line into a pond, a fishing rod pivots near your bottom hand to whip the long flexible tip fast."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a fishing rod?",
+    "option1": "Casting a fishing line into a pond",
+    "option2": "Opening a bedroom door",
+    "option3": "Guiding a car or bus around turns",
+    "option4": "Carving wooden furniture joints",
+    "ans": 1,
+    "definition": "A fishing rod is a lever handy for casting a fishing line into a pond."
+  },
+  {
+    "question": "Which of the six simple machines best describes a elevator counterweight cable?",
+    "option1": "Inclined plane",
+    "option2": "Screw",
+    "option3": "Wedge",
+    "option4": "Pulley",
+    "ans": 4,
+    "definition": "A elevator counterweight cable works as a pulley—it runs steel cables over top sheaves to lift cabins smoothly."
+  },
+  {
+    "question": "How does a elevator counterweight cable make work easier as a pulley?",
+    "option1": "It pushes a beveled sharp edge into wood or stone to carve chips",
+    "option2": "It runs steel cables over top sheaves to lift cabins smoothly",
+    "option3": "It breaks a slanted climb into flat steps up to the next floor",
+    "option4": "It creates a long snowy slant down a mountainside",
+    "ans": 2,
+    "definition": "During riding between floors in a hotel, a elevator counterweight cable runs steel cables over top sheaves to lift cabins smoothly."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a elevator counterweight cable?",
+    "option1": "Turning tap water on and off",
+    "option2": "Opening a nailed wooden crate",
+    "option3": "Riding between floors in a hotel",
+    "option4": "Letting morning sunlight into a room",
+    "ans": 3,
+    "definition": "A elevator counterweight cable is a pulley handy for riding between floors in a hotel."
+  },
+  {
+    "question": "Which of the six simple machines best describes a wood screw?",
+    "option1": "Screw",
+    "option2": "Wheel and axle",
+    "option3": "Wedge",
+    "option4": "Lever",
+    "ans": 1,
+    "definition": "A wood screw works as a screw—it cuts spiral grooves into timber so it grips tightly without pulling out."
+  },
+  {
+    "question": "How does a wood screw make work easier as a screw?",
+    "option1": "It cuts and lifts wood shavings up spiral flutes as it spins",
+    "option2": "It squeezes a nut in the middle between the hinged fulcrum and handles",
+    "option3": "It pushes wood fibers apart with its pointed tip when hammered",
+    "option4": "It cuts spiral grooves into timber so it grips tightly without pulling out",
+    "ans": 4,
+    "definition": "During building a sturdy bookshelf, a wood screw cuts spiral grooves into timber so it grips tightly without pulling out."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a wood screw?",
+    "option1": "Fastening fence planks",
+    "option2": "Building a sturdy bookshelf",
+    "option3": "Pedaling to school",
+    "option4": "Replacing a ceiling bulb",
+    "ans": 2,
+    "definition": "A wood screw is a screw handy for building a sturdy bookshelf."
+  },
+  {
+    "question": "Which of the six simple machines best describes a skateboard wheel?",
+    "option1": "Wheel and axle",
+    "option2": "Inclined plane",
+    "option3": "Pulley",
+    "option4": "Wedge",
+    "ans": 1,
+    "definition": "A skateboard wheel works as a wheel and axle—it spins freely around a metal truck axle to cut ground friction."
+  },
+  {
+    "question": "How does a skateboard wheel make work easier as a wheel and axle?",
+    "option1": "It slices into snowdrifts and pushes snow off to the sides of the road",
+    "option2": "It cuts spiral grooves into timber so it grips tightly without pulling out",
+    "option3": "It spins freely around a metal truck axle to cut ground friction",
+    "option4": "It uses internal spiral grooves to grip the bottle neck tightly",
+    "ans": 3,
+    "definition": "During gliding along a smooth sidewalk, a skateboard wheel spins freely around a metal truck axle to cut ground friction."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a skateboard wheel?",
+    "option1": "Pedaling to school",
+    "option2": "Tightening a loose desk hinge",
+    "option3": "Packing a moving van",
+    "option4": "Gliding along a smooth sidewalk",
+    "ans": 4,
+    "definition": "A skateboard wheel is a wheel and axle handy for gliding along a smooth sidewalk."
+  },
+  {
+    "question": "Which of the six simple machines best describes a garden spade (shovel tip)?",
+    "option1": "Lever",
+    "option2": "Wedge",
+    "option3": "Inclined plane",
+    "option4": "Screw",
+    "ans": 2,
+    "definition": "A garden spade (shovel tip) works as a wedge—it slices down into packed soil with its tapered metal blade."
+  },
+  {
+    "question": "How does a garden spade (shovel tip) make work easier as a wedge?",
+    "option1": "It slices down into packed soil with its tapered metal blade",
+    "option2": "It pivots on a central fulcrum so two riders balance or lift each other",
+    "option3": "It multiplies hand turning force on the central steering column",
+    "option4": "It loops rope over a grooved wheel at the top to change pull direction",
+    "ans": 1,
+    "definition": "During digging a hole to plant a tree, a garden spade (shovel tip) slices down into packed soil with its tapered metal blade."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a garden spade (shovel tip)?",
+    "option1": "Gliding downhill on winter skis",
+    "option2": "Digging a hole to plant a tree",
+    "option3": "Driving up to a hill station",
+    "option4": "Packing a moving van",
+    "ans": 2,
+    "definition": "A garden spade (shovel tip) is a wedge handy for digging a hole to plant a tree."
+  },
+  {
+    "question": "Which of the six simple machines best describes a bottle opener?",
+    "option1": "Inclined plane",
+    "option2": "Pulley",
+    "option3": "Lever",
+    "option4": "Wedge",
+    "ans": 3,
+    "definition": "A bottle opener works as a lever—it hooks under a metal cap while resting on top to pry it off."
+  },
+  {
+    "question": "How does a bottle opener make work easier as a lever?",
+    "option1": "It cuts and lifts wood shavings up spiral flutes as it spins",
+    "option2": "It concentrates downward push on a thin blade to slice food",
+    "option3": "It lets your hand turn a wide knob to twist the thin latch shaft inside",
+    "option4": "It hooks under a metal cap while resting on top to pry it off",
+    "ans": 4,
+    "definition": "During popping a crimped soda cap, a bottle opener hooks under a metal cap while resting on top to pry it off."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a bottle opener?",
+    "option1": "Making chapatis or cookie dough",
+    "option2": "Popping a crimped soda cap",
+    "option3": "Replacing a ceiling bulb",
+    "option4": "Chopping campfire logs",
+    "ans": 2,
+    "definition": "A bottle opener is a lever handy for popping a crimped soda cap."
+  },
+  {
+    "question": "Which of the six simple machines best describes a spiral drill bit?",
+    "option1": "Screw",
+    "option2": "Pulley",
+    "option3": "Lever",
+    "option4": "Wedge",
+    "ans": 1,
+    "definition": "A spiral drill bit works as a screw—it cuts and lifts wood shavings up spiral flutes as it spins."
+  },
+  {
+    "question": "How does a spiral drill bit make work easier as a screw?",
+    "option1": "It turns a wide handle connected to a central valve stem",
+    "option2": "It concentrates downward push on a thin blade to slice food",
+    "option3": "It drives a sharp V-shaped head downward to split wood apart",
+    "option4": "It cuts and lifts wood shavings up spiral flutes as it spins",
+    "ans": 4,
+    "definition": "During making neat round holes in wood, a spiral drill bit cuts and lifts wood shavings up spiral flutes as it spins."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a spiral drill bit?",
+    "option1": "Pedaling to school",
+    "option2": "Carving wooden furniture joints",
+    "option3": "Making neat round holes in wood",
+    "option4": "Gliding downhill on winter skis",
+    "ans": 3,
+    "definition": "A spiral drill bit is a screw handy for making neat round holes in wood."
+  },
+  {
+    "question": "Which of the six simple machines best describes a ski slope?",
+    "option1": "Wheel and axle",
+    "option2": "Lever",
+    "option3": "Inclined plane",
+    "option4": "Wedge",
+    "ans": 3,
+    "definition": "A ski slope works as a inclined plane—it creates a long snowy slant down a mountainside."
+  },
+  {
+    "question": "How does a ski slope make work easier as a inclined plane?",
+    "option1": "It turns smoothly around its central hub axle so riders roll far effortlessly",
+    "option2": "It creates a long snowy slant down a mountainside",
+    "option3": "It uses spiral threads to twist down tight and seal the rim",
+    "option4": "It slides under a door and jams tightly to stop it from swinging shut",
+    "ans": 2,
+    "definition": "During gliding downhill on winter skis, a ski slope creates a long snowy slant down a mountainside."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a ski slope?",
+    "option1": "Gliding downhill on winter skis",
+    "option2": "Pedaling to school",
+    "option3": "Closing a jam or pickle jar",
+    "option4": "Riding high above an amusement park",
+    "ans": 1,
+    "definition": "A ski slope is a inclined plane handy for gliding downhill on winter skis."
+  },
+  {
+    "question": "Which of the six simple machines best describes a claw hammer (pulling nails)?",
+    "option1": "Pulley",
+    "option2": "Wheel and axle",
+    "option3": "Screw",
+    "option4": "Lever",
+    "ans": 4,
+    "definition": "A claw hammer (pulling nails) works as a lever—it rolls on its curved head to pry nails straight out of boards."
+  },
+  {
+    "question": "How does a claw hammer (pulling nails) make work easier as a lever?",
+    "option1": "It rolls on its curved head to pry nails straight out of boards",
+    "option2": "It uses multiple grooved wheels and steel cable to lift massive beams",
+    "option3": "It hooks under a metal cap while resting on top to pry it off",
+    "option4": "It twists spiral metal threads securely into a lamp socket",
+    "ans": 1,
+    "definition": "During fixing a wooden birdhouse, a claw hammer (pulling nails) rolls on its curved head to pry nails straight out of boards."
+  },
+  {
+    "question": "In which everyday activity would you most likely use a claw hammer (pulling nails)?",
+    "option1": "Opening a corked bottle",
+    "option2": "Sealing a fizzy drink bottle",
+    "option3": "Fixing a wooden birdhouse",
+    "option4": "Building a sturdy bookshelf",
+    "ans": 3,
+    "definition": "A claw hammer (pulling nails) is a lever handy for fixing a wooden birdhouse."
+  }
+]

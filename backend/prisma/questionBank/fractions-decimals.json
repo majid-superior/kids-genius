@@ -1,0 +1,2306 @@
+[
+  {
+    "question": "What is 2/4 in simplest form?",
+    "option1": "1/3",
+    "option2": "1/4",
+    "option3": "2/3",
+    "option4": "1/2",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 2/4 by their greatest common factor to get 1/2."
+  },
+  {
+    "question": "Simplify the fraction 3/6.",
+    "option1": "2/3",
+    "option2": "1/3",
+    "option3": "1/2",
+    "option4": "1/6",
+    "ans": 3,
+    "definition": "Divide the top and bottom of 3/6 by their greatest common factor to get 1/2."
+  },
+  {
+    "question": "What is 4/8 in simplest form?",
+    "option1": "2/4",
+    "option2": "1/2",
+    "option3": "1/4",
+    "option4": "3/4",
+    "ans": 2,
+    "definition": "Divide the top and bottom of 4/8 by their greatest common factor to get 1/2."
+  },
+  {
+    "question": "Simplify the fraction 5/10.",
+    "option1": "1/2",
+    "option2": "2/5",
+    "option3": "1/10",
+    "option4": "1/5",
+    "ans": 1,
+    "definition": "Divide the top and bottom of 5/10 by their greatest common factor to get 1/2."
+  },
+  {
+    "question": "What is 6/12 in simplest form?",
+    "option1": "1/3",
+    "option2": "1/4",
+    "option3": "2/3",
+    "option4": "1/2",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 6/12 by their greatest common factor to get 1/2."
+  },
+  {
+    "question": "Simplify the fraction 2/6.",
+    "option1": "1/2",
+    "option2": "1/3",
+    "option3": "2/3",
+    "option4": "1/6",
+    "ans": 2,
+    "definition": "Divide the top and bottom of 2/6 by their greatest common factor to get 1/3."
+  },
+  {
+    "question": "What is 3/9 in simplest form?",
+    "option1": "2/3",
+    "option2": "3/4",
+    "option3": "1/2",
+    "option4": "1/3",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 3/9 by their greatest common factor to get 1/3."
+  },
+  {
+    "question": "Simplify the fraction 4/12.",
+    "option1": "1/3",
+    "option2": "2/3",
+    "option3": "1/6",
+    "option4": "1/4",
+    "ans": 1,
+    "definition": "Divide the top and bottom of 4/12 by their greatest common factor to get 1/3."
+  },
+  {
+    "question": "What is 4/6 in simplest form?",
+    "option1": "1/2",
+    "option2": "1/3",
+    "option3": "3/4",
+    "option4": "2/3",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 4/6 by their greatest common factor to get 2/3."
+  },
+  {
+    "question": "Simplify the fraction 6/9.",
+    "option1": "3/4",
+    "option2": "1/3",
+    "option3": "2/9",
+    "option4": "2/3",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 6/9 by their greatest common factor to get 2/3."
+  },
+  {
+    "question": "What is 8/12 in simplest form?",
+    "option1": "1/3",
+    "option2": "3/4",
+    "option3": "2/3",
+    "option4": "4/5",
+    "ans": 3,
+    "definition": "Divide the top and bottom of 8/12 by their greatest common factor to get 2/3."
+  },
+  {
+    "question": "Simplify the fraction 2/8.",
+    "option1": "1/8",
+    "option2": "1/2",
+    "option3": "1/4",
+    "option4": "3/4",
+    "ans": 3,
+    "definition": "Divide the top and bottom of 2/8 by their greatest common factor to get 1/4."
+  },
+  {
+    "question": "What is 3/12 in simplest form?",
+    "option1": "1/3",
+    "option2": "3/4",
+    "option3": "1/6",
+    "option4": "1/4",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 3/12 by their greatest common factor to get 1/4."
+  },
+  {
+    "question": "Simplify the fraction 5/20.",
+    "option1": "1/2",
+    "option2": "1/4",
+    "option3": "2/5",
+    "option4": "1/5",
+    "ans": 2,
+    "definition": "Divide the top and bottom of 5/20 by their greatest common factor to get 1/4."
+  },
+  {
+    "question": "What is 6/8 in simplest form?",
+    "option1": "3/8",
+    "option2": "1/2",
+    "option3": "2/3",
+    "option4": "3/4",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 6/8 by their greatest common factor to get 3/4."
+  },
+  {
+    "question": "Simplify the fraction 9/12.",
+    "option1": "3/5",
+    "option2": "1/4",
+    "option3": "2/3",
+    "option4": "3/4",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 9/12 by their greatest common factor to get 3/4."
+  },
+  {
+    "question": "What is 12/16 in simplest form?",
+    "option1": "3/8",
+    "option2": "3/4",
+    "option3": "2/3",
+    "option4": "4/5",
+    "ans": 2,
+    "definition": "Divide the top and bottom of 12/16 by their greatest common factor to get 3/4."
+  },
+  {
+    "question": "Simplify the fraction 15/20.",
+    "option1": "3/4",
+    "option2": "4/5",
+    "option3": "2/3",
+    "option4": "3/5",
+    "ans": 1,
+    "definition": "Divide the top and bottom of 15/20 by their greatest common factor to get 3/4."
+  },
+  {
+    "question": "What is 2/10 in simplest form?",
+    "option1": "2/5",
+    "option2": "1/5",
+    "option3": "1/10",
+    "option4": "1/2",
+    "ans": 2,
+    "definition": "Divide the top and bottom of 2/10 by their greatest common factor to get 1/5."
+  },
+  {
+    "question": "Simplify the fraction 3/15.",
+    "option1": "1/3",
+    "option2": "1/6",
+    "option3": "3/5",
+    "option4": "1/5",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 3/15 by their greatest common factor to get 1/5."
+  },
+  {
+    "question": "What is 4/10 in simplest form?",
+    "option1": "2/5",
+    "option2": "1/2",
+    "option3": "3/5",
+    "option4": "1/5",
+    "ans": 1,
+    "definition": "Divide the top and bottom of 4/10 by their greatest common factor to get 2/5."
+  },
+  {
+    "question": "Simplify the fraction 6/15.",
+    "option1": "1/5",
+    "option2": "2/5",
+    "option3": "3/5",
+    "option4": "2/3",
+    "ans": 2,
+    "definition": "Divide the top and bottom of 6/15 by their greatest common factor to get 2/5."
+  },
+  {
+    "question": "What is 6/10 in simplest form?",
+    "option1": "1/2",
+    "option2": "4/5",
+    "option3": "2/5",
+    "option4": "3/5",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 6/10 by their greatest common factor to get 3/5."
+  },
+  {
+    "question": "Simplify the fraction 9/15.",
+    "option1": "4/5",
+    "option2": "2/5",
+    "option3": "3/5",
+    "option4": "3/4",
+    "ans": 3,
+    "definition": "Divide the top and bottom of 9/15 by their greatest common factor to get 3/5."
+  },
+  {
+    "question": "What is 8/10 in simplest form?",
+    "option1": "3/4",
+    "option2": "3/5",
+    "option3": "2/5",
+    "option4": "4/5",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 8/10 by their greatest common factor to get 4/5."
+  },
+  {
+    "question": "Simplify the fraction 12/15.",
+    "option1": "2/3",
+    "option2": "3/5",
+    "option3": "4/6",
+    "option4": "4/5",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 12/15 by their greatest common factor to get 4/5."
+  },
+  {
+    "question": "What is 2/12 in simplest form?",
+    "option1": "1/3",
+    "option2": "1/6",
+    "option3": "1/2",
+    "option4": "1/4",
+    "ans": 2,
+    "definition": "Divide the top and bottom of 2/12 by their greatest common factor to get 1/6."
+  },
+  {
+    "question": "Simplify the fraction 3/18.",
+    "option1": "1/9",
+    "option2": "2/6",
+    "option3": "1/6",
+    "option4": "1/3",
+    "ans": 3,
+    "definition": "Divide the top and bottom of 3/18 by their greatest common factor to get 1/6."
+  },
+  {
+    "question": "What is 10/12 in simplest form?",
+    "option1": "3/4",
+    "option2": "4/5",
+    "option3": "5/6",
+    "option4": "2/3",
+    "ans": 3,
+    "definition": "Divide the top and bottom of 10/12 by their greatest common factor to get 5/6."
+  },
+  {
+    "question": "Simplify the fraction 4/16.",
+    "option1": "1/4",
+    "option2": "1/2",
+    "option3": "2/4",
+    "option4": "1/8",
+    "ans": 1,
+    "definition": "Divide the top and bottom of 4/16 by their greatest common factor to get 1/4."
+  },
+  {
+    "question": "What is 14/16 in simplest form?",
+    "option1": "3/4",
+    "option2": "6/8",
+    "option3": "5/6",
+    "option4": "7/8",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 14/16 by their greatest common factor to get 7/8."
+  },
+  {
+    "question": "Simplify the fraction 6/16.",
+    "option1": "1/4",
+    "option2": "3/4",
+    "option3": "2/8",
+    "option4": "3/8",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 6/16 by their greatest common factor to get 3/8."
+  },
+  {
+    "question": "What is 10/16 in simplest form?",
+    "option1": "1/2",
+    "option2": "5/6",
+    "option3": "3/4",
+    "option4": "5/8",
+    "ans": 4,
+    "definition": "Divide the top and bottom of 10/16 by their greatest common factor to get 5/8."
+  },
+  {
+    "question": "Simplify the fraction 9/24.",
+    "option1": "3/4",
+    "option2": "3/8",
+    "option3": "1/3",
+    "option4": "1/8",
+    "ans": 2,
+    "definition": "Divide the top and bottom of 9/24 by their greatest common factor to get 3/8."
+  },
+  {
+    "question": "Which fraction is equivalent to 1/2?",
+    "option1": "3/4",
+    "option2": "2/5",
+    "option3": "1/6",
+    "option4": "3/6",
+    "ans": 4,
+    "definition": "Multiplying both the numerator and denominator of 1/2 by the same number gives 3/6."
+  },
+  {
+    "question": "Which fraction is equivalent to 1/3?",
+    "option1": "3/10",
+    "option2": "4/9",
+    "option3": "2/9",
+    "option4": "4/12",
+    "ans": 4,
+    "definition": "Multiplying both the numerator and denominator of 1/3 by the same number gives 4/12."
+  },
+  {
+    "question": "Which fraction is equivalent to 2/3?",
+    "option1": "6/9",
+    "option2": "5/8",
+    "option3": "4/9",
+    "option4": "3/6",
+    "ans": 1,
+    "definition": "Multiplying both the numerator and denominator of 2/3 by the same number gives 6/9."
+  },
+  {
+    "question": "Which fraction is equivalent to 1/4?",
+    "option1": "3/12",
+    "option2": "3/8",
+    "option3": "2/10",
+    "option4": "4/12",
+    "ans": 1,
+    "definition": "Multiplying both the numerator and denominator of 1/4 by the same number gives 3/12."
+  },
+  {
+    "question": "Which fraction is equivalent to 3/4?",
+    "option1": "7/10",
+    "option2": "6/12",
+    "option3": "8/12",
+    "option4": "9/12",
+    "ans": 4,
+    "definition": "Multiplying both the numerator and denominator of 3/4 by the same number gives 9/12."
+  },
+  {
+    "question": "Which fraction is equivalent to 1/5?",
+    "option1": "3/15",
+    "option2": "4/15",
+    "option3": "3/10",
+    "option4": "2/15",
+    "ans": 1,
+    "definition": "Multiplying both the numerator and denominator of 1/5 by the same number gives 3/15."
+  },
+  {
+    "question": "Which fraction is equivalent to 2/5?",
+    "option1": "2/10",
+    "option2": "4/10",
+    "option3": "4/15",
+    "option4": "3/10",
+    "ans": 2,
+    "definition": "Multiplying both the numerator and denominator of 2/5 by the same number gives 4/10."
+  },
+  {
+    "question": "Which fraction is equivalent to 3/5?",
+    "option1": "6/15",
+    "option2": "6/10",
+    "option3": "5/10",
+    "option4": "4/10",
+    "ans": 2,
+    "definition": "Multiplying both the numerator and denominator of 3/5 by the same number gives 6/10."
+  },
+  {
+    "question": "Which fraction is equivalent to 4/5?",
+    "option1": "7/10",
+    "option2": "8/10",
+    "option3": "6/10",
+    "option4": "8/12",
+    "ans": 2,
+    "definition": "Multiplying both the numerator and denominator of 4/5 by the same number gives 8/10."
+  },
+  {
+    "question": "Which fraction is equivalent to 1/6?",
+    "option1": "2/12",
+    "option2": "2/10",
+    "option3": "3/12",
+    "option4": "1/12",
+    "ans": 1,
+    "definition": "Multiplying both the numerator and denominator of 1/6 by the same number gives 2/12."
+  },
+  {
+    "question": "Which fraction is equivalent to 5/6?",
+    "option1": "8/12",
+    "option2": "10/12",
+    "option3": "5/12",
+    "option4": "9/12",
+    "ans": 2,
+    "definition": "Multiplying both the numerator and denominator of 5/6 by the same number gives 10/12."
+  },
+  {
+    "question": "Which fraction is equivalent to 3/8?",
+    "option1": "6/16",
+    "option2": "4/16",
+    "option3": "5/16",
+    "option4": "6/12",
+    "ans": 1,
+    "definition": "Multiplying both the numerator and denominator of 3/8 by the same number gives 6/16."
+  },
+  {
+    "question": "Which fraction is equivalent to 5/8?",
+    "option1": "10/12",
+    "option2": "10/16",
+    "option3": "8/16",
+    "option4": "9/16",
+    "ans": 2,
+    "definition": "Multiplying both the numerator and denominator of 5/8 by the same number gives 10/16."
+  },
+  {
+    "question": "Which fraction is equivalent to 7/8?",
+    "option1": "7/16",
+    "option2": "14/16",
+    "option3": "12/16",
+    "option4": "13/16",
+    "ans": 2,
+    "definition": "Multiplying both the numerator and denominator of 7/8 by the same number gives 14/16."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 1/2 = ?/8",
+    "option1": "6",
+    "option2": "4",
+    "option3": "5",
+    "option4": "3",
+    "ans": 2,
+    "definition": "Multiply top and bottom of 1/2 by 4: 1×4 = 4, so 1/2 = 4/8."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 1/2 = ?/12",
+    "option1": "5",
+    "option2": "6",
+    "option3": "8",
+    "option4": "7",
+    "ans": 2,
+    "definition": "Multiply top and bottom of 1/2 by 6: 1×6 = 6, so 1/2 = 6/12."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 1/3 = ?/12",
+    "option1": "5",
+    "option2": "6",
+    "option3": "3",
+    "option4": "4",
+    "ans": 4,
+    "definition": "Multiply top and bottom of 1/3 by 4: 1×4 = 4, so 1/3 = 4/12."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 2/3 = ?/12",
+    "option1": "10",
+    "option2": "8",
+    "option3": "9",
+    "option4": "7",
+    "ans": 2,
+    "definition": "Multiply top and bottom of 2/3 by 4: 2×4 = 8, so 2/3 = 8/12."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 3/4 = ?/12",
+    "option1": "9",
+    "option2": "10",
+    "option3": "8",
+    "option4": "11",
+    "ans": 1,
+    "definition": "Multiply top and bottom of 3/4 by 3: 3×3 = 9, so 3/4 = 9/12."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 3/4 = ?/8",
+    "option1": "7",
+    "option2": "8",
+    "option3": "6",
+    "option4": "5",
+    "ans": 3,
+    "definition": "Multiply top and bottom of 3/4 by 2: 3×2 = 6, so 3/4 = 6/8."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 1/4 = ?/16",
+    "option1": "4",
+    "option2": "5",
+    "option3": "6",
+    "option4": "3",
+    "ans": 1,
+    "definition": "Multiply top and bottom of 1/4 by 4: 1×4 = 4, so 1/4 = 4/16."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 2/5 = ?/10",
+    "option1": "3",
+    "option2": "5",
+    "option3": "4",
+    "option4": "6",
+    "ans": 3,
+    "definition": "Multiply top and bottom of 2/5 by 2: 2×2 = 4, so 2/5 = 4/10."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 3/5 = ?/15",
+    "option1": "8",
+    "option2": "9",
+    "option3": "10",
+    "option4": "11",
+    "ans": 2,
+    "definition": "Multiply top and bottom of 3/5 by 3: 3×3 = 9, so 3/5 = 9/15."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 4/5 = ?/20",
+    "option1": "16",
+    "option2": "18",
+    "option3": "15",
+    "option4": "17",
+    "ans": 1,
+    "definition": "Multiply top and bottom of 4/5 by 4: 4×4 = 16, so 4/5 = 16/20."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 5/6 = ?/18",
+    "option1": "14",
+    "option2": "16",
+    "option3": "15",
+    "option4": "17",
+    "ans": 3,
+    "definition": "Multiply top and bottom of 5/6 by 3: 5×3 = 15, so 5/6 = 15/18."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 1/5 = ?/25",
+    "option1": "6",
+    "option2": "7",
+    "option3": "4",
+    "option4": "5",
+    "ans": 4,
+    "definition": "Multiply top and bottom of 1/5 by 5: 1×5 = 5, so 1/5 = 5/25."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 3/10 = ?/100",
+    "option1": "32",
+    "option2": "29",
+    "option3": "30",
+    "option4": "31",
+    "ans": 3,
+    "definition": "Multiply top and bottom of 3/10 by 10: 3×10 = 30, so 3/10 = 30/100."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 7/10 = ?/100",
+    "option1": "71",
+    "option2": "72",
+    "option3": "70",
+    "option4": "69",
+    "ans": 3,
+    "definition": "Multiply top and bottom of 7/10 by 10: 7×10 = 70, so 7/10 = 70/100."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 1/4 = ?/100",
+    "option1": "24",
+    "option2": "25",
+    "option3": "26",
+    "option4": "27",
+    "ans": 2,
+    "definition": "Multiply top and bottom of 1/4 by 25: 1×25 = 25, so 1/4 = 25/100."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 3/4 = ?/100",
+    "option1": "77",
+    "option2": "75",
+    "option3": "76",
+    "option4": "74",
+    "ans": 2,
+    "definition": "Multiply top and bottom of 3/4 by 25: 3×25 = 75, so 3/4 = 75/100."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 1/2 = ?/100",
+    "option1": "51",
+    "option2": "52",
+    "option3": "49",
+    "option4": "50",
+    "ans": 4,
+    "definition": "Multiply top and bottom of 1/2 by 50: 1×50 = 50, so 1/2 = 50/100."
+  },
+  {
+    "question": "Find the missing numerator in the equivalent fraction: 2/5 = ?/100",
+    "option1": "41",
+    "option2": "39",
+    "option3": "40",
+    "option4": "42",
+    "ans": 3,
+    "definition": "Multiply top and bottom of 2/5 by 20: 2×20 = 40, so 2/5 = 40/100."
+  },
+  {
+    "question": "Which fraction is greater: 1/2 or 1/4?",
+    "option1": "Cannot tell",
+    "option2": "1/2",
+    "option3": "They are equal",
+    "option4": "1/4",
+    "ans": 2,
+    "definition": "When two fractions have the same numerator (1), the smaller denominator means larger pieces, so 1/2 > 1/4."
+  },
+  {
+    "question": "Which fraction is greater: 1/3 or 1/5?",
+    "option1": "1/3",
+    "option2": "They are equal",
+    "option3": "1/5",
+    "option4": "1/15",
+    "ans": 1,
+    "definition": "Sharing into 3 pieces gives bigger pieces than sharing into 5 pieces, so 1/3 > 1/5."
+  },
+  {
+    "question": "Which fraction is greater: 3/4 or 2/3?",
+    "option1": "2/3",
+    "option2": "3/4",
+    "option3": "They are equal",
+    "option4": "1/2",
+    "ans": 2,
+    "definition": "3/4 = 9/12 and 2/3 = 8/12, so 3/4 is greater."
+  },
+  {
+    "question": "Which fraction is greater: 5/6 or 3/4?",
+    "option1": "5/6",
+    "option2": "3/4",
+    "option3": "They are equal",
+    "option4": "1/2",
+    "ans": 1,
+    "definition": "5/6 = 10/12 and 3/4 = 9/12, so 5/6 is greater."
+  },
+  {
+    "question": "Which fraction is greater: 2/5 or 1/2?",
+    "option1": "1/2",
+    "option2": "2/5",
+    "option3": "They are equal",
+    "option4": "1/5",
+    "ans": 1,
+    "definition": "1/2 = 5/10 and 2/5 = 4/10, so 1/2 is greater."
+  },
+  {
+    "question": "Which fraction is greater: 7/8 or 3/4?",
+    "option1": "3/4",
+    "option2": "7/8",
+    "option3": "They are equal",
+    "option4": "5/8",
+    "ans": 2,
+    "definition": "3/4 = 6/8, and 7/8 is greater than 6/8."
+  },
+  {
+    "question": "Which fraction is greater: 5/8 or 1/2?",
+    "option1": "3/8",
+    "option2": "1/2",
+    "option3": "5/8",
+    "option4": "They are equal",
+    "ans": 3,
+    "definition": "1/2 = 4/8, and 5/8 is greater than 4/8."
+  },
+  {
+    "question": "Which fraction is greater: 3/5 or 1/2?",
+    "option1": "3/5",
+    "option2": "2/5",
+    "option3": "1/2",
+    "option4": "They are equal",
+    "ans": 1,
+    "definition": "3/5 = 6/10 and 1/2 = 5/10, so 3/5 is greater."
+  },
+  {
+    "question": "Which fraction is greater: 4/7 or 3/7?",
+    "option1": "1/7",
+    "option2": "They are equal",
+    "option3": "3/7",
+    "option4": "4/7",
+    "ans": 4,
+    "definition": "With the same denominator (7), 4 parts is more than 3 parts."
+  },
+  {
+    "question": "Which fraction is smaller: 1/6 or 1/8?",
+    "option1": "1/2",
+    "option2": "They are equal",
+    "option3": "1/6",
+    "option4": "1/8",
+    "ans": 4,
+    "definition": "Cutting a whole into 8 pieces makes smaller pieces than cutting into 6 pieces, so 1/8 < 1/6."
+  },
+  {
+    "question": "Which fraction is smaller: 2/3 or 3/5?",
+    "option1": "They are equal",
+    "option2": "2/3",
+    "option3": "3/5",
+    "option4": "3/4",
+    "ans": 3,
+    "definition": "2/3 = 10/15 and 3/5 = 9/15, so 3/5 is smaller."
+  },
+  {
+    "question": "Which fraction is smaller: 3/8 or 1/2?",
+    "option1": "3/8",
+    "option2": "They are equal",
+    "option3": "1/2",
+    "option4": "5/8",
+    "ans": 1,
+    "definition": "1/2 = 4/8, so 3/8 is smaller than 1/2."
+  },
+  {
+    "question": "Which is the largest fraction: 1/2, 1/3, 1/4, or 1/5?",
+    "option1": "1/5",
+    "option2": "1/4",
+    "option3": "1/3",
+    "option4": "1/2",
+    "ans": 4,
+    "definition": "Among unit fractions, the one with the smallest denominator (2) is the largest."
+  },
+  {
+    "question": "Which is the smallest fraction: 1/2, 1/3, 1/4, or 1/10?",
+    "option1": "1/3",
+    "option2": "1/10",
+    "option3": "1/2",
+    "option4": "1/4",
+    "ans": 2,
+    "definition": "Splitting something into 10 equal parts gives the smallest piece (1/10)."
+  },
+  {
+    "question": "Which fraction is closest to 1 whole: 1/2, 2/3, 3/4, or 7/8?",
+    "option1": "3/4",
+    "option2": "2/3",
+    "option3": "7/8",
+    "option4": "1/2",
+    "ans": 3,
+    "definition": "7/8 is only 1/8 away from 1 whole, which is closer than 3/4 (1/4 away)."
+  },
+  {
+    "question": "Which fraction is equal to 1 whole?",
+    "option1": "1/8",
+    "option2": "7/8",
+    "option3": "8/9",
+    "option4": "8/8",
+    "ans": 4,
+    "definition": "Any fraction with the same non-zero numerator and denominator equals 1 whole, such as 8/8."
+  },
+  {
+    "question": "Which fraction is greater than 1 whole?",
+    "option1": "5/4",
+    "option2": "3/4",
+    "option3": "4/5",
+    "option4": "4/4",
+    "ans": 1,
+    "definition": "5/4 is an improper fraction because the numerator (5) is bigger than the denominator (4)."
+  },
+  {
+    "question": "Which fraction is less than 1/2?",
+    "option1": "5/8",
+    "option2": "1/2",
+    "option3": "3/8",
+    "option4": "3/4",
+    "ans": 3,
+    "definition": "Half of 8 is 4 (4/8 = 1/2), so 3/8 is less than 1/2."
+  },
+  {
+    "question": "Which fraction is greater than 1/2?",
+    "option1": "3/6",
+    "option2": "5/6",
+    "option3": "2/6",
+    "option4": "1/3",
+    "ans": 2,
+    "definition": "Half of 6 is 3 (3/6 = 1/2), so 5/6 is greater than 1/2."
+  },
+  {
+    "question": "Which fraction equals 0?",
+    "option1": "0/5",
+    "option2": "1/5",
+    "option3": "5/5",
+    "option4": "5/1",
+    "ans": 1,
+    "definition": "Zero parts out of 5 equals 0."
+  },
+  {
+    "question": "In the fraction 3/7, what is the numerator?",
+    "option1": "3",
+    "option2": "10",
+    "option3": "7",
+    "option4": "4",
+    "ans": 1,
+    "definition": "The numerator is the top number of a fraction, which is 3 in 3/7."
+  },
+  {
+    "question": "In the fraction 5/9, what is the denominator?",
+    "option1": "5",
+    "option2": "9",
+    "option3": "14",
+    "option4": "4",
+    "ans": 2,
+    "definition": "The denominator is the bottom number of a fraction, showing total equal parts: 9."
+  },
+  {
+    "question": "Which mixed number equals 5/2?",
+    "option1": "2 1/2",
+    "option2": "2 1/5",
+    "option3": "3 1/2",
+    "option4": "1 1/2",
+    "ans": 1,
+    "definition": "5 divided by 2 is 2 with a remainder of 1, so 5/2 = 2 1/2."
+  },
+  {
+    "question": "Which mixed number equals 7/4?",
+    "option1": "1 3/4",
+    "option2": "2 1/4",
+    "option3": "1 1/4",
+    "option4": "1 3/7",
+    "ans": 1,
+    "definition": "7 divided by 4 is 1 with 3 left over, so 7/4 = 1 3/4."
+  },
+  {
+    "question": "Which improper fraction equals 1 1/2?",
+    "option1": "2/3",
+    "option2": "4/2",
+    "option3": "5/2",
+    "option4": "3/2",
+    "ans": 4,
+    "definition": "1 whole is 2/2, plus 1/2 more equals 3/2."
+  },
+  {
+    "question": "Which improper fraction equals 2 1/3?",
+    "option1": "7/3",
+    "option2": "5/3",
+    "option3": "8/3",
+    "option4": "6/3",
+    "ans": 1,
+    "definition": "2 wholes equal 6/3, plus 1/3 equals 7/3."
+  },
+  {
+    "question": "Which fraction is between 1/4 and 3/4?",
+    "option1": "1",
+    "option2": "7/8",
+    "option3": "1/8",
+    "option4": "1/2",
+    "ans": 4,
+    "definition": "1/2 equals 2/4, which sits right between 1/4 and 3/4."
+  },
+  {
+    "question": "Which fraction is greater: 4/5 or 7/10?",
+    "option1": "7/10",
+    "option2": "3/5",
+    "option3": "They are equal",
+    "option4": "4/5",
+    "ans": 4,
+    "definition": "4/5 = 8/10, which is greater than 7/10."
+  },
+  {
+    "question": "Which fraction is greater: 5/12 or 1/3?",
+    "option1": "1/4",
+    "option2": "5/12",
+    "option3": "1/3",
+    "option4": "They are equal",
+    "ans": 2,
+    "definition": "1/3 = 4/12, and 5/12 > 4/12."
+  },
+  {
+    "question": "Which fraction is smaller: 3/4 or 5/8?",
+    "option1": "3/4",
+    "option2": "7/8",
+    "option3": "They are equal",
+    "option4": "5/8",
+    "ans": 4,
+    "definition": "3/4 = 6/8, so 5/8 is smaller than 6/8."
+  },
+  {
+    "question": "What do we call a fraction whose numerator is 1, like 1/5?",
+    "option1": "Improper fraction",
+    "option2": "Unit fraction",
+    "option3": "Whole number",
+    "option4": "Mixed number",
+    "ans": 2,
+    "definition": "A fraction with 1 in the numerator is called a unit fraction."
+  },
+  {
+    "question": "What do we call a fraction like 9/4 where the top is bigger than the bottom?",
+    "option1": "Decimal",
+    "option2": "Improper fraction",
+    "option3": "Proper fraction",
+    "option4": "Unit fraction",
+    "ans": 2,
+    "definition": "An improper fraction has a numerator greater than or equal to its denominator."
+  },
+  {
+    "question": "What is 1/5 + 2/5?",
+    "option1": "4/5",
+    "option2": "3/5",
+    "option3": "3/10",
+    "option4": "2/5",
+    "ans": 2,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1/5 + 2/5 = 3/5."
+  },
+  {
+    "question": "What is 2/7 + 3/7?",
+    "option1": "5/14",
+    "option2": "4/7",
+    "option3": "5/7",
+    "option4": "6/7",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 2/7 + 3/7 = 5/7."
+  },
+  {
+    "question": "What is 3/8 + 2/8?",
+    "option1": "5/8",
+    "option2": "5/16",
+    "option3": "3/8",
+    "option4": "6/8",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 3/8 + 2/8 = 5/8."
+  },
+  {
+    "question": "What is 1/6 + 4/6?",
+    "option1": "3/6",
+    "option2": "5/12",
+    "option3": "5/6",
+    "option4": "4/6",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1/6 + 4/6 = 5/6."
+  },
+  {
+    "question": "What is 4/9 + 3/9?",
+    "option1": "7/9",
+    "option2": "6/9",
+    "option3": "7/18",
+    "option4": "8/9",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 4/9 + 3/9 = 7/9."
+  },
+  {
+    "question": "What is 2/11 + 5/11?",
+    "option1": "7/11",
+    "option2": "6/11",
+    "option3": "7/22",
+    "option4": "8/11",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 2/11 + 5/11 = 7/11."
+  },
+  {
+    "question": "What is 3/10 + 4/10?",
+    "option1": "7/10",
+    "option2": "6/10",
+    "option3": "7/20",
+    "option4": "8/10",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 3/10 + 4/10 = 7/10."
+  },
+  {
+    "question": "What is 5/12 + 2/12?",
+    "option1": "8/12",
+    "option2": "7/24",
+    "option3": "6/12",
+    "option4": "7/12",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 5/12 + 2/12 = 7/12."
+  },
+  {
+    "question": "What is 1/4 + 1/4 (simplified)?",
+    "option1": "3/4",
+    "option2": "1/4",
+    "option3": "2/8",
+    "option4": "1/2",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1/4 + 1/4 (simplified) = 1/2."
+  },
+  {
+    "question": "What is 1/8 + 3/8 (simplified)?",
+    "option1": "1/2",
+    "option2": "1/4",
+    "option3": "4/16",
+    "option4": "3/8",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1/8 + 3/8 (simplified) = 1/2."
+  },
+  {
+    "question": "What is 2/6 + 2/6 (simplified)?",
+    "option1": "1/3",
+    "option2": "4/12",
+    "option3": "1/2",
+    "option4": "2/3",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 2/6 + 2/6 (simplified) = 2/3."
+  },
+  {
+    "question": "What is 1/10 + 3/10 (simplified)?",
+    "option1": "4/20",
+    "option2": "1/5",
+    "option3": "3/10",
+    "option4": "2/5",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1/10 + 3/10 (simplified) = 2/5."
+  },
+  {
+    "question": "What is 3/4 + 1/4?",
+    "option1": "4/8",
+    "option2": "3/4",
+    "option3": "1",
+    "option4": "1/2",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 3/4 + 1/4 = 1."
+  },
+  {
+    "question": "What is 5/8 + 3/8?",
+    "option1": "7/8",
+    "option2": "1/2",
+    "option3": "8/16",
+    "option4": "1",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 5/8 + 3/8 = 1."
+  },
+  {
+    "question": "What is 2/5 + 3/5?",
+    "option1": "5/10",
+    "option2": "6/5",
+    "option3": "4/5",
+    "option4": "1",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 2/5 + 3/5 = 1."
+  },
+  {
+    "question": "What is 4/7 - 1/7?",
+    "option1": "5/7",
+    "option2": "3/14",
+    "option3": "2/7",
+    "option4": "3/7",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 4/7 - 1/7 = 3/7."
+  },
+  {
+    "question": "What is 7/8 - 2/8?",
+    "option1": "4/8",
+    "option2": "5/16",
+    "option3": "6/8",
+    "option4": "5/8",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 7/8 - 2/8 = 5/8."
+  },
+  {
+    "question": "What is 5/6 - 4/6?",
+    "option1": "5/6",
+    "option2": "1/12",
+    "option3": "1/6",
+    "option4": "2/6",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 5/6 - 4/6 = 1/6."
+  },
+  {
+    "question": "What is 8/9 - 4/9?",
+    "option1": "4/9",
+    "option2": "3/9",
+    "option3": "4/18",
+    "option4": "5/9",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 8/9 - 4/9 = 4/9."
+  },
+  {
+    "question": "What is 9/10 - 2/10?",
+    "option1": "7/20",
+    "option2": "8/10",
+    "option3": "6/10",
+    "option4": "7/10",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 9/10 - 2/10 = 7/10."
+  },
+  {
+    "question": "What is 11/12 - 4/12?",
+    "option1": "7/12",
+    "option2": "6/12",
+    "option3": "7/24",
+    "option4": "5/12",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 11/12 - 4/12 = 7/12."
+  },
+  {
+    "question": "What is 5/8 - 1/8 (simplified)?",
+    "option1": "1/2",
+    "option2": "4/16",
+    "option3": "1/4",
+    "option4": "3/8",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 5/8 - 1/8 (simplified) = 1/2."
+  },
+  {
+    "question": "What is 7/12 - 3/12 (simplified)?",
+    "option1": "1/2",
+    "option2": "1/4",
+    "option3": "1/3",
+    "option4": "4/24",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 7/12 - 3/12 (simplified) = 1/3."
+  },
+  {
+    "question": "What is 9/10 - 3/10 (simplified)?",
+    "option1": "4/5",
+    "option2": "2/5",
+    "option3": "6/20",
+    "option4": "3/5",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 9/10 - 3/10 (simplified) = 3/5."
+  },
+  {
+    "question": "What is 1 - 1/4?",
+    "option1": "1/4",
+    "option2": "3/4",
+    "option3": "1/3",
+    "option4": "2/4",
+    "ans": 2,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1 - 1/4 = 3/4."
+  },
+  {
+    "question": "What is 1 - 2/5?",
+    "option1": "2/5",
+    "option2": "3/5",
+    "option3": "1/5",
+    "option4": "4/5",
+    "ans": 2,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1 - 2/5 = 3/5."
+  },
+  {
+    "question": "What is 1 - 3/8?",
+    "option1": "7/8",
+    "option2": "5/8",
+    "option3": "4/8",
+    "option4": "3/8",
+    "ans": 2,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1 - 3/8 = 5/8."
+  },
+  {
+    "question": "What is 1 - 1/6?",
+    "option1": "2/3",
+    "option2": "1/6",
+    "option3": "4/6",
+    "option4": "5/6",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1 - 1/6 = 5/6."
+  },
+  {
+    "question": "What is 1 - 5/12?",
+    "option1": "6/12",
+    "option2": "8/12",
+    "option3": "7/12",
+    "option4": "5/12",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1 - 5/12 = 7/12."
+  },
+  {
+    "question": "What is 1 - 3/10?",
+    "option1": "6/10",
+    "option2": "9/10",
+    "option3": "3/10",
+    "option4": "7/10",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1 - 3/10 = 7/10."
+  },
+  {
+    "question": "What is 2/9 + 5/9?",
+    "option1": "8/9",
+    "option2": "3/9",
+    "option3": "7/9",
+    "option4": "7/18",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 2/9 + 5/9 = 7/9."
+  },
+  {
+    "question": "What is 6/7 - 2/7?",
+    "option1": "5/7",
+    "option2": "4/7",
+    "option3": "4/14",
+    "option4": "3/7",
+    "ans": 2,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 6/7 - 2/7 = 4/7."
+  },
+  {
+    "question": "What is 1/12 + 4/12?",
+    "option1": "7/12",
+    "option2": "4/12",
+    "option3": "5/24",
+    "option4": "5/12",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1/12 + 4/12 = 5/12."
+  },
+  {
+    "question": "What is 7/9 - 5/9?",
+    "option1": "1/9",
+    "option2": "2/18",
+    "option3": "3/9",
+    "option4": "2/9",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 7/9 - 5/9 = 2/9."
+  },
+  {
+    "question": "What is 3/11 + 6/11?",
+    "option1": "7/11",
+    "option2": "9/22",
+    "option3": "8/11",
+    "option4": "9/11",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 3/11 + 6/11 = 9/11."
+  },
+  {
+    "question": "What is 10/11 - 3/11?",
+    "option1": "7/11",
+    "option2": "6/11",
+    "option3": "7/22",
+    "option4": "8/11",
+    "ans": 1,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 10/11 - 3/11 = 7/11."
+  },
+  {
+    "question": "What is 2/8 + 5/8?",
+    "option1": "7/16",
+    "option2": "6/8",
+    "option3": "7/8",
+    "option4": "5/8",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 2/8 + 5/8 = 7/8."
+  },
+  {
+    "question": "What is 1 - 4/9?",
+    "option1": "4/9",
+    "option2": "6/9",
+    "option3": "3/9",
+    "option4": "5/9",
+    "ans": 4,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1 - 4/9 = 5/9."
+  },
+  {
+    "question": "What is 1 - 2/7?",
+    "option1": "4/7",
+    "option2": "2/7",
+    "option3": "5/7",
+    "option4": "6/7",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 1 - 2/7 = 5/7."
+  },
+  {
+    "question": "What is 3/5 + 1/5?",
+    "option1": "3/5",
+    "option2": "2/5",
+    "option3": "4/5",
+    "option4": "4/10",
+    "ans": 3,
+    "definition": "When adding or subtracting fractions with the same denominator, keep the denominator the same and add or subtract the numerators: 3/5 + 1/5 = 4/5."
+  },
+  {
+    "question": "What is 1/2 of 24?",
+    "option1": "16",
+    "option2": "12",
+    "option3": "10",
+    "option4": "14",
+    "ans": 2,
+    "definition": "Divide 24 by 2 (24 ÷ 2 = 12), then multiply by 1: 12 × 1 = 12."
+  },
+  {
+    "question": "What is 1/2 of 36?",
+    "option1": "22",
+    "option2": "18",
+    "option3": "20",
+    "option4": "16",
+    "ans": 2,
+    "definition": "Divide 36 by 2 (36 ÷ 2 = 18), then multiply by 1: 18 × 1 = 18."
+  },
+  {
+    "question": "What is 1/3 of 18?",
+    "option1": "10",
+    "option2": "6",
+    "option3": "8",
+    "option4": "4",
+    "ans": 2,
+    "definition": "Divide 18 by 3 (18 ÷ 3 = 6), then multiply by 1: 6 × 1 = 6."
+  },
+  {
+    "question": "What is 1/3 of 27?",
+    "option1": "13",
+    "option2": "9",
+    "option3": "11",
+    "option4": "7",
+    "ans": 2,
+    "definition": "Divide 27 by 3 (27 ÷ 3 = 9), then multiply by 1: 9 × 1 = 9."
+  },
+  {
+    "question": "What is 1/4 of 20?",
+    "option1": "7",
+    "option2": "3",
+    "option3": "9",
+    "option4": "5",
+    "ans": 4,
+    "definition": "Divide 20 by 4 (20 ÷ 4 = 5), then multiply by 1: 5 × 1 = 5."
+  },
+  {
+    "question": "What is 1/4 of 32?",
+    "option1": "10",
+    "option2": "12",
+    "option3": "6",
+    "option4": "8",
+    "ans": 4,
+    "definition": "Divide 32 by 4 (32 ÷ 4 = 8), then multiply by 1: 8 × 1 = 8."
+  },
+  {
+    "question": "What is 1/5 of 25?",
+    "option1": "9",
+    "option2": "5",
+    "option3": "3",
+    "option4": "7",
+    "ans": 2,
+    "definition": "Divide 25 by 5 (25 ÷ 5 = 5), then multiply by 1: 5 × 1 = 5."
+  },
+  {
+    "question": "What is 1/5 of 45?",
+    "option1": "13",
+    "option2": "7",
+    "option3": "11",
+    "option4": "9",
+    "ans": 4,
+    "definition": "Divide 45 by 5 (45 ÷ 5 = 9), then multiply by 1: 9 × 1 = 9."
+  },
+  {
+    "question": "What is 1/6 of 30?",
+    "option1": "7",
+    "option2": "5",
+    "option3": "3",
+    "option4": "9",
+    "ans": 2,
+    "definition": "Divide 30 by 6 (30 ÷ 6 = 5), then multiply by 1: 5 × 1 = 5."
+  },
+  {
+    "question": "What is 1/8 of 40?",
+    "option1": "9",
+    "option2": "7",
+    "option3": "3",
+    "option4": "5",
+    "ans": 4,
+    "definition": "Divide 40 by 8 (40 ÷ 8 = 5), then multiply by 1: 5 × 1 = 5."
+  },
+  {
+    "question": "What is 2/3 of 12?",
+    "option1": "8",
+    "option2": "12",
+    "option3": "6",
+    "option4": "10",
+    "ans": 1,
+    "definition": "Divide 12 by 3 (12 ÷ 3 = 4), then multiply by 2: 4 × 2 = 8."
+  },
+  {
+    "question": "What is 2/3 of 18?",
+    "option1": "12",
+    "option2": "10",
+    "option3": "16",
+    "option4": "14",
+    "ans": 1,
+    "definition": "Divide 18 by 3 (18 ÷ 3 = 6), then multiply by 2: 6 × 2 = 12."
+  },
+  {
+    "question": "What is 2/3 of 24?",
+    "option1": "14",
+    "option2": "20",
+    "option3": "16",
+    "option4": "18",
+    "ans": 3,
+    "definition": "Divide 24 by 3 (24 ÷ 3 = 8), then multiply by 2: 8 × 2 = 16."
+  },
+  {
+    "question": "What is 3/4 of 16?",
+    "option1": "14",
+    "option2": "10",
+    "option3": "12",
+    "option4": "16",
+    "ans": 3,
+    "definition": "Divide 16 by 4 (16 ÷ 4 = 4), then multiply by 3: 4 × 3 = 12."
+  },
+  {
+    "question": "What is 3/4 of 20?",
+    "option1": "15",
+    "option2": "17",
+    "option3": "19",
+    "option4": "13",
+    "ans": 1,
+    "definition": "Divide 20 by 4 (20 ÷ 4 = 5), then multiply by 3: 5 × 3 = 15."
+  },
+  {
+    "question": "What is 3/4 of 28?",
+    "option1": "19",
+    "option2": "25",
+    "option3": "23",
+    "option4": "21",
+    "ans": 4,
+    "definition": "Divide 28 by 4 (28 ÷ 4 = 7), then multiply by 3: 7 × 3 = 21."
+  },
+  {
+    "question": "What is 2/5 of 20?",
+    "option1": "6",
+    "option2": "10",
+    "option3": "8",
+    "option4": "12",
+    "ans": 3,
+    "definition": "Divide 20 by 5 (20 ÷ 5 = 4), then multiply by 2: 4 × 2 = 8."
+  },
+  {
+    "question": "What is 2/5 of 35?",
+    "option1": "16",
+    "option2": "18",
+    "option3": "12",
+    "option4": "14",
+    "ans": 4,
+    "definition": "Divide 35 by 5 (35 ÷ 5 = 7), then multiply by 2: 7 × 2 = 14."
+  },
+  {
+    "question": "What is 3/5 of 25?",
+    "option1": "15",
+    "option2": "17",
+    "option3": "13",
+    "option4": "19",
+    "ans": 1,
+    "definition": "Divide 25 by 5 (25 ÷ 5 = 5), then multiply by 3: 5 × 3 = 15."
+  },
+  {
+    "question": "What is 4/5 of 30?",
+    "option1": "26",
+    "option2": "24",
+    "option3": "22",
+    "option4": "28",
+    "ans": 2,
+    "definition": "Divide 30 by 5 (30 ÷ 5 = 6), then multiply by 4: 6 × 4 = 24."
+  },
+  {
+    "question": "What is 5/6 of 24?",
+    "option1": "18",
+    "option2": "22",
+    "option3": "20",
+    "option4": "24",
+    "ans": 3,
+    "definition": "Divide 24 by 6 (24 ÷ 6 = 4), then multiply by 5: 4 × 5 = 20."
+  },
+  {
+    "question": "What is 3/8 of 32?",
+    "option1": "16",
+    "option2": "10",
+    "option3": "12",
+    "option4": "14",
+    "ans": 3,
+    "definition": "Divide 32 by 8 (32 ÷ 8 = 4), then multiply by 3: 4 × 3 = 12."
+  },
+  {
+    "question": "What is 5/8 of 24?",
+    "option1": "17",
+    "option2": "15",
+    "option3": "13",
+    "option4": "19",
+    "ans": 2,
+    "definition": "Divide 24 by 8 (24 ÷ 8 = 3), then multiply by 5: 3 × 5 = 15."
+  },
+  {
+    "question": "What is 7/10 of 50?",
+    "option1": "39",
+    "option2": "35",
+    "option3": "33",
+    "option4": "37",
+    "ans": 2,
+    "definition": "Divide 50 by 10 (50 ÷ 10 = 5), then multiply by 7: 5 × 7 = 35."
+  },
+  {
+    "question": "A pizza is cut into 8 equal slices. Maya eats 3 slices. What fraction of the pizza did she eat?",
+    "option1": "5/8",
+    "option2": "3/5",
+    "option3": "3/8",
+    "option4": "1/8",
+    "ans": 3,
+    "definition": "Maya ate 3 out of 8 equal slices, which is 3/8 of the pizza."
+  },
+  {
+    "question": "A pizza has 8 equal slices and Leo eats 3 of them. What fraction of the pizza is left?",
+    "option1": "4/8",
+    "option2": "3/8",
+    "option3": "5/3",
+    "option4": "5/8",
+    "ans": 4,
+    "definition": "8 - 3 = 5 slices left out of 8, which is 5/8."
+  },
+  {
+    "question": "A chocolate bar has 10 equal squares. Ali eats 7 squares. What fraction of the bar is left?",
+    "option1": "1/10",
+    "option2": "7/10",
+    "option3": "3/7",
+    "option4": "3/10",
+    "ans": 4,
+    "definition": "10 - 7 = 3 squares left out of 10, so 3/10 remains."
+  },
+  {
+    "question": "In a bag of 12 marbles, 5 are blue and the rest are red. What fraction of the marbles are blue?",
+    "option1": "7/12",
+    "option2": "5/7",
+    "option3": "5/12",
+    "option4": "1/12",
+    "ans": 3,
+    "definition": "5 out of 12 total marbles are blue, which is 5/12."
+  },
+  {
+    "question": "A pie is cut into 6 equal pieces. If 2 pieces are eaten, what simplified fraction of the pie was eaten?",
+    "option1": "2/4",
+    "option2": "1/3",
+    "option3": "1/6",
+    "option4": "2/3",
+    "ans": 2,
+    "definition": "2 out of 6 pieces is 2/6, which simplifies to 1/3."
+  },
+  {
+    "question": "Sara had 20 stickers and gave 1/4 of them to her brother. How many stickers did she give away?",
+    "option1": "5",
+    "option2": "10",
+    "option3": "15",
+    "option4": "4",
+    "ans": 1,
+    "definition": "1/4 of 20 is 20 ÷ 4 = 5 stickers."
+  },
+  {
+    "question": "There are 24 students in a class, and 3/4 of them ride the bus. How many students ride the bus?",
+    "option1": "16",
+    "option2": "12",
+    "option3": "20",
+    "option4": "18",
+    "ans": 4,
+    "definition": "1/4 of 24 is 6, so 3/4 of 24 is 6 × 3 = 18 students."
+  },
+  {
+    "question": "A garden has 15 flowers, and 2/5 of them are yellow. How many yellow flowers are there?",
+    "option1": "10",
+    "option2": "6",
+    "option3": "9",
+    "option4": "5",
+    "ans": 2,
+    "definition": "1/5 of 15 is 3, so 2/5 of 15 is 3 × 2 = 6 yellow flowers."
+  },
+  {
+    "question": "A jug holds 1 liter of juice. If Sam pours out 1/4 of a liter, what fraction of a liter is left?",
+    "option1": "3/4",
+    "option2": "2/4",
+    "option3": "1/4",
+    "option4": "1/2",
+    "ans": 1,
+    "definition": "1 - 1/4 = 3/4 of a liter remaining."
+  },
+  {
+    "question": "Omar walked 3/10 of a trail before lunch and 4/10 after lunch. What fraction of the trail did he walk in total?",
+    "option1": "1/10",
+    "option2": "7/20",
+    "option3": "7/10",
+    "option4": "3/10",
+    "ans": 3,
+    "definition": "3/10 + 4/10 = 7/10 of the trail."
+  },
+  {
+    "question": "A ribbon is cut into 5 equal parts. Each part is what fraction of the whole ribbon?",
+    "option1": "5/1",
+    "option2": "1/5",
+    "option3": "4/5",
+    "option4": "1/4",
+    "ans": 2,
+    "definition": "One out of 5 equal parts is 1/5."
+  },
+  {
+    "question": "A cake is shared equally among 4 kids. What fraction of the cake does each kid receive?",
+    "option1": "1/3",
+    "option2": "1/4",
+    "option3": "1/2",
+    "option4": "3/4",
+    "ans": 2,
+    "definition": "Sharing equally among 4 kids gives each kid 1/4 of the cake."
+  },
+  {
+    "question": "If 3/4 of an hour is 45 minutes, how many minutes is 1/4 of an hour?",
+    "option1": "20",
+    "option2": "30",
+    "option3": "10",
+    "option4": "15",
+    "ans": 4,
+    "definition": "60 minutes ÷ 4 = 15 minutes."
+  },
+  {
+    "question": "A team won 7 out of 10 games. What fraction of the games did the team lose?",
+    "option1": "1/10",
+    "option2": "7/10",
+    "option3": "3/10",
+    "option4": "3/7",
+    "ans": 3,
+    "definition": "They lost 10 - 7 = 3 games out of 10, which is 3/10."
+  },
+  {
+    "question": "In the decimal 4.72, which digit is in the tenths place?",
+    "option1": "4",
+    "option2": "2",
+    "option3": "7",
+    "option4": "0",
+    "ans": 3,
+    "definition": "The tenths place is the first digit to the right of the decimal point, which is 7."
+  },
+  {
+    "question": "In the decimal 8.39, which digit is in the hundredths place?",
+    "option1": "0",
+    "option2": "9",
+    "option3": "3",
+    "option4": "8",
+    "ans": 2,
+    "definition": "The hundredths place is the second digit after the decimal point, which is 9."
+  },
+  {
+    "question": "In the decimal 12.456, which digit is in the thousandths place?",
+    "option1": "4",
+    "option2": "6",
+    "option3": "2",
+    "option4": "5",
+    "ans": 2,
+    "definition": "The thousandths place is the third digit to the right of the decimal point, which is 6."
+  },
+  {
+    "question": "In the decimal 6.85, which digit is in the ones place?",
+    "option1": "8",
+    "option2": "0",
+    "option3": "5",
+    "option4": "6",
+    "ans": 4,
+    "definition": "The ones place is just to the left of the decimal point, which is 6."
+  },
+  {
+    "question": "What is the value of the digit 5 in 3.52?",
+    "option1": "5 tenths (0.5)",
+    "option2": "5 ones (5)",
+    "option3": "5 tens (50)",
+    "option4": "5 hundredths (0.05)",
+    "ans": 1,
+    "definition": "Because 5 is in the first spot after the decimal point, its value is 5 tenths, or 0.5."
+  },
+  {
+    "question": "What is the value of the digit 4 in 7.14?",
+    "option1": "4 hundredths (0.04)",
+    "option2": "4 ones (4)",
+    "option3": "4 tenths (0.4)",
+    "option4": "4 thousandths (0.004)",
+    "ans": 1,
+    "definition": "Because 4 is in the second spot after the decimal point, its value is 4 hundredths, or 0.04."
+  },
+  {
+    "question": "How do you write 'three and four tenths' as a decimal?",
+    "option1": "34.0",
+    "option2": "0.34",
+    "option3": "3.04",
+    "option4": "3.4",
+    "ans": 4,
+    "definition": "Three ones is 3, and four tenths is .4, giving 3.4."
+  },
+  {
+    "question": "How do you write 'five and nine hundredths' as a decimal?",
+    "option1": "5.09",
+    "option2": "59.0",
+    "option3": "5.009",
+    "option4": "5.9",
+    "ans": 1,
+    "definition": "Five ones is 5, zero tenths is 0, and nine hundredths is 9, giving 5.09."
+  },
+  {
+    "question": "How do you write 'eight tenths' as a decimal?",
+    "option1": "0.08",
+    "option2": "0.008",
+    "option3": "0.8",
+    "option4": "8.0",
+    "ans": 3,
+    "definition": "Eight tenths means 8/10, written as 0.8."
+  },
+  {
+    "question": "How do you write 'twenty-five hundredths' as a decimal?",
+    "option1": "2.5",
+    "option2": "0.25",
+    "option3": "0.025",
+    "option4": "25.0",
+    "ans": 2,
+    "definition": "25 hundredths is 25/100, which is written as 0.25."
+  },
+  {
+    "question": "Which decimal is equal to 0.7?",
+    "option1": "0.007",
+    "option2": "0.07",
+    "option3": "7.0",
+    "option4": "0.70",
+    "ans": 4,
+    "definition": "Adding a zero at the far right after a decimal point does not change its value: 0.7 = 0.70."
+  },
+  {
+    "question": "Which decimal is equal to 3.50?",
+    "option1": "3.5",
+    "option2": "0.35",
+    "option3": "35.0",
+    "option4": "3.05",
+    "ans": 1,
+    "definition": "3.50 has 3 ones and 5 tenths with 0 hundredths, which equals 3.5."
+  },
+  {
+    "question": "What is 1/2 written as a decimal?",
+    "option1": "1.2",
+    "option2": "0.25",
+    "option3": "0.5",
+    "option4": "0.2",
+    "ans": 3,
+    "definition": "1/2 equals 0.5 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 1/4 into a decimal.",
+    "option1": "0.4",
+    "option2": "0.5",
+    "option3": "0.25",
+    "option4": "0.14",
+    "ans": 3,
+    "definition": "1/4 equals 0.25 when expressed as a decimal."
+  },
+  {
+    "question": "What is 3/4 written as a decimal?",
+    "option1": "0.25",
+    "option2": "0.34",
+    "option3": "0.7",
+    "option4": "0.75",
+    "ans": 4,
+    "definition": "3/4 equals 0.75 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 1/5 into a decimal.",
+    "option1": "0.15",
+    "option2": "0.2",
+    "option3": "0.5",
+    "option4": "0.25",
+    "ans": 2,
+    "definition": "1/5 equals 0.2 when expressed as a decimal."
+  },
+  {
+    "question": "What is 2/5 written as a decimal?",
+    "option1": "0.5",
+    "option2": "0.4",
+    "option3": "0.25",
+    "option4": "0.2",
+    "ans": 2,
+    "definition": "2/5 equals 0.4 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 3/5 into a decimal.",
+    "option1": "0.35",
+    "option2": "0.6",
+    "option3": "0.3",
+    "option4": "0.75",
+    "ans": 2,
+    "definition": "3/5 equals 0.6 when expressed as a decimal."
+  },
+  {
+    "question": "What is 4/5 written as a decimal?",
+    "option1": "0.85",
+    "option2": "0.4",
+    "option3": "0.45",
+    "option4": "0.8",
+    "ans": 4,
+    "definition": "4/5 equals 0.8 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 1/10 into a decimal.",
+    "option1": "0.1",
+    "option2": "0.15",
+    "option3": "0.01",
+    "option4": "1.0",
+    "ans": 1,
+    "definition": "1/10 equals 0.1 when expressed as a decimal."
+  },
+  {
+    "question": "What is 3/10 written as a decimal?",
+    "option1": "3.0",
+    "option2": "0.13",
+    "option3": "0.3",
+    "option4": "0.03",
+    "ans": 3,
+    "definition": "3/10 equals 0.3 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 7/10 into a decimal.",
+    "option1": "0.17",
+    "option2": "0.07",
+    "option3": "7.0",
+    "option4": "0.7",
+    "ans": 4,
+    "definition": "7/10 equals 0.7 when expressed as a decimal."
+  },
+  {
+    "question": "What is 9/10 written as a decimal?",
+    "option1": "0.09",
+    "option2": "9.0",
+    "option3": "0.9",
+    "option4": "0.19",
+    "ans": 3,
+    "definition": "9/10 equals 0.9 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 1/100 into a decimal.",
+    "option1": "0.1",
+    "option2": "1.0",
+    "option3": "0.01",
+    "option4": "0.001",
+    "ans": 3,
+    "definition": "1/100 equals 0.01 when expressed as a decimal."
+  },
+  {
+    "question": "What is 7/100 written as a decimal?",
+    "option1": "0.7",
+    "option2": "0.17",
+    "option3": "0.07",
+    "option4": "0.007",
+    "ans": 3,
+    "definition": "7/100 equals 0.07 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 35/100 into a decimal.",
+    "option1": "0.035",
+    "option2": "0.53",
+    "option3": "3.5",
+    "option4": "0.35",
+    "ans": 4,
+    "definition": "35/100 equals 0.35 when expressed as a decimal."
+  },
+  {
+    "question": "What is 1/8 written as a decimal?",
+    "option1": "0.25",
+    "option2": "0.8",
+    "option3": "0.18",
+    "option4": "0.125",
+    "ans": 4,
+    "definition": "1/8 equals 0.125 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 1 1/2 into a decimal.",
+    "option1": "0.15",
+    "option2": "1.25",
+    "option3": "1.5",
+    "option4": "1.2",
+    "ans": 3,
+    "definition": "1 1/2 equals 1.5 when expressed as a decimal."
+  },
+  {
+    "question": "What is 2 1/4 written as a decimal?",
+    "option1": "2.25",
+    "option2": "2.4",
+    "option3": "2.5",
+    "option4": "2.14",
+    "ans": 1,
+    "definition": "2 1/4 equals 2.25 when expressed as a decimal."
+  },
+  {
+    "question": "Convert 3 3/4 into a decimal.",
+    "option1": "3.25",
+    "option2": "3.75",
+    "option3": "3.4",
+    "option4": "3.34",
+    "ans": 2,
+    "definition": "3 3/4 equals 3.75 when expressed as a decimal."
+  },
+  {
+    "question": "What is 0.5 as a fraction in simplest form?",
+    "option1": "1/2",
+    "option2": "1/5",
+    "option3": "1/4",
+    "option4": "2/5",
+    "ans": 1,
+    "definition": "Writing 0.5 over 10 or 100 and simplifying gives 1/2."
+  },
+  {
+    "question": "What is 0.25 as a fraction in simplest form?",
+    "option1": "1/25",
+    "option2": "1/2",
+    "option3": "2/5",
+    "option4": "1/4",
+    "ans": 4,
+    "definition": "Writing 0.25 over 10 or 100 and simplifying gives 1/4."
+  },
+  {
+    "question": "What is 0.75 as a fraction in simplest form?",
+    "option1": "3/4",
+    "option2": "7/5",
+    "option3": "2/3",
+    "option4": "3/5",
+    "ans": 1,
+    "definition": "Writing 0.75 over 10 or 100 and simplifying gives 3/4."
+  },
+  {
+    "question": "What is 0.2 as a fraction in simplest form?",
+    "option1": "1/2",
+    "option2": "1/5",
+    "option3": "1/20",
+    "option4": "2/5",
+    "ans": 2,
+    "definition": "Writing 0.2 over 10 or 100 and simplifying gives 1/5."
+  },
+  {
+    "question": "What is 0.4 as a fraction in simplest form?",
+    "option1": "1/5",
+    "option2": "1/4",
+    "option3": "2/5",
+    "option4": "4/5",
+    "ans": 3,
+    "definition": "Writing 0.4 over 10 or 100 and simplifying gives 2/5."
+  },
+  {
+    "question": "What is 0.6 as a fraction in simplest form?",
+    "option1": "3/5",
+    "option2": "3/10",
+    "option3": "2/3",
+    "option4": "4/5",
+    "ans": 1,
+    "definition": "Writing 0.6 over 10 or 100 and simplifying gives 3/5."
+  },
+  {
+    "question": "What is 0.8 as a fraction in simplest form?",
+    "option1": "4/5",
+    "option2": "5/8",
+    "option3": "3/4",
+    "option4": "2/5",
+    "ans": 1,
+    "definition": "Writing 0.8 over 10 or 100 and simplifying gives 4/5."
+  },
+  {
+    "question": "What is 0.9 as a fraction in simplest form?",
+    "option1": "1/9",
+    "option2": "4/5",
+    "option3": "9/100",
+    "option4": "9/10",
+    "ans": 4,
+    "definition": "Writing 0.9 over 10 or 100 and simplifying gives 9/10."
+  },
+  {
+    "question": "What is 0.05 as a fraction in simplest form?",
+    "option1": "1/5",
+    "option2": "1/2",
+    "option3": "1/20",
+    "option4": "5/10",
+    "ans": 3,
+    "definition": "Writing 0.05 over 10 or 100 and simplifying gives 1/20."
+  },
+  {
+    "question": "What is 0.1 as a fraction in simplest form?",
+    "option1": "1/5",
+    "option2": "1/100",
+    "option3": "1/10",
+    "option4": "1/2",
+    "ans": 3,
+    "definition": "Writing 0.1 over 10 or 100 and simplifying gives 1/10."
+  },
+  {
+    "question": "Which decimal is greater: 0.6 or 0.58?",
+    "option1": "0.58",
+    "option2": "0.06",
+    "option3": "0.6",
+    "option4": "They are equal",
+    "ans": 3,
+    "definition": "0.6 equals 0.60, which is greater than 0.58."
+  },
+  {
+    "question": "Which decimal is greater: 0.09 or 0.1?",
+    "option1": "0.1",
+    "option2": "They are equal",
+    "option3": "0.09",
+    "option4": "0.01",
+    "ans": 1,
+    "definition": "0.1 equals 0.10, which is greater than 0.09."
+  },
+  {
+    "question": "Which decimal is smaller: 0.45 or 0.5?",
+    "option1": "0.45",
+    "option2": "They are equal",
+    "option3": "0.54",
+    "option4": "0.5",
+    "ans": 1,
+    "definition": "0.5 is 0.50, so 0.45 is smaller than 0.50."
+  },
+  {
+    "question": "Which is the largest decimal: 0.3, 0.29, 0.35, or 0.09?",
+    "option1": "0.09",
+    "option2": "0.29",
+    "option3": "0.35",
+    "option4": "0.3",
+    "ans": 3,
+    "definition": "Comparing tenths and hundredths: 0.35 > 0.30 > 0.29 > 0.09."
+  },
+  {
+    "question": "Which is the smallest decimal: 1.2, 1.05, 1.15, or 1.5?",
+    "option1": "1.5",
+    "option2": "1.05",
+    "option3": "1.2",
+    "option4": "1.15",
+    "ans": 2,
+    "definition": "1.05 has 0 in the tenths place, making it smaller than 1.15, 1.20, and 1.50."
+  },
+  {
+    "question": "Which decimal is between 0.4 and 0.5?",
+    "option1": "0.04",
+    "option2": "0.52",
+    "option3": "0.39",
+    "option4": "0.46",
+    "ans": 4,
+    "definition": "0.40 < 0.46 < 0.50, so 0.46 lies between 0.4 and 0.5."
+  },
+  {
+    "question": "Round 3.68 to the nearest tenth.",
+    "option1": "3.69",
+    "option2": "4.0",
+    "option3": "3.6",
+    "option4": "3.7",
+    "ans": 4,
+    "definition": "The hundredths digit is 8 (5 or more), so round the tenths digit up from 6 to 7: 3.7."
+  },
+  {
+    "question": "Round 6.42 to the nearest whole number.",
+    "option1": "6.5",
+    "option2": "6",
+    "option3": "6.4",
+    "option4": "7",
+    "ans": 2,
+    "definition": "Since .42 is less than .5, round down to 6."
+  },
+  {
+    "question": "Round 9.75 to the nearest whole number.",
+    "option1": "9.8",
+    "option2": "10",
+    "option3": "9",
+    "option4": "9.7",
+    "ans": 2,
+    "definition": "Since .75 is 0.5 or greater, round up from 9 to 10."
+  },
+  {
+    "question": "Which decimal is closest to 1: 0.8, 0.92, 0.79, or 1.15?",
+    "option1": "0.92",
+    "option2": "0.79",
+    "option3": "0.8",
+    "option4": "1.15",
+    "ans": 1,
+    "definition": "0.92 is only 0.08 away from 1, closer than 1.15 (0.15 away)."
+  },
+  {
+    "question": "Calculate: 1.2 + 2.5",
+    "option1": "3.07",
+    "option2": "4.7",
+    "option3": "2.7",
+    "option4": "3.7",
+    "ans": 4,
+    "definition": "Line up the decimal points and add or subtract carefully: 1.2 + 2.5 = 3.7."
+  },
+  {
+    "question": "Calculate: 3.4 + 1.8",
+    "option1": "4.2",
+    "option2": "4.12",
+    "option3": "5.12",
+    "option4": "5.2",
+    "ans": 4,
+    "definition": "Line up the decimal points and add or subtract carefully: 3.4 + 1.8 = 5.2."
+  },
+  {
+    "question": "Calculate: 0.6 + 0.7",
+    "option1": "1.4",
+    "option2": "0.13",
+    "option3": "1.3",
+    "option4": "1.2",
+    "ans": 3,
+    "definition": "Line up the decimal points and add or subtract carefully: 0.6 + 0.7 = 1.3."
+  },
+  {
+    "question": "Calculate: 2.75 + 1.25",
+    "option1": "4.5",
+    "option2": "3.9",
+    "option3": "4.0",
+    "option4": "3.95",
+    "ans": 3,
+    "definition": "Line up the decimal points and add or subtract carefully: 2.75 + 1.25 = 4.0."
+  },
+  {
+    "question": "Calculate: 4.5 + 3.25",
+    "option1": "8.25",
+    "option2": "7.5",
+    "option3": "7.75",
+    "option4": "7.3",
+    "ans": 3,
+    "definition": "Line up the decimal points and add or subtract carefully: 4.5 + 3.25 = 7.75."
+  },
+  {
+    "question": "Calculate: 0.45 + 0.35",
+    "option1": "0.08",
+    "option2": "0.7",
+    "option3": "0.85",
+    "option4": "0.8",
+    "ans": 4,
+    "definition": "Line up the decimal points and add or subtract carefully: 0.45 + 0.35 = 0.8."
+  },
+  {
+    "question": "Calculate: 5.8 + 2.6",
+    "option1": "8.4",
+    "option2": "7.14",
+    "option3": "7.4",
+    "option4": "8.14",
+    "ans": 1,
+    "definition": "Line up the decimal points and add or subtract carefully: 5.8 + 2.6 = 8.4."
+  },
+  {
+    "question": "Calculate: 6.25 + 1.5",
+    "option1": "8.75",
+    "option2": "6.75",
+    "option3": "7.75",
+    "option4": "7.3",
+    "ans": 3,
+    "definition": "Line up the decimal points and add or subtract carefully: 6.25 + 1.5 = 7.75."
+  },
+  {
+    "question": "Calculate: 0.9 + 0.15",
+    "option1": "1.5",
+    "option2": "1.05",
+    "option3": "0.24",
+    "option4": "1.15",
+    "ans": 2,
+    "definition": "Line up the decimal points and add or subtract carefully: 0.9 + 0.15 = 1.05."
+  },
+  {
+    "question": "Calculate: 12.4 + 3.6",
+    "option1": "15.0",
+    "option2": "16.6",
+    "option3": "16.0",
+    "option4": "15.1",
+    "ans": 3,
+    "definition": "Line up the decimal points and add or subtract carefully: 12.4 + 3.6 = 16.0."
+  },
+  {
+    "question": "Calculate: 4.8 - 1.3",
+    "option1": "3.5",
+    "option2": "3.6",
+    "option3": "5.5",
+    "option4": "3.4",
+    "ans": 1,
+    "definition": "Line up the decimal points and add or subtract carefully: 4.8 - 1.3 = 3.5."
+  },
+  {
+    "question": "Calculate: 6.5 - 2.8",
+    "option1": "3.3",
+    "option2": "4.3",
+    "option3": "4.7",
+    "option4": "3.7",
+    "ans": 4,
+    "definition": "Line up the decimal points and add or subtract carefully: 6.5 - 2.8 = 3.7."
+  },
+  {
+    "question": "Calculate: 5.0 - 1.4",
+    "option1": "4.4",
+    "option2": "4.6",
+    "option3": "3.6",
+    "option4": "3.4",
+    "ans": 3,
+    "definition": "Line up the decimal points and add or subtract carefully: 5.0 - 1.4 = 3.6."
+  },
+  {
+    "question": "Calculate: 1.0 - 0.35",
+    "option1": "0.55",
+    "option2": "0.75",
+    "option3": "0.35",
+    "option4": "0.65",
+    "ans": 4,
+    "definition": "Line up the decimal points and add or subtract carefully: 1.0 - 0.35 = 0.65."
+  },
+  {
+    "question": "Calculate: 3.75 - 1.5",
+    "option1": "2.25",
+    "option2": "2.7",
+    "option3": "2.5",
+    "option4": "3.6",
+    "ans": 1,
+    "definition": "Line up the decimal points and add or subtract carefully: 3.75 - 1.5 = 2.25."
+  },
+  {
+    "question": "Calculate: 7.4 - 3.9",
+    "option1": "3.5",
+    "option2": "4.3",
+    "option3": "3.6",
+    "option4": "4.5",
+    "ans": 1,
+    "definition": "Line up the decimal points and add or subtract carefully: 7.4 - 3.9 = 3.5."
+  },
+  {
+    "question": "Calculate: 10.0 - 4.25",
+    "option1": "5.75",
+    "option2": "5.25",
+    "option3": "6.25",
+    "option4": "6.75",
+    "ans": 1,
+    "definition": "Line up the decimal points and add or subtract carefully: 10.0 - 4.25 = 5.75."
+  },
+  {
+    "question": "Calculate: 2.3 - 0.8",
+    "option1": "2.5",
+    "option2": "1.4",
+    "option3": "1.5",
+    "option4": "1.6",
+    "ans": 3,
+    "definition": "Line up the decimal points and add or subtract carefully: 2.3 - 0.8 = 1.5."
+  },
+  {
+    "question": "Calculate: 8.6 - 5.15",
+    "option1": "3.55",
+    "option2": "3.45",
+    "option3": "3.05",
+    "option4": "3.75",
+    "ans": 2,
+    "definition": "Line up the decimal points and add or subtract carefully: 8.6 - 5.15 = 3.45."
+  },
+  {
+    "question": "Calculate: 9.2 - 4.7",
+    "option1": "4.5",
+    "option2": "4.6",
+    "option3": "5.5",
+    "option4": "5.4",
+    "ans": 1,
+    "definition": "Line up the decimal points and add or subtract carefully: 9.2 - 4.7 = 4.5."
+  },
+  {
+    "question": "Maya ran 1.5 km on Monday and 2.3 km on Tuesday. How many kilometers did she run in all?",
+    "option1": "3.7 km",
+    "option2": "3.8 km",
+    "option3": "4.8 km",
+    "option4": "3.9 km",
+    "ans": 2,
+    "definition": "1.5 + 2.3 = 3.8 kilometers."
+  },
+  {
+    "question": "Ali has a 3.5-meter rope and cuts off 1.2 meters. How much rope is left?",
+    "option1": "2.2 meters",
+    "option2": "4.7 meters",
+    "option3": "2.7 meters",
+    "option4": "2.3 meters",
+    "ans": 4,
+    "definition": "3.5 - 1.2 = 2.3 meters remaining."
+  },
+  {
+    "question": "A bottle holds 1.5 liters of water. Sara drinks 0.6 liters. How much water is left?",
+    "option1": "0.8 liters",
+    "option2": "0.9 liters",
+    "option3": "1.1 liters",
+    "option4": "1.9 liters",
+    "ans": 2,
+    "definition": "1.5 - 0.6 = 0.9 liters."
+  },
+  {
+    "question": "One apple weighs 0.25 kg and a banana weighs 0.15 kg. What is their combined weight?",
+    "option1": "0.35 kg",
+    "option2": "0.4 kg",
+    "option3": "0.3 kg",
+    "option4": "0.5 kg",
+    "ans": 2,
+    "definition": "0.25 + 0.15 = 0.40 kg, or 0.4 kg."
+  },
+  {
+    "question": "Leo jumped 2.4 meters on his first try and 2.75 meters on his second try. How much farther was his second jump?",
+    "option1": "1.35 meters",
+    "option2": "0.25 meters",
+    "option3": "0.45 meters",
+    "option4": "0.35 meters",
+    "ans": 4,
+    "definition": "2.75 - 2.40 = 0.35 meters farther."
+  },
+  {
+    "question": "A kitten weighed 0.8 kg last month and gained 0.45 kg. How much does it weigh now?",
+    "option1": "1.25 kg",
+    "option2": "1.15 kg",
+    "option3": "1.35 kg",
+    "option4": "0.53 kg",
+    "ans": 1,
+    "definition": "0.80 + 0.45 = 1.25 kg."
+  },
+  {
+    "question": "What is 0.5 × 4?",
+    "option1": "4.5",
+    "option2": "2",
+    "option3": "20",
+    "option4": "0.2",
+    "ans": 2,
+    "definition": "Half (0.5) of 4, or 4 halves added together, equals 2."
+  },
+  {
+    "question": "What is 0.25 × 4?",
+    "option1": "0.1",
+    "option2": "10",
+    "option3": "1",
+    "option4": "4.25",
+    "ans": 3,
+    "definition": "Four quarters (0.25 × 4) make 1 whole."
+  },
+  {
+    "question": "If 10 pencils are in a pack and 3 are red, what decimal shows the red pencils?",
+    "option1": "0.3",
+    "option2": "3.0",
+    "option3": "0.7",
+    "option4": "0.03",
+    "ans": 1,
+    "definition": "3 out of 10 is 3/10, which is 0.3."
+  },
+  {
+    "question": "What decimal is halfway between 0.2 and 0.4?",
+    "option1": "0.25",
+    "option2": "0.5",
+    "option3": "0.3",
+    "option4": "0.35",
+    "ans": 3,
+    "definition": "0.3 sits right in the middle between 0.2 and 0.4."
+  }
+]

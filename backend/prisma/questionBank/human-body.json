@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "How many bones does an adult human skeleton have?",
+    "option1": "350 bones",
+    "option2": "52 bones",
+    "option3": "106 bones",
+    "option4": "206 bones",
+    "ans": 4,
+    "definition": "An adult human skeleton has 206 bones, while babies are born with around 270 to 300 softer bones that later fuse together."
+  },
+  {
+    "question": "What is the largest and strongest bone in the human body?",
+    "option1": "The tibia (shin bone)",
+    "option2": "The humerus (upper arm bone)",
+    "option3": "The collarbone",
+    "option4": "The femur (thigh bone)",
+    "ans": 4,
+    "definition": "The femur in your upper leg is the longest, heaviest, and strongest bone in the human body."
+  },
+  {
+    "question": "Where is the smallest bone in the human body (the stapes) located?",
+    "option1": "In the tip of the pinky finger",
+    "option2": "Inside the nose",
+    "option3": "Inside the middle ear",
+    "option4": "In the little toe",
+    "ans": 3,
+    "definition": "The stapes (or stirrup bone) in the middle ear is tiny—about the size of a grain of rice—and helps pass sound vibrations."
+  },
+  {
+    "question": "Which bony cage protects your heart and lungs?",
+    "option1": "The pelvis",
+    "option2": "The kneecap",
+    "option3": "The skull",
+    "option4": "The rib cage",
+    "ans": 4,
+    "definition": "Twelve pairs of curved ribs wrap around your chest to shield your heart and lungs like protective armor."
+  },
+  {
+    "question": "Which bone structure protects your brain?",
+    "option1": "The shoulder blade",
+    "option2": "The spine",
+    "option3": "The breastbone",
+    "option4": "The skull",
+    "ans": 4,
+    "definition": "The skull (cranium) is a hard dome of fused bones that guards your delicate brain from bumps."
+  },
+  {
+    "question": "What is the long column of small bones called vertebrae running down your back?",
+    "option1": "The spine (backbone)",
+    "option2": "The sternum",
+    "option3": "The trachea",
+    "option4": "The femur",
+    "ans": 1,
+    "definition": "Your spine is made of stacked bones called vertebrae that hold you upright and protect your spinal cord."
+  },
+  {
+    "question": "How many chambers does the human heart have?",
+    "option1": "6 chambers",
+    "option2": "3 chambers",
+    "option3": "4 chambers",
+    "option4": "2 chambers",
+    "ans": 3,
+    "definition": "Your heart has four chambers—two upper atria that receive blood and two lower ventricles that pump blood out."
+  },
+  {
+    "question": "Which blood vessels carry blood AWAY from the heart?",
+    "option1": "Arteries",
+    "option2": "Veins",
+    "option3": "Tendons",
+    "option4": "Nerves",
+    "ans": 1,
+    "definition": "Arteries carry oxygen-rich blood away from the heart under high pressure (except pulmonary arteries, which go to the lungs)."
+  },
+  {
+    "question": "Which blood vessels carry blood BACK toward the heart?",
+    "option1": "Veins",
+    "option2": "Bronchi",
+    "option3": "Arteries",
+    "option4": "Ligaments",
+    "ans": 1,
+    "definition": "Veins have one-way valves that help keep blood flowing smoothly back toward your heart."
+  },
+  {
+    "question": "What are the tiniest blood vessels where oxygen and nutrients pass into body cells?",
+    "option1": "Arteries",
+    "option2": "Cartilage",
+    "option3": "Esophagus",
+    "option4": "Capillaries",
+    "ans": 4,
+    "definition": "Capillaries are microscopic, one-cell-thick vessels connecting arteries and veins so oxygen and food can reach every cell."
+  },
+  {
+    "question": "Which cells in your blood carry oxygen from the lungs to the rest of your body?",
+    "option1": "Skin cells",
+    "option2": "Red blood cells",
+    "option3": "Platelets",
+    "option4": "White blood cells",
+    "ans": 2,
+    "definition": "Red blood cells contain iron-rich hemoglobin, which picks up oxygen in the lungs and gives blood its bright red color."
+  },
+  {
+    "question": "Which part of blood fights off germs and infections to keep you healthy?",
+    "option1": "White blood cells",
+    "option2": "Marrow",
+    "option3": "Enamel",
+    "option4": "Red blood cells",
+    "ans": 1,
+    "definition": "White blood cells act like the immune system's guards, chasing down and destroying bacteria and viruses."
+  },
+  {
+    "question": "Which tiny cell fragments in blood help form scabs and stop bleeding when you get a cut?",
+    "option1": "Platelets",
+    "option2": "Alveoli",
+    "option3": "Muscle fibers",
+    "option4": "Nerve cells",
+    "ans": 1,
+    "definition": "When you scrape your knee, platelets rush to the opening and stick together to clot the blood and start healing."
+  },
+  {
+    "question": "What is the liquid part of blood—mostly water—that carries cells, nutrients, and hormones?",
+    "option1": "Mucus",
+    "option2": "Saliva",
+    "option3": "Bile",
+    "option4": "Plasma",
+    "ans": 4,
+    "definition": "More than half of your blood is a pale yellowish liquid called plasma that keeps everything flowing through your vessels."
+  },
+  {
+    "question": "Where inside bones are new blood cells made?",
+    "option1": "Cartilage",
+    "option2": "Bone marrow",
+    "option3": "Tooth enamel",
+    "option4": "Tendons",
+    "ans": 2,
+    "definition": "Soft, spongy bone marrow inside large bones produces millions of fresh red blood cells, white blood cells, and platelets every day."
+  },
+  {
+    "question": "What is the dome-shaped muscle beneath your lungs that moves up and down to help you breathe?",
+    "option1": "The bicep",
+    "option2": "The iris",
+    "option3": "The Achilles tendon",
+    "option4": "The diaphragm",
+    "ans": 4,
+    "definition": "When your diaphragm contracts and flattens, air rushes into your lungs; when it relaxes, you breathe air back out."
+  },
+  {
+    "question": "What is the windpipe tube that carries air from your throat down toward your lungs?",
+    "option1": "The trachea",
+    "option2": "The aorta",
+    "option3": "The esophagus",
+    "option4": "The femur",
+    "ans": 1,
+    "definition": "The trachea (windpipe) has rings of cartilage to keep it open so air can travel freely into your lungs."
+  },
+  {
+    "question": "What are the millions of tiny air sacs inside the lungs where oxygen enters the blood?",
+    "option1": "Alveoli",
+    "option2": "Taste buds",
+    "option3": "Nephrons",
+    "option4": "Villi",
+    "ans": 1,
+    "definition": "Alveoli look like tiny bunches of grapes in the lungs; their thin walls let oxygen pass into blood and carbon dioxide leave."
+  },
+  {
+    "question": "What is the tube that carries chewed food from your mouth down to your stomach?",
+    "option1": "The spinal cord",
+    "option2": "The windpipe",
+    "option3": "The trachea",
+    "option4": "The esophagus",
+    "ans": 4,
+    "definition": "Muscles in the esophagus squeeze food downward in waves called peristalsis, even if you are upside down!"
+  },
+  {
+    "question": "Where in the digestive system are most nutrients absorbed into the bloodstream?",
+    "option1": "The small intestine",
+    "option2": "The mouth",
+    "option3": "The windpipe",
+    "option4": "The stomach",
+    "ans": 1,
+    "definition": "Tiny finger-like villi lining the long small intestine soak up digested vitamins, sugars, and proteins into the blood."
+  },
+  {
+    "question": "Which organ absorbs leftover water from undigested food before waste leaves the body?",
+    "option1": "The large intestine (colon)",
+    "option2": "The gallbladder",
+    "option3": "The spleen",
+    "option4": "The lungs",
+    "ans": 1,
+    "definition": "After nutrients are absorbed, the large intestine takes back water so your body stays hydrated."
+  },
+  {
+    "question": "Which liquid in your mouth starts breaking down starchy foods as soon as you chew?",
+    "option1": "Saliva",
+    "option2": "Sweat",
+    "option3": "Tears",
+    "option4": "Bile",
+    "ans": 1,
+    "definition": "Saliva moistens food so it is easy to swallow and contains enzymes that begin breaking down starch."
+  },
+  {
+    "question": "What acid-filled muscular bag churns food into a soupy mixture during digestion?",
+    "option1": "The stomach",
+    "option2": "The liver",
+    "option3": "The kidney",
+    "option4": "The bladder",
+    "ans": 1,
+    "definition": "Your stomach mixes food with strong digestive juices and hydrochloric acid that break down proteins and kill many germs."
+  },
+  {
+    "question": "Which two bean-shaped organs filter waste out of your blood to make urine?",
+    "option1": "The kidneys",
+    "option2": "The ears",
+    "option3": "The tonsils",
+    "option4": "The lungs",
+    "ans": 1,
+    "definition": "Your two kidneys clean liters of blood every day, removing extra water and waste products as urine."
+  },
+  {
+    "question": "Which organ stores urine until you are ready to go to the bathroom?",
+    "option1": "The spleen",
+    "option2": "The bladder",
+    "option3": "The pancreas",
+    "option4": "The stomach",
+    "ans": 2,
+    "definition": "The urinary bladder is a stretchy muscular sac that holds urine comfortably until it is full."
+  },
+  {
+    "question": "How many permanent teeth does a typical adult human have?",
+    "option1": "48 teeth",
+    "option2": "12 teeth",
+    "option3": "20 teeth",
+    "option4": "32 teeth",
+    "ans": 4,
+    "definition": "Adults normally have 32 permanent teeth—including incisors, canines, premolars, and molars—while young kids start with 20 baby teeth."
+  },
+  {
+    "question": "How many baby (primary) teeth do children usually grow?",
+    "option1": "40 teeth",
+    "option2": "20 teeth",
+    "option3": "32 teeth",
+    "option4": "10 teeth",
+    "ans": 2,
+    "definition": "Young children grow 20 baby teeth that help them chew and speak before permanent adult teeth push them out."
+  },
+  {
+    "question": "What is the hardest substance in the entire human body, covering the outside of teeth?",
+    "option1": "Cartilage",
+    "option2": "Finger nails",
+    "option3": "Tooth enamel",
+    "option4": "Femur bone",
+    "ans": 3,
+    "definition": "Tooth enamel is even harder than bone, protecting the softer inner layers of your teeth when you crunch food."
+  },
+  {
+    "question": "Which front teeth have sharp flat edges made for biting and slicing food?",
+    "option1": "Wisdom teeth",
+    "option2": "Molars",
+    "option3": "Premolars",
+    "option4": "Incisors",
+    "ans": 4,
+    "definition": "Your eight front incisors act like little scissors for biting into apples and sandwiches."
+  },
+  {
+    "question": "Which wide, bumpy back teeth are shaped for grinding and crushing food?",
+    "option1": "Eyelashes",
+    "option2": "Molars",
+    "option3": "Canines",
+    "option4": "Incisors",
+    "ans": 2,
+    "definition": "Flat-topped molars at the back of your mouth mash tough foods into small pieces before swallowing."
+  },
+  {
+    "question": "What tough, stretchy cords attach muscles to bones?",
+    "option1": "Veins",
+    "option2": "Nerves",
+    "option3": "Ligaments",
+    "option4": "Tendons",
+    "ans": 4,
+    "definition": "Tendons connect muscle to bone—for example, the thick Achilles tendon connects your calf muscle to your heel bone."
+  },
+  {
+    "question": "What strong bands of tissue connect bones to other bones at a joint?",
+    "option1": "Tendons",
+    "option2": "Bronchi",
+    "option3": "Ligaments",
+    "option4": "Capillaries",
+    "ans": 3,
+    "definition": "Ligaments act like sturdy straps holding bones together at joints such as your knees, ankles, and elbows."
+  },
+  {
+    "question": "What smooth, rubbery cushion covers the ends of bones at joints and also shapes your ears and nose tip?",
+    "option1": "Marrow",
+    "option2": "Cartilage",
+    "option3": "Keratin",
+    "option4": "Enamel",
+    "ans": 2,
+    "definition": "Cartilage prevents bones from scraping against each other at joints and gives flexible shape to your outer ear and nose."
+  },
+  {
+    "question": "Which muscle type works automatically to pump your heart without you having to think about it?",
+    "option1": "Bicep muscle",
+    "option2": "Skeletal muscle",
+    "option3": "Jaw muscle",
+    "option4": "Cardiac muscle",
+    "ans": 4,
+    "definition": "Cardiac muscle is found only in the heart and beats steadily day and night for your whole life."
+  },
+  {
+    "question": "What do we call muscles you can move on purpose, like when you kick a ball or wave your hand?",
+    "option1": "Cardiac muscles",
+    "option2": "Smooth stomach muscles",
+    "option3": "Voluntary (skeletal) muscles",
+    "option4": "Involuntary muscles",
+    "ans": 3,
+    "definition": "Skeletal muscles are voluntary because your brain decides when to contract them to move your bones."
+  },
+  {
+    "question": "Why do muscles work in pairs, such as the biceps and triceps in your upper arm?",
+    "option1": "To store extra water",
+    "option2": "Because one muscle sleeps while the other works",
+    "option3": "Because muscles can only pull, not push",
+    "option4": "To make bones longer",
+    "ans": 3,
+    "definition": "A muscle can only contract (pull). So one muscle bends your arm up while its partner pulls it straight again."
+  },
+  {
+    "question": "Which part of the eye is the colored ring that opens and closes to control how much light enters?",
+    "option1": "The iris",
+    "option2": "The optic nerve",
+    "option3": "The retina",
+    "option4": "The eardrum",
+    "ans": 1,
+    "definition": "The iris gives your eyes their brown, blue, green, or hazel color and adjusts the pupil's size in bright or dim light."
+  },
+  {
+    "question": "What is the dark circular opening in the center of the eye that lets light inside?",
+    "option1": "The eyelid",
+    "option2": "The lens",
+    "option3": "The pupil",
+    "option4": "The cornea",
+    "ans": 3,
+    "definition": "The pupil looks black because it is an opening into the dark inside of your eyeball; it shrinks in bright sun and widens in the dark."
+  },
+  {
+    "question": "Which light-sensitive layer at the back of the eye turns light into signals for the brain?",
+    "option1": "The earlobe",
+    "option2": "The retina",
+    "option3": "The nostril",
+    "option4": "The iris",
+    "ans": 2,
+    "definition": "The retina acts like a camera sensor packed with rods and cones that send visual messages along the optic nerve."
+  },
+  {
+    "question": "Which nerve carries picture messages from your eyes to your brain?",
+    "option1": "The taste nerve",
+    "option2": "The auditory nerve",
+    "option3": "The optic nerve",
+    "option4": "The spinal cord",
+    "ans": 3,
+    "definition": "The optic nerve connects the back of each eye directly to the vision center of your brain."
+  },
+  {
+    "question": "Which thin stretched membrane in your ear vibrates when sound waves hit it?",
+    "option1": "The diaphragm",
+    "option2": "The retina",
+    "option3": "The cochlea",
+    "option4": "The eardrum",
+    "ans": 4,
+    "definition": "Sound waves travel down your ear canal and make the delicate eardrum vibrate like the top of a tiny drum."
+  },
+  {
+    "question": "Which snail-shaped, fluid-filled organ in the inner ear turns vibrations into nerve signals?",
+    "option1": "The stapes",
+    "option2": "The cornea",
+    "option3": "The iris",
+    "option4": "The cochlea",
+    "ans": 4,
+    "definition": "Named after the Greek word for snail shell, the cochlea contains tiny hair cells that turn sound vibrations into electrical signals."
+  },
+  {
+    "question": "Besides hearing, what important job do fluid-filled semicircular canals in your inner ear do?",
+    "option1": "Make earwax only",
+    "option2": "Help you keep your balance",
+    "option3": "Pump blood to your brain",
+    "option4": "Help you digest food",
+    "ans": 2,
+    "definition": "Fluid moving inside three tiny loops in your inner ear tells your brain which way your head is tilted or spinning."
+  },
+  {
+    "question": "What are the five main tastes detected by taste buds on your tongue?",
+    "option1": "Loud, soft, high, low, and sharp",
+    "option2": "Hot, cold, spicy, dry, and wet",
+    "option3": "Sweet, sour, salty, bitter, and umami (savory)",
+    "option4": "Red, blue, green, yellow, and white",
+    "ans": 3,
+    "definition": "Taste buds sense five basic tastes—including umami, the savory flavor found in foods like cheese and broth."
+  },
+  {
+    "question": "Why does food taste bland when you have a stuffy nose from a cold?",
+    "option1": "Smell and taste work closely together to create flavor",
+    "option2": "Your tongue turns off during colds",
+    "option3": "Ears stop hearing crunching",
+    "option4": "Saliva turns into water",
+    "ans": 1,
+    "definition": "Much of what we call 'flavor' actually comes from aromas reaching the nose while we chew."
+  },
+  {
+    "question": "What are the special messenger cells of the brain and nervous system called?",
+    "option1": "Villi",
+    "option2": "Alveoli",
+    "option3": "Neurons",
+    "option4": "Platelets",
+    "ans": 3,
+    "definition": "Billions of neurons pass tiny electrical and chemical signals at lightning speed between your brain and body."
+  },
+  {
+    "question": "What happens during a fast automatic reflex, like pulling your hand back from something hot?",
+    "option1": "Your muscles guess randomly",
+    "option2": "Your heart stops briefly",
+    "option3": "Your spinal cord sends an instant signal before your brain finishes thinking about it",
+    "option4": "Your bones lock up",
+    "ans": 3,
+    "definition": "A reflex arc routes the danger signal through your spinal cord so your muscles react in a split second to protect you."
+  },
+  {
+    "question": "Which part of the brain controls balance, coordination, and smooth movement?",
+    "option1": "The femur",
+    "option2": "The cerebellum",
+    "option3": "The lungs",
+    "option4": "The stomach",
+    "ans": 2,
+    "definition": "Tucked at the back lower part of your brain, the cerebellum helps you ride a bike, catch a ball, and walk smoothly."
+  },
+  {
+    "question": "Which lower part of the brain connects to the spinal cord and controls automatic breathing and heartbeat?",
+    "option1": "The collarbone",
+    "option2": "The cerebrum",
+    "option3": "The brain stem",
+    "option4": "The kneecap",
+    "ans": 3,
+    "definition": "Your brain stem works 24/7 running vital automatic jobs like breathing, heart rate, and swallowing."
+  },
+  {
+    "question": "Which largest wrinkled outer part of the brain handles thinking, memory, learning, and language?",
+    "option1": "The brain stem",
+    "option2": "The cochlea",
+    "option3": "The spinal cord",
+    "option4": "The cerebrum",
+    "ans": 4,
+    "definition": "The cerebrum makes up most of your brain's weight and lets you solve puzzles, imagine stories, and remember friends' names."
+  },
+  {
+    "question": "What happens when you shiver on a freezing winter day?",
+    "option1": "Your lungs freeze solid",
+    "option2": "Your bones vibrate from wind",
+    "option3": "Your muscles shake rapidly to generate extra body heat",
+    "option4": "Your blood turns cold",
+    "ans": 3,
+    "definition": "Shivering is your body's clever built-in heater—tiny fast muscle contractions burn energy and create warmth."
+  },
+  {
+    "question": "How does sweating help cool your body down on a hot day or during sports?",
+    "option1": "Evaporating sweat carries heat away from your skin",
+    "option2": "Sweat freezes into ice cubes",
+    "option3": "Sweat slows down your heartbeat",
+    "option4": "Sweat blocks sunlight like armor",
+    "ans": 1,
+    "definition": "As liquid sweat evaporates into the air from your skin, it absorbs body heat and cools you off."
+  },
+  {
+    "question": "What do tiny hairs (cilia) and sticky mucus inside your nose and airways do?",
+    "option1": "Trap dust and germs before they reach your lungs",
+    "option2": "Make food taste sweeter",
+    "option3": "Help you hear better",
+    "option4": "Store extra oxygen",
+    "ans": 1,
+    "definition": "Nose hairs and mucus act like an air filter, catching dust, pollen, and germs so cleaner air reaches your lungs."
+  },
+  {
+    "question": "What is the normal average body temperature of a healthy human?",
+    "option1": "About 0°C (32°F)",
+    "option2": "About 10°C (50°F)",
+    "option3": "About 55°C (131°F)",
+    "option4": "About 37°C (98.6°F)",
+    "ans": 4,
+    "definition": "A healthy human body keeps its internal temperature right around 37°C (98.6°F), rising slightly during a fever to fight germs."
+  },
+  {
+    "question": "Why do you sometimes get a fever when you are sick with an infection?",
+    "option1": "Your stomach overheats",
+    "option2": "Higher body heat helps slow germs down and boosts immune cells",
+    "option3": "Red blood cells catch fire",
+    "option4": "Your coat is too thick",
+    "ans": 2,
+    "definition": "A mild fever is part of your body's defense system—many viruses and bacteria don't grow as well at higher temperatures."
+  },
+  {
+    "question": "What tough protein makes up your fingernails, toenails, and hair?",
+    "option1": "Chlorophyll",
+    "option2": "Hemoglobin",
+    "option3": "Calcium",
+    "option4": "Keratin",
+    "ans": 4,
+    "definition": "Keratin is a strong protective protein found in hair, nails, and the outer layer of skin."
+  },
+  {
+    "question": "What is the dark pigment in skin and hair that helps protect skin cells from ultraviolet sunlight?",
+    "option1": "Melanin",
+    "option2": "Bile",
+    "option3": "Insulin",
+    "option4": "Keratin",
+    "ans": 1,
+    "definition": "Special skin cells produce melanin; more melanin gives darker skin and hair tones and extra protection from UV rays."
+  },
+  {
+    "question": "Which organ makes insulin to help control the amount of sugar in your blood?",
+    "option1": "The pancreas",
+    "option2": "The bladder",
+    "option3": "The lungs",
+    "option4": "The appendix",
+    "ans": 1,
+    "definition": "The pancreas releases digestive enzymes and the hormone insulin, which helps cells absorb sugar for energy."
+  },
+  {
+    "question": "What is a joint in the human skeleton?",
+    "option1": "A tooth in the jaw",
+    "option2": "A muscle inside the heart",
+    "option3": "A nerve in the ear",
+    "option4": "A place where two or more bones meet",
+    "ans": 4,
+    "definition": "Joints like your elbows, knees, hips, and shoulders connect bones so your skeleton can bend and move."
+  },
+  {
+    "question": "Which type of joint in your shoulder and hip lets your arm or leg swing in circles?",
+    "option1": "Ball-and-socket joint",
+    "option2": "Hinge joint",
+    "option3": "Fixed skull joint",
+    "option4": "Gliding joint",
+    "ans": 1,
+    "definition": "In a ball-and-socket joint, the rounded head of one bone fits into a cup-like socket, allowing movement in almost any direction."
+  },
+  {
+    "question": "Which type of joint in your knee and elbow bends back and forth like a door?",
+    "option1": "Pivot joint",
+    "option2": "Ball-and-socket joint",
+    "option3": "Hinge joint",
+    "option4": "Immovable joint",
+    "ans": 3,
+    "definition": "Your elbow and knee are hinge joints that mainly bend and straighten in one plane, just like a door hinge."
+  },
+  {
+    "question": "What is the kneecap bone scientifically called?",
+    "option1": "The radius",
+    "option2": "The sternum",
+    "option3": "The patella",
+    "option4": "The clavicle",
+    "ans": 3,
+    "definition": "The patella is a small triangular bone that sits in front of your knee joint to protect it and help leg muscles work smoothly."
+  },
+  {
+    "question": "What is the collarbone scientifically called?",
+    "option1": "The femur",
+    "option2": "The mandible",
+    "option3": "The clavicle",
+    "option4": "The scapula",
+    "ans": 3,
+    "definition": "Your two clavicles (collarbones) stretch horizontally between your breastbone and shoulders."
+  },
+  {
+    "question": "What is the lower jawbone—the only movable bone in your skull—called?",
+    "option1": "The tibia",
+    "option2": "The cranium",
+    "option3": "The pelvis",
+    "option4": "The mandible",
+    "ans": 4,
+    "definition": "Your mandible moves up, down, and side to side every time you chew food or speak."
+  },
+  {
+    "question": "Which mineral, found in milk, yogurt, and leafy greens, helps build strong bones and teeth?",
+    "option1": "Mercury",
+    "option2": "Calcium",
+    "option3": "Helium",
+    "option4": "Neon",
+    "ans": 2,
+    "definition": "Calcium teams up with phosphorus and Vitamin D to make bones and teeth hard and strong."
+  },
+  {
+    "question": "Which nutrient builds and repairs muscles and tissues in your body?",
+    "option1": "Protein",
+    "option2": "Carbon dioxide",
+    "option3": "Fiber only",
+    "option4": "Pure sugar",
+    "ans": 1,
+    "definition": "Proteins from beans, eggs, fish, nuts, and meat supply amino acids your body uses to grow and repair cells."
+  },
+  {
+    "question": "Which vitamin found in oranges, strawberries, and bell peppers helps heal cuts and support your immune system?",
+    "option1": "Vitamin C",
+    "option2": "Vitamin B12",
+    "option3": "Vitamin K",
+    "option4": "Vitamin D",
+    "ans": 1,
+    "definition": "Vitamin C helps your body repair skin and blood vessels and strengthens your immune defenses."
+  },
+  {
+    "question": "Which mineral found in spinach, lentils, and red meat helps red blood cells carry oxygen?",
+    "option1": "Argon",
+    "option2": "Iron",
+    "option3": "Aluminum",
+    "option4": "Gold",
+    "ans": 2,
+    "definition": "Your body needs iron to build hemoglobin inside red blood cells so they can deliver oxygen everywhere."
+  },
+  {
+    "question": "About what percentage of an adult human body is made of water?",
+    "option1": "About 15%",
+    "option2": "About 5%",
+    "option3": "About 60%",
+    "option4": "About 99%",
+    "ans": 3,
+    "definition": "Water makes up roughly 60% of the human body, filling blood, cells, and tissues to keep everything working."
+  },
+  {
+    "question": "Why do we yawn or breathe faster during and after running?",
+    "option1": "Our lungs get bored",
+    "option2": "Our ears need air pressure",
+    "option3": "Our bones need wind",
+    "option4": "Our muscles need more oxygen and need to get rid of extra carbon dioxide",
+    "ans": 4,
+    "definition": "Hard-working muscles burn more fuel and produce extra carbon dioxide, so your lungs breathe faster to bring in oxygen."
+  },
+  {
+    "question": "What is a pulse?",
+    "option1": "The rhythmic wave of blood pushing through an artery each time your heart beats",
+    "option2": "Air rushing out of your nose",
+    "option3": "Sound bouncing off your eardrum",
+    "option4": "A muscle twitch in your toe",
+    "ans": 1,
+    "definition": "You can feel your pulse gently at your wrist or neck as each heartbeat sends a surge of blood down your arteries."
+  },
+  {
+    "question": "About how many times does a kid's resting heart beat in one minute?",
+    "option1": "About 500 times",
+    "option2": "About 2 times",
+    "option3": "About 70 to 100 times",
+    "option4": "About 5 times",
+    "ans": 3,
+    "definition": "Children's resting hearts usually beat between 70 and 100 times per minute—and even faster when playing sports!"
+  },
+  {
+    "question": "What happens to your pupils when you step out of a dark movie theater into bright sunshine?",
+    "option1": "They grow huge to catch more light",
+    "option2": "They change color to green",
+    "option3": "They close permanently",
+    "option4": "They shrink smaller to let in less light",
+    "ans": 4,
+    "definition": "Your iris narrows your pupils in bright light to protect the sensitive retina inside your eyes."
+  },
+  {
+    "question": "What makes hiccups happen?",
+    "option1": "Sudden involuntary spasms of the diaphragm muscle",
+    "option2": "Swallowing too many bubbles only",
+    "option3": "Your ribs rubbing together",
+    "option4": "Your heart skipping a beat",
+    "ans": 1,
+    "definition": "When your diaphragm suddenly jerks downward, air rushes in and your vocal cords snap shut, making the 'hic!' sound."
+  },
+  {
+    "question": "Why do bruises turn purple, green, and yellow as they heal?",
+    "option1": "Bones turn colorful temporarily",
+    "option2": "Skin absorbs paint from clothes",
+    "option3": "Muscles fill with air",
+    "option4": "Tiny broken blood vessels under the skin leak blood that slowly breaks down",
+    "ans": 4,
+    "definition": "A bump breaks tiny capillaries under the skin; as your body cleans up the old blood cells, the bruise shifts colors before fading."
+  },
+  {
+    "question": "What are goosebumps caused by?",
+    "option1": "Tiny muscles at the base of body hairs pulling hairs upright when cold or startled",
+    "option2": "Too much sugar",
+    "option3": "Dry skin cracking",
+    "option4": "Mosquito bites",
+    "ans": 1,
+    "definition": "Goosebumps happen when tiny muscles tighten around hair follicles—a leftover reflex from furry mammal ancestors trying to trap warm air."
+  },
+  {
+    "question": "What does the immune system's memory allow vaccines to do?",
+    "option1": "Train white blood cells to recognize and fight specific germs quickly",
+    "option2": "Make you invisible to mosquitoes",
+    "option3": "Turn bones into steel",
+    "option4": "Replace all your blood",
+    "ans": 1,
+    "definition": "Vaccines safely teach your immune system what a germ looks like so your body can stop it fast if you ever meet the real germ."
+  },
+  {
+    "question": "Why is washing your hands with soap and water so effective against getting sick?",
+    "option1": "Soap breaks apart germs' outer coats and water washes them off skin",
+    "option2": "Water turns skin acidic",
+    "option3": "Soap freezes germs on your hands",
+    "option4": "Towels kill every germ in the room",
+    "ans": 1,
+    "definition": "Scrubbing with soap for 20 seconds lifts oil, dirt, and germs right off your skin and rinses them down the drain."
+  },
+  {
+    "question": "What do we call the tiny hair-like bumps on your tongue that hold taste buds?",
+    "option1": "Papillae",
+    "option2": "Alveoli",
+    "option3": "Cilia",
+    "option4": "Vertebrae",
+    "ans": 1,
+    "definition": "Those tiny rough bumps you can see on your tongue in a mirror are papillae, and many of them contain clusters of taste buds."
+  },
+  {
+    "question": "Which part of the eye is the clear front window that bends incoming light?",
+    "option1": "The retina",
+    "option2": "The cornea",
+    "option3": "The optic nerve",
+    "option4": "The sclera",
+    "ans": 2,
+    "definition": "The cornea is the transparent dome at the very front of your eye that helps focus light onto the lens and retina."
+  },
+  {
+    "question": "What is the tough white outer layer of the eyeball called?",
+    "option1": "The pupil",
+    "option2": "The sclera",
+    "option3": "The lens",
+    "option4": "The iris",
+    "ans": 2,
+    "definition": "The sclera is the sturdy white coat protecting the outside of your eyeball."
+  },
+  {
+    "question": "Which glands produce tears to wash dust away and keep eyes moist?",
+    "option1": "Oil glands",
+    "option2": "Lacrimal (tear) glands",
+    "option3": "Salivary glands",
+    "option4": "Sweat glands",
+    "ans": 2,
+    "definition": "Tear glands above each eye constantly release moisture so blinking keeps your eyes clean and smooth."
+  },
+  {
+    "question": "What happens when you sleep that makes good rest so important for kids?",
+    "option1": "Your brain organizes memories and your body releases growth and repair hormones",
+    "option2": "Your lungs stop breathing",
+    "option3": "Your bones shrink",
+    "option4": "Your heart stops beating to rest",
+    "ans": 1,
+    "definition": "During deep sleep, your body grows, repairs muscles, and strengthens your immune system while your brain sorts what you learned."
+  },
+  {
+    "question": "Why do kids have more bones as babies than when they grow into adults?",
+    "option1": "Many smaller bones fuse together into larger solid bones as you grow",
+    "option2": "Bones dissolve into blood",
+    "option3": "Adults only keep arm and leg bones",
+    "option4": "Extra bones fall out like baby teeth",
+    "ans": 1,
+    "definition": "For example, a baby's skull starts as separate plates with soft spots so the brain can grow, then fuses into solid skull bones."
+  },
+  {
+    "question": "Which organ system includes the heart, blood, and blood vessels?",
+    "option1": "The skeletal system",
+    "option2": "The circulatory system",
+    "option3": "The respiratory system",
+    "option4": "The digestive system",
+    "ans": 2,
+    "definition": "The circulatory system delivers oxygen, water, and nutrients to every cell and carries away waste."
+  },
+  {
+    "question": "Which organ system includes the nose, trachea, and lungs?",
+    "option1": "The respiratory system",
+    "option2": "The nervous system",
+    "option3": "The muscular system",
+    "option4": "The digestive system",
+    "ans": 1,
+    "definition": "The respiratory system brings oxygen into your body when you inhale and removes carbon dioxide when you exhale."
+  },
+  {
+    "question": "Which organ system includes the brain, spinal cord, and nerves?",
+    "option1": "The skeletal system",
+    "option2": "The digestive system",
+    "option3": "The nervous system",
+    "option4": "The circulatory system",
+    "ans": 3,
+    "definition": "The nervous system is your body's high-speed communication network controlling thoughts, senses, and movement."
+  },
+  {
+    "question": "Which organ system breaks down food into tiny nutrients your cells can use?",
+    "option1": "The skeletal system",
+    "option2": "The respiratory system",
+    "option3": "The digestive system",
+    "option4": "The immune system",
+    "ans": 3,
+    "definition": "The digestive system turns meals into fuel—from chewing in your mouth to absorbing nutrients in your intestines."
+  },
+  {
+    "question": "Which organ system gives your body shape, protects organs, and works with muscles to move?",
+    "option1": "The respiratory system",
+    "option2": "The nervous system",
+    "option3": "The skeletal system",
+    "option4": "The urinary system",
+    "ans": 3,
+    "definition": "Your 206 bones, joints, and cartilage form the skeletal system that supports your whole body."
+  },
+  {
+    "question": "What is the voice box in your throat that vibrates to let you talk and sing?",
+    "option1": "The esophagus",
+    "option2": "The femur",
+    "option3": "The pancreas",
+    "option4": "The larynx",
+    "ans": 4,
+    "definition": "When air from your lungs passes across vocal cords inside your larynx, they vibrate to create your voice."
+  },
+  {
+    "question": "What small flap in your throat closes over your windpipe when you swallow so food doesn't go down the wrong pipe?",
+    "option1": "The patella",
+    "option2": "The epiglottis",
+    "option3": "The uvula",
+    "option4": "The cornea",
+    "ans": 2,
+    "definition": "The epiglottis acts like a tiny trapdoor directing food into the esophagus and keeping it out of your airway."
+  },
+  {
+    "question": "Which fluid made by the liver and stored in the gallbladder helps break up fats in food?",
+    "option1": "Sweat",
+    "option2": "Saliva",
+    "option3": "Bile",
+    "option4": "Plasma",
+    "ans": 3,
+    "definition": "Bile breaks big globs of fat into tiny droplets in the small intestine so digestive enzymes can finish breaking them down."
+  },
+  {
+    "question": "What is the scientific medical name for the shinbone in the front of your lower leg?",
+    "option1": "The humerus",
+    "option2": "The radius",
+    "option3": "The tibia",
+    "option4": "The clavicle",
+    "ans": 3,
+    "definition": "The tibia is the larger, stronger bone in the front of your lower leg, right below your knee."
+  },
+  {
+    "question": "Which long bone is in your upper arm between your shoulder and elbow?",
+    "option1": "The sternum",
+    "option2": "The humerus",
+    "option3": "The femur",
+    "option4": "The tibia",
+    "ans": 2,
+    "definition": "Funny-bone jokes get their name from the humerus, the bone stretching from shoulder to elbow!"
+  },
+  {
+    "question": "What flat bone runs down the center of your chest where ribs attach in front?",
+    "option1": "The pelvis",
+    "option2": "The sternum (breastbone)",
+    "option3": "The mandible",
+    "option4": "The scapula",
+    "ans": 2,
+    "definition": "The sternum sits right in the middle of your chest, joining the front ends of your ribs to shield your heart."
+  },
+  {
+    "question": "What flat triangular bones on your upper back are commonly called shoulder blades?",
+    "option1": "Vertebrae",
+    "option2": "Scapulae",
+    "option3": "Patellae",
+    "option4": "Clavicles",
+    "ans": 2,
+    "definition": "Your two shoulder blades (scapulae) glide across your upper back when you reach, throw, or swim."
+  },
+  {
+    "question": "What is the basin-shaped ring of hip bones that supports your spine and protects lower organs?",
+    "option1": "The sternum",
+    "option2": "The cranium",
+    "option3": "The pelvis",
+    "option4": "The trachea",
+    "ans": 3,
+    "definition": "Your pelvis connects your spine to your leg bones and supports your weight when you stand or sit."
+  },
+  {
+    "question": "Which tiny hairs inside your inner ear and airways wave back and forth?",
+    "option1": "Molars",
+    "option2": "Tendons",
+    "option3": "Cilia",
+    "option4": "Villi",
+    "ans": 3,
+    "definition": "Microscopic cilia sweep mucus and trapped dirt upward out of your lungs, while hair cells in the inner ear help detect sound."
+  },
+  {
+    "question": "How fast can a sneeze shoot droplets out of your nose and mouth?",
+    "option1": "About 1 kilometer per hour",
+    "option2": "Over 100 kilometers per hour",
+    "option3": "Slower than a snail",
+    "option4": "About 5 kilometers per hour",
+    "ans": 2,
+    "definition": "A sneeze blasts air at high speed to clear irritating dust or germs from your nose—that's why covering with an elbow matters!"
+  },
+  {
+    "question": "What is the outer visible flap of your ear shaped like a funnel for?",
+    "option1": "Catching and directing sound waves into the ear canal",
+    "option2": "Balancing your shoulders",
+    "option3": "Cooling your brain like a fan",
+    "option4": "Storing extra blood",
+    "ans": 1,
+    "definition": "Your curved outer ear (pinna) scoops up sound waves from the air and funnels them down toward your eardrum."
+  },
+  {
+    "question": "What connects your brain to most of the nerves in your arms, legs, and torso?",
+    "option1": "The spinal cord",
+    "option2": "The femur",
+    "option3": "The esophagus",
+    "option4": "The windpipe",
+    "ans": 1,
+    "definition": "The spinal cord is a thick bundle of nerves running inside the backbone, carrying messages between your brain and body."
+  },
+  {
+    "question": "Which type of tooth—pointed at the tip—is designed for tearing chewy foods?",
+    "option1": "Incisors",
+    "option2": "Wisdom teeth",
+    "option3": "Canines",
+    "option4": "Molars",
+    "ans": 3,
+    "definition": "Your four pointed canine teeth sit next to your incisors and help grip and tear food."
+  },
+  {
+    "question": "Which body part is mainly responsible for pumping blood carrying oxygen and nutrients all around the body?",
+    "option1": "Cochlea",
+    "option2": "Skin",
+    "option3": "Heart",
+    "option4": "Diaphragm",
+    "ans": 3,
+    "definition": "The heart plays a key role by pumping blood carrying oxygen and nutrients all around the body."
+  },
+  {
+    "question": "Where in the human body is the heart located?",
+    "option1": "Chest, slightly to the left of center",
+    "option2": "Upper left side of the belly",
+    "option3": "Covering the entire outside of the body",
+    "option4": "Inside the hollow center of the backbone",
+    "ans": 1,
+    "definition": "You can find the heart chest, slightly to the left of center."
+  },
+  {
+    "question": "Which major body system does the heart belong to?",
+    "option1": "The respiratory system",
+    "option2": "The integumentary system",
+    "option3": "The circulatory system",
+    "option4": "The digestive system",
+    "ans": 3,
+    "definition": "The heart is a key part of the circulatory system."
+  },
+  {
+    "question": "Which body part is mainly responsible for controlling thoughts, memory, senses, and body movements?",
+    "option1": "Rib cage",
+    "option2": "Heart",
+    "option3": "Brain",
+    "option4": "Esophagus",
+    "ans": 3,
+    "definition": "The brain plays a key role by controlling thoughts, memory, senses, and body movements."
+  },
+  {
+    "question": "Where in the human body is the brain located?",
+    "option1": "Upper left side of the belly",
+    "option2": "Between the chest and belly under the lungs",
+    "option3": "Inside the skull",
+    "option4": "Chest, protected by the rib cage",
+    "ans": 3,
+    "definition": "You can find the brain inside the skull."
+  },
+  {
+    "question": "Which major body system does the brain belong to?",
+    "option1": "The nervous system",
+    "option2": "The urinary system",
+    "option3": "The integumentary system",
+    "option4": "The circulatory system",
+    "ans": 1,
+    "definition": "The brain is a key part of the nervous system."
+  },
+  {
+    "question": "Which body part is mainly responsible for bringing oxygen into the blood and removing carbon dioxide?",
+    "option1": "Heart",
+    "option2": "Trachea",
+    "option3": "Lungs",
+    "option4": "Diaphragm",
+    "ans": 3,
+    "definition": "The lungs plays a key role by bringing oxygen into the blood and removing carbon dioxide."
+  },
+  {
+    "question": "Where in the human body is the lungs located?",
+    "option1": "Floor of the mouth",
+    "option2": "Front of the throat in front of the esophagus",
+    "option3": "Chest, protected by the rib cage",
+    "option4": "Upper left side of the belly",
+    "ans": 3,
+    "definition": "You can find the lungs chest, protected by the rib cage."
+  },
+  {
+    "question": "Which major body system does the lungs belong to?",
+    "option1": "The circulatory system",
+    "option2": "The urinary system",
+    "option3": "The nervous system",
+    "option4": "The respiratory system",
+    "ans": 4,
+    "definition": "The lungs is a key part of the respiratory system."
+  },
+  {
+    "question": "Which body part is mainly responsible for churning food with acid and enzymes to start breaking it down?",
+    "option1": "Liver",
+    "option2": "Stomach",
+    "option3": "Spinal cord",
+    "option4": "Tongue",
+    "ans": 2,
+    "definition": "The stomach plays a key role by churning food with acid and enzymes to start breaking it down."
+  },
+  {
+    "question": "Where in the human body is the stomach located?",
+    "option1": "Upper left belly near the stomach",
+    "option2": "Running behind the windpipe in the neck and chest",
+    "option3": "Upper left side of the belly",
+    "option4": "Low in the pelvis",
+    "ans": 3,
+    "definition": "You can find the stomach upper left side of the belly."
+  },
+  {
+    "question": "Which major body system does the stomach belong to?",
+    "option1": "The digestive system",
+    "option2": "The skeletal system",
+    "option3": "The integumentary system",
+    "option4": "The nervous system",
+    "ans": 1,
+    "definition": "The stomach is a key part of the digestive system."
+  },
+  {
+    "question": "Which body part is mainly responsible for cleaning toxins from blood, storing energy, and making bile?",
+    "option1": "Skin",
+    "option2": "Rib cage",
+    "option3": "Liver",
+    "option4": "Skull",
+    "ans": 3,
+    "definition": "The liver plays a key role by cleaning toxins from blood, storing energy, and making bile."
+  },
+  {
+    "question": "Where in the human body is the liver located?",
+    "option1": "Upper right side of the belly under the ribs",
+    "option2": "Floor of the mouth",
+    "option3": "Inside the hollow center of the backbone",
+    "option4": "Top of the windpipe in the neck",
+    "ans": 1,
+    "definition": "You can find the liver upper right side of the belly under the ribs."
+  },
+  {
+    "question": "Which major body system does the liver belong to?",
+    "option1": "The digestive system",
+    "option2": "The nervous system",
+    "option3": "The respiratory system",
+    "option4": "The integumentary system",
+    "ans": 1,
+    "definition": "The liver is a key part of the digestive system."
+  },
+  {
+    "question": "Which body part is mainly responsible for filtering waste and extra water from blood to make urine?",
+    "option1": "Kidneys",
+    "option2": "Heart",
+    "option3": "Diaphragm",
+    "option4": "Large intestine",
+    "ans": 1,
+    "definition": "The kidneys plays a key role by filtering waste and extra water from blood to make urine."
+  },
+  {
+    "question": "Where in the human body is the kidneys located?",
+    "option1": "Between the chest and belly under the lungs",
+    "option2": "Chest, protected by the rib cage",
+    "option3": "Lower back on both sides of the spine",
+    "option4": "Upper left belly near the stomach",
+    "ans": 3,
+    "definition": "You can find the kidneys lower back on both sides of the spine."
+  },
+  {
+    "question": "Which major body system does the kidneys belong to?",
+    "option1": "The digestive system",
+    "option2": "The respiratory system",
+    "option3": "The circulatory system",
+    "option4": "The urinary system",
+    "ans": 4,
+    "definition": "The kidneys is a key part of the urinary system."
+  },
+  {
+    "question": "Which body part is mainly responsible for finishing digestion and absorbing nutrients into the blood?",
+    "option1": "Femur",
+    "option2": "Small intestine",
+    "option3": "Tongue",
+    "option4": "Esophagus",
+    "ans": 2,
+    "definition": "The small intestine plays a key role by finishing digestion and absorbing nutrients into the blood."
+  },
+  {
+    "question": "Where in the human body is the small intestine located?",
+    "option1": "Around the chest",
+    "option2": "Deep inside the inner ear",
+    "option3": "Coiled inside the middle of the belly",
+    "option4": "Upper right side of the belly under the ribs",
+    "ans": 3,
+    "definition": "You can find the small intestine coiled inside the middle of the belly."
+  },
+  {
+    "question": "Which major body system does the small intestine belong to?",
+    "option1": "The respiratory system",
+    "option2": "The digestive system",
+    "option3": "The urinary system",
+    "option4": "The skeletal system",
+    "ans": 2,
+    "definition": "The small intestine is a key part of the digestive system."
+  },
+  {
+    "question": "Which body part is mainly responsible for absorbing remaining water from digested waste?",
+    "option1": "Retina",
+    "option2": "Brain",
+    "option3": "Large intestine",
+    "option4": "Kidneys",
+    "ans": 3,
+    "definition": "The large intestine plays a key role by absorbing remaining water from digested waste."
+  },
+  {
+    "question": "Where in the human body is the large intestine located?",
+    "option1": "Coiled inside the middle of the belly",
+    "option2": "Around the chest",
+    "option3": "Framing the small intestine in the belly",
+    "option4": "Tucked behind the stomach",
+    "ans": 3,
+    "definition": "You can find the large intestine framing the small intestine in the belly."
+  },
+  {
+    "question": "Which major body system does the large intestine belong to?",
+    "option1": "The digestive system",
+    "option2": "The nervous system",
+    "option3": "The skeletal system",
+    "option4": "The respiratory system",
+    "ans": 1,
+    "definition": "The large intestine is a key part of the digestive system."
+  },
+  {
+    "question": "Which body part is mainly responsible for shielding the body from germs, sensing touch, and cooling with sweat?",
+    "option1": "Skin",
+    "option2": "Brain",
+    "option3": "Gallbladder",
+    "option4": "Heart",
+    "ans": 1,
+    "definition": "The skin plays a key role by shielding the body from germs, sensing touch, and cooling with sweat."
+  },
+  {
+    "question": "Where in the human body is the skin located?",
+    "option1": "Covering the entire outside of the body",
+    "option2": "Chest, protected by the rib cage",
+    "option3": "Running behind the windpipe in the neck and chest",
+    "option4": "Upper left belly near the stomach",
+    "ans": 1,
+    "definition": "You can find the skin covering the entire outside of the body."
+  },
+  {
+    "question": "Which major body system does the skin belong to?",
+    "option1": "The digestive system",
+    "option2": "The skeletal system",
+    "option3": "The urinary system",
+    "option4": "The integumentary system",
+    "ans": 4,
+    "definition": "The skin is a key part of the integumentary system."
+  },
+  {
+    "question": "Which body part is mainly responsible for squeezing swallowed food from the throat down to the stomach?",
+    "option1": "Esophagus",
+    "option2": "Pancreas",
+    "option3": "Large intestine",
+    "option4": "Bladder",
+    "ans": 1,
+    "definition": "The esophagus plays a key role by squeezing swallowed food from the throat down to the stomach."
+  },
+  {
+    "question": "Where in the human body is the esophagus located?",
+    "option1": "Upper left belly near the stomach",
+    "option2": "Running behind the windpipe in the neck and chest",
+    "option3": "Back inner wall of the eyeball",
+    "option4": "Top of the windpipe in the neck",
+    "ans": 2,
+    "definition": "You can find the esophagus running behind the windpipe in the neck and chest."
+  },
+  {
+    "question": "Which major body system does the esophagus belong to?",
+    "option1": "The respiratory system",
+    "option2": "The urinary system",
+    "option3": "The circulatory system",
+    "option4": "The digestive system",
+    "ans": 4,
+    "definition": "The esophagus is a key part of the digestive system."
+  },
+  {
+    "question": "Which body part is mainly responsible for carrying inhaled air from the throat down toward the lungs?",
+    "option1": "Trachea",
+    "option2": "Spleen",
+    "option3": "Brain",
+    "option4": "Rib cage",
+    "ans": 1,
+    "definition": "The trachea plays a key role by carrying inhaled air from the throat down toward the lungs."
+  },
+  {
+    "question": "Where in the human body is the trachea located?",
+    "option1": "Front of the throat in front of the esophagus",
+    "option2": "Around the chest",
+    "option3": "Framing the small intestine in the belly",
+    "option4": "Chest, protected by the rib cage",
+    "ans": 1,
+    "definition": "You can find the trachea front of the throat in front of the esophagus."
+  },
+  {
+    "question": "Which major body system does the trachea belong to?",
+    "option1": "The digestive system",
+    "option2": "The circulatory system",
+    "option3": "The nervous system",
+    "option4": "The respiratory system",
+    "ans": 4,
+    "definition": "The trachea is a key part of the respiratory system."
+  },
+  {
+    "question": "Which body part is mainly responsible for pulling downward to draw air into the lungs when breathing in?",
+    "option1": "Larynx",
+    "option2": "Diaphragm",
+    "option3": "Femur",
+    "option4": "Small intestine",
+    "ans": 2,
+    "definition": "The diaphragm plays a key role by pulling downward to draw air into the lungs when breathing in."
+  },
+  {
+    "question": "Where in the human body is the diaphragm located?",
+    "option1": "Front of the throat in front of the esophagus",
+    "option2": "Between the chest and belly under the lungs",
+    "option3": "Chest, protected by the rib cage",
+    "option4": "Coiled inside the middle of the belly",
+    "ans": 2,
+    "definition": "You can find the diaphragm between the chest and belly under the lungs."
+  },
+  {
+    "question": "Which major body system does the diaphragm belong to?",
+    "option1": "The circulatory system",
+    "option2": "The respiratory system",
+    "option3": "The nervous system",
+    "option4": "The urinary system",
+    "ans": 2,
+    "definition": "The diaphragm is a key part of the respiratory system."
+  },
+  {
+    "question": "Which body part is mainly responsible for making insulin to balance blood sugar and enzymes for digestion?",
+    "option1": "Liver",
+    "option2": "Diaphragm",
+    "option3": "Pancreas",
+    "option4": "Tongue",
+    "ans": 3,
+    "definition": "The pancreas plays a key role by making insulin to balance blood sugar and enzymes for digestion."
+  },
+  {
+    "question": "Where in the human body is the pancreas located?",
+    "option1": "Back inner wall of the eyeball",
+    "option2": "Tucked behind the stomach",
+    "option3": "Low in the pelvis",
+    "option4": "Around the chest",
+    "ans": 2,
+    "definition": "You can find the pancreas tucked behind the stomach."
+  },
+  {
+    "question": "Which body part is mainly responsible for storing urine safely until you use the restroom?",
+    "option1": "Bladder",
+    "option2": "Stomach",
+    "option3": "Liver",
+    "option4": "Skin",
+    "ans": 1,
+    "definition": "The bladder plays a key role by storing urine safely until you use the restroom."
+  },
+  {
+    "question": "Where in the human body is the bladder located?",
+    "option1": "Between the chest and belly under the lungs",
+    "option2": "Low in the pelvis",
+    "option3": "Framing the small intestine in the belly",
+    "option4": "The head",
+    "ans": 2,
+    "definition": "You can find the bladder low in the pelvis."
+  },
+  {
+    "question": "Which major body system does the bladder belong to?",
+    "option1": "The digestive system",
+    "option2": "The circulatory system",
+    "option3": "The urinary system",
+    "option4": "The skeletal system",
+    "ans": 3,
+    "definition": "The bladder is a key part of the urinary system."
+  },
+  {
+    "question": "Which body part is mainly responsible for carrying rapid nerve signals between the brain and the body?",
+    "option1": "Tongue",
+    "option2": "Spinal cord",
+    "option3": "Stomach",
+    "option4": "Pancreas",
+    "ans": 2,
+    "definition": "The spinal cord plays a key role by carrying rapid nerve signals between the brain and the body."
+  },
+  {
+    "question": "Where in the human body is the spinal cord located?",
+    "option1": "Inside the hollow center of the backbone",
+    "option2": "Chest, protected by the rib cage",
+    "option3": "Covering the entire outside of the body",
+    "option4": "Tucked right under the liver",
+    "ans": 1,
+    "definition": "You can find the spinal cord inside the hollow center of the backbone."
+  },
+  {
+    "question": "Which major body system does the spinal cord belong to?",
+    "option1": "The respiratory system",
+    "option2": "The skeletal system",
+    "option3": "The nervous system",
+    "option4": "The digestive system",
+    "ans": 3,
+    "definition": "The spinal cord is a key part of the nervous system."
+  },
+  {
+    "question": "Which body part is mainly responsible for tasting food, helping you chew, and shaping words when speaking?",
+    "option1": "Brain",
+    "option2": "Retina",
+    "option3": "Tongue",
+    "option4": "Skin",
+    "ans": 3,
+    "definition": "The tongue plays a key role by tasting food, helping you chew, and shaping words when speaking."
+  },
+  {
+    "question": "Where in the human body is the tongue located?",
+    "option1": "Lower back on both sides of the spine",
+    "option2": "Around the chest",
+    "option3": "Front of the throat in front of the esophagus",
+    "option4": "Floor of the mouth",
+    "ans": 4,
+    "definition": "You can find the tongue floor of the mouth."
+  },
+  {
+    "question": "Which body part is mainly responsible for turning incoming light into nerve signals for vision?",
+    "option1": "Retina",
+    "option2": "Pancreas",
+    "option3": "Esophagus",
+    "option4": "Spleen",
+    "ans": 1,
+    "definition": "The retina plays a key role by turning incoming light into nerve signals for vision."
+  },
+  {
+    "question": "Where in the human body is the retina located?",
+    "option1": "Coiled inside the middle of the belly",
+    "option2": "Upper left side of the belly",
+    "option3": "Back inner wall of the eyeball",
+    "option4": "Between the chest and belly under the lungs",
+    "ans": 3,
+    "definition": "You can find the retina back inner wall of the eyeball."
+  },
+  {
+    "question": "Which body part is mainly responsible for turning sound vibrations into nerve messages for the brain?",
+    "option1": "Esophagus",
+    "option2": "Rib cage",
+    "option3": "Cochlea",
+    "option4": "Lungs",
+    "ans": 3,
+    "definition": "The cochlea plays a key role by turning sound vibrations into nerve messages for the brain."
+  },
+  {
+    "question": "Where in the human body is the cochlea located?",
+    "option1": "Covering the entire outside of the body",
+    "option2": "Deep inside the inner ear",
+    "option3": "Chest, slightly to the left of center",
+    "option4": "Front of the throat in front of the esophagus",
+    "ans": 2,
+    "definition": "You can find the cochlea deep inside the inner ear."
+  },
+  {
+    "question": "Which body part is mainly responsible for storing and concentrating bile made by the liver?",
+    "option1": "Pancreas",
+    "option2": "Gallbladder",
+    "option3": "Stomach",
+    "option4": "Spleen",
+    "ans": 2,
+    "definition": "The gallbladder plays a key role by storing and concentrating bile made by the liver."
+  },
+  {
+    "question": "Where in the human body is the gallbladder located?",
+    "option1": "Chest, protected by the rib cage",
+    "option2": "Chest, slightly to the left of center",
+    "option3": "Low in the pelvis",
+    "option4": "Tucked right under the liver",
+    "ans": 4,
+    "definition": "You can find the gallbladder tucked right under the liver."
+  },
+  {
+    "question": "Which major body system does the gallbladder belong to?",
+    "option1": "The digestive system",
+    "option2": "The urinary system",
+    "option3": "The integumentary system",
+    "option4": "The respiratory system",
+    "ans": 1,
+    "definition": "The gallbladder is a key part of the digestive system."
+  },
+  {
+    "question": "Which body part is mainly responsible for filtering old red blood cells and helping fight infections?",
+    "option1": "Kidneys",
+    "option2": "Spleen",
+    "option3": "Small intestine",
+    "option4": "Femur",
+    "ans": 2,
+    "definition": "The spleen plays a key role by filtering old red blood cells and helping fight infections."
+  },
+  {
+    "question": "Where in the human body is the spleen located?",
+    "option1": "Top of the windpipe in the neck",
+    "option2": "Upper leg (thigh)",
+    "option3": "Around the chest",
+    "option4": "Upper left belly near the stomach",
+    "ans": 4,
+    "definition": "You can find the spleen upper left belly near the stomach."
+  },
+  {
+    "question": "Which body part is mainly responsible for holding the vocal cords that vibrate to produce speech?",
+    "option1": "Larynx",
+    "option2": "Pancreas",
+    "option3": "Rib cage",
+    "option4": "Lungs",
+    "ans": 1,
+    "definition": "The larynx plays a key role by holding the vocal cords that vibrate to produce speech."
+  },
+  {
+    "question": "Where in the human body is the larynx located?",
+    "option1": "Top of the windpipe in the neck",
+    "option2": "Running behind the windpipe in the neck and chest",
+    "option3": "Tucked behind the stomach",
+    "option4": "Low in the pelvis",
+    "ans": 1,
+    "definition": "You can find the larynx top of the windpipe in the neck."
+  },
+  {
+    "question": "Which major body system does the larynx belong to?",
+    "option1": "The urinary system",
+    "option2": "The circulatory system",
+    "option3": "The respiratory system",
+    "option4": "The integumentary system",
+    "ans": 3,
+    "definition": "The larynx is a key part of the respiratory system."
+  },
+  {
+    "question": "Which body part is mainly responsible for supporting body weight when standing, walking, and jumping?",
+    "option1": "Kidneys",
+    "option2": "Rib cage",
+    "option3": "Femur",
+    "option4": "Gallbladder",
+    "ans": 3,
+    "definition": "The femur plays a key role by supporting body weight when standing, walking, and jumping."
+  },
+  {
+    "question": "Where in the human body is the femur located?",
+    "option1": "Coiled inside the middle of the belly",
+    "option2": "Covering the entire outside of the body",
+    "option3": "Inside the skull",
+    "option4": "Upper leg (thigh)",
+    "ans": 4,
+    "definition": "You can find the femur upper leg (thigh)."
+  },
+  {
+    "question": "Which major body system does the femur belong to?",
+    "option1": "The integumentary system",
+    "option2": "The skeletal system",
+    "option3": "The respiratory system",
+    "option4": "The digestive system",
+    "ans": 2,
+    "definition": "The femur is a key part of the skeletal system."
+  },
+  {
+    "question": "Which body part is mainly responsible for forming a protective bony shield around the heart and lungs?",
+    "option1": "Rib cage",
+    "option2": "Diaphragm",
+    "option3": "Femur",
+    "option4": "Gallbladder",
+    "ans": 1,
+    "definition": "The rib cage plays a key role by forming a protective bony shield around the heart and lungs."
+  },
+  {
+    "question": "Where in the human body is the rib cage located?",
+    "option1": "Around the chest",
+    "option2": "Upper left side of the belly",
+    "option3": "The head",
+    "option4": "Upper leg (thigh)",
+    "ans": 1,
+    "definition": "You can find the rib cage around the chest."
+  },
+  {
+    "question": "Which major body system does the rib cage belong to?",
+    "option1": "The urinary system",
+    "option2": "The nervous system",
+    "option3": "The circulatory system",
+    "option4": "The skeletal system",
+    "ans": 4,
+    "definition": "The rib cage is a key part of the skeletal system."
+  },
+  {
+    "question": "Which body part is mainly responsible for protecting the brain and holding the eyes, ears, and jaw?",
+    "option1": "Femur",
+    "option2": "Skull",
+    "option3": "Esophagus",
+    "option4": "Pancreas",
+    "ans": 2,
+    "definition": "The skull plays a key role by protecting the brain and holding the eyes, ears, and jaw."
+  },
+  {
+    "question": "Where in the human body is the skull located?",
+    "option1": "The head",
+    "option2": "Covering the entire outside of the body",
+    "option3": "Tucked right under the liver",
+    "option4": "Inside the skull",
+    "ans": 1,
+    "definition": "You can find the skull the head."
+  },
+  {
+    "question": "Which major body system does the skull belong to?",
+    "option1": "The digestive system",
+    "option2": "The skeletal system",
+    "option3": "The circulatory system",
+    "option4": "The nervous system",
+    "ans": 2,
+    "definition": "The skull is a key part of the skeletal system."
+  },
+  {
+    "question": "What is the scientific medical name for the skull?",
+    "option1": "Patella",
+    "option2": "Cranium",
+    "option3": "Sternum",
+    "option4": "Femur",
+    "ans": 2,
+    "definition": "Doctors and scientists call the skull the cranium—it is the dome of bones protecting the brain."
+  },
+  {
+    "question": "Which common body part is known scientifically as the cranium?",
+    "option1": "Lower jawbone",
+    "option2": "Skull",
+    "option3": "Breastbone",
+    "option4": "Thumb-side forearm bone",
+    "ans": 2,
+    "definition": "The cranium is the scientific name for the skull (dome of bones protecting the brain)."
+  },
+  {
+    "question": "What is the scientific medical name for the lower jawbone?",
+    "option1": "Ulna",
+    "option2": "Fibula",
+    "option3": "Mandible",
+    "option4": "Radius",
+    "ans": 3,
+    "definition": "Doctors and scientists call the lower jawbone the mandible—it is the hinged bone used for chewing."
+  },
+  {
+    "question": "Which common body part is known scientifically as the mandible?",
+    "option1": "Lower jawbone",
+    "option2": "Thigh bone",
+    "option3": "Kneecap",
+    "option4": "Thumb-side forearm bone",
+    "ans": 1,
+    "definition": "The mandible is the scientific name for the lower jawbone (hinged bone used for chewing)."
+  },
+  {
+    "question": "What is the scientific medical name for the collarbone?",
+    "option1": "Clavicle",
+    "option2": "Tibia",
+    "option3": "Femur",
+    "option4": "Phalanges",
+    "ans": 1,
+    "definition": "Doctors and scientists call the collarbone the clavicle—it is the curved bone connecting breastbone and shoulder."
+  },
+  {
+    "question": "Which common body part is known scientifically as the clavicle?",
+    "option1": "Upper arm bone",
+    "option2": "Finger and toe bones",
+    "option3": "Thigh bone",
+    "option4": "Collarbone",
+    "ans": 4,
+    "definition": "The clavicle is the scientific name for the collarbone (curved bone connecting breastbone and shoulder)."
+  },
+  {
+    "question": "What is the scientific medical name for the breastbone?",
+    "option1": "Sternum",
+    "option2": "Ulna",
+    "option3": "Radius",
+    "option4": "Stapes",
+    "ans": 1,
+    "definition": "Doctors and scientists call the breastbone the sternum—it is the flat center bone in the front of the chest."
+  },
+  {
+    "question": "Which common body part is known scientifically as the sternum?",
+    "option1": "Pinky-side forearm bone",
+    "option2": "Breastbone",
+    "option3": "Thin outer lower-leg bone",
+    "option4": "Lower jawbone",
+    "ans": 2,
+    "definition": "The sternum is the scientific name for the breastbone (flat center bone in the front of the chest)."
+  },
+  {
+    "question": "What is the scientific medical name for the shoulder blade?",
+    "option1": "Scapula",
+    "option2": "Sternum",
+    "option3": "Stapes",
+    "option4": "Phalanges",
+    "ans": 1,
+    "definition": "Doctors and scientists call the shoulder blade the scapula—it is the flat triangular bone on the upper back."
+  },
+  {
+    "question": "Which common body part is known scientifically as the scapula?",
+    "option1": "Pinky-side forearm bone",
+    "option2": "Shoulder blade",
+    "option3": "Thin outer lower-leg bone",
+    "option4": "Shinbone",
+    "ans": 2,
+    "definition": "The scapula is the scientific name for the shoulder blade (flat triangular bone on the upper back)."
+  },
+  {
+    "question": "What is the scientific medical name for the upper arm bone?",
+    "option1": "Pelvis",
+    "option2": "Scapula",
+    "option3": "Humerus",
+    "option4": "Patella",
+    "ans": 3,
+    "definition": "Doctors and scientists call the upper arm bone the humerus—it is the long bone from shoulder to elbow."
+  },
+  {
+    "question": "Which common body part is known scientifically as the humerus?",
+    "option1": "Thin outer lower-leg bone",
+    "option2": "Upper arm bone",
+    "option3": "Lower jawbone",
+    "option4": "Finger and toe bones",
+    "ans": 2,
+    "definition": "The humerus is the scientific name for the upper arm bone (long bone from shoulder to elbow)."
+  },
+  {
+    "question": "What is the scientific medical name for the thumb-side forearm bone?",
+    "option1": "Scapula",
+    "option2": "Pelvis",
+    "option3": "Radius",
+    "option4": "Mandible",
+    "ans": 3,
+    "definition": "Doctors and scientists call the thumb-side forearm bone the radius—it is the forearm bone that rotates when turning your wrist."
+  },
+  {
+    "question": "Which common body part is known scientifically as the radius?",
+    "option1": "Hip bones",
+    "option2": "Kneecap",
+    "option3": "Pinky-side forearm bone",
+    "option4": "Thumb-side forearm bone",
+    "ans": 4,
+    "definition": "The radius is the scientific name for the thumb-side forearm bone (forearm bone that rotates when turning your wrist)."
+  },
+  {
+    "question": "What is the scientific medical name for the pinky-side forearm bone?",
+    "option1": "Radius",
+    "option2": "Sternum",
+    "option3": "Ulna",
+    "option4": "Clavicle",
+    "ans": 3,
+    "definition": "Doctors and scientists call the pinky-side forearm bone the ulna—it is the forearm bone forming the bony tip of the elbow."
+  },
+  {
+    "question": "Which common body part is known scientifically as the ulna?",
+    "option1": "Backbones",
+    "option2": "Pinky-side forearm bone",
+    "option3": "Skull",
+    "option4": "Stirrup ear bone",
+    "ans": 2,
+    "definition": "The ulna is the scientific name for the pinky-side forearm bone (forearm bone forming the bony tip of the elbow)."
+  },
+  {
+    "question": "What is the scientific medical name for the backbones?",
+    "option1": "Tibia",
+    "option2": "Stapes",
+    "option3": "Vertebrae",
+    "option4": "Radius",
+    "ans": 3,
+    "definition": "Doctors and scientists call the backbones the vertebrae—it is the ring-shaped bones stacked to form the spine."
+  },
+  {
+    "question": "Which common body part is known scientifically as the vertebrae?",
+    "option1": "Pinky-side forearm bone",
+    "option2": "Lower jawbone",
+    "option3": "Backbones",
+    "option4": "Thumb-side forearm bone",
+    "ans": 3,
+    "definition": "The vertebrae is the scientific name for the backbones (ring-shaped bones stacked to form the spine)."
+  },
+  {
+    "question": "What is the scientific medical name for the hip bones?",
+    "option1": "Pelvis",
+    "option2": "Femur",
+    "option3": "Tibia",
+    "option4": "Patella",
+    "ans": 1,
+    "definition": "Doctors and scientists call the hip bones the pelvis—it is the strong ring of bone connecting torso and legs."
+  },
+  {
+    "question": "Which common body part is known scientifically as the pelvis?",
+    "option1": "Breastbone",
+    "option2": "Thigh bone",
+    "option3": "Backbones",
+    "option4": "Hip bones",
+    "ans": 4,
+    "definition": "The pelvis is the scientific name for the hip bones (strong ring of bone connecting torso and legs)."
+  },
+  {
+    "question": "What is the scientific medical name for the thigh bone?",
+    "option1": "Stapes",
+    "option2": "Scapula",
+    "option3": "Femur",
+    "option4": "Cranium",
+    "ans": 3,
+    "definition": "Doctors and scientists call the thigh bone the femur—it is the longest and strongest bone in the human body."
+  },
+  {
+    "question": "Which common body part is known scientifically as the femur?",
+    "option1": "Thin outer lower-leg bone",
+    "option2": "Collarbone",
+    "option3": "Thigh bone",
+    "option4": "Skull",
+    "ans": 3,
+    "definition": "The femur is the scientific name for the thigh bone (longest and strongest bone in the human body)."
+  },
+  {
+    "question": "What is the scientific medical name for the kneecap?",
+    "option1": "Patella",
+    "option2": "Clavicle",
+    "option3": "Radius",
+    "option4": "Mandible",
+    "ans": 1,
+    "definition": "Doctors and scientists call the kneecap the patella—it is the small triangular bone shielding the front of the knee."
+  },
+  {
+    "question": "Which common body part is known scientifically as the patella?",
+    "option1": "Shoulder blade",
+    "option2": "Thigh bone",
+    "option3": "Stirrup ear bone",
+    "option4": "Kneecap",
+    "ans": 4,
+    "definition": "The patella is the scientific name for the kneecap (small triangular bone shielding the front of the knee)."
+  },
+  {
+    "question": "What is the scientific medical name for the shinbone?",
+    "option1": "Radius",
+    "option2": "Tibia",
+    "option3": "Patella",
+    "option4": "Stapes",
+    "ans": 2,
+    "definition": "Doctors and scientists call the shinbone the tibia—it is the larger weight-bearing bone of the lower leg."
+  },
+  {
+    "question": "Which common body part is known scientifically as the tibia?",
+    "option1": "Collarbone",
+    "option2": "Skull",
+    "option3": "Shinbone",
+    "option4": "Kneecap",
+    "ans": 3,
+    "definition": "The tibia is the scientific name for the shinbone (larger weight-bearing bone of the lower leg)."
+  },
+  {
+    "question": "What is the scientific medical name for the thin outer lower-leg bone?",
+    "option1": "Fibula",
+    "option2": "Stapes",
+    "option3": "Clavicle",
+    "option4": "Pelvis",
+    "ans": 1,
+    "definition": "Doctors and scientists call the thin outer lower-leg bone the fibula—it is the slender bone running alongside the shinbone."
+  },
+  {
+    "question": "Which common body part is known scientifically as the fibula?",
+    "option1": "Shoulder blade",
+    "option2": "Thin outer lower-leg bone",
+    "option3": "Collarbone",
+    "option4": "Finger and toe bones",
+    "ans": 2,
+    "definition": "The fibula is the scientific name for the thin outer lower-leg bone (slender bone running alongside the shinbone)."
+  },
+  {
+    "question": "What is the scientific medical name for the finger and toe bones?",
+    "option1": "Phalanges",
+    "option2": "Mandible",
+    "option3": "Radius",
+    "option4": "Scapula",
+    "ans": 1,
+    "definition": "Doctors and scientists call the finger and toe bones the phalanges—it is the short bones inside fingers and toes."
+  },
+  {
+    "question": "Which common body part is known scientifically as the phalanges?",
+    "option1": "Breastbone",
+    "option2": "Backbones",
+    "option3": "Finger and toe bones",
+    "option4": "Thigh bone",
+    "ans": 3,
+    "definition": "The phalanges is the scientific name for the finger and toe bones (short bones inside fingers and toes)."
+  },
+  {
+    "question": "What is the scientific medical name for the stirrup ear bone?",
+    "option1": "Ulna",
+    "option2": "Patella",
+    "option3": "Cranium",
+    "option4": "Stapes",
+    "ans": 4,
+    "definition": "Doctors and scientists call the stirrup ear bone the stapes—it is the tiny middle-ear bone, smallest in the body."
+  },
+  {
+    "question": "Which common body part is known scientifically as the stapes?",
+    "option1": "Backbones",
+    "option2": "Stirrup ear bone",
+    "option3": "Kneecap",
+    "option4": "Thumb-side forearm bone",
+    "ans": 2,
+    "definition": "The stapes is the scientific name for the stirrup ear bone (tiny middle-ear bone, smallest in the body)."
+  },
+  {
+    "question": "Which vitamin helps your blood clot normally when you get a cut?",
+    "option1": "Vitamin C",
+    "option2": "Vitamin K",
+    "option3": "Vitamin E",
+    "option4": "Vitamin D",
+    "ans": 2,
+    "definition": "Leafy green vegetables like spinach and broccoli provide Vitamin K, which helps blood clot properly."
+  },
+  {
+    "question": "Which mineral in bananas and potatoes helps muscles and nerves work smoothly?",
+    "option1": "Chlorine",
+    "option2": "Lead",
+    "option3": "Mercury",
+    "option4": "Potassium",
+    "ans": 4,
+    "definition": "Potassium is an important electrolyte mineral that keeps heartbeats steady and muscles working well."
+  },
+  {
+    "question": "Which type of food component helps move food smoothly through your digestive tract even though your body cannot digest it?",
+    "option1": "Dietary fiber",
+    "option2": "Pure butter",
+    "option3": "Food coloring",
+    "option4": "Table salt",
+    "ans": 1,
+    "definition": "Fiber in fruits, veggies, beans, and whole grains acts like a gentle broom keeping your digestive system healthy."
+  },
+  {
+    "question": "Which group of nutrients—including sugars and starches—gives your brain and muscles quick energy?",
+    "option1": "Water",
+    "option2": "Vitamins",
+    "option3": "Minerals",
+    "option4": "Carbohydrates",
+    "ans": 4,
+    "definition": "Carbohydrates from bread, rice, pasta, oats, and fruit turn into glucose to fuel active kids."
+  },
+  {
+    "question": "Which nutrient stored under the skin also cushions organs and supplies long-lasting energy?",
+    "option1": "Calcium",
+    "option2": "Healthy fats",
+    "option3": "Oxygen",
+    "option4": "Enamel",
+    "ans": 2,
+    "definition": "Healthy fats from nuts, olive oil, avocados, and fish help your brain grow and absorb certain vitamins."
+  },
+  {
+    "question": "Which part of the human body has NO blood vessels of its own and gets oxygen directly from the air and tears?",
+    "option1": "The cornea of the eye",
+    "option2": "The liver",
+    "option3": "The thigh muscle",
+    "option4": "The heart",
+    "ans": 1,
+    "definition": "Your clear cornea must stay completely transparent to let light in, so it has no blood vessels blocking your view!"
+  },
+  {
+    "question": "How many times does an average person blink in one minute?",
+    "option1": "About 1 time",
+    "option2": "About 200 times",
+    "option3": "Zero times",
+    "option4": "About 15 to 20 times",
+    "ans": 4,
+    "definition": "Blinking 15 to 20 times a minute spreads tears over your eyes to keep them moist and dust-free."
+  },
+  {
+    "question": "What is the name of the tiny finger-like projections inside the small intestine that absorb nutrients?",
+    "option1": "Alveoli",
+    "option2": "Cilia",
+    "option3": "Villi",
+    "option4": "Papillae",
+    "ans": 3,
+    "definition": "Millions of tiny folded villi give the small intestine a huge surface area for soaking up nutrients."
+  },
+  {
+    "question": "What are the tiny filtering units inside each kidney called?",
+    "option1": "Tendons",
+    "option2": "Neurons",
+    "option3": "Alveoli",
+    "option4": "Nephrons",
+    "ans": 4,
+    "definition": "Each kidney contains about a million microscopic nephrons that filter waste out of your blood."
+  },
+  {
+    "question": "Which gas in the air we inhale is NOT used by our lungs and is breathed right back out unchanged?",
+    "option1": "Water vapor",
+    "option2": "Oxygen",
+    "option3": "Nitrogen",
+    "option4": "Carbon dioxide",
+    "ans": 3,
+    "definition": "Air is about 78% nitrogen, which passes in and out of our lungs without being used by cells."
+  },
+  {
+    "question": "What do we call the sticky film of bacteria that builds up on teeth if you skip brushing?",
+    "option1": "Enamel",
+    "option2": "Plasma",
+    "option3": "Plaque",
+    "option4": "Keratin",
+    "ans": 3,
+    "definition": "Brushing twice a day sweeps away plaque bacteria before they make acids that cause tooth cavities."
+  },
+  {
+    "question": "Which side of the brain generally controls movements on the RIGHT side of your body?",
+    "option1": "Only the spinal cord",
+    "option2": "Only the heart",
+    "option3": "The left side of the brain",
+    "option4": "The right side of the brain",
+    "ans": 3,
+    "definition": "Nerve pathways cross over at the base of the brain, so your left brain hemisphere moves your right hand and foot!"
+  },
+  {
+    "question": "Which blood type is often called the universal red-cell donor because emergency doctors can give it to almost anyone?",
+    "option1": "A-negative",
+    "option2": "O-negative",
+    "option3": "B-positive",
+    "option4": "AB-positive",
+    "ans": 2,
+    "definition": "O-negative red blood cells lack A, B, and Rh markers, making them safe in emergencies when there's no time to test blood type."
+  },
+  {
+    "question": "What is the body's largest artery, carrying blood straight out of the heart's left ventricle?",
+    "option1": "The esophagus",
+    "option2": "The trachea",
+    "option3": "The femur",
+    "option4": "The aorta",
+    "ans": 4,
+    "definition": "The aorta is as wide as a garden hose where it arches out of the heart to send oxygen-rich blood everywhere."
+  },
+  {
+    "question": "Why are your fingertips and lips much more sensitive to touch than your back?",
+    "option1": "They have many more touch nerve endings packed close together",
+    "option2": "They stay warmer",
+    "option3": "Their skin is thicker",
+    "option4": "They have extra bones",
+    "ans": 1,
+    "definition": "Fingertips, tongue, and lips pack huge numbers of touch receptors into small areas so you can feel fine textures."
+  },
+  {
+    "question": "What keeps dust and sweat from dripping straight into your eyes?",
+    "option1": "Nostrils",
+    "option2": "Eyebrows and eyelashes",
+    "option3": "Fingernails",
+    "option4": "Earlobes",
+    "ans": 2,
+    "definition": "Eyebrows channel sweat away from your eyes, while eyelashes act like tiny sensors and curtains against dust."
+  },
+  {
+    "question": "What happens to your heart rate right when you start running up a hill?",
+    "option1": "It slows down to save energy",
+    "option2": "It stops for five seconds",
+    "option3": "It drops to zero",
+    "option4": "It speeds up to pump more oxygen to working leg muscles",
+    "ans": 4,
+    "definition": "Your brain signals your heart to beat faster and harder so active muscles get plenty of oxygen and fuel."
+  },
+  {
+    "question": "What are fingerprints?",
+    "option1": "Tiny pores for breathing",
+    "option2": "Unique patterns of ridges on your fingertips that help you grip objects",
+    "option3": "Marks left by soap",
+    "option4": "Scars from growing bones",
+    "ans": 2,
+    "definition": "Everyone—even identical twins—has unique ridge patterns on their fingertips that give friction for holding things."
+  },
+  {
+    "question": "Which sense organ helps detect both sour tastes and salty tastes?",
+    "option1": "The tongue",
+    "option2": "The retina",
+    "option3": "The nose",
+    "option4": "The cochlea",
+    "ans": 1,
+    "definition": "Taste buds across the tongue sense sweet, salty, sour, bitter, and umami tastes equally well."
+  },
+  {
+    "question": "Why is yawning often linked to feeling sleepy or bored?",
+    "option1": "It brings in a big breath and may help cool the brain and boost alertness",
+    "option2": "It means your bones are tired",
+    "option3": "It pushes air into your stomach",
+    "option4": "It cleans your teeth",
+    "ans": 1,
+    "definition": "A deep yawn stretches jaw muscles, increases heart rate slightly, and helps wake up a sluggish brain."
+  },
+  {
+    "question": "Which human body feature is responsible for blinking to spread tears and shield eyes from dust?",
+    "option1": "Eyelids",
+    "option2": "Orbicularis oculi",
+    "option3": "Sweat glands",
+    "option4": "Mucus in the nose",
+    "ans": 1,
+    "definition": "Eyelids play a vital role by blinking to spread tears and shield eyes from dust."
+  },
+  {
+    "question": "What is the main function of eyelids in the body?",
+    "option1": "Pulling the forearm upward to bend the elbow",
+    "option2": "Helping you stand upright, climb, and jump as the body's largest muscle",
+    "option3": "Blinking to spread tears and shield eyes from dust",
+    "option4": "Detecting scent molecules floating inside the nose",
+    "ans": 3,
+    "definition": "In the human body, eyelids help by blinking to spread tears and shield eyes from dust."
+  },
+  {
+    "question": "Which human body feature is responsible for vibrating when sound waves travel down the ear canal?",
+    "option1": "Eyelids",
+    "option2": "Achilles tendon",
+    "option3": "Earwax",
+    "option4": "Eardrum",
+    "ans": 4,
+    "definition": "Eardrum play a vital role by vibrating when sound waves travel down the ear canal."
+  },
+  {
+    "question": "What is the main function of eardrum in the body?",
+    "option1": "Changing shape to focus near and far objects onto the retina",
+    "option2": "Producing dark pigment that shields skin from UV sunlight",
+    "option3": "Vibrating when sound waves travel down the ear canal",
+    "option4": "Detecting scent molecules floating inside the nose",
+    "ans": 3,
+    "definition": "In the human body, eardrum help by vibrating when sound waves travel down the ear canal."
+  },
+  {
+    "question": "Which human body feature is responsible for detecting scent molecules floating inside the nose?",
+    "option1": "Joint fluid (synovial fluid)",
+    "option2": "Orbicularis oculi",
+    "option3": "Olfactory nerves",
+    "option4": "Quadriceps muscles",
+    "ans": 3,
+    "definition": "Olfactory nerves play a vital role by detecting scent molecules floating inside the nose."
+  },
+  {
+    "question": "What is the main function of olfactory nerves in the body?",
+    "option1": "Helping you stand upright, climb, and jump as the body's largest muscle",
+    "option2": "Sensing sweet, sour, salty, bitter, and umami flavors",
+    "option3": "Detecting scent molecules floating inside the nose",
+    "option4": "Pulling the forearm upward to bend the elbow",
+    "ans": 3,
+    "definition": "In the human body, olfactory nerves help by detecting scent molecules floating inside the nose."
+  },
+  {
+    "question": "Which human body feature is responsible for sensing sweet, sour, salty, bitter, and umami flavors?",
+    "option1": "Earwax",
+    "option2": "Tooth root",
+    "option3": "Taste buds",
+    "option4": "Hamstring muscles",
+    "ans": 3,
+    "definition": "Taste buds play a vital role by sensing sweet, sour, salty, bitter, and umami flavors."
+  },
+  {
+    "question": "What is the main function of taste buds in the body?",
+    "option1": "Sensing sweet, sour, salty, bitter, and umami flavors",
+    "option2": "Bending the knee at the back of your thigh",
+    "option3": "Lubricating joints so bones glide smoothly without pain",
+    "option4": "Warming inhaled air and trapping dust and pollen",
+    "ans": 1,
+    "definition": "In the human body, taste buds help by sensing sweet, sour, salty, bitter, and umami flavors."
+  },
+  {
+    "question": "Which human body feature is responsible for sensing pressure, heat, cold, and gentle tickles?",
+    "option1": "Mucus in the nose",
+    "option2": "Gluteus maximus",
+    "option3": "Taste buds",
+    "option4": "Touch receptors in skin",
+    "ans": 4,
+    "definition": "Touch receptors in skin play a vital role by sensing pressure, heat, cold, and gentle tickles."
+  },
+  {
+    "question": "What is the main function of touch receptors in skin in the body?",
+    "option1": "Helping you stand upright, climb, and jump as the body's largest muscle",
+    "option2": "Sensing pressure, heat, cold, and gentle tickles",
+    "option3": "Vibrating when sound waves travel down the ear canal",
+    "option4": "Blinking to spread tears and shield eyes from dust",
+    "ans": 2,
+    "definition": "In the human body, touch receptors in skin help by sensing pressure, heat, cold, and gentle tickles."
+  },
+  {
+    "question": "Which human body feature is responsible for changing shape to focus near and far objects onto the retina?",
+    "option1": "Lens of the eye",
+    "option2": "Eyelids",
+    "option3": "Orbicularis oculi",
+    "option4": "Sweat glands",
+    "ans": 1,
+    "definition": "Lens of the eye play a vital role by changing shape to focus near and far objects onto the retina."
+  },
+  {
+    "question": "What is the main function of lens of the eye in the body?",
+    "option1": "Blinking to spread tears and shield eyes from dust",
+    "option2": "Sensing pressure, heat, cold, and gentle tickles",
+    "option3": "Vibrating when sound waves travel down the ear canal",
+    "option4": "Changing shape to focus near and far objects onto the retina",
+    "ans": 4,
+    "definition": "In the human body, lens of the eye help by changing shape to focus near and far objects onto the retina."
+  },
+  {
+    "question": "Which human body feature is responsible for trapping dirt and protecting the ear canal from germs?",
+    "option1": "Eyelids",
+    "option2": "Earwax",
+    "option3": "Biceps muscle",
+    "option4": "Hamstring muscles",
+    "ans": 2,
+    "definition": "Earwax play a vital role by trapping dirt and protecting the ear canal from germs."
+  },
+  {
+    "question": "What is the main function of earwax in the body?",
+    "option1": "Vibrating as air passes through the larynx to make sounds",
+    "option2": "Trapping dirt and protecting the ear canal from germs",
+    "option3": "Closing your eyelids gently when you blink or wink",
+    "option4": "Blinking to spread tears and shield eyes from dust",
+    "ans": 2,
+    "definition": "In the human body, earwax help by trapping dirt and protecting the ear canal from germs."
+  },
+  {
+    "question": "Which human body feature is responsible for warming inhaled air and trapping dust and pollen?",
+    "option1": "Achilles tendon",
+    "option2": "Hamstring muscles",
+    "option3": "Eyelids",
+    "option4": "Mucus in the nose",
+    "ans": 4,
+    "definition": "Mucus in the nose play a vital role by warming inhaled air and trapping dust and pollen."
+  },
+  {
+    "question": "What is the main function of mucus in the nose in the body?",
+    "option1": "Warming inhaled air and trapping dust and pollen",
+    "option2": "Helping you stand upright, climb, and jump as the body's largest muscle",
+    "option3": "Sensing pressure, heat, cold, and gentle tickles",
+    "option4": "Releasing salty water onto skin to cool the body down",
+    "ans": 1,
+    "definition": "In the human body, mucus in the nose help by warming inhaled air and trapping dust and pollen."
+  },
+  {
+    "question": "Which human body feature is responsible for vibrating as air passes through the larynx to make sounds?",
+    "option1": "Lens of the eye",
+    "option2": "Olfactory nerves",
+    "option3": "Vocal cords",
+    "option4": "Quadriceps muscles",
+    "ans": 3,
+    "definition": "Vocal cords play a vital role by vibrating as air passes through the larynx to make sounds."
+  },
+  {
+    "question": "What is the main function of vocal cords in the body?",
+    "option1": "Vibrating as air passes through the larynx to make sounds",
+    "option2": "Sensing pressure, heat, cold, and gentle tickles",
+    "option3": "Changing shape to focus near and far objects onto the retina",
+    "option4": "Trapping dirt and protecting the ear canal from germs",
+    "ans": 1,
+    "definition": "In the human body, vocal cords help by vibrating as air passes through the larynx to make sounds."
+  },
+  {
+    "question": "Which human body feature is responsible for releasing salty water onto skin to cool the body down?",
+    "option1": "Sweat glands",
+    "option2": "Olfactory nerves",
+    "option3": "Orbicularis oculi",
+    "option4": "Achilles tendon",
+    "ans": 1,
+    "definition": "Sweat glands play a vital role by releasing salty water onto skin to cool the body down."
+  },
+  {
+    "question": "What is the main function of sweat glands in the body?",
+    "option1": "Producing dark pigment that shields skin from UV sunlight",
+    "option2": "Sensing sweet, sour, salty, bitter, and umami flavors",
+    "option3": "Releasing salty water onto skin to cool the body down",
+    "option4": "Blinking to spread tears and shield eyes from dust",
+    "ans": 3,
+    "definition": "In the human body, sweat glands help by releasing salty water onto skin to cool the body down."
+  },
+  {
+    "question": "Which human body feature is responsible for producing dark pigment that shields skin from UV sunlight?",
+    "option1": "Quadriceps muscles",
+    "option2": "Vocal cords",
+    "option3": "Hamstring muscles",
+    "option4": "Melanin cells",
+    "ans": 4,
+    "definition": "Melanin cells play a vital role by producing dark pigment that shields skin from UV sunlight."
+  },
+  {
+    "question": "What is the main function of melanin cells in the body?",
+    "option1": "Producing dark pigment that shields skin from UV sunlight",
+    "option2": "Detecting scent molecules floating inside the nose",
+    "option3": "Changing shape to focus near and far objects onto the retina",
+    "option4": "Releasing salty water onto skin to cool the body down",
+    "ans": 1,
+    "definition": "In the human body, melanin cells help by producing dark pigment that shields skin from UV sunlight."
+  },
+  {
+    "question": "Which human body feature is responsible for anchoring each tooth firmly inside the jawbone?",
+    "option1": "Touch receptors in skin",
+    "option2": "Quadriceps muscles",
+    "option3": "Tooth root",
+    "option4": "Triceps muscle",
+    "ans": 3,
+    "definition": "Tooth root play a vital role by anchoring each tooth firmly inside the jawbone."
+  },
+  {
+    "question": "What is the main function of tooth root in the body?",
+    "option1": "Helping you stand upright, climb, and jump as the body's largest muscle",
+    "option2": "Producing dark pigment that shields skin from UV sunlight",
+    "option3": "Sensing pressure, heat, cold, and gentle tickles",
+    "option4": "Anchoring each tooth firmly inside the jawbone",
+    "ans": 4,
+    "definition": "In the human body, tooth root help by anchoring each tooth firmly inside the jawbone."
+  },
+  {
+    "question": "Which human body feature is responsible for lubricating joints so bones glide smoothly without pain?",
+    "option1": "Joint fluid (synovial fluid)",
+    "option2": "Achilles tendon",
+    "option3": "Triceps muscle",
+    "option4": "Tooth root",
+    "ans": 1,
+    "definition": "Joint fluid (synovial fluid) play a vital role by lubricating joints so bones glide smoothly without pain."
+  },
+  {
+    "question": "What is the main function of joint fluid (synovial fluid) in the body?",
+    "option1": "Lubricating joints so bones glide smoothly without pain",
+    "option2": "Warming inhaled air and trapping dust and pollen",
+    "option3": "Vibrating when sound waves travel down the ear canal",
+    "option4": "Closing your eyelids gently when you blink or wink",
+    "ans": 1,
+    "definition": "In the human body, joint fluid (synovial fluid) help by lubricating joints so bones glide smoothly without pain."
+  },
+  {
+    "question": "Which human body feature is responsible for connecting the calf muscle to the heel bone for jumping and running?",
+    "option1": "Joint fluid (synovial fluid)",
+    "option2": "Hamstring muscles",
+    "option3": "Achilles tendon",
+    "option4": "Eyelids",
+    "ans": 3,
+    "definition": "Achilles tendon play a vital role by connecting the calf muscle to the heel bone for jumping and running."
+  },
+  {
+    "question": "What is the main function of achilles tendon in the body?",
+    "option1": "Connecting the calf muscle to the heel bone for jumping and running",
+    "option2": "Helping you stand upright, climb, and jump as the body's largest muscle",
+    "option3": "Closing your eyelids gently when you blink or wink",
+    "option4": "Lubricating joints so bones glide smoothly without pain",
+    "ans": 1,
+    "definition": "In the human body, achilles tendon help by connecting the calf muscle to the heel bone for jumping and running."
+  },
+  {
+    "question": "Which human body feature is responsible for pulling the forearm upward to bend the elbow?",
+    "option1": "Earwax",
+    "option2": "Biceps muscle",
+    "option3": "Melanin cells",
+    "option4": "Sweat glands",
+    "ans": 2,
+    "definition": "Biceps muscle play a vital role by pulling the forearm upward to bend the elbow."
+  },
+  {
+    "question": "What is the main function of biceps muscle in the body?",
+    "option1": "Pulling the forearm upward to bend the elbow",
+    "option2": "Connecting the calf muscle to the heel bone for jumping and running",
+    "option3": "Straightening the knee when you kick or climb stairs",
+    "option4": "Vibrating when sound waves travel down the ear canal",
+    "ans": 1,
+    "definition": "In the human body, biceps muscle help by pulling the forearm upward to bend the elbow."
+  },
+  {
+    "question": "Which human body feature is responsible for pulling the forearm straight to unbend the elbow?",
+    "option1": "Quadriceps muscles",
+    "option2": "Olfactory nerves",
+    "option3": "Taste buds",
+    "option4": "Triceps muscle",
+    "ans": 4,
+    "definition": "Triceps muscle play a vital role by pulling the forearm straight to unbend the elbow."
+  },
+  {
+    "question": "What is the main function of triceps muscle in the body?",
+    "option1": "Pulling the forearm straight to unbend the elbow",
+    "option2": "Trapping dirt and protecting the ear canal from germs",
+    "option3": "Sensing sweet, sour, salty, bitter, and umami flavors",
+    "option4": "Releasing salty water onto skin to cool the body down",
+    "ans": 1,
+    "definition": "In the human body, triceps muscle help by pulling the forearm straight to unbend the elbow."
+  },
+  {
+    "question": "Which human body feature is responsible for straightening the knee when you kick or climb stairs?",
+    "option1": "Olfactory nerves",
+    "option2": "Eyelids",
+    "option3": "Quadriceps muscles",
+    "option4": "Eardrum",
+    "ans": 3,
+    "definition": "Quadriceps muscles play a vital role by straightening the knee when you kick or climb stairs."
+  },
+  {
+    "question": "What is the main function of quadriceps muscles in the body?",
+    "option1": "Anchoring each tooth firmly inside the jawbone",
+    "option2": "Lubricating joints so bones glide smoothly without pain",
+    "option3": "Bending the knee at the back of your thigh",
+    "option4": "Straightening the knee when you kick or climb stairs",
+    "ans": 4,
+    "definition": "In the human body, quadriceps muscles help by straightening the knee when you kick or climb stairs."
+  },
+  {
+    "question": "Which human body feature is responsible for bending the knee at the back of your thigh?",
+    "option1": "Hamstring muscles",
+    "option2": "Melanin cells",
+    "option3": "Achilles tendon",
+    "option4": "Touch receptors in skin",
+    "ans": 1,
+    "definition": "Hamstring muscles play a vital role by bending the knee at the back of your thigh."
+  },
+  {
+    "question": "What is the main function of hamstring muscles in the body?",
+    "option1": "Producing dark pigment that shields skin from UV sunlight",
+    "option2": "Anchoring each tooth firmly inside the jawbone",
+    "option3": "Bending the knee at the back of your thigh",
+    "option4": "Vibrating as air passes through the larynx to make sounds",
+    "ans": 3,
+    "definition": "In the human body, hamstring muscles help by bending the knee at the back of your thigh."
+  },
+  {
+    "question": "Which human body feature is responsible for helping you stand upright, climb, and jump as the body's largest muscle?",
+    "option1": "Eardrum",
+    "option2": "Gluteus maximus",
+    "option3": "Hamstring muscles",
+    "option4": "Melanin cells",
+    "ans": 2,
+    "definition": "Gluteus maximus play a vital role by helping you stand upright, climb, and jump as the body's largest muscle."
+  }
+]

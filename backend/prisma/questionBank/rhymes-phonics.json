@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which word rhymes with 'cake'?",
+    "option1": "snake",
+    "option2": "drum",
+    "option3": "book",
+    "option4": "frog",
+    "ans": 1,
+    "definition": "Cake and snake share the long '-ake' ending sound, so they rhyme."
+  },
+  {
+    "question": "Which word rhymes with 'cat'?",
+    "option1": "cup",
+    "option2": "hat",
+    "option3": "sun",
+    "option4": "dog",
+    "ans": 2,
+    "definition": "Cat and hat both end with the '-at' sound."
+  },
+  {
+    "question": "Which word rhymes with 'star'?",
+    "option1": "tree",
+    "option2": "moon",
+    "option3": "bell",
+    "option4": "jar",
+    "ans": 4,
+    "definition": "Star and jar rhyme because they share the '-ar' sound."
+  },
+  {
+    "question": "Which word rhymes with 'tree'?",
+    "option1": "rock",
+    "option2": "bird",
+    "option3": "bee",
+    "option4": "leaf",
+    "ans": 3,
+    "definition": "Tree and bee end with the same long '-ee' sound."
+  },
+  {
+    "question": "Which word rhymes with 'boat'?",
+    "option1": "fish",
+    "option2": "duck",
+    "option3": "goat",
+    "option4": "ship",
+    "ans": 3,
+    "definition": "Boat and goat rhyme because both end with the '-oat' sound."
+  },
+  {
+    "question": "Which word rhymes with 'train'?",
+    "option1": "bus",
+    "option2": "rain",
+    "option3": "cloud",
+    "option4": "wheel",
+    "ans": 2,
+    "definition": "Train and rain share the long '-ain' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'light'?",
+    "option1": "dark",
+    "option2": "glow",
+    "option3": "lamp",
+    "option4": "bright",
+    "ans": 4,
+    "definition": "Light and bright both end with the '-ight' sound."
+  },
+  {
+    "question": "Which word rhymes with 'moon'?",
+    "option1": "spoon",
+    "option2": "fork",
+    "option3": "plate",
+    "option4": "star",
+    "ans": 1,
+    "definition": "Moon and spoon rhyme because they share the '-oon' sound."
+  },
+  {
+    "question": "Which word rhymes with 'frog'?",
+    "option1": "jump",
+    "option2": "log",
+    "option3": "green",
+    "option4": "pond",
+    "ans": 2,
+    "definition": "Frog and log rhyme because both end in '-og'."
+  },
+  {
+    "question": "Which word rhymes with 'ring'?",
+    "option1": "bell",
+    "option2": "band",
+    "option3": "gold",
+    "option4": "sing",
+    "ans": 4,
+    "definition": "Ring and sing share the '-ing' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'bell'?",
+    "option1": "ring",
+    "option2": "drum",
+    "option3": "shell",
+    "option4": "pearl",
+    "ans": 3,
+    "definition": "Bell and shell rhyme because both end with '-ell'."
+  },
+  {
+    "question": "Which word rhymes with 'fish'?",
+    "option1": "dish",
+    "option2": "lake",
+    "option3": "bowl",
+    "option4": "swim",
+    "ans": 1,
+    "definition": "Fish and dish share the '-ish' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'duck'?",
+    "option1": "wing",
+    "option2": "car",
+    "option3": "truck",
+    "option4": "pond",
+    "ans": 3,
+    "definition": "Duck and truck rhyme because both end with '-uck'."
+  },
+  {
+    "question": "Which word rhymes with 'mouse'?",
+    "option1": "door",
+    "option2": "cat",
+    "option3": "cheese",
+    "option4": "house",
+    "ans": 4,
+    "definition": "Mouse and house share the '-ouse' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'clock'?",
+    "option1": "watch",
+    "option2": "sock",
+    "option3": "time",
+    "option4": "shoe",
+    "ans": 2,
+    "definition": "Clock and sock both end with the '-ock' sound."
+  },
+  {
+    "question": "Which word rhymes with 'snow'?",
+    "option1": "grow",
+    "option2": "ice",
+    "option3": "cold",
+    "option4": "sled",
+    "ans": 1,
+    "definition": "Snow and grow rhyme because both end with the long '-ow' sound."
+  },
+  {
+    "question": "Which word rhymes with 'bear'?",
+    "option1": "cave",
+    "option2": "pear",
+    "option3": "apple",
+    "option4": "cub",
+    "ans": 2,
+    "definition": "Bear and pear share the '-ear' (air) rhyming sound."
+  },
+  {
+    "question": "Which word rhymes with 'chair'?",
+    "option1": "seat",
+    "option2": "brush",
+    "option3": "hair",
+    "option4": "table",
+    "ans": 3,
+    "definition": "Chair and hair rhyme because they share the '-air' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'fox'?",
+    "option1": "box",
+    "option2": "wolf",
+    "option3": "bag",
+    "option4": "tail",
+    "ans": 1,
+    "definition": "Fox and box both end with the '-ox' sound."
+  },
+  {
+    "question": "Which word rhymes with 'bed'?",
+    "option1": "blue",
+    "option2": "sleep",
+    "option3": "rug",
+    "option4": "red",
+    "ans": 4,
+    "definition": "Bed and red share the short '-ed' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'pig'?",
+    "option1": "wig",
+    "option2": "hat",
+    "option3": "barn",
+    "option4": "pink",
+    "ans": 1,
+    "definition": "Pig and wig rhyme because both end with '-ig'."
+  },
+  {
+    "question": "Which word rhymes with 'sun'?",
+    "option1": "sky",
+    "option2": "walk",
+    "option3": "hot",
+    "option4": "run",
+    "ans": 4,
+    "definition": "Sun and run share the '-un' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'map'?",
+    "option1": "hat",
+    "option2": "cap",
+    "option3": "road",
+    "option4": "book",
+    "ans": 2,
+    "definition": "Map and cap rhyme because both end with '-ap'."
+  },
+  {
+    "question": "Which word rhymes with 'net'?",
+    "option1": "ball",
+    "option2": "dog",
+    "option3": "pet",
+    "option4": "fish",
+    "ans": 3,
+    "definition": "Net and pet share the '-et' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'hop'?",
+    "option1": "jump",
+    "option2": "top",
+    "option3": "run",
+    "option4": "shoe",
+    "ans": 2,
+    "definition": "Hop and top rhyme because both end with '-op'."
+  },
+  {
+    "question": "Which word rhymes with 'bug'?",
+    "option1": "ant",
+    "option2": "leaf",
+    "option3": "mat",
+    "option4": "rug",
+    "ans": 4,
+    "definition": "Bug and rug share the '-ug' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'kite'?",
+    "option1": "sky",
+    "option2": "wind",
+    "option3": "bite",
+    "option4": "tail",
+    "ans": 3,
+    "definition": "Kite and bite rhyme because both end with the '-ite' sound."
+  },
+  {
+    "question": "Which word rhymes with 'ball'?",
+    "option1": "tall",
+    "option2": "round",
+    "option3": "kick",
+    "option4": "bat",
+    "ans": 1,
+    "definition": "Ball and tall share the '-all' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'pen'?",
+    "option1": "egg",
+    "option2": "duck",
+    "option3": "hen",
+    "option4": "ink",
+    "ans": 3,
+    "definition": "Pen and hen rhyme because both end with '-en'."
+  },
+  {
+    "question": "Which word rhymes with 'fan'?",
+    "option1": "wind",
+    "option2": "pot",
+    "option3": "cool",
+    "option4": "pan",
+    "ans": 4,
+    "definition": "Fan and pan share the '-an' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'zip'?",
+    "option1": "lip",
+    "option2": "belt",
+    "option3": "coat",
+    "option4": "nose",
+    "ans": 1,
+    "definition": "Zip and lip rhyme because both end with '-ip'."
+  },
+  {
+    "question": "Which word rhymes with 'play'?",
+    "option1": "fun",
+    "option2": "day",
+    "option3": "night",
+    "option4": "game",
+    "ans": 2,
+    "definition": "Play and day rhyme because both end with the long '-ay' sound."
+  },
+  {
+    "question": "Which word rhymes with 'sky'?",
+    "option1": "blue",
+    "option2": "cloud",
+    "option3": "wing",
+    "option4": "fly",
+    "ans": 4,
+    "definition": "Sky and fly share the long '-y' rhyming sound."
+  },
+  {
+    "question": "Which word rhymes with 'coat'?",
+    "option1": "float",
+    "option2": "warm",
+    "option3": "sink",
+    "option4": "jacket",
+    "ans": 1,
+    "definition": "Coat and float rhyme because both end with the '-oat' sound."
+  },
+  {
+    "question": "Which word rhymes with 'snail'?",
+    "option1": "shell",
+    "option2": "tail",
+    "option3": "slow",
+    "option4": "slug",
+    "ans": 2,
+    "definition": "Snail and tail share the '-ail' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'blue'?",
+    "option1": "tape",
+    "option2": "paint",
+    "option3": "glue",
+    "option4": "red",
+    "ans": 3,
+    "definition": "Blue and glue rhyme because both end with the '-oo' sound."
+  },
+  {
+    "question": "Which word rhymes with 'king'?",
+    "option1": "wing",
+    "option2": "bird",
+    "option3": "queen",
+    "option4": "crown",
+    "ans": 1,
+    "definition": "King and wing share the '-ing' ending sound."
+  },
+  {
+    "question": "Which word rhymes with 'town'?",
+    "option1": "road",
+    "option2": "king",
+    "option3": "city",
+    "option4": "crown",
+    "ans": 4,
+    "definition": "Town and crown rhyme because both end with '-own'."
+  },
+  {
+    "question": "Which word rhymes with 'seed'?",
+    "option1": "grow",
+    "option2": "read",
+    "option3": "book",
+    "option4": "plant",
+    "ans": 2,
+    "definition": "Seed and read (present tense) share the long '-ee' + d rhyming sound!"
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: cat, bat, hat, dog?",
+    "option1": "hat",
+    "option2": "bat",
+    "option3": "dog",
+    "option4": "cat",
+    "ans": 3,
+    "definition": "Cat, bat, and hat all end with '-at', while dog ends with '-og'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: cake, bake, lake, bike?",
+    "option1": "cake",
+    "option2": "bake",
+    "option3": "lake",
+    "option4": "bike",
+    "ans": 4,
+    "definition": "Cake, bake, and lake end with '-ake', whereas bike ends with '-ike'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: sun, fun, bun, sit?",
+    "option1": "sit",
+    "option2": "fun",
+    "option3": "bun",
+    "option4": "sun",
+    "ans": 1,
+    "definition": "Sun, fun, and bun share the '-un' rhyme, while sit ends with '-it'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: tree, bee, knee, toe?",
+    "option1": "tree",
+    "option2": "toe",
+    "option3": "knee",
+    "option4": "bee",
+    "ans": 2,
+    "definition": "Tree, bee, and knee rhyme with '-ee', while toe ends with a long 'o'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: moon, spoon, soon, star?",
+    "option1": "soon",
+    "option2": "spoon",
+    "option3": "star",
+    "option4": "moon",
+    "ans": 3,
+    "definition": "Moon, spoon, and soon rhyme with '-oon', while star ends with '-ar'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: ring, sing, king, song?",
+    "option1": "song",
+    "option2": "sing",
+    "option3": "ring",
+    "option4": "king",
+    "ans": 1,
+    "definition": "Ring, sing, and king end with '-ing', whereas song ends with '-ong'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: boat, coat, goat, boot?",
+    "option1": "boat",
+    "option2": "coat",
+    "option3": "goat",
+    "option4": "boot",
+    "ans": 4,
+    "definition": "Boat, coat, and goat rhyme with '-oat', while boot ends with '-oot'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: clock, sock, rock, stick?",
+    "option1": "clock",
+    "option2": "rock",
+    "option3": "stick",
+    "option4": "sock",
+    "ans": 3,
+    "definition": "Clock, sock, and rock rhyme with '-ock', while stick ends with '-ick'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: frog, dog, log, dig?",
+    "option1": "dog",
+    "option2": "dig",
+    "option3": "frog",
+    "option4": "log",
+    "ans": 2,
+    "definition": "Frog, dog, and log end with '-og', while dig ends with '-ig'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: rain, train, brain, bean?",
+    "option1": "bean",
+    "option2": "brain",
+    "option3": "rain",
+    "option4": "train",
+    "ans": 1,
+    "definition": "Rain, train, and brain rhyme with '-ain', while bean ends with '-ean'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: bell, tell, shell, ball?",
+    "option1": "bell",
+    "option2": "shell",
+    "option3": "tell",
+    "option4": "ball",
+    "ans": 4,
+    "definition": "Bell, tell, and shell end with '-ell', while ball ends with '-all'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: mouse, house, blouse, moose?",
+    "option1": "mouse",
+    "option2": "moose",
+    "option3": "house",
+    "option4": "blouse",
+    "ans": 2,
+    "definition": "Mouse, house, and blouse share the '-ouse' sound, while moose ends with '-oose'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: light, night, sight, sit?",
+    "option1": "light",
+    "option2": "night",
+    "option3": "sit",
+    "option4": "sight",
+    "ans": 3,
+    "definition": "Light, night, and sight share the '-ight' rhyme, while sit has a short 'i'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: snow, grow, show, cow?",
+    "option1": "cow",
+    "option2": "grow",
+    "option3": "show",
+    "option4": "snow",
+    "ans": 1,
+    "definition": "Snow, grow, and show rhyme with a long 'o', while cow makes an 'ow' sound like 'now'."
+  },
+  {
+    "question": "Which word does NOT rhyme with the others: pan, man, fan, pin?",
+    "option1": "pan",
+    "option2": "man",
+    "option3": "fan",
+    "option4": "pin",
+    "ans": 4,
+    "definition": "Pan, man, and fan end with '-an', while pin ends with '-in'."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Twinkle, twinkle, little star, how I wonder what you ___.'",
+    "option1": "shine",
+    "option2": "are",
+    "option3": "see",
+    "option4": "fly",
+    "ans": 2,
+    "definition": "'Are' rhymes with 'star' in the famous opening lines of 'Twinkle, Twinkle, Little Star'."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Humpty Dumpty sat on a wall, Humpty Dumpty had a great ___.'",
+    "option1": "hat",
+    "option2": "ball",
+    "option3": "fall",
+    "option4": "nap",
+    "ans": 3,
+    "definition": "'Fall' rhymes with 'wall' in the classic nursery rhyme about Humpty Dumpty."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Jack and Jill went up the hill to fetch a pail of ___.'",
+    "option1": "water",
+    "option2": "berries",
+    "option3": "apples",
+    "option4": "milk",
+    "ans": 1,
+    "definition": "Jack and Jill climbed the hill to fetch a pail of water before Jack fell down and broke his crown."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Hickory, dickory, dock! The mouse ran up the ___.'",
+    "option1": "sock",
+    "option2": "rock",
+    "option3": "clock",
+    "option4": "block",
+    "ans": 3,
+    "definition": "'Clock' rhymes with 'dock'—and when the clock struck one, the mouse ran down!"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Baa, baa, black sheep, have you any ___?'",
+    "option1": "milk",
+    "option2": "wool",
+    "option3": "hay",
+    "option4": "corn",
+    "ans": 2,
+    "definition": "In 'Baa, Baa, Black Sheep', the sheep answers: 'Yes sir, yes sir, three bags full!'—rhyming 'wool' and 'full'."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Mary had a little lamb, its fleece was white as ___.'",
+    "option1": "clouds",
+    "option2": "chalk",
+    "option3": "milk",
+    "option4": "snow",
+    "ans": 4,
+    "definition": "'Snow' rhymes with 'go' in the next line: 'And everywhere that Mary went, the lamb was sure to go.'"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Hey diddle diddle, the cat and the fiddle, the cow jumped over the ___.'",
+    "option1": "sun",
+    "option2": "fence",
+    "option3": "moon",
+    "option4": "barn",
+    "ans": 3,
+    "definition": "In 'Hey Diddle Diddle', the cow jumped over the moon while the little dog laughed!"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Little Miss Muffet sat on a tuffet, eating her curds and ___.'",
+    "option1": "whey",
+    "option2": "pie",
+    "option3": "toast",
+    "option4": "jam",
+    "ans": 1,
+    "definition": "'Whey' rhymes with 'away'—because a big spider sat down beside her and frightened Miss Muffet away!"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'The itsy bitsy spider climbed up the water ___.'",
+    "option1": "drain",
+    "option2": "spout",
+    "option3": "wall",
+    "option4": "pipe",
+    "ans": 2,
+    "definition": "'Spout' rhymes with 'out'—down came the rain and washed the spider out!"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Row, row, row your boat, gently down the ___.'",
+    "option1": "lake",
+    "option2": "river",
+    "option3": "ocean",
+    "option4": "stream",
+    "ans": 4,
+    "definition": "'Stream' rhymes with 'dream' at the end: 'Life is but a dream!'"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Jack be nimble, Jack be quick, Jack jump over the ___.'",
+    "option1": "fencepost",
+    "option2": "puddle",
+    "option3": "candlestick",
+    "option4": "haystack",
+    "ans": 3,
+    "definition": "'Candlestick' rhymes with 'quick' in this lively jumping rhyme."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Little Bo-Peep has lost her sheep, and doesn't know where to ___ them.'",
+    "option1": "count",
+    "option2": "find",
+    "option3": "feed",
+    "option4": "hide",
+    "ans": 2,
+    "definition": "'Leave them alone, and they'll come home, wagging their tails behind them'—so 'find' fits the rhyme with 'behind'!"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Pat-a-cake, pat-a-cake, baker's man, bake me a cake as fast as you ___.'",
+    "option1": "bake",
+    "option2": "run",
+    "option3": "will",
+    "option4": "can",
+    "ans": 4,
+    "definition": "'Can' rhymes with 'man' in this classic clapping rhyme."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Rain, rain, go away, come again another ___.'",
+    "option1": "day",
+    "option2": "night",
+    "option3": "year",
+    "option4": "week",
+    "ans": 1,
+    "definition": "'Day' rhymes with 'away' in the sunny wish 'Rain, rain, go away.'"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Old MacDonald had a farm, E-I-E-I-___.'",
+    "option1": "U",
+    "option2": "O",
+    "option3": "A",
+    "option4": "E",
+    "ans": 2,
+    "definition": "'Old MacDonald Had a Farm' repeats the catchy vowel chorus 'E-I-E-I-O'!"
+  },
+  {
+    "question": "Complete the nursery rhyme: 'Star light, star bright, first star I see ___.'",
+    "option1": "above",
+    "option2": "today",
+    "option3": "tonight",
+    "option4": "outside",
+    "ans": 3,
+    "definition": "'Tonight' rhymes with 'light' and 'bright' in this bedtime wishing rhyme."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'One, two, buckle my shoe; three, four, shut the ___.'",
+    "option1": "book",
+    "option2": "gate",
+    "option3": "box",
+    "option4": "door",
+    "ans": 4,
+    "definition": "'Door' rhymes with 'four' in the counting rhyme 'One, Two, Buckle My Shoe.'"
+  },
+  {
+    "question": "In 'One, Two, Buckle My Shoe', what rhymes with 'five, six'?",
+    "option1": "Pick up sticks",
+    "option2": "Bake a cake",
+    "option3": "A big fat hen",
+    "option4": "Lay them straight",
+    "ans": 1,
+    "definition": "'Five, six, pick up sticks' rhymes 'six' with 'sticks'!"
+  },
+  {
+    "question": "In 'One, Two, Buckle My Shoe', what rhymes with 'seven, eight'?",
+    "option1": "Lay them straight",
+    "option2": "Tie your skate",
+    "option3": "Eat off a plate",
+    "option4": "Open the gate",
+    "ans": 1,
+    "definition": "'Seven, eight, lay them straight' uses the rhyme between 'eight' and 'straight'."
+  },
+  {
+    "question": "Complete the nursery rhyme: 'London Bridge is falling down, falling down, falling down, London Bridge is falling down, my fair ___.'",
+    "option1": "princess",
+    "option2": "lady",
+    "option3": "sister",
+    "option4": "queen",
+    "ans": 2,
+    "definition": "'My fair lady' closes each verse of the classic singing game 'London Bridge Is Falling Down'."
+  },
+  {
+    "question": "Which five letters are ALWAYS vowels in the English alphabet?",
+    "option1": "A, E, I, X, Z",
+    "option2": "M, N, O, P, Q",
+    "option3": "A, E, I, O, U",
+    "option4": "B, C, D, F, G",
+    "ans": 3,
+    "definition": "A, E, I, O, and U are the five main vowels—and Y sometimes acts like a vowel too!"
+  },
+  {
+    "question": "How many letters in the English alphabet are consonants (not counting the 5 main vowels)?",
+    "option1": "19",
+    "option2": "20",
+    "option3": "22",
+    "option4": "21",
+    "ans": 4,
+    "definition": "There are 26 letters in total. Taking away the 5 main vowels (A, E, I, O, U) leaves 21 consonants."
+  },
+  {
+    "question": "Which letter is sometimes called a 'part-time vowel' because it can sound like 'i' or 'e' in words like 'sky' and 'happy'?",
+    "option1": "R",
+    "option2": "H",
+    "option3": "Y",
+    "option4": "W",
+    "ans": 3,
+    "definition": "In words like 'sky' (long i) and 'happy' (long e), the letter Y acts as a vowel!"
+  },
+  {
+    "question": "How many vowel letters are in the word 'banana'?",
+    "option1": "4",
+    "option2": "5",
+    "option3": "2",
+    "option4": "3",
+    "ans": 4,
+    "definition": "The word 'banana' (b-a-n-a-n-a) has 3 vowel letters, all of them the letter 'a'."
+  },
+  {
+    "question": "How many vowel letters are in the word 'elephant'?",
+    "option1": "5",
+    "option2": "3",
+    "option3": "2",
+    "option4": "4",
+    "ans": 2,
+    "definition": "In 'e-l-e-p-h-a-n-t', the three vowels are e, e, and a."
+  },
+  {
+    "question": "How many consonants are in the word 'cat'?",
+    "option1": "2",
+    "option2": "1",
+    "option3": "0",
+    "option4": "3",
+    "ans": 1,
+    "definition": "In 'cat', 'c' and 't' are the 2 consonants, while 'a' is the 1 vowel."
+  },
+  {
+    "question": "Which word has a SHORT 'a' vowel sound, like in 'apple'?",
+    "option1": "cake",
+    "option2": "rain",
+    "option3": "cat",
+    "option4": "star",
+    "ans": 3,
+    "definition": "In 'cat', the letter 'a' makes the short /ă/ sound, just like in 'apple' and 'map'."
+  },
+  {
+    "question": "Which word has a LONG 'a' vowel sound (says its own name)?",
+    "option1": "hat",
+    "option2": "clap",
+    "option3": "bag",
+    "option4": "cake",
+    "ans": 4,
+    "definition": "The silent 'e' at the end of 'cake' makes the 'a' say its own long name: /ā/."
+  },
+  {
+    "question": "Which word has a SHORT 'e' vowel sound, like in 'egg'?",
+    "option1": "tree",
+    "option2": "bed",
+    "option3": "bee",
+    "option4": "seed",
+    "ans": 2,
+    "definition": "In 'bed', the 'e' makes a short /ĕ/ sound, while bee, tree, and seed have a long /ē/ sound."
+  },
+  {
+    "question": "Which word has a LONG 'e' vowel sound?",
+    "option1": "tree",
+    "option2": "red",
+    "option3": "pen",
+    "option4": "nest",
+    "ans": 1,
+    "definition": "The vowel team 'ee' in 'tree' makes a long /ē/ sound."
+  },
+  {
+    "question": "Which word has a SHORT 'i' vowel sound, like in 'igloo'?",
+    "option1": "kite",
+    "option2": "bike",
+    "option3": "pig",
+    "option4": "pie",
+    "ans": 3,
+    "definition": "In 'pig', the 'i' makes the short /ĭ/ sound, whereas kite, bike, and pie have a long /ī/ sound."
+  },
+  {
+    "question": "Which word has a LONG 'i' vowel sound?",
+    "option1": "kite",
+    "option2": "fish",
+    "option3": "sit",
+    "option4": "milk",
+    "ans": 1,
+    "definition": "The silent 'e' at the end of 'kite' makes the 'i' say its long name /ī/."
+  },
+  {
+    "question": "Which word has a SHORT 'o' vowel sound, like in 'octopus'?",
+    "option1": "boat",
+    "option2": "snow",
+    "option3": "cone",
+    "option4": "box",
+    "ans": 4,
+    "definition": "In 'box', the 'o' makes a short /ŏ/ sound, unlike the long /ō/ in boat, cone, and snow."
+  },
+  {
+    "question": "Which word has a LONG 'o' vowel sound?",
+    "option1": "dog",
+    "option2": "boat",
+    "option3": "frog",
+    "option4": "hot",
+    "ans": 2,
+    "definition": "The vowel team 'oa' in 'boat' makes the long /ō/ sound."
+  },
+  {
+    "question": "Which word has a SHORT 'u' vowel sound, like in 'umbrella'?",
+    "option1": "cup",
+    "option2": "cube",
+    "option3": "mule",
+    "option4": "tune",
+    "ans": 1,
+    "definition": "In 'cup', the 'u' makes a short /ŭ/ sound, while cube, mule, and tune have a long /ū/ sound."
+  },
+  {
+    "question": "Which word has a LONG 'u' vowel sound?",
+    "option1": "drum",
+    "option2": "bug",
+    "option3": "cube",
+    "option4": "sun",
+    "ans": 3,
+    "definition": "The silent 'e' in 'cube' makes the 'u' say its long name /ū/."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'cap', what new word with a long 'a' sound do you get?",
+    "option1": "kite",
+    "option2": "tape",
+    "option3": "made",
+    "option4": "cape",
+    "ans": 4,
+    "definition": "Adding silent 'e' to 'cap' changes short 'a' to long 'a', forming 'cape'."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'tap', what new word with a long 'a' sound do you get?",
+    "option1": "kite",
+    "option2": "tape",
+    "option3": "cape",
+    "option4": "made",
+    "ans": 2,
+    "definition": "Adding silent 'e' to 'tap' turns it into 'tape' with a long 'a' sound."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'mad', what new word with a long 'a' sound do you get?",
+    "option1": "made",
+    "option2": "tape",
+    "option3": "kite",
+    "option4": "cape",
+    "ans": 1,
+    "definition": "Silent 'e' changes 'mad' (short a) into 'made' (long a)."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'kit', what new word with a long 'i' sound do you get?",
+    "option1": "tape",
+    "option2": "kite",
+    "option3": "made",
+    "option4": "cape",
+    "ans": 2,
+    "definition": "Adding silent 'e' to 'kit' turns it into 'kite' with a long 'i' sound."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'bit', what new word with a long 'i' sound do you get?",
+    "option1": "cape",
+    "option2": "tape",
+    "option3": "made",
+    "option4": "bite",
+    "ans": 4,
+    "definition": "Silent 'e' changes 'bit' (short i) into 'bite' (long i)."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'pin', what new word with a long 'i' sound do you get?",
+    "option1": "cape",
+    "option2": "made",
+    "option3": "pine",
+    "option4": "tape",
+    "ans": 3,
+    "definition": "Adding silent 'e' to 'pin' makes 'pine' with a long 'i' sound."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'hop', what new word with a long 'o' sound do you get?",
+    "option1": "hope",
+    "option2": "made",
+    "option3": "cape",
+    "option4": "tape",
+    "ans": 1,
+    "definition": "Adding silent 'e' to 'hop' creates 'hope' with a long 'o' sound."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'not', what new word with a long 'o' sound do you get?",
+    "option1": "cape",
+    "option2": "tape",
+    "option3": "note",
+    "option4": "made",
+    "ans": 3,
+    "definition": "Silent 'e' turns 'not' (short o) into 'note' (long o)."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'rob', what new word with a long 'o' sound do you get?",
+    "option1": "cape",
+    "option2": "robe",
+    "option3": "made",
+    "option4": "tape",
+    "ans": 2,
+    "definition": "Adding silent 'e' to 'rob' turns it into 'robe' with a long 'o' sound."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'cub', what new word with a long 'u' sound do you get?",
+    "option1": "tape",
+    "option2": "cape",
+    "option3": "made",
+    "option4": "cube",
+    "ans": 4,
+    "definition": "Silent 'e' changes 'cub' (short u) into 'cube' (long u)."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'tub', what new word with a long 'u' sound do you get?",
+    "option1": "tube",
+    "option2": "tape",
+    "option3": "cape",
+    "option4": "made",
+    "ans": 1,
+    "definition": "Adding silent 'e' to 'tub' makes 'tube' with a long 'u' sound."
+  },
+  {
+    "question": "When you add a silent 'e' to the end of 'cut', what new word with a long 'u' sound do you get?",
+    "option1": "cape",
+    "option2": "tape",
+    "option3": "cute",
+    "option4": "made",
+    "ans": 3,
+    "definition": "Silent 'e' changes 'cut' (short u) into 'cute' (long u)."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'bl'?",
+    "option1": "pink",
+    "option2": "blue",
+    "option3": "red",
+    "option4": "green",
+    "ans": 2,
+    "definition": "'Blue' starts with the beginning consonant blend 'bl-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'br'?",
+    "option1": "toast",
+    "option2": "cake",
+    "option3": "jam",
+    "option4": "bread",
+    "ans": 4,
+    "definition": "'Bread' begins with the consonant blend 'br-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'cl'?",
+    "option1": "sock",
+    "option2": "bell",
+    "option3": "clock",
+    "option4": "watch",
+    "ans": 3,
+    "definition": "'Clock' starts with the beginning blend 'cl-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'cr'?",
+    "option1": "clam",
+    "option2": "crab",
+    "option3": "frog",
+    "option4": "fish",
+    "ans": 2,
+    "definition": "'Crab' begins with the consonant blend 'cr-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'dr'?",
+    "option1": "drum",
+    "option2": "horn",
+    "option3": "flute",
+    "option4": "bell",
+    "ans": 1,
+    "definition": "'Drum' starts with the consonant blend 'dr-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'fl'?",
+    "option1": "wing",
+    "option2": "cape",
+    "option3": "star",
+    "option4": "flag",
+    "ans": 4,
+    "definition": "'Flag' begins with the consonant blend 'fl-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'fr'?",
+    "option1": "toad",
+    "option2": "crab",
+    "option3": "frog",
+    "option4": "duck",
+    "ans": 3,
+    "definition": "'Frog' starts with the consonant blend 'fr-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'gl'?",
+    "option1": "globe",
+    "option2": "ball",
+    "option3": "map",
+    "option4": "book",
+    "ans": 1,
+    "definition": "'Globe' begins with the consonant blend 'gl-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'gr'?",
+    "option1": "tree",
+    "option2": "grass",
+    "option3": "moss",
+    "option4": "leaf",
+    "ans": 2,
+    "definition": "'Grass' starts with the consonant blend 'gr-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'pl'?",
+    "option1": "ship",
+    "option2": "train",
+    "option3": "bike",
+    "option4": "plane",
+    "ans": 4,
+    "definition": "'Plane' begins with the consonant blend 'pl-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'pr'?",
+    "option1": "gold",
+    "option2": "gift",
+    "option3": "star",
+    "option4": "prize",
+    "ans": 4,
+    "definition": "'Prize' starts with the consonant blend 'pr-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'sk'?",
+    "option1": "bike",
+    "option2": "boot",
+    "option3": "skate",
+    "option4": "sled",
+    "ans": 3,
+    "definition": "'Skate' begins with the consonant blend 'sk-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'sl'?",
+    "option1": "ice",
+    "option2": "sled",
+    "option3": "coat",
+    "option4": "snow",
+    "ans": 2,
+    "definition": "'Sled' starts with the beginning blend 'sl-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'sm'?",
+    "option1": "smile",
+    "option2": "laugh",
+    "option3": "grin",
+    "option4": "frown",
+    "ans": 1,
+    "definition": "'Smile' begins with the consonant blend 'sm-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'sn'?",
+    "option1": "frog",
+    "option2": "lizard",
+    "option3": "worm",
+    "option4": "snake",
+    "ans": 4,
+    "definition": "'Snake' starts with the beginning blend 'sn-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'sp'?",
+    "option1": "spoon",
+    "option2": "bowl",
+    "option3": "fork",
+    "option4": "knife",
+    "ans": 1,
+    "definition": "'Spoon' begins with the consonant blend 'sp-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'st'?",
+    "option1": "cloud",
+    "option2": "sun",
+    "option3": "star",
+    "option4": "moon",
+    "ans": 3,
+    "definition": "'Star' starts with the beginning blend 'st-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'sw'?",
+    "option1": "jump",
+    "option2": "swim",
+    "option3": "dive",
+    "option4": "float",
+    "ans": 2,
+    "definition": "'Swim' begins with the consonant blend 'sw-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'tr'?",
+    "option1": "car",
+    "option2": "boat",
+    "option3": "bus",
+    "option4": "train",
+    "ans": 4,
+    "definition": "'Train' starts with the beginning blend 'tr-'."
+  },
+  {
+    "question": "Which word begins with the consonant blend 'tw'?",
+    "option1": "twig",
+    "option2": "stem",
+    "option3": "leaf",
+    "option4": "bark",
+    "ans": 1,
+    "definition": "'Twig' starts with the consonant blend 'tw-'."
+  },
+  {
+    "question": "Which word ends with the consonant blend '-nd'?",
+    "option1": "arm",
+    "option2": "hand",
+    "option3": "foot",
+    "option4": "leg",
+    "ans": 2,
+    "definition": "'Hand' ends with the consonant blend '-nd'."
+  },
+  {
+    "question": "Which word ends with the consonant blend '-nk'?",
+    "option1": "red",
+    "option2": "gold",
+    "option3": "pink",
+    "option4": "blue",
+    "ans": 3,
+    "definition": "'Pink' ends with the consonant blend '-nk'."
+  },
+  {
+    "question": "Which word ends with the consonant blend '-nt'?",
+    "option1": "barn",
+    "option2": "tent",
+    "option3": "camp",
+    "option4": "house",
+    "ans": 2,
+    "definition": "'Tent' ends with the consonant blend '-nt'."
+  },
+  {
+    "question": "Which word ends with the consonant blend '-st'?",
+    "option1": "twig",
+    "option2": "egg",
+    "option3": "bird",
+    "option4": "nest",
+    "ans": 4,
+    "definition": "'Nest' ends with the consonant blend '-st'."
+  },
+  {
+    "question": "Which word ends with the consonant blend '-mp'?",
+    "option1": "bulb",
+    "option2": "desk",
+    "option3": "lamp",
+    "option4": "book",
+    "ans": 3,
+    "definition": "'Lamp' ends with the consonant blend '-mp'."
+  },
+  {
+    "question": "Which word ends with the consonant blend '-lt'?",
+    "option1": "belt",
+    "option2": "coat",
+    "option3": "shoe",
+    "option4": "hat",
+    "ans": 1,
+    "definition": "'Belt' ends with the consonant blend '-lt'."
+  },
+  {
+    "question": "Which word ends with the consonant blend '-ft'?",
+    "option1": "box",
+    "option2": "bow",
+    "option3": "card",
+    "option4": "gift",
+    "ans": 4,
+    "definition": "'Gift' ends with the consonant blend '-ft'."
+  },
+  {
+    "question": "Which word ends with the consonant blend '-lk'?",
+    "option1": "water",
+    "option2": "milk",
+    "option3": "juice",
+    "option4": "tea",
+    "ans": 2,
+    "definition": "'Milk' ends with the consonant blend '-lk'."
+  },
+  {
+    "question": "What is a consonant 'digraph' in phonics?",
+    "option1": "A vowel followed by two spaces",
+    "option2": "Any word that has two syllables",
+    "option3": "Two letters that team up to make ONE single sound, like 'sh' or 'ch'",
+    "option4": "Two words that rhyme at the end of a poem",
+    "ans": 3,
+    "definition": "In a digraph such as 'sh' in 'ship' or 'th' in 'thumb', two letters join to create one brand-new sound."
+  },
+  {
+    "question": "Which word begins with the 'sh' digraph?",
+    "option1": "ship",
+    "option2": "chip",
+    "option3": "slip",
+    "option4": "skip",
+    "ans": 1,
+    "definition": "'Ship' begins with the 'sh' digraph (/sh/), while 'chip' starts with 'ch' and 'skip'/'slip' start with blends."
+  },
+  {
+    "question": "Which word ends with the 'sh' digraph?",
+    "option1": "rich",
+    "option2": "fist",
+    "option3": "fish",
+    "option4": "path",
+    "ans": 3,
+    "definition": "'Fish' ends with the /sh/ sound spelled 'sh'."
+  },
+  {
+    "question": "Which word begins with the 'ch' digraph?",
+    "option1": "chair",
+    "option2": "share",
+    "option3": "stair",
+    "option4": "whale",
+    "ans": 1,
+    "definition": "'Chair' starts with the /ch/ digraph, unlike 'share' (sh), 'stair' (st), or 'whale' (wh)."
+  },
+  {
+    "question": "Which word ends with the 'ch' digraph?",
+    "option1": "wish",
+    "option2": "lunch",
+    "option3": "tent",
+    "option4": "bath",
+    "ans": 2,
+    "definition": "'Lunch' ends with the /ch/ sound spelled 'ch'."
+  },
+  {
+    "question": "Which word begins with the 'th' digraph?",
+    "option1": "plum",
+    "option2": "drum",
+    "option3": "chum",
+    "option4": "thumb",
+    "ans": 4,
+    "definition": "'Thumb' begins with the 'th' digraph."
+  },
+  {
+    "question": "Which word ends with the 'th' digraph?",
+    "option1": "bath",
+    "option2": "back",
+    "option3": "wash",
+    "option4": "catch",
+    "ans": 1,
+    "definition": "'Bath' ends with the /th/ sound spelled 'th'."
+  },
+  {
+    "question": "Which word begins with the 'wh' digraph?",
+    "option1": "thumb",
+    "option2": "chair",
+    "option3": "shell",
+    "option4": "whale",
+    "ans": 4,
+    "definition": "'Whale' begins with the 'wh' digraph."
+  },
+  {
+    "question": "In words like 'phone', 'photo', and 'elephant', what sound does the digraph 'ph' make?",
+    "option1": "The /sh/ sound, like in 'ship'",
+    "option2": "The /v/ sound, like in 'van'",
+    "option3": "The /f/ sound, like in 'fish'",
+    "option4": "The /p/ sound, like in 'pen'",
+    "ans": 3,
+    "definition": "The Greek-origin digraph 'ph' always makes the /f/ sound!"
+  },
+  {
+    "question": "Which word contains the 'ph' digraph making the /f/ sound?",
+    "option1": "puffin",
+    "option2": "dolphin",
+    "option3": "penguin",
+    "option4": "muffin",
+    "ans": 2,
+    "definition": "'Dolphin' uses 'ph' in the middle to spell the /f/ sound."
+  },
+  {
+    "question": "In words like 'duck', 'clock', and 'sock', what single sound does the digraph 'ck' make?",
+    "option1": "The /g/ sound",
+    "option2": "The /ch/ sound",
+    "option3": "The /k/ sound",
+    "option4": "The /s/ sound",
+    "ans": 3,
+    "definition": "After a short vowel at the end of a one-syllable word, the /k/ sound is often spelled 'ck'."
+  },
+  {
+    "question": "Which word uses the digraph 'ng' at the end?",
+    "option1": "soft",
+    "option2": "song",
+    "option3": "sand",
+    "option4": "sock",
+    "ans": 2,
+    "definition": "'Song' ends with the nasal digraph '-ng', just like 'ring', 'wing', and 'king'."
+  },
+  {
+    "question": "Which pair of letters is almost always married together in English words like 'queen', 'quack', and 'quick'?",
+    "option1": "j and k",
+    "option2": "v and w",
+    "option3": "x and z",
+    "option4": "q and u",
+    "ans": 4,
+    "definition": "In English spelling, the letter 'q' is almost always followed by 'u' to make the /kw/ sound."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'knee'?",
+    "option1": "k",
+    "option2": "n",
+    "option3": "none",
+    "option4": "e",
+    "ans": 1,
+    "definition": "In 'knee' (as well as knife, knot, and knight), the beginning 'k' before 'n' is silent."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'knight'?",
+    "option1": "n",
+    "option2": "k",
+    "option3": "g",
+    "option4": "t",
+    "ans": 2,
+    "definition": "In 'knight', the 'k' is silent—making it sound just like 'night'!"
+  },
+  {
+    "question": "Which letter is SILENT in the word 'write'?",
+    "option1": "r",
+    "option2": "t",
+    "option3": "i",
+    "option4": "w",
+    "ans": 4,
+    "definition": "In 'write' (and wrist, wrap, wrong), the 'w' before 'r' is silent."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'wrist'?",
+    "option1": "w",
+    "option2": "t",
+    "option3": "s",
+    "option4": "r",
+    "ans": 1,
+    "definition": "In 'wrist', the starting 'w' is silent, so it starts with the /r/ sound."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'lamb'?",
+    "option1": "l",
+    "option2": "a",
+    "option3": "b",
+    "option4": "m",
+    "ans": 3,
+    "definition": "In 'lamb' (and comb, thumb, climb), the final 'b' after 'm' is silent."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'comb'?",
+    "option1": "b",
+    "option2": "c",
+    "option3": "o",
+    "option4": "m",
+    "ans": 1,
+    "definition": "In 'comb', the 'b' at the end is silent, so it rhymes with 'home'."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'thumb'?",
+    "option1": "t",
+    "option2": "b",
+    "option3": "h",
+    "option4": "m",
+    "ans": 2,
+    "definition": "In 'thumb', the final 'b' is silent—just 'th' + 'u' + 'm'."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'gnome'?",
+    "option1": "m",
+    "option2": "n",
+    "option3": "g",
+    "option4": "o",
+    "ans": 3,
+    "definition": "In 'gnome' (and gnat, gnaw), the starting 'g' before 'n' is silent."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'island'?",
+    "option1": "d",
+    "option2": "i",
+    "option3": "l",
+    "option4": "s",
+    "ans": 4,
+    "definition": "In 'island', the 's' is silent, so it sounds like 'eye-land'."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'hour'?",
+    "option1": "r",
+    "option2": "o",
+    "option3": "u",
+    "option4": "h",
+    "ans": 4,
+    "definition": "In 'hour', the beginning 'h' is silent, so it sounds just like 'our'."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'castle'?",
+    "option1": "t",
+    "option2": "l",
+    "option3": "a",
+    "option4": "c",
+    "ans": 1,
+    "definition": "In 'castle' (and listen, whistle), the 't' in '-stle' is silent."
+  },
+  {
+    "question": "Which letter is SILENT in the word 'listen'?",
+    "option1": "n",
+    "option2": "t",
+    "option3": "l",
+    "option4": "s",
+    "ans": 2,
+    "definition": "In 'listen', the 't' is silent, so you hear 'lis-en'."
+  },
+  {
+    "question": "In phonics, why is 'ar' (like in 'car') or 'or' (like in 'fork') sometimes called 'Bossy R'?",
+    "option1": "Because 'r' is always capital",
+    "option2": "Because 'r' is always silent",
+    "option3": "Because the letter 'r' changes the vowel sound before it",
+    "option4": "Because 'r' makes every word plural",
+    "ans": 3,
+    "definition": "When 'r' follows a vowel (ar, er, ir, or, ur), Bossy R takes charge and gives the vowel a brand-new sound!"
+  },
+  {
+    "question": "Which three 'Bossy R' spellings—found in 'her', 'bird', and 'fur'—all make the exact same /er/ sound?",
+    "option1": "ea, ee, and ie",
+    "option2": "ai, ay, and oi",
+    "option3": "er, ir, and ur",
+    "option4": "ar, or, and yr",
+    "ans": 3,
+    "definition": "Even though 'her', 'bird', and 'fur' are spelled with e, i, and u before 'r', they all share the /er/ sound!"
+  },
+  {
+    "question": "Which word contains the 'ar' sound like in 'star'?",
+    "option1": "bear",
+    "option2": "barn",
+    "option3": "rain",
+    "option4": "warm",
+    "ans": 2,
+    "definition": "'Barn' uses the /ar/ sound spelled 'ar', just like 'star', 'car', and 'jar'."
+  },
+  {
+    "question": "Which word contains the 'or' sound like in 'corn'?",
+    "option1": "fork",
+    "option2": "bird",
+    "option3": "star",
+    "option4": "work",
+    "ans": 1,
+    "definition": "'Fork' has the /or/ sound spelled 'or', whereas 'work' sounds like /er/."
+  },
+  {
+    "question": "Which vowel team in 'rain' and 'train' makes a long 'a' sound?",
+    "option1": "ou",
+    "option2": "oi",
+    "option3": "oo",
+    "option4": "ai",
+    "ans": 4,
+    "definition": "The vowel team 'ai' usually appears in the middle of a word to make a long /ā/ sound."
+  },
+  {
+    "question": "Which vowel team at the end of 'play' and 'day' makes a long 'a' sound?",
+    "option1": "ey",
+    "option2": "oy",
+    "option3": "ay",
+    "option4": "aw",
+    "ans": 3,
+    "definition": "The vowel team 'ay' usually comes at the end of a word or syllable to make a long /ā/ sound."
+  },
+  {
+    "question": "Which pair of words uses the 'oi' or 'oy' sound heard in 'coin' and 'boy'?",
+    "option1": "book and moon",
+    "option2": "toy and boil",
+    "option3": "boat and coat",
+    "option4": "saw and paw",
+    "ans": 2,
+    "definition": "Both 'oy' (toy) and 'oi' (boil) make the same /oi/ diphthong sound!"
+  },
+  {
+    "question": "In 'cow' and 'house', which two vowel teams make the /ow/ sound?",
+    "option1": "ow and ou",
+    "option2": "ai and ay",
+    "option3": "oo and ue",
+    "option4": "aw and au",
+    "ans": 1,
+    "definition": "Both 'ow' in 'cow' and 'ou' in 'house' make the /ow/ sound."
+  },
+  {
+    "question": "In 'moon' and 'book', the double-o ('oo') makes two different sounds. Which word has the SAME 'oo' sound as 'moon'?",
+    "option1": "foot",
+    "option2": "cook",
+    "option3": "wood",
+    "option4": "spoon",
+    "ans": 4,
+    "definition": "'Moon' and 'spoon' share the long /oo/ sound, while foot, wood, and cook share the shorter 'oo' sound like 'book'."
+  },
+  {
+    "question": "Which word has the SAME 'oo' sound as 'book'?",
+    "option1": "look",
+    "option2": "zoom",
+    "option3": "boot",
+    "option4": "pool",
+    "ans": 1,
+    "definition": "'Book' and 'look' share the short /oo/ sound, whereas boot, pool, and zoom have the long /oo/ sound."
+  },
+  {
+    "question": "How many syllables are in the word 'dog'?",
+    "option1": "4",
+    "option2": "3",
+    "option3": "1",
+    "option4": "2",
+    "ans": 3,
+    "definition": "'Dog' has 1 vowel sound, so it has 1 syllable."
+  },
+  {
+    "question": "How many syllables are in the word 'star'?",
+    "option1": "2",
+    "option2": "4",
+    "option3": "3",
+    "option4": "1",
+    "ans": 4,
+    "definition": "'Star' is said in one beat: 1 syllable."
+  },
+  {
+    "question": "How many syllables are in the word 'train'?",
+    "option1": "2",
+    "option2": "1",
+    "option3": "4",
+    "option4": "3",
+    "ans": 2,
+    "definition": "'Train' has just 1 vowel sound (/ā/), so it has 1 syllable."
+  },
+  {
+    "question": "How many syllables are in the word 'cloud'?",
+    "option1": "1",
+    "option2": "3",
+    "option3": "4",
+    "option4": "2",
+    "ans": 1,
+    "definition": "'Cloud' is a single beat: 1 syllable."
+  },
+  {
+    "question": "How many syllables are in the word 'jump'?",
+    "option1": "4",
+    "option2": "2",
+    "option3": "3",
+    "option4": "1",
+    "ans": 4,
+    "definition": "'Jump' has 1 syllable."
+  },
+  {
+    "question": "How many syllables are in the word 'apple'?",
+    "option1": "3",
+    "option2": "2",
+    "option3": "1",
+    "option4": "4",
+    "ans": 2,
+    "definition": "'Ap-ple' has 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'rabbit'?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "2",
+    "option4": "1",
+    "ans": 3,
+    "definition": "'Rab-bit' breaks into 2 beats: 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'monkey'?",
+    "option1": "2",
+    "option2": "4",
+    "option3": "3",
+    "option4": "1",
+    "ans": 1,
+    "definition": "'Mon-key' has 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'turtle'?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "2",
+    "option4": "1",
+    "ans": 3,
+    "definition": "'Tur-tle' breaks into 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'pumpkin'?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "1",
+    "option4": "2",
+    "ans": 4,
+    "definition": "'Pump-kin' has 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'rocket'?",
+    "option1": "4",
+    "option2": "2",
+    "option3": "1",
+    "option4": "3",
+    "ans": 2,
+    "definition": "'Rock-et' has 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'pencil'?",
+    "option1": "2",
+    "option2": "4",
+    "option3": "1",
+    "option4": "3",
+    "ans": 1,
+    "definition": "'Pen-cil' has 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'garden'?",
+    "option1": "1",
+    "option2": "2",
+    "option3": "4",
+    "option4": "3",
+    "ans": 2,
+    "definition": "'Gar-den' has 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'winter'?",
+    "option1": "1",
+    "option2": "3",
+    "option3": "2",
+    "option4": "4",
+    "ans": 3,
+    "definition": "'Win-ter' has 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'tiger'?",
+    "option1": "4",
+    "option2": "3",
+    "option3": "1",
+    "option4": "2",
+    "ans": 4,
+    "definition": "'Ti-ger' has 2 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'elephant'?",
+    "option1": "1",
+    "option2": "2",
+    "option3": "4",
+    "option4": "3",
+    "ans": 4,
+    "definition": "'El-e-phant' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'banana'?",
+    "option1": "4",
+    "option2": "1",
+    "option3": "3",
+    "option4": "2",
+    "ans": 3,
+    "definition": "'Ba-na-na' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'butterfly'?",
+    "option1": "3",
+    "option2": "2",
+    "option3": "1",
+    "option4": "4",
+    "ans": 1,
+    "definition": "'But-ter-fly' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'umbrella'?",
+    "option1": "2",
+    "option2": "3",
+    "option3": "4",
+    "option4": "1",
+    "ans": 2,
+    "definition": "'Um-brel-la' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'kangaroo'?",
+    "option1": "3",
+    "option2": "2",
+    "option3": "4",
+    "option4": "1",
+    "ans": 1,
+    "definition": "'Kan-ga-roo' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'octopus'?",
+    "option1": "2",
+    "option2": "1",
+    "option3": "4",
+    "option4": "3",
+    "ans": 4,
+    "definition": "'Oc-to-pus' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'dinosaur'?",
+    "option1": "2",
+    "option2": "4",
+    "option3": "3",
+    "option4": "1",
+    "ans": 3,
+    "definition": "'Di-no-saur' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'computer'?",
+    "option1": "4",
+    "option2": "3",
+    "option3": "1",
+    "option4": "2",
+    "ans": 2,
+    "definition": "'Com-pu-ter' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'bicycle'?",
+    "option1": "4",
+    "option2": "1",
+    "option3": "2",
+    "option4": "3",
+    "ans": 4,
+    "definition": "'Bi-cy-cle' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'triangle'?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "2",
+    "option4": "1",
+    "ans": 1,
+    "definition": "'Tri-an-gle' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'pineapple'?",
+    "option1": "2",
+    "option2": "3",
+    "option3": "4",
+    "option4": "1",
+    "ans": 2,
+    "definition": "'Pine-ap-ple' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'basketball'?",
+    "option1": "4",
+    "option2": "1",
+    "option3": "3",
+    "option4": "2",
+    "ans": 3,
+    "definition": "'Bas-ket-ball' has 3 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'watermelon'?",
+    "option1": "5",
+    "option2": "2",
+    "option3": "4",
+    "option4": "3",
+    "ans": 3,
+    "definition": "'Wa-ter-mel-on' has 4 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'caterpillar'?",
+    "option1": "2",
+    "option2": "5",
+    "option3": "3",
+    "option4": "4",
+    "ans": 4,
+    "definition": "'Cat-er-pil-lar' has 4 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'helicopter'?",
+    "option1": "5",
+    "option2": "4",
+    "option3": "3",
+    "option4": "2",
+    "ans": 2,
+    "definition": "'Hel-i-cop-ter' has 4 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'alligator'?",
+    "option1": "4",
+    "option2": "2",
+    "option3": "3",
+    "option4": "5",
+    "ans": 1,
+    "definition": "'Al-li-ga-tor' has 4 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'calculator'?",
+    "option1": "4",
+    "option2": "5",
+    "option3": "3",
+    "option4": "2",
+    "ans": 1,
+    "definition": "'Cal-cu-la-tor' has 4 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'salamander'?",
+    "option1": "3",
+    "option2": "2",
+    "option3": "4",
+    "option4": "5",
+    "ans": 3,
+    "definition": "'Sal-a-man-der' has 4 syllables."
+  },
+  {
+    "question": "How many syllables are in the word 'hippopotamus'?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "2",
+    "option4": "5",
+    "ans": 4,
+    "definition": "'Hip-po-pot-a-mus' has 5 syllables!"
+  },
+  {
+    "question": "What is a quick rule for finding out how many syllables a spoken word has?",
+    "option1": "Count only the capital letters",
+    "option2": "Count how many vowel sounds (or chin drops) you hear when saying it",
+    "option3": "Count every consonant in the word",
+    "option4": "Count the letters from right to left",
+    "ans": 2,
+    "definition": "Every syllable has one vowel sound—so clapping the beats or feeling your chin drop tells you the syllable count!"
+  },
+  {
+    "question": "Which of these words has THREE syllables?",
+    "option1": "monkey",
+    "option2": "watermelon",
+    "option3": "elephant",
+    "option4": "frog",
+    "ans": 3,
+    "definition": "'El-e-phant' has 3 syllables, whereas 'frog' has 1, 'monkey' has 2, and 'watermelon' has 4."
+  },
+  {
+    "question": "Which of these words has TWO syllables?",
+    "option1": "caterpillar",
+    "option2": "rabbit",
+    "option3": "dog",
+    "option4": "banana",
+    "ans": 2,
+    "definition": "'Rab-bit' has 2 syllables, while 'dog' has 1, 'banana' has 3, and 'caterpillar' has 4."
+  },
+  {
+    "question": "Which of these words has ONLY ONE syllable?",
+    "option1": "summer",
+    "option2": "autumn",
+    "option3": "winter",
+    "option4": "spring",
+    "ans": 4,
+    "definition": "Among the four seasons, 'spring' is the only one with 1 syllable—summer, autumn, and winter each have 2!"
+  },
+  {
+    "question": "Which of these words has FOUR syllables?",
+    "option1": "alligator",
+    "option2": "turtle",
+    "option3": "kangaroo",
+    "option4": "snake",
+    "ans": 1,
+    "definition": "'Al-li-ga-tor' has 4 syllables, while 'snake' has 1, 'turtle' has 2, and 'kangaroo' has 3."
+  },
+  {
+    "question": "What is 'alliteration'?",
+    "option1": "Words at the end of lines that share the same ending sound",
+    "option2": "Repeating the same beginning sound in nearby words, like 'busy bees buzz'",
+    "option3": "A word spelled the same forwards and backwards",
+    "option4": "Two opposite words placed side by side",
+    "ans": 2,
+    "definition": "Alliteration gives tongue twisters and poems a fun musical beat by repeating starting sounds."
+  },
+  {
+    "question": "Which sentence is the clearest example of alliteration?",
+    "option1": "The little dog ran across the yard",
+    "option2": "Winter snow melts in the warm spring sun",
+    "option3": "Apples and oranges grow on tall trees",
+    "option4": "Busy bees buzz beside bright blooms",
+    "ans": 4,
+    "definition": "Nearly every word in 'Busy bees buzz beside bright blooms' begins with the /b/ sound!"
+  },
+  {
+    "question": "Which word best completes the alliteration: 'Sally sells seashells by the ___'?",
+    "option1": "river",
+    "option2": "ocean",
+    "option3": "seashore",
+    "option4": "mountain",
+    "ans": 3,
+    "definition": "'Sally sells seashells by the seashore' repeats the /s/ and /sh/ sounds in a famous tongue twister."
+  },
+  {
+    "question": "Which word best completes the alliteration: 'Peter Piper picked a peck of pickled ___'?",
+    "option1": "peppers",
+    "option2": "turnips",
+    "option3": "apples",
+    "option4": "carrots",
+    "ans": 1,
+    "definition": "'Peppers' continues the playful /p/ sound at the start of almost every word!"
+  },
+  {
+    "question": "Which word best completes the alliteration: 'Five funny frogs flipped ___'?",
+    "option1": "upward",
+    "option2": "forward",
+    "option3": "down",
+    "option4": "away",
+    "ans": 2,
+    "definition": "'Forward' starts with the /f/ sound to match 'Five funny frogs flipped.'"
+  },
+  {
+    "question": "Which word best completes the alliteration: 'Tiny turtles tiptoe toward ___'?",
+    "option1": "rocks",
+    "option2": "clouds",
+    "option3": "trees",
+    "option4": "lakes",
+    "ans": 3,
+    "definition": "'Trees' starts with the /t/ sound, matching 'Tiny turtles tiptoe toward.'"
+  },
+  {
+    "question": "Which word best completes the alliteration: 'Greedy goats gobble green ___'?",
+    "option1": "grapes",
+    "option2": "apples",
+    "option3": "bananas",
+    "option4": "pears",
+    "ans": 1,
+    "definition": "'Grapes' starts with the hard /g/ sound, continuing 'Greedy goats gobble green.'"
+  },
+  {
+    "question": "Which word best completes the alliteration: 'Happy hippos hop high over ___'?",
+    "option1": "bridges",
+    "option2": "streams",
+    "option3": "fences",
+    "option4": "hills",
+    "ans": 4,
+    "definition": "'Hills' begins with the /h/ sound to match 'Happy hippos hop high.'"
+  },
+  {
+    "question": "Which animal name continues this alliteration: 'Clever cats can catch ___'?",
+    "option1": "frogs",
+    "option2": "mice",
+    "option3": "crickets",
+    "option4": "birds",
+    "ans": 3,
+    "definition": "'Crickets' begins with the same hard /k/ sound as 'clever', 'cats', 'can', and 'catch'."
+  },
+  {
+    "question": "Which word does NOT match the beginning sound in 'wild, windy weather'?",
+    "option1": "whistling",
+    "option2": "rainy",
+    "option3": "wonderful",
+    "option4": "winter",
+    "ans": 2,
+    "definition": "'Rainy' starts with /r/, while 'wild', 'windy', 'weather', 'wonderful', and 'winter' start with /w/."
+  },
+  {
+    "question": "Which pair of words uses alliteration because both start with the SAME /f/ sound even though they are spelled differently?",
+    "option1": "cat city",
+    "option2": "kite knight",
+    "option3": "giant giraffe",
+    "option4": "funny phone",
+    "ans": 4,
+    "definition": "Alliteration is about matching SOUNDS, not just letters—'funny' (/f/) and 'phone' (/f/) start with the same sound!"
+  },
+  {
+    "question": "Which pair of words does NOT use alliteration because their starting letters make DIFFERENT sounds?",
+    "option1": "giant goat",
+    "option2": "cool kite",
+    "option3": "big bear",
+    "option4": "sunny seal",
+    "ans": 1,
+    "definition": "'Giant' starts with a soft /j/ sound while 'goat' starts with a hard /g/ sound—so they do not share a starting sound!"
+  },
+  {
+    "question": "When the letter 'c' is followed by 'e', 'i', or 'y' (like in 'city' or 'cent'), what sound does it usually make?",
+    "option1": "The hard /k/ sound",
+    "option2": "The soft /s/ sound",
+    "option3": "The /ch/ sound",
+    "option4": "The /z/ sound",
+    "ans": 2,
+    "definition": "Soft 'c' sounds like /s/ before e, i, or y (cent, city, cycle), while hard 'c' sounds like /k/ (cat, cup, corn)."
+  },
+  {
+    "question": "Which word starts with a SOFT 'c' (/s/ sound)?",
+    "option1": "cloud",
+    "option2": "carrot",
+    "option3": "circle",
+    "option4": "cookie",
+    "ans": 3,
+    "definition": "In 'circle', the first 'c' is followed by 'i', so it makes the soft /s/ sound."
+  },
+  {
+    "question": "Which word starts with a HARD 'c' (/k/ sound)?",
+    "option1": "castle",
+    "option2": "celery",
+    "option3": "cereal",
+    "option4": "city",
+    "ans": 1,
+    "definition": "In 'castle', 'c' is followed by 'a', so it makes the hard /k/ sound."
+  },
+  {
+    "question": "Which word starts with a SOFT 'g' (/j/ sound)?",
+    "option1": "grape",
+    "option2": "garden",
+    "option3": "goose",
+    "option4": "giraffe",
+    "ans": 4,
+    "definition": "When 'g' is followed by 'e', 'i', or 'y' (like in 'giraffe' or 'giant'), it often makes the soft /j/ sound."
+  },
+  {
+    "question": "Which word starts with a HARD 'g' (/g/ sound)?",
+    "option1": "gym",
+    "option2": "guitar",
+    "option3": "gem",
+    "option4": "giant",
+    "ans": 2,
+    "definition": "'Guitar' starts with the hard /g/ sound, while gem, giant, and gym start with the soft /j/ sound."
+  },
+  {
+    "question": "What do we call words in a group like 'cat, bat, hat, mat, sat'?",
+    "option1": "A dictionary page",
+    "option2": "An alphabet soup",
+    "option3": "A silent blend",
+    "option4": "A word family",
+    "ans": 4,
+    "definition": "Word families share the same ending letters and rhyming sound (such as the '-at' family), making reading easier!"
+  },
+  {
+    "question": "Which word belongs to the '-ight' word family?",
+    "option1": "bite",
+    "option2": "float",
+    "option3": "flight",
+    "option4": "white",
+    "ans": 3,
+    "definition": "'Flight' ends in the spelling pattern '-ight', just like light, bright, night, and sight."
+  },
+  {
+    "question": "Which word belongs to the '-ock' word family?",
+    "option1": "block",
+    "option2": "blink",
+    "option3": "black",
+    "option4": "walk",
+    "ans": 1,
+    "definition": "'Block' shares the '-ock' spelling and sound with clock, sock, rock, and lock."
+  },
+  {
+    "question": "Which word belongs to the '-ake' word family?",
+    "option1": "shake",
+    "option2": "shark",
+    "option3": "cheek",
+    "option4": "stick",
+    "ans": 1,
+    "definition": "'Shake' ends in '-ake', matching bake, cake, lake, make, and snake."
+  },
+  {
+    "question": "Which word belongs to the '-eep' word family?",
+    "option1": "shop",
+    "option2": "ship",
+    "option3": "sheep",
+    "option4": "shape",
+    "ans": 3,
+    "definition": "'Sheep' shares the '-eep' pattern with deep, keep, peep, and sleep."
+  },
+  {
+    "question": "Which word belongs to the '-ank' word family?",
+    "option1": "think",
+    "option2": "trunk",
+    "option3": "track",
+    "option4": "thank",
+    "ans": 4,
+    "definition": "'Thank' shares the '-ank' pattern with bank, blank, sank, and tank."
+  },
+  {
+    "question": "Which word belongs to the '-ump' word family?",
+    "option1": "storm",
+    "option2": "stump",
+    "option3": "step",
+    "option4": "stamp",
+    "ans": 2,
+    "definition": "'Stump' belongs to the '-ump' family alongside bump, jump, lump, and pump."
+  },
+  {
+    "question": "What is a 'rhyme scheme' in a poem?",
+    "option1": "The list of vowels in each sentence",
+    "option2": "The pattern of rhyming words at the ends of lines, shown with letters like AABB or ABAB",
+    "option3": "The total number of words in the title",
+    "option4": "The size of the pictures on the page",
+    "ans": 2,
+    "definition": "Poets use letters like A, B, and C to map which line endings rhyme with one another."
+  },
+  {
+    "question": "If lines 1 and 2 of a poem end with 'cat' and 'hat', and lines 3 and 4 end with 'dog' and 'log', what is its rhyme scheme?",
+    "option1": "ABBA",
+    "option2": "ABCD",
+    "option3": "AABB",
+    "option4": "ABAB",
+    "ans": 3,
+    "definition": "Since line 1 rhymes with line 2 (A, A) and line 3 rhymes with line 4 (B, B), the pattern is AABB."
+  },
+  {
+    "question": "If lines 1 and 3 of a poem end with 'star' and 'far', and lines 2 and 4 end with 'night' and 'bright', what is its rhyme scheme?",
+    "option1": "ABAB",
+    "option2": "AABB",
+    "option3": "ABBA",
+    "option4": "AAAA",
+    "ans": 1,
+    "definition": "Alternating rhymes (star/night/far/bright) follow an ABAB rhyme scheme."
+  },
+  {
+    "question": "What is an 'acrostic poem'?",
+    "option1": "A poem that must be exactly 100 lines long",
+    "option2": "A poem where every single word starts with Z",
+    "option3": "A poem without any letters at all",
+    "option4": "A poem where the first letters of each line spell out a word vertically",
+    "ans": 4,
+    "definition": "In an acrostic poem for SUN, line 1 starts with S, line 2 starts with U, and line 3 starts with N."
+  },
+  {
+    "question": "What is 'onomatopoeia' in poems and stories?",
+    "option1": "Two words that mean the exact opposite",
+    "option2": "Words that imitate real sounds, like 'buzz', 'splash', and 'boom'",
+    "option3": "Writing a poem in the shape of an animal",
+    "option4": "Repeating a whole chorus five times",
+    "ans": 2,
+    "definition": "Sound-effect words like 'meow', 'crunch', 'sizzle', and 'tick-tock' are all examples of onomatopoeia!"
+  },
+  {
+    "question": "Which word is an example of onomatopoeia (a sound word)?",
+    "option1": "orange",
+    "option2": "wooden",
+    "option3": "splash",
+    "option4": "quiet",
+    "ans": 3,
+    "definition": "'Splash' sounds just like the noise water makes when something drops into it!"
+  },
+  {
+    "question": "Which word is a two-syllable RHYME for 'mountain'?",
+    "option1": "river",
+    "option2": "curtain",
+    "option3": "valley",
+    "option4": "fountain",
+    "ans": 4,
+    "definition": "'Mountain' and 'fountain' share the exact same ending syllables '-ountain'!"
+  },
+  {
+    "question": "Which statement is true about finding a single-word perfect rhyme for 'orange' or 'purple'?",
+    "option1": "Neither 'orange' nor 'purple' has a common everyday perfect rhyme",
+    "option2": "Orange rhymes with 'doorbell' and purple rhymes with 'circle'",
+    "option3": "Orange rhymes with 'sponge' and purple rhymes with 'turtle'",
+    "option4": "Both rhyme perfectly with 'banana'",
+    "ans": 1,
+    "definition": "In English, 'orange', 'purple', 'silver', and 'month' are famous for having no common single-word perfect rhymes!"
+  },
+  {
+    "question": "Which pair of words rhymes cleanly even though they have different ending spellings?",
+    "option1": "cough and bough",
+    "option2": "bear and near",
+    "option3": "love and move",
+    "option4": "blue and shoe",
+    "ans": 4,
+    "definition": "Even though 'blue' is spelled '-ue' and 'shoe' is spelled '-oe', they share the exact same /oo/ sound and rhyme!"
+  },
+  {
+    "question": "Which pair of words looks like they might rhyme because of spelling, but actually do NOT rhyme?",
+    "option1": "cat and hat",
+    "option2": "cow and snow",
+    "option3": "cake and make",
+    "option4": "tree and bee",
+    "ans": 2,
+    "definition": "Even though both end in '-ow', 'cow' uses the /ow/ sound while 'snow' uses a long /ō/ sound!"
+  },
+  {
+    "question": "Which pair of words looks similar at the end, yet do NOT rhyme?",
+    "option1": "book and look",
+    "option2": "boat and coat",
+    "option3": "mint and pint",
+    "option4": "sing and ring",
+    "ans": 3,
+    "definition": "'Mint' has a short /ĭ/ sound, while 'pint' has a long /ī/ sound—English spelling can be tricky!"
+  },
+  {
+    "question": "Which pair of words DOES rhyme even though their endings are spelled differently?",
+    "option1": "bear and chair",
+    "option2": "home and come",
+    "option3": "head and bead",
+    "option4": "food and good",
+    "ans": 1,
+    "definition": "Even though 'bear' ends in '-ear' and 'chair' ends in '-air', both share the exact same /air/ rhyming sound!"
+  },
+  {
+    "question": "Which pair of words DOES rhyme even though their endings are spelled differently: 'head' and ___?",
+    "option1": "lead (to guide)",
+    "option2": "read (right now)",
+    "option3": "said",
+    "option4": "bead",
+    "ans": 3,
+    "definition": "'Head' (ea) and 'said' (ai) both have a short /ĕ/ + d sound, so they rhyme perfectly!"
+  },
+  {
+    "question": "Which pair of words DOES rhyme even though their endings are spelled differently: 'night' and ___?",
+    "option1": "kite",
+    "option2": "eight",
+    "option3": "bit",
+    "option4": "weight",
+    "ans": 1,
+    "definition": "'Night' (-ight) and 'kite' (-ite) share the exact same long /ī/ + t sound!"
+  },
+  {
+    "question": "Which pair of words DOES rhyme even though their endings are spelled differently: 'boat' and ___?",
+    "option1": "foot",
+    "option2": "note",
+    "option3": "boot",
+    "option4": "dot",
+    "ans": 2,
+    "definition": "'Boat' (-oat) and 'note' (-ote) share the exact same long /ō/ + t sound!"
+  },
+  {
+    "question": "Which pair of words DOES rhyme even though their endings are spelled differently: 'rain' and ___?",
+    "option1": "pan",
+    "option2": "pen",
+    "option3": "pine",
+    "option4": "plane",
+    "ans": 4,
+    "definition": "'Rain' (-ain) and 'plane' (-ane) share the exact same long /ā/ + n sound!"
+  },
+  {
+    "question": "Which pair of words DOES rhyme even though their endings are spelled differently: 'bee' and ___?",
+    "option1": "toy",
+    "option2": "key",
+    "option3": "day",
+    "option4": "fly",
+    "ans": 2,
+    "definition": "'Bee' (-ee) and 'key' (-ey) both end with the long /ē/ sound, so they rhyme!"
+  },
+  {
+    "question": "Which pair of words DOES rhyme even though their endings are spelled differently: 'grow' and ___?",
+    "option1": "now",
+    "option2": "cow",
+    "option3": "toe",
+    "option4": "two",
+    "ans": 3,
+    "definition": "'Grow' (-ow) and 'toe' (-oe) both end with the long /ō/ sound!"
+  },
+  {
+    "question": "Find the word that rhymes with 'grape':",
+    "option1": "fruit",
+    "option2": "green",
+    "option3": "vine",
+    "option4": "shape",
+    "ans": 4,
+    "definition": "Grape and shape both end with the long '-ape' sound."
+  },
+  {
+    "question": "Find the word that rhymes with 'slide':",
+    "option1": "ride",
+    "option2": "swing",
+    "option3": "park",
+    "option4": "slip",
+    "ans": 1,
+    "definition": "Slide and ride rhyme because both end with '-ide'."
+  },
+  {
+    "question": "Find the word that rhymes with 'broom':",
+    "option1": "dust",
+    "option2": "sweep",
+    "option3": "room",
+    "option4": "floor",
+    "ans": 3,
+    "definition": "Broom and room share the '-oom' ending sound."
+  },
+  {
+    "question": "Find the word that rhymes with 'plate':",
+    "option1": "fork",
+    "option2": "ice",
+    "option3": "cup",
+    "option4": "skate",
+    "ans": 4,
+    "definition": "Plate and skate both end with the '-ate' sound."
+  },
+  {
+    "question": "Find the word that rhymes with 'swing':",
+    "option1": "wing",
+    "option2": "rope",
+    "option3": "fly",
+    "option4": "park",
+    "ans": 1,
+    "definition": "Swing and wing rhyme because both end with '-ing'."
+  },
+  {
+    "question": "Find the word that rhymes with 'peach':",
+    "option1": "plum",
+    "option2": "beach",
+    "option3": "sand",
+    "option4": "pear",
+    "ans": 2,
+    "definition": "Peach and beach share the '-each' rhyming sound."
+  },
+  {
+    "question": "Find the word that rhymes with 'drum':",
+    "option1": "plum",
+    "option2": "beat",
+    "option3": "horn",
+    "option4": "pear",
+    "ans": 1,
+    "definition": "Drum and plum rhyme because both end with '-um'."
+  },
+  {
+    "question": "Find the word that rhymes with 'tent':",
+    "option1": "pack",
+    "option2": "camp",
+    "option3": "fire",
+    "option4": "sent",
+    "ans": 4,
+    "definition": "Tent and sent share the '-ent' ending sound."
+  },
+  {
+    "question": "Find the word that rhymes with 'cloud':",
+    "option1": "wind",
+    "option2": "sky",
+    "option3": "loud",
+    "option4": "rain",
+    "ans": 3,
+    "definition": "Cloud and loud rhyme because both end with '-oud'."
+  },
+  {
+    "question": "Find the word that rhymes with 'smile':",
+    "option1": "grin",
+    "option2": "mile",
+    "option3": "face",
+    "option4": "happy",
+    "ans": 2,
+    "definition": "Smile and mile share the '-ile' ending sound."
+  },
+  {
+    "question": "Find the word that rhymes with 'stone':",
+    "option1": "sand",
+    "option2": "cone",
+    "option3": "rock",
+    "option4": "dirt",
+    "ans": 2,
+    "definition": "Stone and cone rhyme because both end with '-one'."
+  },
+  {
+    "question": "Find the word that rhymes with 'green':",
+    "option1": "grass",
+    "option2": "blue",
+    "option3": "queen",
+    "option4": "king",
+    "ans": 3,
+    "definition": "Green and queen share the '-een' rhyming sound."
+  }
+]

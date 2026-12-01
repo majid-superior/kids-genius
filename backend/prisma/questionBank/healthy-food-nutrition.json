@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What are the five main food groups in a balanced diet?",
+    "option1": "Fruits, vegetables, grains, protein foods, and dairy",
+    "option2": "Bread, pasta, rice, cereal, and crackers",
+    "option3": "Apples, bananas, oranges, grapes, and pears",
+    "option4": "Candy, chips, soda, ice cream, and cake",
+    "ans": 1,
+    "definition": "Eating a colorful mix from fruits, vegetables, grains, protein foods, and dairy gives your body every nutrient it needs."
+  },
+  {
+    "question": "On a balanced healthy plate (like MyPlate), about how much of your plate should be filled with fruits and vegetables?",
+    "option1": "Only 10%",
+    "option2": "Half of the plate (50%)",
+    "option3": "A tiny corner (5%)",
+    "option4": "None at all",
+    "ans": 2,
+    "definition": "Filling half your plate with colorful fruits and vegetables packs your meal with vitamins, minerals, and fiber."
+  },
+  {
+    "question": "Which vitamin found in carrots, sweet potatoes, and spinach helps keep your eyes healthy?",
+    "option1": "Vitamin B12",
+    "option2": "Vitamin C",
+    "option3": "Vitamin A",
+    "option4": "Vitamin D",
+    "ans": 3,
+    "definition": "Orange and dark leafy vegetables contain beta-carotene, which your body turns into Vitamin A for sharp vision and healthy skin."
+  },
+  {
+    "question": "Which vitamin found in oranges, strawberries, kiwi, and bell peppers helps heal cuts and fight off colds?",
+    "option1": "Iron",
+    "option2": "Calcium",
+    "option3": "Vitamin D",
+    "option4": "Vitamin C",
+    "ans": 4,
+    "definition": "Vitamin C supports your immune system, helps wounds heal, and keeps gums healthy."
+  },
+  {
+    "question": "Which 'sunshine vitamin' does your skin make from safe sunlight and helps your body absorb calcium for strong bones?",
+    "option1": "Vitamin D",
+    "option2": "Vitamin K",
+    "option3": "Vitamin E",
+    "option4": "Vitamin C",
+    "ans": 1,
+    "definition": "Vitamin D works like a key that helps your body absorb calcium—you can also get it from fortified milk, eggs, and salmon."
+  },
+  {
+    "question": "Which mineral in milk, yogurt, cheese, and broccoli builds strong bones and teeth?",
+    "option1": "Sugar",
+    "option2": "Calcium",
+    "option3": "Iron",
+    "option4": "Sodium",
+    "ans": 2,
+    "definition": "About 99% of the calcium in your body is stored in your bones and teeth to keep them hard and sturdy."
+  },
+  {
+    "question": "Which mineral found in spinach, lentils, beans, and lean red meat helps red blood cells carry oxygen around your body?",
+    "option1": "Calcium",
+    "option2": "Vitamin C",
+    "option3": "Iron",
+    "option4": "Fiber",
+    "ans": 3,
+    "definition": "Iron builds hemoglobin in red blood cells so oxygen travels from your lungs to your muscles and brain."
+  },
+  {
+    "question": "Which mineral plentiful in bananas, potatoes, and cantaloupe helps muscles work smoothly and prevents cramps?",
+    "option1": "Iron",
+    "option2": "Zinc",
+    "option3": "Fluoride",
+    "option4": "Potassium",
+    "ans": 4,
+    "definition": "Potassium helps nerves and muscles—including your heart—work steadily and stay balanced."
+  },
+  {
+    "question": "Which drink is the healthiest and best choice to hydrate your body every day?",
+    "option1": "Plain water",
+    "option2": "Sugary cola soda",
+    "option3": "Sweetened energy drinks",
+    "option4": "Fruit punch with added syrup",
+    "ans": 1,
+    "definition": "Plain water hydrates every cell in your body with zero added sugar and zero artificial dyes."
+  },
+  {
+    "question": "About how much of the human body is made up of water?",
+    "option1": "Only 5%",
+    "option2": "Around 60%",
+    "option3": "Almost 99%",
+    "option4": "About 15%",
+    "ans": 2,
+    "definition": "Water makes up roughly 60% of your body weight, helping regulate temperature, carry nutrients, and cushion joints."
+  },
+  {
+    "question": "Why is eating a nutritious breakfast in the morning so helpful for kids?",
+    "option1": "It stops your bones from growing",
+    "option2": "It replaces drinking water all day",
+    "option3": "It refuels your brain and body after sleeping so you can focus and learn",
+    "option4": "It makes you sleepy right before school",
+    "ans": 3,
+    "definition": "After an overnight fast, a balanced breakfast with whole grains, protein, and fruit powers attention, memory, and energy."
+  },
+  {
+    "question": "Which breakfast choice gives steady, long-lasting energy for school instead of a quick sugar crash?",
+    "option1": "A bag of sour gummy candy",
+    "option2": "Potato chips and frosted cookies",
+    "option3": "Three glazed donuts and soda",
+    "option4": "Oatmeal topped with berries and a boiled egg",
+    "ans": 4,
+    "definition": "Oats provide slow-releasing whole-grain fiber while berries add vitamins and eggs provide lasting protein."
+  },
+  {
+    "question": "Which nutrient is the body's main fuel for running, playing, and thinking?",
+    "option1": "Carbohydrates",
+    "option2": "Water",
+    "option3": "Salt",
+    "option4": "Minerals",
+    "ans": 1,
+    "definition": "Healthy carbohydrates from whole grains, fruits, beans, and vegetables break down into energy for muscles and the brain."
+  },
+  {
+    "question": "Which nutrient acts like 'building blocks' to grow and repair your muscles, skin, hair, and organs?",
+    "option1": "Food coloring",
+    "option2": "Protein",
+    "option3": "Cholesterol",
+    "option4": "Added sugar",
+    "ans": 2,
+    "definition": "Protein foods like beans, lentils, eggs, fish, chicken, nuts, and yogurt help build and repair body tissues."
+  },
+  {
+    "question": "What special kind of plant carbohydrate helps keep your digestion smooth and helps you feel full?",
+    "option1": "Corn syrup",
+    "option2": "Table salt",
+    "option3": "Dietary fiber",
+    "option4": "Trans fat",
+    "ans": 3,
+    "definition": "Dietary fiber in whole grains, apples, pears, beans, and broccoli sweeps gently through your digestive tract."
+  },
+  {
+    "question": "Why are whole-grain foods like brown rice, whole-wheat bread, and oats healthier than refined white bread?",
+    "option1": "Whole grains contain zero energy",
+    "option2": "White bread has too many vegetables",
+    "option3": "Whole grains have extra added sugar",
+    "option4": "Whole grains keep the bran and germ, preserving fiber, B vitamins, and minerals",
+    "ans": 4,
+    "definition": "Refining removes the nutritious outer bran and inner germ of a grain, whereas whole grains keep the entire seed intact."
+  },
+  {
+    "question": "What are 'healthy fats' found in foods like avocados, olive oil, walnuts, and salmon good for?",
+    "option1": "Supporting brain growth, protecting organs, and absorbing vitamins A, D, E, and K",
+    "option2": "Turning water into soda",
+    "option3": "Making muscles disappear",
+    "option4": "Causing tooth cavities immediately",
+    "ans": 1,
+    "definition": "Unsaturated fats from plants and fish are essential for a growing brain and help your body absorb fat-soluble vitamins."
+  },
+  {
+    "question": "Why should kids limit sugary sodas, candy, and sticky sweets?",
+    "option1": "Sugar gives you too much calcium",
+    "option2": "Too much added sugar can cause tooth cavities and energy crashes",
+    "option3": "Sugar turns bones into jelly overnight",
+    "option4": "Sugar makes fruit taste sour",
+    "ans": 2,
+    "definition": "Bacteria in your mouth feed on sugars to make acids that wear down tooth enamel, and sugary snacks lack lasting nutrients."
+  },
+  {
+    "question": "How many times a day should you brush your teeth with fluoride toothpaste to protect them from cavities?",
+    "option1": "Once a week",
+    "option2": "Once a month",
+    "option3": "At least twice a day (morning and before bed)",
+    "option4": "Only after eating broccoli",
+    "ans": 3,
+    "definition": "Brushing for two minutes twice daily and flossing once a day removes plaque and keeps enamel strong."
+  },
+  {
+    "question": "What should you always do right before touching food, setting the table, or eating a meal?",
+    "option1": "Wipe your hands on your shoes",
+    "option2": "Blow air onto your palms",
+    "option3": "Sprinkle salt on your fingers",
+    "option4": "Wash your hands thoroughly with soap and clean water",
+    "ans": 4,
+    "definition": "Washing hands with soap for at least 20 seconds washes away invisible germs so they do not enter your body with food."
+  },
+  {
+    "question": "Why should fresh apples, grapes, and cucumbers be rinsed under clean running water before eating?",
+    "option1": "To wash away dirt, germs, and surface residues",
+    "option2": "To make them grow bigger",
+    "option3": "To freeze them solid",
+    "option4": "To remove all their vitamins",
+    "ans": 1,
+    "definition": "Rinsing fresh produce under running water removes dust, microbes, and farm soil before you take a bite."
+  },
+  {
+    "question": "Where does real honey come from?",
+    "option1": "Cows produce it with milk",
+    "option2": "Bees make it from flower nectar",
+    "option3": "Factories melt plastic",
+    "option4": "Miners dig it from caves",
+    "ans": 2,
+    "definition": "Honeybees sip sweet nectar from blossoms and transform it inside their hives into golden honey."
+  },
+  {
+    "question": "Which crop is ground into flour to bake most bread, chapatis, and pasta?",
+    "option1": "Spinach",
+    "option2": "Bananas",
+    "option3": "Wheat",
+    "option4": "Peanuts",
+    "ans": 3,
+    "definition": "Wheat grains are harvested from golden fields and milled into whole-wheat or white flour."
+  },
+  {
+    "question": "Which crop grows in flooded wet fields called paddies and feeds billions of people worldwide?",
+    "option1": "Almonds",
+    "option2": "Carrots",
+    "option3": "Apples",
+    "option4": "Rice",
+    "ans": 4,
+    "definition": "Rice grows as a grass in warm, water-rich paddy fields and is a staple grain across Asia and the world."
+  },
+  {
+    "question": "From which tropical tree pods do chocolate and cocoa powder originally come?",
+    "option1": "Cacao trees",
+    "option2": "Oak trees",
+    "option3": "Coconut palms",
+    "option4": "Banana plants",
+    "ans": 1,
+    "definition": "Seeds inside football-shaped cacao pods are fermented, dried, and roasted to create cocoa and chocolate."
+  },
+  {
+    "question": "Do peanuts actually grow high on trees or underground?",
+    "option1": "High at the top of pine trees",
+    "option2": "Underground in soil like a legume pod",
+    "option3": "Inside banana peels",
+    "option4": "Floating on ocean waves",
+    "ans": 2,
+    "definition": "Peanuts are legumes, not tree nuts—after their yellow flowers wilt, the stems push underground where peanut pods grow!"
+  },
+  {
+    "question": "Which part of the plant are we eating when we crunch on a carrot, radish, or sweet potato?",
+    "option1": "The seed pod",
+    "option2": "The flower petal",
+    "option3": "The root",
+    "option4": "The stem leaf",
+    "ans": 3,
+    "definition": "Root vegetables grow underground, storing water and nutritious energy for the plant."
+  },
+  {
+    "question": "Which vegetable looks like little green trees and is actually edible flower buds?",
+    "option1": "Onion",
+    "option2": "Potato",
+    "option3": "Carrot",
+    "option4": "Broccoli",
+    "ans": 4,
+    "definition": "Both broccoli and cauliflower are clusters of tightly packed flower buds harvested before blooming."
+  },
+  {
+    "question": "Which crunchy celery stalk is actually the stem (petiole) of the plant?",
+    "option1": "Celery",
+    "option2": "Peanut",
+    "option3": "Pumpkin",
+    "option4": "Apple",
+    "ans": 1,
+    "definition": "Celery and asparagus are crisp plant stems that carry water and minerals upward."
+  },
+  {
+    "question": "Why are tomatoes, cucumbers, and bell peppers technically fruits in botany even though we eat them in savory salads?",
+    "option1": "Because they taste super sweet like candy",
+    "option2": "Because they grow from flowers and hold seeds inside",
+    "option3": "Because they grow underground",
+    "option4": "Because they are bright red or green",
+    "ans": 2,
+    "definition": "Scientifically, any seed-bearing part growing from a plant's flower is a fruit, though cooks group savory ones with vegetables."
+  },
+  {
+    "question": "What are lentils (daal), chickpeas, and kidney beans rich in, making them awesome meat-free protein foods?",
+    "option1": "Pure water and air",
+    "option2": "Chalk and calcium only",
+    "option3": "Protein and dietary fiber",
+    "option4": "Added sugar and caffeine",
+    "ans": 3,
+    "definition": "Pulses like daal, chickpeas, and black beans provide plant-based protein, fiber, and iron."
+  },
+  {
+    "question": "How is yogurt made from fresh milk?",
+    "option1": "Flour is baked in an oven",
+    "option2": "Milk is frozen into ice cubes and crushed",
+    "option3": "Butter is mixed with lemon soda",
+    "option4": "Helpful probiotic bacteria ferment warm milk until it thickens",
+    "ans": 4,
+    "definition": "Friendly bacteria called live cultures thicken milk into creamy yogurt, which also helps support healthy digestion."
+  },
+  {
+    "question": "What are 'probiotics' found in yogurt and kefir?",
+    "option1": "Helpful friendly bacteria that support gut health and digestion",
+    "option2": "Harmful germs that spoil fruit",
+    "option3": "Artificial sparkles added to soda",
+    "option4": "Tiny pieces of plastic",
+    "ans": 1,
+    "definition": "Good bacteria in fermented foods help your digestive system break down food and stay balanced."
+  },
+  {
+    "question": "What does 'eat a rainbow' mean in healthy nutrition?",
+    "option1": "Painting your dinner plate with crayons",
+    "option2": "Eating fruits and vegetables of many different natural colors",
+    "option3": "Only eating foods on rainy days",
+    "option4": "Eating rainbow-dyed sour candies every day",
+    "ans": 2,
+    "definition": "Each natural plant color offers different helpful nutrients—red tomatoes have lycopene, orange carrots have beta-carotene, and blueberries have antioxidants!"
+  },
+  {
+    "question": "Which dark purple-blue berry is packed with natural antioxidants that help protect body cells?",
+    "option1": "White marshmallow",
+    "option2": "Pretzel",
+    "option3": "Blueberry",
+    "option4": "Potato chip",
+    "ans": 3,
+    "definition": "Blueberries get their deep color from anthocyanins, plant compounds that support brain and cell health."
+  },
+  {
+    "question": "Which creamy green fruit grows on trees and provides heart-healthy monounsaturated fats?",
+    "option1": "Radish",
+    "option2": "Watermelon",
+    "option3": "Celery",
+    "option4": "Avocado",
+    "ans": 4,
+    "definition": "Avocados are rich in smooth, healthy fats, potassium, and fiber."
+  },
+  {
+    "question": "Which fruit is about 92% water and makes a super refreshing summer snack?",
+    "option1": "Watermelon",
+    "option2": "Raisin",
+    "option3": "Almond",
+    "option4": "Oatmeal",
+    "ans": 1,
+    "definition": "Watermelon really lives up to its name—it is mostly water plus refreshing vitamins A and C."
+  },
+  {
+    "question": "What happens to grapes when they are dried in the sun or warm air?",
+    "option1": "They become pickles",
+    "option2": "They become sweet chewy raisins",
+    "option3": "They turn into olives",
+    "option4": "They turn into popcorn",
+    "ans": 2,
+    "definition": "Drying removes the water from grapes, concentrating their natural fruit flavor into raisins."
+  },
+  {
+    "question": "What is a healthy, naturally sweet snack swap if you are craving sugary candy?",
+    "option1": "Double-chocolate fudge soda",
+    "option2": "A bowl of plain white sugar",
+    "option3": "Fresh berries, apple slices with peanut butter, or dates",
+    "option4": "Deep-fried caramel chips",
+    "ans": 3,
+    "definition": "Whole fruits and dates satisfy a sweet tooth while giving you fiber, vitamins, and minerals too."
+  },
+  {
+    "question": "What should you check on a Nutrition Facts label to see how much energy is in one portion of packaged food?",
+    "option1": "The box cardboard thickness",
+    "option2": "The store manager's name",
+    "option3": "The barcode ink color",
+    "option4": "Serving size and calories",
+    "ans": 4,
+    "definition": "Checking the serving size first helps you understand the calories, sugar, fiber, and sodium in the amount you actually eat."
+  },
+  {
+    "question": "When reading an ingredients list on packaged food, which ingredient is listed FIRST?",
+    "option1": "The ingredient present in the largest amount by weight",
+    "option2": "The healthiest ingredient",
+    "option3": "The smallest pinch of spice",
+    "option4": "The cheapest item",
+    "ans": 1,
+    "definition": "Ingredients are always listed in descending order by weight—so if sugar is #1 or #2, the food is mostly sugar!"
+  },
+  {
+    "question": "Why should foods like milk, yogurt, and raw chicken be stored in the refrigerator?",
+    "option1": "To add extra vitamins",
+    "option2": "Cold temperatures slow down bacteria so food stays fresh and safe to eat",
+    "option3": "To make them hotter for cooking",
+    "option4": "To turn milk into orange juice",
+    "ans": 2,
+    "definition": "Keeping perishable foods cold (below 4°C / 40°F) slows microbial growth and prevents food spoilage."
+  },
+  {
+    "question": "What does a 'food allergy' mean for a classmate who is allergic to peanuts, milk, or shellfish?",
+    "option1": "They just dislike the color of that food",
+    "option2": "They only eat that food on weekends",
+    "option3": "Even a tiny amount can make their immune system react seriously, so we never share unsafe food",
+    "option4": "It makes them run faster",
+    "ans": 3,
+    "definition": "Food allergies are serious medical reactions; checking labels and respecting allergy-free tables keeps classmates safe."
+  },
+  {
+    "question": "Why is eating slowly and chewing food well good for your digestion?",
+    "option1": "It stops you from tasting your meal",
+    "option2": "It turns vegetables into candy",
+    "option3": "It makes your teeth fall out",
+    "option4": "Chewing breaks food into small pieces and mixes it with saliva, helping your stomach digest smoothly",
+    "ans": 4,
+    "definition": "Digestion actually starts in your mouth! Chewing well also gives your brain time to notice when your tummy is comfortably full."
+  },
+  {
+    "question": "Which cooking method uses hot steam or light roasting instead of soaking food in deep oil?",
+    "option1": "Steaming or baking",
+    "option2": "Coating in melted sugar syrup",
+    "option3": "Leaving it raw in warm sun",
+    "option4": "Deep-frying in heavy grease",
+    "ans": 1,
+    "definition": "Steaming, grilling, and baking keep natural flavors and vitamins high without adding excess fried oil."
+  },
+  {
+    "question": "Which common kitchen oil pressed from Mediterranean tree fruits is famous for heart-healthy cooking?",
+    "option1": "Pine sap",
+    "option2": "Olive oil",
+    "option3": "Mineral fuel",
+    "option4": "Motor oil",
+    "ans": 2,
+    "definition": "Extra-virgin olive oil is pressed from fresh olives and is rich in healthy monounsaturated fats."
+  },
+  {
+    "question": "Which juicy citrus fruit shares its name with a bright warm color and is famous for Vitamin C?",
+    "option1": "Apple",
+    "option2": "Coconut",
+    "option3": "Orange",
+    "option4": "Banana",
+    "ans": 3,
+    "definition": "One medium orange provides nearly all the Vitamin C a child needs for the day."
+  },
+  {
+    "question": "Which protein-rich food comes from hens and has both a white (albumen) and a yellow yolk?",
+    "option1": "Oats",
+    "option2": "Almonds",
+    "option3": "Lentils",
+    "option4": "Eggs",
+    "ans": 4,
+    "definition": "Eggs pack high-quality protein, Vitamin D, and choline—which helps support memory and brain development."
+  },
+  {
+    "question": "Which oily ocean fish—like salmon, sardines, and mackerel—is famous for brain-boosting Omega-3 fatty acids?",
+    "option1": "Salmon",
+    "option2": "Goldfish crackers",
+    "option3": "Cucumber",
+    "option4": "White bread",
+    "ans": 1,
+    "definition": "Fatty fish like salmon provide Omega-3 fats and protein that help support growing brains, eyes, and hearts."
+  },
+  {
+    "question": "Which type of milk has had most of its fat removed while keeping its calcium and protein?",
+    "option1": "Coconut soda",
+    "option2": "Skim (fat-free) or low-fat milk",
+    "option3": "Whipped cream",
+    "option4": "Sweetened condensed milk",
+    "ans": 2,
+    "definition": "Low-fat and skim milk offer the same bone-building calcium and protein with less saturated fat."
+  },
+  {
+    "question": "Which sweet sticky substance on pancakes is made by boiling down the watery sap of certain trees in spring?",
+    "option1": "Mayonnaise",
+    "option2": "Chocolate fudge",
+    "option3": "Maple syrup",
+    "option4": "Ketchup",
+    "ans": 3,
+    "definition": "Real maple syrup comes from tapping sugar maple trees and boiling down their clear sap."
+  },
+  {
+    "question": "Which crunchy whole-grain snack pops open when trapped water inside the hard kernel turns to steam?",
+    "option1": "Oatmeal",
+    "option2": "White rice",
+    "option3": "Potato chips",
+    "option4": "Popcorn",
+    "ans": 4,
+    "definition": "Plain air-popped popcorn is actually a 100% whole grain high in fiber!"
+  },
+  {
+    "question": "Why do athletes and active kids need extra protein and water after sports practice?",
+    "option1": "To rehydrate sweat loss and help repair tired muscles",
+    "option2": "To skip dinner altogether",
+    "option3": "To avoid stretching",
+    "option4": "To become sleepy right away",
+    "ans": 1,
+    "definition": "Water replaces lost fluids, while protein and healthy carbs help muscles recover and refill energy stores."
+  },
+  {
+    "question": "Which spice comes from the dried inner bark of tropical trees and tastes warm and sweet on oatmeal or apples?",
+    "option1": "Black pepper",
+    "option2": "Cinnamon",
+    "option3": "Garlic",
+    "option4": "Sea salt",
+    "ans": 2,
+    "definition": "Cinnamon is rolled tree bark that adds cozy natural sweetness to oatmeal and baked apples without needing extra sugar."
+  },
+  {
+    "question": "Which mineral is commonly called 'sodium' on food labels, and why shouldn't we eat too much salty fast food?",
+    "option1": "Potassium; too much causes hair to curl",
+    "option2": "Calcium; too much makes bones too soft",
+    "option3": "Table salt; too much sodium can raise blood pressure and make you extra thirsty",
+    "option4": "Iron; too much turns skin green",
+    "ans": 3,
+    "definition": "While our body needs a small pinch of sodium, packaged chips and fast foods often pack far more salt than kids need."
+  },
+  {
+    "question": "How can drinking plain water after eating a sticky snack help your teeth if you cannot brush right away?",
+    "option1": "It freezes the cavity solid",
+    "option2": "It replaces toothpaste forever",
+    "option3": "It adds sugar to your gums",
+    "option4": "It rinses away leftover sugars and food bits from your mouth",
+    "ans": 4,
+    "definition": "Swishing plain water after meals washes away food particles and helps saliva neutralize tooth-harming acids."
+  },
+  {
+    "question": "Which crunchy vegetable is actually a white underground stem (tuber) rather than a sweet fruit?",
+    "option1": "Potato",
+    "option2": "Strawberry",
+    "option3": "Peach",
+    "option4": "Mango",
+    "ans": 1,
+    "definition": "Potatoes are starchy tubers packed with Vitamin C, Vitamin B6, and potassium—especially when baked with the skin on!"
+  },
+  {
+    "question": "Which dark leafy green—famous in cartoons for making muscles strong—is rich in iron, folate, and vitamins A and K?",
+    "option1": "Marshmallows",
+    "option2": "Spinach",
+    "option3": "Iceberg lettuce",
+    "option4": "White flour",
+    "ans": 2,
+    "definition": "Spinach is a nutrient powerhouse; eating it with Vitamin C (like lemon juice) helps your body absorb its plant iron even better!"
+  },
+  {
+    "question": "Which colorful tropical fruit—called the 'king of fruits' in South Asia—is rich in vitamins A and C?",
+    "option1": "Radish",
+    "option2": "Turnip",
+    "option3": "Mango",
+    "option4": "Celery",
+    "ans": 3,
+    "definition": "Sweet golden mangoes grow on trees in warm climates and burst with vitamins A, C, and fiber."
+  },
+  {
+    "question": "What is 'malnutrition'?",
+    "option1": "Washing vegetables before cooking",
+    "option2": "Drinking cold water after running",
+    "option3": "Eating too many fresh apples in one week",
+    "option4": "When a person's diet lacks the right balance of essential nutrients, vitamins, or calories to stay healthy",
+    "ans": 4,
+    "definition": "Good nutrition means getting enough—and the right variety—of healthy foods so bodies grow strong and fight illness."
+  },
+  {
+    "question": "Which healthy lunchbox drink gives both hydration and calcium without added chocolate syrup?",
+    "option1": "Plain low-fat milk (or calcium-fortified soy milk)",
+    "option2": "Grape-flavored soda",
+    "option3": "Lemon-lime energy drink",
+    "option4": "Sweetened iced tea",
+    "ans": 1,
+    "definition": "Plain milk or fortified soy milk delivers calcium, Vitamin D, and protein with no added sugars."
+  },
+  {
+    "question": "Which seeds—like chia seeds, flaxseeds, and sunflower seeds—add crunch, fiber, and healthy fats to yogurt or salads?",
+    "option1": "Rock pebbles",
+    "option2": "Edible plant seeds",
+    "option3": "Plastic beads",
+    "option4": "Candy sprinkles",
+    "ans": 2,
+    "definition": "Tiny edible seeds pack big nutrition—sunflower seeds offer Vitamin E, while chia and flaxseeds provide fiber and Omega-3s."
+  },
+  {
+    "question": "Which grain is used to make porridge, granola bars, and oatmeal cookies?",
+    "option1": "Peanuts",
+    "option2": "Almonds",
+    "option3": "Oats",
+    "option4": "Cornflakes",
+    "ans": 3,
+    "definition": "Oats contain special soluble fiber (beta-glucan) that keeps your heart happy and your tummy full all morning."
+  },
+  {
+    "question": "Why are homemade vegetable soups great for kids on chilly days?",
+    "option1": "They are made entirely of butter",
+    "option2": "They replace brushing teeth",
+    "option3": "They contain zero water",
+    "option4": "They provide warm hydration along with vitamins and fiber from veggies and broth",
+    "ans": 4,
+    "definition": "A bowl of vegetable and bean soup warms you up while sneaking in carrots, celery, tomatoes, and protein."
+  },
+  {
+    "question": "If you want a crunchy afternoon snack, which option is much healthier than greasy potato chips?",
+    "option1": "Air-popped popcorn or carrot sticks with hummus",
+    "option2": "Deep-fried cheese puffs",
+    "option3": "Salty bacon strips",
+    "option4": "Candied caramel corn",
+    "ans": 1,
+    "definition": "Air-popped popcorn is a whole grain and veggies with hummus add vitamins, fiber, and protein."
+  },
+  {
+    "question": "Which is a smarter drink choice at lunch than a sugary cola soda?",
+    "option1": "Double-sugar fruit punch",
+    "option2": "Water flavored with a fresh slice of lemon or orange",
+    "option3": "Sweetened grape soda",
+    "option4": "Chocolate syrup milk",
+    "ans": 2,
+    "definition": "Fruit-infused water tastes refreshing and crisp with zero added sugar or artificial dyes."
+  },
+  {
+    "question": "Which dessert choice gives you real fruit vitamins and calcium instead of only empty calories?",
+    "option1": "Deep-fried sugar dough",
+    "option2": "Three scoops of rainbow candy sprinkles",
+    "option3": "Plain yogurt parfait with sliced strawberries and oats",
+    "option4": "A bowl of frosting",
+    "ans": 3,
+    "definition": "A fruit and yogurt parfait tastes deliciously sweet while delivering calcium, protein, and Vitamin C."
+  },
+  {
+    "question": "What makes 'whole fruit' (like eating an apple) healthier than drinking bottled fruit juice?",
+    "option1": "Juice has too much broccoli inside",
+    "option2": "Whole fruit has extra added corn syrup",
+    "option3": "Apples have zero water",
+    "option4": "Whole fruit keeps all the natural fiber that slows sugar absorption",
+    "ans": 4,
+    "definition": "Fruit juice removes most of the pulp and fiber, while whole fruit keeps you fuller and steadies blood sugar."
+  },
+  {
+    "question": "Why do nutritionists recommend eating colorful vegetables every day rather than only taking vitamin pills?",
+    "option1": "Whole vegetables give vitamins together with fiber, water, and plant antioxidants that work best as a team",
+    "option2": "Vegetables have no calories or water",
+    "option3": "Vegetables taste like candy bars",
+    "option4": "Pills contain no minerals at all",
+    "ans": 1,
+    "definition": "Whole foods pack thousands of natural nutrients and fiber that pills cannot completely replace."
+  },
+  {
+    "question": "Which food is rich in Vitamin K, which helps your blood clot normally when you get a small scrape?",
+    "option1": "Plain table salt",
+    "option2": "Dark leafy greens like kale and spinach",
+    "option3": "White marshmallows",
+    "option4": "Clear soda",
+    "ans": 2,
+    "definition": "Vitamin K ('K' from the Danish word koagulation) helps stop bleeding from small cuts and supports strong bones."
+  },
+  {
+    "question": "Which B vitamin helps release energy from food and keeps nerves working properly?",
+    "option1": "Artificial food dye #5",
+    "option2": "Carbonated bubbles",
+    "option3": "B-complex vitamins (found in whole grains, eggs, beans, and meat)",
+    "option4": "Plastic packaging",
+    "ans": 3,
+    "definition": "The eight B vitamins act like spark plugs inside your cells, turning food into usable daily energy."
+  },
+  {
+    "question": "Which snack packs vitamin E and healthy fats to protect skin cells?",
+    "option1": "Cotton candy",
+    "option2": "Salty pretzels",
+    "option3": "Gummy bears",
+    "option4": "Sunflower seeds or almonds",
+    "ans": 4,
+    "definition": "Nuts and seeds are top sources of Vitamin E, an antioxidant that helps keep skin and cells healthy."
+  },
+  {
+    "question": "What does 'hydration' mean?",
+    "option1": "Giving your body enough water to keep organs, brain, and muscles working smoothly",
+    "option2": "Adding extra salt to French fries",
+    "option3": "Eating as fast as possible",
+    "option4": "Sleeping for 20 hours straight",
+    "ans": 1,
+    "definition": "Staying hydrated keeps your energy up, helps prevent headaches, and cools your body through sweat."
+  },
+  {
+    "question": "What is a simple sign from your body that you need to drink more water?",
+    "option1": "Growing taller overnight",
+    "option2": "Feeling thirsty, having dry lips, or noticing dark yellow urine",
+    "option3": "Seeing rainbows indoors",
+    "option4": "Having super curly hair",
+    "ans": 2,
+    "definition": "Pale straw-colored urine usually shows good hydration, whereas dark yellow signals your body wants more water."
+  },
+  {
+    "question": "Why should kids avoid drinking coffee or caffeinated energy drinks?",
+    "option1": "Coffee has too much Vitamin C",
+    "option2": "Caffeine contains too much fiber",
+    "option3": "Caffeine can disturb sleep, make hearts race, and cause jitteriness in growing kids",
+    "option4": "Caffeine turns bones into rock",
+    "ans": 3,
+    "definition": "Growing children get all the natural energy they need from balanced meals, water, and restful sleep—not caffeine."
+  },
+  {
+    "question": "Why is eating dinner together with family without screens a healthy habit?",
+    "option1": "It forces everyone to eat only dessert",
+    "option2": "It makes food lose its vitamins",
+    "option3": "It replaces drinking water",
+    "option4": "It helps you notice when you are full, enjoy food flavors, and talk with loved ones",
+    "ans": 4,
+    "definition": "Mindful eating without TV or phones helps kids listen to natural hunger and fullness signals."
+  },
+  {
+    "question": "What happens if we eat far more sugary, greasy junk food than our body needs every day while never exercising?",
+    "option1": "Extra energy is stored as excess body fat, and teeth and hearts become less healthy",
+    "option2": "Our bones double in calcium",
+    "option3": "We instantly sprout wings",
+    "option4": "Our eyesight becomes sharper",
+    "ans": 1,
+    "definition": "Balancing nutritious meals with active play keeps our heart, weight, muscles, and mood healthy."
+  },
+  {
+    "question": "How many minutes of active physical play or exercise do experts recommend kids get most days?",
+    "option1": "Zero minutes",
+    "option2": "At least 60 minutes (1 hour)",
+    "option3": "Only 2 minutes",
+    "option4": "12 hours straight",
+    "ans": 2,
+    "definition": "Getting 60 minutes of running, biking, swimming, or playing builds strong muscles, bones, and a happy heart."
+  },
+  {
+    "question": "Which part of a plant is corn—specifically sweet corn kernels?",
+    "option1": "The bark",
+    "option2": "The leaves",
+    "option3": "The seeds (a grain)",
+    "option4": "The roots",
+    "ans": 3,
+    "definition": "Each sweet corn kernel is a seed; fresh corn acts like a starchy vegetable while dried cornmeal and popcorn are whole grains!"
+  },
+  {
+    "question": "Which fermented vegetable is made by soaking cucumbers in salty vinegar brine with herbs?",
+    "option1": "Oatmeal",
+    "option2": "Raisins",
+    "option3": "Tofu",
+    "option4": "Pickles",
+    "ans": 4,
+    "definition": "Pickling preserves crisp cucumbers—and fermented pickles can even contain helpful gut bacteria."
+  },
+  {
+    "question": "From which beans is creamy protein-rich tofu made?",
+    "option1": "Soybeans",
+    "option2": "Green beans",
+    "option3": "Coffee beans",
+    "option4": "Jellybeans",
+    "ans": 1,
+    "definition": "Tofu is made by pressing curdled soy milk from soybeans into soft blocks rich in plant protein and calcium."
+  },
+  {
+    "question": "Which nut-free seed butter can kids with peanut allergies safely spread on toast?",
+    "option1": "Motor grease",
+    "option2": "Sunflower seed butter",
+    "option3": "Peanut butter",
+    "option4": "Almond butter",
+    "ans": 2,
+    "definition": "Sunflower seed butter tastes creamy and nutty while staying safe for peanut- and tree-nut-free classrooms!"
+  },
+  {
+    "question": "Why do chefs and bakers say 'whole wheat' is different from 'enriched white flour'?",
+    "option1": "White flour is made from milk",
+    "option2": "Whole wheat has no carbohydrates",
+    "option3": "Whole wheat keeps the bran and germ; white flour strips them away and adds a few vitamins back",
+    "option4": "White flour grows on apple trees",
+    "ans": 3,
+    "definition": "Look for the word '100% whole' first on bread and pasta labels to get maximum fiber and natural minerals."
+  },
+  {
+    "question": "What does 'pasteurized' on a carton of milk mean?",
+    "option1": "The milk came from pasture grass only",
+    "option2": "The milk was painted in pastel colors",
+    "option3": "Sugar was stirred into the milk",
+    "option4": "The milk was gently heated briefly to kill harmful germs before cooling",
+    "ans": 4,
+    "definition": "Named after scientist Louis Pasteur, pasteurization makes milk safe to drink while keeping its calcium and protein intact."
+  },
+  {
+    "question": "Which vitamin helps protect your gums from bleeding and was once prevented on long sea voyages by eating limes and lemons?",
+    "option1": "Vitamin C",
+    "option2": "Calcium",
+    "option3": "Vitamin K",
+    "option4": "Vitamin D",
+    "ans": 1,
+    "definition": "Centuries ago, sailors suffered from scurvy when they lacked fresh fruit; citrus fruits rich in Vitamin C cured and prevented it!"
+  },
+  {
+    "question": "Why is eating iron-rich beans together with Vitamin C-rich tomatoes or lemon juice a smart combo?",
+    "option1": "Vitamin C cancels out the protein",
+    "option2": "Vitamin C helps your body absorb plant-based iron much more easily",
+    "option3": "It removes all calories",
+    "option4": "Lemon juice turns beans into dairy",
+    "ans": 2,
+    "definition": "Pairing spinach or lentils with citrus, bell peppers, or tomatoes boosts iron absorption naturally."
+  },
+  {
+    "question": "Which red berry-like fruit actually wears its tiny crunchy seeds on the OUTSIDE instead of hidden inside?",
+    "option1": "Peach",
+    "option2": "Watermelon",
+    "option3": "Strawberry",
+    "option4": "Apple",
+    "ans": 3,
+    "definition": "A single strawberry carries around 200 tiny golden seeds (achenes) speckled across its bright red outside!"
+  },
+  {
+    "question": "Which fuzzy brown-skinned fruit is bright green inside with tiny black seeds and packs even more Vitamin C than an orange?",
+    "option1": "Coconut",
+    "option2": "Potato",
+    "option3": "Onion",
+    "option4": "Kiwi",
+    "ans": 4,
+    "definition": "Kiwifruit bursts with Vitamin C, Vitamin K, and fiber inside its fuzzy brown peel."
+  },
+  {
+    "question": "Which hard-shelled tropical fruit holds clear refreshing 'coconut water' and white meat inside?",
+    "option1": "Coconut",
+    "option2": "Avocado",
+    "option3": "Mango",
+    "option4": "Pineapple",
+    "ans": 1,
+    "definition": "Coconuts grow high on coastal palm trees and provide refreshing coconut water and rich white flesh."
+  },
+  {
+    "question": "Why do carrots, sweet potatoes, and cantaloupes all share a bright orange color?",
+    "option1": "They grow only in orange soil",
+    "option2": "They all contain a natural pigment called beta-carotene",
+    "option3": "Farmers dye them orange",
+    "option4": "They are full of cheddar cheese",
+    "ans": 2,
+    "definition": "Beta-carotene gives orange produce its sunny hue and converts into eye-protecting Vitamin A inside your body."
+  },
+  {
+    "question": "What is the sweet liquid inside flowers that bees collect to turn into honey?",
+    "option1": "Tree sap",
+    "option2": "Olive oil",
+    "option3": "Nectar",
+    "option4": "Rainwater",
+    "ans": 3,
+    "definition": "Flowers make sweet nectar to attract pollinators like bees, butterflies, and hummingbirds."
+  },
+  {
+    "question": "Why should you always store raw meat on the bottom shelf of a fridge, separate from fresh fruit?",
+    "option1": "Because meat is heaviest",
+    "option2": "To make meat freeze faster",
+    "option3": "Because fruit likes warm air",
+    "option4": "So raw meat juices never drip onto ready-to-eat foods and spread germs",
+    "ans": 4,
+    "definition": "Separating raw meat from fresh fruits and veggies prevents cross-contamination in the kitchen."
+  },
+  {
+    "question": "What is a 'portion' vs a 'serving size'?",
+    "option1": "A serving size is a standard measured amount on a label; a portion is how much you actually put on your plate",
+    "option2": "A serving size means an empty plate",
+    "option3": "They are both names for dessert",
+    "option4": "A portion is only for adults",
+    "ans": 1,
+    "definition": "Knowing both helps you notice if one bag of chips actually contains two or three servings inside."
+  },
+  {
+    "question": "Which mineral found in tiny amounts in fluoridated water and toothpaste helps harden tooth enamel against decay?",
+    "option1": "Sodium",
+    "option2": "Fluoride",
+    "option3": "Iron",
+    "option4": "Potassium",
+    "ans": 2,
+    "definition": "Fluoride strengthens tooth enamel so mouth acids have a much harder time causing cavities."
+  },
+  {
+    "question": "Which traditional South Asian yogurt drink—blended cool with water, mango, or a pinch of salt—provides calcium and probiotics?",
+    "option1": "Espresso",
+    "option2": "Energy fizz",
+    "option3": "Lassi",
+    "option4": "Root beer",
+    "ans": 3,
+    "definition": "Lassi is a refreshing yogurt-based drink popular in Pakistan and India for cooling down while getting probiotics and calcium."
+  },
+  {
+    "question": "Why is baking or roasting potato wedges with their skins on healthier than eating fast-food French fries?",
+    "option1": "Baking removes all carbohydrates",
+    "option2": "Skins contain pure chocolate",
+    "option3": "Fries have no potatoes inside",
+    "option4": "Potato skins keep extra fiber and potassium while baking uses far less oil and salt",
+    "ans": 4,
+    "definition": "Leaving the clean potato skin on adds fiber and nutrients without heavy deep-frying grease."
+  },
+  {
+    "question": "What healthy habit should you practice before bed after drinking milk or eating snacks?",
+    "option1": "Brushing your teeth thoroughly so sugars don't sit on teeth overnight",
+    "option2": "Skipping brushing until morning",
+    "option3": "Drinking sugary juice in bed",
+    "option4": "Eating one more lollipop",
+    "ans": 1,
+    "definition": "Saliva slows down while you sleep, so brushing before bed is the most important time to protect your teeth!"
+  },
+  {
+    "question": "Which vegetable family includes onions, garlic, and leeks—famous for adding tasty flavor without extra salt?",
+    "option1": "The Dairy family",
+    "option2": "The Allium family",
+    "option3": "The Grain family",
+    "option4": "The Citrus family",
+    "ans": 2,
+    "definition": "Garlic and onions belong to the allium family, adding savory flavor and helpful plant compounds to soups and curries."
+  },
+  {
+    "question": "What makes 'unsweetened' applesauce or yogurt a better choice than 'sweetened' varieties?",
+    "option1": "It contains extra food coloring",
+    "option2": "It expires in one hour",
+    "option3": "It avoids extra added table sugar or corn syrup while keeping natural flavor",
+    "option4": "It has zero fruit or milk",
+    "ans": 3,
+    "definition": "Natural apples and milk already have gentle natural sweetness without needing extra spoons of added sugar."
+  },
+  {
+    "question": "How does flossing between your teeth once a day protect your smile?",
+    "option1": "It replaces drinking water",
+    "option2": "It paints teeth bright white",
+    "option3": "It makes teeth grow softer",
+    "option4": "It removes trapped food and plaque between teeth where toothbrush bristles cannot reach",
+    "ans": 4,
+    "definition": "Flossing cleans the tight spaces between teeth and along the gumline where cavities often try to start."
+  },
+  {
+    "question": "Which snack is better for your tooth enamel between meals: crunchy celery and cheese, or sticky caramel chews?",
+    "option1": "Crunchy celery and cheese",
+    "option2": "Sour sugar gummies",
+    "option3": "Sticky caramel chews",
+    "option4": "Hard lollipops",
+    "ans": 1,
+    "definition": "Sticky candies cling to teeth for a long time, while cheese helps neutralize acids and celery massages gums."
+  },
+  {
+    "question": "How long should you scrub your hands with soap and water before preparing food?",
+    "option1": "Just 1 second",
+    "option2": "At least 20 seconds (about singing 'Happy Birthday' twice)",
+    "option3": "Only 3 seconds without soap",
+    "option4": "10 minutes straight",
+    "ans": 2,
+    "definition": "Scrubbing palms, backs of hands, fingers, and nails for 20 seconds washes away foodborne germs effectively."
+  },
+  {
+    "question": "What does a 'Use By' or 'Best Before' date on milk or yogurt cartons help you check?",
+    "option1": "Who farmed the cows",
+    "option2": "How many calories are inside",
+    "option3": "Whether the food is still fresh and safe to eat or drink",
+    "option4": "Which aisle the store uses",
+    "ans": 3,
+    "definition": "Checking dates on perishable dairy, eggs, and meat helps keep your family safe from spoiled food."
+  },
+  {
+    "question": "From which plant are French fries, mashed potatoes, and baked potatoes all made?",
+    "option1": "The sunflower",
+    "option2": "The wheat grass",
+    "option3": "The apple tree",
+    "option4": "The potato plant (underground tubers)",
+    "ans": 4,
+    "definition": "Potatoes grow underground as starchy tubers attached to the stems of leafy potato plants."
+  },
+  {
+    "question": "Where do olives—used to press olive oil—grow?",
+    "option1": "On ancient-looking evergreen olive trees in sunny regions",
+    "option2": "On underwater seaweed",
+    "option3": "Inside pumpkins",
+    "option4": "Underground like carrots",
+    "ans": 1,
+    "definition": "Olives grow on silvery-green olive trees, especially around the Mediterranean Sea."
+  },
+  {
+    "question": "Which creamy green dip popular with veggie sticks is mashed from ripe avocados, lime juice, and tomatoes?",
+    "option1": "Ketchup",
+    "option2": "Guacamole",
+    "option3": "Caramel",
+    "option4": "Mustard",
+    "ans": 2,
+    "definition": "Guacamole brings heart-healthy fats, fiber, and potassium from avocados together with bright Vitamin C from lime."
+  },
+  {
+    "question": "Which smooth Middle Eastern and Mediterranean dip is blended from protein-rich chickpeas, sesame tahini, lemon, and olive oil?",
+    "option1": "Chocolate spread",
+    "option2": "Mayonnaise",
+    "option3": "Hummus",
+    "option4": "Maple syrup",
+    "ans": 3,
+    "definition": "Hummus pairs plant protein and fiber from chickpeas with healthy olive oil—delicious with pita and carrot sticks!"
+  },
+  {
+    "question": "What grain are crispy corn tortillas and popcorn both made from?",
+    "option1": "Oats",
+    "option2": "Barley",
+    "option3": "Rye",
+    "option4": "Corn (maize)",
+    "ans": 4,
+    "definition": "Corn (maize) was first domesticated thousands of years ago in Mexico and is now grown worldwide."
+  },
+  {
+    "question": "Which tiny orange citrus fruit has an edible sweet peel and sour juicy pulp inside?",
+    "option1": "Kumquat",
+    "option2": "Watermelon",
+    "option3": "Banana",
+    "option4": "Coconut",
+    "ans": 1,
+    "definition": "Unlike oranges you peel, kumquats are eaten whole—their thin outer skin is actually the sweetest part!"
+  },
+  {
+    "question": "Why should kids eat a variety of different protein sources—like beans, fish, eggs, and nuts—across the week?",
+    "option1": "Because eating the same food twice is illegal",
+    "option2": "Each protein food brings different helpful extras like iron, Omega-3 fats, zinc, or fiber",
+    "option3": "Because protein only works on Tuesdays",
+    "option4": "So muscles forget how to grow",
+    "ans": 2,
+    "definition": "Mixing plant and animal proteins gives your body a complete toolkit of amino acids, vitamins, and healthy fats."
+  },
+  {
+    "question": "What is 'gluten' found in wheat, barley, and rye?",
+    "option1": "A sugary fruit juice",
+    "option2": "A dairy mineral",
+    "option3": "A natural plant protein that gives bread dough its stretchy, chewy texture",
+    "option4": "A type of artificial glue",
+    "ans": 3,
+    "definition": "Gluten helps pizza dough stretch and bread rise—though people with celiac disease must avoid it and eat gluten-free grains like rice or corn."
+  },
+  {
+    "question": "Which grain—used in sushi, biryani, and risotto—is naturally gluten-free?",
+    "option1": "Rye",
+    "option2": "Barley",
+    "option3": "Wheat",
+    "option4": "Rice",
+    "ans": 4,
+    "definition": "Rice, corn, oats (certified gluten-free), and quinoa do not contain wheat gluten."
+  },
+  {
+    "question": "Why do bakers add tiny living yeast cells to whole-wheat bread dough?",
+    "option1": "Yeast feeds on dough sugars and releases tiny bubbles of carbon dioxide gas that make bread fluffy and rise",
+    "option2": "To freeze the oven",
+    "option3": "To paint the crust golden brown with dye",
+    "option4": "To remove all flour",
+    "ans": 1,
+    "definition": "Those airy holes inside a slice of soft bread are pockets left behind by rising carbon dioxide bubbles!"
+  },
+  {
+    "question": "What is 'butter' churned from?",
+    "option1": "Boiled carrots",
+    "option2": "Thick milk cream shaken or churned until the fat globules clump together",
+    "option3": "Crushed yellow bananas",
+    "option4": "Melted beeswax",
+    "ans": 2,
+    "definition": "Churning dairy cream separates solid golden butterfat from liquid buttermilk."
+  },
+  {
+    "question": "Which nut-like food grows inside hard shells on tall trees and can be roasted or ground into almond butter?",
+    "option1": "Chickpeas",
+    "option2": "Carrots",
+    "option3": "Almonds (tree nuts)",
+    "option4": "Potatoes",
+    "ans": 3,
+    "definition": "Almonds grow inside fuzzy green hulls on flowering trees in spring—related to peaches and plums!"
+  },
+  {
+    "question": "What does '5-a-day' remind families to eat?",
+    "option1": "Five sodas after school",
+    "option2": "Five desserts before bed",
+    "option3": "Five bags of salty chips daily",
+    "option4": "At least five servings of colorful fruits and vegetables every day",
+    "ans": 4,
+    "definition": "Aiming for at least five varied portions of fruits and veggies daily keeps vitamins, fiber, and immunity strong."
+  },
+  {
+    "question": "Which crisp green vegetable looks like a giant watery cucumber cousin and is packed with refreshing water for salads?",
+    "option1": "Cucumber",
+    "option2": "Almond",
+    "option3": "Oatmeal",
+    "option4": "Sweet potato",
+    "ans": 1,
+    "definition": "Cucumbers are about 95% water, making them super hydrating and cool in summer salads and raita."
+  },
+  {
+    "question": "Which purple glossy vegetable—also called aubergine or brinjal—is cooked in curries, stews, and baba ganoush?",
+    "option1": "Turnip",
+    "option2": "Eggplant",
+    "option3": "Radish",
+    "option4": "Spinach",
+    "ans": 2,
+    "definition": "Eggplants grow on bushy plants like tomatoes and soak up delicious herbs and spices when roasted or simmered."
+  },
+  {
+    "question": "Which fragrant spice gives yellow turmeric milk ('golden milk') and many curries their bright warm gold color?",
+    "option1": "Mint",
+    "option2": "Vanilla",
+    "option3": "Turmeric",
+    "option4": "Cinnamon",
+    "ans": 3,
+    "definition": "Turmeric comes from an underground root (rhizome) related to ginger and contains beneficial compounds like curcumin."
+  },
+  {
+    "question": "Which spicy knobby root is brewed into soothing warm tea when you have an upset tummy or cold?",
+    "option1": "Celery",
+    "option2": "Beetroot",
+    "option3": "Turnip",
+    "option4": "Ginger",
+    "ans": 4,
+    "definition": "Ginger root has been treasured for centuries in cooking and warm herbal teas to calm nausea and warm the body."
+  },
+  {
+    "question": "Why should you avoid skipping meals and then overeating huge portions very fast late at night?",
+    "option1": "Regular balanced meals keep blood sugar steady and prevent stomach aches",
+    "option2": "Food tastes better only at midnight",
+    "option3": "Eating fast gives extra vitamins",
+    "option4": "Skipping meals doubles your energy",
+    "ans": 1,
+    "definition": "Eating steady meals and healthy snacks every few hours keeps your mood, focus, and digestion happy."
+  },
+  {
+    "question": "What makes 'frozen' vegetables like peas and corn still a super healthy choice when fresh ones aren't in season?",
+    "option1": "Ice turns peas into dairy",
+    "option2": "They are picked ripe and flash-frozen quickly, locking in nearly all their vitamins and minerals",
+    "option3": "Frozen peas are made of plastic",
+    "option4": "Freezing adds extra sugar syrup",
+    "ans": 2,
+    "definition": "Plain frozen veggies (without heavy butter sauces) are just as nutritious as fresh produce—and zero waste!"
+  },
+  {
+    "question": "Which bright red ruby-seeded fruit splits open to reveal hundreds of juicy edible seed jewels (arils) inside?",
+    "option1": "Banana",
+    "option2": "Mango",
+    "option3": "Pomegranate",
+    "option4": "Avocado",
+    "ans": 3,
+    "definition": "Pomegranate seeds burst with tart sweetness, Vitamin C, potassium, and protective antioxidants."
+  },
+  {
+    "question": "What should you do if a packed school snack lists 'May contain peanuts' and your classroom is nut-free?",
+    "option1": "Wash the peanuts off",
+    "option2": "Trade it with a friend",
+    "option3": "Hide the wrapper and eat it anyway",
+    "option4": "Leave it at home and pack a nut-free snack so classmates with allergies stay safe",
+    "ans": 4,
+    "definition": "Even trace nut dust can trigger severe allergies in sensitive classmates, so reading labels carefully protects friends."
+  },
+  {
+    "question": "Which crunchy orange-fleshed winter squash can be roasted into soup or baked into healthy muffins?",
+    "option1": "Pumpkin (or butternut squash)",
+    "option2": "Radish",
+    "option3": "Cucumber",
+    "option4": "Spinach",
+    "ans": 1,
+    "definition": "Winter squashes like pumpkin are rich in Vitamin A, fiber, and potassium—and their roasted seeds pack zinc and magnesium!"
+  },
+  {
+    "question": "What is 'whole-grain pasta' usually made from instead of refined white flour?",
+    "option1": "Gelatin",
+    "option2": "Whole-wheat semolina flour keeping the entire grain kernel",
+    "option3": "Pure butter",
+    "option4": "Crushed white sugar",
+    "ans": 2,
+    "definition": "Whole-wheat pasta gives you extra fiber, iron, and protein compared to refined white pasta."
+  },
+  {
+    "question": "Which breakfast fruit is famous for hanging in yellow 'hands' and providing potassium and quick pre-sport fuel?",
+    "option1": "Strawberry",
+    "option2": "Blueberry",
+    "option3": "Banana",
+    "option4": "Plum",
+    "ans": 3,
+    "definition": "Bananas come in their own biodegradable wrapper and pack easily into lunchboxes or sports bags!"
+  },
+  {
+    "question": "Why do dentists warn against sipping sugary fruit juice or soda slowly over many hours?",
+    "option1": "Soda turns into pure calcium",
+    "option2": "Juice strengthens cavities",
+    "option3": "Sipping slowly freezes your tongue",
+    "option4": "Constant sips bathe teeth in sugar and acid repeatedly, raising cavity risk",
+    "ans": 4,
+    "definition": "Drinking water between meals and enjoying sweet drinks only occasionally with meals protects tooth enamel."
+  },
+  {
+    "question": "Which crunchy vegetable is made of tight crisp layers that make a satisfying 'crunch' and grows in green or red heads?",
+    "option1": "Cabbage",
+    "option2": "Avocado",
+    "option3": "Banana",
+    "option4": "Mushroom",
+    "ans": 1,
+    "definition": "Green and purple cabbage are packed with Vitamin C, Vitamin K, and gut-friendly fiber."
+  },
+  {
+    "question": "Are edible mushrooms—like button or portobello mushrooms—classified as plants, animals, or fungi?",
+    "option1": "Dairy products",
+    "option2": "Fungi (counted with vegetables on your plate!)",
+    "option3": "Root fruits",
+    "option4": "Tiny underwater fish",
+    "ans": 2,
+    "definition": "Mushrooms belong to the fungus kingdom and offer B vitamins, selenium, and even Vitamin D if grown in UV light!"
+  },
+  {
+    "question": "What is 'cross-contamination' in kitchen food safety?",
+    "option1": "Mixing two kinds of fruit in a fruit salad",
+    "option2": "Putting ice cubes into water",
+    "option3": "When germs from raw meat or dirty hands accidentally transfer onto clean ready-to-eat foods or cutting boards",
+    "option4": "Baking bread next to cookies",
+    "ans": 3,
+    "definition": "Using separate cutting boards—one for raw meats and another for fresh fruits and veggies—stops germs from spreading."
+  },
+  {
+    "question": "Which refreshing dairy-free drink can give kids calcium and Vitamin D when fortified, especially if they are lactose intolerant?",
+    "option1": "Apple cider vinegar",
+    "option2": "Sparkling sugar water",
+    "option3": "Lemon-lime soda",
+    "option4": "Calcium-fortified soy milk",
+    "ans": 4,
+    "definition": "Fortified soy milk matches cow's milk closely in protein, calcium, and Vitamin D for kids who cannot drink dairy."
+  },
+  {
+    "question": "What is 'lactose'?",
+    "option1": "The natural sugar found inside milk and dairy products",
+    "option2": "An orange citrus vitamin",
+    "option3": "A type of green leafy vegetable",
+    "option4": "A crunchy whole grain",
+    "ans": 1,
+    "definition": "Some people lack enough enzyme (lactase) to digest lactose easily, so they choose yogurt, hard cheese, or lactose-free milk."
+  },
+  {
+    "question": "Which of the five main food groups does Apple belong to?",
+    "option1": "Vegetables",
+    "option2": "Fruits",
+    "option3": "Dairy",
+    "option4": "Protein Foods",
+    "ans": 2,
+    "definition": "Apple belongs to the Fruits group and provides fiber and Vitamin C."
+  },
+  {
+    "question": "Which helpful nutrients does Apple provide?",
+    "option1": "Calcium, Vitamin D, and protein",
+    "option2": "Calcium and protein",
+    "option3": "Fiber and Vitamin C",
+    "option4": "Lean protein and B vitamins",
+    "ans": 3,
+    "definition": "Eating Apple gives your body fiber and Vitamin C, which supports digestion and makes an easy crunchy snack."
+  },
+  {
+    "question": "How does eating Apple help your growing body?",
+    "option1": "Builds strong muscles and supports brain memory",
+    "option2": "Protects heart and skin health",
+    "option3": "Helps build and repair muscles without heavy fat",
+    "option4": "Supports digestion and makes an easy crunchy snack",
+    "ans": 4,
+    "definition": "Apple is packed with fiber and Vitamin C and supports digestion and makes an easy crunchy snack."
+  },
+  {
+    "question": "Where or how does Apple come to our plate?",
+    "option1": "Grows on deciduous orchard trees",
+    "option2": "Grows on large tropical trees, especially in South Asia",
+    "option3": "A sweet orange root tuber grown underground",
+    "option4": "Lens-shaped legume seeds growing inside pods",
+    "ans": 1,
+    "definition": "Apple (Fruits): grows on deciduous orchard trees."
+  },
+  {
+    "question": "Which of the five main food groups does Banana belong to?",
+    "option1": "Protein Foods",
+    "option2": "Fruits",
+    "option3": "Grains",
+    "option4": "Dairy",
+    "ans": 2,
+    "definition": "Banana belongs to the Fruits group and provides potassium and Vitamin B6."
+  },
+  {
+    "question": "Which helpful nutrients does Banana provide?",
+    "option1": "Iron, Vitamin K, and folate",
+    "option2": "Vitamin A, fiber, and potassium",
+    "option3": "Potassium and Vitamin B6",
+    "option4": "Water (over 90%) and lycopene",
+    "ans": 3,
+    "definition": "Eating Banana gives your body potassium and Vitamin B6, which fuels active muscles and provides quick natural energy."
+  },
+  {
+    "question": "How does eating Banana help your growing body?",
+    "option1": "Protects skin cells and gives crunchy snack power",
+    "option2": "Offers both lasting energy and muscle-building amino acids",
+    "option3": "Supports brain, eye, and heart health",
+    "option4": "Fuels active muscles and provides quick natural energy",
+    "ans": 4,
+    "definition": "Banana is packed with potassium and Vitamin B6 and fuels active muscles and provides quick natural energy."
+  },
+  {
+    "question": "Where or how does Banana come to our plate?",
+    "option1": "Grows in large hanging bunches on tall tropical herb plants",
+    "option2": "Edible green flower buds on thick stems",
+    "option3": "A migratory fish living in cold oceans and rivers",
+    "option4": "Whole rice kernels with their nutritious bran layer kept on",
+    "ans": 1,
+    "definition": "Banana (Fruits): grows in large hanging bunches on tall tropical herb plants."
+  },
+  {
+    "question": "Which of the five main food groups does Orange belong to?",
+    "option1": "Vegetables",
+    "option2": "Fruits",
+    "option3": "Grains",
+    "option4": "Dairy",
+    "ans": 2,
+    "definition": "Orange belongs to the Fruits group and provides Vitamin C and folate."
+  },
+  {
+    "question": "Which helpful nutrients does Orange provide?",
+    "option1": "Plant protein, iron, and fiber",
+    "option2": "Potassium and Vitamin B6",
+    "option3": "Vitamin C and folate",
+    "option4": "Calcium, Vitamin D, and protein",
+    "ans": 3,
+    "definition": "Eating Orange gives your body Vitamin C and folate, which boosts the immune system and helps heal cuts."
+  },
+  {
+    "question": "How does eating Orange help your growing body?",
+    "option1": "Offers both lasting energy and muscle-building amino acids",
+    "option2": "Gives steady morning energy and keeps you full",
+    "option3": "Fuels active muscles and provides quick natural energy",
+    "option4": "Boosts the immune system and helps heal cuts",
+    "ans": 4,
+    "definition": "Orange is packed with Vitamin C and folate and boosts the immune system and helps heal cuts."
+  },
+  {
+    "question": "Where or how does Orange come to our plate?",
+    "option1": "Grows on evergreen citrus trees in sunny climates",
+    "option2": "A sweet orange root tuber grown underground",
+    "option3": "Grows on sprawling ground vines",
+    "option4": "Grows on large tropical trees, especially in South Asia",
+    "ans": 1,
+    "definition": "Orange (Fruits): grows on evergreen citrus trees in sunny climates."
+  },
+  {
+    "question": "Which of the five main food groups does Strawberry belong to?",
+    "option1": "Protein Foods",
+    "option2": "Fruits",
+    "option3": "Vegetables",
+    "option4": "Grains",
+    "ans": 2,
+    "definition": "Strawberry belongs to the Fruits group and provides Vitamin C and antioxidants."
+  },
+  {
+    "question": "Which helpful nutrients does Strawberry provide?",
+    "option1": "Vitamin C and folate",
+    "option2": "Lean protein and B vitamins",
+    "option3": "Vitamin C and antioxidants",
+    "option4": "Fiber and Vitamin C",
+    "ans": 3,
+    "definition": "Eating Strawberry gives your body Vitamin C and antioxidants, which protects body cells and keeps gums healthy."
+  },
+  {
+    "question": "How does eating Strawberry help your growing body?",
+    "option1": "Keeps energy steady and makes creamy hummus",
+    "option2": "Supports immunity and healthy digestion",
+    "option3": "Fuels running, playing, and brainwork",
+    "option4": "Protects body cells and keeps gums healthy",
+    "ans": 4,
+    "definition": "Strawberry is packed with Vitamin C and antioxidants and protects body cells and keeps gums healthy."
+  },
+  {
+    "question": "Where or how does Strawberry come to our plate?",
+    "option1": "Grows close to the ground with tiny seeds on the outside",
+    "option2": "Grows on leafy garden vines from yellow blossoms",
+    "option3": "Harvested cereal grass seeds rolled or cut for oatmeal",
+    "option4": "Laid by hens on farms",
+    "ans": 1,
+    "definition": "Strawberry (Fruits): grows close to the ground with tiny seeds on the outside."
+  },
+  {
+    "question": "Which of the five main food groups does Mango belong to?",
+    "option1": "Grains",
+    "option2": "Fruits",
+    "option3": "Dairy",
+    "option4": "Protein Foods",
+    "ans": 2,
+    "definition": "Mango belongs to the Fruits group and provides Vitamin A and Vitamin C."
+  },
+  {
+    "question": "Which helpful nutrients does Mango provide?",
+    "option1": "Soluble dietary fiber and B vitamins",
+    "option2": "Iron, Vitamin K, and folate",
+    "option3": "Vitamin A and Vitamin C",
+    "option4": "Potassium and Vitamin B6",
+    "ans": 3,
+    "definition": "Eating Mango gives your body Vitamin A and Vitamin C, which supports sharp eyesight and glowing skin."
+  },
+  {
+    "question": "How does eating Mango help your growing body?",
+    "option1": "Supports digestion and makes an easy crunchy snack",
+    "option2": "Fuels active muscles and provides quick natural energy",
+    "option3": "Keeps energy steady and makes creamy hummus",
+    "option4": "Supports sharp eyesight and glowing skin",
+    "ans": 4,
+    "definition": "Mango is packed with Vitamin A and Vitamin C and supports sharp eyesight and glowing skin."
+  },
+  {
+    "question": "Where or how does Mango come to our plate?",
+    "option1": "Grows on large tropical trees, especially in South Asia",
+    "option2": "Grows on sprawling ground vines",
+    "option3": "An orange taproot vegetable grown underground",
+    "option4": "A migratory fish living in cold oceans and rivers",
+    "ans": 1,
+    "definition": "Mango (Fruits): grows on large tropical trees, especially in South Asia."
+  },
+  {
+    "question": "Which of the five main food groups does Watermelon belong to?",
+    "option1": "Dairy",
+    "option2": "Fruits",
+    "option3": "Protein Foods",
+    "option4": "Vegetables",
+    "ans": 2,
+    "definition": "Watermelon belongs to the Fruits group and provides water (over 90%) and lycopene."
+  },
+  {
+    "question": "Which helpful nutrients does Watermelon provide?",
+    "option1": "Calcium and protein",
+    "option2": "Lycopene and Vitamin C",
+    "option3": "Water (over 90%) and lycopene",
+    "option4": "Vitamin C and folate",
+    "ans": 3,
+    "definition": "Eating Watermelon gives your body water (over 90%) and lycopene, which keeps you cool and hydrated on hot summer days."
+  },
+  {
+    "question": "How does eating Watermelon help your growing body?",
+    "option1": "Supports sharp eyesight and glowing skin",
+    "option2": "Fuels running, playing, and brainwork",
+    "option3": "Helps build and repair muscles without heavy fat",
+    "option4": "Keeps you cool and hydrated on hot summer days",
+    "ans": 4,
+    "definition": "Watermelon is packed with water (over 90%) and lycopene and keeps you cool and hydrated on hot summer days."
+  },
+  {
+    "question": "Where or how does Watermelon come to our plate?",
+    "option1": "Grows on sprawling ground vines",
+    "option2": "Edible green flower buds on thick stems",
+    "option3": "Crafted by curdling and aging milk",
+    "option4": "Tender dark green leaves harvested above ground",
+    "ans": 1,
+    "definition": "Watermelon (Fruits): grows on sprawling ground vines."
+  },
+  {
+    "question": "Which of the five main food groups does Carrot belong to?",
+    "option1": "Protein Foods",
+    "option2": "Vegetables",
+    "option3": "Dairy",
+    "option4": "Grains",
+    "ans": 2,
+    "definition": "Carrot belongs to the Vegetables group and provides beta-carotene (Vitamin A)."
+  },
+  {
+    "question": "Which helpful nutrients does Carrot provide?",
+    "option1": "High-quality protein and choline",
+    "option2": "Carbohydrates, manganese, and fiber",
+    "option3": "Beta-carotene (Vitamin A)",
+    "option4": "Vitamin E, healthy fats, and protein",
+    "ans": 3,
+    "definition": "Eating Carrot gives your body beta-carotene (Vitamin A), which helps keep night vision and eye health strong."
+  },
+  {
+    "question": "How does eating Carrot help your growing body?",
+    "option1": "Keeps energy steady and makes creamy hummus",
+    "option2": "Helps strengthen tooth enamel and bones",
+    "option3": "Gives steady morning energy and keeps you full",
+    "option4": "Helps keep night vision and eye health strong",
+    "ans": 4,
+    "definition": "Carrot is packed with beta-carotene (Vitamin A) and helps keep night vision and eye health strong."
+  },
+  {
+    "question": "Where or how does Carrot come to our plate?",
+    "option1": "An orange taproot vegetable grown underground",
+    "option2": "Grows on leafy garden vines from yellow blossoms",
+    "option3": "Grows on bushy warm-season plants in red, yellow, orange, and green",
+    "option4": "A migratory fish living in cold oceans and rivers",
+    "ans": 1,
+    "definition": "Carrot (Vegetables): an orange taproot vegetable grown underground."
+  },
+  {
+    "question": "Which of the five main food groups does Spinach belong to?",
+    "option1": "Grains",
+    "option2": "Vegetables",
+    "option3": "Dairy",
+    "option4": "Protein Foods",
+    "ans": 2,
+    "definition": "Spinach belongs to the Vegetables group and provides iron, Vitamin K, and folate."
+  },
+  {
+    "question": "Which helpful nutrients does Spinach provide?",
+    "option1": "Calcium, Vitamin D, and protein",
+    "option2": "Vitamin C and folate",
+    "option3": "Iron, Vitamin K, and folate",
+    "option4": "Fiber, B vitamins, and energy-rich carbs",
+    "ans": 3,
+    "definition": "Eating Spinach gives your body iron, Vitamin K, and folate, which helps blood carry oxygen and supports strong bones."
+  },
+  {
+    "question": "How does eating Spinach help your growing body?",
+    "option1": "Keeps you cool and hydrated on hot summer days",
+    "option2": "Helps strengthen tooth enamel and bones",
+    "option3": "Gives steady morning energy and keeps you full",
+    "option4": "Helps blood carry oxygen and supports strong bones",
+    "ans": 4,
+    "definition": "Spinach is packed with iron, Vitamin K, and folate and helps blood carry oxygen and supports strong bones."
+  },
+  {
+    "question": "Where or how does Spinach come to our plate?",
+    "option1": "Tender dark green leaves harvested above ground",
+    "option2": "Edible green flower buds on thick stems",
+    "option3": "Grows on bushy warm-season plants in red, yellow, orange, and green",
+    "option4": "Grows on deciduous orchard trees",
+    "ans": 1,
+    "definition": "Spinach (Vegetables): tender dark green leaves harvested above ground."
+  },
+  {
+    "question": "Which of the five main food groups does Broccoli belong to?",
+    "option1": "Dairy",
+    "option2": "Vegetables",
+    "option3": "Protein Foods",
+    "option4": "Fruits",
+    "ans": 2,
+    "definition": "Broccoli belongs to the Vegetables group and provides Vitamin C, Vitamin K, and fiber."
+  },
+  {
+    "question": "Which helpful nutrients does Broccoli provide?",
+    "option1": "Vitamin C (even more than an orange!) and Vitamin A",
+    "option2": "Vitamin A, fiber, and potassium",
+    "option3": "Vitamin C, Vitamin K, and fiber",
+    "option4": "Complete plant protein and fiber",
+    "ans": 3,
+    "definition": "Eating Broccoli gives your body Vitamin C, Vitamin K, and fiber, which supports immunity and healthy digestion."
+  },
+  {
+    "question": "How does eating Broccoli help your growing body?",
+    "option1": "Powers steady focus without fast sugar crashes",
+    "option2": "Protects body cells and keeps gums healthy",
+    "option3": "Helps strengthen tooth enamel and bones",
+    "option4": "Supports immunity and healthy digestion",
+    "ans": 4,
+    "definition": "Broccoli is packed with Vitamin C, Vitamin K, and fiber and supports immunity and healthy digestion."
+  },
+  {
+    "question": "Where or how does Broccoli come to our plate?",
+    "option1": "Edible green flower buds on thick stems",
+    "option2": "Edible seeds inside hard shells on almond trees",
+    "option3": "A sweet orange root tuber grown underground",
+    "option4": "A migratory fish living in cold oceans and rivers",
+    "ans": 1,
+    "definition": "Broccoli (Vegetables): edible green flower buds on thick stems."
+  },
+  {
+    "question": "Which of the five main food groups does Sweet Potato belong to?",
+    "option1": "Protein Foods",
+    "option2": "Vegetables",
+    "option3": "Dairy",
+    "option4": "Fruits",
+    "ans": 2,
+    "definition": "Sweet Potato belongs to the Vegetables group and provides Vitamin A, fiber, and potassium."
+  },
+  {
+    "question": "Which helpful nutrients does Sweet Potato provide?",
+    "option1": "Lycopene and Vitamin C",
+    "option2": "Fiber and Vitamin C",
+    "option3": "Vitamin A, fiber, and potassium",
+    "option4": "Lean protein and B vitamins",
+    "ans": 3,
+    "definition": "Eating Sweet Potato gives your body Vitamin A, fiber, and potassium, which gives steady energy and protects eye health."
+  },
+  {
+    "question": "How does eating Sweet Potato help your growing body?",
+    "option1": "Supports digestion and makes an easy crunchy snack",
+    "option2": "Strengthens immunity and adds crunch to meals",
+    "option3": "Builds tissues and keeps digestion healthy",
+    "option4": "Gives steady energy and protects eye health",
+    "ans": 4,
+    "definition": "Sweet Potato is packed with Vitamin A, fiber, and potassium and gives steady energy and protects eye health."
+  },
+  {
+    "question": "Where or how does Sweet Potato come to our plate?",
+    "option1": "A sweet orange root tuber grown underground",
+    "option2": "Round beige legumes growing in small pods",
+    "option3": "A migratory fish living in cold oceans and rivers",
+    "option4": "Grows on sprawling ground vines",
+    "ans": 1,
+    "definition": "Sweet Potato (Vegetables): a sweet orange root tuber grown underground."
+  },
+  {
+    "question": "Which of the five main food groups does Bell Pepper belong to?",
+    "option1": "Protein Foods",
+    "option2": "Vegetables",
+    "option3": "Grains",
+    "option4": "Fruits",
+    "ans": 2,
+    "definition": "Bell Pepper belongs to the Vegetables group and provides Vitamin C (even more than an orange!) and Vitamin A."
+  },
+  {
+    "question": "Which helpful nutrients does Bell Pepper provide?",
+    "option1": "Vitamin E, healthy fats, and protein",
+    "option2": "Fiber, B vitamins, and energy-rich carbs",
+    "option3": "Vitamin C (even more than an orange!) and Vitamin A",
+    "option4": "Lean protein and B vitamins",
+    "ans": 3,
+    "definition": "Eating Bell Pepper gives your body Vitamin C (even more than an orange!) and Vitamin A, which strengthens immunity and adds crunch to meals."
+  },
+  {
+    "question": "How does eating Bell Pepper help your growing body?",
+    "option1": "Supports brain, eye, and heart health",
+    "option2": "Helps strengthen tooth enamel and bones",
+    "option3": "Boosts the immune system and helps heal cuts",
+    "option4": "Strengthens immunity and adds crunch to meals",
+    "ans": 4,
+    "definition": "Bell Pepper is packed with Vitamin C (even more than an orange!) and Vitamin A and strengthens immunity and adds crunch to meals."
+  },
+  {
+    "question": "Where or how does Bell Pepper come to our plate?",
+    "option1": "Grows on bushy warm-season plants in red, yellow, orange, and green",
+    "option2": "Grows on deciduous orchard trees",
+    "option3": "Edible green flower buds on thick stems",
+    "option4": "Lens-shaped legume seeds growing inside pods",
+    "ans": 1,
+    "definition": "Bell Pepper (Vegetables): grows on bushy warm-season plants in red, yellow, orange, and green."
+  },
+  {
+    "question": "Which of the five main food groups does Tomato belong to?",
+    "option1": "Grains",
+    "option2": "Vegetables",
+    "option3": "Dairy",
+    "option4": "Protein Foods",
+    "ans": 2,
+    "definition": "Tomato belongs to the Vegetables (botanically a fruit) group and provides lycopene and Vitamin C."
+  },
+  {
+    "question": "Which helpful nutrients does Tomato provide?",
+    "option1": "Beta-carotene (Vitamin A)",
+    "option2": "High-quality protein and choline",
+    "option3": "Lycopene and Vitamin C",
+    "option4": "Calcium, Vitamin D, and protein",
+    "ans": 3,
+    "definition": "Eating Tomato gives your body lycopene and Vitamin C, which protects heart and skin health."
+  },
+  {
+    "question": "How does eating Tomato help your growing body?",
+    "option1": "Protects skin cells and gives crunchy snack power",
+    "option2": "Supports strong bones and a happy tummy",
+    "option3": "Protects body cells and keeps gums healthy",
+    "option4": "Protects heart and skin health",
+    "ans": 4,
+    "definition": "Tomato is packed with lycopene and Vitamin C and protects heart and skin health."
+  },
+  {
+    "question": "Where or how does Tomato come to our plate?",
+    "option1": "Grows on leafy garden vines from yellow blossoms",
+    "option2": "Grows on bushy warm-season plants in red, yellow, orange, and green",
+    "option3": "Fresh dairy produced by cows, buffaloes, or goats",
+    "option4": "Laid by hens on farms",
+    "ans": 1,
+    "definition": "Tomato (Vegetables (botanically a fruit)): grows on leafy garden vines from yellow blossoms."
+  },
+  {
+    "question": "Which of the five main food groups do Oats belong to?",
+    "option1": "Fruits",
+    "option2": "Grains",
+    "option3": "Vegetables",
+    "option4": "Protein Foods",
+    "ans": 2,
+    "definition": "Oats belongs to the Grains group and provides soluble dietary fiber and B vitamins."
+  },
+  {
+    "question": "Which helpful nutrients do Oats provide?",
+    "option1": "Potassium and Vitamin B6",
+    "option2": "Vitamin A, fiber, and potassium",
+    "option3": "Soluble dietary fiber and B vitamins",
+    "option4": "Vitamin C, Vitamin K, and fiber",
+    "ans": 3,
+    "definition": "Eating Oats gives your body soluble dietary fiber and B vitamins, which gives steady morning energy and keeps you full."
+  },
+  {
+    "question": "How does eating Oats help your growing body?",
+    "option1": "Helps strengthen tooth enamel and bones",
+    "option2": "Builds strong growing bones and teeth",
+    "option3": "Builds strong muscles and supports brain memory",
+    "option4": "Gives steady morning energy and keeps you full",
+    "ans": 4,
+    "definition": "Oats are packed with soluble dietary fiber and B vitamins and gives steady morning energy and keeps you full."
+  },
+  {
+    "question": "Where or how do Oats come to our plate?",
+    "option1": "Harvested cereal grass seeds rolled or cut for oatmeal",
+    "option2": "Grows on bushy warm-season plants in red, yellow, orange, and green",
+    "option3": "Crafted by curdling and aging milk",
+    "option4": "Whole rice kernels with their nutritious bran layer kept on",
+    "ans": 1,
+    "definition": "Oats (Grains): harvested cereal grass seeds rolled or cut for oatmeal."
+  },
+  {
+    "question": "Which of the five main food groups does Brown Rice belong to?",
+    "option1": "Fruits",
+    "option2": "Grains",
+    "option3": "Vegetables",
+    "option4": "Protein Foods",
+    "ans": 2,
+    "definition": "Brown Rice belongs to the Grains group and provides carbohydrates, manganese, and fiber."
+  },
+  {
+    "question": "Which helpful nutrients does Brown Rice provide?",
+    "option1": "Lean protein and B vitamins",
+    "option2": "Lycopene and Vitamin C",
+    "option3": "Carbohydrates, manganese, and fiber",
+    "option4": "Plant protein, iron, and fiber",
+    "ans": 3,
+    "definition": "Eating Brown Rice gives your body carbohydrates, manganese, and fiber, which fuels running, playing, and brainwork."
+  },
+  {
+    "question": "How does eating Brown Rice help your growing body?",
+    "option1": "Supports digestion and makes an easy crunchy snack",
+    "option2": "Protects skin cells and gives crunchy snack power",
+    "option3": "Keeps you cool and hydrated on hot summer days",
+    "option4": "Fuels running, playing, and brainwork",
+    "ans": 4,
+    "definition": "Brown Rice is packed with carbohydrates, manganese, and fiber and fuels running, playing, and brainwork."
+  },
+  {
+    "question": "Where or how does Brown Rice come to our plate?",
+    "option1": "Whole rice kernels with their nutritious bran layer kept on",
+    "option2": "Grows on evergreen citrus trees in sunny climates",
+    "option3": "Poultry meat from farm-raised chickens",
+    "option4": "Grows on sprawling ground vines",
+    "ans": 1,
+    "definition": "Brown Rice (Grains): whole rice kernels with their nutritious bran layer kept on."
+  },
+  {
+    "question": "Which of the five main food groups does Whole-Wheat Bread belong to?",
+    "option1": "Protein Foods",
+    "option2": "Grains",
+    "option3": "Vegetables",
+    "option4": "Fruits",
+    "ans": 2,
+    "definition": "Whole-Wheat Bread belongs to the Grains group and provides fiber, B vitamins, and energy-rich carbs."
+  },
+  {
+    "question": "Which helpful nutrients does Whole-Wheat Bread provide?",
+    "option1": "Vitamin C, Vitamin K, and fiber",
+    "option2": "Complete plant protein and fiber",
+    "option3": "Fiber, B vitamins, and energy-rich carbs",
+    "option4": "Calcium, protein, and friendly probiotics",
+    "ans": 3,
+    "definition": "Eating Whole-Wheat Bread gives your body fiber, B vitamins, and energy-rich carbs, which powers steady focus without fast sugar crashes."
+  },
+  {
+    "question": "How does eating Whole-Wheat Bread help your growing body?",
+    "option1": "Helps keep night vision and eye health strong",
+    "option2": "Strengthens immunity and adds crunch to meals",
+    "option3": "Protects heart and skin health",
+    "option4": "Powers steady focus without fast sugar crashes",
+    "ans": 4,
+    "definition": "Whole-Wheat Bread is packed with fiber, B vitamins, and energy-rich carbs and powers steady focus without fast sugar crashes."
+  },
+  {
+    "question": "Where or how does Whole-Wheat Bread come to our plate?",
+    "option1": "Baked from whole wheat grains ground with bran and germ",
+    "option2": "Edible green flower buds on thick stems",
+    "option3": "A migratory fish living in cold oceans and rivers",
+    "option4": "Laid by hens on farms",
+    "ans": 1,
+    "definition": "Whole-Wheat Bread (Grains): baked from whole wheat grains ground with bran and germ."
+  },
+  {
+    "question": "Which of the five main food groups does Quinoa belong to?",
+    "option1": "Fruits",
+    "option2": "Grains",
+    "option3": "Vegetables",
+    "option4": "Protein Foods",
+    "ans": 2,
+    "definition": "Quinoa belongs to the Grains (seed) group and provides complete plant protein and fiber."
+  },
+  {
+    "question": "Which helpful nutrients does Quinoa provide?",
+    "option1": "Lycopene and Vitamin C",
+    "option2": "Fiber, B vitamins, and energy-rich carbs",
+    "option3": "Complete plant protein and fiber",
+    "option4": "Plant protein, iron, and fiber",
+    "ans": 3,
+    "definition": "Eating Quinoa gives your body complete plant protein and fiber, which offers both lasting energy and muscle-building amino acids."
+  },
+  {
+    "question": "How does eating Quinoa help your growing body?",
+    "option1": "Supports strong bones and a happy tummy",
+    "option2": "Supports sharp eyesight and glowing skin",
+    "option3": "Strengthens immunity and adds crunch to meals",
+    "option4": "Offers both lasting energy and muscle-building amino acids",
+    "ans": 4,
+    "definition": "Quinoa is packed with complete plant protein and fiber and offers both lasting energy and muscle-building amino acids."
+  },
+  {
+    "question": "Where or how does Quinoa come to our plate?",
+    "option1": "Tiny nutrient-rich seeds originally cultivated in the Andes Mountains",
+    "option2": "Grows on bushy warm-season plants in red, yellow, orange, and green",
+    "option3": "Harvested cereal grass seeds rolled or cut for oatmeal",
+    "option4": "Edible seeds inside hard shells on almond trees",
+    "ans": 1,
+    "definition": "Quinoa (Grains (seed)): tiny nutrient-rich seeds originally cultivated in the Andes Mountains."
+  },
+  {
+    "question": "Which of the five main food groups do Eggs belong to?",
+    "option1": "Fruits",
+    "option2": "Protein Foods",
+    "option3": "Dairy",
+    "option4": "Grains",
+    "ans": 2,
+    "definition": "Eggs belongs to the Protein Foods group and provides high-quality protein and choline."
+  },
+  {
+    "question": "Which helpful nutrients do Eggs provide?",
+    "option1": "Beta-carotene (Vitamin A)",
+    "option2": "Soluble dietary fiber and B vitamins",
+    "option3": "High-quality protein and choline",
+    "option4": "Vitamin A, fiber, and potassium",
+    "ans": 3,
+    "definition": "Eating Eggs gives your body high-quality protein and choline, which builds strong muscles and supports brain memory."
+  },
+  {
+    "question": "How does eating Eggs help your growing body?",
+    "option1": "Helps build and repair muscles without heavy fat",
+    "option2": "Boosts the immune system and helps heal cuts",
+    "option3": "Supports sharp eyesight and glowing skin",
+    "option4": "Builds strong muscles and supports brain memory",
+    "ans": 4,
+    "definition": "Eggs are packed with high-quality protein and choline and builds strong muscles and supports brain memory."
+  },
+  {
+    "question": "Where or how do Eggs come to our plate?",
+    "option1": "Laid by hens on farms",
+    "option2": "Whole rice kernels with their nutritious bran layer kept on",
+    "option3": "Crafted by curdling and aging milk",
+    "option4": "Lens-shaped legume seeds growing inside pods",
+    "ans": 1,
+    "definition": "Eggs (Protein Foods): laid by hens on farms."
+  },
+  {
+    "question": "Which of the five main food groups do Lentils (Daal) belong to?",
+    "option1": "Dairy",
+    "option2": "Protein Foods",
+    "option3": "Fruits",
+    "option4": "Vegetables",
+    "ans": 2,
+    "definition": "Lentils (Daal) belongs to the Protein Foods group and provides plant protein, iron, and fiber."
+  },
+  {
+    "question": "Which helpful nutrients do Lentils (Daal) provide?",
+    "option1": "Fiber and Vitamin C",
+    "option2": "Calcium, protein, and friendly probiotics",
+    "option3": "Plant protein, iron, and fiber",
+    "option4": "Complete plant protein and fiber",
+    "ans": 3,
+    "definition": "Eating Lentils (Daal) gives your body plant protein, iron, and fiber, which builds tissues and keeps digestion healthy."
+  },
+  {
+    "question": "How does eating Lentils (Daal) help your growing body?",
+    "option1": "Offers both lasting energy and muscle-building amino acids",
+    "option2": "Builds strong growing bones and teeth",
+    "option3": "Helps blood carry oxygen and supports strong bones",
+    "option4": "Builds tissues and keeps digestion healthy",
+    "ans": 4,
+    "definition": "Lentils (Daal) are packed with plant protein, iron, and fiber and builds tissues and keeps digestion healthy."
+  },
+  {
+    "question": "Where or how do Lentils (Daal) come to our plate?",
+    "option1": "Lens-shaped legume seeds growing inside pods",
+    "option2": "Crafted by curdling and aging milk",
+    "option3": "Baked from whole wheat grains ground with bran and germ",
+    "option4": "An orange taproot vegetable grown underground",
+    "ans": 1,
+    "definition": "Lentils (Daal) (Protein Foods): lens-shaped legume seeds growing inside pods."
+  },
+  {
+    "question": "Which of the five main food groups do Chickpeas belong to?",
+    "option1": "Vegetables",
+    "option2": "Protein Foods",
+    "option3": "Dairy",
+    "option4": "Fruits",
+    "ans": 2,
+    "definition": "Chickpeas belongs to the Protein Foods group and provides protein, fiber, and folate."
+  },
+  {
+    "question": "Which helpful nutrients do Chickpeas provide?",
+    "option1": "Omega-3 healthy fats, protein, and Vitamin D",
+    "option2": "Calcium, Vitamin D, and protein",
+    "option3": "Protein, fiber, and folate",
+    "option4": "Plant protein, iron, and fiber",
+    "ans": 3,
+    "definition": "Eating Chickpeas gives your body protein, fiber, and folate, which keeps energy steady and makes creamy hummus."
+  },
+  {
+    "question": "How does eating Chickpeas help your growing body?",
+    "option1": "Gives steady energy and protects eye health",
+    "option2": "Supports brain, eye, and heart health",
+    "option3": "Helps blood carry oxygen and supports strong bones",
+    "option4": "Keeps energy steady and makes creamy hummus",
+    "ans": 4,
+    "definition": "Chickpeas are packed with protein, fiber, and folate and keeps energy steady and makes creamy hummus."
+  },
+  {
+    "question": "Where or how do Chickpeas come to our plate?",
+    "option1": "Round beige legumes growing in small pods",
+    "option2": "Grows on leafy garden vines from yellow blossoms",
+    "option3": "Crafted by curdling and aging milk",
+    "option4": "Whole rice kernels with their nutritious bran layer kept on",
+    "ans": 1,
+    "definition": "Chickpeas (Protein Foods): round beige legumes growing in small pods."
+  },
+  {
+    "question": "Which of the five main food groups does Salmon belong to?",
+    "option1": "Grains",
+    "option2": "Protein Foods",
+    "option3": "Dairy",
+    "option4": "Vegetables",
+    "ans": 2,
+    "definition": "Salmon belongs to the Protein Foods group and provides Omega-3 healthy fats, protein, and Vitamin D."
+  },
+  {
+    "question": "Which helpful nutrients does Salmon provide?",
+    "option1": "Fiber and Vitamin C",
+    "option2": "Iron, Vitamin K, and folate",
+    "option3": "Omega-3 healthy fats, protein, and Vitamin D",
+    "option4": "Carbohydrates, manganese, and fiber",
+    "ans": 3,
+    "definition": "Eating Salmon gives your body Omega-3 healthy fats, protein, and Vitamin D, which supports brain, eye, and heart health."
+  },
+  {
+    "question": "How does eating Salmon help your growing body?",
+    "option1": "Protects heart and skin health",
+    "option2": "Builds strong muscles and supports brain memory",
+    "option3": "Boosts the immune system and helps heal cuts",
+    "option4": "Supports brain, eye, and heart health",
+    "ans": 4,
+    "definition": "Salmon is packed with Omega-3 healthy fats, protein, and Vitamin D and supports brain, eye, and heart health."
+  },
+  {
+    "question": "Where or how does Salmon come to our plate?",
+    "option1": "A migratory fish living in cold oceans and rivers",
+    "option2": "Edible seeds inside hard shells on almond trees",
+    "option3": "Grows on deciduous orchard trees",
+    "option4": "Round beige legumes growing in small pods",
+    "ans": 1,
+    "definition": "Salmon (Protein Foods): a migratory fish living in cold oceans and rivers."
+  },
+  {
+    "question": "Which of the five main food groups do Almonds belong to?",
+    "option1": "Fruits",
+    "option2": "Protein Foods",
+    "option3": "Vegetables",
+    "option4": "Grains",
+    "ans": 2,
+    "definition": "Almonds belongs to the Protein Foods group and provides Vitamin E, healthy fats, and protein."
+  },
+  {
+    "question": "Which helpful nutrients do Almonds provide?",
+    "option1": "Omega-3 healthy fats, protein, and Vitamin D",
+    "option2": "Vitamin C and antioxidants",
+    "option3": "Vitamin E, healthy fats, and protein",
+    "option4": "Protein, fiber, and folate",
+    "ans": 3,
+    "definition": "Eating Almonds gives your body Vitamin E, healthy fats, and protein, which protects skin cells and gives crunchy snack power."
+  },
+  {
+    "question": "How does eating Almonds help your growing body?",
+    "option1": "Gives steady energy and protects eye health",
+    "option2": "Protects heart and skin health",
+    "option3": "Protects body cells and keeps gums healthy",
+    "option4": "Protects skin cells and gives crunchy snack power",
+    "ans": 4,
+    "definition": "Almonds are packed with Vitamin E, healthy fats, and protein and protects skin cells and gives crunchy snack power."
+  },
+  {
+    "question": "Where or how do Almonds come to our plate?",
+    "option1": "Edible seeds inside hard shells on almond trees",
+    "option2": "Fresh dairy produced by cows, buffaloes, or goats",
+    "option3": "Grows on leafy garden vines from yellow blossoms",
+    "option4": "Laid by hens on farms",
+    "ans": 1,
+    "definition": "Almonds (Protein Foods): edible seeds inside hard shells on almond trees."
+  },
+  {
+    "question": "Which of the five main food groups does Chicken Breast belong to?",
+    "option1": "Vegetables",
+    "option2": "Protein Foods",
+    "option3": "Grains",
+    "option4": "Fruits",
+    "ans": 2,
+    "definition": "Chicken Breast belongs to the Protein Foods group and provides lean protein and B vitamins."
+  },
+  {
+    "question": "Which helpful nutrients does Chicken Breast provide?",
+    "option1": "Calcium and protein",
+    "option2": "Fiber, B vitamins, and energy-rich carbs",
+    "option3": "Lean protein and B vitamins",
+    "option4": "Water (over 90%) and lycopene",
+    "ans": 3,
+    "definition": "Eating Chicken Breast gives your body lean protein and B vitamins, which helps build and repair muscles without heavy fat."
+  },
+  {
+    "question": "How does eating Chicken Breast help your growing body?",
+    "option1": "Supports brain, eye, and heart health",
+    "option2": "Supports digestion and makes an easy crunchy snack",
+    "option3": "Helps keep night vision and eye health strong",
+    "option4": "Helps build and repair muscles without heavy fat",
+    "ans": 4,
+    "definition": "Chicken Breast is packed with lean protein and B vitamins and helps build and repair muscles without heavy fat."
+  },
+  {
+    "question": "Where or how does Chicken Breast come to our plate?",
+    "option1": "Poultry meat from farm-raised chickens",
+    "option2": "Grows on deciduous orchard trees",
+    "option3": "An orange taproot vegetable grown underground",
+    "option4": "Grows in large hanging bunches on tall tropical herb plants",
+    "ans": 1,
+    "definition": "Chicken Breast (Protein Foods): poultry meat from farm-raised chickens."
+  },
+  {
+    "question": "Which of the five main food groups does Milk belong to?",
+    "option1": "Vegetables",
+    "option2": "Dairy",
+    "option3": "Fruits",
+    "option4": "Protein Foods",
+    "ans": 2,
+    "definition": "Milk belongs to the Dairy group and provides calcium, Vitamin D, and protein."
+  },
+  {
+    "question": "Which helpful nutrients does Milk provide?",
+    "option1": "Fiber, B vitamins, and energy-rich carbs",
+    "option2": "Omega-3 healthy fats, protein, and Vitamin D",
+    "option3": "Calcium, Vitamin D, and protein",
+    "option4": "Beta-carotene (Vitamin A)",
+    "ans": 3,
+    "definition": "Eating Milk gives your body calcium, Vitamin D, and protein, which builds strong growing bones and teeth."
+  },
+  {
+    "question": "How does eating Milk help your growing body?",
+    "option1": "Strengthens immunity and adds crunch to meals",
+    "option2": "Protects skin cells and gives crunchy snack power",
+    "option3": "Helps build and repair muscles without heavy fat",
+    "option4": "Builds strong growing bones and teeth",
+    "ans": 4,
+    "definition": "Milk is packed with calcium, Vitamin D, and protein and builds strong growing bones and teeth."
+  },
+  {
+    "question": "Where or how does Milk come to our plate?",
+    "option1": "Fresh dairy produced by cows, buffaloes, or goats",
+    "option2": "Grows in large hanging bunches on tall tropical herb plants",
+    "option3": "Poultry meat from farm-raised chickens",
+    "option4": "Round beige legumes growing in small pods",
+    "ans": 1,
+    "definition": "Milk (Dairy): fresh dairy produced by cows, buffaloes, or goats."
+  },
+  {
+    "question": "Which of the five main food groups does Yogurt belong to?",
+    "option1": "Protein Foods",
+    "option2": "Dairy",
+    "option3": "Grains",
+    "option4": "Vegetables",
+    "ans": 2,
+    "definition": "Yogurt belongs to the Dairy group and provides calcium, protein, and friendly probiotics."
+  },
+  {
+    "question": "Which helpful nutrients does Yogurt provide?",
+    "option1": "Fiber, B vitamins, and energy-rich carbs",
+    "option2": "Carbohydrates, manganese, and fiber",
+    "option3": "Calcium, protein, and friendly probiotics",
+    "option4": "Vitamin A, fiber, and potassium",
+    "ans": 3,
+    "definition": "Eating Yogurt gives your body calcium, protein, and friendly probiotics, which supports strong bones and a happy tummy."
+  },
+  {
+    "question": "How does eating Yogurt help your growing body?",
+    "option1": "Boosts the immune system and helps heal cuts",
+    "option2": "Supports digestion and makes an easy crunchy snack",
+    "option3": "Offers both lasting energy and muscle-building amino acids",
+    "option4": "Supports strong bones and a happy tummy",
+    "ans": 4,
+    "definition": "Yogurt is packed with calcium, protein, and friendly probiotics and supports strong bones and a happy tummy."
+  },
+  {
+    "question": "Where or how does Yogurt come to our plate?",
+    "option1": "Made by fermenting milk with helpful live cultures",
+    "option2": "Fresh dairy produced by cows, buffaloes, or goats",
+    "option3": "Grows on leafy garden vines from yellow blossoms",
+    "option4": "Crafted by curdling and aging milk",
+    "ans": 1,
+    "definition": "Yogurt (Dairy): made by fermenting milk with helpful live cultures."
+  },
+  {
+    "question": "Which of the five main food groups does Cheese belong to?",
+    "option1": "Grains",
+    "option2": "Dairy",
+    "option3": "Fruits",
+    "option4": "Vegetables",
+    "ans": 2,
+    "definition": "Cheese belongs to the Dairy group and provides calcium and protein."
+  },
+  {
+    "question": "Which helpful nutrients does Cheese provide?",
+    "option1": "Vitamin C (even more than an orange!) and Vitamin A",
+    "option2": "Complete plant protein and fiber",
+    "option3": "Calcium and protein",
+    "option4": "Soluble dietary fiber and B vitamins",
+    "ans": 3,
+    "definition": "Eating Cheese gives your body calcium and protein, which helps strengthen tooth enamel and bones."
+  },
+  {
+    "question": "How does eating Cheese help your growing body?",
+    "option1": "Helps keep night vision and eye health strong",
+    "option2": "Boosts the immune system and helps heal cuts",
+    "option3": "Strengthens immunity and adds crunch to meals",
+    "option4": "Helps strengthen tooth enamel and bones",
+    "ans": 4,
+    "definition": "Cheese is packed with calcium and protein and helps strengthen tooth enamel and bones."
+  },
+  {
+    "question": "Where or how does Cheese come to our plate?",
+    "option1": "Crafted by curdling and aging milk",
+    "option2": "A sweet orange root tuber grown underground",
+    "option3": "Grows on large tropical trees, especially in South Asia",
+    "option4": "Round beige legumes growing in small pods",
+    "ans": 1,
+    "definition": "Cheese (Dairy): crafted by curdling and aging milk."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for keeping eyesight sharp (especially in dim light) and maintaining healthy skin?",
+    "option1": "Complex Carbohydrates",
+    "option2": "Vitamin A",
+    "option3": "Vitamin B12",
+    "option4": "Dietary Fiber",
+    "ans": 2,
+    "definition": "Vitamin A is vital for keeping eyesight sharp (especially in dim light) and maintaining healthy skin; great food sources include carrots, sweet potatoes, spinach, and mangoes."
+  },
+  {
+    "question": "Which job does Vitamin A perform inside your body (found in carrots, sweet potatoes, spinach, and mangoes)?",
+    "option1": "Supporting brain growth, memory, eyesight, and heart health",
+    "option2": "Carrying oxygen inside red blood cells from your lungs to muscles and brain",
+    "option3": "Keeping eyesight sharp (especially in dim light) and maintaining healthy skin",
+    "option4": "Building hard, sturdy bones and strong tooth enamel",
+    "ans": 3,
+    "definition": "Foods like carrots, sweet potatoes, spinach, and mangoes supply Vitamin A, helping with keeping eyesight sharp (especially in dim light) and maintaining healthy skin."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for turning food carbohydrates into steady energy for nerves and muscles?",
+    "option1": "Vitamin A",
+    "option2": "Dietary Fiber",
+    "option3": "Vitamin B9 (Folate)",
+    "option4": "Vitamin B1 (Thiamin)",
+    "ans": 4,
+    "definition": "Vitamin B1 (Thiamin) is vital for turning food carbohydrates into steady energy for nerves and muscles; great food sources include whole grains, oats, brown rice, and beans."
+  },
+  {
+    "question": "Which job does Vitamin B1 (Thiamin) perform inside your body (found in whole grains, oats, brown rice, and beans)?",
+    "option1": "Turning food carbohydrates into steady energy for nerves and muscles",
+    "option2": "Carrying oxygen inside red blood cells from your lungs to muscles and brain",
+    "option3": "Keeping eyesight sharp (especially in dim light) and maintaining healthy skin",
+    "option4": "Keeping your digestive tract moving smoothly and keeping you full longer",
+    "ans": 1,
+    "definition": "Foods like whole grains, oats, brown rice, and beans supply Vitamin B1 (Thiamin), helping with turning food carbohydrates into steady energy for nerves and muscles."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for helping new healthy cells and red blood cells grow?",
+    "option1": "Vitamin D",
+    "option2": "Vitamin B9 (Folate)",
+    "option3": "Complex Carbohydrates",
+    "option4": "Vitamin B12",
+    "ans": 2,
+    "definition": "Vitamin B9 (Folate) is vital for helping new healthy cells and red blood cells grow; great food sources include leafy greens, chickpeas, lentils, and oranges."
+  },
+  {
+    "question": "Which job does Vitamin B9 (Folate) perform inside your body (found in leafy greens, chickpeas, lentils, and oranges)?",
+    "option1": "Helping heart and leg muscles contract smoothly and balancing fluids",
+    "option2": "Building hard, sturdy bones and strong tooth enamel",
+    "option3": "Helping new healthy cells and red blood cells grow",
+    "option4": "Acting as an antioxidant to protect skin and body cells from damage",
+    "ans": 3,
+    "definition": "Foods like leafy greens, chickpeas, lentils, and oranges supply Vitamin B9 (Folate), helping with helping new healthy cells and red blood cells grow."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for keeping nerve signals fast and making healthy blood cells?",
+    "option1": "Vitamin B1 (Thiamin)",
+    "option2": "Zinc",
+    "option3": "Protein",
+    "option4": "Vitamin B12",
+    "ans": 4,
+    "definition": "Vitamin B12 is vital for keeping nerve signals fast and making healthy blood cells; great food sources include eggs, milk, yogurt, cheese, and fish."
+  },
+  {
+    "question": "Which job does Vitamin B12 perform inside your body (found in eggs, milk, yogurt, cheese, and fish)?",
+    "option1": "Keeping nerve signals fast and making healthy blood cells",
+    "option2": "Supplying steady, long-lasting energy for school and sports",
+    "option3": "Helping new healthy cells and red blood cells grow",
+    "option4": "Helping heart and leg muscles contract smoothly and balancing fluids",
+    "ans": 1,
+    "definition": "Foods like eggs, milk, yogurt, cheese, and fish supply Vitamin B12, helping with keeping nerve signals fast and making healthy blood cells."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for boosting immunity, healing cuts, and keeping gums healthy?",
+    "option1": "Vitamin B12",
+    "option2": "Vitamin C",
+    "option3": "Complex Carbohydrates",
+    "option4": "Vitamin B1 (Thiamin)",
+    "ans": 2,
+    "definition": "Vitamin C is vital for boosting immunity, healing cuts, and keeping gums healthy; great food sources include oranges, strawberries, kiwi, broccoli, and bell peppers."
+  },
+  {
+    "question": "Which job does Vitamin C perform inside your body (found in oranges, strawberries, kiwi, broccoli, and bell peppers)?",
+    "option1": "Helping your body absorb calcium so bones and teeth grow strong",
+    "option2": "Supporting brain growth, memory, eyesight, and heart health",
+    "option3": "Boosting immunity, healing cuts, and keeping gums healthy",
+    "option4": "Supplying steady, long-lasting energy for school and sports",
+    "ans": 3,
+    "definition": "Foods like oranges, strawberries, kiwi, broccoli, and bell peppers supply Vitamin C, helping with boosting immunity, healing cuts, and keeping gums healthy."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for helping your body absorb calcium so bones and teeth grow strong?",
+    "option1": "Zinc",
+    "option2": "Complex Carbohydrates",
+    "option3": "Vitamin B12",
+    "option4": "Vitamin D",
+    "ans": 4,
+    "definition": "Vitamin D is vital for helping your body absorb calcium so bones and teeth grow strong; great food sources include safe morning sunlight, fortified milk, and salmon."
+  },
+  {
+    "question": "Which job does Vitamin D perform inside your body (found in safe morning sunlight, fortified milk, and salmon)?",
+    "option1": "Helping your body absorb calcium so bones and teeth grow strong",
+    "option2": "Keeping your digestive tract moving smoothly and keeping you full longer",
+    "option3": "Turning food carbohydrates into steady energy for nerves and muscles",
+    "option4": "Keeping nerve signals fast and making healthy blood cells",
+    "ans": 1,
+    "definition": "Foods like safe morning sunlight, fortified milk, and salmon supply Vitamin D, helping with helping your body absorb calcium so bones and teeth grow strong."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for acting as an antioxidant to protect skin and body cells from damage?",
+    "option1": "Vitamin D",
+    "option2": "Vitamin E",
+    "option3": "Complex Carbohydrates",
+    "option4": "Vitamin B1 (Thiamin)",
+    "ans": 2,
+    "definition": "Vitamin E is vital for acting as an antioxidant to protect skin and body cells from damage; great food sources include almonds, sunflower seeds, spinach, and olive oil."
+  },
+  {
+    "question": "Which job does Vitamin E perform inside your body (found in almonds, sunflower seeds, spinach, and olive oil)?",
+    "option1": "Carrying oxygen inside red blood cells from your lungs to muscles and brain",
+    "option2": "Helping new healthy cells and red blood cells grow",
+    "option3": "Acting as an antioxidant to protect skin and body cells from damage",
+    "option4": "Helping your body absorb calcium so bones and teeth grow strong",
+    "ans": 3,
+    "definition": "Foods like almonds, sunflower seeds, spinach, and olive oil supply Vitamin E, helping with acting as an antioxidant to protect skin and body cells from damage."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for helping blood clot normally when you scrape a knee and strengthening bones?",
+    "option1": "Vitamin B12",
+    "option2": "Vitamin B9 (Folate)",
+    "option3": "Zinc",
+    "option4": "Vitamin K",
+    "ans": 4,
+    "definition": "Vitamin K is vital for helping blood clot normally when you scrape a knee and strengthening bones; great food sources include kale, spinach, broccoli, and green cabbage."
+  },
+  {
+    "question": "Which job does Vitamin K perform inside your body (found in kale, spinach, broccoli, and green cabbage)?",
+    "option1": "Helping blood clot normally when you scrape a knee and strengthening bones",
+    "option2": "Helping new healthy cells and red blood cells grow",
+    "option3": "Helping your body absorb calcium so bones and teeth grow strong",
+    "option4": "Building hard, sturdy bones and strong tooth enamel",
+    "ans": 1,
+    "definition": "Foods like kale, spinach, broccoli, and green cabbage supply Vitamin K, helping with helping blood clot normally when you scrape a knee and strengthening bones."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for building hard, sturdy bones and strong tooth enamel?",
+    "option1": "Zinc",
+    "option2": "Calcium",
+    "option3": "Vitamin B1 (Thiamin)",
+    "option4": "Vitamin D",
+    "ans": 2,
+    "definition": "Calcium is vital for building hard, sturdy bones and strong tooth enamel; great food sources include milk, yogurt, cheese, tofu, and broccoli."
+  },
+  {
+    "question": "Which job does Calcium perform inside your body (found in milk, yogurt, cheese, tofu, and broccoli)?",
+    "option1": "Helping your body absorb calcium so bones and teeth grow strong",
+    "option2": "Keeping nerve signals fast and making healthy blood cells",
+    "option3": "Building hard, sturdy bones and strong tooth enamel",
+    "option4": "Building and repairing muscles, skin, hair, and growing organs",
+    "ans": 3,
+    "definition": "Foods like milk, yogurt, cheese, tofu, and broccoli supply Calcium, helping with building hard, sturdy bones and strong tooth enamel."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for carrying oxygen inside red blood cells from your lungs to muscles and brain?",
+    "option1": "Complex Carbohydrates",
+    "option2": "Vitamin B12",
+    "option3": "Zinc",
+    "option4": "Iron",
+    "ans": 4,
+    "definition": "Iron is vital for carrying oxygen inside red blood cells from your lungs to muscles and brain; great food sources include lentils, spinach, lean meat, and fortified cereal."
+  },
+  {
+    "question": "Which job does Iron perform inside your body (found in lentils, spinach, lean meat, and fortified cereal)?",
+    "option1": "Carrying oxygen inside red blood cells from your lungs to muscles and brain",
+    "option2": "Keeping eyesight sharp (especially in dim light) and maintaining healthy skin",
+    "option3": "Turning food carbohydrates into steady energy for nerves and muscles",
+    "option4": "Helping heart and leg muscles contract smoothly and balancing fluids",
+    "ans": 1,
+    "definition": "Foods like lentils, spinach, lean meat, and fortified cereal supply Iron, helping with carrying oxygen inside red blood cells from your lungs to muscles and brain."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for helping heart and leg muscles contract smoothly and balancing fluids?",
+    "option1": "Calcium",
+    "option2": "Potassium",
+    "option3": "Protein",
+    "option4": "Vitamin A",
+    "ans": 2,
+    "definition": "Potassium is vital for helping heart and leg muscles contract smoothly and balancing fluids; great food sources include bananas, potatoes, cantaloupe, and beans."
+  },
+  {
+    "question": "Which job does Potassium perform inside your body (found in bananas, potatoes, cantaloupe, and beans)?",
+    "option1": "Supporting brain growth, memory, eyesight, and heart health",
+    "option2": "Keeping eyesight sharp (especially in dim light) and maintaining healthy skin",
+    "option3": "Helping heart and leg muscles contract smoothly and balancing fluids",
+    "option4": "Keeping nerve signals fast and making healthy blood cells",
+    "ans": 3,
+    "definition": "Foods like bananas, potatoes, cantaloupe, and beans supply Potassium, helping with helping heart and leg muscles contract smoothly and balancing fluids."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for helping wounds heal and supporting your immune system and sense of taste?",
+    "option1": "Complex Carbohydrates",
+    "option2": "Vitamin K",
+    "option3": "Dietary Fiber",
+    "option4": "Zinc",
+    "ans": 4,
+    "definition": "Zinc is vital for helping wounds heal and supporting your immune system and sense of taste; great food sources include pumpkin seeds, beans, nuts, eggs, and whole grains."
+  },
+  {
+    "question": "Which job does Zinc perform inside your body (found in pumpkin seeds, beans, nuts, eggs, and whole grains)?",
+    "option1": "Helping wounds heal and supporting your immune system and sense of taste",
+    "option2": "Carrying oxygen inside red blood cells from your lungs to muscles and brain",
+    "option3": "Acting as an antioxidant to protect skin and body cells from damage",
+    "option4": "Helping new healthy cells and red blood cells grow",
+    "ans": 1,
+    "definition": "Foods like pumpkin seeds, beans, nuts, eggs, and whole grains supply Zinc, helping with helping wounds heal and supporting your immune system and sense of taste."
+  },
+  {
+    "question": "Which essential nutrient is mainly responsible for keeping your digestive tract moving smoothly and keeping you full longer?",
+    "option1": "Omega-3 Fatty Acids",
+    "option2": "Dietary Fiber",
+    "option3": "Vitamin B1 (Thiamin)",
+    "option4": "Vitamin C",
+    "ans": 2,
+    "definition": "Dietary Fiber is vital for keeping your digestive tract moving smoothly and keeping you full longer; great food sources include oats, apples with peel, berries, beans, and broccoli."
+  }
+]

@@ -1,0 +1,2342 @@
+[
+  {
+    "question": "What does the idiom \"a piece of cake\" mean?",
+    "option1": "a messy kitchen",
+    "option2": "something very easy to do",
+    "option3": "something too hard",
+    "option4": "a slice of birthday cake",
+    "ans": 2,
+    "definition": "If a test is 'a piece of cake', it means it was super easy!"
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"break a leg\"?",
+    "option1": "quit the show",
+    "option2": "run very fast",
+    "option3": "fall down and get hurt",
+    "option4": "good luck!",
+    "ans": 4,
+    "definition": "Before a play or performance, people say 'break a leg' to wish good luck."
+  },
+  {
+    "question": "What does the idiom \"under the weather\" mean?",
+    "option1": "checking the forecast",
+    "option2": "standing in the rain",
+    "option3": "flying in a plane",
+    "option4": "feeling slightly sick",
+    "ans": 4,
+    "definition": "Being 'under the weather' means feeling unwell or tired."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"once in a blue moon\"?",
+    "option1": "every single night",
+    "option2": "twice a week",
+    "option3": "only during winter",
+    "option4": "very rarely",
+    "ans": 4,
+    "definition": "'Once in a blue moon' means something hardly ever happens."
+  },
+  {
+    "question": "What does the idiom \"spill the beans\" mean?",
+    "option1": "drop food on the floor",
+    "option2": "cook dinner",
+    "option3": "accidentally tell a secret",
+    "option4": "plant a garden",
+    "ans": 3,
+    "definition": "To 'spill the beans' is to give away a surprise or secret."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"let the cat out of the bag\"?",
+    "option1": "chase a mouse",
+    "option2": "reveal a secret",
+    "option3": "open the front door",
+    "option4": "adopt a new pet",
+    "ans": 2,
+    "definition": "Letting the cat out of the bag means letting a secret slip out."
+  },
+  {
+    "question": "What does the idiom \"raining cats and dogs\" mean?",
+    "option1": "a sunny afternoon",
+    "option2": "raining very heavily",
+    "option3": "a gentle drizzle",
+    "option4": "pets falling from clouds",
+    "ans": 2,
+    "definition": "'Raining cats and dogs' describes a huge, pouring rainstorm."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"hit the hay\"?",
+    "option1": "punch a haystack",
+    "option2": "go to bed and sleep",
+    "option3": "mow the lawn",
+    "option4": "feed the horses",
+    "ans": 2,
+    "definition": "'Hit the hay' (or 'hit the sack') means it's time to go to sleep."
+  },
+  {
+    "question": "What does the idiom \"bite off more than you can chew\" mean?",
+    "option1": "take giant bites of food",
+    "option2": "take on a task that is too big",
+    "option3": "brush your teeth",
+    "option4": "eat dessert first",
+    "ans": 2,
+    "definition": "You 'bite off more than you can chew' when you promise more work than you can handle."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"butterflies in your stomach\"?",
+    "option1": "feeling nervous or excited",
+    "option2": "swallowing insects",
+    "option3": "catching bugs outside",
+    "option4": "being very hungry",
+    "ans": 1,
+    "definition": "That fluttery feeling before a big race or speech is called 'butterflies in your stomach'."
+  },
+  {
+    "question": "What does the idiom \"hold your horses\" mean?",
+    "option1": "ride faster",
+    "option2": "slow down and be patient",
+    "option3": "grab a horse's reins",
+    "option4": "clean the barn",
+    "ans": 2,
+    "definition": "'Hold your horses' is a playful way to say 'wait a moment'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"cost an arm and a leg\"?",
+    "option1": "be very expensive",
+    "option2": "be completely free",
+    "option3": "hurt your elbow",
+    "option4": "fit in your pocket",
+    "ans": 1,
+    "definition": "Something that 'costs an arm and a leg' has a very high price."
+  },
+  {
+    "question": "What does the idiom \"on cloud nine\" mean?",
+    "option1": "extremely happy",
+    "option2": "floating in an airplane",
+    "option3": "feeling gloomy",
+    "option4": "counting raindrops",
+    "ans": 1,
+    "definition": "Being 'on cloud nine' means feeling overjoyed."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"over the moon\"?",
+    "option1": "delighted and thrilled",
+    "option2": "traveling in a rocket",
+    "option3": "staying up late",
+    "option4": "feeling disappointed",
+    "ans": 1,
+    "definition": "If you are 'over the moon' about good news, you are super happy."
+  },
+  {
+    "question": "What does the idiom \"cold feet\" mean?",
+    "option1": "nervousness before doing something big",
+    "option2": "walking in snow",
+    "option3": "running barefoot",
+    "option4": "forgetting your socks",
+    "ans": 1,
+    "definition": "Getting 'cold feet' means suddenly feeling too nervous to go through with a plan."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"break the ice\"?",
+    "option1": "smash frozen cubes",
+    "option2": "go ice skating",
+    "option3": "spill cold water",
+    "option4": "start a friendly conversation to make people comfortable",
+    "ans": 4,
+    "definition": "Games and jokes help 'break the ice' when meeting new people."
+  },
+  {
+    "question": "What does the idiom \"see eye to eye\" mean?",
+    "option1": "wear matching glasses",
+    "option2": "stare at each other",
+    "option3": "measure heights",
+    "option4": "agree completely with someone",
+    "ans": 4,
+    "definition": "When two friends 'see eye to eye', they share the same opinion."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"barking up the wrong tree\"?",
+    "option1": "training a puppy",
+    "option2": "climbing an oak tree",
+    "option3": "looking in the wrong place or blaming the wrong person",
+    "option4": "chasing squirrels",
+    "ans": 3,
+    "definition": "'Barking up the wrong tree' comes from hunting dogs barking at an empty tree."
+  },
+  {
+    "question": "What does the idiom \"beat around the bush\" mean?",
+    "option1": "search for berries",
+    "option2": "hit a drum",
+    "option3": "trim the garden hedges",
+    "option4": "avoid getting straight to the point",
+    "ans": 4,
+    "definition": "Instead of beating around the bush, say what you mean directly!"
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"burn the midnight oil\"?",
+    "option1": "light a campfire",
+    "option2": "wake up at dawn",
+    "option3": "waste electricity",
+    "option4": "stay up late working or studying",
+    "ans": 4,
+    "definition": "'Burn the midnight oil' comes from old oil lamps used for late-night studying."
+  },
+  {
+    "question": "What does the idiom \"cut corners\" mean?",
+    "option1": "do something quickly by skipping important steps",
+    "option2": "bake square brownies",
+    "option3": "trim paper shapes",
+    "option4": "turn sharply on a bike",
+    "ans": 1,
+    "definition": "Cutting corners makes work sloppy because important steps were skipped."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"hit the nail on the head\"?",
+    "option1": "hurt your thumb",
+    "option2": "say or guess the exact right answer",
+    "option3": "use a hammer carefully",
+    "option4": "miss the target",
+    "ans": 2,
+    "definition": "Hitting the nail on the head means getting something 100% right."
+  },
+  {
+    "question": "What does the idiom \"pull someone's leg\" mean?",
+    "option1": "give someone a tug",
+    "option2": "stretch before running",
+    "option3": "playfully tease or joke with someone",
+    "option4": "trip a friend",
+    "ans": 3,
+    "definition": "If someone is 'pulling your leg', they are joking with you."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"sit on the fence\"?",
+    "option1": "climb a wooden gate",
+    "option2": "watch sheep",
+    "option3": "refuse to choose sides or make a decision",
+    "option4": "rest after gardening",
+    "ans": 3,
+    "definition": "Sitting on the fence means not picking either side yet."
+  },
+  {
+    "question": "What does the idiom \"cry over spilled milk\" mean?",
+    "option1": "stay upset about a mistake you cannot change",
+    "option2": "pour another glass",
+    "option3": "clean up the kitchen",
+    "option4": "bake cookies",
+    "ans": 1,
+    "definition": "Don't cry over spilled milk—learn from the mistake and move on!"
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"add fuel to the fire\"?",
+    "option1": "build a cozy campfire",
+    "option2": "make a bad situation or argument worse",
+    "option3": "put out flames",
+    "option4": "cook dinner",
+    "ans": 2,
+    "definition": "Adding fuel to the fire makes a small problem grow bigger."
+  },
+  {
+    "question": "What does the idiom \"all ears\" mean?",
+    "option1": "wearing earmuffs",
+    "option2": "having giant ears",
+    "option3": "ignoring everyone",
+    "option4": "listening very closely and eagerly",
+    "ans": 4,
+    "definition": "Saying 'I'm all ears!' means you are ready to listen carefully."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"apple of my eye\"?",
+    "option1": "a speck of dust",
+    "option2": "a fruit in a pie",
+    "option3": "a green eye color",
+    "option4": "someone you love and treasure very much",
+    "ans": 4,
+    "definition": "Parents often call a cherished child 'the apple of my eye'."
+  },
+  {
+    "question": "What does the idiom \"back to the drawing board\" mean?",
+    "option1": "hang up a painting",
+    "option2": "buy new markers",
+    "option3": "erase the chalkboard",
+    "option4": "start a plan all over again from the beginning",
+    "ans": 4,
+    "definition": "When an idea fails, you go 'back to the drawing board' to design a new one."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"the ball is in your court\"?",
+    "option1": "play tennis indoors",
+    "option2": "clean the gym",
+    "option3": "it is your turn to decide or act next",
+    "option4": "kick a soccer ball",
+    "ans": 3,
+    "definition": "When 'the ball is in your court', everyone is waiting for your next move."
+  },
+  {
+    "question": "What does the idiom \"blessing in disguise\" mean?",
+    "option1": "something that seems bad at first but turns out good",
+    "option2": "a Halloween costume",
+    "option3": "a hidden prize",
+    "option4": "a sunny picnic",
+    "ans": 1,
+    "definition": "Missing a bus and then meeting an old friend at the stop is a 'blessing in disguise'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"by the book\"?",
+    "option1": "writing a story",
+    "option2": "following every rule strictly",
+    "option3": "sitting near a library",
+    "option4": "reading quietly",
+    "ans": 2,
+    "definition": "Doing something 'by the book' means following all the rules properly."
+  },
+  {
+    "question": "What does the idiom \"call it a day\" mean?",
+    "option1": "shout out loud",
+    "option2": "stop working for the rest of the day",
+    "option3": "check the calendar",
+    "option4": "start a project",
+    "ans": 2,
+    "definition": "When you've finished enough work, you can 'call it a day'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"cool as a cucumber\"?",
+    "option1": "very calm and relaxed even under pressure",
+    "option2": "eating a salad",
+    "option3": "chilled in a fridge",
+    "option4": "shivering in winter",
+    "ans": 1,
+    "definition": "Someone 'cool as a cucumber' stays calm without panicking."
+  },
+  {
+    "question": "What does the idiom \"couch potato\" mean?",
+    "option1": "someone who sits watching TV or screens all day",
+    "option2": "a snack on a sofa",
+    "option3": "a soft cushion",
+    "option4": "a vegetable garden",
+    "ans": 1,
+    "definition": "A 'couch potato' spends too much time sitting instead of being active."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"cry wolf\"?",
+    "option1": "howl at the moon",
+    "option2": "protect sheep",
+    "option3": "read a fable",
+    "option4": "give a false alarm when nothing is wrong",
+    "ans": 4,
+    "definition": "From Aesop's fable: if you cry wolf too often, nobody believes you when real danger comes!"
+  },
+  {
+    "question": "What does the idiom \"down to earth\" mean?",
+    "option1": "landing a plane",
+    "option2": "lying on the grass",
+    "option3": "digging a hole",
+    "option4": "practical, sensible, and friendly",
+    "ans": 4,
+    "definition": "A 'down-to-earth' person is kind, honest, and easy to talk to."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"a drop in the bucket\"?",
+    "option1": "a leaking faucet",
+    "option2": "a water balloon",
+    "option3": "a full swimming pool",
+    "option4": "a tiny amount compared to what is needed",
+    "ans": 4,
+    "definition": "One dollar toward a million-dollar building is just 'a drop in the bucket'."
+  },
+  {
+    "question": "What does the idiom \"elephant in the room\" mean?",
+    "option1": "a giant stuffed toy",
+    "option2": "a circus at school",
+    "option3": "an obvious big problem nobody wants to talk about",
+    "option4": "a loud sneeze",
+    "ans": 3,
+    "definition": "The 'elephant in the room' is an issue everyone notices but avoids mentioning."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"every cloud has a silver lining\"?",
+    "option1": "something good can come out of a bad situation",
+    "option2": "carry an umbrella",
+    "option3": "storm clouds contain silver",
+    "option4": "rain is always shiny",
+    "ans": 1,
+    "definition": "Even on tough days, look for the bright side—'every cloud has a silver lining'."
+  },
+  {
+    "question": "What does the idiom \"face the music\" mean?",
+    "option1": "turn up the radio",
+    "option2": "play the drums",
+    "option3": "accept the consequences of your actions",
+    "option4": "listen to a concert",
+    "ans": 3,
+    "definition": "To 'face the music' is to own up bravely when you've made a mistake."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"feel blue\"?",
+    "option1": "wear denim jeans",
+    "option2": "feel sad or down",
+    "option3": "paint your hands blue",
+    "option4": "look at the sky",
+    "ans": 2,
+    "definition": "Feeling 'blue' is an idiom for feeling a bit sad."
+  },
+  {
+    "question": "What does the idiom \"fish out of water\" mean?",
+    "option1": "swimming in a pool",
+    "option2": "feeling awkward or out of place",
+    "option3": "going fishing",
+    "option4": "cooking seafood",
+    "ans": 2,
+    "definition": "Starting at a brand-new school can make you feel like a 'fish out of water' at first."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"fit as a fiddle\"?",
+    "option1": "in great physical health",
+    "option2": "wearing tight shoes",
+    "option3": "playing the violin",
+    "option4": "singing loudly",
+    "ans": 1,
+    "definition": "'Fit as a fiddle' means strong, healthy, and full of energy."
+  },
+  {
+    "question": "What does the idiom \"food for thought\" mean?",
+    "option1": "eating brain food",
+    "option2": "an idea worth thinking carefully about",
+    "option3": "packing school lunch",
+    "option4": "shopping for groceries",
+    "ans": 2,
+    "definition": "A wise question gives you 'food for thought'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"get out of hand\"?",
+    "option1": "wave goodbye",
+    "option2": "drop your pencil",
+    "option3": "wash your palms",
+    "option4": "become messy or out of control",
+    "ans": 4,
+    "definition": "When a playful pillow fight 'gets out of hand', things start breaking."
+  },
+  {
+    "question": "What does the idiom \"give someone the cold shoulder\" mean?",
+    "option1": "share an ice pack",
+    "option2": "hug a friend",
+    "option3": "deliberately ignore someone",
+    "option4": "wear a winter coat",
+    "ans": 3,
+    "definition": "Giving the 'cold shoulder' means being unfriendly and ignoring someone."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"give someone a hand\"?",
+    "option1": "draw a handprint",
+    "option2": "shake hands",
+    "option3": "help someone out",
+    "option4": "clap loudly",
+    "ans": 3,
+    "definition": "Asking 'Can you give me a hand?' means asking for help."
+  },
+  {
+    "question": "What does the idiom \"go the extra mile\" mean?",
+    "option1": "measure distance",
+    "option2": "put in extra effort beyond what is asked",
+    "option3": "drive past your house",
+    "option4": "run a marathon",
+    "ans": 2,
+    "definition": "Helping clean up after you finish your own chores is 'going the extra mile'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"have a green thumb\"?",
+    "option1": "be very good at growing plants and gardens",
+    "option2": "get paint on your fingers",
+    "option3": "wear garden gloves",
+    "option4": "eat green veggies",
+    "ans": 1,
+    "definition": "Anyone with a 'green thumb' seems to make every plant grow happily."
+  },
+  {
+    "question": "What does the idiom \"hang in there\" mean?",
+    "option1": "climb a monkey bar",
+    "option2": "take a long nap",
+    "option3": "keep trying and don't give up",
+    "option4": "hang up your coat",
+    "ans": 3,
+    "definition": "'Hang in there!' encourages a friend to stay strong through a tough task."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"heart of gold\"?",
+    "option1": "a very kind, caring, and generous nature",
+    "option2": "a heavy statue",
+    "option3": "a pirate treasure",
+    "option4": "a shiny necklace",
+    "ans": 1,
+    "definition": "Someone with a 'heart of gold' always looks out for others."
+  },
+  {
+    "question": "What does the idiom \"head in the clouds\" mean?",
+    "option1": "flying in a jet",
+    "option2": "standing on a mountain",
+    "option3": "daydreaming and not paying attention",
+    "option4": "wearing a tall hat",
+    "ans": 3,
+    "definition": "If your 'head is in the clouds' during class, your mind is wandering."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"hit the books\"?",
+    "option1": "start studying hard",
+    "option2": "knock books off a shelf",
+    "option3": "return library books",
+    "option4": "cover notebooks",
+    "ans": 1,
+    "definition": "Before a big quiz, students 'hit the books' to review."
+  },
+  {
+    "question": "What does the idiom \"hit the road\" mean?",
+    "option1": "walk barefoot",
+    "option2": "draw a street map",
+    "option3": "dig up pavement",
+    "option4": "begin a trip or leave",
+    "ans": 4,
+    "definition": "Packing the car and saying 'Let's hit the road!' means starting the journey."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"in a nutshell\"?",
+    "option1": "baking snacks",
+    "option2": "hiding inside a walnut",
+    "option3": "cracking shells",
+    "option4": "explained briefly in just a few words",
+    "ans": 4,
+    "definition": "Telling a long movie plot 'in a nutshell' means giving a quick summary."
+  },
+  {
+    "question": "What does the idiom \"in hot water\" mean?",
+    "option1": "in trouble",
+    "option2": "taking a warm bath",
+    "option3": "boiling pasta",
+    "option4": "swimming in summer",
+    "ans": 1,
+    "definition": "Breaking a neighbor's window with a baseball can land you 'in hot water'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"in the same boat\"?",
+    "option1": "wearing life jackets",
+    "option2": "facing the same problem or situation together",
+    "option3": "going canoeing",
+    "option4": "building a raft",
+    "ans": 2,
+    "definition": "When the whole class has a surprise quiz, everyone is 'in the same boat'."
+  },
+  {
+    "question": "What does the idiom \"keep an eye on\" mean?",
+    "option1": "close your eyes",
+    "option2": "blink quickly",
+    "option3": "wear glasses",
+    "option4": "watch carefully",
+    "ans": 4,
+    "definition": "Can you 'keep an eye on' the cookies so they don't burn?"
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"keep your chin up\"?",
+    "option1": "stretch your neck",
+    "option2": "stand on tiptoes",
+    "option3": "look at the ceiling",
+    "option4": "stay cheerful and hopeful during tough times",
+    "ans": 4,
+    "definition": "'Keep your chin up' reminds you not to get discouraged."
+  },
+  {
+    "question": "What does the idiom \"keep your fingers crossed\" mean?",
+    "option1": "count to ten",
+    "option2": "hope for good luck",
+    "option3": "tie shoelaces",
+    "option4": "play a hand game",
+    "ans": 2,
+    "definition": "We 'keep our fingers crossed' when we really hope something goes well."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"kill two birds with one stone\"?",
+    "option1": "feed wild birds",
+    "option2": "get two tasks done with a single action",
+    "option3": "throw pebbles outside",
+    "option4": "build a birdhouse",
+    "ans": 2,
+    "definition": "Walking the dog while mailing a letter 'kills two birds with one stone'."
+  },
+  {
+    "question": "What does the idiom \"know the ropes\" mean?",
+    "option1": "jump rope",
+    "option2": "understand how a job or activity works",
+    "option3": "climb a gym rope",
+    "option4": "tie sailor knots",
+    "ans": 2,
+    "definition": "After a few weeks at a new club, you 'know the ropes'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"the last straw\"?",
+    "option1": "building a nest",
+    "option2": "sweeping a barn",
+    "option3": "drinking lemonade",
+    "option4": "one final small problem that makes you lose patience",
+    "ans": 4,
+    "definition": "One last messy spill after a long day can be 'the last straw'."
+  },
+  {
+    "question": "What does the idiom \"lend an ear\" mean?",
+    "option1": "cover your ears",
+    "option2": "borrow headphones",
+    "option3": "whisper a secret",
+    "option4": "listen kindly to someone",
+    "ans": 4,
+    "definition": "Good friends 'lend an ear' when you need to talk."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"light at the end of the tunnel\"?",
+    "option1": "a train headlight",
+    "option2": "a dark cave",
+    "option3": "a sign that a hard time is almost over",
+    "option4": "a flashlight battery",
+    "ans": 3,
+    "definition": "Finishing the last math problem gives you 'light at the end of the tunnel'."
+  },
+  {
+    "question": "What does the idiom \"the lion's share\" mean?",
+    "option1": "a furry mane",
+    "option2": "a loud roar",
+    "option3": "the biggest part of something",
+    "option4": "a zoo ticket",
+    "ans": 3,
+    "definition": "'The lion's share' means taking or getting the largest portion."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"miss the boat\"?",
+    "option1": "sail a canoe",
+    "option2": "miss out on a good chance by being too late",
+    "option3": "swim to an island",
+    "option4": "forget your ticket",
+    "ans": 2,
+    "definition": "Waiting too long to sign up for art club can make you 'miss the boat'."
+  },
+  {
+    "question": "What does the idiom \"music to my ears\" mean?",
+    "option1": "humming a tune",
+    "option2": "listening to a flute",
+    "option3": "wonderful news you are happy to hear",
+    "option4": "turning up the volume",
+    "ans": 3,
+    "definition": "Hearing 'No homework tonight!' is 'music to my ears'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"needle in a haystack\"?",
+    "option1": "raking leaves",
+    "option2": "sewing clothes",
+    "option3": "something nearly impossible to find",
+    "option4": "feeding cows",
+    "ans": 3,
+    "definition": "Finding one lost contact lens in tall grass is like finding a 'needle in a haystack'."
+  },
+  {
+    "question": "What does the idiom \"night owl\" mean?",
+    "option1": "a bird in a tree",
+    "option2": "an early riser",
+    "option3": "someone who likes staying awake late at night",
+    "option4": "a sleepy kitten",
+    "ans": 3,
+    "definition": "A 'night owl' has the most energy in the evening, unlike an 'early bird'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"on pins and needles\"?",
+    "option1": "balancing blocks",
+    "option2": "feeling very nervous or excited while waiting",
+    "option3": "walking on gravel",
+    "option4": "sewing a quilt",
+    "ans": 2,
+    "definition": "Waiting to hear the contest winner puts everyone 'on pins and needles'."
+  },
+  {
+    "question": "What does the idiom \"on the ball\" mean?",
+    "option1": "alert, quick, and doing a great job",
+    "option2": "bouncing a basketball",
+    "option3": "balancing on a soccer ball",
+    "option4": "rolling downhill",
+    "ans": 1,
+    "definition": "Someone 'on the ball' catches mistakes quickly and gets things done."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"on thin ice\"?",
+    "option1": "drinking cold water",
+    "option2": "ice skating in winter",
+    "option3": "in a risky situation where one more mistake causes trouble",
+    "option4": "slipping on frost",
+    "ans": 3,
+    "definition": "Arguing after already getting two warnings puts you 'on thin ice'."
+  },
+  {
+    "question": "What does the idiom \"out of the blue\" mean?",
+    "option1": "looking at clouds",
+    "option2": "painting the sky",
+    "option3": "happening suddenly and unexpectedly",
+    "option4": "diving into a pool",
+    "ans": 3,
+    "definition": "A surprise visit from an old friend arrives 'out of the blue'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"out of the woods\"?",
+    "option1": "chopping firewood",
+    "option2": "camping overnight",
+    "option3": "hiking to a meadow",
+    "option4": "past the worst part of a problem or danger",
+    "ans": 4,
+    "definition": "Once the fever breaks, the patient is 'out of the woods'."
+  },
+  {
+    "question": "What does the idiom \"pass with flying colors\" mean?",
+    "option1": "paint rainbow flags",
+    "option2": "wave colorful ribbons",
+    "option3": "succeed easily with a very high score",
+    "option4": "run past art class",
+    "ans": 3,
+    "definition": "Studying well helps you 'pass with flying colors'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"penny for your thoughts\"?",
+    "option1": "counting change",
+    "option2": "buying a notebook",
+    "option3": "saving coins",
+    "option4": "a friendly way to ask what someone is thinking",
+    "ans": 4,
+    "definition": "If a friend looks deep in thought, ask 'A penny for your thoughts?'"
+  },
+  {
+    "question": "What does the idiom \"play it by ear\" mean?",
+    "option1": "decide what to do as things happen instead of planning ahead",
+    "option2": "whisper quietly",
+    "option3": "listen to music",
+    "option4": "learn piano without sheet music",
+    "ans": 1,
+    "definition": "If we don't make a strict schedule, we can 'play it by ear'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"put all your eggs in one basket\"?",
+    "option1": "bake a giant omelet",
+    "option2": "shop at a farm",
+    "option3": "paint Easter eggs",
+    "option4": "risk everything on just one single plan",
+    "ans": 4,
+    "definition": "If one basket drops, every egg breaks—so keep backup plans!"
+  },
+  {
+    "question": "What does the idiom \"put your thinking cap on\" mean?",
+    "option1": "wear a funny hat",
+    "option2": "focus and think hard to solve a problem",
+    "option3": "draw a crown",
+    "option4": "buy a winter beanie",
+    "ans": 2,
+    "definition": "Teachers say 'Put your thinking cap on!' before a tricky brain teaser."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"rain on someone's parade\"?",
+    "option1": "spoil someone's happy plans or excitement",
+    "option2": "watch clouds",
+    "option3": "wash the sidewalk",
+    "option4": "march with umbrellas",
+    "ans": 1,
+    "definition": "Complaining during a birthday party can 'rain on someone's parade'."
+  },
+  {
+    "question": "What does the idiom \"read between the lines\" mean?",
+    "option1": "use a ruler",
+    "option2": "understand a hidden meaning that isn't directly said",
+    "option3": "skip every other row",
+    "option4": "read super fast",
+    "ans": 2,
+    "definition": "'Reading between the lines' helps you understand how someone really feels."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"ring a bell\"?",
+    "option1": "start school recess",
+    "option2": "answer the front door",
+    "option3": "play jingle bells",
+    "option4": "sound slightly familiar",
+    "ans": 4,
+    "definition": "If a name 'rings a bell', you think you have heard it before."
+  },
+  {
+    "question": "What does the idiom \"rock the boat\" mean?",
+    "option1": "cause trouble or upset a calm situation",
+    "option2": "splash in a lake",
+    "option3": "paddle faster",
+    "option4": "sing a sea song",
+    "ans": 1,
+    "definition": "Nobody wants to 'rock the boat' when the group is getting along well."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"save for a rainy day\"?",
+    "option1": "buy an umbrella",
+    "option2": "stay indoors",
+    "option3": "collect raindrops",
+    "option4": "save money or supplies for when you might need them later",
+    "ans": 4,
+    "definition": "Putting allowance in a piggy bank helps you 'save for a rainy day'."
+  },
+  {
+    "question": "What does the idiom \"sell like hotcakes\" mean?",
+    "option1": "sell out very quickly because everyone wants it",
+    "option2": "open a bakery",
+    "option3": "bake breakfast",
+    "option4": "flip pancakes",
+    "ans": 1,
+    "definition": "Popular new comic books 'sell like hotcakes'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"shake a leg\"?",
+    "option1": "stretch after running",
+    "option2": "dance on one foot",
+    "option3": "kick a soccer ball",
+    "option4": "hurry up and move faster",
+    "ans": 4,
+    "definition": "Mom calls 'Shake a leg!' when the school bus is almost here."
+  },
+  {
+    "question": "What does the idiom \"shoot for the stars\" mean?",
+    "option1": "aim high and set big goals",
+    "option2": "use a telescope",
+    "option3": "draw outer space",
+    "option4": "launch fireworks",
+    "ans": 1,
+    "definition": "'Shoot for the stars' encourages you to dream big and work hard."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"sleep on it\"?",
+    "option1": "take an afternoon nap",
+    "option2": "use a book as a pillow",
+    "option3": "dream about puzzles",
+    "option4": "wait until the next day before making a big decision",
+    "ans": 4,
+    "definition": "Sleeping on it gives your brain time to think clearly overnight."
+  },
+  {
+    "question": "What does the idiom \"smell a rat\" mean?",
+    "option1": "suspect that someone is being dishonest or hiding something",
+    "option2": "buy a pet mouse",
+    "option3": "cook cheese",
+    "option4": "clean the basement",
+    "ans": 1,
+    "definition": "Detectives 'smell a rat' when clues don't add up."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"speak of the devil\"?",
+    "option1": "tell a scary story",
+    "option2": "shout loudly",
+    "option3": "whisper a secret",
+    "option4": "said when the person you were just talking about suddenly walks in",
+    "ans": 4,
+    "definition": "We were just talking about Mia, and here she comes—'speak of the devil!'"
+  },
+  {
+    "question": "What does the idiom \"steal someone's thunder\" mean?",
+    "option1": "take attention or credit away from someone else's big moment",
+    "option2": "win a relay race",
+    "option3": "watch a thunderstorm",
+    "option4": "clap the loudest",
+    "ans": 1,
+    "definition": "Bragging about your own grade right after a friend announces theirs 'steals their thunder'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"straight from the horse's mouth\"?",
+    "option1": "getting information directly from the original source",
+    "option2": "brushing a horse",
+    "option3": "visiting a farm",
+    "option4": "feeding a pony",
+    "ans": 1,
+    "definition": "Hearing rules from the principal herself is 'straight from the horse's mouth'."
+  },
+  {
+    "question": "What does the idiom \"sweet tooth\" mean?",
+    "option1": "a loose baby tooth",
+    "option2": "eating sour lemons",
+    "option3": "a strong liking for sugary treats and desserts",
+    "option4": "brushing with mint",
+    "ans": 3,
+    "definition": "Anyone with a 'sweet tooth' loves chocolate, cookies, and ice cream."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"take it with a grain of salt\"?",
+    "option1": "season your soup",
+    "option2": "measure spices",
+    "option3": "eat salty pretzels",
+    "option4": "don't completely believe something without checking",
+    "ans": 4,
+    "definition": "Rumor sounds wild? 'Take it with a grain of salt!'"
+  },
+  {
+    "question": "What does the idiom \"take the bull by the horns\" mean?",
+    "option1": "run away fast",
+    "option2": "hide behind a fence",
+    "option3": "visit a rodeo",
+    "option4": "face a difficult problem bravely and directly",
+    "ans": 4,
+    "definition": "Tackling your hardest homework first is 'taking the bull by the horns'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"throw in the towel\"?",
+    "option1": "give up and quit",
+    "option2": "clean a spill",
+    "option3": "fold clean laundry",
+    "option4": "dry off after swimming",
+    "ans": 1,
+    "definition": "From boxing: 'throwing in the towel' means admitting defeat and stopping."
+  },
+  {
+    "question": "What does the idiom \"tight-lipped\" mean?",
+    "option1": "smiling widely",
+    "option2": "drinking through a straw",
+    "option3": "keeping a secret and refusing to talk",
+    "option4": "whistling a tune",
+    "ans": 3,
+    "definition": "Be 'tight-lipped' about a surprise party so you don't ruin it!"
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"time flies\"?",
+    "option1": "throw a clock",
+    "option2": "time seems to pass very quickly when you're having fun",
+    "option3": "set an alarm",
+    "option4": "catch a bird",
+    "ans": 2,
+    "definition": "'Time flies' when you are playing games with good friends."
+  },
+  {
+    "question": "What does the idiom \"tip of the iceberg\" mean?",
+    "option1": "a cold ice cube",
+    "option2": "a snowy mountain peak",
+    "option3": "only a small visible part of a much bigger issue",
+    "option4": "a winter sled",
+    "ans": 3,
+    "definition": "Seeing one messy drawer might be just the 'tip of the iceberg' in a messy room!"
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"tongue-tied\"?",
+    "option1": "too shy or nervous to speak clearly",
+    "option2": "learning a tongue twister",
+    "option3": "tying shoelaces",
+    "option4": "eating sticky candy",
+    "ans": 1,
+    "definition": "Standing on stage for the first time can leave anyone 'tongue-tied'."
+  },
+  {
+    "question": "What does the idiom \"turn over a new leaf\" mean?",
+    "option1": "rake autumn leaves",
+    "option2": "start behaving better and make a fresh start",
+    "option3": "water a tree",
+    "option4": "press flowers in a book",
+    "ans": 2,
+    "definition": "Promising to be neater and kinder is 'turning over a new leaf'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"two peas in a pod\"?",
+    "option1": "planting vegetables",
+    "option2": "eating green soup",
+    "option3": "two people who are very similar or always together",
+    "option4": "sharing lunch",
+    "ans": 3,
+    "definition": "Best friends who dress alike and laugh at the same jokes are 'two peas in a pod'."
+  },
+  {
+    "question": "What does the idiom \"up in the air\" mean?",
+    "option1": "flying a kite",
+    "option2": "tossing a ball",
+    "option3": "jumping on a trampoline",
+    "option4": "still undecided and uncertain",
+    "ans": 4,
+    "definition": "If our picnic plans depend on the weather, they are still 'up in the air'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"walking on air\"?",
+    "option1": "floating in space",
+    "option2": "balancing on beams",
+    "option3": "feeling wonderfully happy and excited",
+    "option4": "jumping rope",
+    "ans": 3,
+    "definition": "Winning the spelling bee left Tariq 'walking on air'."
+  },
+  {
+    "question": "What does the idiom \"water under the bridge\" mean?",
+    "option1": "fishing off a dock",
+    "option2": "past troubles that are forgiven and forgotten",
+    "option3": "swimming lessons",
+    "option4": "a rushing river",
+    "ans": 2,
+    "definition": "Once friends apologize, old arguments become 'water under the bridge'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"wild goose chase\"?",
+    "option1": "feeding pond birds",
+    "option2": "a hopeless search for something that doesn't exist or can't be found",
+    "option3": "bird watching",
+    "option4": "running around a farm",
+    "ans": 2,
+    "definition": "Looking for a nonexistent shortcut is a 'wild goose chase'."
+  },
+  {
+    "question": "What does the idiom \"wolf in sheep's clothing\" mean?",
+    "option1": "someone who pretends to be friendly but is actually harmful",
+    "option2": "a fluffy costume",
+    "option3": "a winter sweater",
+    "option4": "a farm story",
+    "ans": 1,
+    "definition": "Aesop's fable warns about a 'wolf in sheep's clothing'—someone hiding bad intentions."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"zip your lip\"?",
+    "option1": "hum a melody",
+    "option2": "put on a jacket",
+    "option3": "smile for a photo",
+    "option4": "stop talking and keep quiet",
+    "ans": 4,
+    "definition": "'Zip your lip' is a playful way to say 'stay silent'."
+  },
+  {
+    "question": "What does the idiom \"early bird\" mean?",
+    "option1": "a noisy rooster",
+    "option2": "a sparrow at dawn",
+    "option3": "a late sleeper",
+    "option4": "someone who wakes up or arrives early",
+    "ans": 4,
+    "definition": "An 'early bird' gets things started ahead of everyone else."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"bend over backwards\"?",
+    "option1": "touch your toes",
+    "option2": "lean on a chair",
+    "option3": "do gymnastics",
+    "option4": "try extra hard to help or please someone",
+    "ans": 4,
+    "definition": "Good hosts 'bend over backwards' to make guests feel welcome."
+  },
+  {
+    "question": "What does the idiom \"butter someone up\" mean?",
+    "option1": "make warm toast",
+    "option2": "spread margarine",
+    "option3": "bake a cake",
+    "option4": "praise someone nicely because you want a favor",
+    "ans": 4,
+    "definition": "Doing extra chores right before asking for ice cream is 'buttering someone up'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"cat got your tongue\"?",
+    "option1": "making a funny face",
+    "option2": "drinking milk",
+    "option3": "playing with a kitten",
+    "option4": "asked when someone is unusually quiet",
+    "ans": 4,
+    "definition": "Someone asks 'Cat got your tongue?' when you suddenly go silent."
+  },
+  {
+    "question": "What does the idiom \"cool your heels\" mean?",
+    "option1": "have to wait patiently for a while",
+    "option2": "put feet in cold water",
+    "option3": "walk in snow",
+    "option4": "wear sandals",
+    "ans": 1,
+    "definition": "Having to wait in a long line makes you 'cool your heels'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"count on someone\"?",
+    "option1": "do math homework",
+    "option2": "take attendance",
+    "option3": "tap your fingers",
+    "option4": "rely on or trust someone to help",
+    "ans": 4,
+    "definition": "Good friends are people you can 'count on'."
+  },
+  {
+    "question": "What does the idiom \"draw the line\" mean?",
+    "option1": "use a ruler",
+    "option2": "set a clear limit on what you will allow",
+    "option3": "sketch a house",
+    "option4": "color inside edges",
+    "ans": 2,
+    "definition": "Parents 'draw the line' when bedtime arrives."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"eat your words\"?",
+    "option1": "speak softly",
+    "option2": "read at lunch",
+    "option3": "chew alphabet soup",
+    "option4": "admit that what you predicted was wrong",
+    "ans": 4,
+    "definition": "If you boasted your team couldn't lose and they did, you have to 'eat your words'."
+  },
+  {
+    "question": "What does the idiom \"fair-weather friend\" mean?",
+    "option1": "a loyal buddy",
+    "option2": "a weather reporter",
+    "option3": "a sunny day picnic",
+    "option4": "a friend who is only around when things are easy and fun",
+    "ans": 4,
+    "definition": "Unlike a true friend, a 'fair-weather friend' disappears during tough times."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"get a kick out of\"?",
+    "option1": "kick a stone",
+    "option2": "stub your toe",
+    "option3": "really enjoy or be amused by something",
+    "option4": "play soccer",
+    "ans": 3,
+    "definition": "Kids 'get a kick out of' silly magic tricks."
+  },
+  {
+    "question": "What does the idiom \"get wind of\" mean?",
+    "option1": "open a window",
+    "option2": "feel a cool breeze",
+    "option3": "fly a kite",
+    "option4": "hear a rumor or secret news about something",
+    "ans": 4,
+    "definition": "Once students 'got wind of' the surprise field trip, everyone cheered."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"go bananas\"?",
+    "option1": "eat fruit salad",
+    "option2": "get super excited or act silly",
+    "option3": "climb a palm tree",
+    "option4": "shop at a market",
+    "ans": 2,
+    "definition": "The crowd 'went bananas' when our team scored the winning goal!"
+  },
+  {
+    "question": "What does the idiom \"hit the sack\" mean?",
+    "option1": "go to bed",
+    "option2": "punch a pillow",
+    "option3": "clean your closet",
+    "option4": "carry groceries",
+    "ans": 1,
+    "definition": "'Hit the sack' is another fun idiom for going to sleep."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"in full swing\"?",
+    "option1": "playing on swings",
+    "option2": "happening at its liveliest and busiest point",
+    "option3": "singing jazz",
+    "option4": "pushing a door",
+    "ans": 2,
+    "definition": "By noon, the school science fair was 'in full swing'."
+  },
+  {
+    "question": "What does the idiom \"jump the gun\" mean?",
+    "option1": "win a prize",
+    "option2": "hop over puddles",
+    "option3": "run a marathon",
+    "option4": "start doing something too early before the signal",
+    "ans": 4,
+    "definition": "Running before the whistle blows is 'jumping the gun'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"keep your shirt on\"?",
+    "option1": "stay calm and don't get angry or impatient",
+    "option2": "get dressed fast",
+    "option3": "button a coat",
+    "option4": "fold laundry",
+    "ans": 1,
+    "definition": "'Keep your shirt on' tells someone to stay calm and wait."
+  },
+  {
+    "question": "What does the idiom \"know something inside out\" mean?",
+    "option1": "wear a jacket backwards",
+    "option2": "read a book cover",
+    "option3": "know every single detail very well",
+    "option4": "pack a suitcase",
+    "ans": 3,
+    "definition": "Practicing your lines every day helps you 'know the play inside out'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"let off steam\"?",
+    "option1": "blow bubbles",
+    "option2": "iron clothes",
+    "option3": "release extra energy or frustration safely",
+    "option4": "boil a kettle",
+    "ans": 3,
+    "definition": "Playing tag at recess helps kids 'let off steam'."
+  },
+  {
+    "question": "What does the idiom \"make a mountain out of a molehill\" mean?",
+    "option1": "build a sandcastle",
+    "option2": "climb a big hill",
+    "option3": "dig in a garden",
+    "option4": "treat a tiny problem like a huge disaster",
+    "ans": 4,
+    "definition": "Turning a tiny paper cut into a giant drama is 'making a mountain out of a molehill'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"mind your own business\"?",
+    "option1": "open a small shop",
+    "option2": "focus on your own affairs instead of meddling in others'",
+    "option3": "study math",
+    "option4": "take notes",
+    "ans": 2,
+    "definition": "'Mind your own business' means not nosing into private matters."
+  },
+  {
+    "question": "What does the idiom \"pay through the nose\" mean?",
+    "option1": "sneeze at a store",
+    "option2": "get a discount",
+    "option3": "use a piggy bank",
+    "option4": "pay way too much money for something",
+    "ans": 4,
+    "definition": "Paying $10 for a tiny bottle of water is 'paying through the nose'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"piece of the pie\"?",
+    "option1": "a share of a reward or success",
+    "option2": "baking dessert",
+    "option3": "cutting pizza",
+    "option4": "counting slices",
+    "ans": 1,
+    "definition": "When the team wins, everyone gets a 'piece of the pie'."
+  },
+  {
+    "question": "What does the idiom \"poke fun at\" mean?",
+    "option1": "tease or laugh at someone",
+    "option2": "make puppets",
+    "option3": "tell a riddle",
+    "option4": "tickle a puppy",
+    "ans": 1,
+    "definition": "Friendly teasing is 'poking fun', though we should always keep it kind."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"put your foot down\"?",
+    "option1": "take a firm stand and say no",
+    "option2": "hop on one leg",
+    "option3": "stomp on the floor",
+    "option4": "tie your sneakers",
+    "ans": 1,
+    "definition": "Dad 'put his foot down' about no video games before homework."
+  },
+  {
+    "question": "What does the idiom \"read someone's mind\" mean?",
+    "option1": "study science",
+    "option2": "guess exactly what someone else is thinking",
+    "option3": "read a diary",
+    "option4": "ask a question",
+    "ans": 2,
+    "definition": "Bringing someone the exact snack they were craving feels like 'reading their mind'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"run out of steam\"?",
+    "option1": "turn off a stove",
+    "option2": "lose energy and get tired",
+    "option3": "sprint faster",
+    "option4": "miss a train",
+    "ans": 2,
+    "definition": "After hiking four miles, we began to 'run out of steam'."
+  },
+  {
+    "question": "What does the idiom \"second to none\" mean?",
+    "option1": "coming in second place",
+    "option2": "counting backwards",
+    "option3": "waiting in line",
+    "option4": "the very best, better than all others",
+    "ans": 4,
+    "definition": "Our grandma's mango pudding is 'second to none'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"see the light\"?",
+    "option1": "open curtains",
+    "option2": "look at the sun",
+    "option3": "turn on a lamp",
+    "option4": "finally understand something clearly",
+    "ans": 4,
+    "definition": "After one more example, Leo 'saw the light' on long division!"
+  },
+  {
+    "question": "What does the idiom \"skeleton in the closet\" mean?",
+    "option1": "a science model",
+    "option2": "an empty wardrobe",
+    "option3": "a Halloween decoration",
+    "option4": "an embarrassing secret kept hidden",
+    "ans": 4,
+    "definition": "Having a 'skeleton in the closet' means hiding a secret from the past."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"spill the tea\"?",
+    "option1": "wash dishes",
+    "option2": "drop a teacup",
+    "option3": "make iced tea",
+    "option4": "share juicy news or gossip",
+    "ans": 4,
+    "definition": "Kids and teens use 'spill the tea' like 'spill the beans'—tell the news!"
+  },
+  {
+    "question": "What does the idiom \"stand on your own two feet\" mean?",
+    "option1": "march in place",
+    "option2": "buy new boots",
+    "option3": "be independent and handle things yourself",
+    "option4": "balance in gym class",
+    "ans": 3,
+    "definition": "Learning to pack your own school bag helps you 'stand on your own two feet'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"take a rain check\"?",
+    "option1": "carry an umbrella",
+    "option2": "politely accept an invitation for a later time instead",
+    "option3": "check the weather",
+    "option4": "cancel forever",
+    "ans": 2,
+    "definition": "If you're busy today, you can 'take a rain check' for Saturday."
+  },
+  {
+    "question": "What does the idiom \"the whole nine yards\" mean?",
+    "option1": "run nine laps",
+    "option2": "everything possible, all the way",
+    "option3": "mow the backyard",
+    "option4": "measure a football field",
+    "ans": 2,
+    "definition": "Decorating with balloons, banners, and confetti is going 'the whole nine yards'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"think outside the box\"?",
+    "option1": "sit on a crate",
+    "option2": "come up with creative, unusual ideas",
+    "option3": "draw a square",
+    "option4": "unpack a parcel",
+    "ans": 2,
+    "definition": "'Thinking outside the box' helps inventors solve tricky problems."
+  },
+  {
+    "question": "What does the idiom \"under your nose\" mean?",
+    "option1": "smelling flowers",
+    "option2": "right in front of you where you somehow missed it",
+    "option3": "sneezing loudly",
+    "option4": "hiding behind a door",
+    "ans": 2,
+    "definition": "The lost glasses were sitting right 'under your nose' on the table!"
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"wear your heart on your sleeve\"?",
+    "option1": "show your true feelings openly",
+    "option2": "draw stickers",
+    "option3": "iron a shirt",
+    "option4": "wear a red sweater",
+    "ans": 1,
+    "definition": "Someone who 'wears their heart on their sleeve' lets everyone see when they are happy or sad."
+  },
+  {
+    "question": "What does the idiom \"worth its weight in gold\" mean?",
+    "option1": "made of heavy metal",
+    "option2": "extremely valuable or helpful",
+    "option3": "locked in a safe",
+    "option4": "sold at a bank",
+    "ans": 2,
+    "definition": "A reliable, kind friend is 'worth their weight in gold'."
+  },
+  {
+    "question": "In everyday English, what is the meaning of \"you bet\"?",
+    "option1": "definitely yes!",
+    "option2": "make a wager",
+    "option3": "count coins",
+    "option4": "shake hands",
+    "ans": 1,
+    "definition": "Saying 'You bet!' is a cheerful way to say 'Yes, of course!'."
+  },
+  {
+    "question": "What does the idiom \"zero in on\" mean?",
+    "option1": "freeze water",
+    "option2": "focus closely on a specific target",
+    "option3": "draw circles",
+    "option4": "count down from ten",
+    "ans": 2,
+    "definition": "Owls 'zero in on' tiny sounds in the dark."
+  },
+  {
+    "question": "Complete the classic proverb: \"Actions speak louder than ___.\"",
+    "option1": "promises",
+    "option2": "thoughts",
+    "option3": "songs",
+    "option4": "words",
+    "ans": 4,
+    "definition": "What you actually do shows more than what you merely say."
+  },
+  {
+    "question": "Complete the classic proverb: \"Practice makes ___.\"",
+    "option1": "trouble",
+    "option2": "money",
+    "option3": "sleep",
+    "option4": "perfect",
+    "ans": 4,
+    "definition": "Repeating a skill helps you become great at it."
+  },
+  {
+    "question": "Complete the classic proverb: \"Honesty is the best ___.\"",
+    "option1": "shortcut",
+    "option2": "policy",
+    "option3": "secret",
+    "option4": "game",
+    "ans": 2,
+    "definition": "Telling the truth is always the wisest choice."
+  },
+  {
+    "question": "Complete the classic proverb: \"A stitch in time saves ___.\"",
+    "option1": "two",
+    "option2": "five",
+    "option3": "nine",
+    "option4": "ten",
+    "ans": 3,
+    "definition": "Fixing a small problem early prevents it from becoming much bigger later."
+  },
+  {
+    "question": "Complete the classic proverb: \"Look before you ___.\"",
+    "option1": "sleep",
+    "option2": "eat",
+    "option3": "leap",
+    "option4": "run",
+    "ans": 3,
+    "definition": "Think carefully about the results before jumping into an action."
+  },
+  {
+    "question": "Complete the classic proverb: \"Better late than ___.\"",
+    "option1": "early",
+    "option2": "soon",
+    "option3": "never",
+    "option4": "always",
+    "ans": 3,
+    "definition": "Doing something important a bit late is still better than not doing it at all."
+  },
+  {
+    "question": "Complete the classic proverb: \"Birds of a feather flock ___.\"",
+    "option1": "quietly",
+    "option2": "apart",
+    "option3": "together",
+    "option4": "south",
+    "ans": 3,
+    "definition": "People with similar interests naturally spend time together."
+  },
+  {
+    "question": "Complete the classic proverb: \"Don't judge a book by its ___.\"",
+    "option1": "cover",
+    "option2": "author",
+    "option3": "title",
+    "option4": "pages",
+    "ans": 1,
+    "definition": "Don't decide what someone or something is like just from outside appearances."
+  },
+  {
+    "question": "Complete the classic proverb: \"Slow and steady wins the ___.\"",
+    "option1": "race",
+    "option2": "prize",
+    "option3": "trophy",
+    "option4": "game",
+    "ans": 1,
+    "definition": "From The Tortoise and the Hare: steady effort beats rushing carelessly."
+  },
+  {
+    "question": "Complete the classic proverb: \"Two heads are better than ___.\"",
+    "option1": "four",
+    "option2": "one",
+    "option3": "three",
+    "option4": "none",
+    "ans": 2,
+    "definition": "Working together to solve a problem works better than working alone."
+  },
+  {
+    "question": "Complete the classic proverb: \"Where there's a will, there's a ___.\"",
+    "option1": "wish",
+    "option2": "road",
+    "option3": "way",
+    "option4": "wall",
+    "ans": 3,
+    "definition": "If you are truly determined, you can find a way to succeed."
+  },
+  {
+    "question": "Complete the classic proverb: \"Many hands make light ___.\"",
+    "option1": "boxes",
+    "option2": "play",
+    "option3": "lamps",
+    "option4": "work",
+    "ans": 4,
+    "definition": "A big job becomes quick and easy when everyone pitches in."
+  },
+  {
+    "question": "Complete the classic proverb: \"The early bird catches the ___.\"",
+    "option1": "fly",
+    "option2": "worm",
+    "option3": "fish",
+    "option4": "seed",
+    "ans": 2,
+    "definition": "People who start early often get the best opportunities."
+  },
+  {
+    "question": "Complete the classic proverb: \"Laughter is the best ___.\"",
+    "option1": "exercise",
+    "option2": "medicine",
+    "option3": "dessert",
+    "option4": "hobby",
+    "ans": 2,
+    "definition": "Smiling and laughing help cheer us up and keep us healthy."
+  },
+  {
+    "question": "Complete the classic proverb: \"A friend in need is a friend ___.\"",
+    "option1": "for life",
+    "option2": "forever",
+    "option3": "indeed",
+    "option4": "always",
+    "ans": 3,
+    "definition": "A true friend stands by you when you really need help."
+  },
+  {
+    "question": "Complete the classic proverb: \"Don't count your chickens before they ___.\"",
+    "option1": "hatch",
+    "option2": "fly",
+    "option3": "cluck",
+    "option4": "grow",
+    "ans": 1,
+    "definition": "Don't celebrate a success before it has actually happened."
+  },
+  {
+    "question": "Complete the classic proverb: \"Rome wasn't built in a ___.\"",
+    "option1": "month",
+    "option2": "day",
+    "option3": "week",
+    "option4": "year",
+    "ans": 2,
+    "definition": "Great achievements take patience and steady time to finish."
+  },
+  {
+    "question": "Complete the classic proverb: \"All that glitters is not ___.\"",
+    "option1": "glass",
+    "option2": "gold",
+    "option3": "silver",
+    "option4": "diamond",
+    "ans": 2,
+    "definition": "Not everything that looks shiny and fancy on the outside is truly valuable."
+  },
+  {
+    "question": "Complete the classic proverb: \"A picture is worth a thousand ___.\"",
+    "option1": "colors",
+    "option2": "stories",
+    "option3": "words",
+    "option4": "pages",
+    "ans": 3,
+    "definition": "One clear image can explain something faster than lots of talking."
+  },
+  {
+    "question": "Complete the classic proverb: \"An apple a day keeps the ___ away.\"",
+    "option1": "doctor",
+    "option2": "rain",
+    "option3": "hungry",
+    "option4": "dentist",
+    "ans": 1,
+    "definition": "Eating healthy foods regularly helps keep your body strong."
+  },
+  {
+    "question": "Complete the classic proverb: \"Haste makes ___.\"",
+    "option1": "gold",
+    "option2": "magic",
+    "option3": "speed",
+    "option4": "waste",
+    "ans": 4,
+    "definition": "Rushing too fast often causes messy mistakes."
+  },
+  {
+    "question": "Complete the classic proverb: \"Silence is ___.\"",
+    "option1": "silver",
+    "option2": "heavy",
+    "option3": "golden",
+    "option4": "quiet",
+    "ans": 3,
+    "definition": "Sometimes staying quiet and listening is wiser than talking."
+  },
+  {
+    "question": "Complete the classic proverb: \"Knowledge is ___.\"",
+    "option1": "heavy",
+    "option2": "boring",
+    "option3": "simple",
+    "option4": "power",
+    "ans": 4,
+    "definition": "Learning gives you the ability to solve problems and make wise choices."
+  },
+  {
+    "question": "Complete the classic proverb: \"Patience is a ___.\"",
+    "option1": "chore",
+    "option2": "virtue",
+    "option3": "game",
+    "option4": "habit",
+    "ans": 2,
+    "definition": "Being able to wait calmly is a wonderful character trait."
+  },
+  {
+    "question": "Complete the classic proverb: \"The pen is mightier than the ___.\"",
+    "option1": "hammer",
+    "option2": "sword",
+    "option3": "arrow",
+    "option4": "shield",
+    "ans": 2,
+    "definition": "Thoughtful words and writing can change the world more than fighting."
+  },
+  {
+    "question": "Complete the classic proverb: \"Too many cooks spoil the ___.\"",
+    "option1": "kitchen",
+    "option2": "bread",
+    "option3": "broth",
+    "option4": "plate",
+    "ans": 3,
+    "definition": "If too many people try to direct one task at once, it can get ruined."
+  },
+  {
+    "question": "Complete the classic proverb: \"Waste not, want ___.\"",
+    "option1": "more",
+    "option2": "not",
+    "option3": "less",
+    "option4": "all",
+    "ans": 2,
+    "definition": "If you don't waste what you have, you won't run short later."
+  },
+  {
+    "question": "Complete the classic proverb: \"Well begun is half ___.\"",
+    "option1": "over",
+    "option2": "lost",
+    "option3": "done",
+    "option4": "built",
+    "ans": 3,
+    "definition": "Getting a strong, organized start makes finishing much easier."
+  },
+  {
+    "question": "Complete the classic proverb: \"When the cat's away, the mice will ___.\"",
+    "option1": "sleep",
+    "option2": "play",
+    "option3": "run",
+    "option4": "hide",
+    "ans": 2,
+    "definition": "People sometimes break rules when the person in charge isn't watching."
+  },
+  {
+    "question": "Complete the classic proverb: \"A penny saved is a penny ___.\"",
+    "option1": "spent",
+    "option2": "earned",
+    "option3": "lost",
+    "option4": "dropped",
+    "ans": 2,
+    "definition": "Saving your money adds up just like earning new money."
+  },
+  {
+    "question": "Complete the classic proverb: \"Better safe than ___.\"",
+    "option1": "sorry",
+    "option2": "wrong",
+    "option3": "late",
+    "option4": "fast",
+    "ans": 1,
+    "definition": "Taking time to be careful prevents painful accidents later."
+  },
+  {
+    "question": "Complete the classic proverb: \"Easier said than ___.\"",
+    "option1": "heard",
+    "option2": "done",
+    "option3": "read",
+    "option4": "written",
+    "ans": 2,
+    "definition": "Talking about a big goal is much simpler than actually doing the work."
+  },
+  {
+    "question": "Complete the classic proverb: \"Good things come to those who ___.\"",
+    "option1": "wait",
+    "option2": "rush",
+    "option3": "quit",
+    "option4": "shout",
+    "ans": 1,
+    "definition": "Patience often brings wonderful rewards."
+  },
+  {
+    "question": "Complete the classic proverb: \"Great minds think ___.\"",
+    "option1": "differently",
+    "option2": "hard",
+    "option3": "alike",
+    "option4": "fast",
+    "ans": 3,
+    "definition": "Said playfully when two friends come up with the exact same idea."
+  },
+  {
+    "question": "Complete the classic proverb: \"If at first you don't succeed, try, try ___.\"",
+    "option1": "harder",
+    "option2": "later",
+    "option3": "twice",
+    "option4": "again",
+    "ans": 4,
+    "definition": "Keep practicing and trying instead of giving up after one try."
+  },
+  {
+    "question": "Complete the classic proverb: \"It takes two to ___.\"",
+    "option1": "jump",
+    "option2": "tango",
+    "option3": "sing",
+    "option4": "race",
+    "ans": 2,
+    "definition": "Usually both sides share responsibility when an argument happens."
+  },
+  {
+    "question": "Complete the classic proverb: \"Make hay while the sun ___.\"",
+    "option1": "sets",
+    "option2": "shines",
+    "option3": "glows",
+    "option4": "rises",
+    "ans": 2,
+    "definition": "Take advantage of good conditions while you have the chance."
+  },
+  {
+    "question": "Complete the classic proverb: \"No pain, no ___.\"",
+    "option1": "play",
+    "option2": "score",
+    "option3": "gain",
+    "option4": "win",
+    "ans": 3,
+    "definition": "Achieving big goals usually takes effort and hard work."
+  },
+  {
+    "question": "Complete the classic proverb: \"Old habits die ___.\"",
+    "option1": "hard",
+    "option2": "fast",
+    "option3": "easy",
+    "option4": "soon",
+    "ans": 1,
+    "definition": "Routines we have followed for a long time are tricky to change."
+  },
+  {
+    "question": "Complete the classic proverb: \"Out of sight, out of ___.\"",
+    "option1": "heart",
+    "option2": "mind",
+    "option3": "hand",
+    "option4": "reach",
+    "ans": 2,
+    "definition": "We tend to forget things or people when we don't see them for a while."
+  },
+  {
+    "question": "Complete the classic proverb: \"Seeing is ___.\"",
+    "option1": "learning",
+    "option2": "knowing",
+    "option3": "thinking",
+    "option4": "believing",
+    "ans": 4,
+    "definition": "It's easiest to believe something when you witness it yourself."
+  },
+  {
+    "question": "Complete the classic proverb: \"Strike while the iron is ___.\"",
+    "option1": "new",
+    "option2": "hot",
+    "option3": "heavy",
+    "option4": "cold",
+    "ans": 2,
+    "definition": "Act quickly when the timing is just right."
+  },
+  {
+    "question": "Complete the classic proverb: \"The grass is always greener on the other ___.\"",
+    "option1": "side",
+    "option2": "hill",
+    "option3": "street",
+    "option4": "yard",
+    "ans": 1,
+    "definition": "People often think someone else's situation is better than their own."
+  },
+  {
+    "question": "Complete the classic proverb: \"There is no place like ___.\"",
+    "option1": "camp",
+    "option2": "town",
+    "option3": "school",
+    "option4": "home",
+    "ans": 4,
+    "definition": "Even after fun travels, coming back home feels the coziest."
+  },
+  {
+    "question": "Complete the classic proverb: \"Time heals all ___.\"",
+    "option1": "days",
+    "option2": "wounds",
+    "option3": "tears",
+    "option4": "clocks",
+    "ans": 2,
+    "definition": "Sadness and hurt feelings gradually get better as time passes."
+  },
+  {
+    "question": "Complete the classic proverb: \"Variety is the spice of ___.\"",
+    "option1": "food",
+    "option2": "fun",
+    "option3": "days",
+    "option4": "life",
+    "ans": 4,
+    "definition": "Trying different activities and experiences keeps life interesting."
+  },
+  {
+    "question": "Complete the classic proverb: \"You reap what you ___.\"",
+    "option1": "buy",
+    "option2": "wish",
+    "option3": "sow",
+    "option4": "pick",
+    "ans": 3,
+    "definition": "The results you get depend on the effort and kindness you put in."
+  },
+  {
+    "question": "Complete the classic proverb: \"Measure twice, cut ___.\"",
+    "option1": "once",
+    "option2": "twice",
+    "option3": "fast",
+    "option4": "three times",
+    "ans": 1,
+    "definition": "Double-check your measurements carefully before cutting wood or paper!"
+  },
+  {
+    "question": "Complete the classic proverb: \"Money doesn't grow on ___.\"",
+    "option1": "trees",
+    "option2": "bushes",
+    "option3": "grass",
+    "option4": "farms",
+    "ans": 1,
+    "definition": "Money takes work to earn, so spend it thoughtfully."
+  },
+  {
+    "question": "Complete the classic proverb: \"Nothing ventured, nothing ___.\"",
+    "option1": "seen",
+    "option2": "lost",
+    "option3": "tried",
+    "option4": "gained",
+    "ans": 4,
+    "definition": "If you never try anything new, you won't achieve new things."
+  },
+  {
+    "question": "Complete the classic proverb: \"Once bitten, twice ___.\"",
+    "option1": "hurt",
+    "option2": "brave",
+    "option3": "shy",
+    "option4": "careful",
+    "ans": 3,
+    "definition": "After a bad experience, we become extra cautious the next time."
+  },
+  {
+    "question": "Complete the classic proverb: \"Prevention is better than ___.\"",
+    "option1": "cure",
+    "option2": "rain",
+    "option3": "medicine",
+    "option4": "luck",
+    "ans": 1,
+    "definition": "Stopping a problem before it starts is better than fixing it afterward."
+  },
+  {
+    "question": "Complete the classic proverb: \"Great oaks from little acorns ___.\"",
+    "option1": "shine",
+    "option2": "fall",
+    "option3": "hide",
+    "option4": "grow",
+    "ans": 4,
+    "definition": "Huge achievements often start from very small beginnings."
+  },
+  {
+    "question": "Complete the classic proverb: \"Hope for the best, prepare for the ___.\"",
+    "option1": "future",
+    "option2": "worst",
+    "option3": "rest",
+    "option4": "rain",
+    "ans": 2,
+    "definition": "Stay optimistic while still having a smart backup plan."
+  },
+  {
+    "question": "Complete the classic proverb: \"It is better to give than to ___.\"",
+    "option1": "keep",
+    "option2": "receive",
+    "option3": "spend",
+    "option4": "borrow",
+    "ans": 2,
+    "definition": "Sharing and helping others brings deep happiness."
+  },
+  {
+    "question": "Complete the classic proverb: \"Learn to walk before you ___.\"",
+    "option1": "fly",
+    "option2": "swim",
+    "option3": "run",
+    "option4": "jump",
+    "ans": 3,
+    "definition": "Master the simple basics first before trying advanced challenges."
+  },
+  {
+    "question": "Complete the classic proverb: \"Live and ___.\"",
+    "option1": "grow",
+    "option2": "play",
+    "option3": "smile",
+    "option4": "learn",
+    "ans": 4,
+    "definition": "Every mistake and experience teaches us something useful for next time."
+  },
+  {
+    "question": "Complete the classic proverb: \"The more, the ___.\"",
+    "option1": "louder",
+    "option2": "merrier",
+    "option3": "faster",
+    "option4": "bigger",
+    "ans": 2,
+    "definition": "Parties and games are even more fun when more friends join in!"
+  },
+  {
+    "question": "Complete the classic proverb: \"Think before you ___.\"",
+    "option1": "blink",
+    "option2": "breathe",
+    "option3": "speak",
+    "option4": "listen",
+    "ans": 3,
+    "definition": "Pause to make sure your words are true and kind before saying them."
+  },
+  {
+    "question": "Complete the classic proverb: \"When life gives you lemons, make ___.\"",
+    "option1": "pie",
+    "option2": "lemonade",
+    "option3": "juice",
+    "option4": "salad",
+    "ans": 2,
+    "definition": "Turn tough or sour situations into something positive!"
+  },
+  {
+    "question": "Complete the classic proverb: \"All's well that ends ___.\"",
+    "option1": "well",
+    "option2": "fast",
+    "option3": "good",
+    "option4": "soon",
+    "ans": 1,
+    "definition": "As long as a tricky adventure finishes happily, small bumps along the way don't matter."
+  },
+  {
+    "question": "Complete the classic proverb: \"Teamwork makes the dream ___.\"",
+    "option1": "work",
+    "option2": "shine",
+    "option3": "grow",
+    "option4": "true",
+    "ans": 1,
+    "definition": "When everyone cooperates, big dreams become possible."
+  },
+  {
+    "question": "Complete the classic proverb: \"Treat others how you want to be ___.\"",
+    "option1": "asked",
+    "option2": "treated",
+    "option3": "helped",
+    "option4": "seen",
+    "ans": 2,
+    "definition": "The Golden Rule teaches kindness and fairness to everyone."
+  },
+  {
+    "question": "Complete the classic proverb: \"United we stand, divided we ___.\"",
+    "option1": "fall",
+    "option2": "run",
+    "option3": "hide",
+    "option4": "fail",
+    "ans": 1,
+    "definition": "People are much stronger when they stick together."
+  },
+  {
+    "question": "Complete the classic proverb: \"Every little bit ___.\"",
+    "option1": "helps",
+    "option2": "grows",
+    "option3": "counts",
+    "option4": "stays",
+    "ans": 1,
+    "definition": "Even small acts of kindness or effort make a real difference."
+  },
+  {
+    "question": "What lesson does the proverb \"Curiosity killed the cat\" teach?",
+    "option1": "cats hate exploring",
+    "option2": "learning is bad",
+    "option3": "stay indoors",
+    "option4": "being too nosy about dangerous things can get you in trouble",
+    "ans": 4,
+    "definition": "While learning is good, meddling in risky business can cause trouble."
+  },
+  {
+    "question": "What lesson does the proverb \"Don't put off until tomorrow what you can do today\" teach?",
+    "option1": "sleep early",
+    "option2": "skip your chores",
+    "option3": "wait until next week",
+    "option4": "finish your tasks now instead of delaying them",
+    "ans": 4,
+    "definition": "Getting chores done right away leaves more worry-free time later."
+  },
+  {
+    "question": "What lesson does the proverb \"Do unto others as you would have them do unto you\" teach?",
+    "option1": "share only toys you dislike",
+    "option2": "race everyone",
+    "option3": "treat people with the same kindness you want from them",
+    "option4": "copy what friends wear",
+    "ans": 3,
+    "definition": "This famous Golden Rule encourages empathy and fairness."
+  },
+  {
+    "question": "What lesson does the proverb \"Fortune favors the bold\" teach?",
+    "option1": "lucky people never work",
+    "option2": "shy people win prizes",
+    "option3": "hide from challenges",
+    "option4": "brave people who take action often find success",
+    "ans": 4,
+    "definition": "Courageous effort helps create good opportunities."
+  },
+  {
+    "question": "What lesson does the proverb \"One good turn deserves another\" teach?",
+    "option1": "when someone helps you, help them or someone else in return",
+    "option2": "take turns on swings",
+    "option3": "spin in circles",
+    "option4": "walk on sidewalks",
+    "ans": 1,
+    "definition": "Kindness inspires more kindness."
+  },
+  {
+    "question": "What lesson does the proverb \"Pride goes before a fall\" teach?",
+    "option1": "being overly boastful can lead to making a big mistake",
+    "option2": "stand up tall",
+    "option3": "autumn follows summer",
+    "option4": "climb safely",
+    "ans": 1,
+    "definition": "Staying humble keeps you grounded and careful."
+  },
+  {
+    "question": "What lesson does the proverb \"You can lead a horse to water, but you can't make it drink\" teach?",
+    "option1": "you can offer help or advice, but people must choose to use it",
+    "option2": "feed animals hay",
+    "option3": "horses dislike ponds",
+    "option4": "carry water buckets",
+    "ans": 1,
+    "definition": "You can give someone a great opportunity, but they must decide to take it."
+  },
+  {
+    "question": "What lesson does the proverb \"You can't teach an old dog new tricks\" teach?",
+    "option1": "people set in their ways often find it hard to change habits",
+    "option2": "dogs forget commands",
+    "option3": "never train pets",
+    "option4": "puppies are smarter",
+    "ans": 1,
+    "definition": "Long-standing routines can be tough to change—though anyone can still learn!"
+  },
+  {
+    "question": "What lesson does the proverb \"A bad workman blames his tools\" teach?",
+    "option1": "clean the workshop",
+    "option2": "making excuses by blaming equipment instead of your own effort",
+    "option3": "buy shiny hammers",
+    "option4": "practice carpentry",
+    "ans": 2,
+    "definition": "Instead of blaming the pencil for a spelling mistake, check your own work!"
+  },
+  {
+    "question": "What lesson does the proverb \"Clothes don't make the person\" teach?",
+    "option1": "shop for shoes",
+    "option2": "wear uniforms",
+    "option3": "wash your jacket",
+    "option4": "what is inside your heart matters more than fancy outfits",
+    "ans": 4,
+    "definition": "Character and kindness define who you are, not what you wear."
+  },
+  {
+    "question": "What lesson does the proverb \"Experience is the best teacher\" teach?",
+    "option1": "skip reading books",
+    "option2": "doing something yourself teaches you better than just hearing about it",
+    "option3": "take no tests",
+    "option4": "listen to older kids",
+    "ans": 2,
+    "definition": "Hands-on practice helps lessons stick."
+  },
+  {
+    "question": "What lesson does the proverb \"Half a loaf is better than none\" teach?",
+    "option1": "getting part of what you wanted is better than getting nothing",
+    "option2": "share bread at lunch",
+    "option3": "bake two loaves",
+    "option4": "eat only crust",
+    "ans": 1,
+    "definition": "Be grateful even when you get a smaller share than hoped."
+  },
+  {
+    "question": "What lesson does the proverb \"Home is where the heart is\" teach?",
+    "option1": "live in a big castle",
+    "option2": "never travel",
+    "option3": "true home is wherever the people you love are",
+    "option4": "draw hearts on doors",
+    "ans": 3,
+    "definition": "Family and love make any place feel like home."
+  },
+  {
+    "question": "What lesson does the proverb \"It's never too late to learn\" teach?",
+    "option1": "people of any age can pick up new skills",
+    "option2": "arrive late to class",
+    "option3": "study past midnight",
+    "option4": "skip kindergarten",
+    "ans": 1,
+    "definition": "You can keep learning wonderful new things throughout your whole life."
+  },
+  {
+    "question": "What lesson does the proverb \"Let bygones be bygones\" teach?",
+    "option1": "argue louder",
+    "option2": "remember every mistake",
+    "option3": "forgive past arguments and move forward peacefully",
+    "option4": "hide old photos",
+    "ans": 3,
+    "definition": "Forgiving frees you from staying mad about the past."
+  },
+  {
+    "question": "What lesson does the proverb \"Little strokes fell great oaks\" teach?",
+    "option1": "small, steady efforts eventually accomplish huge tasks",
+    "option2": "paint oak leaves",
+    "option3": "chop trees quickly",
+    "option4": "nap under trees",
+    "ans": 1,
+    "definition": "Doing a little bit every day adds up to huge success."
+  },
+  {
+    "question": "What lesson does the proverb \"No news is good news\" teach?",
+    "option1": "if you haven't heard anything bad, things are probably going fine",
+    "option2": "write short letters",
+    "option3": "turn off the TV",
+    "option4": "never read newspapers",
+    "ans": 1,
+    "definition": "Silence usually means no emergencies happened."
+  },
+  {
+    "question": "What lesson does the proverb \"Beauty is in the eye of the beholder\" teach?",
+    "option1": "wear eyeglasses",
+    "option2": "paint portraits",
+    "option3": "different people find different things lovely",
+    "option4": "look in mirrors",
+    "ans": 3,
+    "definition": "Everyone has their own taste in art, music, and nature."
+  },
+  {
+    "question": "What lesson does the proverb \"Absence makes the heart grow fonder\" teach?",
+    "option1": "being apart from someone makes you appreciate them even more",
+    "option2": "skip school often",
+    "option3": "forget old friends",
+    "option4": "send postcards",
+    "ans": 1,
+    "definition": "Missing someone reminds us how much we care about them."
+  },
+  {
+    "question": "What lesson does the proverb \"A rolling stone gathers no moss\" teach?",
+    "option1": "collect garden rocks",
+    "option2": "push boulders downhill",
+    "option3": "sit on grassy stones",
+    "option4": "someone who keeps moving and staying active stays fresh",
+    "ans": 4,
+    "definition": "Staying active keeps life lively."
+  },
+  {
+    "question": "What lesson does the proverb \"Cleanliness is next to godliness\" teach?",
+    "option1": "buy fancy soap",
+    "option2": "sweep only Sundays",
+    "option3": "wash toys daily",
+    "option4": "keeping yourself and your space clean is a wonderful habit",
+    "ans": 4,
+    "definition": "Tidiness keeps us healthy and respectful of our surroundings."
+  },
+  {
+    "question": "What lesson does the proverb \"Don't bite the hand that feeds you\" teach?",
+    "option1": "feed puppy treats",
+    "option2": "eat snacks politely",
+    "option3": "don't treat someone poorly who is helping and caring for you",
+    "option4": "wash hands first",
+    "ans": 3,
+    "definition": "Always show gratitude to those who support you."
+  },
+  {
+    "question": "What lesson does the proverb \"Empty vessels make the most noise\" teach?",
+    "option1": "bang on pots",
+    "option2": "sing in halls",
+    "option3": "fill water jugs",
+    "option4": "people who talk the loudest often know the least",
+    "ans": 4,
+    "definition": "True wisdom is often calm and thoughtful, not boastful."
+  },
+  {
+    "question": "What lesson does the proverb \"Every dog has its day\" teach?",
+    "option1": "celebrate pet birthdays",
+    "option2": "train puppies",
+    "option3": "walk pets daily",
+    "option4": "everyone gets a lucky chance or moment to shine eventually",
+    "ans": 4,
+    "definition": "Even quiet underdogs get their turn to succeed."
+  },
+  {
+    "question": "What lesson does the proverb \"First things first\" teach?",
+    "option1": "always stand at the front",
+    "option2": "handle the most important tasks before anything else",
+    "option3": "count from one",
+    "option4": "eat dessert first",
+    "ans": 2,
+    "definition": "Do homework before video games—put priorities in order!"
+  },
+  {
+    "question": "What lesson does the proverb \"Give credit where credit is due\" teach?",
+    "option1": "count allowance",
+    "option2": "win a medal",
+    "option3": "praise and thank the person who actually did the work",
+    "option4": "borrow library books",
+    "ans": 3,
+    "definition": "Always acknowledge teammates for their real contributions."
+  },
+  {
+    "question": "What lesson does the proverb \"It takes all sorts to make a world\" teach?",
+    "option1": "everyone is different, and variety makes our world interesting",
+    "option2": "travel around Earth",
+    "option3": "sort recycling bins",
+    "option4": "collect stamps",
+    "ans": 1,
+    "definition": "Respecting people's differences builds a happier community."
+  },
+  {
+    "question": "What lesson does the proverb \"Keep your eyes on the prize\" teach?",
+    "option1": "stay focused on your goal without getting distracted",
+    "option2": "blink slowly",
+    "option3": "stare at trophies",
+    "option4": "win arcade games",
+    "ans": 1,
+    "definition": "Keep working toward what matters most."
+  },
+  {
+    "question": "What lesson does the proverb \"Might does not make right\" teach?",
+    "option1": "argue loudly",
+    "option2": "lift heavy weights",
+    "option3": "run faster",
+    "option4": "being bigger or stronger doesn't mean you are right or fair",
+    "ans": 4,
+    "definition": "Fairness and kindness matter more than brute force."
+  },
+  {
+    "question": "What lesson does the proverb \"Money can't buy happiness\" teach?",
+    "option1": "shop carefully",
+    "option2": "real joy comes from love, friendship, and kindness rather than things",
+    "option3": "save allowance",
+    "option4": "donate toys",
+    "ans": 2,
+    "definition": "Toys wear out, while friendships and memories last."
+  },
+  {
+    "question": "What lesson does the proverb \"No man is an island\" teach?",
+    "option1": "swim in the ocean",
+    "option2": "visit beaches",
+    "option3": "build sandcastles",
+    "option4": "nobody can live completely alone without help from others",
+    "ans": 4,
+    "definition": "Humans depend on family, friends, and community."
+  },
+  {
+    "question": "What lesson does the proverb \"Only time will tell\" teach?",
+    "option1": "read history",
+    "option2": "wait five minutes",
+    "option3": "check your watch",
+    "option4": "we won't know how something turns out until later",
+    "ans": 4,
+    "definition": "Some answers only become clear in the future."
+  },
+  {
+    "question": "What lesson does the proverb \"Practice what you preach\" teach?",
+    "option1": "read aloud",
+    "option2": "do the good things you tell other people to do",
+    "option3": "give advice daily",
+    "option4": "rehearse speeches",
+    "ans": 2,
+    "definition": "Lead by example, not just words."
+  },
+  {
+    "question": "What lesson does the proverb \"Smooth seas never made a skilled sailor\" teach?",
+    "option1": "swim in calm pools",
+    "option2": "build toy boats",
+    "option3": "sail only in summer",
+    "option4": "overcoming challenges makes you stronger and wiser",
+    "ans": 4,
+    "definition": "Solving tough problems helps us grow smarter and braver."
+  },
+  {
+    "question": "What lesson does the proverb \"Still waters run deep\" teach?",
+    "option1": "don't splash",
+    "option2": "drink calm water",
+    "option3": "quiet people often have deep thoughts and strong feelings",
+    "option4": "ponds are dangerous",
+    "ans": 3,
+    "definition": "Don't underestimate someone just because they are quiet."
+  },
+  {
+    "question": "What lesson does the proverb \"The squeaky wheel gets the grease\" teach?",
+    "option1": "fix broken wagons",
+    "option2": "make loud noises",
+    "option3": "oil your bike chain",
+    "option4": "the person who speaks up politely gets noticed and helped",
+    "ans": 4,
+    "definition": "If you need help in class, raise your hand and speak up!"
+  },
+  {
+    "question": "What lesson does the proverb \"What goes around comes around\" teach?",
+    "option1": "the kindness or meanness you put into the world tends to return to you",
+    "option2": "throw boomerangs",
+    "option3": "share snacks",
+    "option4": "spin on a merry-go-round",
+    "ans": 1,
+    "definition": "Treating people kindly brings kindness back your way."
+  },
+  {
+    "question": "What lesson does the proverb \"Words can hurt more than sticks and stones\" teach?",
+    "option1": "play on playgrounds",
+    "option2": "collect pebbles",
+    "option3": "mean remarks can hurt feelings deeply",
+    "option4": "read poetry",
+    "ans": 3,
+    "definition": "Choose kind words because feelings matter."
+  },
+  {
+    "question": "What lesson does the proverb \"Even the longest journey begins with a single step\" teach?",
+    "option1": "walk only one mile",
+    "option2": "every big project starts with one small first action",
+    "option3": "pack lightly",
+    "option4": "buy hiking boots",
+    "ans": 2,
+    "definition": "Start a huge book or project with page one!"
+  },
+  {
+    "question": "What lesson does the proverb \"Never judge someone until you walk a mile in their shoes\" teach?",
+    "option1": "go jogging",
+    "option2": "measure footprints",
+    "option3": "try to understand another person's situation before criticizing",
+    "option4": "borrow bigger sneakers",
+    "ans": 3,
+    "definition": "Empathy means imagining life from someone else's point of view."
+  },
+  {
+    "question": "What lesson does the proverb \"Two wrongs don't make a right\" teach?",
+    "option1": "ignore mistakes",
+    "option2": "say sorry first",
+    "option3": "getting revenge doesn't fix someone else's bad behavior",
+    "option4": "check math twice",
+    "ans": 3,
+    "definition": "If someone was unkind, staying kind is better than being mean back."
+  },
+  {
+    "question": "What lesson does the proverb \"A calm sea does not make a skilled captain\" teach?",
+    "option1": "avoid storms",
+    "option2": "handling tough situations helps you become a great leader",
+    "option3": "draw pirate ships",
+    "option4": "sail on lakes",
+    "ans": 2,
+    "definition": "Challenges help us develop real skills."
+  },
+  {
+    "question": "What lesson does the proverb \"Sharing is caring\" teach?",
+    "option1": "keep toys hidden",
+    "option2": "cut pizza evenly",
+    "option3": "trade stickers",
+    "option4": "giving part of what you have shows you care about others",
+    "ans": 4,
+    "definition": "Sharing makes playtime happier for everyone."
+  },
+  {
+    "question": "What lesson does the proverb \"Hard work pays off\" teach?",
+    "option1": "rush homework",
+    "option2": "putting in steady effort brings success over time",
+    "option3": "lift rocks",
+    "option4": "get paid for chores",
+    "ans": 2,
+    "definition": "Practicing steadily helps you achieve your goals."
+  },
+  {
+    "question": "What lesson does the proverb \"Count your blessings\" teach?",
+    "option1": "ask for more",
+    "option2": "focus on and be thankful for the good things in your life",
+    "option3": "count coins",
+    "option4": "make wish lists",
+    "ans": 2,
+    "definition": "Gratitude makes everyday life feel brighter."
+  },
+  {
+    "question": "What lesson does the proverb \"Listen more than you talk\" teach?",
+    "option1": "whisper softly",
+    "option2": "sing songs",
+    "option3": "paying close attention helps you learn far more than talking nonstop",
+    "option4": "cover your mouth",
+    "ans": 3,
+    "definition": "We have two ears and one mouth for a reason!"
+  }
+]

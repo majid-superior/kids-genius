@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which is the largest country in the world by area?",
+    "option1": "China",
+    "option2": "Russia",
+    "option3": "USA",
+    "option4": "Canada",
+    "ans": 2,
+    "definition": "Russia is the largest country in the world, covering more land than any other."
+  },
+  {
+    "question": "How many continents are there in the world?",
+    "option1": "5",
+    "option2": "6",
+    "option3": "7",
+    "option4": "8",
+    "ans": 3,
+    "definition": "There are 7 continents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia."
+  },
+  {
+    "question": "Which is the largest ocean in the world?",
+    "option1": "Indian Ocean",
+    "option2": "Pacific Ocean",
+    "option3": "Atlantic Ocean",
+    "option4": "Arctic Ocean",
+    "ans": 2,
+    "definition": "The Pacific Ocean is the largest ocean, covering one-third of the Earth’s surface."
+  },
+  {
+    "question": "Which is the smallest continent in the world?",
+    "option1": "Europe",
+    "option2": "Australia",
+    "option3": "Antarctica",
+    "option4": "South America",
+    "ans": 2,
+    "definition": "Australia is the smallest continent in terms of land area."
+  },
+  {
+    "question": "Which is the tallest mountain in the world?",
+    "option1": "Nanga Parbat",
+    "option2": "Mount Everest",
+    "option3": "K2",
+    "option4": "Karakoram",
+    "ans": 2,
+    "definition": "Mount Everest is the tallest mountain in the world, located in Nepal."
+  },
+  {
+    "question": "Which country is called the Land of the Rising Sun?",
+    "option1": "Pakistan",
+    "option2": "China",
+    "option3": "Japan",
+    "option4": "Korea",
+    "ans": 3,
+    "definition": "Japan is called the Land of the Rising Sun because it is located in the east where the sun rises first."
+  },
+  {
+    "question": "Which is the coldest place on Earth?",
+    "option1": "Greenland",
+    "option2": "Antarctica",
+    "option3": "Siberia",
+    "option4": "Iceland",
+    "ans": 2,
+    "definition": "Antarctica is the coldest place on Earth, covered with ice and snow."
+  },
+  {
+    "question": "Which is the largest sea in the world?",
+    "option1": "Arabian Sea",
+    "option2": "Mediterranean Sea",
+    "option3": "Philippine Sea",
+    "option4": "Red Sea",
+    "ans": 3,
+    "definition": "The Philippine Sea is the largest sea in the world."
+  },
+  {
+    "question": "Which is the longest river in the world?",
+    "option1": "Amazon River",
+    "option2": "Indus River",
+    "option3": "Nile River",
+    "option4": "Yangtze River",
+    "ans": 3,
+    "definition": "The Nile River in Africa is the longest river in the world."
+  },
+  {
+    "question": "Which is the currency of Saudi Arabia?",
+    "option1": "Dirham",
+    "option2": "Dinar",
+    "option3": "Riyal",
+    "option4": "Dollar",
+    "ans": 3,
+    "definition": "The Saudi Riyal is the currency of Saudi Arabia."
+  },
+  {
+    "question": "Which is the smallest ocean in the world?",
+    "option1": "Atlantic Ocean",
+    "option2": "Indian Ocean",
+    "option3": "Arctic Ocean",
+    "option4": "Southern Ocean",
+    "ans": 3,
+    "definition": "The Arctic Ocean is the smallest and shallowest ocean in the world."
+  },
+  {
+    "question": "Which is the capital of Turkey?",
+    "option1": "Istanbul",
+    "option2": "Ankara",
+    "option3": "Izmir",
+    "option4": "Bursa",
+    "ans": 2,
+    "definition": "Ankara is the capital of Turkey, though Istanbul is the largest city."
+  },
+  {
+    "question": "Which geographic feature is defined as: a piece of land surrounded by water on three sides and connected to a mainland?",
+    "option1": "Fjord",
+    "option2": "Isthmus",
+    "option3": "Tributary",
+    "option4": "Peninsula",
+    "ans": 4,
+    "definition": "A peninsula is a piece of land surrounded by water on three sides and connected to a mainland. Florida, Italy, and Arabia are famous examples."
+  },
+  {
+    "question": "What best describes a geographic peninsula?",
+    "option1": "A piece of land surrounded by water on three sides and connected to a mainland",
+    "option2": "A narrow natural waterway connecting two larger seas or oceans",
+    "option3": "A low stretch of land lying between hills or mountains, often with a river running through",
+    "option4": "A huge, slow-moving river of compacted snow and ice on land",
+    "ans": 1,
+    "definition": "A peninsula is a piece of land surrounded by water on three sides and connected to a mainland. Florida, Italy, and Arabia are famous examples."
+  },
+  {
+    "question": "Which geographic feature is defined as: a piece of land completely surrounded by water on all sides?",
+    "option1": "Island",
+    "option2": "Lagoon",
+    "option3": "Strait",
+    "option4": "Oasis",
+    "ans": 1,
+    "definition": "A island is a piece of land completely surrounded by water on all sides. Greenland and Sri Lanka are well-known examples."
+  },
+  {
+    "question": "What best describes a geographic island?",
+    "option1": "A hot spring that periodically shoots steam and boiling water high into the air",
+    "option2": "A fan-shaped area of fertile mud and sand deposited where a river meets the sea",
+    "option3": "A cold, treeless flat plain near the poles where the deeper soil stays frozen year-round",
+    "option4": "A piece of land completely surrounded by water on all sides",
+    "ans": 4,
+    "definition": "A island is a piece of land completely surrounded by water on all sides. Greenland and Sri Lanka are well-known examples."
+  },
+  {
+    "question": "Which geographic feature is defined as: a group or chain of many islands clustered together in a sea or ocean?",
+    "option1": "Atoll",
+    "option2": "Delta",
+    "option3": "Glacier",
+    "option4": "Archipelago",
+    "ans": 4,
+    "definition": "A archipelago is a group or chain of many islands clustered together in a sea or ocean. Indonesia and Japan are huge island chains."
+  },
+  {
+    "question": "What best describes a geographic archipelago?",
+    "option1": "A group or chain of many islands clustered together in a sea or ocean",
+    "option2": "An entire land area from which all rain and melting snow drains into the same river",
+    "option3": "A tropical grassland dotted with scattered trees and distinct wet and dry seasons",
+    "option4": "A high, flat area of land rising steeply above surrounding lower ground",
+    "ans": 1,
+    "definition": "A archipelago is a group or chain of many islands clustered together in a sea or ocean. Indonesia and Japan are huge island chains."
+  },
+  {
+    "question": "Which geographic feature is defined as: a narrow strip of land connecting two larger land areas with water on two sides?",
+    "option1": "Valley",
+    "option2": "Plateau",
+    "option3": "Tundra",
+    "option4": "Isthmus",
+    "ans": 4,
+    "definition": "A isthmus is a narrow strip of land connecting two larger land areas with water on two sides. The Isthmus of Panama connects North and South America."
+  },
+  {
+    "question": "What best describes a geographic isthmus?",
+    "option1": "A narrow strip of land connecting two larger land areas with water on two sides",
+    "option2": "A deep, narrow valley with steep rocky walls carved by a river over millions of years",
+    "option3": "A pointed piece of land jutting out into a sea or ocean",
+    "option4": "The wide mouth of a river where fresh river water mixes with salty ocean tides",
+    "ans": 1,
+    "definition": "A isthmus is a narrow strip of land connecting two larger land areas with water on two sides. The Isthmus of Panama connects North and South America."
+  },
+  {
+    "question": "Which geographic feature is defined as: a narrow natural waterway connecting two larger seas or oceans?",
+    "option1": "Strait",
+    "option2": "Geyser",
+    "option3": "Savanna",
+    "option4": "Canyon",
+    "ans": 1,
+    "definition": "A strait is a narrow natural waterway connecting two larger seas or oceans. The Strait of Gibraltar links the Atlantic Ocean and Mediterranean Sea."
+  },
+  {
+    "question": "What best describes a geographic strait?",
+    "option1": "A smaller stream or river that flows into a larger main river",
+    "option2": "A vast, dry, mostly treeless temperate grassland with hot summers and cold winters",
+    "option3": "A long, narrow, deep sea inlet framed by steep cliffs carved by ancient glaciers",
+    "option4": "A narrow natural waterway connecting two larger seas or oceans",
+    "ans": 4,
+    "definition": "A strait is a narrow natural waterway connecting two larger seas or oceans. The Strait of Gibraltar links the Atlantic Ocean and Mediterranean Sea."
+  },
+  {
+    "question": "Which geographic feature is defined as: a fan-shaped area of fertile mud and sand deposited where a river meets the sea?",
+    "option1": "Fjord",
+    "option2": "Estuary",
+    "option3": "Watershed",
+    "option4": "Delta",
+    "ans": 4,
+    "definition": "A delta is a fan-shaped area of fertile mud and sand deposited where a river meets the sea. The Nile and Indus rivers form broad fertile deltas."
+  },
+  {
+    "question": "What best describes a geographic delta?",
+    "option1": "A fan-shaped area of fertile mud and sand deposited where a river meets the sea",
+    "option2": "An underwater ridge built over centuries by tiny sea animals called corals",
+    "option3": "A fertile green spot in a desert where underground water reaches the surface",
+    "option4": "A shallow body of calm water separated from the deeper sea by a sandbar or coral reef",
+    "ans": 1,
+    "definition": "A delta is a fan-shaped area of fertile mud and sand deposited where a river meets the sea. The Nile and Indus rivers form broad fertile deltas."
+  },
+  {
+    "question": "Which geographic feature is defined as: a high, flat area of land rising steeply above surrounding lower ground?",
+    "option1": "Plateau",
+    "option2": "Oasis",
+    "option3": "Cape",
+    "option4": "Tributary",
+    "ans": 1,
+    "definition": "A plateau is a high, flat area of land rising steeply above surrounding lower ground. The Tibetan Plateau is often called the Roof of the World."
+  },
+  {
+    "question": "What best describes a geographic plateau?",
+    "option1": "A ring-shaped coral island or reef surrounding a central lagoon",
+    "option2": "An opening in Earth's crust where hot magma, ash, and gases erupt onto the surface",
+    "option3": "A huge, slow-moving river of compacted snow and ice on land",
+    "option4": "A high, flat area of land rising steeply above surrounding lower ground",
+    "ans": 4,
+    "definition": "A plateau is a high, flat area of land rising steeply above surrounding lower ground. The Tibetan Plateau is often called the Roof of the World."
+  },
+  {
+    "question": "Which geographic feature is defined as: a deep, narrow valley with steep rocky walls carved by a river over millions of years?",
+    "option1": "Glacier",
+    "option2": "Canyon",
+    "option3": "Lagoon",
+    "option4": "Steppe",
+    "ans": 2,
+    "definition": "A canyon is a deep, narrow valley with steep rocky walls carved by a river over millions of years. The Grand Canyon in the USA was carved by the Colorado River."
+  },
+  {
+    "question": "What best describes a geographic canyon?",
+    "option1": "A cold, treeless flat plain near the poles where the deeper soil stays frozen year-round",
+    "option2": "A low stretch of land lying between hills or mountains, often with a river running through",
+    "option3": "A deep, narrow valley with steep rocky walls carved by a river over millions of years",
+    "option4": "A piece of land surrounded by water on three sides and connected to a mainland",
+    "ans": 3,
+    "definition": "A canyon is a deep, narrow valley with steep rocky walls carved by a river over millions of years. The Grand Canyon in the USA was carved by the Colorado River."
+  },
+  {
+    "question": "Which geographic feature is defined as: a long, narrow, deep sea inlet framed by steep cliffs carved by ancient glaciers?",
+    "option1": "Coral reef",
+    "option2": "Atoll",
+    "option3": "Tundra",
+    "option4": "Fjord",
+    "ans": 4,
+    "definition": "A fjord is a long, narrow, deep sea inlet framed by steep cliffs carved by ancient glaciers. Norway and New Zealand are famous for dramatic coastal inlets."
+  },
+  {
+    "question": "What best describes a geographic fjord?",
+    "option1": "A tropical grassland dotted with scattered trees and distinct wet and dry seasons",
+    "option2": "A long, narrow, deep sea inlet framed by steep cliffs carved by ancient glaciers",
+    "option3": "A piece of land completely surrounded by water on all sides",
+    "option4": "A hot spring that periodically shoots steam and boiling water high into the air",
+    "ans": 2,
+    "definition": "A fjord is a long, narrow, deep sea inlet framed by steep cliffs carved by ancient glaciers. Norway and New Zealand are famous for dramatic coastal inlets."
+  },
+  {
+    "question": "Which geographic feature is defined as: a fertile green spot in a desert where underground water reaches the surface?",
+    "option1": "Savanna",
+    "option2": "Volcano",
+    "option3": "Oasis",
+    "option4": "Valley",
+    "ans": 3,
+    "definition": "A oasis is a fertile green spot in a desert where underground water reaches the surface. Date palms and desert travelers rely on these watery havens."
+  },
+  {
+    "question": "What best describes a geographic oasis?",
+    "option1": "A fertile green spot in a desert where underground water reaches the surface",
+    "option2": "The wide mouth of a river where fresh river water mixes with salty ocean tides",
+    "option3": "An entire land area from which all rain and melting snow drains into the same river",
+    "option4": "A group or chain of many islands clustered together in a sea or ocean",
+    "ans": 1,
+    "definition": "A oasis is a fertile green spot in a desert where underground water reaches the surface. Date palms and desert travelers rely on these watery havens."
+  },
+  {
+    "question": "Which geographic feature is defined as: a huge, slow-moving river of compacted snow and ice on land?",
+    "option1": "Glacier",
+    "option2": "Estuary",
+    "option3": "Peninsula",
+    "option4": "Geyser",
+    "ans": 1,
+    "definition": "A glacier is a huge, slow-moving river of compacted snow and ice on land. High mountains like the Karakoram hold massive frozen ice rivers."
+  },
+  {
+    "question": "What best describes a geographic glacier?",
+    "option1": "A narrow strip of land connecting two larger land areas with water on two sides",
+    "option2": "A pointed piece of land jutting out into a sea or ocean",
+    "option3": "A huge, slow-moving river of compacted snow and ice on land",
+    "option4": "A smaller stream or river that flows into a larger main river",
+    "ans": 3,
+    "definition": "A glacier is a huge, slow-moving river of compacted snow and ice on land. High mountains like the Karakoram hold massive frozen ice rivers."
+  },
+  {
+    "question": "Which geographic feature is defined as: a cold, treeless flat plain near the poles where the deeper soil stays frozen year-round?",
+    "option1": "Tributary",
+    "option2": "Tundra",
+    "option3": "Watershed",
+    "option4": "Island",
+    "ans": 2,
+    "definition": "A tundra is a cold, treeless flat plain near the poles where the deeper soil stays frozen year-round. Arctic foxes and mosses live on these icy plains."
+  },
+  {
+    "question": "What best describes a geographic tundra?",
+    "option1": "A narrow natural waterway connecting two larger seas or oceans",
+    "option2": "A vast, dry, mostly treeless temperate grassland with hot summers and cold winters",
+    "option3": "A shallow body of calm water separated from the deeper sea by a sandbar or coral reef",
+    "option4": "A cold, treeless flat plain near the poles where the deeper soil stays frozen year-round",
+    "ans": 4,
+    "definition": "A tundra is a cold, treeless flat plain near the poles where the deeper soil stays frozen year-round. Arctic foxes and mosses live on these icy plains."
+  },
+  {
+    "question": "Which geographic feature is defined as: a tropical grassland dotted with scattered trees and distinct wet and dry seasons?",
+    "option1": "Cape",
+    "option2": "Archipelago",
+    "option3": "Savanna",
+    "option4": "Lagoon",
+    "ans": 3,
+    "definition": "A savanna is a tropical grassland dotted with scattered trees and distinct wet and dry seasons. Zebras, giraffes, and lions roam African grasslands like this."
+  },
+  {
+    "question": "What best describes a geographic savanna?",
+    "option1": "A tropical grassland dotted with scattered trees and distinct wet and dry seasons",
+    "option2": "A fan-shaped area of fertile mud and sand deposited where a river meets the sea",
+    "option3": "A ring-shaped coral island or reef surrounding a central lagoon",
+    "option4": "An underwater ridge built over centuries by tiny sea animals called corals",
+    "ans": 1,
+    "definition": "A savanna is a tropical grassland dotted with scattered trees and distinct wet and dry seasons. Zebras, giraffes, and lions roam African grasslands like this."
+  },
+  {
+    "question": "Which geographic feature is defined as: the wide mouth of a river where fresh river water mixes with salty ocean tides?",
+    "option1": "Steppe",
+    "option2": "Atoll",
+    "option3": "Isthmus",
+    "option4": "Estuary",
+    "ans": 4,
+    "definition": "A estuary is the wide mouth of a river where fresh river water mixes with salty ocean tides. Many young fish and crabs shelter in this brackish water zone."
+  },
+  {
+    "question": "What best describes a geographic estuary?",
+    "option1": "An opening in Earth's crust where hot magma, ash, and gases erupt onto the surface",
+    "option2": "The wide mouth of a river where fresh river water mixes with salty ocean tides",
+    "option3": "A low stretch of land lying between hills or mountains, often with a river running through",
+    "option4": "A high, flat area of land rising steeply above surrounding lower ground",
+    "ans": 2,
+    "definition": "A estuary is the wide mouth of a river where fresh river water mixes with salty ocean tides. Many young fish and crabs shelter in this brackish water zone."
+  },
+  {
+    "question": "Which geographic feature is defined as: a smaller stream or river that flows into a larger main river?",
+    "option1": "Valley",
+    "option2": "Coral reef",
+    "option3": "Strait",
+    "option4": "Tributary",
+    "ans": 4,
+    "definition": "A tributary is a smaller stream or river that flows into a larger main river. The Jhelum and Chenab feed into the mighty Indus system."
+  },
+  {
+    "question": "What best describes a geographic tributary?",
+    "option1": "A piece of land surrounded by water on three sides and connected to a mainland",
+    "option2": "A smaller stream or river that flows into a larger main river",
+    "option3": "A deep, narrow valley with steep rocky walls carved by a river over millions of years",
+    "option4": "A hot spring that periodically shoots steam and boiling water high into the air",
+    "ans": 2,
+    "definition": "A tributary is a smaller stream or river that flows into a larger main river. The Jhelum and Chenab feed into the mighty Indus system."
+  },
+  {
+    "question": "Which geographic feature is defined as: a shallow body of calm water separated from the deeper sea by a sandbar or coral reef?",
+    "option1": "Geyser",
+    "option2": "Delta",
+    "option3": "Lagoon",
+    "option4": "Volcano",
+    "ans": 3,
+    "definition": "A lagoon is a shallow body of calm water separated from the deeper sea by a sandbar or coral reef. Bright turquoise shallow waters inside coral rings are classic examples."
+  },
+  {
+    "question": "What best describes a geographic lagoon?",
+    "option1": "A shallow body of calm water separated from the deeper sea by a sandbar or coral reef",
+    "option2": "A long, narrow, deep sea inlet framed by steep cliffs carved by ancient glaciers",
+    "option3": "A piece of land completely surrounded by water on all sides",
+    "option4": "An entire land area from which all rain and melting snow drains into the same river",
+    "ans": 1,
+    "definition": "A lagoon is a shallow body of calm water separated from the deeper sea by a sandbar or coral reef. Bright turquoise shallow waters inside coral rings are classic examples."
+  },
+  {
+    "question": "Which geographic feature is defined as: a ring-shaped coral island or reef surrounding a central lagoon?",
+    "option1": "Atoll",
+    "option2": "Peninsula",
+    "option3": "Plateau",
+    "option4": "Watershed",
+    "ans": 1,
+    "definition": "A atoll is a ring-shaped coral island or reef surrounding a central lagoon. Many low tropical Pacific islands formed around sunken volcanoes."
+  },
+  {
+    "question": "What best describes a geographic atoll?",
+    "option1": "A pointed piece of land jutting out into a sea or ocean",
+    "option2": "A ring-shaped coral island or reef surrounding a central lagoon",
+    "option3": "A fertile green spot in a desert where underground water reaches the surface",
+    "option4": "A group or chain of many islands clustered together in a sea or ocean",
+    "ans": 2,
+    "definition": "A atoll is a ring-shaped coral island or reef surrounding a central lagoon. Many low tropical Pacific islands formed around sunken volcanoes."
+  },
+  {
+    "question": "Which geographic feature is defined as: a low stretch of land lying between hills or mountains, often with a river running through?",
+    "option1": "Canyon",
+    "option2": "Cape",
+    "option3": "Island",
+    "option4": "Valley",
+    "ans": 4,
+    "definition": "A valley is a low stretch of land lying between hills or mountains, often with a river running through. Swat and Hunza are famous scenic examples in northern Pakistan."
+  },
+  {
+    "question": "What best describes a geographic valley?",
+    "option1": "A huge, slow-moving river of compacted snow and ice on land",
+    "option2": "A vast, dry, mostly treeless temperate grassland with hot summers and cold winters",
+    "option3": "A low stretch of land lying between hills or mountains, often with a river running through",
+    "option4": "A narrow strip of land connecting two larger land areas with water on two sides",
+    "ans": 3,
+    "definition": "A valley is a low stretch of land lying between hills or mountains, often with a river running through. Swat and Hunza are famous scenic examples in northern Pakistan."
+  },
+  {
+    "question": "Which geographic feature is defined as: a hot spring that periodically shoots steam and boiling water high into the air?",
+    "option1": "Fjord",
+    "option2": "Geyser",
+    "option3": "Steppe",
+    "option4": "Archipelago",
+    "ans": 2,
+    "definition": "A geyser is a hot spring that periodically shoots steam and boiling water high into the air. Old Faithful in Yellowstone National Park is a famous example."
+  },
+  {
+    "question": "What best describes a geographic geyser?",
+    "option1": "An underwater ridge built over centuries by tiny sea animals called corals",
+    "option2": "A cold, treeless flat plain near the poles where the deeper soil stays frozen year-round",
+    "option3": "A narrow natural waterway connecting two larger seas or oceans",
+    "option4": "A hot spring that periodically shoots steam and boiling water high into the air",
+    "ans": 4,
+    "definition": "A geyser is a hot spring that periodically shoots steam and boiling water high into the air. Old Faithful in Yellowstone National Park is a famous example."
+  },
+  {
+    "question": "Which geographic feature is defined as: an entire land area from which all rain and melting snow drains into the same river?",
+    "option1": "Watershed",
+    "option2": "Isthmus",
+    "option3": "Coral reef",
+    "option4": "Oasis",
+    "ans": 1,
+    "definition": "A watershed is an entire land area from which all rain and melting snow drains into the same river. Ridges and mountains divide one drainage basin from the next."
+  },
+  {
+    "question": "What best describes a geographic watershed?",
+    "option1": "A tropical grassland dotted with scattered trees and distinct wet and dry seasons",
+    "option2": "A fan-shaped area of fertile mud and sand deposited where a river meets the sea",
+    "option3": "An entire land area from which all rain and melting snow drains into the same river",
+    "option4": "An opening in Earth's crust where hot magma, ash, and gases erupt onto the surface",
+    "ans": 3,
+    "definition": "A watershed is an entire land area from which all rain and melting snow drains into the same river. Ridges and mountains divide one drainage basin from the next."
+  },
+  {
+    "question": "Which geographic feature is defined as: a pointed piece of land jutting out into a sea or ocean?",
+    "option1": "Volcano",
+    "option2": "Strait",
+    "option3": "Glacier",
+    "option4": "Cape",
+    "ans": 4,
+    "definition": "A cape is a pointed piece of land jutting out into a sea or ocean. The Cape of Good Hope lies near the southern tip of Africa."
+  },
+  {
+    "question": "What best describes a geographic cape?",
+    "option1": "A piece of land surrounded by water on three sides and connected to a mainland",
+    "option2": "A pointed piece of land jutting out into a sea or ocean",
+    "option3": "The wide mouth of a river where fresh river water mixes with salty ocean tides",
+    "option4": "A high, flat area of land rising steeply above surrounding lower ground",
+    "ans": 2,
+    "definition": "A cape is a pointed piece of land jutting out into a sea or ocean. The Cape of Good Hope lies near the southern tip of Africa."
+  },
+  {
+    "question": "Which geographic feature is defined as: a vast, dry, mostly treeless temperate grassland with hot summers and cold winters?",
+    "option1": "Steppe",
+    "option2": "Tundra",
+    "option3": "Peninsula",
+    "option4": "Delta",
+    "ans": 1,
+    "definition": "A steppe is a vast, dry, mostly treeless temperate grassland with hot summers and cold winters. Central Asia stretches across thousands of kilometers of grassy plains."
+  },
+  {
+    "question": "What best describes a geographic steppe?",
+    "option1": "A deep, narrow valley with steep rocky walls carved by a river over millions of years",
+    "option2": "A piece of land completely surrounded by water on all sides",
+    "option3": "A vast, dry, mostly treeless temperate grassland with hot summers and cold winters",
+    "option4": "A smaller stream or river that flows into a larger main river",
+    "ans": 3,
+    "definition": "A steppe is a vast, dry, mostly treeless temperate grassland with hot summers and cold winters. Central Asia stretches across thousands of kilometers of grassy plains."
+  },
+  {
+    "question": "Which geographic feature is defined as: an underwater ridge built over centuries by tiny sea animals called corals?",
+    "option1": "Island",
+    "option2": "Coral reef",
+    "option3": "Plateau",
+    "option4": "Savanna",
+    "ans": 2,
+    "definition": "A coral reef is an underwater ridge built over centuries by tiny sea animals called corals. The Great Barrier Reef in Australia is the largest on Earth."
+  },
+  {
+    "question": "What best describes a geographic coral reef?",
+    "option1": "A long, narrow, deep sea inlet framed by steep cliffs carved by ancient glaciers",
+    "option2": "A group or chain of many islands clustered together in a sea or ocean",
+    "option3": "A shallow body of calm water separated from the deeper sea by a sandbar or coral reef",
+    "option4": "An underwater ridge built over centuries by tiny sea animals called corals",
+    "ans": 4,
+    "definition": "A coral reef is an underwater ridge built over centuries by tiny sea animals called corals. The Great Barrier Reef in Australia is the largest on Earth."
+  },
+  {
+    "question": "Which geographic feature is defined as: an opening in earth's crust where hot magma, ash, and gases erupt onto the surface?",
+    "option1": "Volcano",
+    "option2": "Canyon",
+    "option3": "Estuary",
+    "option4": "Archipelago",
+    "ans": 1,
+    "definition": "A volcano is an opening in earth's crust where hot magma, ash, and gases erupt onto the surface. Mount Fuji and Mount Etna are famous examples."
+  },
+  {
+    "question": "What best describes a geographic volcano?",
+    "option1": "A ring-shaped coral island or reef surrounding a central lagoon",
+    "option2": "A fertile green spot in a desert where underground water reaches the surface",
+    "option3": "An opening in Earth's crust where hot magma, ash, and gases erupt onto the surface",
+    "option4": "A narrow strip of land connecting two larger land areas with water on two sides",
+    "ans": 3,
+    "definition": "A volcano is an opening in earth's crust where hot magma, ash, and gases erupt onto the surface. Mount Fuji and Mount Etna are famous examples."
+  },
+  {
+    "question": "Which famous geographic feature is the largest hot desert in the world, stretching across northern africa?",
+    "option1": "Mariana Trench",
+    "option2": "Strait of Gibraltar",
+    "option3": "Greenland",
+    "option4": "Sahara Desert",
+    "ans": 4,
+    "definition": "Sahara Desert is the largest hot desert in the world, stretching across northern africa."
+  },
+  {
+    "question": "Where or what is the Sahara Desert best known as?",
+    "option1": "A large island nation off southeastern Africa famous for wild lemurs",
+    "option2": "The largest hot desert in the world, stretching across northern Africa",
+    "option3": "A super-salty lake between Jordan and Israel whose shores are the lowest land on Earth",
+    "option4": "The longest continental mountain range on Earth, running along western South America",
+    "ans": 2,
+    "definition": "Sahara Desert is famous as the desert in north africa: the largest hot desert in the world, stretching across northern africa."
+  },
+  {
+    "question": "Which famous geographic feature is the driest non-polar desert on earth, located along chile's pacific coast?",
+    "option1": "Atacama Desert",
+    "option2": "Madagascar",
+    "option3": "Bering Strait",
+    "option4": "Great Barrier Reef",
+    "ans": 1,
+    "definition": "Atacama Desert is the driest non-polar desert on earth, located along chile's pacific coast."
+  },
+  {
+    "question": "Where or what is the Atacama Desert best known as?",
+    "option1": "A human-made waterway in Egypt linking the Mediterranean Sea to the Red Sea",
+    "option2": "The world's largest enclosed inland body of water, bordered by five countries",
+    "option3": "The driest non-polar desert on Earth, located along Chile's Pacific coast",
+    "option4": "The highest mountain range on Earth, home to Mount Everest in Asia",
+    "ans": 3,
+    "definition": "Atacama Desert is famous as the driest non-polar desert: the driest non-polar desert on earth, located along chile's pacific coast."
+  },
+  {
+    "question": "Which famous geographic feature is a vast cold-winter desert spanning northern china and southern mongolia?",
+    "option1": "Andes Mountains",
+    "option2": "Suez Canal",
+    "option3": "Gobi Desert",
+    "option4": "Dead Sea",
+    "ans": 3,
+    "definition": "Gobi Desert is a vast cold-winter desert spanning northern china and southern mongolia."
+  },
+  {
+    "question": "Where or what is the Gobi Desert best known as?",
+    "option1": "A vast cold-winter desert spanning northern China and southern Mongolia",
+    "option2": "A human-made waterway across Central America linking the Atlantic and Pacific oceans",
+    "option3": "The deepest freshwater lake in the world, located in Siberia, Russia",
+    "option4": "The largest tropical rainforest on Earth, located mostly in Brazil",
+    "ans": 1,
+    "definition": "Gobi Desert is famous as the desert in east asia: a vast cold-winter desert spanning northern china and southern mongolia."
+  },
+  {
+    "question": "Which famous geographic feature is the largest island in the world that is not considered a continent?",
+    "option1": "Panama Canal",
+    "option2": "Caspian Sea",
+    "option3": "Himalayas",
+    "option4": "Greenland",
+    "ans": 4,
+    "definition": "Greenland is the largest island in the world that is not considered a continent."
+  },
+  {
+    "question": "Where or what is the Greenland best known as?",
+    "option1": "The narrow sea passage separating Spain in Europe from Morocco in Africa",
+    "option2": "The largest island in the world that is not considered a continent",
+    "option3": "The largest peninsula in the world, located in southwest Asia",
+    "option4": "The largest freshwater lake in the world by surface area, in North America",
+    "ans": 2,
+    "definition": "Greenland is famous as the world's largest island: the largest island in the world that is not considered a continent."
+  },
+  {
+    "question": "Which famous geographic feature is a large island nation off southeastern africa famous for wild lemurs?",
+    "option1": "Strait of Gibraltar",
+    "option2": "Madagascar",
+    "option3": "Amazon Rainforest",
+    "option4": "Lake Baikal",
+    "ans": 2,
+    "definition": "Madagascar is a large island nation off southeastern africa famous for wild lemurs."
+  },
+  {
+    "question": "Where or what is the Madagascar best known as?",
+    "option1": "The deepest known part of Earth's oceans, located in the western Pacific",
+    "option2": "The narrow waterway separating Russia in Asia from Alaska in North America",
+    "option3": "A narrow warm sea between northeastern Africa and the Arabian Peninsula",
+    "option4": "A large island nation off southeastern Africa famous for wild lemurs",
+    "ans": 4,
+    "definition": "Madagascar is famous as the large island off southeast africa: a large island nation off southeastern africa famous for wild lemurs."
+  },
+  {
+    "question": "Which famous geographic feature is a human-made waterway in egypt linking the mediterranean sea to the red sea?",
+    "option1": "Lake Superior",
+    "option2": "Bering Strait",
+    "option3": "Suez Canal",
+    "option4": "Arabian Peninsula",
+    "ans": 3,
+    "definition": "Suez Canal is a human-made waterway in egypt linking the mediterranean sea to the red sea."
+  },
+  {
+    "question": "Where or what is the Suez Canal best known as?",
+    "option1": "A human-made waterway in Egypt linking the Mediterranean Sea to the Red Sea",
+    "option2": "A super-salty lake between Jordan and Israel whose shores are the lowest land on Earth",
+    "option3": "A large sea enclosed by southern Europe, western Asia, and northern Africa",
+    "option4": "The world's largest coral reef system, stretching off northeastern Australia",
+    "ans": 1,
+    "definition": "Suez Canal is famous as the canal connecting mediterranean and red seas: a human-made waterway in egypt linking the mediterranean sea to the red sea."
+  },
+  {
+    "question": "Which famous geographic feature is a human-made waterway across central america linking the atlantic and pacific oceans?",
+    "option1": "Mariana Trench",
+    "option2": "Red Sea",
+    "option3": "Dead Sea",
+    "option4": "Panama Canal",
+    "ans": 4,
+    "definition": "Panama Canal is a human-made waterway across central america linking the atlantic and pacific oceans."
+  },
+  {
+    "question": "Where or what is the Panama Canal best known as?",
+    "option1": "A human-made waterway across Central America linking the Atlantic and Pacific oceans",
+    "option2": "The world's largest enclosed inland body of water, bordered by five countries",
+    "option3": "The longest continental mountain range on Earth, running along western South America",
+    "option4": "The highest and largest plateau on Earth, known as the Roof of the World",
+    "ans": 1,
+    "definition": "Panama Canal is famous as the canal connecting atlantic and pacific oceans: a human-made waterway across central america linking the atlantic and pacific oceans."
+  },
+  {
+    "question": "Which famous geographic feature is the narrow sea passage separating spain in europe from morocco in africa?",
+    "option1": "Caspian Sea",
+    "option2": "Great Barrier Reef",
+    "option3": "Strait of Gibraltar",
+    "option4": "Mediterranean Sea",
+    "ans": 3,
+    "definition": "Strait of Gibraltar is the narrow sea passage separating spain in europe from morocco in africa."
+  },
+  {
+    "question": "Where or what is the Strait of Gibraltar best known as?",
+    "option1": "The highest mountain range on Earth, home to Mount Everest in Asia",
+    "option2": "The narrow sea passage separating Spain in Europe from Morocco in Africa",
+    "option3": "The largest hot desert in the world, stretching across northern Africa",
+    "option4": "The deepest freshwater lake in the world, located in Siberia, Russia",
+    "ans": 2,
+    "definition": "Strait of Gibraltar is famous as the strait between europe and africa: the narrow sea passage separating spain in europe from morocco in africa."
+  },
+  {
+    "question": "Which famous geographic feature is the narrow waterway separating russia in asia from alaska in north america?",
+    "option1": "Tibetan Plateau",
+    "option2": "Lake Baikal",
+    "option3": "Bering Strait",
+    "option4": "Andes Mountains",
+    "ans": 3,
+    "definition": "Bering Strait is the narrow waterway separating russia in asia from alaska in north america."
+  },
+  {
+    "question": "Where or what is the Bering Strait best known as?",
+    "option1": "The largest freshwater lake in the world by surface area, in North America",
+    "option2": "The driest non-polar desert on Earth, located along Chile's Pacific coast",
+    "option3": "The largest tropical rainforest on Earth, located mostly in Brazil",
+    "option4": "The narrow waterway separating Russia in Asia from Alaska in North America",
+    "ans": 4,
+    "definition": "Bering Strait is famous as the strait between asia and north america: the narrow waterway separating russia in asia from alaska in north america."
+  },
+  {
+    "question": "Which famous geographic feature is a super-salty lake between jordan and israel whose shores are the lowest land on earth?",
+    "option1": "Lake Superior",
+    "option2": "Dead Sea",
+    "option3": "Himalayas",
+    "option4": "Sahara Desert",
+    "ans": 2,
+    "definition": "Dead Sea is a super-salty lake between jordan and israel whose shores are the lowest land on earth."
+  },
+  {
+    "question": "Where or what is the Dead Sea best known as?",
+    "option1": "A super-salty lake between Jordan and Israel whose shores are the lowest land on Earth",
+    "option2": "A vast cold-winter desert spanning northern China and southern Mongolia",
+    "option3": "The largest peninsula in the world, located in southwest Asia",
+    "option4": "The deepest known part of Earth's oceans, located in the western Pacific",
+    "ans": 1,
+    "definition": "Dead Sea is famous as the saltiest lowest-elevation lake: a super-salty lake between jordan and israel whose shores are the lowest land on earth."
+  },
+  {
+    "question": "Which famous geographic feature is the world's largest enclosed inland body of water, bordered by five countries?",
+    "option1": "Atacama Desert",
+    "option2": "Caspian Sea",
+    "option3": "Mariana Trench",
+    "option4": "Amazon Rainforest",
+    "ans": 2,
+    "definition": "Caspian Sea is the world's largest enclosed inland body of water, bordered by five countries."
+  },
+  {
+    "question": "Where or what is the Caspian Sea best known as?",
+    "option1": "The world's largest coral reef system, stretching off northeastern Australia",
+    "option2": "The largest island in the world that is not considered a continent",
+    "option3": "The world's largest enclosed inland body of water, bordered by five countries",
+    "option4": "A narrow warm sea between northeastern Africa and the Arabian Peninsula",
+    "ans": 3,
+    "definition": "Caspian Sea is famous as the world's largest inland sea/lake: the world's largest enclosed inland body of water, bordered by five countries."
+  },
+  {
+    "question": "Which famous geographic feature is the deepest freshwater lake in the world, located in siberia, russia?",
+    "option1": "Lake Baikal",
+    "option2": "Great Barrier Reef",
+    "option3": "Arabian Peninsula",
+    "option4": "Gobi Desert",
+    "ans": 1,
+    "definition": "Lake Baikal is the deepest freshwater lake in the world, located in siberia, russia."
+  },
+  {
+    "question": "Where or what is the Lake Baikal best known as?",
+    "option1": "The longest continental mountain range on Earth, running along western South America",
+    "option2": "A large sea enclosed by southern Europe, western Asia, and northern Africa",
+    "option3": "A large island nation off southeastern Africa famous for wild lemurs",
+    "option4": "The deepest freshwater lake in the world, located in Siberia, Russia",
+    "ans": 4,
+    "definition": "Lake Baikal is famous as the world's deepest freshwater lake: the deepest freshwater lake in the world, located in siberia, russia."
+  },
+  {
+    "question": "Which famous geographic feature is the largest freshwater lake in the world by surface area, in north america?",
+    "option1": "Lake Superior",
+    "option2": "Greenland",
+    "option3": "Andes Mountains",
+    "option4": "Red Sea",
+    "ans": 1,
+    "definition": "Lake Superior is the largest freshwater lake in the world by surface area, in north america."
+  },
+  {
+    "question": "Where or what is the Lake Superior best known as?",
+    "option1": "The highest mountain range on Earth, home to Mount Everest in Asia",
+    "option2": "The highest and largest plateau on Earth, known as the Roof of the World",
+    "option3": "A human-made waterway in Egypt linking the Mediterranean Sea to the Red Sea",
+    "option4": "The largest freshwater lake in the world by surface area, in North America",
+    "ans": 4,
+    "definition": "Lake Superior is famous as the largest freshwater lake by area: the largest freshwater lake in the world by surface area, in north america."
+  },
+  {
+    "question": "Which famous geographic feature is the deepest known part of earth's oceans, located in the western pacific?",
+    "option1": "Mediterranean Sea",
+    "option2": "Mariana Trench",
+    "option3": "Madagascar",
+    "option4": "Himalayas",
+    "ans": 2,
+    "definition": "Mariana Trench is the deepest known part of earth's oceans, located in the western pacific."
+  },
+  {
+    "question": "Where or what is the Mariana Trench best known as?",
+    "option1": "The largest tropical rainforest on Earth, located mostly in Brazil",
+    "option2": "A human-made waterway across Central America linking the Atlantic and Pacific oceans",
+    "option3": "The deepest known part of Earth's oceans, located in the western Pacific",
+    "option4": "The largest hot desert in the world, stretching across northern Africa",
+    "ans": 3,
+    "definition": "Mariana Trench is famous as the deepest ocean trench: the deepest known part of earth's oceans, located in the western pacific."
+  },
+  {
+    "question": "Which famous geographic feature is the world's largest coral reef system, stretching off northeastern australia?",
+    "option1": "Suez Canal",
+    "option2": "Tibetan Plateau",
+    "option3": "Great Barrier Reef",
+    "option4": "Amazon Rainforest",
+    "ans": 3,
+    "definition": "Great Barrier Reef is the world's largest coral reef system, stretching off northeastern australia."
+  },
+  {
+    "question": "Where or what is the Great Barrier Reef best known as?",
+    "option1": "The world's largest coral reef system, stretching off northeastern Australia",
+    "option2": "The largest peninsula in the world, located in southwest Asia",
+    "option3": "The narrow sea passage separating Spain in Europe from Morocco in Africa",
+    "option4": "The driest non-polar desert on Earth, located along Chile's Pacific coast",
+    "ans": 1,
+    "definition": "Great Barrier Reef is famous as the largest coral reef system: the world's largest coral reef system, stretching off northeastern australia."
+  },
+  {
+    "question": "Which famous geographic feature is the longest continental mountain range on earth, running along western south america?",
+    "option1": "Arabian Peninsula",
+    "option2": "Andes Mountains",
+    "option3": "Panama Canal",
+    "option4": "Sahara Desert",
+    "ans": 2,
+    "definition": "Andes Mountains is the longest continental mountain range on earth, running along western south america."
+  },
+  {
+    "question": "Where or what is the Andes Mountains best known as?",
+    "option1": "A vast cold-winter desert spanning northern China and southern Mongolia",
+    "option2": "The narrow waterway separating Russia in Asia from Alaska in North America",
+    "option3": "A narrow warm sea between northeastern Africa and the Arabian Peninsula",
+    "option4": "The longest continental mountain range on Earth, running along western South America",
+    "ans": 4,
+    "definition": "Andes Mountains is famous as the world's longest continental mountain range: the longest continental mountain range on earth, running along western south america."
+  },
+  {
+    "question": "Which famous geographic feature is the highest mountain range on earth, home to mount everest in asia?",
+    "option1": "Atacama Desert",
+    "option2": "Strait of Gibraltar",
+    "option3": "Red Sea",
+    "option4": "Himalayas",
+    "ans": 4,
+    "definition": "Himalayas is the highest mountain range on earth, home to mount everest in asia."
+  },
+  {
+    "question": "Where or what is the Himalayas best known as?",
+    "option1": "A super-salty lake between Jordan and Israel whose shores are the lowest land on Earth",
+    "option2": "The largest island in the world that is not considered a continent",
+    "option3": "The highest mountain range on Earth, home to Mount Everest in Asia",
+    "option4": "A large sea enclosed by southern Europe, western Asia, and northern Africa",
+    "ans": 3,
+    "definition": "Himalayas is famous as the world's highest mountain range: the highest mountain range on earth, home to mount everest in asia."
+  },
+  {
+    "question": "Which famous geographic feature is the largest tropical rainforest on earth, located mostly in brazil?",
+    "option1": "Gobi Desert",
+    "option2": "Amazon Rainforest",
+    "option3": "Bering Strait",
+    "option4": "Mediterranean Sea",
+    "ans": 2,
+    "definition": "Amazon Rainforest is the largest tropical rainforest on earth, located mostly in brazil."
+  },
+  {
+    "question": "Where or what is the Amazon Rainforest best known as?",
+    "option1": "The largest tropical rainforest on Earth, located mostly in Brazil",
+    "option2": "The highest and largest plateau on Earth, known as the Roof of the World",
+    "option3": "A large island nation off southeastern Africa famous for wild lemurs",
+    "option4": "The world's largest enclosed inland body of water, bordered by five countries",
+    "ans": 1,
+    "definition": "Amazon Rainforest is famous as the world's largest tropical rainforest: the largest tropical rainforest on earth, located mostly in brazil."
+  },
+  {
+    "question": "Which famous geographic feature is the largest peninsula in the world, located in southwest asia?",
+    "option1": "Tibetan Plateau",
+    "option2": "Arabian Peninsula",
+    "option3": "Dead Sea",
+    "option4": "Greenland",
+    "ans": 2,
+    "definition": "Arabian Peninsula is the largest peninsula in the world, located in southwest asia."
+  },
+  {
+    "question": "Where or what is the Arabian Peninsula best known as?",
+    "option1": "The largest hot desert in the world, stretching across northern Africa",
+    "option2": "The deepest freshwater lake in the world, located in Siberia, Russia",
+    "option3": "A human-made waterway in Egypt linking the Mediterranean Sea to the Red Sea",
+    "option4": "The largest peninsula in the world, located in southwest Asia",
+    "ans": 4,
+    "definition": "Arabian Peninsula is famous as the world's largest peninsula: the largest peninsula in the world, located in southwest asia."
+  },
+  {
+    "question": "Which famous geographic feature is a narrow warm sea between northeastern africa and the arabian peninsula?",
+    "option1": "Sahara Desert",
+    "option2": "Madagascar",
+    "option3": "Red Sea",
+    "option4": "Caspian Sea",
+    "ans": 3,
+    "definition": "Red Sea is a narrow warm sea between northeastern africa and the arabian peninsula."
+  },
+  {
+    "question": "Where or what is the Red Sea best known as?",
+    "option1": "A narrow warm sea between northeastern Africa and the Arabian Peninsula",
+    "option2": "A human-made waterway across Central America linking the Atlantic and Pacific oceans",
+    "option3": "The largest freshwater lake in the world by surface area, in North America",
+    "option4": "The driest non-polar desert on Earth, located along Chile's Pacific coast",
+    "ans": 1,
+    "definition": "Red Sea is famous as the sea between africa and arabia: a narrow warm sea between northeastern africa and the arabian peninsula."
+  },
+  {
+    "question": "Which famous geographic feature is a large sea enclosed by southern europe, western asia, and northern africa?",
+    "option1": "Atacama Desert",
+    "option2": "Lake Baikal",
+    "option3": "Mediterranean Sea",
+    "option4": "Suez Canal",
+    "ans": 3,
+    "definition": "Mediterranean Sea is a large sea enclosed by southern europe, western asia, and northern africa."
+  },
+  {
+    "question": "Where or what is the Mediterranean Sea best known as?",
+    "option1": "A large sea enclosed by southern Europe, western Asia, and northern Africa",
+    "option2": "The narrow sea passage separating Spain in Europe from Morocco in Africa",
+    "option3": "The deepest known part of Earth's oceans, located in the western Pacific",
+    "option4": "A vast cold-winter desert spanning northern China and southern Mongolia",
+    "ans": 1,
+    "definition": "Mediterranean Sea is famous as the sea between europe and north africa: a large sea enclosed by southern europe, western asia, and northern africa."
+  },
+  {
+    "question": "Which famous geographic feature is the highest and largest plateau on earth, known as the roof of the world?",
+    "option1": "Gobi Desert",
+    "option2": "Lake Superior",
+    "option3": "Panama Canal",
+    "option4": "Tibetan Plateau",
+    "ans": 4,
+    "definition": "Tibetan Plateau is the highest and largest plateau on earth, known as the roof of the world."
+  },
+  {
+    "question": "Where or what is the Tibetan Plateau best known as?",
+    "option1": "The world's largest coral reef system, stretching off northeastern Australia",
+    "option2": "The highest and largest plateau on Earth, known as the Roof of the World",
+    "option3": "The largest island in the world that is not considered a continent",
+    "option4": "The narrow waterway separating Russia in Asia from Alaska in North America",
+    "ans": 2,
+    "definition": "Tibetan Plateau is famous as the highest plateau on earth: the highest and largest plateau on earth, known as the roof of the world."
+  },
+  {
+    "question": "Which country is best known as \"Land of a Thousand Lakes\"?",
+    "option1": "Finland",
+    "option2": "Sweden",
+    "option3": "Switzerland",
+    "option4": "Poland",
+    "ans": 1,
+    "definition": "Finland is known as \"Land of a Thousand Lakes\". Finland has nearly 188,000 lakes scattered across its forested landscape."
+  },
+  {
+    "question": "Which country is best known as \"Land of Fire and Ice\"?",
+    "option1": "Norway",
+    "option2": "Iceland",
+    "option3": "Canada",
+    "option4": "Greenland",
+    "ans": 2,
+    "definition": "Iceland is known as \"Land of Fire and Ice\". Iceland combines active volcanoes and hot springs with huge blue glaciers."
+  },
+  {
+    "question": "Which country is best known as \"The Emerald Isle\"?",
+    "option1": "England",
+    "option2": "New Zealand",
+    "option3": "Ireland",
+    "option4": "Scotland",
+    "ans": 3,
+    "definition": "Ireland is known as \"The Emerald Isle\". Ireland's mild, rainy climate keeps its rolling hills lush and bright green year-round."
+  },
+  {
+    "question": "Which country is best known as \"Land of the Midnight Sun\"?",
+    "option1": "Denmark",
+    "option2": "Germany",
+    "option3": "Spain",
+    "option4": "Norway",
+    "ans": 4,
+    "definition": "Norway is known as \"Land of the Midnight Sun\". In northern Norway during summer, the Sun stays visible even at midnight."
+  },
+  {
+    "question": "Which country is best known as \"The Gift of the Nile\"?",
+    "option1": "Morocco",
+    "option2": "Iraq",
+    "option3": "Sudan",
+    "option4": "Egypt",
+    "ans": 4,
+    "definition": "Egypt is known as \"The Gift of the Nile\". Ancient Greek historian Herodotus called Egypt the Gift of the Nile because the river makes farming possible in the desert."
+  },
+  {
+    "question": "Which country is best known as \"The Land Down Under\"?",
+    "option1": "South Africa",
+    "option2": "Australia",
+    "option3": "Brazil",
+    "option4": "New Zealand",
+    "ans": 2,
+    "definition": "Australia is known as \"The Land Down Under\". Australia is nicknamed the Land Down Under because it lies entirely in the Southern Hemisphere."
+  },
+  {
+    "question": "Which country is best known as \"Pearl of the Indian Ocean\"?",
+    "option1": "Sri Lanka",
+    "option2": "Mauritius",
+    "option3": "Maldives",
+    "option4": "Madagascar",
+    "ans": 1,
+    "definition": "Sri Lanka is known as \"Pearl of the Indian Ocean\". Teardrop-shaped Sri Lanka sits just south of India in the warm Indian Ocean."
+  },
+  {
+    "question": "Which country is best known as \"Playground of Europe\"?",
+    "option1": "Italy",
+    "option2": "France",
+    "option3": "Switzerland",
+    "option4": "Austria",
+    "ans": 3,
+    "definition": "Switzerland is known as \"Playground of Europe\". Switzerland's snowy Alps, crystal lakes, and mountain railways attract visitors from around the world."
+  },
+  {
+    "question": "Which country is best known as \"Land of the Thunder Dragon\"?",
+    "option1": "Mongolia",
+    "option2": "Bhutan",
+    "option3": "Nepal",
+    "option4": "Thailand",
+    "ans": 2,
+    "definition": "Bhutan is known as \"Land of the Thunder Dragon\". Bhutan lies high in the eastern Himalayas and calls itself Druk Yul, Land of the Thunder Dragon."
+  },
+  {
+    "question": "Which country is best known as \"Land of Smiles\"?",
+    "option1": "Malaysia",
+    "option2": "Indonesia",
+    "option3": "Vietnam",
+    "option4": "Thailand",
+    "ans": 4,
+    "definition": "Thailand is known as \"Land of Smiles\". Thailand is a Southeast Asian kingdom famous for friendly hospitality and tropical beaches."
+  },
+  {
+    "question": "Which country is best known as \"Land of Windmills and Tulips\"?",
+    "option1": "Netherlands",
+    "option2": "Denmark",
+    "option3": "Belgium",
+    "option4": "Austria",
+    "ans": 1,
+    "definition": "Netherlands is known as \"Land of Windmills and Tulips\". Much of the Netherlands lies below sea level, where historic windmills helped pump water off farmland."
+  },
+  {
+    "question": "Which country is best known as \"Home of Mount Everest\"?",
+    "option1": "India",
+    "option2": "China",
+    "option3": "Nepal",
+    "option4": "Bhutan",
+    "ans": 3,
+    "definition": "Nepal is known as \"Home of Mount Everest\". Eight of the world's fourteen highest peaks—including Mount Everest—stand partly or wholly in Nepal."
+  },
+  {
+    "question": "Which country is best known as \"The boot-shaped country of Europe\"?",
+    "option1": "Italy",
+    "option2": "Spain",
+    "option3": "Greece",
+    "option4": "Portugal",
+    "ans": 1,
+    "definition": "Italy is known as \"The boot-shaped country of Europe\". On a world map, the Italian Peninsula clearly looks like a high-heeled boot kicking Sicily."
+  },
+  {
+    "question": "Which country is best known as \"The long, narrow ribbon country along South America's Pacific coast\"?",
+    "option1": "Peru",
+    "option2": "Argentina",
+    "option3": "Ecuador",
+    "option4": "Chile",
+    "ans": 4,
+    "definition": "Chile is known as \"The long, narrow ribbon country along South America's Pacific coast\". Chile stretches over 4,200 kilometers north to south between the Andes and the Pacific Ocean."
+  },
+  {
+    "question": "Which country is best known as \"The country with the longest total coastline in the world\"?",
+    "option1": "Australia",
+    "option2": "Indonesia",
+    "option3": "Canada",
+    "option4": "Russia",
+    "ans": 3,
+    "definition": "Canada is known as \"The country with the longest total coastline in the world\". Thanks to thousands of northern islands and bays, Canada has over 202,000 km of coastline."
+  },
+  {
+    "question": "Which country is best known as \"The smallest independent country in the world by area\"?",
+    "option1": "San Marino",
+    "option2": "Vatican City",
+    "option3": "Monaco",
+    "option4": "Malta",
+    "ans": 2,
+    "definition": "Vatican City is known as \"The smallest independent country in the world by area\". Vatican City sits inside Rome, Italy, and covers less than half a square kilometer."
+  },
+  {
+    "question": "Which country is best known as \"The world's largest island country by number of islands and land area\"?",
+    "option1": "Japan",
+    "option2": "Indonesia",
+    "option3": "Fiji",
+    "option4": "Philippines",
+    "ans": 2,
+    "definition": "Indonesia is known as \"The world's largest island country by number of islands and land area\". Indonesia spreads across more than 17,000 tropical islands between the Indian and Pacific oceans."
+  },
+  {
+    "question": "Which country is best known as \"The largest country in South America\"?",
+    "option1": "Brazil",
+    "option2": "Colombia",
+    "option3": "Peru",
+    "option4": "Argentina",
+    "ans": 1,
+    "definition": "Brazil is known as \"The largest country in South America\". Brazil covers nearly half of South America and contains most of the Amazon Rainforest."
+  },
+  {
+    "question": "Which country is best known as \"The largest country in Africa by land area\"?",
+    "option1": "South Africa",
+    "option2": "Nigeria",
+    "option3": "Algeria",
+    "option4": "Egypt",
+    "ans": 3,
+    "definition": "Algeria is known as \"The largest country in Africa by land area\". Algeria spans a massive stretch of the Sahara Desert in North Africa."
+  },
+  {
+    "question": "Which country is best known as \"The largest landlocked country in the world\"?",
+    "option1": "Chad",
+    "option2": "Bolivia",
+    "option3": "Mongolia",
+    "option4": "Kazakhstan",
+    "ans": 4,
+    "definition": "Kazakhstan is known as \"The largest landlocked country in the world\". A landlocked country has no ocean coastline, and Kazakhstan in Central Asia is the biggest one."
+  },
+  {
+    "question": "Which country is best known as \"South American country home to the ancient Inca city of Machu Picchu\"?",
+    "option1": "Paraguay",
+    "option2": "Peru",
+    "option3": "Chile",
+    "option4": "Uruguay",
+    "ans": 2,
+    "definition": "Peru is known as \"South American country home to the ancient Inca city of Machu Picchu\". Machu Picchu sits high on a misty mountain ridge in Peru's Andes."
+  },
+  {
+    "question": "Which country is best known as \"East African country famous for its wildlife safaris and Great Rift Valley\"?",
+    "option1": "Tunisia",
+    "option2": "Ghana",
+    "option3": "Kenya",
+    "option4": "Morocco",
+    "ans": 3,
+    "definition": "Kenya is known as \"East African country famous for its wildlife safaris and Great Rift Valley\". Kenya's savannas shelter elephants, lions, zebras, and annual wildebeest migrations."
+  },
+  {
+    "question": "Which country is best known as \"Island nation in the southwest Pacific known for snowy peaks and fjords\"?",
+    "option1": "New Zealand",
+    "option2": "Iceland",
+    "option3": "Fiji",
+    "option4": "Ireland",
+    "ans": 1,
+    "definition": "New Zealand is known as \"Island nation in the southwest Pacific known for snowy peaks and fjords\". New Zealand consists of two main islands—North Island and South Island—southeast of Australia."
+  },
+  {
+    "question": "Which country is best known as \"North African country bordering both the Atlantic Ocean and Mediterranean Sea\"?",
+    "option1": "Egypt",
+    "option2": "Kenya",
+    "option3": "Libya",
+    "option4": "Morocco",
+    "ans": 4,
+    "definition": "Morocco is known as \"North African country bordering both the Atlantic Ocean and Mediterranean Sea\". Morocco sits at the northwestern corner of Africa right across from Spain."
+  },
+  {
+    "question": "Which country is best known as \"South Asian country crisscrossed by the giant Ganges-Brahmaputra river delta\"?",
+    "option1": "Sri Lanka",
+    "option2": "Bangladesh",
+    "option3": "Bhutan",
+    "option4": "Nepal",
+    "ans": 2,
+    "definition": "Bangladesh is known as \"South Asian country crisscrossed by the giant Ganges-Brahmaputra river delta\". Bangladesh sits on the Bay of Bengal and has hundreds of rivers flowing through lush green plains."
+  },
+  {
+    "question": "Which country is best known as \"Indian Ocean nation made of more than a thousand low coral islands\"?",
+    "option1": "Mauritius",
+    "option2": "Seychelles",
+    "option3": "Maldives",
+    "option4": "Bahrain",
+    "ans": 3,
+    "definition": "Maldives is known as \"Indian Ocean nation made of more than a thousand low coral islands\". The Maldives is the lowest-lying country on Earth, formed by 26 ring-shaped coral atolls."
+  },
+  {
+    "question": "Which country is best known as \"South American country sharing Lake Titicaca, the highest navigable lake in the world\"?",
+    "option1": "Brazil",
+    "option2": "Uruguay",
+    "option3": "Venezuela",
+    "option4": "Bolivia",
+    "ans": 4,
+    "definition": "Bolivia is known as \"South American country sharing Lake Titicaca, the highest navigable lake in the world\". High in the Andes, Bolivia and Peru share Lake Titicaca at over 3,800 meters above sea level."
+  },
+  {
+    "question": "Which country is best known as \"Country whose territory bridges both southeastern Europe and western Asia\"?",
+    "option1": "Turkey",
+    "option2": "Syria",
+    "option3": "Greece",
+    "option4": "Iran",
+    "ans": 1,
+    "definition": "Turkey is known as \"Country whose territory bridges both southeastern Europe and western Asia\". The Bosphorus Strait in Istanbul divides the European side of Turkey from its Asian side."
+  },
+  {
+    "question": "Which country is best known as \"Central American country linking North and South America\"?",
+    "option1": "Panama",
+    "option2": "Mexico",
+    "option3": "Costa Rica",
+    "option4": "Cuba",
+    "ans": 1,
+    "definition": "Panama is known as \"Central American country linking North and South America\". Panama forms a narrow land bridge between the Caribbean Sea and the Pacific Ocean."
+  },
+  {
+    "question": "Which country is best known as \"Tiny island city-state at the southern tip of the Malay Peninsula\"?",
+    "option1": "Hong Kong",
+    "option2": "Brunei",
+    "option3": "Taiwan",
+    "option4": "Singapore",
+    "ans": 4,
+    "definition": "Singapore is known as \"Tiny island city-state at the southern tip of the Malay Peninsula\". Singapore is a bustling tropical island nation right along the busy Strait of Malacca."
+  },
+  {
+    "question": "What are the four main cardinal directions on a compass?",
+    "option1": "Day, Night, Dawn, and Dusk",
+    "option2": "Hot, Cold, Wet, and Dry",
+    "option3": "North, South, East, and West",
+    "option4": "Up, Down, Left, and Right",
+    "ans": 3,
+    "definition": "Cardinal directions—North, South, East, and West—help travelers orient themselves anywhere on Earth."
+  },
+  {
+    "question": "Which direction sits halfway between North and East on a compass?",
+    "option1": "Northwest",
+    "option2": "Northeast",
+    "option3": "Southeast",
+    "option4": "Southwest",
+    "ans": 2,
+    "definition": "Intercardinal directions combine two cardinal points; halfway between North and East is Northeast."
+  },
+  {
+    "question": "If you stand facing the rising Sun in the morning, which direction is behind you?",
+    "option1": "South",
+    "option2": "East",
+    "option3": "West",
+    "option4": "North",
+    "ans": 3,
+    "definition": "The Sun rises roughly in the East, so West is directly behind you."
+  },
+  {
+    "question": "If you face North, which direction is directly to your right?",
+    "option1": "South",
+    "option2": "East",
+    "option3": "West",
+    "option4": "Northwest",
+    "ans": 2,
+    "definition": "Facing North puts East to your right, West to your left, and South behind you."
+  },
+  {
+    "question": "What symbol on a map shows directions like North, South, East, and West?",
+    "option1": "Grid line",
+    "option2": "Legend key",
+    "option3": "Map scale",
+    "option4": "Compass rose",
+    "ans": 4,
+    "definition": "A compass rose is drawn on maps to show which way North and the other directions point."
+  },
+  {
+    "question": "What part of a map explains what symbols, colors, and lines mean?",
+    "option1": "The map key (or legend)",
+    "option2": "The compass needle",
+    "option3": "The equator",
+    "option4": "The prime meridian",
+    "ans": 1,
+    "definition": "A map legend or key decodes icons such as blue lines for rivers or stars for capital cities."
+  },
+  {
+    "question": "What tool on a map helps you measure real-world distance between two cities?",
+    "option1": "Map title",
+    "option2": "Thermometer",
+    "option3": "Latitude line",
+    "option4": "Map scale",
+    "ans": 4,
+    "definition": "A map scale compares inches or centimeters on paper to real kilometers or miles on Earth."
+  },
+  {
+    "question": "What type of map shows borders, countries, states, and cities?",
+    "option1": "Political map",
+    "option2": "Weather map",
+    "option3": "Physical map",
+    "option4": "Star chart",
+    "ans": 1,
+    "definition": "Political maps highlight human-made boundaries, countries, and major cities."
+  },
+  {
+    "question": "What type of map shows natural landforms such as mountains, plains, rivers, and deserts?",
+    "option1": "Road map",
+    "option2": "Physical map",
+    "option3": "Political map",
+    "option4": "Time zone map",
+    "ans": 2,
+    "definition": "Physical maps use colors and shading to display elevation, mountains, valleys, and waterways."
+  },
+  {
+    "question": "What is a 3D spherical model of Earth called?",
+    "option1": "An atlas",
+    "option2": "A chart",
+    "option3": "A globe",
+    "option4": "A compass",
+    "ans": 3,
+    "definition": "Because Earth is a sphere, a globe shows continents and oceans without stretching shapes."
+  },
+  {
+    "question": "What do we call a bound book filled with maps of the world?",
+    "option1": "A dictionary",
+    "option2": "A glossary",
+    "option3": "A telescope",
+    "option4": "An atlas",
+    "ans": 4,
+    "definition": "An atlas is a collection of maps, often including facts about populations, climates, and landforms."
+  },
+  {
+    "question": "What imaginary line circles Earth halfway between the North and South Poles at 0° latitude?",
+    "option1": "The Arctic Circle",
+    "option2": "The Prime Meridian",
+    "option3": "The Equator",
+    "option4": "The Tropic of Cancer",
+    "ans": 3,
+    "definition": "The Equator divides Earth into the Northern Hemisphere and the Southern Hemisphere."
+  },
+  {
+    "question": "Into which two halves does the Equator divide Earth?",
+    "option1": "Northern Hemisphere and Southern Hemisphere",
+    "option2": "Day and Night Hemispheres",
+    "option3": "Eastern and Western Hemispheres",
+    "option4": "Arctic and Pacific Hemispheres",
+    "ans": 1,
+    "definition": "Everything north of the Equator is in the Northern Hemisphere, and everything south is in the Southern Hemisphere."
+  },
+  {
+    "question": "What imaginary line at 0° longitude runs through Greenwich, London, dividing East from West?",
+    "option1": "The Equator",
+    "option2": "The Prime Meridian",
+    "option3": "The International Date Line",
+    "option4": "The Tropic of Capricorn",
+    "ans": 2,
+    "definition": "The Prime Meridian marks 0° longitude and separates the Eastern and Western Hemispheres."
+  },
+  {
+    "question": "In which direction do lines of latitude (parallels) run across a globe?",
+    "option1": "Diagonally around mountains",
+    "option2": "East to west, parallel to the Equator",
+    "option3": "North to south from pole to pole",
+    "option4": "Straight into Earth's core",
+    "ans": 2,
+    "definition": "Latitude lines circle horizontally east-west and measure how far north or south a place is."
+  },
+  {
+    "question": "In which direction do lines of longitude (meridians) run on a globe?",
+    "option1": "North to south from the North Pole to the South Pole",
+    "option2": "Only around Antarctica",
+    "option3": "In zigzags across oceans",
+    "option4": "East to west along the Equator",
+    "ans": 1,
+    "definition": "Longitude lines run vertically from pole to pole and measure distance east or west of the Prime Meridian."
+  },
+  {
+    "question": "Which continent is the ONLY one that lies in all four hemispheres (North, South, East, and West)?",
+    "option1": "Asia",
+    "option2": "Europe",
+    "option3": "Africa",
+    "option4": "South America",
+    "ans": 3,
+    "definition": "Both the Equator and the Prime Meridian pass across Africa, placing parts of it in all four hemispheres."
+  },
+  {
+    "question": "What happens when you cross the International Date Line in the Pacific Ocean?",
+    "option1": "Gravity reverses",
+    "option2": "Your compass stops working",
+    "option3": "Winter turns to summer instantly",
+    "option4": "The calendar date changes by one day",
+    "ans": 4,
+    "definition": "At roughly 180° longitude, crossing the International Date Line shifts you forward or backward by one calendar day."
+  },
+  {
+    "question": "Why does the world have 24 main time zones?",
+    "option1": "Because the Moon orbits in 24 days",
+    "option2": "Because there are 24 continents",
+    "option3": "Because Earth takes 24 hours to complete one 360-degree rotation",
+    "option4": "Because oceans have 24 currents",
+    "ans": 3,
+    "definition": "Earth rotates 15 degrees of longitude every hour, creating 24 hourly bands around the globe."
+  },
+  {
+    "question": "When it is summer in the Northern Hemisphere (like Pakistan in July), what season is it in Australia?",
+    "option1": "Spring",
+    "option2": "Summer",
+    "option3": "Monsoon",
+    "option4": "Winter",
+    "ans": 4,
+    "definition": "Because Earth is tilted, the Northern and Southern Hemispheres always experience opposite seasons."
+  },
+  {
+    "question": "What is the imaginary line at about 23.5° North latitude where the Sun shines directly overhead on the June solstice?",
+    "option1": "Tropic of Cancer",
+    "option2": "Antarctic Circle",
+    "option3": "Prime Meridian",
+    "option4": "Tropic of Capricorn",
+    "ans": 1,
+    "definition": "The Tropic of Cancer passes through North Africa, the Middle East, India, and Mexico."
+  },
+  {
+    "question": "What is the imaginary line at about 23.5° South latitude?",
+    "option1": "Arctic Circle",
+    "option2": "Tropic of Capricorn",
+    "option3": "Tropic of Cancer",
+    "option4": "Equator",
+    "ans": 2,
+    "definition": "The Tropic of Capricorn runs across South America, southern Africa, and Australia."
+  },
+  {
+    "question": "Between which two latitude lines does Earth's hot tropical climate zone lie?",
+    "option1": "Between the Arctic Circle and North Pole",
+    "option2": "Between Europe and Antarctica",
+    "option3": "Between the Tropic of Cancer and the Tropic of Capricorn",
+    "option4": "Along the Prime Meridian only",
+    "ans": 3,
+    "definition": "Areas between the two tropics receive strong, nearly overhead sunlight all year long."
+  },
+  {
+    "question": "What climate zone lies around the North Pole and South Pole, staying icy cold most of the year?",
+    "option1": "Polar zone",
+    "option2": "Equatorial rainforest",
+    "option3": "Tropical zone",
+    "option4": "Mediterranean zone",
+    "ans": 1,
+    "definition": "Polar zones receive low-angled sunlight, keeping temperatures freezing and ground covered in ice or tundra."
+  },
+  {
+    "question": "What climate zone lies between the tropics and polar circles, experiencing four distinct seasons?",
+    "option1": "Polar zone",
+    "option2": "Equatorial zone",
+    "option3": "Tundra zone",
+    "option4": "Temperate zone",
+    "ans": 4,
+    "definition": "Temperate regions have warm summers, cool winters, and mild springs and autumns."
+  },
+  {
+    "question": "Which ocean is the second largest in the world and lies between the Americas and Europe/Africa?",
+    "option1": "Indian Ocean",
+    "option2": "Atlantic Ocean",
+    "option3": "Arctic Ocean",
+    "option4": "Southern Ocean",
+    "ans": 2,
+    "definition": "The Atlantic Ocean separates North and South America on the west from Europe and Africa on the east."
+  },
+  {
+    "question": "Which ocean lies south of Asia, east of Africa, and west of Australia?",
+    "option1": "Pacific Ocean",
+    "option2": "Arctic Ocean",
+    "option3": "Indian Ocean",
+    "option4": "Atlantic Ocean",
+    "ans": 3,
+    "definition": "Pakistan's coastline along Karachi and Gwadar opens onto the Arabian Sea, part of the Indian Ocean."
+  },
+  {
+    "question": "Which ocean completely surrounds the icy continent of Antarctica?",
+    "option1": "Southern Ocean",
+    "option2": "Atlantic Ocean",
+    "option3": "Arctic Ocean",
+    "option4": "Indian Ocean",
+    "ans": 1,
+    "definition": "Geographers recognize the Southern (Antarctic) Ocean as the chilly ring of waters encircling Antarctica."
+  },
+  {
+    "question": "Which is the largest continent on Earth by both area and population?",
+    "option1": "Europe",
+    "option2": "Africa",
+    "option3": "North America",
+    "option4": "Asia",
+    "ans": 4,
+    "definition": "Asia covers nearly one-third of Earth's land and is home to over half the world's people."
+  },
+  {
+    "question": "Which continent is second largest in both land area and population?",
+    "option1": "Europe",
+    "option2": "Africa",
+    "option3": "South America",
+    "option4": "North America",
+    "ans": 2,
+    "definition": "Africa has 54 recognized countries and includes the Sahara Desert and Nile River."
+  },
+  {
+    "question": "Which continent has NO permanent human residents—only rotating teams of scientists?",
+    "option1": "South America",
+    "option2": "Europe",
+    "option3": "Australia",
+    "option4": "Antarctica",
+    "ans": 4,
+    "definition": "Antarctica is governed by peaceful international treaties and hosts research stations rather than permanent towns."
+  },
+  {
+    "question": "Which continent has the largest number of countries—54 independent nations?",
+    "option1": "South America",
+    "option2": "Europe",
+    "option3": "Africa",
+    "option4": "Asia",
+    "ans": 3,
+    "definition": "Africa contains 54 sovereign countries, more than any other continent."
+  },
+  {
+    "question": "Which mountain range forms a natural boundary between Europe and Asia inside Russia?",
+    "option1": "The Andes",
+    "option2": "The Ural Mountains",
+    "option3": "The Rockies",
+    "option4": "The Alps",
+    "ans": 2,
+    "definition": "Geographers use the Ural Mountains as the traditional dividing line between European and Asian Russia."
+  },
+  {
+    "question": "Which famous mountain range curves across south-central Europe through France, Switzerland, Italy, and Austria?",
+    "option1": "The Alps",
+    "option2": "The Appalachian Mountains",
+    "option3": "The Himalayas",
+    "option4": "The Atlas Mountains",
+    "ans": 1,
+    "definition": "The Alps are Europe's highest major mountain system, famous for snowy peaks and skiing."
+  },
+  {
+    "question": "Which major mountain range stretches from Canada through the western United States?",
+    "option1": "The Pyrenees",
+    "option2": "The Urals",
+    "option3": "The Andes",
+    "option4": "The Rocky Mountains",
+    "ans": 4,
+    "definition": "The Rockies form the dramatic mountain backbone of western North America."
+  },
+  {
+    "question": "Which mountain range stretches across northwestern Africa in Morocco, Algeria, and Tunisia?",
+    "option1": "The Karakoram",
+    "option2": "The Alps",
+    "option3": "The Atlas Mountains",
+    "option4": "The Drakensberg",
+    "ans": 3,
+    "definition": "The Atlas Mountains separate the Mediterranean coastline from the Sahara Desert."
+  },
+  {
+    "question": "Which river carries more water than any other river on Earth?",
+    "option1": "Amazon River",
+    "option2": "Mississippi River",
+    "option3": "Danube River",
+    "option4": "Nile River",
+    "ans": 1,
+    "definition": "While the Nile is slightly longer, the Amazon discharges far more water than any other river."
+  },
+  {
+    "question": "Which major river flows through China for over 6,300 kilometers, making it the longest river in Asia?",
+    "option1": "Mekong River",
+    "option2": "Yangtze River",
+    "option3": "Ganges River",
+    "option4": "Indus River",
+    "ans": 2,
+    "definition": "The Yangtze is the longest river in Asia and the third longest river in the world."
+  },
+  {
+    "question": "Which famous European river flows through ten countries, including Germany, Austria, Hungary, and Romania?",
+    "option1": "Rhine River",
+    "option2": "Thames River",
+    "option3": "Danube River",
+    "option4": "Seine River",
+    "ans": 3,
+    "definition": "The Danube flows through more countries than any other river on Earth."
+  },
+  {
+    "question": "Which river flows right through the heart of London, England?",
+    "option1": "River Nile",
+    "option2": "River Thames",
+    "option3": "River Seine",
+    "option4": "River Tiber",
+    "ans": 2,
+    "definition": "Big Ben and Tower Bridge stand beside the famous River Thames in London."
+  },
+  {
+    "question": "Which river flows through Paris past the Eiffel Tower and the Louvre?",
+    "option1": "River Rhine",
+    "option2": "River Danube",
+    "option3": "River Po",
+    "option4": "River Seine",
+    "ans": 4,
+    "definition": "Boats glide along the River Seine right through central Paris, France."
+  },
+  {
+    "question": "Which is the highest uninterrupted waterfall in the world, plunging 979 meters in Venezuela?",
+    "option1": "Angel Falls",
+    "option2": "Niagara Falls",
+    "option3": "Victoria Falls",
+    "option4": "Iguazu Falls",
+    "ans": 1,
+    "definition": "Angel Falls drops off a flat-topped mountain in Venezuela's rainforest."
+  },
+  {
+    "question": "Which massive waterfall on the Zambezi River between Zambia and Zimbabwe is called 'The Smoke That Thunders'?",
+    "option1": "Victoria Falls",
+    "option2": "Niagara Falls",
+    "option3": "Angel Falls",
+    "option4": "Yosemite Falls",
+    "ans": 1,
+    "definition": "Spray from Victoria Falls rises like a cloud visible miles away."
+  },
+  {
+    "question": "Which famous waterfall sits on the border between Canada and the United States?",
+    "option1": "Victoria Falls",
+    "option2": "Tugela Falls",
+    "option3": "Niagara Falls",
+    "option4": "Angel Falls",
+    "ans": 3,
+    "definition": "Niagara Falls links Lake Erie and Lake Ontario between Ontario and New York."
+  },
+  {
+    "question": "What is the imaginary circle at 66.5° South latitude surrounding Antarctica called?",
+    "option1": "Tropic of Capricorn",
+    "option2": "Antarctic Circle",
+    "option3": "Equator",
+    "option4": "Arctic Circle",
+    "ans": 2,
+    "definition": "South of the Antarctic Circle, winter days can stay completely dark while summer days stay bright."
+  },
+  {
+    "question": "What do mapmakers call contour lines on a topographic map?",
+    "option1": "Lines marking ocean currents",
+    "option2": "Lines marking highways",
+    "option3": "Lines showing country borders",
+    "option4": "Lines connecting points of equal height above sea level",
+    "ans": 4,
+    "definition": "Closely spaced contour lines show steep hills, while widely spaced lines show gentle slopes."
+  },
+  {
+    "question": "What is a savanna climate mainly known for?",
+    "option1": "Zero rainfall ever",
+    "option2": "Warm temperatures all year with one wet rainy season and one long dry season",
+    "option3": "Four icy months",
+    "option4": "Freezing blizzards all year",
+    "ans": 2,
+    "definition": "African savannas support acacia trees and large grazing herds during alternating wet and dry seasons."
+  },
+  {
+    "question": "What is a Mediterranean climate famous for?",
+    "option1": "Mild wet winters and warm, dry sunny summers",
+    "option2": "Monsoon hurricanes every week",
+    "option3": "Permafrost underground",
+    "option4": "Snowstorms in July",
+    "ans": 1,
+    "definition": "Countries around the Mediterranean Sea, California, and parts of Australia enjoy this sunny climate."
+  },
+  {
+    "question": "Which strait connects the Persian Gulf to the Gulf of Oman and Arabian Sea?",
+    "option1": "Strait of Gibraltar",
+    "option2": "Bering Strait",
+    "option3": "Strait of Malacca",
+    "option4": "Strait of Hormuz",
+    "ans": 4,
+    "definition": "The Strait of Hormuz is one of the busiest shipping waterways in the world."
+  },
+  {
+    "question": "Which busy strait runs between the Malay Peninsula and the Indonesian island of Sumatra?",
+    "option1": "Bering Strait",
+    "option2": "Strait of Dover",
+    "option3": "Strait of Malacca",
+    "option4": "Strait of Magellan",
+    "ans": 3,
+    "definition": "Thousands of cargo ships sail through the Strait of Malacca connecting the Indian and Pacific oceans."
+  },
+  {
+    "question": "Which narrow sea passage separates Great Britain from mainland France?",
+    "option1": "Bering Strait",
+    "option2": "English Channel (Strait of Dover)",
+    "option3": "Baltic Sea",
+    "option4": "Red Sea",
+    "ans": 2,
+    "definition": "Trains even travel beneath the English Channel through the underwater Channel Tunnel!"
+  },
+  {
+    "question": "Which warm sea lies between Saudi Arabia and northeastern Africa and is famous for colorful coral reefs?",
+    "option1": "Bering Sea",
+    "option2": "Baltic Sea",
+    "option3": "Red Sea",
+    "option4": "White Sea",
+    "ans": 3,
+    "definition": "The Red Sea links to the Mediterranean through the Suez Canal."
+  },
+  {
+    "question": "Which large brackish sea in northern Europe is bordered by Sweden, Finland, Poland, and Germany?",
+    "option1": "Baltic Sea",
+    "option2": "Coral Sea",
+    "option3": "Red Sea",
+    "option4": "Arabian Sea",
+    "ans": 1,
+    "definition": "Many rivers dilute the Baltic Sea, making it much less salty than the open ocean."
+  },
+  {
+    "question": "Which sea east of Australia contains the Great Barrier Reef?",
+    "option1": "Black Sea",
+    "option2": "Baltic Sea",
+    "option3": "Bering Sea",
+    "option4": "Coral Sea",
+    "ans": 4,
+    "definition": "Warm tropical waters of the Coral Sea nurture Australia's Great Barrier Reef."
+  },
+  {
+    "question": "Which country has the largest population in the world today?",
+    "option1": "China",
+    "option2": "United States",
+    "option3": "Indonesia",
+    "option4": "India",
+    "ans": 4,
+    "definition": "India passed China in population to become the most populous country on Earth, with over 1.4 billion people."
+  },
+  {
+    "question": "Which city stands on two continents—partly in Europe and partly in Asia?",
+    "option1": "Cairo",
+    "option2": "Istanbul",
+    "option3": "Dubai",
+    "option4": "Athens",
+    "ans": 2,
+    "definition": "Istanbul straddles the Bosphorus Strait, connecting Europe and Asia inside one city."
+  },
+  {
+    "question": "What do we call seasonal winds that bring heavy summer rains to South Asia, including Pakistan and India?",
+    "option1": "Monsoon winds",
+    "option2": "Tornadoes",
+    "option3": "Trade calms",
+    "option4": "Polar breezes",
+    "ans": 1,
+    "definition": "Summer monsoon winds blow warm moist air from the Indian Ocean onto land, bringing vital rains for crops."
+  },
+  {
+    "question": "What is a desert?",
+    "option1": "A frozen river valley",
+    "option2": "A forest near the sea",
+    "option3": "A very dry region that receives less than 250 millimeters of rain or snow per year",
+    "option4": "Any place covered in yellow sand only",
+    "ans": 3,
+    "definition": "Deserts are defined by extreme dryness—so even cold, dry Antarctica counts as a desert!"
+  },
+  {
+    "question": "Which hot desert covers most of the Arabian Peninsula?",
+    "option1": "Gobi Desert",
+    "option2": "Patagonian Desert",
+    "option3": "Mojave Desert",
+    "option4": "Arabian Desert",
+    "ans": 4,
+    "definition": "The Arabian Desert includes the Rub' al Khali (Empty Quarter), the largest continuous sand desert."
+  },
+  {
+    "question": "Which desert stretches across Botswana, Namibia, and South Africa in southern Africa?",
+    "option1": "Thar Desert",
+    "option2": "Atacama Desert",
+    "option3": "Kalahari Desert",
+    "option4": "Sahara Desert",
+    "ans": 3,
+    "definition": "Meerkats and gemsbok oryx roam the red sands of southern Africa's Kalahari."
+  },
+  {
+    "question": "Which famous desert lies across the border of Pakistan and northwestern India?",
+    "option1": "Gobi Desert",
+    "option2": "Thar Desert",
+    "option3": "Gibson Desert",
+    "option4": "Sonoran Desert",
+    "ans": 2,
+    "definition": "The Thar Desert, also known as the Great Indian Desert, extends into Pakistan's Sindh province."
+  },
+  {
+    "question": "What is the largest hot desert in North America, spanning parts of the US and Mexico?",
+    "option1": "Chihuahuan Desert",
+    "option2": "Kalahari Desert",
+    "option3": "Karakum Desert",
+    "option4": "Sahara Desert",
+    "ans": 1,
+    "definition": "The Chihuahuan Desert sits across northern Mexico and the southwestern United States."
+  },
+  {
+    "question": "Which sea has no coastline at all—it is bounded only by ocean currents in the North Atlantic?",
+    "option1": "Red Sea",
+    "option2": "Baltic Sea",
+    "option3": "Sargasso Sea",
+    "option4": "Black Sea",
+    "ans": 3,
+    "definition": "Named after floating Sargassum seaweed, the Sargasso Sea sits inside rotating Atlantic currents."
+  },
+  {
+    "question": "Which sea is famous for glowing blue-green tropical water and borders Mexico, Cuba, and Central America?",
+    "option1": "North Sea",
+    "option2": "Bering Sea",
+    "option3": "Caspian Sea",
+    "option4": "Caribbean Sea",
+    "ans": 4,
+    "definition": "The Caribbean Sea lies between North and South America and contains hundreds of sunny islands."
+  },
+  {
+    "question": "Which cold sea lies between Alaska in North America and eastern Russia?",
+    "option1": "Arabian Sea",
+    "option2": "Bering Sea",
+    "option3": "Mediterranean Sea",
+    "option4": "Tasman Sea",
+    "ans": 2,
+    "definition": "The Bering Sea connects to the Arctic Ocean through the Bering Strait."
+  },
+  {
+    "question": "Which sea lies directly south of Pakistan and connects to the Indian Ocean?",
+    "option1": "Arabian Sea",
+    "option2": "Caspian Sea",
+    "option3": "Red Sea",
+    "option4": "Black Sea",
+    "ans": 1,
+    "definition": "Pakistan's ports of Karachi and Gwadar sit right along the Arabian Sea."
+  },
+  {
+    "question": "Which large bay lies on the eastern side of India and borders Bangladesh?",
+    "option1": "Bay of Bengal",
+    "option2": "Persian Gulf",
+    "option3": "Bay of Biscay",
+    "option4": "Hudson Bay",
+    "ans": 1,
+    "definition": "The Bay of Bengal is the largest bay in the world by area."
+  },
+  {
+    "question": "Which large bay in northern Canada freezes over for much of the winter?",
+    "option1": "Tokyo Bay",
+    "option2": "Hudson Bay",
+    "option3": "Tampa Bay",
+    "option4": "Bay of Bengal",
+    "ans": 2,
+    "definition": "Polar bears gather along the shores of Canada's Hudson Bay waiting for sea ice to form."
+  },
+  {
+    "question": "Which famous peninsula in northern Europe includes Norway and Sweden?",
+    "option1": "Korean Peninsula",
+    "option2": "Iberian Peninsula",
+    "option3": "Scandinavian Peninsula",
+    "option4": "Arabian Peninsula",
+    "ans": 3,
+    "definition": "The Scandinavian Peninsula stretches across Norway, Sweden, and part of northern Finland."
+  },
+  {
+    "question": "Which southwestern European peninsula contains Spain and Portugal?",
+    "option1": "Yucatan Peninsula",
+    "option2": "Italian Peninsula",
+    "option3": "Balkan Peninsula",
+    "option4": "Iberian Peninsula",
+    "ans": 4,
+    "definition": "Spain and Portugal share the sun-drenched Iberian Peninsula."
+  },
+  {
+    "question": "Which huge island off the southeast coast of India is shaped like a teardrop?",
+    "option1": "Sicily",
+    "option2": "Iceland",
+    "option3": "Sri Lanka",
+    "option4": "Madagascar",
+    "ans": 3,
+    "definition": "Sri Lanka is separated from mainland India by the narrow Palk Strait."
+  },
+  {
+    "question": "What is the largest island in the Mediterranean Sea?",
+    "option1": "Cyprus",
+    "option2": "Corsica",
+    "option3": "Crete",
+    "option4": "Sicily",
+    "ans": 4,
+    "definition": "Sicily sits right at the toe of Italy's 'boot' and is home to Mount Etna."
+  },
+  {
+    "question": "Which five huge connected freshwater lakes lie along the border between Canada and the United States?",
+    "option1": "The Rift Lakes",
+    "option2": "The Great Lakes",
+    "option3": "The Finger Lakes",
+    "option4": "The Alpine Lakes",
+    "ans": 2,
+    "definition": "Superior, Michigan, Huron, Erie, and Ontario together hold about one-fifth of the world's surface fresh water."
+  },
+  {
+    "question": "What is a continental divide?",
+    "option1": "A high mountain ridge that separates rivers flowing toward different oceans",
+    "option2": "A crack in the ocean floor",
+    "option3": "A wall between two cities",
+    "option4": "A bridge across a canyon",
+    "ans": 1,
+    "definition": "Rain falling on one side of a continental divide flows toward one ocean, while rain on the other side flows to another."
+  },
+  {
+    "question": "What causes ocean tides to rise and fall twice each day along beaches?",
+    "option1": "Fish jumping together",
+    "option2": "The gravitational pull of the Moon (and Sun)",
+    "option3": "Desert winds blowing",
+    "option4": "Submarines swimming",
+    "ans": 2,
+    "definition": "The Moon's gravity pulls ocean water outward into tidal bulges as Earth rotates underneath."
+  },
+  {
+    "question": "What do we call a giant ocean wave triggered by an underwater earthquake or volcano?",
+    "option1": "A tsunami",
+    "option2": "A geyser",
+    "option3": "A cyclone",
+    "option4": "A monsoon",
+    "ans": 1,
+    "definition": "A tsunami races across deep ocean water and rises into towering walls of water near shallow coasts."
+  },
+  {
+    "question": "What do we call a country that has NO coastline touching any sea or ocean?",
+    "option1": "A peninsula state",
+    "option2": "An island nation",
+    "option3": "A landlocked country",
+    "option4": "A maritime empire",
+    "ans": 3,
+    "definition": "Nepal, Afghanistan, Switzerland, and Bolivia are examples of landlocked countries."
+  },
+  {
+    "question": "What is an urban area compared to a rural area?",
+    "option1": "They mean the exact same thing",
+    "option2": "Urban means icy mountains; rural means hot beaches",
+    "option3": "Urban means underground; rural means on islands",
+    "option4": "Urban means busy towns and cities; rural means quiet countryside and farmland",
+    "ans": 4,
+    "definition": "Most people in cities live in urban areas, while farms and small villages are in rural areas."
+  },
+  {
+    "question": "What is the population density of a place?",
+    "option1": "How tall the mountains are",
+    "option2": "How many languages are spoken",
+    "option3": "How deep the rivers flow",
+    "option4": "How many people live in each square kilometer or mile on average",
+    "ans": 4,
+    "definition": "Busy cities like Karachi or Tokyo have high population density, while deserts have very low density."
+  },
+  {
+    "question": "Which famous mountain pass connects Afghanistan and Pakistan through the Hindu Kush?",
+    "option1": "Brenner Pass",
+    "option2": "Khyber Pass",
+    "option3": "Alpine Pass",
+    "option4": "Panama Pass",
+    "ans": 2,
+    "definition": "For thousands of years, traders and travelers crossed the historic Khyber Pass between South and Central Asia."
+  },
+  {
+    "question": "Which African river flows northward from Lake Victoria all the way to the Mediterranean Sea?",
+    "option1": "Niger River",
+    "option2": "Zambezi River",
+    "option3": "Nile River",
+    "option4": "Congo River",
+    "ans": 3,
+    "definition": "Unlike many rivers that flow south, the Nile flows north across Sudan and Egypt into the Mediterranean Sea."
+  },
+  {
+    "question": "Which famous river in North America flows south from Minnesota into the Gulf of Mexico?",
+    "option1": "Mississippi River",
+    "option2": "Colorado River",
+    "option3": "Columbia River",
+    "option4": "St. Lawrence River",
+    "ans": 1,
+    "definition": "The Mississippi and its Missouri tributary form the longest river system in North America."
+  },
+  {
+    "question": "Which large island nation lies east of mainland Africa and separated from it long ago, creating unique wildlife?",
+    "option1": "Taiwan",
+    "option2": "Madagascar",
+    "option3": "Sri Lanka",
+    "option4": "Cuba",
+    "ans": 2,
+    "definition": "Over 90 percent of Madagascar's native wildlife, including lemurs, is found nowhere else on Earth."
+  },
+  {
+    "question": "Which cold, rocky southern tip of South America is famous for stormy seas where two oceans meet?",
+    "option1": "Cape Horn",
+    "option2": "Cape Cod",
+    "option3": "Cape Canaveral",
+    "option4": "Cape Verde",
+    "ans": 1,
+    "definition": "Sailors rounding Cape Horn face fierce winds between the Atlantic and Pacific oceans."
+  },
+  {
+    "question": "Which sea is bordered by Ukraine, Russia, Turkey, Romania, Bulgaria, and Georgia?",
+    "option1": "Yellow Sea",
+    "option2": "Red Sea",
+    "option3": "White Sea",
+    "option4": "Black Sea",
+    "ans": 4,
+    "definition": "Ships pass from the Black Sea through Turkey's straits to reach the Mediterranean Sea."
+  },
+  {
+    "question": "What is permafrost?",
+    "option1": "Hot lava under an island",
+    "option2": "Snow that melts every afternoon",
+    "option3": "Soil, rock, or sand that stays completely frozen for two or more years in a row",
+    "option4": "Freshwater in a desert well",
+    "ans": 3,
+    "definition": "Permafrost lies beneath Arctic tundra across northern Russia, Canada, and Alaska."
+  },
+  {
+    "question": "Which country is shaped like a crescent or long curve wrapping around the northern edge of the South China Sea and Gulf of Tonkin?",
+    "option1": "Hungary",
+    "option2": "Mongolia",
+    "option3": "Vietnam",
+    "option4": "Nepal",
+    "ans": 3,
+    "definition": "Vietnam stretches in an S-shape along the eastern edge of mainland Southeast Asia."
+  },
+  {
+    "question": "Which ocean current brings warm tropical water across the Atlantic to keep Western Europe mild in winter?",
+    "option1": "The Polar Jet",
+    "option2": "The Humboldt Current",
+    "option3": "The Monsoon Drift",
+    "option4": "The Gulf Stream",
+    "ans": 4,
+    "definition": "The warm Gulf Stream flows northeast from the Gulf of Mexico toward Britain and Norway."
+  },
+  {
+    "question": "What is a border between two countries?",
+    "option1": "The official line separating the territory of one nation from another",
+    "option2": "A mountain peak inside a park",
+    "option3": "A ferry across a lake",
+    "option4": "A highway inside a capital city",
+    "ans": 1,
+    "definition": "Borders can follow rivers and mountain ridges or be drawn as straight lines on a map."
+  },
+  {
+    "question": "What do geographers call the ring of volcanoes and frequent earthquakes encircling the Pacific Ocean?",
+    "option1": "The Belt of Gold",
+    "option2": "The Ring of Fire",
+    "option3": "The Circle of Ice",
+    "option4": "The Tropic Ring",
+    "ans": 2,
+    "definition": "Most of Earth's active volcanoes and strongest earthquakes happen along tectonic plate edges in the Pacific Ring of Fire."
+  },
+  {
+    "question": "What are tectonic plates?",
+    "option1": "Giant moving slabs of Earth's rocky outer crust",
+    "option2": "Metal plates inside compasses",
+    "option3": "Floating icebergs near Greenland",
+    "option4": "Flat plateaus in deserts",
+    "ans": 1,
+    "definition": "Slow-moving tectonic plates push up mountains like the Himalayas and trigger earthquakes where they meet."
+  },
+  {
+    "question": "How were the Himalayan Mountains formed millions of years ago?",
+    "option1": "Wind blew desert sand into peaks",
+    "option2": "Ocean waves piled up seashells",
+    "option3": "The Indian plate collided slowly with the Eurasian plate, pushing land skyward",
+    "option4": "A giant meteor carved them",
+    "ans": 3,
+    "definition": "The Himalayas are still rising slightly each year as India pushes gently against Eurasia."
+  },
+  {
+    "question": "Which continent is the only one without a large sandy desert?",
+    "option1": "Africa",
+    "option2": "Australia",
+    "option3": "Asia",
+    "option4": "Europe",
+    "ans": 4,
+    "definition": "Europe has no major hot sandy desert, unlike Africa, Asia, Australia, and the Americas."
+  },
+  {
+    "question": "What is a watershed divide on a map where rivers flow in opposite directions?",
+    "option1": "A river delta",
+    "option2": "A ridge or mountain crest",
+    "option3": "A harbor dock",
+    "option4": "A coral lagoon",
+    "ans": 2,
+    "definition": "Water flows downhill from high ridges, so mountain crests naturally split drainage basins."
+  },
+  {
+    "question": "What is a peninsula compared to an island?",
+    "option1": "They are identical",
+    "option2": "A peninsula has no shoreline",
+    "option3": "A peninsula is always icy, while an island is always sandy",
+    "option4": "A peninsula connects to mainland on one side, while an island has water all around",
+    "ans": 4,
+    "definition": "Italy and Florida are peninsulas, whereas Sri Lanka and Madagascar are islands."
+  },
+  {
+    "question": "Which large freshwater lake in East Africa is the main source of the White Nile River?",
+    "option1": "Lake Victoria",
+    "option2": "Lake Superior",
+    "option3": "Lake Titicaca",
+    "option4": "Lake Baikal",
+    "ans": 1,
+    "definition": "Lake Victoria is Africa's largest lake by area, shared by Tanzania, Uganda, and Kenya."
+  },
+  {
+    "question": "What is a river basin?",
+    "option1": "A dry mountain peak",
+    "option2": "A wooden bucket beside a stream",
+    "option3": "The entire land area drained by a river and all of its smaller tributaries",
+    "option4": "A coral ring in the ocean",
+    "ans": 3,
+    "definition": "The Amazon Basin is the largest river basin in the world."
+  },
+  {
+    "question": "Which icy island in the North Atlantic sits halfway between North America and Europe on a volcanic ridge?",
+    "option1": "Sicily",
+    "option2": "Iceland",
+    "option3": "Cyprus",
+    "option4": "Sri Lanka",
+    "ans": 2,
+    "definition": "Iceland sits right atop the Mid-Atlantic Ridge, creating geysers, hot springs, and volcanoes."
+  },
+  {
+    "question": "What is a sand dune?",
+    "option1": "A frozen waterfall",
+    "option2": "A muddy river mouth",
+    "option3": "A hill or ridge of loose sand piled and shaped by blowing wind",
+    "option4": "A flat coral island",
+    "ans": 3,
+    "definition": "Sand dunes slowly shift across deserts like the Sahara and Thar when strong winds blow."
+  },
+  {
+    "question": "Which continent is completely surrounded by water on all sides and lies entirely in the Southern and Eastern Hemispheres?",
+    "option1": "Asia",
+    "option2": "South America",
+    "option3": "Africa",
+    "option4": "Australia",
+    "ans": 4,
+    "definition": "Australia is both an island-sized landmass and the smallest continent."
+  },
+  {
+    "question": "What is a fjord coast most famous for having?",
+    "option1": "Endless red sand dunes",
+    "option2": "Steep glacier-carved cliffs plunging straight into deep narrow sea inlets",
+    "option3": "Flat muddy mangrove swamps",
+    "option4": "Warm tropical coral reefs",
+    "ans": 2,
+    "definition": "Norway's western coastline is famous worldwide for dramatic scenic fjords."
+  },
+  {
+    "question": "What do we call the height of a mountain or place measured above average sea level?",
+    "option1": "Elevation (or altitude)",
+    "option2": "Latitude",
+    "option3": "Humidity",
+    "option4": "Longitude",
+    "ans": 1,
+    "definition": "Mount Everest has an elevation of about 8,849 meters above sea level."
+  },
+  {
+    "question": "Which country sits completely inside South Africa, surrounded on every side by a single nation?",
+    "option1": "Namibia",
+    "option2": "Botswana",
+    "option3": "Zimbabwe",
+    "option4": "Lesotho",
+    "ans": 4,
+    "definition": "Lesotho is a mountainous 'enclave' country surrounded entirely by South Africa."
+  },
+  {
+    "question": "Which two continents are joined together by the Isthmus of Suez?",
+    "option1": "Asia and Australia",
+    "option2": "Africa and Asia",
+    "option3": "Europe and Africa",
+    "option4": "North and South America",
+    "ans": 2,
+    "definition": "Egypt's Sinai Peninsula sits at the land bridge connecting Africa and Asia."
+  },
+  {
+    "question": "Which large desert in southern South America sits in the rain shadow of the Andes Mountains?",
+    "option1": "Kalahari Desert",
+    "option2": "Mojave Desert",
+    "option3": "Patagonian Desert",
+    "option4": "Sahara Desert",
+    "ans": 3,
+    "definition": "The Patagonian Desert covers dry windswept plains in southern Argentina."
+  },
+  {
+    "question": "Why do coastal cities usually have milder temperatures than cities deep inland?",
+    "option1": "Ocean water heats up and cools down much more slowly than land",
+    "option2": "Sand turns sunlight into ice",
+    "option3": "Mountain goats block wind",
+    "option4": "Fish warm the beaches",
+    "ans": 1,
+    "definition": "Oceans act like giant heat sponges, keeping coastal summers cooler and winters gentler."
+  },
+  {
+    "question": "What do geographers call a sheltered body of deep water along a coast where ships can dock safely?",
+    "option1": "A harbor",
+    "option2": "A canyon",
+    "option3": "A plateau",
+    "option4": "A glacier",
+    "ans": 1,
+    "definition": "Natural harbors like Karachi, Sydney, and Hong Kong protect ships from big ocean waves."
+  },
+  {
+    "question": "Which continent is Greenland geographically part of, even though it is politically tied to Denmark in Europe?",
+    "option1": "Europe",
+    "option2": "Asia",
+    "option3": "Antarctica",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Greenland sits on the North American tectonic plate just northeast of Canada."
+  },
+  {
+    "question": "What is a swamp or marsh where waterlogged soil supports reeds, mangroves, or cypress trees called?",
+    "option1": "An arid dune",
+    "option2": "A wetland",
+    "option3": "A plateau",
+    "option4": "A steppe",
+    "ans": 2,
+    "definition": "Wetlands act like natural sponges that absorb floods and filter water for wildlife."
+  },
+  {
+    "question": "Which large Gulf lies between Iran and the Arabian Peninsula?",
+    "option1": "Gulf of Alaska",
+    "option2": "Gulf of Guinea",
+    "option3": "Persian Gulf",
+    "option4": "Gulf of Mexico",
+    "ans": 3,
+    "definition": "The Persian Gulf connects to the Arabian Sea through the narrow Strait of Hormuz."
+  },
+  {
+    "question": "Which gulf lies along the southern coast of the United States and eastern coast of Mexico?",
+    "option1": "Gulf of Thailand",
+    "option2": "Gulf of Aden",
+    "option3": "Persian Gulf",
+    "option4": "Gulf of Mexico",
+    "ans": 4,
+    "definition": "Warm waters in the Gulf of Mexico feed the Gulf Stream current."
+  },
+  {
+    "question": "Which sea separates the Korean Peninsula from Japan?",
+    "option1": "Sea of Japan (East Sea)",
+    "option2": "Black Sea",
+    "option3": "Red Sea",
+    "option4": "Baltic Sea",
+    "ans": 1,
+    "definition": "This sea lies between mainland East Asia and the Japanese archipelago."
+  },
+  {
+    "question": "What is the imaginary circle at 66.5° North latitude where the Sun does not set on the summer solstice?",
+    "option1": "Prime Meridian",
+    "option2": "Antarctic Circle",
+    "option3": "Arctic Circle",
+    "option4": "Tropic of Cancer",
+    "ans": 3,
+    "definition": "North of the Arctic Circle, summer days stay bright all night and winter nights stay dark."
+  },
+  {
+    "question": "Which country in East Asia is made up of four main islands—Hokkaido, Honshu, Shikoku, and Kyushu?",
+    "option1": "Indonesia",
+    "option2": "Japan",
+    "option3": "Philippines",
+    "option4": "Taiwan",
+    "ans": 2,
+    "definition": "Honshu is the largest of Japan's four main islands and holds Tokyo and Mount Fuji."
+  },
+  {
+    "question": "Which South American country is named after the Equator because the Equator runs straight through it?",
+    "option1": "Peru",
+    "option2": "Uruguay",
+    "option3": "Ecuador",
+    "option4": "Chile",
+    "ans": 3,
+    "definition": "Ecuador means 'equator' in Spanish, and visitors can stand right on the 0° latitude line near Quito."
+  },
+  {
+    "question": "Which narrow country in Western Europe is famous for its canals, windmills, and dikes holding back the North Sea?",
+    "option1": "Switzerland",
+    "option2": "Portugal",
+    "option3": "Austria",
+    "option4": "The Netherlands",
+    "ans": 4,
+    "definition": "Over a quarter of the Netherlands sits below sea level, protected by clever sea dikes and pumps."
+  },
+  {
+    "question": "Which Mediterranean island country is divided by a green line in its capital Nicosia and lies south of Turkey?",
+    "option1": "Cyprus",
+    "option2": "Iceland",
+    "option3": "Ireland",
+    "option4": "Malta",
+    "ans": 1,
+    "definition": "Cyprus is the third-largest island in the Mediterranean Sea."
+  },
+  {
+    "question": "Which country borders both the Pacific Ocean and the Arctic Ocean in North America alongside Alaska?",
+    "option1": "Mexico",
+    "option2": "Canada",
+    "option3": "Norway",
+    "option4": "Brazil",
+    "ans": 2,
+    "definition": "Canada touches three oceans: the Atlantic on the east, Pacific on the west, and Arctic on the north."
+  },
+  {
+    "question": "Which country is famous for the ancient city of Petra carved into rose-red canyon cliffs?",
+    "option1": "Morocco",
+    "option2": "Oman",
+    "option3": "Lebanon",
+    "option4": "Jordan",
+    "ans": 4,
+    "definition": "Petra sits in southern Jordan near the Arabian Desert."
+  },
+  {
+    "question": "What is a rain shadow?",
+    "option1": "A dry area on the sheltered side of a mountain range where moist winds cannot easily reach",
+    "option2": "A dark shadow cast by a raincloud",
+    "option3": "A waterfall inside a cave",
+    "option4": "A rainbow seen at midnight",
+    "ans": 1,
+    "definition": "Mountains force damp air up to rain on one side, leaving the far side dry like the Gobi or Patagonian deserts."
+  },
+  {
+    "question": "Which city in the United Arab Emirates has the tallest building in the world, the Burj Khalifa?",
+    "option1": "Doha",
+    "option2": "Abu Dhabi",
+    "option3": "Dubai",
+    "option4": "Muscat",
+    "ans": 3,
+    "definition": "Dubai sits on the coast of the Persian Gulf and is home to the 828-meter Burj Khalifa."
+  },
+  {
+    "question": "Which country has the most active volcanoes, sitting right along the Ring of Fire in Southeast Asia?",
+    "option1": "Canada",
+    "option2": "Indonesia",
+    "option3": "Egypt",
+    "option4": "Finland",
+    "ans": 2,
+    "definition": "Indonesia has more than 120 active volcanoes across its chain of islands."
+  },
+  {
+    "question": "What is a mangrove forest?",
+    "option1": "An indoor botanical greenhouse",
+    "option2": "A coastal forest of salt-tolerant trees whose tangled roots grow right in tidal seawater",
+    "option3": "A pine forest on snowy peaks",
+    "option4": "A dry grassland in Central Asia",
+    "ans": 2,
+    "definition": "Mangroves protect coastlines like Sindh's Indus delta from storms and shelter baby fish."
+  },
+  {
+    "question": "Which ocean is home to the Great Pacific Garbage Patch and the deepest trenches on Earth?",
+    "option1": "Pacific Ocean",
+    "option2": "Indian Ocean",
+    "option3": "Arctic Ocean",
+    "option4": "Atlantic Ocean",
+    "ans": 1,
+    "definition": "The vast Pacific covers about 30 percent of our entire planet's surface."
+  }
+]

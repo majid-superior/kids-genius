@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What is 14 + 23?",
+    "option1": "38",
+    "option2": "27",
+    "option3": "37",
+    "option4": "47",
+    "ans": 3,
+    "definition": "14 + 23 = 37. You can add the tens first (10 + 20 = 30) and then add the ones (4 + 3 = 7)."
+  },
+  {
+    "question": "Find the sum of 27 and 15.",
+    "option1": "32",
+    "option2": "42",
+    "option3": "52",
+    "option4": "43",
+    "ans": 2,
+    "definition": "27 + 15 = 42. You can add the tens first (20 + 10 = 30) and then add the ones (7 + 5 = 12)."
+  },
+  {
+    "question": "Add 36 and 28 together.",
+    "option1": "74",
+    "option2": "64",
+    "option3": "54",
+    "option4": "65",
+    "ans": 2,
+    "definition": "36 + 28 = 64. You can add the tens first (30 + 20 = 50) and then add the ones (6 + 8 = 14)."
+  },
+  {
+    "question": "What number do you get when you add 45 + 37?",
+    "option1": "83",
+    "option2": "92",
+    "option3": "72",
+    "option4": "82",
+    "ans": 4,
+    "definition": "45 + 37 = 82. You can add the tens first (40 + 30 = 70) and then add the ones (5 + 7 = 12)."
+  },
+  {
+    "question": "What is 58 + 24?",
+    "option1": "72",
+    "option2": "82",
+    "option3": "92",
+    "option4": "83",
+    "ans": 2,
+    "definition": "58 + 24 = 82. You can add the tens first (50 + 20 = 70) and then add the ones (8 + 4 = 12)."
+  },
+  {
+    "question": "Find the sum of 63 and 19.",
+    "option1": "92",
+    "option2": "83",
+    "option3": "72",
+    "option4": "82",
+    "ans": 4,
+    "definition": "63 + 19 = 82. You can add the tens first (60 + 10 = 70) and then add the ones (3 + 9 = 12)."
+  },
+  {
+    "question": "Add 48 and 35 together.",
+    "option1": "83",
+    "option2": "73",
+    "option3": "93",
+    "option4": "84",
+    "ans": 1,
+    "definition": "48 + 35 = 83. You can add the tens first (40 + 30 = 70) and then add the ones (8 + 5 = 13)."
+  },
+  {
+    "question": "What number do you get when you add 29 + 44?",
+    "option1": "63",
+    "option2": "73",
+    "option3": "83",
+    "option4": "74",
+    "ans": 2,
+    "definition": "29 + 44 = 73. You can add the tens first (20 + 40 = 60) and then add the ones (9 + 4 = 13)."
+  },
+  {
+    "question": "What is 52 + 39?",
+    "option1": "101",
+    "option2": "81",
+    "option3": "92",
+    "option4": "91",
+    "ans": 4,
+    "definition": "52 + 39 = 91. You can add the tens first (50 + 30 = 80) and then add the ones (2 + 9 = 11)."
+  },
+  {
+    "question": "Find the sum of 67 and 25.",
+    "option1": "92",
+    "option2": "82",
+    "option3": "93",
+    "option4": "102",
+    "ans": 1,
+    "definition": "67 + 25 = 92. You can add the tens first (60 + 20 = 80) and then add the ones (7 + 5 = 12)."
+  },
+  {
+    "question": "Add 34 and 57 together.",
+    "option1": "92",
+    "option2": "101",
+    "option3": "91",
+    "option4": "81",
+    "ans": 3,
+    "definition": "34 + 57 = 91. You can add the tens first (30 + 50 = 80) and then add the ones (4 + 7 = 11)."
+  },
+  {
+    "question": "What number do you get when you add 76 + 18?",
+    "option1": "84",
+    "option2": "94",
+    "option3": "95",
+    "option4": "104",
+    "ans": 2,
+    "definition": "76 + 18 = 94. You can add the tens first (70 + 10 = 80) and then add the ones (6 + 8 = 14)."
+  },
+  {
+    "question": "What is 49 + 43?",
+    "option1": "102",
+    "option2": "82",
+    "option3": "92",
+    "option4": "93",
+    "ans": 3,
+    "definition": "49 + 43 = 92. You can add the tens first (40 + 40 = 80) and then add the ones (9 + 3 = 12)."
+  },
+  {
+    "question": "Find the sum of 38 and 54.",
+    "option1": "102",
+    "option2": "82",
+    "option3": "92",
+    "option4": "93",
+    "ans": 3,
+    "definition": "38 + 54 = 92. You can add the tens first (30 + 50 = 80) and then add the ones (8 + 4 = 12)."
+  },
+  {
+    "question": "Add 65 and 28 together.",
+    "option1": "93",
+    "option2": "94",
+    "option3": "83",
+    "option4": "103",
+    "ans": 1,
+    "definition": "65 + 28 = 93. You can add the tens first (60 + 20 = 80) and then add the ones (5 + 8 = 13)."
+  },
+  {
+    "question": "What number do you get when you add 73 + 19?",
+    "option1": "82",
+    "option2": "92",
+    "option3": "93",
+    "option4": "102",
+    "ans": 2,
+    "definition": "73 + 19 = 92. You can add the tens first (70 + 10 = 80) and then add the ones (3 + 9 = 12)."
+  },
+  {
+    "question": "What is 84 + 17?",
+    "option1": "102",
+    "option2": "101",
+    "option3": "91",
+    "option4": "111",
+    "ans": 2,
+    "definition": "84 + 17 = 101. You can add the tens first (80 + 10 = 90) and then add the ones (4 + 7 = 11)."
+  },
+  {
+    "question": "Find the sum of 56 and 36.",
+    "option1": "82",
+    "option2": "93",
+    "option3": "102",
+    "option4": "92",
+    "ans": 4,
+    "definition": "56 + 36 = 92. You can add the tens first (50 + 30 = 80) and then add the ones (6 + 6 = 12)."
+  },
+  {
+    "question": "Add 47 and 46 together.",
+    "option1": "94",
+    "option2": "83",
+    "option3": "103",
+    "option4": "93",
+    "ans": 4,
+    "definition": "47 + 46 = 93. You can add the tens first (40 + 40 = 80) and then add the ones (7 + 6 = 13)."
+  },
+  {
+    "question": "What number do you get when you add 28 + 63?",
+    "option1": "92",
+    "option2": "81",
+    "option3": "101",
+    "option4": "91",
+    "ans": 4,
+    "definition": "28 + 63 = 91. You can add the tens first (20 + 60 = 80) and then add the ones (8 + 3 = 11)."
+  },
+  {
+    "question": "What is 39 + 52?",
+    "option1": "101",
+    "option2": "92",
+    "option3": "91",
+    "option4": "81",
+    "ans": 3,
+    "definition": "39 + 52 = 91. You can add the tens first (30 + 50 = 80) and then add the ones (9 + 2 = 11)."
+  },
+  {
+    "question": "Find the sum of 77 and 16.",
+    "option1": "93",
+    "option2": "103",
+    "option3": "94",
+    "option4": "83",
+    "ans": 1,
+    "definition": "77 + 16 = 93. You can add the tens first (70 + 10 = 80) and then add the ones (7 + 6 = 13)."
+  },
+  {
+    "question": "Add 68 and 29 together.",
+    "option1": "97",
+    "option2": "87",
+    "option3": "107",
+    "option4": "98",
+    "ans": 1,
+    "definition": "68 + 29 = 97. You can add the tens first (60 + 20 = 80) and then add the ones (8 + 9 = 17)."
+  },
+  {
+    "question": "What number do you get when you add 55 + 38?",
+    "option1": "94",
+    "option2": "83",
+    "option3": "103",
+    "option4": "93",
+    "ans": 4,
+    "definition": "55 + 38 = 93. You can add the tens first (50 + 30 = 80) and then add the ones (5 + 8 = 13)."
+  },
+  {
+    "question": "What is 44 + 48?",
+    "option1": "102",
+    "option2": "92",
+    "option3": "82",
+    "option4": "93",
+    "ans": 2,
+    "definition": "44 + 48 = 92. You can add the tens first (40 + 40 = 80) and then add the ones (4 + 8 = 12)."
+  },
+  {
+    "question": "Find the sum of 82 and 19.",
+    "option1": "102",
+    "option2": "111",
+    "option3": "101",
+    "option4": "91",
+    "ans": 3,
+    "definition": "82 + 19 = 101. You can add the tens first (80 + 10 = 90) and then add the ones (2 + 9 = 11)."
+  },
+  {
+    "question": "Add 35 and 49 together.",
+    "option1": "84",
+    "option2": "94",
+    "option3": "85",
+    "option4": "74",
+    "ans": 1,
+    "definition": "35 + 49 = 84. You can add the tens first (30 + 40 = 70) and then add the ones (5 + 9 = 14)."
+  },
+  {
+    "question": "What number do you get when you add 26 + 67?",
+    "option1": "94",
+    "option2": "93",
+    "option3": "83",
+    "option4": "103",
+    "ans": 2,
+    "definition": "26 + 67 = 93. You can add the tens first (20 + 60 = 80) and then add the ones (6 + 7 = 13)."
+  },
+  {
+    "question": "What is 59 + 33?",
+    "option1": "92",
+    "option2": "93",
+    "option3": "102",
+    "option4": "82",
+    "ans": 1,
+    "definition": "59 + 33 = 92. You can add the tens first (50 + 30 = 80) and then add the ones (9 + 3 = 12)."
+  },
+  {
+    "question": "Find the sum of 74 and 27.",
+    "option1": "111",
+    "option2": "102",
+    "option3": "101",
+    "option4": "91",
+    "ans": 3,
+    "definition": "74 + 27 = 101. You can add the tens first (70 + 20 = 90) and then add the ones (4 + 7 = 11)."
+  },
+  {
+    "question": "Add 66 and 26 together.",
+    "option1": "93",
+    "option2": "102",
+    "option3": "82",
+    "option4": "92",
+    "ans": 4,
+    "definition": "66 + 26 = 92. You can add the tens first (60 + 20 = 80) and then add the ones (6 + 6 = 12)."
+  },
+  {
+    "question": "What number do you get when you add 43 + 39?",
+    "option1": "82",
+    "option2": "72",
+    "option3": "83",
+    "option4": "92",
+    "ans": 1,
+    "definition": "43 + 39 = 82. You can add the tens first (40 + 30 = 70) and then add the ones (3 + 9 = 12)."
+  },
+  {
+    "question": "What is 57 + 25?",
+    "option1": "92",
+    "option2": "83",
+    "option3": "72",
+    "option4": "82",
+    "ans": 4,
+    "definition": "57 + 25 = 82. You can add the tens first (50 + 20 = 70) and then add the ones (7 + 5 = 12)."
+  },
+  {
+    "question": "Find the sum of 88 and 14.",
+    "option1": "112",
+    "option2": "102",
+    "option3": "103",
+    "option4": "92",
+    "ans": 2,
+    "definition": "88 + 14 = 102. You can add the tens first (80 + 10 = 90) and then add the ones (8 + 4 = 12)."
+  },
+  {
+    "question": "Add 91 and 19 together.",
+    "option1": "111",
+    "option2": "110",
+    "option3": "100",
+    "option4": "120",
+    "ans": 2,
+    "definition": "91 + 19 = 110. You can add the tens first (90 + 10 = 100) and then add the ones (1 + 9 = 10)."
+  },
+  {
+    "question": "What number do you get when you add 37 + 45?",
+    "option1": "83",
+    "option2": "82",
+    "option3": "72",
+    "option4": "92",
+    "ans": 2,
+    "definition": "37 + 45 = 82. You can add the tens first (30 + 40 = 70) and then add the ones (7 + 5 = 12)."
+  },
+  {
+    "question": "What is 64 + 28?",
+    "option1": "92",
+    "option2": "82",
+    "option3": "102",
+    "option4": "93",
+    "ans": 1,
+    "definition": "64 + 28 = 92. You can add the tens first (60 + 20 = 80) and then add the ones (4 + 8 = 12)."
+  },
+  {
+    "question": "Find the sum of 75 and 17.",
+    "option1": "92",
+    "option2": "102",
+    "option3": "93",
+    "option4": "82",
+    "ans": 1,
+    "definition": "75 + 17 = 92. You can add the tens first (70 + 10 = 80) and then add the ones (5 + 7 = 12)."
+  },
+  {
+    "question": "Add 46 and 38 together.",
+    "option1": "74",
+    "option2": "84",
+    "option3": "85",
+    "option4": "94",
+    "ans": 2,
+    "definition": "46 + 38 = 84. You can add the tens first (40 + 30 = 70) and then add the ones (6 + 8 = 14)."
+  },
+  {
+    "question": "What number do you get when you add 53 + 29?",
+    "option1": "92",
+    "option2": "82",
+    "option3": "83",
+    "option4": "72",
+    "ans": 2,
+    "definition": "53 + 29 = 82. You can add the tens first (50 + 20 = 70) and then add the ones (3 + 9 = 12)."
+  },
+  {
+    "question": "What is 69 + 22?",
+    "option1": "101",
+    "option2": "81",
+    "option3": "92",
+    "option4": "91",
+    "ans": 4,
+    "definition": "69 + 22 = 91. You can add the tens first (60 + 20 = 80) and then add the ones (9 + 2 = 11)."
+  },
+  {
+    "question": "Find the sum of 78 and 15.",
+    "option1": "103",
+    "option2": "94",
+    "option3": "83",
+    "option4": "93",
+    "ans": 4,
+    "definition": "78 + 15 = 93. You can add the tens first (70 + 10 = 80) and then add the ones (8 + 5 = 13)."
+  },
+  {
+    "question": "What is 48 - 15?",
+    "option1": "34",
+    "option2": "33",
+    "option3": "23",
+    "option4": "43",
+    "ans": 2,
+    "definition": "48 - 15 = 33. Check your answer by adding: 33 + 15 = 48."
+  },
+  {
+    "question": "Subtract 27 from 63.",
+    "option1": "46",
+    "option2": "36",
+    "option3": "26",
+    "option4": "37",
+    "ans": 2,
+    "definition": "63 - 27 = 36. Check your answer by adding: 36 + 27 = 63."
+  },
+  {
+    "question": "Find the difference between 81 and 34.",
+    "option1": "48",
+    "option2": "47",
+    "option3": "57",
+    "option4": "37",
+    "ans": 2,
+    "definition": "81 - 34 = 47. Check your answer by adding: 47 + 34 = 81."
+  },
+  {
+    "question": "How much is 75 minus 28?",
+    "option1": "48",
+    "option2": "47",
+    "option3": "37",
+    "option4": "57",
+    "ans": 2,
+    "definition": "75 - 28 = 47. Check your answer by adding: 47 + 28 = 75."
+  },
+  {
+    "question": "What is 92 - 46?",
+    "option1": "56",
+    "option2": "47",
+    "option3": "46",
+    "option4": "36",
+    "ans": 3,
+    "definition": "92 - 46 = 46. Check your answer by adding: 46 + 46 = 92."
+  },
+  {
+    "question": "Subtract 23 from 60.",
+    "option1": "37",
+    "option2": "27",
+    "option3": "38",
+    "option4": "47",
+    "ans": 1,
+    "definition": "60 - 23 = 37. Check your answer by adding: 37 + 23 = 60."
+  },
+  {
+    "question": "Find the difference between 84 and 39.",
+    "option1": "55",
+    "option2": "45",
+    "option3": "35",
+    "option4": "46",
+    "ans": 2,
+    "definition": "84 - 39 = 45. Check your answer by adding: 45 + 39 = 84."
+  },
+  {
+    "question": "How much is 71 minus 25?",
+    "option1": "36",
+    "option2": "47",
+    "option3": "46",
+    "option4": "56",
+    "ans": 3,
+    "definition": "71 - 25 = 46. Check your answer by adding: 46 + 25 = 71."
+  },
+  {
+    "question": "What is 90 - 44?",
+    "option1": "47",
+    "option2": "36",
+    "option3": "56",
+    "option4": "46",
+    "ans": 4,
+    "definition": "90 - 44 = 46. Check your answer by adding: 46 + 44 = 90."
+  },
+  {
+    "question": "Subtract 18 from 54.",
+    "option1": "26",
+    "option2": "37",
+    "option3": "46",
+    "option4": "36",
+    "ans": 4,
+    "definition": "54 - 18 = 36. Check your answer by adding: 36 + 18 = 54."
+  },
+  {
+    "question": "Find the difference between 67 and 29.",
+    "option1": "48",
+    "option2": "39",
+    "option3": "28",
+    "option4": "38",
+    "ans": 4,
+    "definition": "67 - 29 = 38. Check your answer by adding: 38 + 29 = 67."
+  },
+  {
+    "question": "How much is 83 minus 47?",
+    "option1": "46",
+    "option2": "26",
+    "option3": "36",
+    "option4": "37",
+    "ans": 3,
+    "definition": "83 - 47 = 36. Check your answer by adding: 36 + 47 = 83."
+  },
+  {
+    "question": "What is 95 - 38?",
+    "option1": "67",
+    "option2": "58",
+    "option3": "47",
+    "option4": "57",
+    "ans": 4,
+    "definition": "95 - 38 = 57. Check your answer by adding: 57 + 38 = 95."
+  },
+  {
+    "question": "Subtract 36 from 72.",
+    "option1": "37",
+    "option2": "36",
+    "option3": "46",
+    "option4": "26",
+    "ans": 2,
+    "definition": "72 - 36 = 36. Check your answer by adding: 36 + 36 = 72."
+  },
+  {
+    "question": "Find the difference between 80 and 33.",
+    "option1": "37",
+    "option2": "57",
+    "option3": "48",
+    "option4": "47",
+    "ans": 4,
+    "definition": "80 - 33 = 47. Check your answer by adding: 47 + 33 = 80."
+  },
+  {
+    "question": "How much is 65 minus 27?",
+    "option1": "38",
+    "option2": "28",
+    "option3": "48",
+    "option4": "39",
+    "ans": 1,
+    "definition": "65 - 27 = 38. Check your answer by adding: 38 + 27 = 65."
+  },
+  {
+    "question": "What is 58 - 19?",
+    "option1": "29",
+    "option2": "49",
+    "option3": "40",
+    "option4": "39",
+    "ans": 4,
+    "definition": "58 - 19 = 39. Check your answer by adding: 39 + 19 = 58."
+  },
+  {
+    "question": "Subtract 56 from 94.",
+    "option1": "48",
+    "option2": "38",
+    "option3": "39",
+    "option4": "28",
+    "ans": 2,
+    "definition": "94 - 56 = 38. Check your answer by adding: 38 + 56 = 94."
+  },
+  {
+    "question": "Find the difference between 70 and 24.",
+    "option1": "47",
+    "option2": "46",
+    "option3": "36",
+    "option4": "56",
+    "ans": 2,
+    "definition": "70 - 24 = 46. Check your answer by adding: 46 + 24 = 70."
+  },
+  {
+    "question": "How much is 86 minus 48?",
+    "option1": "38",
+    "option2": "28",
+    "option3": "48",
+    "option4": "39",
+    "ans": 1,
+    "definition": "86 - 48 = 38. Check your answer by adding: 38 + 48 = 86."
+  },
+  {
+    "question": "What is 91 - 35?",
+    "option1": "56",
+    "option2": "57",
+    "option3": "46",
+    "option4": "66",
+    "ans": 1,
+    "definition": "91 - 35 = 56. Check your answer by adding: 56 + 35 = 91."
+  },
+  {
+    "question": "Subtract 28 from 62.",
+    "option1": "35",
+    "option2": "44",
+    "option3": "24",
+    "option4": "34",
+    "ans": 4,
+    "definition": "62 - 28 = 34. Check your answer by adding: 34 + 28 = 62."
+  },
+  {
+    "question": "Find the difference between 77 and 39.",
+    "option1": "48",
+    "option2": "39",
+    "option3": "28",
+    "option4": "38",
+    "ans": 4,
+    "definition": "77 - 39 = 38. Check your answer by adding: 38 + 39 = 77."
+  },
+  {
+    "question": "How much is 85 minus 49?",
+    "option1": "46",
+    "option2": "26",
+    "option3": "36",
+    "option4": "37",
+    "ans": 3,
+    "definition": "85 - 49 = 36. Check your answer by adding: 36 + 49 = 85."
+  },
+  {
+    "question": "What is 100 - 37?",
+    "option1": "73",
+    "option2": "64",
+    "option3": "53",
+    "option4": "63",
+    "ans": 4,
+    "definition": "100 - 37 = 63. Check your answer by adding: 63 + 37 = 100."
+  },
+  {
+    "question": "Subtract 64 from 100.",
+    "option1": "46",
+    "option2": "37",
+    "option3": "26",
+    "option4": "36",
+    "ans": 4,
+    "definition": "100 - 64 = 36. Check your answer by adding: 36 + 64 = 100."
+  },
+  {
+    "question": "Find the difference between 100 and 48.",
+    "option1": "62",
+    "option2": "53",
+    "option3": "42",
+    "option4": "52",
+    "ans": 4,
+    "definition": "100 - 48 = 52. Check your answer by adding: 52 + 48 = 100."
+  },
+  {
+    "question": "How much is 100 minus 29?",
+    "option1": "61",
+    "option2": "81",
+    "option3": "72",
+    "option4": "71",
+    "ans": 4,
+    "definition": "100 - 29 = 71. Check your answer by adding: 71 + 29 = 100."
+  },
+  {
+    "question": "What is 93 - 45?",
+    "option1": "38",
+    "option2": "58",
+    "option3": "48",
+    "option4": "49",
+    "ans": 3,
+    "definition": "93 - 45 = 48. Check your answer by adding: 48 + 45 = 93."
+  },
+  {
+    "question": "Subtract 26 from 74.",
+    "option1": "58",
+    "option2": "38",
+    "option3": "48",
+    "option4": "49",
+    "ans": 3,
+    "definition": "74 - 26 = 48. Check your answer by adding: 48 + 26 = 74."
+  },
+  {
+    "question": "Find the difference between 88 and 39.",
+    "option1": "50",
+    "option2": "39",
+    "option3": "49",
+    "option4": "59",
+    "ans": 3,
+    "definition": "88 - 39 = 49. Check your answer by adding: 49 + 39 = 88."
+  },
+  {
+    "question": "How much is 61 minus 24?",
+    "option1": "47",
+    "option2": "38",
+    "option3": "37",
+    "option4": "27",
+    "ans": 3,
+    "definition": "61 - 24 = 37. Check your answer by adding: 37 + 24 = 61."
+  },
+  {
+    "question": "What is 53 - 17?",
+    "option1": "36",
+    "option2": "26",
+    "option3": "37",
+    "option4": "46",
+    "ans": 1,
+    "definition": "53 - 17 = 36. Check your answer by adding: 36 + 17 = 53."
+  },
+  {
+    "question": "Subtract 58 from 96.",
+    "option1": "38",
+    "option2": "39",
+    "option3": "28",
+    "option4": "48",
+    "ans": 1,
+    "definition": "96 - 58 = 38. Check your answer by adding: 38 + 58 = 96."
+  },
+  {
+    "question": "Find the difference between 79 and 34.",
+    "option1": "46",
+    "option2": "55",
+    "option3": "45",
+    "option4": "35",
+    "ans": 3,
+    "definition": "79 - 34 = 45. Check your answer by adding: 45 + 34 = 79."
+  },
+  {
+    "question": "How much is 82 minus 45?",
+    "option1": "37",
+    "option2": "27",
+    "option3": "47",
+    "option4": "38",
+    "ans": 1,
+    "definition": "82 - 45 = 37. Check your answer by adding: 37 + 45 = 82."
+  },
+  {
+    "question": "What is 64 - 38?",
+    "option1": "26",
+    "option2": "27",
+    "option3": "16",
+    "option4": "36",
+    "ans": 1,
+    "definition": "64 - 38 = 26. Check your answer by adding: 26 + 38 = 64."
+  },
+  {
+    "question": "Subtract 49 from 97.",
+    "option1": "58",
+    "option2": "49",
+    "option3": "38",
+    "option4": "48",
+    "ans": 4,
+    "definition": "97 - 49 = 48. Check your answer by adding: 48 + 49 = 97."
+  },
+  {
+    "question": "Find the difference between 52 and 26.",
+    "option1": "16",
+    "option2": "27",
+    "option3": "36",
+    "option4": "26",
+    "ans": 4,
+    "definition": "52 - 26 = 26. Check your answer by adding: 26 + 26 = 52."
+  },
+  {
+    "question": "How much is 73 minus 44?",
+    "option1": "19",
+    "option2": "39",
+    "option3": "29",
+    "option4": "30",
+    "ans": 3,
+    "definition": "73 - 44 = 29. Check your answer by adding: 29 + 44 = 73."
+  },
+  {
+    "question": "What is 87 - 29?",
+    "option1": "58",
+    "option2": "59",
+    "option3": "68",
+    "option4": "48",
+    "ans": 1,
+    "definition": "87 - 29 = 58. Check your answer by adding: 58 + 29 = 87."
+  },
+  {
+    "question": "Subtract 37 from 66.",
+    "option1": "29",
+    "option2": "39",
+    "option3": "19",
+    "option4": "30",
+    "ans": 1,
+    "definition": "66 - 37 = 29. Check your answer by adding: 29 + 37 = 66."
+  },
+  {
+    "question": "What is 125 + 143?",
+    "option1": "168",
+    "option2": "368",
+    "option3": "268",
+    "option4": "278",
+    "ans": 3,
+    "definition": "125 + 143 = 268. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 234 + 158.",
+    "option1": "402",
+    "option2": "392",
+    "option3": "492",
+    "option4": "292",
+    "ans": 2,
+    "definition": "234 + 158 = 392. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 347 + 225?",
+    "option1": "472",
+    "option2": "572",
+    "option3": "672",
+    "option4": "582",
+    "ans": 2,
+    "definition": "347 + 225 = 572. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 418 + 264.",
+    "option1": "582",
+    "option2": "692",
+    "option3": "682",
+    "option4": "782",
+    "ans": 3,
+    "definition": "418 + 264 = 682. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 375 + 145?",
+    "option1": "520",
+    "option2": "420",
+    "option3": "620",
+    "option4": "530",
+    "ans": 1,
+    "definition": "375 + 145 = 520. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 526 + 248.",
+    "option1": "774",
+    "option2": "874",
+    "option3": "674",
+    "option4": "784",
+    "ans": 1,
+    "definition": "526 + 248 = 774. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 189 + 311?",
+    "option1": "500",
+    "option2": "510",
+    "option3": "600",
+    "option4": "400",
+    "ans": 1,
+    "definition": "189 + 311 = 500. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 456 + 372.",
+    "option1": "828",
+    "option2": "928",
+    "option3": "838",
+    "option4": "728",
+    "ans": 1,
+    "definition": "456 + 372 = 828. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 295 + 405?",
+    "option1": "600",
+    "option2": "710",
+    "option3": "800",
+    "option4": "700",
+    "ans": 4,
+    "definition": "295 + 405 = 700. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 614 + 198.",
+    "option1": "912",
+    "option2": "812",
+    "option3": "822",
+    "option4": "712",
+    "ans": 2,
+    "definition": "614 + 198 = 812. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 367 + 285?",
+    "option1": "752",
+    "option2": "552",
+    "option3": "652",
+    "option4": "662",
+    "ans": 3,
+    "definition": "367 + 285 = 652. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 549 + 273.",
+    "option1": "922",
+    "option2": "822",
+    "option3": "832",
+    "option4": "722",
+    "ans": 2,
+    "definition": "549 + 273 = 822. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 175 + 625?",
+    "option1": "900",
+    "option2": "810",
+    "option3": "700",
+    "option4": "800",
+    "ans": 4,
+    "definition": "175 + 625 = 800. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 432 + 389.",
+    "option1": "921",
+    "option2": "821",
+    "option3": "831",
+    "option4": "721",
+    "ans": 2,
+    "definition": "432 + 389 = 821. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 284 + 537?",
+    "option1": "921",
+    "option2": "831",
+    "option3": "721",
+    "option4": "821",
+    "ans": 4,
+    "definition": "284 + 537 = 821. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 658 + 174.",
+    "option1": "842",
+    "option2": "932",
+    "option3": "832",
+    "option4": "732",
+    "ans": 3,
+    "definition": "658 + 174 = 832. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 399 + 256?",
+    "option1": "755",
+    "option2": "665",
+    "option3": "655",
+    "option4": "555",
+    "ans": 3,
+    "definition": "399 + 256 = 655. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 725 + 185.",
+    "option1": "910",
+    "option2": "810",
+    "option3": "920",
+    "option4": "1010",
+    "ans": 1,
+    "definition": "725 + 185 = 910. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 467 + 433?",
+    "option1": "1000",
+    "option2": "800",
+    "option3": "910",
+    "option4": "900",
+    "ans": 4,
+    "definition": "467 + 433 = 900. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Calculate the sum: 512 + 398.",
+    "option1": "810",
+    "option2": "920",
+    "option3": "1010",
+    "option4": "910",
+    "ans": 4,
+    "definition": "512 + 398 = 910. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "What is 248 + 376?",
+    "option1": "724",
+    "option2": "634",
+    "option3": "524",
+    "option4": "624",
+    "ans": 4,
+    "definition": "248 + 376 = 624. Line up the hundreds, tens, and ones columns carefully when adding."
+  },
+  {
+    "question": "Find the result of 368 - 142.",
+    "option1": "326",
+    "option2": "226",
+    "option3": "126",
+    "option4": "236",
+    "ans": 2,
+    "definition": "368 - 142 = 226. You can verify by adding 226 + 142 to get 368."
+  },
+  {
+    "question": "What is 450 - 125?",
+    "option1": "425",
+    "option2": "335",
+    "option3": "325",
+    "option4": "225",
+    "ans": 3,
+    "definition": "450 - 125 = 325. You can verify by adding 325 + 125 to get 450."
+  },
+  {
+    "question": "Find the result of 524 - 218.",
+    "option1": "306",
+    "option2": "316",
+    "option3": "206",
+    "option4": "406",
+    "ans": 1,
+    "definition": "524 - 218 = 306. You can verify by adding 306 + 218 to get 524."
+  },
+  {
+    "question": "What is 600 - 245?",
+    "option1": "255",
+    "option2": "355",
+    "option3": "365",
+    "option4": "455",
+    "ans": 2,
+    "definition": "600 - 245 = 355. You can verify by adding 355 + 245 to get 600."
+  },
+  {
+    "question": "Find the result of 732 - 319.",
+    "option1": "313",
+    "option2": "513",
+    "option3": "423",
+    "option4": "413",
+    "ans": 4,
+    "definition": "732 - 319 = 413. You can verify by adding 413 + 319 to get 732."
+  },
+  {
+    "question": "What is 805 - 347?",
+    "option1": "358",
+    "option2": "468",
+    "option3": "558",
+    "option4": "458",
+    "ans": 4,
+    "definition": "805 - 347 = 458. You can verify by adding 458 + 347 to get 805."
+  },
+  {
+    "question": "Find the result of 500 - 165.",
+    "option1": "345",
+    "option2": "435",
+    "option3": "235",
+    "option4": "335",
+    "ans": 4,
+    "definition": "500 - 165 = 335. You can verify by adding 335 + 165 to get 500."
+  },
+  {
+    "question": "What is 643 - 278?",
+    "option1": "265",
+    "option2": "465",
+    "option3": "365",
+    "option4": "375",
+    "ans": 3,
+    "definition": "643 - 278 = 365. You can verify by adding 365 + 278 to get 643."
+  },
+  {
+    "question": "Find the result of 912 - 456.",
+    "option1": "466",
+    "option2": "356",
+    "option3": "456",
+    "option4": "556",
+    "ans": 3,
+    "definition": "912 - 456 = 456. You can verify by adding 456 + 456 to get 912."
+  },
+  {
+    "question": "What is 700 - 328?",
+    "option1": "472",
+    "option2": "372",
+    "option3": "382",
+    "option4": "272",
+    "ans": 2,
+    "definition": "700 - 328 = 372. You can verify by adding 372 + 328 to get 700."
+  },
+  {
+    "question": "Find the result of 841 - 267.",
+    "option1": "474",
+    "option2": "674",
+    "option3": "584",
+    "option4": "574",
+    "ans": 4,
+    "definition": "841 - 267 = 574. You can verify by adding 574 + 267 to get 841."
+  },
+  {
+    "question": "What is 560 - 285?",
+    "option1": "375",
+    "option2": "175",
+    "option3": "285",
+    "option4": "275",
+    "ans": 4,
+    "definition": "560 - 285 = 275. You can verify by adding 275 + 285 to get 560."
+  },
+  {
+    "question": "Find the result of 625 - 350.",
+    "option1": "175",
+    "option2": "375",
+    "option3": "275",
+    "option4": "285",
+    "ans": 3,
+    "definition": "625 - 350 = 275. You can verify by adding 275 + 350 to get 625."
+  },
+  {
+    "question": "What is 900 - 412?",
+    "option1": "588",
+    "option2": "488",
+    "option3": "498",
+    "option4": "388",
+    "ans": 2,
+    "definition": "900 - 412 = 488. You can verify by adding 488 + 412 to get 900."
+  },
+  {
+    "question": "Find the result of 754 - 389.",
+    "option1": "265",
+    "option2": "375",
+    "option3": "465",
+    "option4": "365",
+    "ans": 4,
+    "definition": "754 - 389 = 365. You can verify by adding 365 + 389 to get 754."
+  },
+  {
+    "question": "What is 820 - 465?",
+    "option1": "255",
+    "option2": "455",
+    "option3": "355",
+    "option4": "365",
+    "ans": 3,
+    "definition": "820 - 465 = 355. You can verify by adding 355 + 465 to get 820."
+  },
+  {
+    "question": "Find the result of 432 - 178.",
+    "option1": "264",
+    "option2": "354",
+    "option3": "254",
+    "option4": "154",
+    "ans": 3,
+    "definition": "432 - 178 = 254. You can verify by adding 254 + 178 to get 432."
+  },
+  {
+    "question": "What is 615 - 249?",
+    "option1": "266",
+    "option2": "366",
+    "option3": "376",
+    "option4": "466",
+    "ans": 2,
+    "definition": "615 - 249 = 366. You can verify by adding 366 + 249 to get 615."
+  },
+  {
+    "question": "Find the result of 950 - 375.",
+    "option1": "575",
+    "option2": "475",
+    "option3": "585",
+    "option4": "675",
+    "ans": 1,
+    "definition": "950 - 375 = 575. You can verify by adding 575 + 375 to get 950."
+  },
+  {
+    "question": "What is 703 - 258?",
+    "option1": "445",
+    "option2": "545",
+    "option3": "345",
+    "option4": "455",
+    "ans": 1,
+    "definition": "703 - 258 = 445. You can verify by adding 445 + 258 to get 703."
+  },
+  {
+    "question": "Find the result of 1000 - 345.",
+    "option1": "655",
+    "option2": "555",
+    "option3": "755",
+    "option4": "665",
+    "ans": 1,
+    "definition": "1000 - 345 = 655. You can verify by adding 655 + 345 to get 1000."
+  },
+  {
+    "question": "What number belongs in the blank: 14 + ___ = 30?",
+    "option1": "17",
+    "option2": "6",
+    "option3": "16",
+    "option4": "26",
+    "ans": 3,
+    "definition": "30 - 14 = 16, so 14 + 16 = 30."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 25 = 62?",
+    "option1": "37",
+    "option2": "47",
+    "option3": "38",
+    "option4": "27",
+    "ans": 1,
+    "definition": "62 - 25 = 37, so 37 + 25 = 62."
+  },
+  {
+    "question": "What number belongs in the blank: 48 + ___ = 85?",
+    "option1": "27",
+    "option2": "38",
+    "option3": "47",
+    "option4": "37",
+    "ans": 4,
+    "definition": "85 - 48 = 37, so 48 + 37 = 85."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 19 = 54?",
+    "option1": "25",
+    "option2": "35",
+    "option3": "45",
+    "option4": "36",
+    "ans": 2,
+    "definition": "54 - 19 = 35, so 35 + 19 = 54."
+  },
+  {
+    "question": "What number belongs in the blank: 33 + ___ = 100?",
+    "option1": "68",
+    "option2": "57",
+    "option3": "77",
+    "option4": "67",
+    "ans": 4,
+    "definition": "100 - 33 = 67, so 33 + 67 = 100."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 46 = 100?",
+    "option1": "55",
+    "option2": "54",
+    "option3": "64",
+    "option4": "44",
+    "ans": 2,
+    "definition": "100 - 46 = 54, so 54 + 46 = 100."
+  },
+  {
+    "question": "What number belongs in the blank: 29 + ___ = 75?",
+    "option1": "46",
+    "option2": "36",
+    "option3": "56",
+    "option4": "47",
+    "ans": 1,
+    "definition": "75 - 29 = 46, so 29 + 46 = 75."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 38 = 91?",
+    "option1": "63",
+    "option2": "53",
+    "option3": "43",
+    "option4": "54",
+    "ans": 2,
+    "definition": "91 - 38 = 53, so 53 + 38 = 91."
+  },
+  {
+    "question": "What number belongs in the blank: 55 + ___ = 92?",
+    "option1": "38",
+    "option2": "27",
+    "option3": "47",
+    "option4": "37",
+    "ans": 4,
+    "definition": "92 - 55 = 37, so 55 + 37 = 92."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 64 = 120?",
+    "option1": "46",
+    "option2": "57",
+    "option3": "66",
+    "option4": "56",
+    "ans": 4,
+    "definition": "120 - 64 = 56, so 56 + 64 = 120."
+  },
+  {
+    "question": "What number belongs in the blank: 70 - ___ = 28?",
+    "option1": "32",
+    "option2": "42",
+    "option3": "43",
+    "option4": "52",
+    "ans": 2,
+    "definition": "70 - 28 = 42, so 70 - 42 = 28."
+  },
+  {
+    "question": "What number belongs in the blank: 85 - ___ = 39?",
+    "option1": "56",
+    "option2": "46",
+    "option3": "36",
+    "option4": "47",
+    "ans": 2,
+    "definition": "85 - 39 = 46, so 85 - 46 = 39."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 17 = 26?",
+    "option1": "33",
+    "option2": "43",
+    "option3": "53",
+    "option4": "44",
+    "ans": 2,
+    "definition": "26 + 17 = 43, so 43 - 17 = 26."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 24 = 58?",
+    "option1": "82",
+    "option2": "83",
+    "option3": "92",
+    "option4": "72",
+    "ans": 1,
+    "definition": "58 + 24 = 82, so 82 - 24 = 58."
+  },
+  {
+    "question": "What number belongs in the blank: 94 - ___ = 47?",
+    "option1": "57",
+    "option2": "47",
+    "option3": "48",
+    "option4": "37",
+    "ans": 2,
+    "definition": "94 - 47 = 47, because 47 + 47 = 94."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 35 = 45?",
+    "option1": "80",
+    "option2": "81",
+    "option3": "90",
+    "option4": "70",
+    "ans": 1,
+    "definition": "45 + 35 = 80, so 80 - 35 = 45."
+  },
+  {
+    "question": "What number belongs in the blank: 100 - ___ = 63?",
+    "option1": "27",
+    "option2": "37",
+    "option3": "38",
+    "option4": "47",
+    "ans": 2,
+    "definition": "100 - 63 = 37, so 100 - 37 = 63."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 48 = 34?",
+    "option1": "72",
+    "option2": "83",
+    "option3": "82",
+    "option4": "92",
+    "ans": 3,
+    "definition": "34 + 48 = 82, so 82 - 48 = 34."
+  },
+  {
+    "question": "What number belongs in the blank: 62 - ___ = 18?",
+    "option1": "45",
+    "option2": "44",
+    "option3": "34",
+    "option4": "54",
+    "ans": 2,
+    "definition": "62 - 18 = 44, so 62 - 44 = 18."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 29 = 61?",
+    "option1": "90",
+    "option2": "91",
+    "option3": "80",
+    "option4": "100",
+    "ans": 1,
+    "definition": "61 + 29 = 90, so 90 - 29 = 61."
+  },
+  {
+    "question": "What number belongs in the blank: 120 + ___ = 200?",
+    "option1": "80",
+    "option2": "90",
+    "option3": "70",
+    "option4": "81",
+    "ans": 1,
+    "definition": "200 - 120 = 80, so 120 + 80 = 200."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 150 = 400?",
+    "option1": "250",
+    "option2": "260",
+    "option3": "251",
+    "option4": "240",
+    "ans": 1,
+    "definition": "400 - 150 = 250, so 250 + 150 = 400."
+  },
+  {
+    "question": "What number belongs in the blank: 300 - ___ = 145?",
+    "option1": "145",
+    "option2": "155",
+    "option3": "156",
+    "option4": "165",
+    "ans": 2,
+    "definition": "300 - 145 = 155, so 300 - 155 = 145."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 75 = 125?",
+    "option1": "201",
+    "option2": "200",
+    "option3": "190",
+    "option4": "210",
+    "ans": 2,
+    "definition": "125 + 75 = 200, so 200 - 75 = 125."
+  },
+  {
+    "question": "What number belongs in the blank: 18 + ___ = 45?",
+    "option1": "28",
+    "option2": "17",
+    "option3": "27",
+    "option4": "37",
+    "ans": 3,
+    "definition": "45 - 18 = 27, so 18 + 27 = 45."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 27 = 71?",
+    "option1": "34",
+    "option2": "44",
+    "option3": "45",
+    "option4": "54",
+    "ans": 2,
+    "definition": "71 - 27 = 44, so 44 + 27 = 71."
+  },
+  {
+    "question": "What number belongs in the blank: 64 - ___ = 29?",
+    "option1": "45",
+    "option2": "36",
+    "option3": "35",
+    "option4": "25",
+    "ans": 3,
+    "definition": "64 - 29 = 35, so 64 - 35 = 29."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 19 = 53?",
+    "option1": "62",
+    "option2": "73",
+    "option3": "72",
+    "option4": "82",
+    "ans": 3,
+    "definition": "53 + 19 = 72, so 72 - 19 = 53."
+  },
+  {
+    "question": "What number belongs in the blank: 42 + ___ = 80?",
+    "option1": "39",
+    "option2": "48",
+    "option3": "28",
+    "option4": "38",
+    "ans": 4,
+    "definition": "80 - 42 = 38, so 42 + 38 = 80."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 56 = 110?",
+    "option1": "55",
+    "option2": "44",
+    "option3": "54",
+    "option4": "64",
+    "ans": 3,
+    "definition": "110 - 56 = 54, so 54 + 56 = 110."
+  },
+  {
+    "question": "What number belongs in the blank: 90 - ___ = 52?",
+    "option1": "28",
+    "option2": "38",
+    "option3": "48",
+    "option4": "39",
+    "ans": 2,
+    "definition": "90 - 52 = 38, so 90 - 38 = 52."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 33 = 49?",
+    "option1": "83",
+    "option2": "82",
+    "option3": "72",
+    "option4": "92",
+    "ans": 2,
+    "definition": "49 + 33 = 82, so 82 - 33 = 49."
+  },
+  {
+    "question": "What number belongs in the blank: 250 + ___ = 500?",
+    "option1": "251",
+    "option2": "260",
+    "option3": "250",
+    "option4": "240",
+    "ans": 3,
+    "definition": "500 - 250 = 250, so 250 + 250 = 500."
+  },
+  {
+    "question": "What number belongs in the blank: 450 - ___ = 180?",
+    "option1": "260",
+    "option2": "270",
+    "option3": "280",
+    "option4": "271",
+    "ans": 2,
+    "definition": "450 - 180 = 270, so 450 - 270 = 180."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 85 = 150?",
+    "option1": "65",
+    "option2": "55",
+    "option3": "66",
+    "option4": "75",
+    "ans": 1,
+    "definition": "150 - 85 = 65, so 65 + 85 = 150."
+  },
+  {
+    "question": "What number belongs in the blank: ___ - 60 = 95?",
+    "option1": "165",
+    "option2": "155",
+    "option3": "145",
+    "option4": "156",
+    "ans": 2,
+    "definition": "95 + 60 = 155, so 155 - 60 = 95."
+  },
+  {
+    "question": "What number belongs in the blank: 77 + ___ = 125?",
+    "option1": "48",
+    "option2": "58",
+    "option3": "38",
+    "option4": "49",
+    "ans": 1,
+    "definition": "125 - 77 = 48, so 77 + 48 = 125."
+  },
+  {
+    "question": "What number belongs in the blank: 110 - ___ = 46?",
+    "option1": "54",
+    "option2": "74",
+    "option3": "64",
+    "option4": "65",
+    "ans": 3,
+    "definition": "110 - 46 = 64, so 110 - 64 = 46."
+  },
+  {
+    "question": "What number belongs in the blank: ___ + 19 = 100?",
+    "option1": "82",
+    "option2": "91",
+    "option3": "71",
+    "option4": "81",
+    "ans": 4,
+    "definition": "100 - 19 = 81, so 81 + 19 = 100."
+  },
+  {
+    "question": "What number belongs in the blank: 88 - ___ = 29?",
+    "option1": "69",
+    "option2": "49",
+    "option3": "59",
+    "option4": "60",
+    "ans": 3,
+    "definition": "88 - 29 = 59, so 88 - 59 = 29."
+  },
+  {
+    "question": "What is 14 + 26 + 19?",
+    "option1": "69",
+    "option2": "60",
+    "option3": "59",
+    "option4": "49",
+    "ans": 3,
+    "definition": "First add 14 + 26 = 40, then add 40 + 19 = 59."
+  },
+  {
+    "question": "What is 25 + 35 + 18?",
+    "option1": "88",
+    "option2": "78",
+    "option3": "79",
+    "option4": "68",
+    "ans": 2,
+    "definition": "25 + 35 = 60, and 60 + 18 = 78."
+  },
+  {
+    "question": "What is 17 + 23 + 45?",
+    "option1": "75",
+    "option2": "95",
+    "option3": "86",
+    "option4": "85",
+    "ans": 4,
+    "definition": "17 + 23 = 40, and 40 + 45 = 85."
+  },
+  {
+    "question": "What is 50 - 16 - 14?",
+    "option1": "21",
+    "option2": "30",
+    "option3": "20",
+    "option4": "10",
+    "ans": 3,
+    "definition": "16 + 14 = 30 subtracted in total, and 50 - 30 = 20."
+  },
+  {
+    "question": "What is 80 - 25 - 15?",
+    "option1": "41",
+    "option2": "50",
+    "option3": "40",
+    "option4": "30",
+    "ans": 3,
+    "definition": "80 - 25 = 55, and 55 - 15 = 40."
+  },
+  {
+    "question": "What is 45 + 28 - 13?",
+    "option1": "70",
+    "option2": "50",
+    "option3": "61",
+    "option4": "60",
+    "ans": 4,
+    "definition": "45 + 28 = 73, and 73 - 13 = 60."
+  },
+  {
+    "question": "What is 62 - 17 + 25?",
+    "option1": "60",
+    "option2": "70",
+    "option3": "71",
+    "option4": "80",
+    "ans": 2,
+    "definition": "62 - 17 = 45, and 45 + 25 = 70."
+  },
+  {
+    "question": "Start at 35, add 27, then subtract 12. What do you get?",
+    "option1": "51",
+    "option2": "60",
+    "option3": "40",
+    "option4": "50",
+    "ans": 4,
+    "definition": "35 + 27 = 62, and 62 - 12 = 50."
+  },
+  {
+    "question": "Start at 100, subtract 38, then add 14. What do you get?",
+    "option1": "66",
+    "option2": "77",
+    "option3": "86",
+    "option4": "76",
+    "ans": 4,
+    "definition": "100 - 38 = 62, and 62 + 14 = 76."
+  },
+  {
+    "question": "What is 19 + 19 + 19?",
+    "option1": "47",
+    "option2": "67",
+    "option3": "57",
+    "option4": "58",
+    "ans": 3,
+    "definition": "Add 19 three times: 19 + 19 = 38, and 38 + 19 = 57."
+  },
+  {
+    "question": "What is 32 + 18 + 27?",
+    "option1": "67",
+    "option2": "77",
+    "option3": "78",
+    "option4": "87",
+    "ans": 2,
+    "definition": "32 + 18 = 50, and 50 + 27 = 77."
+  },
+  {
+    "question": "What is 95 - 35 - 22?",
+    "option1": "39",
+    "option2": "48",
+    "option3": "38",
+    "option4": "28",
+    "ans": 3,
+    "definition": "95 - 35 = 60, and 60 - 22 = 38."
+  },
+  {
+    "question": "What is 46 + 14 + 39?",
+    "option1": "89",
+    "option2": "99",
+    "option3": "109",
+    "option4": "100",
+    "ans": 2,
+    "definition": "46 + 14 = 60, and 60 + 39 = 99."
+  },
+  {
+    "question": "What is 74 - 29 + 15?",
+    "option1": "50",
+    "option2": "61",
+    "option3": "60",
+    "option4": "70",
+    "ans": 3,
+    "definition": "74 - 29 = 45, and 45 + 15 = 60."
+  },
+  {
+    "question": "What is 120 + 45 - 35?",
+    "option1": "140",
+    "option2": "130",
+    "option3": "120",
+    "option4": "131",
+    "ans": 2,
+    "definition": "45 - 35 = 10, and 120 + 10 = 130."
+  },
+  {
+    "question": "What is 200 - 75 - 25?",
+    "option1": "101",
+    "option2": "110",
+    "option3": "100",
+    "option4": "90",
+    "ans": 3,
+    "definition": "75 + 25 = 100 subtracted from 200 leaves 100."
+  },
+  {
+    "question": "Add 18, 22, and 36 together.",
+    "option1": "66",
+    "option2": "86",
+    "option3": "76",
+    "option4": "77",
+    "ans": 3,
+    "definition": "18 + 22 = 40, and 40 + 36 = 76."
+  },
+  {
+    "question": "What is 83 + 17 - 42?",
+    "option1": "58",
+    "option2": "59",
+    "option3": "48",
+    "option4": "68",
+    "ans": 1,
+    "definition": "83 + 17 = 100, and 100 - 42 = 58."
+  },
+  {
+    "question": "What is 65 + 25 + 15?",
+    "option1": "105",
+    "option2": "106",
+    "option3": "95",
+    "option4": "115",
+    "ans": 1,
+    "definition": "65 + 25 = 90, and 90 + 15 = 105."
+  },
+  {
+    "question": "What is 150 - 60 + 25?",
+    "option1": "116",
+    "option2": "115",
+    "option3": "105",
+    "option4": "125",
+    "ans": 2,
+    "definition": "150 - 60 = 90, and 90 + 25 = 115."
+  },
+  {
+    "question": "What number is 15 more than 48?",
+    "option1": "53",
+    "option2": "73",
+    "option3": "64",
+    "option4": "63",
+    "ans": 4,
+    "definition": "To find 15 more than 48, add them together: 48 + 15 = 63."
+  },
+  {
+    "question": "What number is 24 less than 81?",
+    "option1": "58",
+    "option2": "57",
+    "option3": "47",
+    "option4": "67",
+    "ans": 2,
+    "definition": "To find 24 less than 81, subtract 24 from 81: 81 - 24 = 57."
+  },
+  {
+    "question": "What number is 35 more than 125?",
+    "option1": "170",
+    "option2": "161",
+    "option3": "160",
+    "option4": "150",
+    "ans": 3,
+    "definition": "Add 35 to 125 to find the answer: 125 + 35 = 160."
+  },
+  {
+    "question": "What number is 45 less than 130?",
+    "option1": "86",
+    "option2": "85",
+    "option3": "75",
+    "option4": "95",
+    "ans": 2,
+    "definition": "Subtract 45 from 130 to find the answer: 130 - 45 = 85."
+  },
+  {
+    "question": "What is the sum of the three smallest two-digit numbers: 10 + 11 + 12?",
+    "option1": "34",
+    "option2": "43",
+    "option3": "33",
+    "option4": "23",
+    "ans": 3,
+    "definition": "10 + 11 = 21, and 21 + 12 = 33."
+  },
+  {
+    "question": "What is the sum of 50, 40, and 30?",
+    "option1": "121",
+    "option2": "130",
+    "option3": "110",
+    "option4": "120",
+    "ans": 4,
+    "definition": "50 + 40 = 90, and 90 + 30 = 120."
+  },
+  {
+    "question": "What is 99 + 1 + 45?",
+    "option1": "146",
+    "option2": "155",
+    "option3": "145",
+    "option4": "135",
+    "ans": 3,
+    "definition": "99 + 1 = 100, and 100 + 45 = 145."
+  },
+  {
+    "question": "What is 300 - 150 - 50?",
+    "option1": "110",
+    "option2": "100",
+    "option3": "101",
+    "option4": "90",
+    "ans": 2,
+    "definition": "300 - 150 = 150, and 150 - 50 = 100."
+  },
+  {
+    "question": "Ali had 24 red apples and 18 green apples. How many apples did he have in all?",
+    "option1": "32",
+    "option2": "42",
+    "option3": "43",
+    "option4": "52",
+    "ans": 2,
+    "definition": "Add the red and green apples: 24 + 18 = 42 apples."
+  },
+  {
+    "question": "Sara collected 53 stickers and gave 19 to her sister. How many stickers does Sara have left?",
+    "option1": "24",
+    "option2": "35",
+    "option3": "44",
+    "option4": "34",
+    "ans": 4,
+    "definition": "Subtract the stickers she gave away: 53 - 19 = 34 stickers."
+  },
+  {
+    "question": "A library shelf holds 46 fiction books and 37 science books. How many books are on the shelf?",
+    "option1": "83",
+    "option2": "73",
+    "option3": "93",
+    "option4": "84",
+    "ans": 1,
+    "definition": "46 + 37 = 83 books in total."
+  },
+  {
+    "question": "Leo had 65 marbles, but he lost 28 marbles at the park. How many marbles does he have now?",
+    "option1": "47",
+    "option2": "37",
+    "option3": "38",
+    "option4": "27",
+    "ans": 2,
+    "definition": "65 - 28 = 37 marbles left."
+  },
+  {
+    "question": "Maya baked 36 chocolate cupcakes and 24 vanilla cupcakes. How many cupcakes did she bake altogether?",
+    "option1": "50",
+    "option2": "60",
+    "option3": "61",
+    "option4": "70",
+    "ans": 2,
+    "definition": "36 + 24 = 60 cupcakes."
+  },
+  {
+    "question": "There were 72 birds sitting on a fence. 29 birds flew away. How many birds stayed on the fence?",
+    "option1": "44",
+    "option2": "53",
+    "option3": "33",
+    "option4": "43",
+    "ans": 4,
+    "definition": "72 - 29 = 43 birds remaining."
+  },
+  {
+    "question": "Omar read 28 pages of his book yesterday and 35 pages today. How many pages did he read in total?",
+    "option1": "63",
+    "option2": "53",
+    "option3": "73",
+    "option4": "64",
+    "ans": 1,
+    "definition": "28 + 35 = 63 pages read."
+  },
+  {
+    "question": "Mia has 84 crayons, and Noah has 57 crayons. How many more crayons does Mia have than Noah?",
+    "option1": "37",
+    "option2": "17",
+    "option3": "28",
+    "option4": "27",
+    "ans": 4,
+    "definition": "Find the difference: 84 - 57 = 27 more crayons."
+  },
+  {
+    "question": "A toy store had 90 toy cars and sold 43 of them. How many toy cars are left?",
+    "option1": "37",
+    "option2": "57",
+    "option3": "48",
+    "option4": "47",
+    "ans": 4,
+    "definition": "90 - 43 = 47 toy cars left."
+  },
+  {
+    "question": "Lily picked 19 daisies and 26 roses from the garden. How many flowers did she pick in all?",
+    "option1": "55",
+    "option2": "46",
+    "option3": "35",
+    "option4": "45",
+    "ans": 4,
+    "definition": "19 + 26 = 45 flowers."
+  },
+  {
+    "question": "Sam scored 48 points in level 1 and 39 points in level 2. What is his total score?",
+    "option1": "87",
+    "option2": "88",
+    "option3": "97",
+    "option4": "77",
+    "ans": 1,
+    "definition": "48 + 39 = 87 points."
+  },
+  {
+    "question": "A school bus carried 52 students. At the first stop, 17 students got off. How many students are still on the bus?",
+    "option1": "45",
+    "option2": "36",
+    "option3": "35",
+    "option4": "25",
+    "ans": 3,
+    "definition": "52 - 17 = 35 students."
+  },
+  {
+    "question": "Zara has 44 seashells, and her brother gives her 29 more. How many seashells does Zara have now?",
+    "option1": "63",
+    "option2": "83",
+    "option3": "73",
+    "option4": "74",
+    "ans": 3,
+    "definition": "44 + 29 = 73 seashells."
+  },
+  {
+    "question": "A baker made 100 loaves of bread and sold 68 loaves by noon. How many loaves were left?",
+    "option1": "32",
+    "option2": "33",
+    "option3": "22",
+    "option4": "42",
+    "ans": 1,
+    "definition": "100 - 68 = 32 loaves left."
+  },
+  {
+    "question": "Bilal has 35 soccer cards, and his friend Ahmed has 48 soccer cards. How many cards do they have together?",
+    "option1": "93",
+    "option2": "83",
+    "option3": "84",
+    "option4": "73",
+    "ans": 2,
+    "definition": "35 + 48 = 83 soccer cards."
+  },
+  {
+    "question": "There are 64 balloons for a party, and 18 of them pop. How many balloons are left?",
+    "option1": "46",
+    "option2": "56",
+    "option3": "36",
+    "option4": "47",
+    "ans": 1,
+    "definition": "64 - 18 = 46 balloons."
+  },
+  {
+    "question": "Emma planted 27 sunflower seeds in one pot and 36 in another pot. How many seeds did she plant in total?",
+    "option1": "63",
+    "option2": "53",
+    "option3": "73",
+    "option4": "64",
+    "ans": 1,
+    "definition": "27 + 36 = 63 seeds."
+  },
+  {
+    "question": "A jar held 95 jellybeans. Kids ate 58 jellybeans. How many jellybeans remain in the jar?",
+    "option1": "38",
+    "option2": "37",
+    "option3": "27",
+    "option4": "47",
+    "ans": 2,
+    "definition": "95 - 58 = 37 jellybeans."
+  },
+  {
+    "question": "Lucas collected 125 bottle caps in January and 140 in February. How many did he collect in both months?",
+    "option1": "275",
+    "option2": "265",
+    "option3": "266",
+    "option4": "255",
+    "ans": 2,
+    "definition": "125 + 140 = 265 bottle caps."
+  },
+  {
+    "question": "Ayesha had 150 beads for bracelets. She used 85 beads. How many beads does she have left?",
+    "option1": "55",
+    "option2": "75",
+    "option3": "65",
+    "option4": "66",
+    "ans": 3,
+    "definition": "150 - 85 = 65 beads."
+  },
+  {
+    "question": "A farmer picked 215 oranges in the morning and 165 in the afternoon. How many oranges did he pick altogether?",
+    "option1": "370",
+    "option2": "380",
+    "option3": "390",
+    "option4": "381",
+    "ans": 2,
+    "definition": "215 + 165 = 380 oranges."
+  },
+  {
+    "question": "There are 320 seats in a movie theater. If 195 people are seated, how many empty seats are there?",
+    "option1": "135",
+    "option2": "126",
+    "option3": "125",
+    "option4": "115",
+    "ans": 3,
+    "definition": "320 - 195 = 125 empty seats."
+  },
+  {
+    "question": "A zoo has 47 monkeys and 28 kangaroos. How many monkeys and kangaroos does the zoo have in all?",
+    "option1": "65",
+    "option2": "75",
+    "option3": "76",
+    "option4": "85",
+    "ans": 2,
+    "definition": "47 + 28 = 75 animals."
+  },
+  {
+    "question": "Ben needs 75 star stickers to win a prize. He has 49 stickers. How many more stickers does he need?",
+    "option1": "27",
+    "option2": "26",
+    "option3": "16",
+    "option4": "36",
+    "ans": 2,
+    "definition": "75 - 49 = 26 more stickers."
+  },
+  {
+    "question": "Hannah walked 145 steps to the mailbox and 145 steps back. How many steps did she walk in all?",
+    "option1": "291",
+    "option2": "290",
+    "option3": "300",
+    "option4": "280",
+    "ans": 2,
+    "definition": "145 + 145 = 290 steps."
+  },
+  {
+    "question": "A basket had 51 strawberries. Kids ate 24 of them. How many strawberries are left in the basket?",
+    "option1": "17",
+    "option2": "28",
+    "option3": "27",
+    "option4": "37",
+    "ans": 3,
+    "definition": "51 - 24 = 27 strawberries."
+  },
+  {
+    "question": "In a classroom, there are 16 boys and 19 girls. How many students are in the classroom?",
+    "option1": "45",
+    "option2": "36",
+    "option3": "25",
+    "option4": "35",
+    "ans": 4,
+    "definition": "16 + 19 = 35 students."
+  },
+  {
+    "question": "A puzzle has 500 pieces. Maya has already placed 325 pieces. How many pieces are left to place?",
+    "option1": "176",
+    "option2": "165",
+    "option3": "185",
+    "option4": "175",
+    "ans": 4,
+    "definition": "500 - 325 = 175 pieces left."
+  },
+  {
+    "question": "Owen saved 38 coins in his piggy bank last month and 45 coins this month. How many coins did he save in total?",
+    "option1": "73",
+    "option2": "93",
+    "option3": "84",
+    "option4": "83",
+    "ans": 4,
+    "definition": "38 + 45 = 83 coins."
+  },
+  {
+    "question": "A train had 82 passengers. At the station, 25 got off and 13 got on. How many passengers are on the train now?",
+    "option1": "60",
+    "option2": "71",
+    "option3": "70",
+    "option4": "80",
+    "ans": 3,
+    "definition": "82 - 25 = 57, then 57 + 13 = 70 passengers."
+  },
+  {
+    "question": "Chloe had 30 pencils. She bought 15 more and then gave 12 to her friends. How many pencils does she have now?",
+    "option1": "33",
+    "option2": "23",
+    "option3": "34",
+    "option4": "43",
+    "ans": 1,
+    "definition": "30 + 15 = 45, and 45 - 12 = 33 pencils."
+  },
+  {
+    "question": "A fruit stand had 60 bananas. They sold 24 in the morning and 18 in the afternoon. How many bananas are left?",
+    "option1": "8",
+    "option2": "19",
+    "option3": "18",
+    "option4": "28",
+    "ans": 3,
+    "definition": "60 - 24 = 36, and 36 - 18 = 18 bananas."
+  },
+  {
+    "question": "Max read 18 pages on Monday, 22 pages on Tuesday, and 25 pages on Wednesday. How many pages did he read in total?",
+    "option1": "75",
+    "option2": "55",
+    "option3": "65",
+    "option4": "66",
+    "ans": 3,
+    "definition": "18 + 22 = 40, and 40 + 25 = 65 pages."
+  },
+  {
+    "question": "A pond had 42 ducks. First 15 ducks swam away, then 9 new ducks landed. How many ducks are in the pond now?",
+    "option1": "26",
+    "option2": "37",
+    "option3": "46",
+    "option4": "36",
+    "ans": 4,
+    "definition": "42 - 15 = 27, and 27 + 9 = 36 ducks."
+  },
+  {
+    "question": "Nora is 11 years old and her dad is 39 years old. How many years older is her dad?",
+    "option1": "18",
+    "option2": "29",
+    "option3": "28",
+    "option4": "38",
+    "ans": 3,
+    "definition": "39 - 11 = 28 years older."
+  },
+  {
+    "question": "A comic book has 96 pages. Toby has read 58 pages. How many pages are left for him to read?",
+    "option1": "39",
+    "option2": "28",
+    "option3": "38",
+    "option4": "48",
+    "ans": 3,
+    "definition": "96 - 58 = 38 pages."
+  },
+  {
+    "question": "There are 235 red blocks and 165 blue blocks in a tub. How many blocks are in the tub altogether?",
+    "option1": "390",
+    "option2": "410",
+    "option3": "400",
+    "option4": "401",
+    "ans": 3,
+    "definition": "235 + 165 = 400 blocks."
+  },
+  {
+    "question": "A bakery sold 148 muffins on Saturday and 129 muffins on Sunday. How many muffins did it sell over the weekend?",
+    "option1": "277",
+    "option2": "267",
+    "option3": "287",
+    "option4": "278",
+    "ans": 1,
+    "definition": "148 + 129 = 277 muffins."
+  },
+  {
+    "question": "Ella had 73 hair clips. She lost 16 and gave 14 to her cousin. How many hair clips does she have left?",
+    "option1": "44",
+    "option2": "43",
+    "option3": "53",
+    "option4": "33",
+    "ans": 2,
+    "definition": "73 - 16 - 14 = 43 hair clips."
+  },
+  {
+    "question": "A park has 115 oak trees and 85 maple trees. How many more oak trees than maple trees are there?",
+    "option1": "20",
+    "option2": "30",
+    "option3": "31",
+    "option4": "40",
+    "ans": 2,
+    "definition": "115 - 85 = 30 more oak trees."
+  },
+  {
+    "question": "Tariq collected 67 pine cones and 28 acorns on a nature walk. How many items did he collect in all?",
+    "option1": "85",
+    "option2": "95",
+    "option3": "105",
+    "option4": "96",
+    "ans": 2,
+    "definition": "67 + 28 = 95 items."
+  },
+  {
+    "question": "A sticker book can hold 120 stickers. Ruby has 74 stickers in it. How many empty spaces remain?",
+    "option1": "36",
+    "option2": "46",
+    "option3": "47",
+    "option4": "56",
+    "ans": 2,
+    "definition": "120 - 74 = 46 empty spaces."
+  },
+  {
+    "question": "Two classes went on a field trip. Class A had 29 kids and Class B had 31 kids. How many kids went in total?",
+    "option1": "50",
+    "option2": "61",
+    "option3": "60",
+    "option4": "70",
+    "ans": 3,
+    "definition": "29 + 31 = 60 kids."
+  },
+  {
+    "question": "Jack jumped rope 88 times without stopping. Jill jumped 69 times. How many more jumps did Jack do?",
+    "option1": "9",
+    "option2": "19",
+    "option3": "20",
+    "option4": "29",
+    "ans": 2,
+    "definition": "88 - 69 = 19 more jumps."
+  },
+  {
+    "question": "A squirrel hid 49 nuts in one tree and 36 nuts in another. How many nuts did the squirrel hide altogether?",
+    "option1": "95",
+    "option2": "86",
+    "option3": "75",
+    "option4": "85",
+    "ans": 4,
+    "definition": "49 + 36 = 85 nuts."
+  },
+  {
+    "question": "Sophia had 250 paper stars. She used 135 for a craft project. How many paper stars are left?",
+    "option1": "125",
+    "option2": "116",
+    "option3": "105",
+    "option4": "115",
+    "ans": 4,
+    "definition": "250 - 135 = 115 paper stars."
+  },
+  {
+    "question": "A pet shop had 43 goldfish and 29 guppies. How many fish did the pet shop have in total?",
+    "option1": "82",
+    "option2": "72",
+    "option3": "62",
+    "option4": "73",
+    "ans": 2,
+    "definition": "43 + 29 = 72 fish."
+  },
+  {
+    "question": "Adam built a tower with 54 blocks and added 38 more blocks on top. How many blocks are in the tower?",
+    "option1": "93",
+    "option2": "102",
+    "option3": "92",
+    "option4": "82",
+    "ans": 3,
+    "definition": "54 + 38 = 92 blocks."
+  },
+  {
+    "question": "There were 81 seats on a boat, and 47 people bought tickets. How many seats stayed empty?",
+    "option1": "44",
+    "option2": "24",
+    "option3": "34",
+    "option4": "35",
+    "ans": 3,
+    "definition": "81 - 47 = 34 empty seats."
+  },
+  {
+    "question": "Grace picked 33 blueberries and 47 raspberries. How many berries did she pick in all?",
+    "option1": "80",
+    "option2": "90",
+    "option3": "81",
+    "option4": "70",
+    "ans": 1,
+    "definition": "33 + 47 = 80 berries."
+  },
+  {
+    "question": "A school library bought 130 new picture books and 95 chapter books. How many new books did it buy?",
+    "option1": "235",
+    "option2": "225",
+    "option3": "215",
+    "option4": "226",
+    "ans": 2,
+    "definition": "130 + 95 = 225 new books."
+  },
+  {
+    "question": "Ryan had 92 toy soldiers. He packed 55 into a box. How many toy soldiers are still out?",
+    "option1": "37",
+    "option2": "38",
+    "option3": "27",
+    "option4": "47",
+    "ans": 1,
+    "definition": "92 - 55 = 37 toy soldiers."
+  },
+  {
+    "question": "A garden has 26 yellow tulips, 34 red tulips, and 20 pink tulips. How many tulips are in the garden?",
+    "option1": "70",
+    "option2": "81",
+    "option3": "90",
+    "option4": "80",
+    "ans": 4,
+    "definition": "26 + 34 = 60, and 60 + 20 = 80 tulips."
+  },
+  {
+    "question": "A mountain trail is 450 meters long. Hikers have walked 285 meters. How many meters are left to the top?",
+    "option1": "155",
+    "option2": "165",
+    "option3": "175",
+    "option4": "166",
+    "ans": 2,
+    "definition": "450 - 285 = 165 meters."
+  },
+  {
+    "question": "Kiran scored 78 points in spelling and 85 points in math. What is the sum of her two scores?",
+    "option1": "153",
+    "option2": "173",
+    "option3": "164",
+    "option4": "163",
+    "ans": 4,
+    "definition": "78 + 85 = 163 points."
+  },
+  {
+    "question": "A box holds 64 chocolates. After a party, only 19 chocolates are left. How many chocolates were eaten?",
+    "option1": "35",
+    "option2": "46",
+    "option3": "45",
+    "option4": "55",
+    "ans": 3,
+    "definition": "64 - 19 = 45 chocolates eaten."
+  },
+  {
+    "question": "A kite flew 55 meters high, then rose 27 meters higher. How high is the kite flying now?",
+    "option1": "83",
+    "option2": "92",
+    "option3": "72",
+    "option4": "82",
+    "ans": 4,
+    "definition": "55 + 27 = 82 meters."
+  },
+  {
+    "question": "There are 310 students in grades 1 to 3 and 290 students in grades 4 to 6. How many students are there in all?",
+    "option1": "590",
+    "option2": "600",
+    "option3": "610",
+    "option4": "601",
+    "ans": 2,
+    "definition": "310 + 290 = 600 students."
+  },
+  {
+    "question": "Daniel had 76 trading cards. He traded away 28 and won 17 new ones. How many cards does he have now?",
+    "option1": "65",
+    "option2": "55",
+    "option3": "66",
+    "option4": "75",
+    "ans": 1,
+    "definition": "76 - 28 = 48, and 48 + 17 = 65 trading cards."
+  },
+  {
+    "question": "A bookshelf has 112 books on the top shelf and 89 books on the bottom shelf. How many books are on both shelves?",
+    "option1": "201",
+    "option2": "202",
+    "option3": "211",
+    "option4": "191",
+    "ans": 1,
+    "definition": "112 + 89 = 201 books."
+  },
+  {
+    "question": "A chef made 140 tacos for lunch and sold 114 of them. How many tacos are left?",
+    "option1": "16",
+    "option2": "36",
+    "option3": "26",
+    "option4": "27",
+    "ans": 3,
+    "definition": "140 - 114 = 26 tacos."
+  },
+  {
+    "question": "Two sisters counted their books. Sana has 42 books and Hina has 59 books. How many books do they have together?",
+    "option1": "101",
+    "option2": "102",
+    "option3": "91",
+    "option4": "111",
+    "ans": 1,
+    "definition": "42 + 59 = 101 books."
+  },
+  {
+    "question": "A bus traveled 175 kilometers in the morning and 145 kilometers in the afternoon. How far did it travel in all?",
+    "option1": "310",
+    "option2": "321",
+    "option3": "330",
+    "option4": "320",
+    "ans": 4,
+    "definition": "175 + 145 = 320 kilometers."
+  },
+  {
+    "question": "A carnival gave away 400 balloons. By evening, 318 had been handed out. How many balloons remained?",
+    "option1": "92",
+    "option2": "72",
+    "option3": "82",
+    "option4": "83",
+    "ans": 3,
+    "definition": "400 - 318 = 82 balloons."
+  }
+]

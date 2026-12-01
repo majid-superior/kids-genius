@@ -1,0 +1,2342 @@
+[
+  {
+    "question": "In the sentence \"The curious puppy chased a yellow butterfly.\", what part of speech is the word \"puppy\"?",
+    "option1": "Adjective",
+    "option2": "Pronoun",
+    "option3": "Verb",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "A noun names a person, place, animal, or thing—like 'puppy'."
+  },
+  {
+    "question": "In the sentence \"My grandmother baked warm bread in the kitchen.\", what part of speech is the word \"kitchen\"?",
+    "option1": "Verb",
+    "option2": "Noun",
+    "option3": "Pronoun",
+    "option4": "Adjective",
+    "ans": 2,
+    "definition": "'Kitchen' names a place, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Three astronauts floated inside the space station.\", what part of speech is the word \"astronauts\"?",
+    "option1": "Noun",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Pronoun",
+    "ans": 1,
+    "definition": "'Astronauts' names people, making it a noun."
+  },
+  {
+    "question": "In the sentence \"A tall oak tree shaded the wooden bench.\", what part of speech is the word \"tree\"?",
+    "option1": "Pronoun",
+    "option2": "Verb",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Tree' names a living thing, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Honesty helps build strong friendships.\", what part of speech is the word \"Honesty\"?",
+    "option1": "Pronoun",
+    "option2": "Adjective",
+    "option3": "Noun",
+    "option4": "Verb",
+    "ans": 3,
+    "definition": "'Honesty' is an abstract noun—it names a quality or idea."
+  },
+  {
+    "question": "In the sentence \"The silver airplane soared above the fluffy clouds.\", what part of speech is the word \"clouds\"?",
+    "option1": "Noun",
+    "option2": "Adjective",
+    "option3": "Pronoun",
+    "option4": "Verb",
+    "ans": 1,
+    "definition": "'Clouds' names things in the sky, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"We borrowed three mystery books from the library.\", what part of speech is the word \"library\"?",
+    "option1": "Noun",
+    "option2": "Adjective",
+    "option3": "Pronoun",
+    "option4": "Verb",
+    "ans": 1,
+    "definition": "'Library' names a place, making it a noun."
+  },
+  {
+    "question": "In the sentence \"Courage helped the little mouse cross the barn.\", what part of speech is the word \"Courage\"?",
+    "option1": "Noun",
+    "option2": "Pronoun",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 1,
+    "definition": "'Courage' is an abstract noun naming a feeling or quality."
+  },
+  {
+    "question": "In the sentence \"The friendly firefighter checked the shiny red truck.\", what part of speech is the word \"firefighter\"?",
+    "option1": "Pronoun",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Firefighter' names a person, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Soft snowflakes landed gently on my mitten.\", what part of speech is the word \"mitten\"?",
+    "option1": "Verb",
+    "option2": "Pronoun",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Mitten' names a thing you wear, making it a noun."
+  },
+  {
+    "question": "In the sentence \"Every planet orbits around our bright Sun.\", what part of speech is the word \"planet\"?",
+    "option1": "Pronoun",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Planet' names a space object, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Her joyful laughter filled the entire classroom.\", what part of speech is the word \"laughter\"?",
+    "option1": "Noun",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Pronoun",
+    "ans": 1,
+    "definition": "'Laughter' is a noun naming a sound/thing."
+  },
+  {
+    "question": "In the sentence \"A green frog hopped onto the smooth lily pad.\", what part of speech is the word \"frog\"?",
+    "option1": "Pronoun",
+    "option2": "Noun",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 2,
+    "definition": "'Frog' names an animal, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Kindness makes every playground a happier place.\", what part of speech is the word \"Kindness\"?",
+    "option1": "Pronoun",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Kindness' is an abstract noun naming a good quality."
+  },
+  {
+    "question": "In the sentence \"The hungry squirrel buried acorns near the fence.\", what part of speech is the word \"acorns\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Pronoun",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Acorns' names things, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Our science teacher showed us a glowing fossil.\", what part of speech is the word \"teacher\"?",
+    "option1": "Verb",
+    "option2": "Pronoun",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Teacher' names a person, making it a noun."
+  },
+  {
+    "question": "In the sentence \"Ocean waves crashed gently onto the sandy beach.\", what part of speech is the word \"beach\"?",
+    "option1": "Pronoun",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Beach' names a place, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"A bright rainbow curved across the afternoon sky.\", what part of speech is the word \"rainbow\"?",
+    "option1": "Adjective",
+    "option2": "Noun",
+    "option3": "Verb",
+    "option4": "Pronoun",
+    "ans": 2,
+    "definition": "'Rainbow' names a thing you can see in the sky, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Patience helps artists finish detailed paintings.\", what part of speech is the word \"Patience\"?",
+    "option1": "Verb",
+    "option2": "Adjective",
+    "option3": "Pronoun",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Patience' is an abstract noun naming a quality."
+  },
+  {
+    "question": "In the sentence \"The speedy cheetah raced across the grassy savanna.\", what part of speech is the word \"cheetah\"?",
+    "option1": "Verb",
+    "option2": "Pronoun",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Cheetah' names an animal, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Leo packed an apple and a sandwich in his lunchbox.\", what part of speech is the word \"lunchbox\"?",
+    "option1": "Noun",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Pronoun",
+    "ans": 1,
+    "definition": "'Lunchbox' names an object, making it a noun."
+  },
+  {
+    "question": "In the sentence \"Dark shadows stretched across the quiet street.\", what part of speech is the word \"street\"?",
+    "option1": "Verb",
+    "option2": "Pronoun",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Street' names a place, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Wisdom comes from listening and learning carefully.\", what part of speech is the word \"Wisdom\"?",
+    "option1": "Verb",
+    "option2": "Pronoun",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Wisdom' is an abstract noun naming an idea/quality."
+  },
+  {
+    "question": "In the sentence \"The museum displayed an ancient dinosaur skeleton.\", what part of speech is the word \"skeleton\"?",
+    "option1": "Verb",
+    "option2": "Adjective",
+    "option3": "Pronoun",
+    "option4": "Noun",
+    "ans": 4,
+    "definition": "'Skeleton' names a thing, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"Sparkling stars twinkled above our cozy tent.\", what part of speech is the word \"stars\"?",
+    "option1": "Pronoun",
+    "option2": "Adjective",
+    "option3": "Noun",
+    "option4": "Verb",
+    "ans": 3,
+    "definition": "'Stars' names things in the night sky, so it is a noun."
+  },
+  {
+    "question": "In the sentence \"The playful dolphins leaped above the blue waves.\", what part of speech is the word \"leaped\"?",
+    "option1": "Noun",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Verb",
+    "ans": 4,
+    "definition": "'Leaped' is an action verb telling what the dolphins did."
+  },
+  {
+    "question": "In the sentence \"Sam writes neat stories in his green notebook.\", what part of speech is the word \"writes\"?",
+    "option1": "Adverb",
+    "option2": "Noun",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Writes' is an action verb showing what Sam does."
+  },
+  {
+    "question": "In the sentence \"That fresh mango smoothie tastes sweet and cool.\", what part of speech is the word \"tastes\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 1,
+    "definition": "'Tastes' acts as a linking verb connecting 'smoothie' to 'sweet and cool'."
+  },
+  {
+    "question": "In the sentence \"The tiny kitten seems sleepy after playing.\", what part of speech is the word \"seems\"?",
+    "option1": "Verb",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Seems' is a linking verb connecting the subject to how it appears."
+  },
+  {
+    "question": "In the sentence \"Our class will visit the botanical garden Friday.\", what part of speech is the word \"visit\"?",
+    "option1": "Noun",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Verb",
+    "ans": 4,
+    "definition": "'Visit' is the main action verb in the verb phrase 'will visit'."
+  },
+  {
+    "question": "In the sentence \"Golden autumn leaves drifted down onto the lawn.\", what part of speech is the word \"drifted\"?",
+    "option1": "Adjective",
+    "option2": "Noun",
+    "option3": "Verb",
+    "option4": "Adverb",
+    "ans": 3,
+    "definition": "'Drifted' is an action verb telling how the leaves moved."
+  },
+  {
+    "question": "In the sentence \"My little sister giggles whenever our puppy sneezes.\", what part of speech is the word \"giggles\"?",
+    "option1": "Adverb",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Verb",
+    "ans": 4,
+    "definition": "'Giggles' is an action verb showing what she does."
+  },
+  {
+    "question": "In the sentence \"The soup smells delicious from across the room.\", what part of speech is the word \"smells\"?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Verb",
+    "option4": "Noun",
+    "ans": 3,
+    "definition": "'Smells' is a linking verb connecting 'soup' to 'delicious'."
+  },
+  {
+    "question": "In the sentence \"Busy honeybees collected nectar from purple clover.\", what part of speech is the word \"collected\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 2,
+    "definition": "'Collected' is an action verb showing what the bees did."
+  },
+  {
+    "question": "In the sentence \"The tall skyscraper looks huge from the sidewalk.\", what part of speech is the word \"looks\"?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Noun",
+    "option4": "Verb",
+    "ans": 4,
+    "definition": "'Looks' is a linking verb describing how the skyscraper appears."
+  },
+  {
+    "question": "In the sentence \"Maya painted a bright sunset with watercolors.\", what part of speech is the word \"painted\"?",
+    "option1": "Adjective",
+    "option2": "Noun",
+    "option3": "Adverb",
+    "option4": "Verb",
+    "ans": 4,
+    "definition": "'Painted' is an action verb telling what Maya did."
+  },
+  {
+    "question": "In the sentence \"Thick gray clouds gathered above the valley.\", what part of speech is the word \"gathered\"?",
+    "option1": "Verb",
+    "option2": "Noun",
+    "option3": "Adverb",
+    "option4": "Adjective",
+    "ans": 1,
+    "definition": "'Gathered' is an action verb telling what the clouds did."
+  },
+  {
+    "question": "In the sentence \"The lemonade became icy cold in the freezer.\", what part of speech is the word \"became\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 2,
+    "definition": "'Became' is a linking verb connecting 'lemonade' to 'icy cold'."
+  },
+  {
+    "question": "In the sentence \"Hungry woodpeckers tap on hollow tree trunks.\", what part of speech is the word \"tap\"?",
+    "option1": "Verb",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Tap' is an action verb telling what woodpeckers do."
+  },
+  {
+    "question": "In the sentence \"Grandpa carved a tiny wooden sailboat for me.\", what part of speech is the word \"carved\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 2,
+    "definition": "'Carved' is an action verb telling what Grandpa did."
+  },
+  {
+    "question": "In the sentence \"This velvet blanket feels wonderfully soft.\", what part of speech is the word \"feels\"?",
+    "option1": "Noun",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Verb",
+    "ans": 4,
+    "definition": "'Feels' is a linking verb describing the blanket."
+  },
+  {
+    "question": "In the sentence \"The silver bell echoed across the quiet town.\", what part of speech is the word \"echoed\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Noun",
+    "option4": "Adverb",
+    "ans": 2,
+    "definition": "'Echoed' is an action verb telling what the bell did."
+  },
+  {
+    "question": "In the sentence \"Two red squirrels scrambled up the birch tree.\", what part of speech is the word \"scrambled\"?",
+    "option1": "Verb",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Scrambled' is an action verb showing quick movement."
+  },
+  {
+    "question": "In the sentence \"Our backyard garden grows juicy red tomatoes.\", what part of speech is the word \"grows\"?",
+    "option1": "Verb",
+    "option2": "Adjective",
+    "option3": "Noun",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Grows' is the verb telling what the garden produces."
+  },
+  {
+    "question": "In the sentence \"She whispered a funny riddle in my ear.\", what part of speech is the word \"whispered\"?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Noun",
+    "option4": "Verb",
+    "ans": 4,
+    "definition": "'Whispered' is an action verb showing what she did."
+  },
+  {
+    "question": "In the sentence \"The old wooden bridge creaked under our boots.\", what part of speech is the word \"creaked\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 1,
+    "definition": "'Creaked' is an action verb telling what the bridge did."
+  },
+  {
+    "question": "In the sentence \"Freshly popped popcorn sounds noisy in the microwave.\", what part of speech is the word \"sounds\"?",
+    "option1": "Adverb",
+    "option2": "Noun",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Sounds' is a linking verb connecting 'popcorn' to 'noisy'."
+  },
+  {
+    "question": "In the sentence \"The brave explorer discovered a hidden waterfall.\", what part of speech is the word \"discovered\"?",
+    "option1": "Noun",
+    "option2": "Adverb",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Discovered' is an action verb showing what the explorer did."
+  },
+  {
+    "question": "In the sentence \"Bright fireflies glowed near the dark pond.\", what part of speech is the word \"glowed\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 2,
+    "definition": "'Glowed' is an action verb telling what the fireflies did."
+  },
+  {
+    "question": "In the sentence \"We cheered loudly when our school choir finished.\", what part of speech is the word \"cheered\"?",
+    "option1": "Adjective",
+    "option2": "Noun",
+    "option3": "Verb",
+    "option4": "Adverb",
+    "ans": 3,
+    "definition": "'Cheered' is an action verb showing what we did."
+  },
+  {
+    "question": "In the sentence \"A fluffy white rabbit hopped behind the hedge.\", what part of speech is the word \"fluffy\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 4,
+    "definition": "'Fluffy' is an adjective describing the noun 'rabbit'."
+  },
+  {
+    "question": "In the sentence \"We drank cold lemonade on the sunny porch.\", what part of speech is the word \"cold\"?",
+    "option1": "Noun",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Adverb",
+    "ans": 2,
+    "definition": "'Cold' is an adjective describing what kind of lemonade it was."
+  },
+  {
+    "question": "In the sentence \"Three spotted ladybugs rested on a green leaf.\", what part of speech is the word \"spotted\"?",
+    "option1": "Noun",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Verb",
+    "ans": 3,
+    "definition": "'Spotted' is an adjective describing the ladybugs."
+  },
+  {
+    "question": "In the sentence \"The heavy suitcase rolled smoothly down the ramp.\", what part of speech is the word \"heavy\"?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Noun",
+    "option4": "Verb",
+    "ans": 1,
+    "definition": "'Heavy' is an adjective describing the noun 'suitcase'."
+  },
+  {
+    "question": "In the sentence \"She wore a sparkling crown for the school play.\", what part of speech is the word \"sparkling\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 4,
+    "definition": "'Sparkling' is an adjective describing the crown."
+  },
+  {
+    "question": "In the sentence \"An ancient stone castle stood upon the steep hill.\", what part of speech is the word \"steep\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Adverb",
+    "option4": "Noun",
+    "ans": 1,
+    "definition": "'Steep' is an adjective describing the noun 'hill'."
+  },
+  {
+    "question": "In the sentence \"Crisp red apples hung from the sturdy branches.\", what part of speech is the word \"Crisp\"?",
+    "option1": "Noun",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 3,
+    "definition": "'Crisp' is an adjective describing the texture of the apples."
+  },
+  {
+    "question": "In the sentence \"A tiny hummingbird hovered beside the trumpet vine.\", what part of speech is the word \"tiny\"?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Verb",
+    "option4": "Noun",
+    "ans": 1,
+    "definition": "'Tiny' is an adjective describing the size of the hummingbird."
+  },
+  {
+    "question": "In the sentence \"The polite student held the heavy door open.\", what part of speech is the word \"polite\"?",
+    "option1": "Adjective",
+    "option2": "Noun",
+    "option3": "Verb",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Polite' is an adjective describing the student."
+  },
+  {
+    "question": "In the sentence \"Loud thunder rumbled across the dark evening sky.\", what part of speech is the word \"Loud\"?",
+    "option1": "Adverb",
+    "option2": "Adjective",
+    "option3": "Noun",
+    "option4": "Verb",
+    "ans": 2,
+    "definition": "'Loud' is an adjective describing the noun 'thunder'."
+  },
+  {
+    "question": "In the sentence \"My cozy wool sweater keeps me warm in winter.\", what part of speech is the word \"cozy\"?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Noun",
+    "option4": "Verb",
+    "ans": 1,
+    "definition": "'Cozy' is an adjective describing the sweater."
+  },
+  {
+    "question": "In the sentence \"He solved the tricky puzzle in just two minutes.\", what part of speech is the word \"tricky\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Adverb",
+    "option4": "Noun",
+    "ans": 1,
+    "definition": "'Tricky' is an adjective describing the puzzle."
+  },
+  {
+    "question": "In the sentence \"Sweet strawberries topped the fluffy pancakes.\", what part of speech is the word \"Sweet\"?",
+    "option1": "Verb",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 3,
+    "definition": "'Sweet' is an adjective describing how the strawberries taste."
+  },
+  {
+    "question": "In the sentence \"Five colorful balloons floated near the ceiling.\", what part of speech is the word \"colorful\"?",
+    "option1": "Noun",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Verb",
+    "ans": 3,
+    "definition": "'Colorful' is an adjective describing the balloons."
+  },
+  {
+    "question": "In the sentence \"The bumpy dirt road led to a peaceful lake.\", what part of speech is the word \"bumpy\"?",
+    "option1": "Adverb",
+    "option2": "Adjective",
+    "option3": "Noun",
+    "option4": "Verb",
+    "ans": 2,
+    "definition": "'Bumpy' is an adjective describing the road."
+  },
+  {
+    "question": "In the sentence \"A cheerful song played on the kitchen radio.\", what part of speech is the word \"cheerful\"?",
+    "option1": "Noun",
+    "option2": "Adjective",
+    "option3": "Adverb",
+    "option4": "Verb",
+    "ans": 2,
+    "definition": "'Cheerful' is an adjective describing the song."
+  },
+  {
+    "question": "In the sentence \"Sour lemons made everyone pucker their lips.\", what part of speech is the word \"Sour\"?",
+    "option1": "Verb",
+    "option2": "Noun",
+    "option3": "Adverb",
+    "option4": "Adjective",
+    "ans": 4,
+    "definition": "'Sour' is an adjective describing the taste of the lemons."
+  },
+  {
+    "question": "In the sentence \"The slippery ice made the penguins slide easily.\", what part of speech is the word \"slippery\"?",
+    "option1": "Noun",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Adverb",
+    "ans": 2,
+    "definition": "'Slippery' is an adjective describing the ice."
+  },
+  {
+    "question": "In the sentence \"A gentle breeze rustled the dry maple leaves.\", what part of speech is the word \"gentle\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Adverb",
+    "option4": "Noun",
+    "ans": 1,
+    "definition": "'Gentle' is an adjective describing the breeze."
+  },
+  {
+    "question": "In the sentence \"Her clever plan saved the science project on time.\", what part of speech is the word \"clever\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 4,
+    "definition": "'Clever' is an adjective describing the plan."
+  },
+  {
+    "question": "In the sentence \"Sharp thorns protected the blooming rosebush.\", what part of speech is the word \"Sharp\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Noun",
+    "option4": "Adjective",
+    "ans": 4,
+    "definition": "'Sharp' is an adjective describing the thorns."
+  },
+  {
+    "question": "In the sentence \"We spotted a gigantic whale near the distant island.\", what part of speech is the word \"gigantic\"?",
+    "option1": "Verb",
+    "option2": "Noun",
+    "option3": "Adverb",
+    "option4": "Adjective",
+    "ans": 4,
+    "definition": "'Gigantic' is an adjective describing the size of the whale."
+  },
+  {
+    "question": "In the sentence \"The muddy boots stayed outside on the wooden porch.\", what part of speech is the word \"muddy\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Noun",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Muddy' is an adjective describing the boots."
+  },
+  {
+    "question": "In the sentence \"Bright yellow daffodils bloom every early spring.\", what part of speech is the word \"yellow\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 3,
+    "definition": "'Yellow' is an adjective naming the color of the daffodils."
+  },
+  {
+    "question": "In the sentence \"A curious fox peeked from behind the mossy log.\", what part of speech is the word \"mossy\"?",
+    "option1": "Adjective",
+    "option2": "Noun",
+    "option3": "Verb",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Mossy' is an adjective describing the log."
+  },
+  {
+    "question": "In the sentence \"The turtle walked slowly across the warm sand.\", what part of speech is the word \"slowly\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Slowly' is an adverb telling HOW the turtle walked."
+  },
+  {
+    "question": "In the sentence \"Maya always brushes her teeth before bedtime.\", what part of speech is the word \"always\"?",
+    "option1": "Adverb",
+    "option2": "Preposition",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 1,
+    "definition": "'Always' is an adverb telling HOW OFTEN Maya brushes."
+  },
+  {
+    "question": "In the sentence \"Please put the wet umbrella outside by the steps.\", what part of speech is the word \"outside\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Outside' is an adverb telling WHERE to put the umbrella."
+  },
+  {
+    "question": "In the sentence \"Yesterday, our soccer team practiced corner kicks.\", what part of speech is the word \"Yesterday\"?",
+    "option1": "Preposition",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Yesterday' is an adverb telling WHEN the team practiced."
+  },
+  {
+    "question": "In the sentence \"He folded his paper crane very neatly.\", what part of speech is the word \"neatly\"?",
+    "option1": "Preposition",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Neatly' is an adverb telling HOW he folded the paper crane."
+  },
+  {
+    "question": "In the sentence \"The hungry lions roared loudly across the plain.\", what part of speech is the word \"loudly\"?",
+    "option1": "Adjective",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Verb",
+    "ans": 3,
+    "definition": "'Loudly' is an adverb modifying the verb 'roared'."
+  },
+  {
+    "question": "In the sentence \"We will arrive at the aquarium soon!\", what part of speech is the word \"soon\"?",
+    "option1": "Verb",
+    "option2": "Adjective",
+    "option3": "Preposition",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Soon' is an adverb telling WHEN we will arrive."
+  },
+  {
+    "question": "In the sentence \"She carried the fragile glass bowl carefully.\", what part of speech is the word \"carefully\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Carefully' is an adverb explaining HOW she carried the bowl."
+  },
+  {
+    "question": "In the sentence \"Look upstairs for your missing blue sweater.\", what part of speech is the word \"upstairs\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Adverb",
+    "option4": "Preposition",
+    "ans": 3,
+    "definition": "'Upstairs' is an adverb telling WHERE to look."
+  },
+  {
+    "question": "In the sentence \"The golden retriever wagged its tail happily.\", what part of speech is the word \"happily\"?",
+    "option1": "Adverb",
+    "option2": "Preposition",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 1,
+    "definition": "'Happily' is an adverb telling HOW the dog wagged its tail."
+  },
+  {
+    "question": "In the sentence \"Tomorrow, we are painting birdhouses in art class.\", what part of speech is the word \"Tomorrow\"?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 2,
+    "definition": "'Tomorrow' is an adverb telling WHEN we are painting."
+  },
+  {
+    "question": "In the sentence \"The firefighter bravely climbed the tall ladder.\", what part of speech is the word \"bravely\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Preposition",
+    "ans": 1,
+    "definition": "'Bravely' is an adverb telling HOW the firefighter climbed."
+  },
+  {
+    "question": "In the sentence \"I never forget to feed our goldfish each morning.\", what part of speech is the word \"never\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Preposition",
+    "option4": "Adjective",
+    "ans": 2,
+    "definition": "'Never' is an adverb of frequency modifying 'forget'."
+  },
+  {
+    "question": "In the sentence \"Raindrops tapped softly against the bedroom window.\", what part of speech is the word \"softly\"?",
+    "option1": "Preposition",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Softly' is an adverb telling HOW the raindrops tapped."
+  },
+  {
+    "question": "In the sentence \"The lost puppy wandered everywhere around the park.\", what part of speech is the word \"everywhere\"?",
+    "option1": "Verb",
+    "option2": "Adjective",
+    "option3": "Adverb",
+    "option4": "Preposition",
+    "ans": 3,
+    "definition": "'Everywhere' is an adverb telling WHERE the puppy wandered."
+  },
+  {
+    "question": "In the sentence \"Quickly, the rabbit darted into its safe burrow.\", what part of speech is the word \"Quickly\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Preposition",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Quickly' is an adverb telling HOW the rabbit darted."
+  },
+  {
+    "question": "In the sentence \"Zain often reads comic books after dinner.\", what part of speech is the word \"often\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Preposition",
+    "option4": "Adjective",
+    "ans": 2,
+    "definition": "'Often' is an adverb telling HOW OFTEN Zain reads."
+  },
+  {
+    "question": "In the sentence \"The baby slept peacefully inside the quiet crib.\", what part of speech is the word \"peacefully\"?",
+    "option1": "Adverb",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 1,
+    "definition": "'Peacefully' is an adverb modifying the verb 'slept'."
+  },
+  {
+    "question": "In the sentence \"Please wait here until the school bus stops.\", what part of speech is the word \"here\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Adverb",
+    "option4": "Preposition",
+    "ans": 3,
+    "definition": "'Here' is an adverb telling WHERE to wait."
+  },
+  {
+    "question": "In the sentence \"She solved the tricky riddle effortlessly.\", what part of speech is the word \"effortlessly\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Effortlessly' is an adverb telling HOW she solved it."
+  },
+  {
+    "question": "In the sentence \"Early morning sunlight shone brightly through the blinds.\", what part of speech is the word \"brightly\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Brightly' is an adverb describing HOW the sunlight shone."
+  },
+  {
+    "question": "In the sentence \"We seldom see snow in our coastal city.\", what part of speech is the word \"seldom\"?",
+    "option1": "Preposition",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 4,
+    "definition": "'Seldom' is an adverb telling HOW OFTEN we see snow."
+  },
+  {
+    "question": "In the sentence \"The baker gently frosted the chocolate cupcakes.\", what part of speech is the word \"gently\"?",
+    "option1": "Adverb",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 1,
+    "definition": "'Gently' is an adverb telling HOW the baker frosted them."
+  },
+  {
+    "question": "In the sentence \"The parade marched proudly down Main Street.\", what part of speech is the word \"proudly\"?",
+    "option1": "Preposition",
+    "option2": "Adjective",
+    "option3": "Adverb",
+    "option4": "Verb",
+    "ans": 3,
+    "definition": "'Proudly' is an adverb telling HOW the parade marched."
+  },
+  {
+    "question": "In the sentence \"Come inside now before the storm begins!\", what part of speech is the word \"now\"?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Preposition",
+    "option4": "Verb",
+    "ans": 2,
+    "definition": "'Now' is an adverb telling WHEN to come inside."
+  },
+  {
+    "question": "In the sentence \"She rode her bright green scooter to school.\", what part of speech is the word \"She\"?",
+    "option1": "Conjunction",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Pronoun",
+    "ans": 4,
+    "definition": "'She' is a pronoun replacing a girl's or woman's name."
+  },
+  {
+    "question": "In the sentence \"Give them the extra crayons on the table.\", what part of speech is the word \"them\"?",
+    "option1": "Pronoun",
+    "option2": "Conjunction",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 1,
+    "definition": "'Them' is an object pronoun taking the place of a group of people."
+  },
+  {
+    "question": "In the sentence \"That shiny silver bike belongs to him.\", what part of speech is the word \"him\"?",
+    "option1": "Conjunction",
+    "option2": "Adjective",
+    "option3": "Pronoun",
+    "option4": "Noun",
+    "ans": 3,
+    "definition": "'Him' is a pronoun used after the preposition 'to'."
+  },
+  {
+    "question": "In the sentence \"They built a giant snow fort in the yard.\", what part of speech is the word \"They\"?",
+    "option1": "Adjective",
+    "option2": "Conjunction",
+    "option3": "Pronoun",
+    "option4": "Noun",
+    "ans": 3,
+    "definition": "'They' is a subject pronoun replacing plural names."
+  },
+  {
+    "question": "In the sentence \"Someone left a blue jacket on the bench.\", what part of speech is the word \"Someone\"?",
+    "option1": "Conjunction",
+    "option2": "Pronoun",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 2,
+    "definition": "'Someone' is an indefinite pronoun referring to an unnamed person."
+  },
+  {
+    "question": "In the sentence \"Everyone cheered when the fireworks lit the sky.\", what part of speech is the word \"Everyone\"?",
+    "option1": "Adjective",
+    "option2": "Noun",
+    "option3": "Conjunction",
+    "option4": "Pronoun",
+    "ans": 4,
+    "definition": "'Everyone' is an indefinite pronoun meaning all the people."
+  },
+  {
+    "question": "In the sentence \"It stretched across the garden like a ribbon.\", what part of speech is the word \"It\"?",
+    "option1": "Conjunction",
+    "option2": "Noun",
+    "option3": "Pronoun",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'It' is a pronoun replacing a singular thing or animal."
+  },
+  {
+    "question": "In the sentence \"This red backpack is mine, not yours.\", what part of speech is the word \"mine\"?",
+    "option1": "Pronoun",
+    "option2": "Conjunction",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 1,
+    "definition": "'Mine' is a possessive pronoun showing ownership."
+  },
+  {
+    "question": "In the sentence \"We planted six sunflower seeds along the fence.\", what part of speech is the word \"We\"?",
+    "option1": "Conjunction",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Pronoun",
+    "ans": 4,
+    "definition": "'We' is a subject pronoun referring to a group including the speaker."
+  },
+  {
+    "question": "In the sentence \"Nobody knew who ate the last chocolate cookie.\", what part of speech is the word \"Nobody\"?",
+    "option1": "Conjunction",
+    "option2": "Adjective",
+    "option3": "Noun",
+    "option4": "Pronoun",
+    "ans": 4,
+    "definition": "'Nobody' is an indefinite pronoun meaning no person."
+  },
+  {
+    "question": "In the sentence \"Can you help me carry these heavy groceries?\", what part of speech is the word \"you\"?",
+    "option1": "Conjunction",
+    "option2": "Pronoun",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 2,
+    "definition": "'You' is a pronoun speaking directly to the listener."
+  },
+  {
+    "question": "In the sentence \"The squirrel hid its acorns under the porch.\", what part of speech is the word \"its\"?",
+    "option1": "Pronoun",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Conjunction",
+    "ans": 1,
+    "definition": "'Its' is a possessive pronoun/determiner showing the acorns belong to it."
+  },
+  {
+    "question": "In the sentence \"Anything is possible when we work together!\", what part of speech is the word \"Anything\"?",
+    "option1": "Conjunction",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Pronoun",
+    "ans": 4,
+    "definition": "'Anything' is an indefinite pronoun."
+  },
+  {
+    "question": "In the sentence \"Omar invited us to his birthday picnic.\", what part of speech is the word \"us\"?",
+    "option1": "Conjunction",
+    "option2": "Pronoun",
+    "option3": "Adjective",
+    "option4": "Noun",
+    "ans": 2,
+    "definition": "'Us' is an object pronoun receiving the action of 'invited'."
+  },
+  {
+    "question": "In the sentence \"Did he remember to bring his umbrella today?\", what part of speech is the word \"he\"?",
+    "option1": "Adjective",
+    "option2": "Noun",
+    "option3": "Pronoun",
+    "option4": "Conjunction",
+    "ans": 3,
+    "definition": "'He' is a pronoun taking the place of a boy's or man's name."
+  },
+  {
+    "question": "In the sentence \"Those purple flowers smell sweeter than ours.\", what part of speech is the word \"ours\"?",
+    "option1": "Conjunction",
+    "option2": "Noun",
+    "option3": "Adjective",
+    "option4": "Pronoun",
+    "ans": 4,
+    "definition": "'Ours' is a possessive pronoun standing on its own."
+  },
+  {
+    "question": "In the sentence \"I wrote a friendly postcard to my cousin.\", what part of speech is the word \"I\"?",
+    "option1": "Noun",
+    "option2": "Pronoun",
+    "option3": "Adjective",
+    "option4": "Conjunction",
+    "ans": 2,
+    "definition": "'I' is the subject pronoun referring to the speaker."
+  },
+  {
+    "question": "In the sentence \"Please pass those markers to her right now.\", what part of speech is the word \"her\"?",
+    "option1": "Noun",
+    "option2": "Pronoun",
+    "option3": "Adjective",
+    "option4": "Conjunction",
+    "ans": 2,
+    "definition": "'Her' is an object pronoun after 'to'."
+  },
+  {
+    "question": "In the sentence \"Everything inside the treasure chest sparkled.\", what part of speech is the word \"Everything\"?",
+    "option1": "Adjective",
+    "option2": "Conjunction",
+    "option3": "Pronoun",
+    "option4": "Noun",
+    "ans": 3,
+    "definition": "'Everything' is an indefinite pronoun meaning all things."
+  },
+  {
+    "question": "In the sentence \"The trophy on the top shelf is theirs.\", what part of speech is the word \"theirs\"?",
+    "option1": "Conjunction",
+    "option2": "Adjective",
+    "option3": "Noun",
+    "option4": "Pronoun",
+    "ans": 4,
+    "definition": "'Theirs' is a possessive pronoun showing ownership."
+  },
+  {
+    "question": "In the sentence \"The sleeping cat curled up under the cozy sofa.\", what part of speech is the word \"under\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Conjunction",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Under' is a preposition showing where the cat is relative to the sofa."
+  },
+  {
+    "question": "In the sentence \"A squirrel leaped across the wooden fence.\", what part of speech is the word \"across\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Conjunction",
+    "option4": "Adverb",
+    "ans": 2,
+    "definition": "'Across' is a preposition showing direction/location."
+  },
+  {
+    "question": "In the sentence \"My pencil rolled between the two heavy desks.\", what part of speech is the word \"between\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Conjunction",
+    "ans": 2,
+    "definition": "'Between' is a preposition showing position relative to the desks."
+  },
+  {
+    "question": "In the sentence \"We hung colorful lanterns above the picnic table.\", what part of speech is the word \"above\"?",
+    "option1": "Preposition",
+    "option2": "Verb",
+    "option3": "Conjunction",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Above' is a preposition showing higher position."
+  },
+  {
+    "question": "In the sentence \"The school bus stopped beside the tall oak tree.\", what part of speech is the word \"beside\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Conjunction",
+    "ans": 2,
+    "definition": "'Beside' is a preposition meaning next to."
+  },
+  {
+    "question": "In the sentence \"They walked through the quiet pine forest.\", what part of speech is the word \"through\"?",
+    "option1": "Preposition",
+    "option2": "Verb",
+    "option3": "Conjunction",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Through' is a preposition showing movement from one side to the other."
+  },
+  {
+    "question": "In the sentence \"Please wash your hands before eating dinner.\", what part of speech is the word \"before\"?",
+    "option1": "Adverb",
+    "option2": "Verb",
+    "option3": "Preposition",
+    "option4": "Conjunction",
+    "ans": 3,
+    "definition": "'Before' is a preposition showing time order."
+  },
+  {
+    "question": "In the sentence \"After the rainstorm, a rainbow appeared.\", what part of speech is the word \"After\"?",
+    "option1": "Preposition",
+    "option2": "Verb",
+    "option3": "Adverb",
+    "option4": "Conjunction",
+    "ans": 1,
+    "definition": "'After' acts as a preposition before 'the rainstorm' showing time."
+  },
+  {
+    "question": "In the sentence \"The tiny mouse hid behind the flour jar.\", what part of speech is the word \"behind\"?",
+    "option1": "Conjunction",
+    "option2": "Adverb",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Behind' is a preposition showing position."
+  },
+  {
+    "question": "In the sentence \"She placed the fresh flowers inside a glass vase.\", what part of speech is the word \"inside\"?",
+    "option1": "Adverb",
+    "option2": "Conjunction",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Inside' is a preposition showing where the flowers went."
+  },
+  {
+    "question": "In the sentence \"A flock of geese flew over the shiny lake.\", what part of speech is the word \"over\"?",
+    "option1": "Adverb",
+    "option2": "Conjunction",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Over' is a preposition showing location above the lake."
+  },
+  {
+    "question": "In the sentence \"Put your muddy shoes near the front door.\", what part of speech is the word \"near\"?",
+    "option1": "Adverb",
+    "option2": "Conjunction",
+    "option3": "Preposition",
+    "option4": "Verb",
+    "ans": 3,
+    "definition": "'Near' is a preposition showing closeness."
+  },
+  {
+    "question": "In the sentence \"The rabbit hopped into the shady garden.\", what part of speech is the word \"into\"?",
+    "option1": "Conjunction",
+    "option2": "Adverb",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Into' is a preposition showing movement toward the inside."
+  },
+  {
+    "question": "In the sentence \"Our puppy ran toward the open gate.\", what part of speech is the word \"toward\"?",
+    "option1": "Verb",
+    "option2": "Conjunction",
+    "option3": "Adverb",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Toward' is a preposition showing direction."
+  },
+  {
+    "question": "In the sentence \"During recess, the students played tag.\", what part of speech is the word \"During\"?",
+    "option1": "Adverb",
+    "option2": "Preposition",
+    "option3": "Verb",
+    "option4": "Conjunction",
+    "ans": 2,
+    "definition": "'During' is a preposition showing when something happens."
+  },
+  {
+    "question": "In the sentence \"We found a shiny seashell beneath the wet sand.\", what part of speech is the word \"beneath\"?",
+    "option1": "Preposition",
+    "option2": "Conjunction",
+    "option3": "Adverb",
+    "option4": "Verb",
+    "ans": 1,
+    "definition": "'Beneath' is a preposition meaning underneath."
+  },
+  {
+    "question": "In the sentence \"The library sits across from the bakery.\", what part of speech is the word \"from\"?",
+    "option1": "Conjunction",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Verb",
+    "ans": 2,
+    "definition": "'From' is a preposition in the phrase 'from the bakery'."
+  },
+  {
+    "question": "In the sentence \"She drew a star around the correct answer.\", what part of speech is the word \"around\"?",
+    "option1": "Conjunction",
+    "option2": "Verb",
+    "option3": "Adverb",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Around' is a preposition showing position circling the answer."
+  },
+  {
+    "question": "In the sentence \"Lean the wooden broom against the wall.\", what part of speech is the word \"against\"?",
+    "option1": "Verb",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Conjunction",
+    "ans": 2,
+    "definition": "'Against' is a preposition showing contact/support."
+  },
+  {
+    "question": "In the sentence \"A butterfly fluttered among the bright tulips.\", what part of speech is the word \"among\"?",
+    "option1": "Adverb",
+    "option2": "Conjunction",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Among' is a preposition showing position within a group."
+  },
+  {
+    "question": "In the sentence \"Never go swimming without a grown-up watching.\", what part of speech is the word \"without\"?",
+    "option1": "Conjunction",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Verb",
+    "ans": 2,
+    "definition": "'Without' is a preposition meaning lacking or not having."
+  },
+  {
+    "question": "In the sentence \"Wait until sunset to watch the fireflies.\", what part of speech is the word \"until\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Conjunction",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "'Until' acts as a preposition before 'sunset', showing time up to a point."
+  },
+  {
+    "question": "In the sentence \"I packed a juicy apple and a crunchy granola bar.\", what part of speech is the word \"and\"?",
+    "option1": "Pronoun",
+    "option2": "Conjunction",
+    "option3": "Preposition",
+    "option4": "Adverb",
+    "ans": 2,
+    "definition": "'And' is a conjunction joining two foods together."
+  },
+  {
+    "question": "In the sentence \"We wanted to fly kites, but there was no wind.\", what part of speech is the word \"but\"?",
+    "option1": "Pronoun",
+    "option2": "Adverb",
+    "option3": "Conjunction",
+    "option4": "Preposition",
+    "ans": 3,
+    "definition": "'But' is a coordinating conjunction showing a contrast."
+  },
+  {
+    "question": "In the sentence \"Would you like chocolate or vanilla ice cream?\", what part of speech is the word \"or\"?",
+    "option1": "Preposition",
+    "option2": "Conjunction",
+    "option3": "Pronoun",
+    "option4": "Adverb",
+    "ans": 2,
+    "definition": "'Or' is a conjunction offering a choice between two things."
+  },
+  {
+    "question": "In the sentence \"Maya wore her raincoat because dark clouds rolled in.\", what part of speech is the word \"because\"?",
+    "option1": "Conjunction",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Pronoun",
+    "ans": 1,
+    "definition": "'Because' is a subordinating conjunction explaining the reason why."
+  },
+  {
+    "question": "In the sentence \"The puppy looked tiny, yet it barked very loudly!\", what part of speech is the word \"yet\"?",
+    "option1": "Adverb",
+    "option2": "Conjunction",
+    "option3": "Preposition",
+    "option4": "Pronoun",
+    "ans": 2,
+    "definition": "'Yet' is a conjunction showing an unexpected contrast."
+  },
+  {
+    "question": "In the sentence \"It was getting cold, so we built a cozy campfire.\", what part of speech is the word \"so\"?",
+    "option1": "Preposition",
+    "option2": "Adverb",
+    "option3": "Conjunction",
+    "option4": "Pronoun",
+    "ans": 3,
+    "definition": "'So' is a conjunction connecting a cause with its result."
+  },
+  {
+    "question": "In the sentence \"Although it rained all morning, the sun came out later.\", what part of speech is the word \"Although\"?",
+    "option1": "Adverb",
+    "option2": "Conjunction",
+    "option3": "Pronoun",
+    "option4": "Preposition",
+    "ans": 2,
+    "definition": "'Although' is a conjunction introducing a contrast."
+  },
+  {
+    "question": "In the sentence \"Remember to wash the berries before you eat them.\", what part of speech is the word \"before\"?",
+    "option1": "Pronoun",
+    "option2": "Conjunction",
+    "option3": "Adverb",
+    "option4": "Preposition",
+    "ans": 2,
+    "definition": "'Before' acts as a conjunction here because it connects two clauses!"
+  },
+  {
+    "question": "In the sentence \"You can read quietly while the baby takes a nap.\", what part of speech is the word \"while\"?",
+    "option1": "Pronoun",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Conjunction",
+    "ans": 4,
+    "definition": "'While' is a conjunction connecting two actions happening at the same time."
+  },
+  {
+    "question": "In the sentence \"Unless we hurry, we might miss the start of the show.\", what part of speech is the word \"Unless\"?",
+    "option1": "Adverb",
+    "option2": "Preposition",
+    "option3": "Conjunction",
+    "option4": "Pronoun",
+    "ans": 3,
+    "definition": "'Unless' is a subordinating conjunction setting a condition."
+  },
+  {
+    "question": "In the sentence \"I neither saw the fox nor heard its footsteps.\", what part of speech is the word \"nor\"?",
+    "option1": "Conjunction",
+    "option2": "Adverb",
+    "option3": "Preposition",
+    "option4": "Pronoun",
+    "ans": 1,
+    "definition": "'Nor' is a conjunction used with 'neither' to connect negative ideas."
+  },
+  {
+    "question": "In the sentence \"If you water the seeds daily, sprouts will appear.\", what part of speech is the word \"If\"?",
+    "option1": "Conjunction",
+    "option2": "Preposition",
+    "option3": "Pronoun",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'If' is a conjunction introducing a condition."
+  },
+  {
+    "question": "In the sentence \"Our team cheered when the final whistle blew.\", what part of speech is the word \"when\"?",
+    "option1": "Preposition",
+    "option2": "Pronoun",
+    "option3": "Adverb",
+    "option4": "Conjunction",
+    "ans": 4,
+    "definition": "'When' is a conjunction connecting the timing of two clauses."
+  },
+  {
+    "question": "In the sentence \"Stay on the marked trail until we reach the lookout.\", what part of speech is the word \"until\"?",
+    "option1": "Preposition",
+    "option2": "Pronoun",
+    "option3": "Conjunction",
+    "option4": "Adverb",
+    "ans": 3,
+    "definition": "'Until' acts as a conjunction here, joining two full clauses."
+  },
+  {
+    "question": "In the sentence \"He took an umbrella, for the sky looked stormy.\", what part of speech is the word \"for\"?",
+    "option1": "Pronoun",
+    "option2": "Preposition",
+    "option3": "Adverb",
+    "option4": "Conjunction",
+    "ans": 4,
+    "definition": "'For' is a FANBOYS conjunction meaning 'because'."
+  },
+  {
+    "question": "In the sentence \"Since you finished your chores, we can play a board game.\", what part of speech is the word \"Since\"?",
+    "option1": "Adverb",
+    "option2": "Pronoun",
+    "option3": "Conjunction",
+    "option4": "Preposition",
+    "ans": 3,
+    "definition": "'Since' is a conjunction giving the reason why."
+  },
+  {
+    "question": "In the sentence \"Dogs and cats are both popular family pets.\", what part of speech is the word \"and\"?",
+    "option1": "Pronoun",
+    "option2": "Conjunction",
+    "option3": "Preposition",
+    "option4": "Adverb",
+    "ans": 2,
+    "definition": "'And' connects the two nouns 'Dogs' and 'cats'."
+  },
+  {
+    "question": "In the sentence \"The soup was hot, so I waited a minute to taste it.\", what part of speech is the word \"so\"?",
+    "option1": "Adverb",
+    "option2": "Pronoun",
+    "option3": "Preposition",
+    "option4": "Conjunction",
+    "ans": 4,
+    "definition": "'So' joins two complete clauses, showing cause and effect."
+  },
+  {
+    "question": "In the sentence \"Wow! That rainbow stretches across the whole sky!\", what part of speech is the word \"Wow\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Interjection",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "'Wow' is an interjection expressing sudden amazement."
+  },
+  {
+    "question": "In the sentence \"Ouch! I stubbed my toe on the wooden chair.\", what part of speech is the word \"Ouch\"?",
+    "option1": "Adjective",
+    "option2": "Interjection",
+    "option3": "Verb",
+    "option4": "Adverb",
+    "ans": 2,
+    "definition": "'Ouch' is an interjection expressing sudden pain."
+  },
+  {
+    "question": "In the sentence \"Hooray! Our school won first place in the science fair!\", what part of speech is the word \"Hooray\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Adverb",
+    "option4": "Interjection",
+    "ans": 4,
+    "definition": "'Hooray' is an interjection expressing joy and celebration."
+  },
+  {
+    "question": "In the sentence \"Oops! I accidentally spilled glitter on the rug.\", what part of speech is the word \"Oops\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Interjection",
+    "ans": 4,
+    "definition": "'Oops' is an interjection said after a small mistake."
+  },
+  {
+    "question": "In the sentence \"Yikes! Look at that giant spiderweb in the corner!\", what part of speech is the word \"Yikes\"?",
+    "option1": "Adverb",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Interjection",
+    "ans": 4,
+    "definition": "'Yikes' is an interjection showing mild shock or alarm."
+  },
+  {
+    "question": "In the sentence \"Bravo! Your piano solo sounded wonderful tonight!\", what part of speech is the word \"Bravo\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Interjection",
+    "ans": 4,
+    "definition": "'Bravo' is an interjection praising a great performance."
+  },
+  {
+    "question": "In the sentence \"Phew! We finished packing right before the rain started.\", what part of speech is the word \"Phew\"?",
+    "option1": "Interjection",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Phew' is an interjection showing relief."
+  },
+  {
+    "question": "In the sentence \"Shh! The baby chicks are sleeping in the coop.\", what part of speech is the word \"Shh\"?",
+    "option1": "Adverb",
+    "option2": "Interjection",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 2,
+    "definition": "'Shh' is an interjection asking everyone to be quiet."
+  },
+  {
+    "question": "In the sentence \"Aha! Now I see how the magic trick works!\", what part of speech is the word \"Aha\"?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Interjection",
+    "ans": 4,
+    "definition": "'Aha' is an interjection showing sudden discovery."
+  },
+  {
+    "question": "In the sentence \"Hey! Wait up for me at the corner!\", what part of speech is the word \"Hey\"?",
+    "option1": "Adverb",
+    "option2": "Interjection",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 2,
+    "definition": "'Hey' is an interjection used to grab someone's attention."
+  },
+  {
+    "question": "In the sentence \"Yay! Grandma is coming to visit this weekend!\", what part of speech is the word \"Yay\"?",
+    "option1": "Adverb",
+    "option2": "Interjection",
+    "option3": "Adjective",
+    "option4": "Verb",
+    "ans": 2,
+    "definition": "'Yay' is an interjection expressing excitement."
+  },
+  {
+    "question": "In the sentence \"Uh-oh! The kite string got tangled in a branch.\", what part of speech is the word \"Uh-oh\"?",
+    "option1": "Adverb",
+    "option2": "Adjective",
+    "option3": "Interjection",
+    "option4": "Verb",
+    "ans": 3,
+    "definition": "'Uh-oh' is an interjection showing a small problem just happened."
+  },
+  {
+    "question": "In the sentence \"Oh! I almost forgot to pack my library book!\", what part of speech is the word \"Oh\"?",
+    "option1": "Adjective",
+    "option2": "Verb",
+    "option3": "Interjection",
+    "option4": "Adverb",
+    "ans": 3,
+    "definition": "'Oh' is an interjection expressing sudden realization."
+  },
+  {
+    "question": "In the sentence \"Hurrah! Summer vacation starts tomorrow morning!\", what part of speech is the word \"Hurrah\"?",
+    "option1": "Interjection",
+    "option2": "Verb",
+    "option3": "Adjective",
+    "option4": "Adverb",
+    "ans": 1,
+    "definition": "'Hurrah' is an interjection cheering joyfully."
+  },
+  {
+    "question": "In the sentence \"Whoa! Watch how fast that falcon dives!\", what part of speech is the word \"Whoa\"?",
+    "option1": "Adverb",
+    "option2": "Adjective",
+    "option3": "Verb",
+    "option4": "Interjection",
+    "ans": 4,
+    "definition": "'Whoa' is an interjection expressing surprise."
+  },
+  {
+    "question": "Which collective noun names a group of birds?",
+    "option1": "pride",
+    "option2": "school",
+    "option3": "pack",
+    "option4": "flock",
+    "ans": 4,
+    "definition": "A group of birds flying or resting together is called a 'flock'."
+  },
+  {
+    "question": "Which collective noun names a group of fish?",
+    "option1": "swarm",
+    "option2": "school",
+    "option3": "herd",
+    "option4": "flock",
+    "ans": 2,
+    "definition": "A large group of fish swimming together is called a 'school'."
+  },
+  {
+    "question": "Which collective noun names a group of lions?",
+    "option1": "pride",
+    "option2": "colony",
+    "option3": "flock",
+    "option4": "pack",
+    "ans": 1,
+    "definition": "A family group of lions is called a 'pride'."
+  },
+  {
+    "question": "Which collective noun names a group of wolves?",
+    "option1": "pride",
+    "option2": "herd",
+    "option3": "school",
+    "option4": "pack",
+    "ans": 4,
+    "definition": "Wolves hunt and live together in a 'pack'."
+  },
+  {
+    "question": "Which collective noun names a group of cows?",
+    "option1": "swarm",
+    "option2": "pride",
+    "option3": "flock",
+    "option4": "herd",
+    "ans": 4,
+    "definition": "Cattle, cows, and elephants gather in a 'herd'."
+  },
+  {
+    "question": "Which collective noun names a group of bees?",
+    "option1": "flock",
+    "option2": "pack",
+    "option3": "school",
+    "option4": "swarm",
+    "ans": 4,
+    "definition": "Many bees flying together form a 'swarm'."
+  },
+  {
+    "question": "Which collective noun names a group of grapes?",
+    "option1": "herd",
+    "option2": "bunch",
+    "option3": "choir",
+    "option4": "pride",
+    "ans": 2,
+    "definition": "Grapes and bananas grow together in a 'bunch'."
+  },
+  {
+    "question": "Which collective noun names a group of players on a sports side?",
+    "option1": "flock",
+    "option2": "deck",
+    "option3": "swarm",
+    "option4": "team",
+    "ans": 4,
+    "definition": "Sports players working together make a 'team'."
+  },
+  {
+    "question": "Which collective noun names a group of singers performing together?",
+    "option1": "pack",
+    "option2": "fleet",
+    "option3": "herd",
+    "option4": "choir",
+    "ans": 4,
+    "definition": "A group of singers is called a 'choir'."
+  },
+  {
+    "question": "Which collective noun names a group of playing cards?",
+    "option1": "deck",
+    "option2": "herd",
+    "option3": "flock",
+    "option4": "bunch",
+    "ans": 1,
+    "definition": "Fifty-two playing cards make up a 'deck'."
+  },
+  {
+    "question": "Which collective noun names a group of ships sailing together?",
+    "option1": "fleet",
+    "option2": "pride",
+    "option3": "colony",
+    "option4": "pack",
+    "ans": 1,
+    "definition": "A group of ships under one command is a 'fleet'."
+  },
+  {
+    "question": "Which collective noun names a group of ants living in one nest?",
+    "option1": "deck",
+    "option2": "colony",
+    "option3": "flock",
+    "option4": "choir",
+    "ans": 2,
+    "definition": "Ants and penguins often live in a large 'colony'."
+  },
+  {
+    "question": "Which collective noun names a group of puppies born at the same time?",
+    "option1": "flock",
+    "option2": "school",
+    "option3": "litter",
+    "option4": "fleet",
+    "ans": 3,
+    "definition": "Puppies or kittens born together are called a 'litter'."
+  },
+  {
+    "question": "Which collective noun names a group of stars forming a giant system?",
+    "option1": "galaxy",
+    "option2": "pack",
+    "option3": "bunch",
+    "option4": "herd",
+    "ans": 1,
+    "definition": "Billions of stars held together by gravity form a 'galaxy'."
+  },
+  {
+    "question": "Which collective noun names a group of trees growing close together?",
+    "option1": "forest",
+    "option2": "school",
+    "option3": "swarm",
+    "option4": "choir",
+    "ans": 1,
+    "definition": "Many trees growing over a wide area form a 'forest'."
+  },
+  {
+    "question": "Which collective noun names a group of bananas growing together?",
+    "option1": "deck",
+    "option2": "flock",
+    "option3": "hand",
+    "option4": "pride",
+    "ans": 3,
+    "definition": "A smaller cluster of bananas is called a 'hand' (or bunch)."
+  },
+  {
+    "question": "Which collective noun names a group of crows gathered together?",
+    "option1": "fleet",
+    "option2": "pride",
+    "option3": "school",
+    "option4": "murder",
+    "ans": 4,
+    "definition": "Fun English fact: a group of crows is traditionally called a 'murder'!"
+  },
+  {
+    "question": "Which collective noun names a group of elephants traveling together?",
+    "option1": "school",
+    "option2": "parade",
+    "option3": "deck",
+    "option4": "bunch",
+    "ans": 2,
+    "definition": "Elephants form herds—and a group marching together is even called a 'parade'!"
+  },
+  {
+    "question": "Which collective noun names a group of kangaroos hopping together?",
+    "option1": "mob",
+    "option2": "choir",
+    "option3": "school",
+    "option4": "flock",
+    "ans": 1,
+    "definition": "A group of kangaroos is known as a 'mob' or troop."
+  },
+  {
+    "question": "Which collective noun names a group of musicians playing in a large concert group?",
+    "option1": "litter",
+    "option2": "swarm",
+    "option3": "herd",
+    "option4": "orchestra",
+    "ans": 4,
+    "definition": "A large group of musicians playing strings, brass, and drums is an 'orchestra'."
+  },
+  {
+    "question": "Which word is a PROPER noun?",
+    "option1": "city",
+    "option2": "Islamabad",
+    "option3": "mountain",
+    "option4": "river",
+    "ans": 2,
+    "definition": "'Islamabad' names a specific capital city and is always capitalized."
+  },
+  {
+    "question": "Which word is a COMMON noun?",
+    "option1": "Mrs. Khan",
+    "option2": "teacher",
+    "option3": "Pakistan",
+    "option4": "Monday",
+    "ans": 2,
+    "definition": "'Teacher' is a general job title, not a specific person's name."
+  },
+  {
+    "question": "Which word is an ABSTRACT noun (an idea or feeling you cannot touch)?",
+    "option1": "backpack",
+    "option2": "bicycle",
+    "option3": "carrot",
+    "option4": "happiness",
+    "ans": 4,
+    "definition": "You cannot touch or see 'happiness' like an object—it is a feeling."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a day?",
+    "option1": "Thursday",
+    "option2": "day",
+    "option3": "morning",
+    "option4": "week",
+    "ans": 1,
+    "definition": "'Thursday' is the specific name of a day of the week."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a month?",
+    "option1": "month",
+    "option2": "autumn",
+    "option3": "November",
+    "option4": "season",
+    "ans": 3,
+    "definition": "'November' names a specific month, so it is a proper noun."
+  },
+  {
+    "question": "Which word is a CONCRETE noun (something you can sense physically)?",
+    "option1": "bravery",
+    "option2": "popcorn",
+    "option3": "honesty",
+    "option4": "freedom",
+    "ans": 2,
+    "definition": "You can see, smell, and taste 'popcorn', making it a concrete noun."
+  },
+  {
+    "question": "Which word names an ABSTRACT noun (a bond you cannot touch)?",
+    "option1": "soccer ball",
+    "option2": "pencil",
+    "option3": "playground",
+    "option4": "friendship",
+    "ans": 4,
+    "definition": "'Friendship' is an idea/bond rather than a physical object."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a planet?",
+    "option1": "star",
+    "option2": "moon",
+    "option3": "Jupiter",
+    "option4": "planet",
+    "ans": 3,
+    "definition": "'Jupiter' is the specific name of the largest planet in our solar system."
+  },
+  {
+    "question": "Which word is a COMMON noun naming a place?",
+    "option1": "bakery",
+    "option2": "London",
+    "option3": "Karachi",
+    "option4": "Tokyo",
+    "ans": 1,
+    "definition": "'Bakery' can mean any shop that bakes bread, so it is a common noun."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a river?",
+    "option1": "pond",
+    "option2": "stream",
+    "option3": "ocean",
+    "option4": "Nile River",
+    "ans": 4,
+    "definition": "'Nile River' names one specific famous river."
+  },
+  {
+    "question": "Which of these words is an ABSTRACT noun naming eagerness to learn?",
+    "option1": "telescope",
+    "option2": "curiosity",
+    "option3": "dinosaur",
+    "option4": "notebook",
+    "ans": 2,
+    "definition": "'Curiosity' is an inner feeling of wanting to learn, not a physical object."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a holiday?",
+    "option1": "holiday",
+    "option2": "party",
+    "option3": "Eid ul-Adha",
+    "option4": "festival",
+    "ans": 3,
+    "definition": "'Eid ul-Adha' is the specific name of a celebration."
+  },
+  {
+    "question": "Which word is a CONCRETE noun you can carry in the rain?",
+    "option1": "patience",
+    "option2": "kindness",
+    "option3": "truth",
+    "option4": "umbrella",
+    "ans": 4,
+    "definition": "An 'umbrella' is a physical object you can hold."
+  },
+  {
+    "question": "Which word is a COMMON noun naming an animal?",
+    "option1": "Garfield",
+    "option2": "Snoopy",
+    "option3": "penguin",
+    "option4": "Nemo",
+    "ans": 3,
+    "definition": "'Penguin' is a general kind of animal rather than a pet's special name."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a continent?",
+    "option1": "country",
+    "option2": "Asia",
+    "option3": "continent",
+    "option4": "island",
+    "ans": 2,
+    "definition": "'Asia' is the specific name of the largest continent."
+  },
+  {
+    "question": "Which word in this group is an ABSTRACT noun naming a thrilled feeling?",
+    "option1": "excitement",
+    "option2": "ticket",
+    "option3": "roller coaster",
+    "option4": "balloon",
+    "ans": 1,
+    "definition": "'Excitement' is a feeling inside you, so it is an abstract noun."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a famous building?",
+    "option1": "Eiffel Tower",
+    "option2": "bridge",
+    "option3": "museum",
+    "option4": "tower",
+    "ans": 1,
+    "definition": "'Eiffel Tower' names a specific famous landmark in Paris."
+  },
+  {
+    "question": "Which word is a COMMON noun naming a vehicle?",
+    "option1": "train",
+    "option2": "Boeing 747",
+    "option3": "Polar Express",
+    "option4": "Thomas",
+    "ans": 1,
+    "definition": "'Train' is a general word for any rail vehicle."
+  },
+  {
+    "question": "Which word is an ABSTRACT noun that happens inside your mind?",
+    "option1": "paintbrush",
+    "option2": "crayon",
+    "option3": "imagination",
+    "option4": "canvas",
+    "ans": 3,
+    "definition": "'Imagination' happens inside your mind and cannot be touched."
+  },
+  {
+    "question": "Which word is a PROPER noun naming an ocean?",
+    "option1": "Atlantic Ocean",
+    "option2": "waterfall",
+    "option3": "lake",
+    "option4": "sea",
+    "ans": 1,
+    "definition": "'Atlantic Ocean' is the proper name of one specific ocean."
+  },
+  {
+    "question": "Which word is a CONCRETE noun you can hold and play?",
+    "option1": "violin",
+    "option2": "courage",
+    "option3": "joy",
+    "option4": "talent",
+    "ans": 1,
+    "definition": "A 'violin' is a solid physical instrument, while courage, talent, and joy are abstract nouns."
+  },
+  {
+    "question": "Which word is a general COMMON noun rather than a specific book title?",
+    "option1": "book",
+    "option2": "Matilda",
+    "option3": "Harry Potter",
+    "option4": "Charlotte's Web",
+    "ans": 1,
+    "definition": "'Book' is a general word, while the other choices are specific book titles."
+  },
+  {
+    "question": "Which word names an ABSTRACT noun meaning fairness?",
+    "option1": "gavel",
+    "option2": "judge",
+    "option3": "courtroom",
+    "option4": "justice",
+    "ans": 4,
+    "definition": "'Justice' (fairness) is an idea, while the others are people, places, or objects."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a language?",
+    "option1": "Urdu",
+    "option2": "language",
+    "option3": "alphabet",
+    "option4": "sentence",
+    "ans": 1,
+    "definition": "Names of languages like 'Urdu' and 'English' are proper nouns."
+  },
+  {
+    "question": "Which word is a PROPER noun naming a mountain?",
+    "option1": "hill",
+    "option2": "Mount Everest",
+    "option3": "mountain",
+    "option4": "valley",
+    "ans": 2,
+    "definition": "'Mount Everest' is the specific name of Earth's tallest mountain."
+  },
+  {
+    "question": "Which part of speech names a person, place, thing, or idea?",
+    "option1": "Verb",
+    "option2": "Adverb",
+    "option3": "Noun",
+    "option4": "Preposition",
+    "ans": 3,
+    "definition": "Nouns name people (doctor), places (park), things (ball), and ideas (love)."
+  },
+  {
+    "question": "Which part of speech shows an action or state of being?",
+    "option1": "Noun",
+    "option2": "Interjection",
+    "option3": "Verb",
+    "option4": "Adjective",
+    "ans": 3,
+    "definition": "Verbs tell what the subject does (run, sing) or is (am, is, were)."
+  },
+  {
+    "question": "Which part of speech describes or modifies a noun?",
+    "option1": "Adverb",
+    "option2": "Conjunction",
+    "option3": "Pronoun",
+    "option4": "Adjective",
+    "ans": 4,
+    "definition": "Adjectives tell what kind, which one, or how many about a noun."
+  },
+  {
+    "question": "Which part of speech describes a verb, adjective, or another adverb?",
+    "option1": "Adjective",
+    "option2": "Adverb",
+    "option3": "Preposition",
+    "option4": "Noun",
+    "ans": 2,
+    "definition": "Adverbs often tell how, when, where, or how often an action happens."
+  },
+  {
+    "question": "Which part of speech takes the place of a noun to avoid repetition?",
+    "option1": "Adjective",
+    "option2": "Interjection",
+    "option3": "Pronoun",
+    "option4": "Conjunction",
+    "ans": 3,
+    "definition": "Pronouns like 'he', 'she', 'it', and 'they' replace nouns."
+  },
+  {
+    "question": "Which part of speech connects words, phrases, or clauses?",
+    "option1": "Interjection",
+    "option2": "Preposition",
+    "option3": "Conjunction",
+    "option4": "Adverb",
+    "ans": 3,
+    "definition": "Conjunctions such as 'and', 'but', 'or', and 'because' join parts of a sentence."
+  },
+  {
+    "question": "Which part of speech shows the relationship (place, time, direction) between a noun and another word?",
+    "option1": "Adjective",
+    "option2": "Conjunction",
+    "option3": "Verb",
+    "option4": "Preposition",
+    "ans": 4,
+    "definition": "Prepositions like 'under', 'above', 'during', and 'beside' show location or time."
+  },
+  {
+    "question": "Which part of speech expresses a sudden burst of emotion like 'Wow!' or 'Ouch!'?",
+    "option1": "Adverb",
+    "option2": "Interjection",
+    "option3": "Pronoun",
+    "option4": "Conjunction",
+    "ans": 2,
+    "definition": "Interjections show strong, sudden feeling and often use an exclamation mark."
+  },
+  {
+    "question": "What does the acronym FANBOYS stand for in English?",
+    "option1": "Irregular verbs",
+    "option2": "Coordinating conjunctions",
+    "option3": "Collective nouns",
+    "option4": "Silent letters",
+    "ans": 2,
+    "definition": "FANBOYS stands for For, And, Nor, But, Or, Yet, So—the seven coordinating conjunctions!"
+  },
+  {
+    "question": "Which word in FANBOYS is a coordinating conjunction?",
+    "option1": "wow",
+    "option2": "very",
+    "option3": "under",
+    "option4": "yet",
+    "ans": 4,
+    "definition": "The seven FANBOYS conjunctions are For, And, Nor, But, Or, Yet, and So."
+  },
+  {
+    "question": "Which word is a LINKING verb (not an action verb)?",
+    "option1": "throws",
+    "option2": "paints",
+    "option3": "seems",
+    "option4": "gallops",
+    "ans": 3,
+    "definition": "'Seems' links the subject to a description rather than showing physical action."
+  },
+  {
+    "question": "Which word is a HELPING (auxiliary) verb?",
+    "option1": "bicycle",
+    "option2": "blue",
+    "option3": "quickly",
+    "option4": "should",
+    "ans": 4,
+    "definition": "Helping verbs like 'should', 'can', 'will', and 'must' support main verbs."
+  },
+  {
+    "question": "In 'The tall giraffe ate green leaves', how many ADJECTIVES are there?",
+    "option1": "Three (tall, ate, green)",
+    "option2": "Two (tall, green)",
+    "option3": "One (giraffe)",
+    "option4": "Zero",
+    "ans": 2,
+    "definition": "'Tall' describes 'giraffe', and 'green' describes 'leaves'—two adjectives!"
+  },
+  {
+    "question": "In 'She ran quickly and jumped high', which word is the CONJUNCTION?",
+    "option1": "and",
+    "option2": "she",
+    "option3": "quickly",
+    "option4": "high",
+    "ans": 1,
+    "definition": "'And' joins the two verb phrases 'ran quickly' and 'jumped high'."
+  },
+  {
+    "question": "In 'Wow! The bright comet zoomed across the sky!', which word is the PREPOSITION?",
+    "option1": "bright",
+    "option2": "zoomed",
+    "option3": "across",
+    "option4": "Wow",
+    "ans": 3,
+    "definition": "'Across' shows where the comet zoomed relative to the sky."
+  },
+  {
+    "question": "In 'He carefully placed the glass jar on the shelf', which word is the ADVERB?",
+    "option1": "shelf",
+    "option2": "placed",
+    "option3": "carefully",
+    "option4": "glass",
+    "ans": 3,
+    "definition": "'Carefully' tells HOW he placed the jar."
+  },
+  {
+    "question": "In 'My little brother can tie his shoes', which word is the HELPING verb?",
+    "option1": "can",
+    "option2": "tie",
+    "option3": "his",
+    "option4": "little",
+    "ans": 1,
+    "definition": "'Can' helps the main verb 'tie'."
+  },
+  {
+    "question": "Which word is an ADVERB of time (tells WHEN)?",
+    "option1": "tomorrow",
+    "option2": "happiness",
+    "option3": "under",
+    "option4": "blue",
+    "ans": 1,
+    "definition": "'Tomorrow' tells when an action will happen."
+  },
+  {
+    "question": "Which word is an ADVERB of place (tells WHERE)?",
+    "option1": "ouch",
+    "option2": "bright",
+    "option3": "and",
+    "option4": "outside",
+    "ans": 4,
+    "definition": "'Outside' tells where an action happens (without needing an object after it)."
+  },
+  {
+    "question": "Which word is an ADVERB of frequency (tells HOW OFTEN)?",
+    "option1": "table",
+    "option2": "always",
+    "option3": "between",
+    "option4": "purple",
+    "ans": 2,
+    "definition": "'Always' tells how often something happens."
+  },
+  {
+    "question": "Which word is an ADJECTIVE telling 'how many'?",
+    "option1": "library",
+    "option2": "seven",
+    "option3": "quickly",
+    "option4": "they",
+    "ans": 2,
+    "definition": "Number words like 'seven' act as adjectives when describing nouns (seven stars)."
+  },
+  {
+    "question": "Which word is an ADJECTIVE telling 'what kind'?",
+    "option1": "crunchy",
+    "option2": "above",
+    "option3": "them",
+    "option4": "whisper",
+    "ans": 1,
+    "definition": "'Crunchy' describes what kind of apple or snack something is."
+  },
+  {
+    "question": "Which word is an ACTION verb?",
+    "option1": "under",
+    "option2": "sparkle",
+    "option3": "bright",
+    "option4": "yellow",
+    "ans": 2,
+    "definition": "'Sparkle' tells what stars or jewels do, so it is an action verb."
+  },
+  {
+    "question": "Which sentence uses 'fast' as an ADVERB?",
+    "option1": "The cheetah ran fast.",
+    "option2": "I watched a fast runner.",
+    "option3": "That is a fast train.",
+    "option4": "Fast cars zoomed by.",
+    "ans": 1,
+    "definition": "In 'ran fast', 'fast' modifies the verb 'ran', so it works as an adverb."
+  },
+  {
+    "question": "Which sentence uses 'fast' as an ADJECTIVE?",
+    "option1": "The horse galloped fast.",
+    "option2": "We rode a fast roller coaster.",
+    "option3": "She finished her work fast.",
+    "option4": "Time went by fast.",
+    "ans": 2,
+    "definition": "In 'a fast roller coaster', 'fast' describes the noun 'roller coaster'."
+  },
+  {
+    "question": "Which sentence uses 'orange' as an ADJECTIVE?",
+    "option1": "She wore an orange hat.",
+    "option2": "Orange is my favorite color.",
+    "option3": "Pass me that orange.",
+    "option4": "I peeled a juicy orange.",
+    "ans": 1,
+    "definition": "In 'an orange hat', 'orange' describes the noun 'hat'."
+  },
+  {
+    "question": "Which sentence uses 'light' as a VERB?",
+    "option1": "Please light the birthday candles.",
+    "option2": "Carry the light backpack.",
+    "option3": "Turn off the bedroom light.",
+    "option4": "The feather feels light.",
+    "ans": 1,
+    "definition": "'Light the candles' uses 'light' as an action verb!"
+  },
+  {
+    "question": "Which sentence uses 'fly' as a NOUN?",
+    "option1": "Can penguins fly?",
+    "option2": "A tiny fly buzzed near the fruit bowl.",
+    "option3": "Eagles fly above the canyon.",
+    "option4": "Watch the kite fly high.",
+    "ans": 2,
+    "definition": "In 'A tiny fly', 'fly' names an insect, so it is a noun."
+  },
+  {
+    "question": "Which sentence uses 'watch' as a VERB?",
+    "option1": "The watch ticked softly.",
+    "option2": "Grandpa fixed his gold watch.",
+    "option3": "We love to watch shooting stars at night.",
+    "option4": "My new watch has a blue strap.",
+    "ans": 3,
+    "definition": "In 'watch shooting stars', 'watch' is an action verb."
+  },
+  {
+    "question": "Which word is a PREPOSITION showing time?",
+    "option1": "hooray",
+    "option2": "during",
+    "option3": "joyful",
+    "option4": "quickly",
+    "ans": 2,
+    "definition": "'During' shows when something happens, as in 'during summer'."
+  },
+  {
+    "question": "Which word is a PREPOSITION showing location?",
+    "option1": "beneath",
+    "option2": "slowly",
+    "option3": "because",
+    "option4": "clever",
+    "ans": 1,
+    "definition": "'Beneath' means underneath something."
+  },
+  {
+    "question": "Which word is an INTERJECTION?",
+    "option1": "Friendly",
+    "option2": "Between",
+    "option3": "Bravo!",
+    "option4": "Quietly",
+    "ans": 3,
+    "definition": "'Bravo!' expresses sudden praise or excitement."
+  },
+  {
+    "question": "Which word is a POSSESSIVE pronoun?",
+    "option1": "them",
+    "option2": "they",
+    "option3": "themselves",
+    "option4": "theirs",
+    "ans": 4,
+    "definition": "'Theirs' shows ownership without needing a noun after it."
+  },
+  {
+    "question": "Which word is a REFLEXIVE pronoun?",
+    "option1": "herself",
+    "option2": "hers",
+    "option3": "her",
+    "option4": "she",
+    "ans": 1,
+    "definition": "Reflexive pronouns end in '-self' or '-selves', like 'herself'."
+  },
+  {
+    "question": "What part of speech are the articles 'a', 'an', and 'the' usually grouped with in elementary grammar?",
+    "option1": "Adjectives (special determiners)",
+    "option2": "Conjunctions",
+    "option3": "Verbs",
+    "option4": "Interjections",
+    "ans": 1,
+    "definition": "Articles tell 'which one' about a noun, so they act like special adjectives!"
+  },
+  {
+    "question": "Which word is NOT a conjunction?",
+    "option1": "above",
+    "option2": "because",
+    "option3": "but",
+    "option4": "although",
+    "ans": 1,
+    "definition": "'Above' is a preposition, while 'because', 'although', and 'but' are conjunctions."
+  },
+  {
+    "question": "Which word is NOT an adverb?",
+    "option1": "friendly",
+    "option2": "softly",
+    "option3": "bravely",
+    "option4": "quickly",
+    "ans": 1,
+    "definition": "Tricky! Even though 'friendly' ends in '-ly', it describes nouns (a friendly dog), so it's an adjective!"
+  },
+  {
+    "question": "Which word is NOT a pronoun?",
+    "option1": "they",
+    "option2": "someone",
+    "option3": "Sarah",
+    "option4": "she",
+    "ans": 3,
+    "definition": "'Sarah' is a proper noun, while 'she', 'they', and 'someone' are pronouns."
+  },
+  {
+    "question": "Which word is NOT a preposition?",
+    "option1": "between",
+    "option2": "happily",
+    "option3": "beside",
+    "option4": "through",
+    "ans": 2,
+    "definition": "'Happily' is an adverb ending in '-ly', not a preposition."
+  },
+  {
+    "question": "Which word is a SUBORDINATING conjunction?",
+    "option1": "but",
+    "option2": "because",
+    "option3": "and",
+    "option4": "or",
+    "ans": 2,
+    "definition": "'Because' connects a dependent reason clause to a main clause."
+  }
+]

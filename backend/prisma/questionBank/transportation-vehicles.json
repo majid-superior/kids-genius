@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which three main realms or modes do most vehicles travel through?",
+    "option1": "Land, water, and air (plus space)",
+    "option2": "Paper, plastic, and wood",
+    "option3": "Morning, noon, and night",
+    "option4": "Ice cream, juice, and soup",
+    "ans": 1,
+    "definition": "Engineers design vehicles differently depending on whether they roll on land, float or dive in water, or fly through air and space."
+  },
+  {
+    "question": "Which ancient invention around 3500 BCE completely transformed land transportation and pottery making?",
+    "option1": "The jet engine",
+    "option2": "The wheel",
+    "option3": "The traffic light",
+    "option4": "The submarine",
+    "ans": 2,
+    "definition": "Invented in ancient Mesopotamia, wheels on axles let people haul heavy loads far more easily than dragging sleds."
+  },
+  {
+    "question": "Who built and flew the world's first successful powered airplane at Kitty Hawk in 1903?",
+    "option1": "Neil Armstrong and Buzz Aldrin",
+    "option2": "Henry Ford and Karl Benz",
+    "option3": "Orville and Wilbur Wright (the Wright brothers)",
+    "option4": "Thomas Edison and Nikola Tesla",
+    "ans": 3,
+    "definition": "On December 17, 1903, Orville Wright flew the Wright Flyer for 12 seconds, launching the age of aviation."
+  },
+  {
+    "question": "What does a RED octagon-shaped traffic sign with white letters always tell drivers to do?",
+    "option1": "Turn left immediately",
+    "option2": "Speed up quickly",
+    "option3": "Honk the horn twice",
+    "option4": "Come to a complete stop",
+    "ans": 4,
+    "definition": "An eight-sided red STOP sign means drivers must come to a full stop and check that the way is clear before moving."
+  },
+  {
+    "question": "What does a GREEN traffic light signal to drivers and cyclists?",
+    "option1": "Proceed carefully if the intersection is clear",
+    "option2": "Drive in reverse",
+    "option3": "Stop immediately",
+    "option4": "Park in the middle of the road",
+    "ans": 1,
+    "definition": "Green means go—but safe drivers still look left and right for pedestrians or emergency vehicles."
+  },
+  {
+    "question": "What does a YELLOW (amber) traffic light warn drivers to do?",
+    "option1": "Switch lanes rapidly",
+    "option2": "Slow down and prepare to stop safely because the light is about to turn red",
+    "option3": "Race faster through the crossing",
+    "option4": "Turn off the headlights",
+    "ans": 2,
+    "definition": "Yellow signals caution—it warns drivers that the green phase is ending and red is coming next."
+  },
+  {
+    "question": "What are the painted white stripes across a street where pedestrians safely cross called?",
+    "option1": "A runway",
+    "option2": "A railroad track",
+    "option3": "A crosswalk (or zebra crossing)",
+    "option4": "A finish line",
+    "ans": 3,
+    "definition": "Crosswalks mark safe paths for walkers; you should still look both ways and make eye contact with drivers before stepping out."
+  },
+  {
+    "question": "Why should everyone riding in a car always buckle their seatbelt?",
+    "option1": "It makes the radio sound louder",
+    "option2": "It saves gasoline",
+    "option3": "It steers the tires",
+    "option4": "It holds passengers securely in their seat and prevents injuries during sudden stops",
+    "ans": 4,
+    "definition": "Seatbelts spread crash forces across strong parts of the body and stop passengers from being thrown forward."
+  },
+  {
+    "question": "Why are airbags built into modern car steering wheels and dashboards?",
+    "option1": "They inflate instantly like soft cushions during a crash to protect heads and chests",
+    "option2": "They pump up flat tires automatically",
+    "option3": "They cool the engine on hot days",
+    "option4": "They float the car across deep rivers",
+    "ans": 1,
+    "definition": "Sensors trigger airbags in milliseconds during a collision to cushion passengers from hitting hard surfaces."
+  },
+  {
+    "question": "What special shape is a 'Yield' traffic sign?",
+    "option1": "A square",
+    "option2": "An upside-down (downward-pointing) triangle",
+    "option3": "A star",
+    "option4": "A circle",
+    "ans": 2,
+    "definition": "A downward-pointing triangle means Yield—slow down and let cross-traffic or pedestrians go first."
+  },
+  {
+    "question": "Why are school buses painted bright yellow in many countries?",
+    "option1": "Because yellow paint is the cheapest",
+    "option2": "Because yellow buses drive faster",
+    "option3": "Yellow grabs attention quickly even in dim morning light, fog, or rain",
+    "option4": "Because bananas are yellow",
+    "ans": 3,
+    "definition": "High-visibility 'school bus yellow' makes it easy for drivers to spot children boarding and exiting safely."
+  },
+  {
+    "question": "What should all cars do when a school bus stops with flashing red lights and its stop arm extended?",
+    "option1": "Speed up past the bus",
+    "option2": "Honk loudly at the bus",
+    "option3": "Pass quickly on the left side",
+    "option4": "Stop and wait until the lights turn off and children are safely off the road",
+    "ans": 4,
+    "definition": "Stopping for flashing school bus lights protects students crossing the street to get home or to school."
+  },
+  {
+    "question": "Which emergency vehicle carries paramedics and medical equipment to help sick or injured people quickly?",
+    "option1": "An ambulance",
+    "option2": "A bulldozer",
+    "option3": "A tow truck",
+    "option4": "A street sweeper",
+    "ans": 1,
+    "definition": "Ambulances have flashing lights and sirens so drivers pull over and paramedics can reach patients fast."
+  },
+  {
+    "question": "Which red emergency truck carries ladders, water hoses, and firefighters to put out fires and rescue people?",
+    "option1": "A delivery van",
+    "option2": "A fire engine (fire truck)",
+    "option3": "A cement mixer",
+    "option4": "A school bus",
+    "ans": 2,
+    "definition": "Fire trucks pack long extension ladders, high-pressure pumps, and rescue tools to respond to emergencies."
+  },
+  {
+    "question": "What does a submarine do that ordinary boats and ships cannot do?",
+    "option1": "Fly above storm clouds",
+    "option2": "Roll along highways on rubber tires",
+    "option3": "Dive completely underwater and cruise beneath the ocean surface",
+    "option4": "Jump over tall bridges",
+    "ans": 3,
+    "definition": "Submarines flood ballast tanks with water to sink and pump air back in to rise to the surface."
+  },
+  {
+    "question": "What optical tube does a submerged submarine raise above the water to peek around without surfacing?",
+    "option1": "A rudder",
+    "option2": "A telescope",
+    "option3": "A microscope",
+    "option4": "A periscope",
+    "ans": 4,
+    "definition": "Using angled mirrors or prisms inside a long tube, a periscope lets submarine crews see ships above the waves."
+  },
+  {
+    "question": "How can a heavy steel ship float on ocean water instead of sinking like a solid steel nail?",
+    "option1": "Its hollow hull traps lots of air, making the whole ship less dense than the water it pushes aside",
+    "option2": "Ocean water is frozen solid everywhere",
+    "option3": "Ship engines pull the ship upward into the sky",
+    "option4": "Ships have invisible wings underneath",
+    "ans": 1,
+    "definition": "By Archimedes' principle, a wide hollow hull displaces a huge weight of water, creating enough upward buoyant force to float."
+  },
+  {
+    "question": "What heavy metal hook attached to a chain or rope keeps a boat parked in one spot on the water?",
+    "option1": "A propeller",
+    "option2": "An anchor",
+    "option3": "A mast",
+    "option4": "A rudder",
+    "ans": 2,
+    "definition": "Lowering an anchor to the seabed digs into sand or mud so wind and currents do not drift the boat away."
+  },
+  {
+    "question": "Which underwater part at the back of a boat or plane turns left and right to steer?",
+    "option1": "A headlight",
+    "option2": "A pedal",
+    "option3": "A rudder",
+    "option4": "An anchor",
+    "ans": 3,
+    "definition": "Pushing water or air sideways with a hinged rudder pivots the stern or tail to steer the craft."
+  },
+  {
+    "question": "What makes a hot air balloon rise up into the sky?",
+    "option1": "Jet fuel rockets underneath the basket",
+    "option2": "Long ropes pulled by birds",
+    "option3": "Giant spinning helicopter blades on top",
+    "option4": "A burner heats the air inside the balloon, making warm air lighter than cooler outside air",
+    "ans": 4,
+    "definition": "Warm air expands and becomes less dense than the cool air around it, lifting the balloon gently upward."
+  },
+  {
+    "question": "Unlike airplanes that need long runways, how can a helicopter take off and land?",
+    "option1": "Straight up and down vertically—and it can hover still in midair",
+    "option2": "Only by sliding along train tracks",
+    "option3": "Only when pulled by a car",
+    "option4": "Only by diving underwater first",
+    "ans": 1,
+    "definition": "Spinning overhead rotor blades generate lift without forward speed, letting helicopters rescue hikers or land on hospital roofs."
+  },
+  {
+    "question": "What are the super-fast streamlined passenger trains in Japan called (famous for speeds over 300 km/h)?",
+    "option1": "Steam wagons",
+    "option2": "Shinkansen (Bullet trains)",
+    "option3": "Cable trolleys",
+    "option4": "Submarines",
+    "ans": 2,
+    "definition": "Bullet trains run on dedicated smooth tracks with pointed aerodynamic noses to glide quietly at blazing speeds."
+  },
+  {
+    "question": "How do magnetic levitation (maglev) trains glide at ultra-high speeds with almost no friction?",
+    "option1": "Giant sails catch hurricane winds",
+    "option2": "Coal burners push wooden carts",
+    "option3": "Powerful magnets float the train slightly above the track without wheels touching rails",
+    "option4": "Rubber tires bounce along gravel",
+    "ans": 3,
+    "definition": "Because maglev trains hover on magnetic fields, they avoid wheel-on-rail friction and ride super smoothly."
+  },
+  {
+    "question": "What is a 'subway' or 'metro' train?",
+    "option1": "A submarine that travels on highways",
+    "option2": "A small bicycle with three wheels",
+    "option3": "A wooden raft for shallow rivers",
+    "option4": "An electric passenger train system that runs mostly through underground tunnels beneath busy cities",
+    "ans": 4,
+    "definition": "Underground metro trains carry thousands of commuters quickly without adding traffic jams to city streets."
+  },
+  {
+    "question": "What powers an Electric Vehicle (EV) instead of burning gasoline in a fuel tank?",
+    "option1": "Large rechargeable batteries wired to electric motors",
+    "option2": "Winding up a giant rubber band",
+    "option3": "Steam boiled from seawater",
+    "option4": "Shovels of burning coal",
+    "ans": 1,
+    "definition": "Electric cars plug into charging stations to store electricity, producing zero tailpipe exhaust while driving."
+  },
+  {
+    "question": "What is a 'hybrid' car?",
+    "option1": "A truck powered only by wind sails",
+    "option2": "A vehicle that combines both a gasoline engine and an electric motor with a battery",
+    "option3": "A car that turns into a boat",
+    "option4": "A bicycle with four seats",
+    "ans": 2,
+    "definition": "Hybrid vehicles use electric power at slow speeds and save fuel by capturing braking energy to recharge their battery."
+  },
+  {
+    "question": "Why does riding a bicycle or walking to nearby places help the planet?",
+    "option1": "They make roads twice as wide",
+    "option2": "They wear down train tracks",
+    "option3": "They burn zero fossil fuels and create no air pollution or traffic jams",
+    "option4": "They use more gasoline than buses",
+    "ans": 3,
+    "definition": "Human-powered travel keeps kids active and healthy while keeping city air cleaner."
+  },
+  {
+    "question": "Why does riding a city bus or train reduce air pollution compared to everyone driving separate cars?",
+    "option1": "Cars hold more people than trains",
+    "option2": "Buses fly higher than clouds",
+    "option3": "Trains never use any energy",
+    "option4": "One bus or train carries dozens or hundreds of passengers at once using far less fuel per person",
+    "ans": 4,
+    "definition": "Public transit shares one trip among many riders, cutting traffic congestion and exhaust emissions per traveler."
+  },
+  {
+    "question": "Which vehicle needs a strong rocket booster to escape Earth's gravity and reach space?",
+    "option1": "A spacecraft (space rocket)",
+    "option2": "A hot air balloon",
+    "option3": "A jumbo jet airplane",
+    "option4": "A hovercraft",
+    "ans": 1,
+    "definition": "Airplanes need air for their wings and jet engines, whereas rockets carry their own oxidizer and thrust straight into vacuum."
+  },
+  {
+    "question": "Why do airplane wings have a curved upper shape and slant slightly into the airflow?",
+    "option1": "To look pretty from the ground",
+    "option2": "To create upward 'lift' as air flows smoothly around them",
+    "option3": "To store extra suitcases inside",
+    "option4": "To slow the airplane down in flight",
+    "ans": 2,
+    "definition": "Airplanes fly thanks to four forces: lift (up), weight (down), thrust (forward), and drag (air resistance)."
+  },
+  {
+    "question": "In aerodynamics, which force pushes an airplane forward thanks to its propellers or jet engines?",
+    "option1": "Friction",
+    "option2": "Buoyancy",
+    "option3": "Thrust",
+    "option4": "Gravity",
+    "ans": 3,
+    "definition": "Engines generate thrust to push the plane forward so air rushes over the wings to create lift."
+  },
+  {
+    "question": "What are 'runways' at an airport?",
+    "option1": "Underground tunnels for ships",
+    "option2": "Vertical ladders for helicopters",
+    "option3": "Circular tracks for bicycles",
+    "option4": "Long, flat paved strips where airplanes accelerate to take off and touch down to land",
+    "ans": 4,
+    "definition": "Airplanes roll along long numbered runways facing into the wind for safer takeoffs and landings."
+  },
+  {
+    "question": "Which flat-bottomed boat floats on a cushion of air blown downward inside a rubber skirt so it glides over water, mud, or ice?",
+    "option1": "A hovercraft",
+    "option2": "A canoe",
+    "option3": "An oil tanker",
+    "option4": "A sailboat",
+    "ans": 1,
+    "definition": "Hovercrafts ride on trapped air cushions, making them amphibious—able to travel smoothly from sea onto sandy beaches!"
+  },
+  {
+    "question": "Which strong sturdy ship has a reinforced bow built to crush and clear paths through frozen polar seas?",
+    "option1": "A gondola",
+    "option2": "An icebreaker",
+    "option3": "A paddleboard",
+    "option4": "A kayak",
+    "ans": 2,
+    "definition": "Icebreakers ride up onto thick sea ice and use their heavy weight to crack open channels for supply vessels."
+  },
+  {
+    "question": "Which small muscular harbor boat pushes and pulls giant cargo and cruise ships safely into port?",
+    "option1": "A pedal boat",
+    "option2": "A surfboard",
+    "option3": "A tugboat",
+    "option4": "A seaplane",
+    "ans": 3,
+    "definition": "Though compact, tugboats pack huge engines to guide massive ocean liners through tight docks."
+  },
+  {
+    "question": "What is a 'ferry'?",
+    "option1": "A tiny single-person submarine",
+    "option2": "A train that climbs steep glaciers",
+    "option3": "A rocket sent to Mars",
+    "option4": "A boat or ship that regularly carries passengers—and often cars—back and forth across a river, bay, or strait",
+    "ans": 4,
+    "definition": "Ferries act like floating bridges, linking islands and shores on regular daily schedules."
+  },
+  {
+    "question": "How do massive container ships help bring toys, food, and clothes around the world?",
+    "option1": "They stack thousands of standardized metal cargo boxes neatly across oceans",
+    "option2": "They drive up mountain highways",
+    "option3": "They carry one box per month",
+    "option4": "They drop packages from hot air balloons",
+    "ans": 1,
+    "definition": "Intermodal shipping containers move straight from ships onto trains and semi-trucks without unpacking."
+  },
+  {
+    "question": "Which narrow paddle boat originally developed by Indigenous Arctic peoples uses a double-bladed paddle?",
+    "option1": "A tugboat",
+    "option2": "A kayak",
+    "option3": "A cruise ship",
+    "option4": "A barge",
+    "ans": 2,
+    "definition": "Kayakers sit inside a sleek cockpit and alternate dipping each end of a double-bladed paddle."
+  },
+  {
+    "question": "Which popular three-wheeled vehicle (known as an auto-rickshaw or tuk-tuk) zips through busy streets in South and Southeast Asia?",
+    "option1": "A monster truck",
+    "option2": "A bulldozer",
+    "option3": "An auto-rickshaw",
+    "option4": "A double-decker train",
+    "ans": 3,
+    "definition": "Auto-rickshaws have one front wheel and two rear wheels, letting them turn tightly through lively city markets."
+  },
+  {
+    "question": "Which big construction vehicle has a wide curved metal blade in front to push heavy piles of dirt, sand, or rubble?",
+    "option1": "An ambulance",
+    "option2": "A limousine",
+    "option3": "A school bus",
+    "option4": "A bulldozer",
+    "ans": 4,
+    "definition": "Bulldozers roll on wide metal tracks (caterpillar treads) so they grip muddy ground without sinking."
+  },
+  {
+    "question": "Which farm vehicle has giant deep-tread back tires to pull plows, trailers, and harvesters across muddy fields?",
+    "option1": "A tractor",
+    "option2": "A streetcar",
+    "option3": "A sports car",
+    "option4": "A motorcycle",
+    "ans": 1,
+    "definition": "Tractors deliver huge pulling power (torque) at low speeds to help farmers plant and harvest crops."
+  },
+  {
+    "question": "What does the rotating drum on the back of a cement mixer truck do while driving?",
+    "option1": "Washes dirty rainwater",
+    "option2": "Keeps liquid concrete churning so it does not harden before reaching the building site",
+    "option3": "Sorts recycling bottles",
+    "option4": "Generates electricity for streetlamps",
+    "ans": 2,
+    "definition": "Inside the spinning barrel, spiral blades tumble cement, sand, gravel, and water continuously until poured."
+  },
+  {
+    "question": "Which special plane has pontoons (floats) instead of wheels so it can take off from and land directly on lakes or rivers?",
+    "option1": "A space shuttle",
+    "option2": "A stealth jet",
+    "option3": "A seaplane (floatplane)",
+    "option4": "A glider",
+    "ans": 3,
+    "definition": "Seaplanes reach remote islands and mountain lakes where no paved runways exist."
+  },
+  {
+    "question": "How does a 'glider' (sailplane) stay soaring through the sky without any engine at all?",
+    "option1": "It flaps its wings like a crow",
+    "option2": "It runs on bicycle pedals",
+    "option3": "It uses submarine propellers",
+    "option4": "It rides rising currents of warm air called thermals with super long sleek wings",
+    "ans": 4,
+    "definition": "Usually towed high by another plane first, gliders surf rising air currents silently like eagles."
+  },
+  {
+    "question": "What is a 'cable car' (or aerial tramway) used for on steep mountains or hills?",
+    "option1": "Pulling passenger cabins smoothly uphill along strong steel cables",
+    "option2": "Plowing cornfields",
+    "option3": "Diving beneath frozen lakes",
+    "option4": "Flying across the Atlantic Ocean",
+    "ans": 1,
+    "definition": "Aerial cable cars lift skiers and sightseers high over cliffs and valleys with panoramic views."
+  },
+  {
+    "question": "Which part of a bicycle transfers leg power from the pedals to spin the rear wheel?",
+    "option1": "The kickstand",
+    "option2": "The chain and gears",
+    "option3": "The handlebars",
+    "option4": "The reflector",
+    "ans": 2,
+    "definition": "Pedaling turns the front chainring, pulling the metal chain over rear sprockets to drive the back wheel forward."
+  },
+  {
+    "question": "Why do bicycles have front and rear brakes?",
+    "option1": "To ring a warning bell",
+    "option2": "To inflate the tires while riding",
+    "option3": "To squeeze the wheel rims or disc rotors and slow down safely",
+    "option4": "To steer around sharp corners",
+    "ans": 3,
+    "definition": "Friction from brake pads gripping the rim or disc turns moving speed into gentle heat, stopping the bike smoothly."
+  },
+  {
+    "question": "Why do cars and bicycles have bright white headlights in front and red taillights in the back?",
+    "option1": "To celebrate holidays all year",
+    "option2": "To warm up the engine",
+    "option3": "To look like traffic cones",
+    "option4": "So drivers see the road ahead and others clearly spot which direction a vehicle is facing at night",
+    "ans": 4,
+    "definition": "White lights point forward and red lights glow backward so anyone in traffic instantly knows if a vehicle is coming or going."
+  },
+  {
+    "question": "What do windshield wipers do on a car, bus, or train?",
+    "option1": "Sweep rain, snow, and dust off the front glass so the driver can see clearly",
+    "option2": "Measure driving speed",
+    "option3": "Lock the doors automatically",
+    "option4": "Cool down the passengers inside",
+    "ans": 1,
+    "definition": "Rubber wiper blades pivot back and forth across the windshield whenever weather blurs the view."
+  },
+  {
+    "question": "What does a car's 'speedometer' on the dashboard show the driver?",
+    "option1": "The outside air temperature",
+    "option2": "How fast the vehicle is currently traveling (in km/h or mph)",
+    "option3": "How many liters of oil remain",
+    "option4": "Which radio station is playing",
+    "ans": 2,
+    "definition": "Drivers glance at the speedometer to obey speed limits and drive safely for road conditions."
+  },
+  {
+    "question": "What does a car's 'odometer' count?",
+    "option1": "How many times the horn was pressed",
+    "option2": "How fast the windshield wipers move",
+    "option3": "The total distance the vehicle has traveled over its lifetime",
+    "option4": "How heavy the suitcases are",
+    "ans": 3,
+    "definition": "The odometer tracks total kilometers or miles driven, helping owners know when it is time for tire or oil checks."
+  },
+  {
+    "question": "What safety rule should every pedestrian follow before crossing a street—even at a green crosswalk?",
+    "option1": "Look only at your phone screen",
+    "option2": "Step between parked cars without looking",
+    "option3": "Run across with eyes closed",
+    "option4": "Stop at the curb and look left, right, and left again for approaching vehicles",
+    "ans": 4,
+    "definition": "Looking left-right-left ensures you spot any turning cars or quiet electric bikes before stepping off the sidewalk."
+  },
+  {
+    "question": "Which vehicle on two wheels is balanced by leaning and powered by a small engine instead of pedals?",
+    "option1": "A motorcycle",
+    "option2": "A tricycle",
+    "option3": "A wheelchair",
+    "option4": "A unicycle",
+    "ans": 1,
+    "definition": "Motorcyclists wear full-face helmets and protective jackets because motorcycles offer no outer metal cabin."
+  },
+  {
+    "question": "What was the famous early steam locomotive built in 1829 by George and Robert Stephenson that helped start modern railways?",
+    "option1": "The Wright Flyer",
+    "option2": "Stephenson's Rocket",
+    "option3": "Apollo 11",
+    "option4": "The Titanic",
+    "ans": 2,
+    "definition": "Stephenson's Rocket proved steam trains could haul passengers and cargo reliably faster than horses."
+  },
+  {
+    "question": "Which famous car introduced by Henry Ford in 1908 was built on a moving assembly line so ordinary families could afford cars?",
+    "option1": "The Cybertruck",
+    "option2": "The Shinkansen",
+    "option3": "The Ford Model T",
+    "option4": "The Concorde",
+    "ans": 3,
+    "definition": "The Model T made automobile travel widespread by lowering production time and cost through assembly-line teamwork."
+  },
+  {
+    "question": "What is a 'tram' or 'streetcar'?",
+    "option1": "An underground coal mine cart",
+    "option2": "A rocket booster",
+    "option3": "A giant ocean cruise liner",
+    "option4": "A passenger rail vehicle that runs on steel tracks embedded right into city streets",
+    "ans": 4,
+    "definition": "Electric trams share city avenues smoothly and quietly carry commuters from neighborhood to neighborhood."
+  },
+  {
+    "question": "What is a 'monorail'?",
+    "option1": "A train that travels along a single elevated beam instead of two parallel steel rails",
+    "option2": "A ship with one sail",
+    "option3": "A bicycle with one wheel",
+    "option4": "A submarine with one window",
+    "ans": 1,
+    "definition": "Monorails glide smoothly above busy city streets or theme parks on one sleek concrete or steel beam."
+  },
+  {
+    "question": "What does a tow truck do when a car breaks down on the highway?",
+    "option1": "Races against ambulances",
+    "option2": "Safely lifts or loads the broken car to carry it to a repair shop",
+    "option3": "Repaints the broken car blue",
+    "option4": "Paves brand-new asphalt",
+    "ans": 2,
+    "definition": "Tow trucks keep roads safe and clear by hauling stalled or damaged vehicles off the roadway."
+  },
+  {
+    "question": "What does 'aerodynamic' mean when engineers design fast trains, race cars, and airplanes?",
+    "option1": "Covered in heavy rough bricks",
+    "option2": "Powered strictly by ocean waves",
+    "option3": "Shaped smoothly so air slips cleanly past with very little drag or wind resistance",
+    "option4": "Painted bright neon green",
+    "ans": 3,
+    "definition": "Streamlined teardrop and bullet shapes slice through air effortlessly, saving fuel and boosting top speed."
+  },
+  {
+    "question": "What is the spinning set of blades on the front of small planes or overhead on a helicopter called?",
+    "option1": "Exhaust pipe",
+    "option2": "Bumper",
+    "option3": "Steering wheel",
+    "option4": "Propeller (or rotor on a helicopter)",
+    "ans": 4,
+    "definition": "Angled spinning blades push air backward (or downward) like invisible screws to pull the aircraft along."
+  },
+  {
+    "question": "What do 'reflective strips' and bright clothing do when kids walk or bike near dusk?",
+    "option1": "Bounce car headlights back toward drivers so kids are seen from far away",
+    "option2": "Block traffic lights",
+    "option3": "Keep rain off sidewalks",
+    "option4": "Make bicycles pedal themselves",
+    "ans": 1,
+    "definition": "Reflective vests, bike reflectors, and helmet stickers shine brightly in headlights to keep riders visible."
+  },
+  {
+    "question": "What is a 'drawbridge' or 'bascule bridge' built over busy rivers for?",
+    "option1": "Parking airplanes on water",
+    "option2": "Opening or lifting its roadway section upward so tall ships can sail safely underneath",
+    "option3": "Drying wet cars after rain",
+    "option4": "Launching rockets into orbit",
+    "ans": 2,
+    "definition": "London's Tower Bridge and many harbor bridges swing upward like gates whenever tall-masted vessels pass."
+  },
+  {
+    "question": "Which enormous rocket carried the Apollo 11 astronauts to land on the Moon in 1969?",
+    "option1": "Titanic",
+    "option2": "Orient Express",
+    "option3": "Saturn V",
+    "option4": "Wright Flyer",
+    "ans": 3,
+    "definition": "Standing 111 meters (363 feet) tall, the three-stage Saturn V rocket launched humanity's first Moon landing."
+  },
+  {
+    "question": "What wheeled robotic vehicles—like Curiosity and Perseverance—drive across the rocky surface of Mars?",
+    "option1": "Submarines",
+    "option2": "Hot air balloons",
+    "option3": "Bullet trains",
+    "option4": "Space rovers",
+    "ans": 4,
+    "definition": "Mars rovers act like remote-controlled science laboratories on six rugged wheels exploring another planet!"
+  },
+  {
+    "question": "Why do heavy semi-trucks (18-wheelers) need much longer distance to stop than a small family car?",
+    "option1": "Because heavy vehicles carry far more momentum and require extra braking distance",
+    "option2": "Because truck tires are made of glass",
+    "option3": "Because trucks only drive uphill",
+    "option4": "Because trucks have no brakes",
+    "ans": 1,
+    "definition": "Knowing that big trucks take longer to stop and have wide blind spots helps cyclists and pedestrians stay safely out of their path."
+  },
+  {
+    "question": "What is an 'airship' or 'blimp'?",
+    "option1": "A rocket launched from trains",
+    "option2": "A cigar-shaped lighter-than-air craft filled with helium gas and steered by engines and tail fins",
+    "option3": "A flat speedboat with sails",
+    "option4": "A submarine with wings",
+    "ans": 2,
+    "definition": "Unlike hot air balloons that drift with the wind, blimps have small propellers and rudders so pilots can steer them!"
+  },
+  {
+    "question": "Why do modern blimps use helium gas instead of hydrogen gas to float?",
+    "option1": "Helium turns into liquid gasoline",
+    "option2": "Hydrogen smells like strawberries",
+    "option3": "Helium is non-flammable and safe, whereas hydrogen burns easily",
+    "option4": "Helium is heavier than rocks",
+    "ans": 3,
+    "definition": "Both helium and hydrogen are lighter than air, but helium will not catch fire, keeping passengers safe."
+  },
+  {
+    "question": "What is a 'canoe' usually propelled with?",
+    "option1": "Foot pedals wired to a chain",
+    "option2": "A giant jet turbine",
+    "option3": "Twelve cloth sails",
+    "option4": "A single-bladed paddle held by paddlers kneeling or sitting inside an open boat",
+    "ans": 4,
+    "definition": "Canoes have pointed ends and open tops, ideal for gliding quietly across lakes and rivers."
+  },
+  {
+    "question": "What is a 'gondola' famous for in Venice, Italy?",
+    "option1": "A sleek black flat-bottomed wooden boat poled along narrow canals by a standing gondolier",
+    "option2": "A double-decker city bus",
+    "option3": "A fast bullet train under the sea",
+    "option4": "A supersonic fighter jet",
+    "ans": 1,
+    "definition": "In Venice, canals replace many streets, so residents and visitors travel by gondolas and water buses (vaporetti)."
+  },
+  {
+    "question": "What is an 'aircraft carrier'?",
+    "option1": "A cargo box carried on trucks",
+    "option2": "A massive naval ship with a long flat flight deck acting like a floating airport at sea",
+    "option3": "A tiny passenger airplane",
+    "option4": "A train bridge over rivers",
+    "ans": 2,
+    "definition": "Aircraft carriers launch and land planes far out in the ocean using catapults and arresting cables."
+  },
+  {
+    "question": "What is a 'cargo plane' built to transport?",
+    "option1": "Only underwater submarines",
+    "option2": "Railroad tracks while driving on rails",
+    "option3": "Heavy freight, mail, emergency supplies, and oversized equipment instead of rows of passenger seats",
+    "option4": "Cruise ship anchors",
+    "ans": 3,
+    "definition": "Giant cargo planes have wide noses or rear ramps so trucks, pallets, and relief supplies roll straight inside."
+  },
+  {
+    "question": "What is a 'double-decker bus' famous in cities like London and Hong Kong?",
+    "option1": "A bus that floats on water",
+    "option2": "A train with no roof or walls",
+    "option3": "A bus with two steering wheels",
+    "option4": "A tall passenger bus with two levels of seating stacked one above the other",
+    "ans": 4,
+    "definition": "Double-decker buses carry nearly twice as many riders without taking up extra road length!"
+  },
+  {
+    "question": "What is a 'garbage truck' (refuse collection vehicle) equipped with?",
+    "option1": "A hydraulic compactor and lifting arm that empties trash and recycling bins safely",
+    "option2": "Periscopes for diving",
+    "option3": "Jet engines for supersonic flight",
+    "option4": "Water cannons for fighting fires",
+    "ans": 1,
+    "definition": "Sanitation trucks keep neighborhoods clean by compacting waste and hauling recyclables to sorting centers."
+  },
+  {
+    "question": "What is a 'snowplow' truck used for in winter cities?",
+    "option1": "Painting white crosswalk lines",
+    "option2": "Pushing heavy snow off roads and spreading salt or sand so cars do not skid on ice",
+    "option3": "Harvesting summer wheat",
+    "option4": "Making snowballs for parks",
+    "ans": 2,
+    "definition": "Front-mounted angled blades clear paths on snowy highways so ambulances, buses, and families can travel safely."
+  },
+  {
+    "question": "What is a 'street sweeper' vehicle?",
+    "option1": "A racing car on oval tracks",
+    "option2": "A helicopter for mountain rescues",
+    "option3": "A slow-moving truck with spinning brushes underneath that cleans leaves, dirt, and litter from gutters",
+    "option4": "A barge carrying coal",
+    "ans": 3,
+    "definition": "Spinning side brooms sweep street debris toward a vacuum nozzle so trash does not wash into storm drains."
+  },
+  {
+    "question": "Which vehicle on rails travels in the front to pull unpowered passenger coaches or freight cars?",
+    "option1": "A bumper car",
+    "option2": "A gondola",
+    "option3": "A caboose",
+    "option4": "A locomotive (train engine)",
+    "ans": 4,
+    "definition": "Locomotives provide the diesel, electric, or steam pulling power for the entire train."
+  },
+  {
+    "question": "What is the special rotating platform or curved track where trains switch from one rail line to another?",
+    "option1": "A railroad switch (turnout)",
+    "option2": "A rudder",
+    "option3": "A steering wheel",
+    "option4": "A crosswalk",
+    "ans": 1,
+    "definition": "Trains have flanged metal wheels that follow rails, so movable track switches guide trains onto branching lines."
+  },
+  {
+    "question": "Why do railroad crossings have flashing red lights, bells, and lowering gates?",
+    "option1": "To turn trains onto highways",
+    "option2": "Because trains are super heavy and can take over a kilometer to stop—cars must wait safely",
+    "option3": "To celebrate every passing train",
+    "option4": "So cars can race across faster",
+    "ans": 2,
+    "definition": "Trains cannot swerve or stop quickly, so drivers and walkers must ALWAYS obey railroad crossing gates."
+  },
+  {
+    "question": "What does a 'solar-powered car' or 'solar boat' use to generate electricity?",
+    "option1": "Pumping seawater into gasoline",
+    "option2": "Burning firewood in a stove",
+    "option3": "Photovoltaic solar panels on its roof or deck that turn sunlight directly into electricity",
+    "option4": "Windmills attached to tires",
+    "ans": 3,
+    "definition": "Solar racing teams build ultra-lightweight cars covered in solar cells that cross continents powered purely by sunlight!"
+  },
+  {
+    "question": "What is 'hydrogen fuel' in clean zero-emission buses and trains?",
+    "option1": "Thick black crude oil",
+    "option2": "Liquid charcoal",
+    "option3": "Salty ocean water",
+    "option4": "A clean fuel that combines with oxygen in a fuel cell to make electricity and only pure water vapor",
+    "ans": 4,
+    "definition": "Hydrogen fuel-cell vehicles emit only harmless water vapor from their tailpipe instead of smoky exhaust."
+  },
+  {
+    "question": "What does 'carpooling' mean?",
+    "option1": "Sharing a car ride with neighbors or classmates heading to the same school or place",
+    "option2": "Parking five cars on one sidewalk",
+    "option3": "Washing a car in a swimming pool",
+    "option4": "Driving without headlights",
+    "ans": 1,
+    "definition": "Carpooling cuts traffic congestion, saves fuel money, and reduces pollution—plus rides with friends are more fun!"
+  },
+  {
+    "question": "Why do airplanes fly so high—often around 10 to 12 kilometers (35,000 feet) above the ground?",
+    "option1": "To stay colder than Antarctica",
+    "option2": "The air up high is thinner (less drag) and above most bumpy storm clouds, saving fuel",
+    "option3": "So pilots can touch the Moon",
+    "option4": "Because wings stop working near ground",
+    "ans": 2,
+    "definition": "Cruising high above weather lets jets fly smoother, faster, and much more fuel-efficiently."
+  },
+  {
+    "question": "Why are passenger airplane cabins 'pressurized' when flying high in the sky?",
+    "option1": "To keep windows fogged up",
+    "option2": "To cool down the jet engines",
+    "option3": "Because outside air at 35,000 feet is too thin to breathe comfortably without extra cabin air pressure",
+    "option4": "To make suitcases feel heavier",
+    "ans": 3,
+    "definition": "Cabin pressurization keeps oxygen levels safe and comfortable inside the plane while cruising kilometers above clouds."
+  },
+  {
+    "question": "Who sits in the 'cockpit' (flight deck) at the very front of an airplane?",
+    "option1": "Only the baggage handlers",
+    "option2": "The bus driver",
+    "option3": "The ship's anchor crew",
+    "option4": "The captain (pilot) and first officer (co-pilot)",
+    "ans": 4,
+    "definition": "From the cockpit, pilots monitor instruments, radio air traffic controllers, and steer the aircraft safely."
+  },
+  {
+    "question": "What is the tall tower with big glass windows at an airport called?",
+    "option1": "Air traffic control tower",
+    "option2": "Train depot",
+    "option3": "Lighthouse",
+    "option4": "Fuel silo",
+    "ans": 1,
+    "definition": "Air traffic controllers in the tower watch radar screens and direct planes safely during taxi, takeoff, and landing."
+  },
+  {
+    "question": "What does a 'cruise ship' mainly carry across warm seas?",
+    "option1": "Crude oil tanks",
+    "option2": "Thousands of vacation travelers enjoying cabins, pools, dining halls, and island stops",
+    "option3": "Bulk coal and gravel",
+    "option4": "Only military fighter jets",
+    "ans": 2,
+    "definition": "Modern cruise liners are like floating resorts sailing between coastal cities and tropical islands."
+  },
+  {
+    "question": "What is an 'oil tanker' ship designed to haul across oceans?",
+    "option1": "Hot air balloons",
+    "option2": "Fresh strawberries in baskets",
+    "option3": "Huge liquid tanks filled with crude oil or refined fuels",
+    "option4": "Schoolchildren going to class",
+    "ans": 3,
+    "definition": "Double-hulled tankers safely carry liquid fuels across oceans inside sealed compartments."
+  },
+  {
+    "question": "What do 'paddles' vs 'oars' have in common, and how do they differ?",
+    "option1": "Paddles are made of solid iron",
+    "option2": "Oars are only for airplanes",
+    "option3": "Oars spin underwater like jet engines",
+    "option4": "Both push water to move boats, but paddles are held freehand while oars lock into oarlocks on the boat's sides",
+    "ans": 4,
+    "definition": "Canoes and kayaks use handheld paddles, while rowboats use longer oars pivoted in metal locks on the gunwale."
+  },
+  {
+    "question": "What ancient sailing boats used triangular lateen sails to catch winds from many angles across the Arabian Sea and Indian Ocean?",
+    "option1": "Dhows",
+    "option2": "Icebreakers",
+    "option3": "Hovercrafts",
+    "option4": "Bullet trains",
+    "ans": 1,
+    "definition": "Traditional wooden dhows sailed for centuries carrying spices, pearls, and textiles between Arabia, East Africa, and South Asia."
+  },
+  {
+    "question": "In ancient travel before cars or trains, how did merchants carry silk, spices, and ceramics across deserts along the Silk Road?",
+    "option1": "In supersonic jets",
+    "option2": "In camel caravans and horse-drawn carts",
+    "option3": "In electric subways",
+    "option4": "In nuclear submarines",
+    "ans": 2,
+    "definition": "Camels' wide cushioned feet and ability to go days without water made them 'ships of the desert' on long trade routes."
+  },
+  {
+    "question": "Who built the first practical gasoline-powered three-wheeled automobile ('Patent-Motorwagen') in 1885–1886?",
+    "option1": "Orville Wright",
+    "option2": "Neil Armstrong",
+    "option3": "Karl Benz",
+    "option4": "George Stephenson",
+    "ans": 3,
+    "definition": "German engineer Karl Benz patented the first modern internal-combustion automobile—and Bertha Benz drove it on the first long road trip!"
+  },
+  {
+    "question": "What does a car's 'catalytic converter' inside the exhaust system do?",
+    "option1": "Pumps air into the tires",
+    "option2": "Plays music on the dashboard",
+    "option3": "Steers the back wheels",
+    "option4": "Changes harmful exhaust gases into cleaner, less polluting gases before they leave the tailpipe",
+    "ans": 4,
+    "definition": "Catalytic converters help cut smog by transforming carbon monoxide and nitrogen oxides into water vapor, carbon dioxide, and nitrogen."
+  },
+  {
+    "question": "Why should kids ALWAYS ride in a booster seat or proper car seat until they are tall enough for the adult seatbelt?",
+    "option1": "So the lap and shoulder belt fits safely over strong bones (hips and collarbone) instead of the soft neck or tummy",
+    "option2": "To see out the sunroof better",
+    "option3": "So they can steer from the back",
+    "option4": "To make the car lighter",
+    "ans": 1,
+    "definition": "Booster seats raise children up so regular seatbelts sit across the chest and upper thighs exactly as engineered."
+  },
+  {
+    "question": "Where is the safest place in a car for children under age 13 to sit?",
+    "option1": "Standing between the front seats",
+    "option2": "Buckled up properly in the back seat",
+    "option3": "Riding in an open pickup truck bed",
+    "option4": "Sitting on someone's lap in the front",
+    "ans": 2,
+    "definition": "The back seat is farthest from front-impact zones and front airbags, making it the safest spot for kids."
+  },
+  {
+    "question": "What does a 'speed bump' (sleeping policeman) built across neighborhood or school streets make drivers do?",
+    "option1": "Drive backward",
+    "option2": "Turn off the engine",
+    "option3": "Slow down gently to keep pedestrians and kids playing nearby safe",
+    "option4": "Jump the car into the air",
+    "ans": 3,
+    "definition": "Speed bumps are raised rounded strips of pavement reminding drivers to slow down in pedestrian zones."
+  },
+  {
+    "question": "What does a 'roundabout' (traffic circle) do instead of a regular four-way stoplight intersection?",
+    "option1": "Makes cars spin in place forever",
+    "option2": "Stops all bicycles from entering",
+    "option3": "Turns roads into parking lots",
+    "option4": "Guides cars smoothly in a slow one-way circle around a center island, reducing severe crashes",
+    "ans": 4,
+    "definition": "Roundabouts keep traffic flowing steadily at lower speeds without dangerous high-speed T-bone turns."
+  },
+  {
+    "question": "What happens if a bicycle tire has very low air pressure (almost flat)?",
+    "option1": "It becomes much harder to pedal and the wheel rim can get damaged on bumps",
+    "option2": "The chain falls off upward",
+    "option3": "The bicycle rides twice as fast",
+    "option4": "The brakes work better without rubbing",
+    "ans": 1,
+    "definition": "Checking tire pressure with a pump and squeezing the tires before riding keeps biking smooth, fast, and safe."
+  },
+  {
+    "question": "Why do mountain bikes have thick knobby tires while road racing bikes have skinny smooth tires?",
+    "option1": "Knobby tires float on water",
+    "option2": "Knobby tires grip dirt, mud, and rocks, while skinny tires roll super fast on smooth pavement",
+    "option3": "Mountain bikes cannot turn corners",
+    "option4": "Road bikes are meant for deep mud",
+    "ans": 2,
+    "definition": "Engineers match tire width and tread to the riding surface—grip for trails, low rolling resistance for smooth asphalt."
+  },
+  {
+    "question": "What is a 'unicycle'?",
+    "option1": "A four-wheeled go-kart",
+    "option2": "A three-wheeled delivery cart",
+    "option3": "A pedal-powered cycle with just one single wheel and no handlebars",
+    "option4": "A jet ski on snow",
+    "ans": 3,
+    "definition": "Riders balance carefully using body posture and pedals—you often see unicycles in circuses and balance sports!"
+  },
+  {
+    "question": "What does a 'snowmobile' use to zoom across snowy trails instead of rubber tires?",
+    "option1": "Four wooden oars",
+    "option2": "Giant helicopter blades",
+    "option3": "Smooth roller-skate wheels",
+    "option4": "Front steering skis and a wide ribbed rubber track in the back",
+    "ans": 4,
+    "definition": "Snowmobiles glide over deep snowpacks where ordinary wheeled cars would instantly get stuck."
+  },
+  {
+    "question": "What is 'GPS' (Global Positioning System) used for in cars, ships, and airplanes?",
+    "option1": "Using signals from space satellites to pinpoint exact location and guide turn-by-turn navigation",
+    "option2": "Measuring engine oil color",
+    "option3": "Inflating spare tires",
+    "option4": "Heating the car seats in winter",
+    "ans": 1,
+    "definition": "GPS receivers listen to timing signals from orbiting satellites to show your exact spot on digital maps anywhere on Earth."
+  },
+  {
+    "question": "Where does a Bicycle primarily travel?",
+    "option1": "Air & Water",
+    "option2": "Land",
+    "option3": "Water",
+    "option4": "Air",
+    "ans": 2,
+    "definition": "A Bicycle travels on or through Land and is built for eco-friendly exercise, commuting, and fun neighborhood riding."
+  },
+  {
+    "question": "What power source typically moves a Bicycle?",
+    "option1": "Small petrol, CNG, or electric motor",
+    "option2": "Diesel-electric batteries or nuclear reactor",
+    "option3": "Human pedaling power",
+    "option4": "High-torque diesel engine",
+    "ans": 3,
+    "definition": "A Bicycle runs using human pedaling power."
+  },
+  {
+    "question": "Which design feature helps identify a Bicycle?",
+    "option1": "Decks stacked high with colorful rectangular metal containers",
+    "option2": "Small front steering wheels and huge grooved rear tires",
+    "option3": "Rubber tire bumpers around the hull for pushing safely",
+    "option4": "Two wheels, pedals, chain, and handlebars",
+    "ans": 4,
+    "definition": "You can recognize a Bicycle by two wheels, pedals, chain, and handlebars."
+  },
+  {
+    "question": "What is the main job or purpose of a Bicycle?",
+    "option1": "Eco-friendly exercise, commuting, and fun neighborhood riding",
+    "option2": "Exploring calm rivers, coastlines, and rapids up close",
+    "option3": "Carrying passengers nimbly through busy city streets",
+    "option4": "Gliding silently across lakes and seas using wind energy",
+    "ans": 1,
+    "definition": "People rely on a Bicycle for eco-friendly exercise, commuting, and fun neighborhood riding."
+  },
+  {
+    "question": "Where does a Tricycle primarily travel?",
+    "option1": "Water",
+    "option2": "Land",
+    "option3": "Rail",
+    "option4": "Air & Water",
+    "ans": 2,
+    "definition": "A Tricycle travels on or through Land and is built for helping young kids or cargo riders stay steady without tipping."
+  },
+  {
+    "question": "What power source typically moves a Tricycle?",
+    "option1": "Burning liquid or solid fuel mixed with onboard oxidizer",
+    "option2": "Engines blowing air downward and forward propellers",
+    "option3": "Human pedaling power",
+    "option4": "Diesel, natural gas, or electric motor",
+    "ans": 3,
+    "definition": "A Tricycle runs using human pedaling power."
+  },
+  {
+    "question": "Which design feature helps identify a Tricycle?",
+    "option1": "Flashing lights, sirens, stretcher, and medical gear inside",
+    "option2": "Decks stacked high with colorful rectangular metal containers",
+    "option3": "A big main rotor on top and a small tail rotor in back",
+    "option4": "Three wide-spaced wheels for extra balance",
+    "ans": 4,
+    "definition": "You can recognize a Tricycle by three wide-spaced wheels for extra balance."
+  },
+  {
+    "question": "What is the main job or purpose of a Tricycle?",
+    "option1": "Helping young kids or cargo riders stay steady without tipping",
+    "option2": "Rushing paramedics to patients and transporting them to hospitals",
+    "option3": "Fighting fires and performing emergency rescues",
+    "option4": "Flying hundreds of travelers across countries and oceans in hours",
+    "ans": 1,
+    "definition": "People rely on a Tricycle for helping young kids or cargo riders stay steady without tipping."
+  },
+  {
+    "question": "Where does a School Bus primarily travel?",
+    "option1": "Air & Water",
+    "option2": "Land",
+    "option3": "Rail / Aerial",
+    "option4": "Air & Space",
+    "ans": 2,
+    "definition": "A School Bus travels on or through Land and is built for carrying students safely between home and school."
+  },
+  {
+    "question": "What power source typically moves a School Bus?",
+    "option1": "Heavy-duty diesel engine",
+    "option2": "Human paddling with a double-bladed paddle",
+    "option3": "Diesel, natural gas, or electric motor",
+    "option4": "Super-strong compact engines",
+    "ans": 3,
+    "definition": "A School Bus runs using diesel, natural gas, or electric motor."
+  },
+  {
+    "question": "Which design feature helps identify a School Bus?",
+    "option1": "A big main rotor on top and a small tail rotor in back",
+    "option2": "A sleek pointed nose and dedicated welded tracks",
+    "option3": "Decks stacked high with colorful rectangular metal containers",
+    "option4": "Bright yellow paint, flashing red lights, and a fold-out stop sign",
+    "ans": 4,
+    "definition": "You can recognize a School Bus by bright yellow paint, flashing red lights, and a fold-out stop sign."
+  },
+  {
+    "question": "What is the main job or purpose of a School Bus?",
+    "option1": "Carrying students safely between home and school",
+    "option2": "Whisking travelers between cities at over 300 km/h",
+    "option3": "Helping young kids or cargo riders stay steady without tipping",
+    "option4": "Launching satellites, astronauts, and space probes beyond Earth's atmosphere",
+    "ans": 1,
+    "definition": "People rely on a School Bus for carrying students safely between home and school."
+  },
+  {
+    "question": "Where does an Ambulance primarily travel?",
+    "option1": "Air & Water",
+    "option2": "Land",
+    "option3": "Air & Space",
+    "option4": "Water & Land",
+    "ans": 2,
+    "definition": "An Ambulance travels on or through Land and is built for rushing paramedics to patients and transporting them to hospitals."
+  },
+  {
+    "question": "What power source typically moves an Ambulance?",
+    "option1": "Rechargeable battery and electric motor",
+    "option2": "Burning liquid or solid fuel mixed with onboard oxidizer",
+    "option3": "Gasoline or diesel engine",
+    "option4": "Engines blowing air downward and forward propellers",
+    "ans": 3,
+    "definition": "An Ambulance runs using gasoline or diesel engine."
+  },
+  {
+    "question": "Which design feature helps identify an Ambulance?",
+    "option1": "A narrow lightweight hull sitting low to the water",
+    "option2": "Red body, tall extension ladders, water tank, and hoses",
+    "option3": "Tall cylindrical multi-stage boosters that drop away once empty",
+    "option4": "Flashing lights, sirens, stretcher, and medical gear inside",
+    "ans": 4,
+    "definition": "You can recognize an Ambulance by flashing lights, sirens, stretcher, and medical gear inside."
+  },
+  {
+    "question": "What is the main job or purpose of an Ambulance?",
+    "option1": "Rushing paramedics to patients and transporting them to hospitals",
+    "option2": "Helping citizens, directing traffic, and enforcing road safety",
+    "option3": "Pulling plows, seeders, and trailers across farmland",
+    "option4": "Hauling heavy coal, grain, timber, and shipping containers across continents",
+    "ans": 1,
+    "definition": "People rely on an Ambulance for rushing paramedics to patients and transporting them to hospitals."
+  },
+  {
+    "question": "Where does a Fire Engine primarily travel?",
+    "option1": "Rail / Aerial",
+    "option2": "Land",
+    "option3": "Water",
+    "option4": "Air & Water",
+    "ans": 2,
+    "definition": "A Fire Engine travels on or through Land and is built for fighting fires and performing emergency rescues."
+  },
+  {
+    "question": "What power source typically moves a Fire Engine?",
+    "option1": "Overhead electric cable",
+    "option2": "Diesel, natural gas, or electric motor",
+    "option3": "Heavy-duty diesel engine",
+    "option4": "Wind pushing large cloth sails",
+    "ans": 3,
+    "definition": "A Fire Engine runs using heavy-duty diesel engine."
+  },
+  {
+    "question": "Which design feature helps identify a Fire Engine?",
+    "option1": "A long jointed digging arm with a toothed bucket on rotating tracks",
+    "option2": "A sleek pointed nose and dedicated welded tracks",
+    "option3": "Swept wings, pressurized cabin, and landing gear wheels",
+    "option4": "Red body, tall extension ladders, water tank, and hoses",
+    "ans": 4,
+    "definition": "You can recognize a Fire Engine by red body, tall extension ladders, water tank, and hoses."
+  },
+  {
+    "question": "What is the main job or purpose of a Fire Engine?",
+    "option1": "Fighting fires and performing emergency rescues",
+    "option2": "Whisking travelers between cities at over 300 km/h",
+    "option3": "Moving huge crowds quickly underground without road traffic",
+    "option4": "Hovering in place, lifting rescue baskets, and landing on small helipads",
+    "ans": 1,
+    "definition": "People rely on a Fire Engine for fighting fires and performing emergency rescues."
+  },
+  {
+    "question": "Where does a Police Cruiser primarily travel?",
+    "option1": "Water (Underwater)",
+    "option2": "Land",
+    "option3": "Air",
+    "option4": "Rail / Aerial",
+    "ans": 2,
+    "definition": "A Police Cruiser travels on or through Land and is built for helping citizens, directing traffic, and enforcing road safety."
+  },
+  {
+    "question": "What power source typically moves a Police Cruiser?",
+    "option1": "Human pedaling power",
+    "option2": "Human paddling with a double-bladed paddle",
+    "option3": "Gasoline, hybrid, or electric engine",
+    "option4": "Overhead electric cable",
+    "ans": 3,
+    "definition": "A Police Cruiser runs using gasoline, hybrid, or electric engine."
+  },
+  {
+    "question": "Which design feature helps identify a Police Cruiser?",
+    "option1": "Dozens of linked boxcars, flatcars, and tankers",
+    "option2": "A compact three-wheeled cabin open at the sides",
+    "option3": "Steel rails set flush into paved city streets",
+    "option4": "Red and blue roof lights, siren, and patrol radio",
+    "ans": 4,
+    "definition": "You can recognize a Police Cruiser by red and blue roof lights, siren, and patrol radio."
+  },
+  {
+    "question": "What is the main job or purpose of a Police Cruiser?",
+    "option1": "Helping citizens, directing traffic, and enforcing road safety",
+    "option2": "Shuttling travelers and vehicles across rivers, harbors, and bays",
+    "option3": "Climbing steep mountains or hilly city slopes safely",
+    "option4": "Carrying goods across oceans between global ports",
+    "ans": 1,
+    "definition": "People rely on a Police Cruiser for helping citizens, directing traffic, and enforcing road safety."
+  },
+  {
+    "question": "Where does an Excavator primarily travel?",
+    "option1": "Air & Space",
+    "option2": "Land",
+    "option3": "Rail / Aerial",
+    "option4": "Water",
+    "ans": 2,
+    "definition": "An Excavator travels on or through Land and is built for digging deep trenches and foundations at construction sites."
+  },
+  {
+    "question": "What power source typically moves an Excavator?",
+    "option1": "Small petrol, CNG, or electric motor",
+    "option2": "Heavy-duty diesel engine",
+    "option3": "Diesel hydraulic engine",
+    "option4": "Marine diesel or hybrid electric engines",
+    "ans": 3,
+    "definition": "An Excavator runs using diesel hydraulic engine."
+  },
+  {
+    "question": "Which design feature helps identify an Excavator?",
+    "option1": "A sleek pointed nose and dedicated welded tracks",
+    "option2": "Steel rails set flush into paved city streets",
+    "option3": "Three wide-spaced wheels for extra balance",
+    "option4": "A long jointed digging arm with a toothed bucket on rotating tracks",
+    "ans": 4,
+    "definition": "You can recognize an Excavator by a long jointed digging arm with a toothed bucket on rotating tracks."
+  },
+  {
+    "question": "What is the main job or purpose of an Excavator?",
+    "option1": "Digging deep trenches and foundations at construction sites",
+    "option2": "Skimming seamlessly over waves, mudflats, sand, and ice",
+    "option3": "Shuttling travelers and vehicles across rivers, harbors, and bays",
+    "option4": "Drifting peacefully with the wind for scenic sky rides",
+    "ans": 1,
+    "definition": "People rely on an Excavator for digging deep trenches and foundations at construction sites."
+  },
+  {
+    "question": "Where does a Dump Truck primarily travel?",
+    "option1": "Water & Land",
+    "option2": "Land",
+    "option3": "Air & Space",
+    "option4": "Rail / Aerial",
+    "ans": 2,
+    "definition": "A Dump Truck travels on or through Land and is built for hauling and unloading piles of sand, gravel, or rocks."
+  },
+  {
+    "question": "What power source typically moves a Dump Truck?",
+    "option1": "Diesel hydraulic engine",
+    "option2": "Super-strong compact engines",
+    "option3": "Heavy-duty diesel engine",
+    "option4": "Overhead electric power lines",
+    "ans": 3,
+    "definition": "A Dump Truck runs using heavy-duty diesel engine."
+  },
+  {
+    "question": "Which design feature helps identify a Dump Truck?",
+    "option1": "Rubber tire bumpers around the hull for pushing safely",
+    "option2": "Red and blue roof lights, siren, and patrol radio",
+    "option3": "Small front steering wheels and huge grooved rear tires",
+    "option4": "A large open bed that tilts upward at the back",
+    "ans": 4,
+    "definition": "You can recognize a Dump Truck by a large open bed that tilts upward at the back."
+  },
+  {
+    "question": "What is the main job or purpose of a Dump Truck?",
+    "option1": "Hauling and unloading piles of sand, gravel, or rocks",
+    "option2": "Driving cleanly with zero tailpipe exhaust",
+    "option3": "Rushing paramedics to patients and transporting them to hospitals",
+    "option4": "Eco-friendly exercise, commuting, and fun neighborhood riding",
+    "ans": 1,
+    "definition": "People rely on a Dump Truck for hauling and unloading piles of sand, gravel, or rocks."
+  },
+  {
+    "question": "Where does a Farm Tractor primarily travel?",
+    "option1": "Rail",
+    "option2": "Land",
+    "option3": "Water & Land",
+    "option4": "Air",
+    "ans": 2,
+    "definition": "A Farm Tractor travels on or through Land and is built for pulling plows, seeders, and trailers across farmland."
+  },
+  {
+    "question": "What power source typically moves a Farm Tractor?",
+    "option1": "Small petrol, CNG, or electric motor",
+    "option2": "Powerful diesel-electric locomotives",
+    "option3": "High-torque diesel engine",
+    "option4": "Human pedaling power",
+    "ans": 3,
+    "definition": "A Farm Tractor runs using high-torque diesel engine."
+  },
+  {
+    "question": "Which design feature helps identify a Farm Tractor?",
+    "option1": "Decks stacked high with colorful rectangular metal containers",
+    "option2": "Water-filled ballast tanks, steel pressure hull, and periscope",
+    "option3": "Swept wings, pressurized cabin, and landing gear wheels",
+    "option4": "Small front steering wheels and huge grooved rear tires",
+    "ans": 4,
+    "definition": "You can recognize a Farm Tractor by small front steering wheels and huge grooved rear tires."
+  },
+  {
+    "question": "What is the main job or purpose of a Farm Tractor?",
+    "option1": "Pulling plows, seeders, and trailers across farmland",
+    "option2": "Carrying passengers nimbly through busy city streets",
+    "option3": "Digging deep trenches and foundations at construction sites",
+    "option4": "Exploring calm rivers, coastlines, and rapids up close",
+    "ans": 1,
+    "definition": "People rely on a Farm Tractor for pulling plows, seeders, and trailers across farmland."
+  },
+  {
+    "question": "Where does an Auto-Rickshaw primarily travel?",
+    "option1": "Water & Land",
+    "option2": "Land",
+    "option3": "Rail",
+    "option4": "Air & Space",
+    "ans": 2,
+    "definition": "An Auto-Rickshaw travels on or through Land and is built for carrying passengers nimbly through busy city streets."
+  },
+  {
+    "question": "What power source typically moves an Auto-Rickshaw?",
+    "option1": "Diesel, natural gas, or electric motor",
+    "option2": "Human paddling with a double-bladed paddle",
+    "option3": "Small petrol, CNG, or electric motor",
+    "option4": "Powerful diesel-electric locomotives",
+    "ans": 3,
+    "definition": "An Auto-Rickshaw runs using small petrol, CNG, or electric motor."
+  },
+  {
+    "question": "Which design feature helps identify an Auto-Rickshaw?",
+    "option1": "Sliding doors and frequent stations below busy streets",
+    "option2": "Enclosed cabins hanging from thick cables or gripped to street tracks",
+    "option3": "Tall cylindrical multi-stage boosters that drop away once empty",
+    "option4": "A compact three-wheeled cabin open at the sides",
+    "ans": 4,
+    "definition": "You can recognize an Auto-Rickshaw by a compact three-wheeled cabin open at the sides."
+  },
+  {
+    "question": "What is the main job or purpose of an Auto-Rickshaw?",
+    "option1": "Carrying passengers nimbly through busy city streets",
+    "option2": "Exploring calm rivers, coastlines, and rapids up close",
+    "option3": "Drifting peacefully with the wind for scenic sky rides",
+    "option4": "Helping young kids or cargo riders stay steady without tipping",
+    "ans": 1,
+    "definition": "People rely on an Auto-Rickshaw for carrying passengers nimbly through busy city streets."
+  },
+  {
+    "question": "Where does an Electric Car primarily travel?",
+    "option1": "Water & Land",
+    "option2": "Land",
+    "option3": "Air & Space",
+    "option4": "Rail / Aerial",
+    "ans": 2,
+    "definition": "An Electric Car travels on or through Land and is built for driving cleanly with zero tailpipe exhaust."
+  },
+  {
+    "question": "What power source typically moves an Electric Car?",
+    "option1": "Human pedaling power",
+    "option2": "Wind pushing large cloth sails",
+    "option3": "Rechargeable battery and electric motor",
+    "option4": "Heavy-duty diesel engine",
+    "ans": 3,
+    "definition": "An Electric Car runs using rechargeable battery and electric motor."
+  },
+  {
+    "question": "Which design feature helps identify an Electric Car?",
+    "option1": "A flexible black rubber skirt trapping a cushion of air beneath",
+    "option2": "Small front steering wheels and huge grooved rear tires",
+    "option3": "Two wheels, pedals, chain, and handlebars",
+    "option4": "Charging port instead of a gas cap and whisper-quiet ride",
+    "ans": 4,
+    "definition": "You can recognize an Electric Car by charging port instead of a gas cap and whisper-quiet ride."
+  },
+  {
+    "question": "What is the main job or purpose of an Electric Car?",
+    "option1": "Driving cleanly with zero tailpipe exhaust",
+    "option2": "Launching satellites, astronauts, and space probes beyond Earth's atmosphere",
+    "option3": "Carrying passengers nimbly through busy city streets",
+    "option4": "Flying hundreds of travelers across countries and oceans in hours",
+    "ans": 1,
+    "definition": "People rely on an Electric Car for driving cleanly with zero tailpipe exhaust."
+  },
+  {
+    "question": "Where does a Bullet Train primarily travel?",
+    "option1": "Air & Space",
+    "option2": "Rail",
+    "option3": "Rail / Aerial",
+    "option4": "Water & Land",
+    "ans": 2,
+    "definition": "A Bullet Train travels on or through Rail and is built for whisking travelers between cities at over 300 km/h."
+  },
+  {
+    "question": "What power source typically moves a Bullet Train?",
+    "option1": "Powerful diesel-electric locomotives",
+    "option2": "Overhead electric cable",
+    "option3": "Overhead electric power lines",
+    "option4": "Super-strong compact engines",
+    "ans": 3,
+    "definition": "A Bullet Train runs using overhead electric power lines."
+  },
+  {
+    "question": "Which design feature helps identify a Bullet Train?",
+    "option1": "A narrow lightweight hull sitting low to the water",
+    "option2": "Flashing lights, sirens, stretcher, and medical gear inside",
+    "option3": "Three wide-spaced wheels for extra balance",
+    "option4": "A sleek pointed nose and dedicated welded tracks",
+    "ans": 4,
+    "definition": "You can recognize a Bullet Train by a sleek pointed nose and dedicated welded tracks."
+  },
+  {
+    "question": "What is the main job or purpose of a Bullet Train?",
+    "option1": "Whisking travelers between cities at over 300 km/h",
+    "option2": "Guiding massive cargo and cruise ships into tight harbor docks",
+    "option3": "Exploring deep oceans and traveling unseen beneath waves",
+    "option4": "Helping citizens, directing traffic, and enforcing road safety",
+    "ans": 1,
+    "definition": "People rely on a Bullet Train for whisking travelers between cities at over 300 km/h."
+  },
+  {
+    "question": "Where does a Freight Train primarily travel?",
+    "option1": "Air & Water",
+    "option2": "Rail",
+    "option3": "Rail / Aerial",
+    "option4": "Water",
+    "ans": 2,
+    "definition": "A Freight Train travels on or through Rail and is built for hauling heavy coal, grain, timber, and shipping containers across continents."
+  },
+  {
+    "question": "What power source typically moves a Freight Train?",
+    "option1": "Diesel, natural gas, or electric motor",
+    "option2": "Super-strong compact engines",
+    "option3": "Powerful diesel-electric locomotives",
+    "option4": "Propane burners heating air inside a huge nylon envelope",
+    "ans": 3,
+    "definition": "A Freight Train runs using powerful diesel-electric locomotives."
+  },
+  {
+    "question": "Which design feature helps identify a Freight Train?",
+    "option1": "Flashing lights, sirens, stretcher, and medical gear inside",
+    "option2": "Bright yellow paint, flashing red lights, and a fold-out stop sign",
+    "option3": "Swept wings, pressurized cabin, and landing gear wheels",
+    "option4": "Dozens of linked boxcars, flatcars, and tankers",
+    "ans": 4,
+    "definition": "You can recognize a Freight Train by dozens of linked boxcars, flatcars, and tankers."
+  },
+  {
+    "question": "What is the main job or purpose of a Freight Train?",
+    "option1": "Hauling heavy coal, grain, timber, and shipping containers across continents",
+    "option2": "Driving cleanly with zero tailpipe exhaust",
+    "option3": "Climbing steep mountains or hilly city slopes safely",
+    "option4": "Moving huge crowds quickly underground without road traffic",
+    "ans": 1,
+    "definition": "People rely on a Freight Train for hauling heavy coal, grain, timber, and shipping containers across continents."
+  },
+  {
+    "question": "Where does a Subway (Metro) primarily travel?",
+    "option1": "Land",
+    "option2": "Rail",
+    "option3": "Air & Water",
+    "option4": "Water (Underwater)",
+    "ans": 2,
+    "definition": "A Subway (Metro) travels on or through Rail and is built for moving huge crowds quickly underground without road traffic."
+  },
+  {
+    "question": "What power source typically moves a Subway (Metro)?",
+    "option1": "Gasoline, hybrid, or electric engine",
+    "option2": "Moving steel haul cable driven by a stationary motor",
+    "option3": "Electric third rail or overhead wire",
+    "option4": "Engines blowing air downward and forward propellers",
+    "ans": 3,
+    "definition": "A Subway (Metro) runs using electric third rail or overhead wire."
+  },
+  {
+    "question": "Which design feature helps identify a Subway (Metro)?",
+    "option1": "Twin boat-like floats (pontoons) under the fuselage instead of wheels",
+    "option2": "Bright yellow paint, flashing red lights, and a fold-out stop sign",
+    "option3": "Rubber tire bumpers around the hull for pushing safely",
+    "option4": "Sliding doors and frequent stations below busy streets",
+    "ans": 4,
+    "definition": "You can recognize a Subway (Metro) by sliding doors and frequent stations below busy streets."
+  },
+  {
+    "question": "What is the main job or purpose of a Subway (Metro)?",
+    "option1": "Moving huge crowds quickly underground without road traffic",
+    "option2": "Guiding massive cargo and cruise ships into tight harbor docks",
+    "option3": "Whisking travelers between cities at over 300 km/h",
+    "option4": "Skimming seamlessly over waves, mudflats, sand, and ice",
+    "ans": 1,
+    "definition": "People rely on a Subway (Metro) for moving huge crowds quickly underground without road traffic."
+  },
+  {
+    "question": "Where does a Tram (Streetcar) primarily travel?",
+    "option1": "Rail / Aerial",
+    "option2": "Rail",
+    "option3": "Air & Space",
+    "option4": "Air & Water",
+    "ans": 2,
+    "definition": "A Tram (Streetcar) travels on or through Rail and is built for offering quiet, clean neighborhood transit alongside city life."
+  },
+  {
+    "question": "What power source typically moves a Tram (Streetcar)?",
+    "option1": "Moving steel haul cable driven by a stationary motor",
+    "option2": "Heavy-duty diesel engine",
+    "option3": "Overhead electric cable",
+    "option4": "Wind pushing large cloth sails",
+    "ans": 3,
+    "definition": "A Tram (Streetcar) runs using overhead electric cable."
+  },
+  {
+    "question": "Which design feature helps identify a Tram (Streetcar)?",
+    "option1": "A compact three-wheeled cabin open at the sides",
+    "option2": "A sleek pointed nose and dedicated welded tracks",
+    "option3": "A large open bed that tilts upward at the back",
+    "option4": "Steel rails set flush into paved city streets",
+    "ans": 4,
+    "definition": "You can recognize a Tram (Streetcar) by steel rails set flush into paved city streets."
+  },
+  {
+    "question": "What is the main job or purpose of a Tram (Streetcar)?",
+    "option1": "Offering quiet, clean neighborhood transit alongside city life",
+    "option2": "Rushing paramedics to patients and transporting them to hospitals",
+    "option3": "Helping citizens, directing traffic, and enforcing road safety",
+    "option4": "Taking off from and landing on lakes, rivers, and coastal bays",
+    "ans": 1,
+    "definition": "People rely on a Tram (Streetcar) for offering quiet, clean neighborhood transit alongside city life."
+  },
+  {
+    "question": "Where does a Cable Car primarily travel?",
+    "option1": "Water",
+    "option2": "Rail / Aerial",
+    "option3": "Air",
+    "option4": "Water (Underwater)",
+    "ans": 2,
+    "definition": "A Cable Car travels on or through Rail / Aerial and is built for climbing steep mountains or hilly city slopes safely."
+  },
+  {
+    "question": "What power source typically moves a Cable Car?",
+    "option1": "Super-strong compact engines",
+    "option2": "Heavy-duty diesel engine",
+    "option3": "Moving steel haul cable driven by a stationary motor",
+    "option4": "Burning liquid or solid fuel mixed with onboard oxidizer",
+    "ans": 3,
+    "definition": "A Cable Car runs using moving steel haul cable driven by a stationary motor."
+  },
+  {
+    "question": "Which design feature helps identify a Cable Car?",
+    "option1": "Small front steering wheels and huge grooved rear tires",
+    "option2": "Steel rails set flush into paved city streets",
+    "option3": "Tall cylindrical multi-stage boosters that drop away once empty",
+    "option4": "Enclosed cabins hanging from thick cables or gripped to street tracks",
+    "ans": 4,
+    "definition": "You can recognize a Cable Car by enclosed cabins hanging from thick cables or gripped to street tracks."
+  },
+  {
+    "question": "What is the main job or purpose of a Cable Car?",
+    "option1": "Climbing steep mountains or hilly city slopes safely",
+    "option2": "Moving huge crowds quickly underground without road traffic",
+    "option3": "Hauling heavy coal, grain, timber, and shipping containers across continents",
+    "option4": "Launching satellites, astronauts, and space probes beyond Earth's atmosphere",
+    "ans": 1,
+    "definition": "People rely on a Cable Car for climbing steep mountains or hilly city slopes safely."
+  },
+  {
+    "question": "Where does a Cargo Container Ship primarily travel?",
+    "option1": "Water (Underwater)",
+    "option2": "Water",
+    "option3": "Rail",
+    "option4": "Water & Land",
+    "ans": 2,
+    "definition": "A Cargo Container Ship travels on or through Water and is built for carrying goods across oceans between global ports."
+  },
+  {
+    "question": "What power source typically moves a Cargo Container Ship?",
+    "option1": "Human paddling with a double-bladed paddle",
+    "option2": "Propane burners heating air inside a huge nylon envelope",
+    "option3": "Giant marine diesel engines",
+    "option4": "Turboshaft engines spinning overhead rotor blades",
+    "ans": 3,
+    "definition": "A Cargo Container Ship runs using giant marine diesel engines."
+  },
+  {
+    "question": "Which design feature helps identify a Cargo Container Ship?",
+    "option1": "A flexible black rubber skirt trapping a cushion of air beneath",
+    "option2": "Three wide-spaced wheels for extra balance",
+    "option3": "A narrow lightweight hull sitting low to the water",
+    "option4": "Decks stacked high with colorful rectangular metal containers",
+    "ans": 4,
+    "definition": "You can recognize a Cargo Container Ship by decks stacked high with colorful rectangular metal containers."
+  },
+  {
+    "question": "What is the main job or purpose of a Cargo Container Ship?",
+    "option1": "Carrying goods across oceans between global ports",
+    "option2": "Helping young kids or cargo riders stay steady without tipping",
+    "option3": "Exploring calm rivers, coastlines, and rapids up close",
+    "option4": "Moving huge crowds quickly underground without road traffic",
+    "ans": 1,
+    "definition": "People rely on a Cargo Container Ship for carrying goods across oceans between global ports."
+  },
+  {
+    "question": "Where does a Submarine primarily travel?",
+    "option1": "Rail / Aerial",
+    "option2": "Water (Underwater)",
+    "option3": "Air & Space",
+    "option4": "Air & Water",
+    "ans": 2,
+    "definition": "A Submarine travels on or through Water (Underwater) and is built for exploring deep oceans and traveling unseen beneath waves."
+  },
+  {
+    "question": "What power source typically moves a Submarine?",
+    "option1": "Turboshaft engines spinning overhead rotor blades",
+    "option2": "Small petrol, CNG, or electric motor",
+    "option3": "Diesel-electric batteries or nuclear reactor",
+    "option4": "Human paddling with a double-bladed paddle",
+    "ans": 3,
+    "definition": "A Submarine runs using diesel-electric batteries or nuclear reactor."
+  },
+  {
+    "question": "Which design feature helps identify a Submarine?",
+    "option1": "Twin boat-like floats (pontoons) under the fuselage instead of wheels",
+    "option2": "Flashing lights, sirens, stretcher, and medical gear inside",
+    "option3": "Dozens of linked boxcars, flatcars, and tankers",
+    "option4": "Water-filled ballast tanks, steel pressure hull, and periscope",
+    "ans": 4,
+    "definition": "You can recognize a Submarine by water-filled ballast tanks, steel pressure hull, and periscope."
+  },
+  {
+    "question": "What is the main job or purpose of a Submarine?",
+    "option1": "Exploring deep oceans and traveling unseen beneath waves",
+    "option2": "Hauling and unloading piles of sand, gravel, or rocks",
+    "option3": "Carrying goods across oceans between global ports",
+    "option4": "Eco-friendly exercise, commuting, and fun neighborhood riding",
+    "ans": 1,
+    "definition": "People rely on a Submarine for exploring deep oceans and traveling unseen beneath waves."
+  },
+  {
+    "question": "Where does a Sailboat primarily travel?",
+    "option1": "Air",
+    "option2": "Water",
+    "option3": "Rail / Aerial",
+    "option4": "Rail",
+    "ans": 2,
+    "definition": "A Sailboat travels on or through Water and is built for gliding silently across lakes and seas using wind energy."
+  },
+  {
+    "question": "What power source typically moves a Sailboat?",
+    "option1": "Human paddling with a double-bladed paddle",
+    "option2": "Giant marine diesel engines",
+    "option3": "Wind pushing large cloth sails",
+    "option4": "Propeller engines",
+    "ans": 3,
+    "definition": "A Sailboat runs using wind pushing large cloth sails."
+  },
+  {
+    "question": "Which design feature helps identify a Sailboat?",
+    "option1": "Red body, tall extension ladders, water tank, and hoses",
+    "option2": "Water-filled ballast tanks, steel pressure hull, and periscope",
+    "option3": "Small front steering wheels and huge grooved rear tires",
+    "option4": "Tall mast, boom, keel underneath, and steering rudder",
+    "ans": 4,
+    "definition": "You can recognize a Sailboat by tall mast, boom, keel underneath, and steering rudder."
+  },
+  {
+    "question": "What is the main job or purpose of a Sailboat?",
+    "option1": "Gliding silently across lakes and seas using wind energy",
+    "option2": "Taking off from and landing on lakes, rivers, and coastal bays",
+    "option3": "Exploring deep oceans and traveling unseen beneath waves",
+    "option4": "Pulling plows, seeders, and trailers across farmland",
+    "ans": 1,
+    "definition": "People rely on a Sailboat for gliding silently across lakes and seas using wind energy."
+  },
+  {
+    "question": "Where does a Ferry primarily travel?",
+    "option1": "Water (Underwater)",
+    "option2": "Water",
+    "option3": "Air & Space",
+    "option4": "Air",
+    "ans": 2,
+    "definition": "A Ferry travels on or through Water and is built for shuttling travelers and vehicles across rivers, harbors, and bays."
+  },
+  {
+    "question": "What power source typically moves a Ferry?",
+    "option1": "Human pedaling power",
+    "option2": "Diesel-electric batteries or nuclear reactor",
+    "option3": "Marine diesel or hybrid electric engines",
+    "option4": "Human paddling with a double-bladed paddle",
+    "ans": 3,
+    "definition": "A Ferry runs using marine diesel or hybrid electric engines."
+  },
+  {
+    "question": "Which design feature helps identify a Ferry?",
+    "option1": "Charging port instead of a gas cap and whisper-quiet ride",
+    "option2": "Two wheels, pedals, chain, and handlebars",
+    "option3": "A sleek pointed nose and dedicated welded tracks",
+    "option4": "Wide ramps at the bow or stern so cars and people drive right aboard",
+    "ans": 4,
+    "definition": "You can recognize a Ferry by wide ramps at the bow or stern so cars and people drive right aboard."
+  },
+  {
+    "question": "What is the main job or purpose of a Ferry?",
+    "option1": "Shuttling travelers and vehicles across rivers, harbors, and bays",
+    "option2": "Pulling plows, seeders, and trailers across farmland",
+    "option3": "Carrying students safely between home and school",
+    "option4": "Moving huge crowds quickly underground without road traffic",
+    "ans": 1,
+    "definition": "People rely on a Ferry for shuttling travelers and vehicles across rivers, harbors, and bays."
+  },
+  {
+    "question": "Where does a Tugboat primarily travel?",
+    "option1": "Land",
+    "option2": "Water",
+    "option3": "Water & Land",
+    "option4": "Rail / Aerial",
+    "ans": 2,
+    "definition": "A Tugboat travels on or through Water and is built for guiding massive cargo and cruise ships into tight harbor docks."
+  },
+  {
+    "question": "What power source typically moves a Tugboat?",
+    "option1": "Diesel-electric batteries or nuclear reactor",
+    "option2": "Engines blowing air downward and forward propellers",
+    "option3": "Super-strong compact engines",
+    "option4": "Turboshaft engines spinning overhead rotor blades",
+    "ans": 3,
+    "definition": "A Tugboat runs using super-strong compact engines."
+  },
+  {
+    "question": "Which design feature helps identify a Tugboat?",
+    "option1": "Red and blue roof lights, siren, and patrol radio",
+    "option2": "A woven wicker basket hanging beneath a colorful teardrop envelope",
+    "option3": "Twin boat-like floats (pontoons) under the fuselage instead of wheels",
+    "option4": "Rubber tire bumpers around the hull for pushing safely",
+    "ans": 4,
+    "definition": "You can recognize a Tugboat by rubber tire bumpers around the hull for pushing safely."
+  },
+  {
+    "question": "What is the main job or purpose of a Tugboat?",
+    "option1": "Guiding massive cargo and cruise ships into tight harbor docks",
+    "option2": "Whisking travelers between cities at over 300 km/h",
+    "option3": "Climbing steep mountains or hilly city slopes safely",
+    "option4": "Gliding silently across lakes and seas using wind energy",
+    "ans": 1,
+    "definition": "People rely on a Tugboat for guiding massive cargo and cruise ships into tight harbor docks."
+  },
+  {
+    "question": "Where does a Hovercraft primarily travel?",
+    "option1": "Water (Underwater)",
+    "option2": "Water & Land",
+    "option3": "Water",
+    "option4": "Land",
+    "ans": 2,
+    "definition": "A Hovercraft travels on or through Water & Land and is built for skimming seamlessly over waves, mudflats, sand, and ice."
+  },
+  {
+    "question": "What power source typically moves a Hovercraft?",
+    "option1": "Marine diesel or hybrid electric engines",
+    "option2": "Wind pushing large cloth sails",
+    "option3": "Engines blowing air downward and forward propellers",
+    "option4": "Gasoline, hybrid, or electric engine",
+    "ans": 3,
+    "definition": "A Hovercraft runs using engines blowing air downward and forward propellers."
+  },
+  {
+    "question": "Which design feature helps identify a Hovercraft?",
+    "option1": "A sleek pointed nose and dedicated welded tracks",
+    "option2": "Tall mast, boom, keel underneath, and steering rudder",
+    "option3": "Swept wings, pressurized cabin, and landing gear wheels",
+    "option4": "A flexible black rubber skirt trapping a cushion of air beneath",
+    "ans": 4,
+    "definition": "You can recognize a Hovercraft by a flexible black rubber skirt trapping a cushion of air beneath."
+  },
+  {
+    "question": "What is the main job or purpose of a Hovercraft?",
+    "option1": "Skimming seamlessly over waves, mudflats, sand, and ice",
+    "option2": "Guiding massive cargo and cruise ships into tight harbor docks",
+    "option3": "Eco-friendly exercise, commuting, and fun neighborhood riding",
+    "option4": "Carrying goods across oceans between global ports",
+    "ans": 1,
+    "definition": "People rely on a Hovercraft for skimming seamlessly over waves, mudflats, sand, and ice."
+  },
+  {
+    "question": "Where does a Kayak primarily travel?",
+    "option1": "Rail",
+    "option2": "Water",
+    "option3": "Rail / Aerial",
+    "option4": "Air & Space",
+    "ans": 2,
+    "definition": "A Kayak travels on or through Water and is built for exploring calm rivers, coastlines, and rapids up close."
+  },
+  {
+    "question": "What power source typically moves a Kayak?",
+    "option1": "Diesel, natural gas, or electric motor",
+    "option2": "Propeller engines",
+    "option3": "Human paddling with a double-bladed paddle",
+    "option4": "Moving steel haul cable driven by a stationary motor",
+    "ans": 3,
+    "definition": "A Kayak runs using human paddling with a double-bladed paddle."
+  },
+  {
+    "question": "Which design feature helps identify a Kayak?",
+    "option1": "Red body, tall extension ladders, water tank, and hoses",
+    "option2": "Wide ramps at the bow or stern so cars and people drive right aboard",
+    "option3": "A compact three-wheeled cabin open at the sides",
+    "option4": "A narrow lightweight hull sitting low to the water",
+    "ans": 4,
+    "definition": "You can recognize a Kayak by a narrow lightweight hull sitting low to the water."
+  },
+  {
+    "question": "What is the main job or purpose of a Kayak?",
+    "option1": "Exploring calm rivers, coastlines, and rapids up close",
+    "option2": "Driving cleanly with zero tailpipe exhaust",
+    "option3": "Gliding silently across lakes and seas using wind energy",
+    "option4": "Moving huge crowds quickly underground without road traffic",
+    "ans": 1,
+    "definition": "People rely on a Kayak for exploring calm rivers, coastlines, and rapids up close."
+  },
+  {
+    "question": "Where does a Passenger Jetliner primarily travel?",
+    "option1": "Water",
+    "option2": "Air",
+    "option3": "Water & Land",
+    "option4": "Rail",
+    "ans": 2,
+    "definition": "A Passenger Jetliner travels on or through Air and is built for flying hundreds of travelers across countries and oceans in hours."
+  },
+  {
+    "question": "What power source typically moves a Passenger Jetliner?",
+    "option1": "Gasoline, hybrid, or electric engine",
+    "option2": "Moving steel haul cable driven by a stationary motor",
+    "option3": "Jet turbine engines burning aviation fuel",
+    "option4": "Super-strong compact engines",
+    "ans": 3,
+    "definition": "A Passenger Jetliner runs using jet turbine engines burning aviation fuel."
+  },
+  {
+    "question": "Which design feature helps identify a Passenger Jetliner?",
+    "option1": "Dozens of linked boxcars, flatcars, and tankers",
+    "option2": "Twin boat-like floats (pontoons) under the fuselage instead of wheels",
+    "option3": "Two wheels, pedals, chain, and handlebars",
+    "option4": "Swept wings, pressurized cabin, and landing gear wheels",
+    "ans": 4,
+    "definition": "You can recognize a Passenger Jetliner by swept wings, pressurized cabin, and landing gear wheels."
+  },
+  {
+    "question": "What is the main job or purpose of a Passenger Jetliner?",
+    "option1": "Flying hundreds of travelers across countries and oceans in hours",
+    "option2": "Pulling plows, seeders, and trailers across farmland",
+    "option3": "Skimming seamlessly over waves, mudflats, sand, and ice",
+    "option4": "Hauling heavy coal, grain, timber, and shipping containers across continents",
+    "ans": 1,
+    "definition": "People rely on a Passenger Jetliner for flying hundreds of travelers across countries and oceans in hours."
+  },
+  {
+    "question": "Where does a Helicopter primarily travel?",
+    "option1": "Rail / Aerial",
+    "option2": "Air",
+    "option3": "Rail",
+    "option4": "Water",
+    "ans": 2,
+    "definition": "A Helicopter travels on or through Air and is built for hovering in place, lifting rescue baskets, and landing on small helipads."
+  },
+  {
+    "question": "What power source typically moves a Helicopter?",
+    "option1": "Overhead electric power lines",
+    "option2": "Electric third rail or overhead wire",
+    "option3": "Turboshaft engines spinning overhead rotor blades",
+    "option4": "Diesel, natural gas, or electric motor",
+    "ans": 3,
+    "definition": "A Helicopter runs using turboshaft engines spinning overhead rotor blades."
+  },
+  {
+    "question": "Which design feature helps identify a Helicopter?",
+    "option1": "A compact three-wheeled cabin open at the sides",
+    "option2": "Tall cylindrical multi-stage boosters that drop away once empty",
+    "option3": "Steel rails set flush into paved city streets",
+    "option4": "A big main rotor on top and a small tail rotor in back",
+    "ans": 4,
+    "definition": "You can recognize a Helicopter by a big main rotor on top and a small tail rotor in back."
+  },
+  {
+    "question": "What is the main job or purpose of a Helicopter?",
+    "option1": "Hovering in place, lifting rescue baskets, and landing on small helipads",
+    "option2": "Rushing paramedics to patients and transporting them to hospitals",
+    "option3": "Offering quiet, clean neighborhood transit alongside city life",
+    "option4": "Hauling and unloading piles of sand, gravel, or rocks",
+    "ans": 1,
+    "definition": "People rely on a Helicopter for hovering in place, lifting rescue baskets, and landing on small helipads."
+  },
+  {
+    "question": "Where does a Hot Air Balloon primarily travel?",
+    "option1": "Air & Water",
+    "option2": "Air",
+    "option3": "Land",
+    "option4": "Rail",
+    "ans": 2,
+    "definition": "A Hot Air Balloon travels on or through Air and is built for drifting peacefully with the wind for scenic sky rides."
+  },
+  {
+    "question": "What power source typically moves a Hot Air Balloon?",
+    "option1": "Super-strong compact engines",
+    "option2": "Small petrol, CNG, or electric motor",
+    "option3": "Propane burners heating air inside a huge nylon envelope",
+    "option4": "Human paddling with a double-bladed paddle",
+    "ans": 3,
+    "definition": "A Hot Air Balloon runs using propane burners heating air inside a huge nylon envelope."
+  },
+  {
+    "question": "Which design feature helps identify a Hot Air Balloon?",
+    "option1": "Tall mast, boom, keel underneath, and steering rudder",
+    "option2": "Rubber tire bumpers around the hull for pushing safely",
+    "option3": "Bright yellow paint, flashing red lights, and a fold-out stop sign",
+    "option4": "A woven wicker basket hanging beneath a colorful teardrop envelope",
+    "ans": 4,
+    "definition": "You can recognize a Hot Air Balloon by a woven wicker basket hanging beneath a colorful teardrop envelope."
+  },
+  {
+    "question": "What is the main job or purpose of a Hot Air Balloon?",
+    "option1": "Drifting peacefully with the wind for scenic sky rides",
+    "option2": "Guiding massive cargo and cruise ships into tight harbor docks",
+    "option3": "Hauling and unloading piles of sand, gravel, or rocks",
+    "option4": "Exploring calm rivers, coastlines, and rapids up close",
+    "ans": 1,
+    "definition": "People rely on a Hot Air Balloon for drifting peacefully with the wind for scenic sky rides."
+  },
+  {
+    "question": "Where does a Seaplane primarily travel?",
+    "option1": "Rail / Aerial",
+    "option2": "Air & Water",
+    "option3": "Water",
+    "option4": "Air & Space",
+    "ans": 2,
+    "definition": "A Seaplane travels on or through Air & Water and is built for taking off from and landing on lakes, rivers, and coastal bays."
+  },
+  {
+    "question": "What power source typically moves a Seaplane?",
+    "option1": "Burning liquid or solid fuel mixed with onboard oxidizer",
+    "option2": "Overhead electric cable",
+    "option3": "Propeller engines",
+    "option4": "Human pedaling power",
+    "ans": 3,
+    "definition": "A Seaplane runs using propeller engines."
+  },
+  {
+    "question": "Which design feature helps identify a Seaplane?",
+    "option1": "Steel rails set flush into paved city streets",
+    "option2": "Red and blue roof lights, siren, and patrol radio",
+    "option3": "Bright yellow paint, flashing red lights, and a fold-out stop sign",
+    "option4": "Twin boat-like floats (pontoons) under the fuselage instead of wheels",
+    "ans": 4,
+    "definition": "You can recognize a Seaplane by twin boat-like floats (pontoons) under the fuselage instead of wheels."
+  },
+  {
+    "question": "What is the main job or purpose of a Seaplane?",
+    "option1": "Taking off from and landing on lakes, rivers, and coastal bays",
+    "option2": "Eco-friendly exercise, commuting, and fun neighborhood riding",
+    "option3": "Whisking travelers between cities at over 300 km/h",
+    "option4": "Shuttling travelers and vehicles across rivers, harbors, and bays",
+    "ans": 1,
+    "definition": "People rely on a Seaplane for taking off from and landing on lakes, rivers, and coastal bays."
+  },
+  {
+    "question": "Where does a Space Rocket primarily travel?",
+    "option1": "Land",
+    "option2": "Air & Space",
+    "option3": "Rail / Aerial",
+    "option4": "Air & Water",
+    "ans": 2,
+    "definition": "A Space Rocket travels on or through Air & Space and is built for launching satellites, astronauts, and space probes beyond Earth's atmosphere."
+  },
+  {
+    "question": "What power source typically moves a Space Rocket?",
+    "option1": "Small petrol, CNG, or electric motor",
+    "option2": "High-torque diesel engine",
+    "option3": "Burning liquid or solid fuel mixed with onboard oxidizer",
+    "option4": "Propane burners heating air inside a huge nylon envelope",
+    "ans": 3,
+    "definition": "A Space Rocket runs using burning liquid or solid fuel mixed with onboard oxidizer."
+  },
+  {
+    "question": "Which design feature helps identify a Space Rocket?",
+    "option1": "Rubber tire bumpers around the hull for pushing safely",
+    "option2": "Dozens of linked boxcars, flatcars, and tankers",
+    "option3": "Sliding doors and frequent stations below busy streets",
+    "option4": "Tall cylindrical multi-stage boosters that drop away once empty",
+    "ans": 4,
+    "definition": "You can recognize a Space Rocket by tall cylindrical multi-stage boosters that drop away once empty."
+  },
+  {
+    "question": "What is the main job or purpose of a Space Rocket?",
+    "option1": "Launching satellites, astronauts, and space probes beyond Earth's atmosphere",
+    "option2": "Rushing paramedics to patients and transporting them to hospitals",
+    "option3": "Digging deep trenches and foundations at construction sites",
+    "option4": "Skimming seamlessly over waves, mudflats, sand, and ice",
+    "ans": 1,
+    "definition": "People rely on a Space Rocket for launching satellites, astronauts, and space probes beyond Earth's atmosphere."
+  },
+  {
+    "question": "In transportation safety, what does \"Red Octagon Sign\" mean or do?",
+    "option1": "PROHIBITED—do NOT do the action shown (such as No U-Turn or No Parking)",
+    "option2": "STOP completely behind the line and look all ways before proceeding",
+    "option3": "A tall coastal tower flashing bright beams to warn ships away from rocky shores",
+    "option4": "The round wheel drivers turn to angle the front tires left or right",
+    "ans": 2,
+    "definition": "Red Octagon Sign (traffic sign): STOP completely behind the line and look all ways before proceeding."
+  },
+  {
+    "question": "Which traffic sign serves this role: \"STOP completely behind the line and look all ways before proceeding\"?",
+    "option1": "Orange Diamond Sign",
+    "option2": "Seatbelt",
+    "option3": "Red Octagon Sign",
+    "option4": "Rearview Mirror",
+    "ans": 3,
+    "definition": "The Red Octagon Sign is an important traffic sign because it means: STOP completely behind the line and look all ways before proceeding."
+  },
+  {
+    "question": "In transportation safety, what does \"Downward Triangle Sign\" mean or do?",
+    "option1": "A buoyant vest worn on boats to keep swimmers floating safely head-up in water",
+    "option2": "Bright front lamps illuminating the road at night, in tunnels, or in fog",
+    "option3": "PROHIBITED—do NOT do the action shown (such as No U-Turn or No Parking)",
+    "option4": "YIELD—slow down and let oncoming traffic or pedestrians pass first",
+    "ans": 4,
+    "definition": "Downward Triangle Sign (traffic sign): YIELD—slow down and let oncoming traffic or pedestrians pass first."
+  },
+  {
+    "question": "Which traffic sign serves this role: \"YIELD—slow down and let oncoming traffic or pedestrians pass first\"?",
+    "option1": "Downward Triangle Sign",
+    "option2": "Airbag",
+    "option3": "Lighthouse",
+    "option4": "Red Octagon Sign",
+    "ans": 1,
+    "definition": "The Downward Triangle Sign is an important traffic sign because it means: YIELD—slow down and let oncoming traffic or pedestrians pass first."
+  },
+  {
+    "question": "In transportation safety, what does \"Red Circle with Slash\" mean or do?",
+    "option1": "REGULATORY SPEED LIMIT—shows the maximum legal safe speed in good conditions",
+    "option2": "PROHIBITED—do NOT do the action shown (such as No U-Turn or No Parking)",
+    "option3": "Springs and dampers that smooth out bumps and potholes for a steady ride",
+    "option4": "Flashing amber lights showing other drivers you plan to turn left or right",
+    "ans": 2,
+    "definition": "Red Circle with Slash (traffic sign): PROHIBITED—do NOT do the action shown (such as No U-Turn or No Parking)."
+  },
+  {
+    "question": "Which traffic sign serves this role: \"PROHIBITED—do NOT do the action shown (such as No U-Turn or No Parking)\"?",
+    "option1": "Tire Treads",
+    "option2": "Orange Diamond Sign",
+    "option3": "Red Circle with Slash",
+    "option4": "Red Octagon Sign",
+    "ans": 3,
+    "definition": "The Red Circle with Slash is an important traffic sign because it means: PROHIBITED—do NOT do the action shown (such as No U-Turn or No Parking)."
+  },
+  {
+    "question": "In transportation safety, what does \"Yellow Diamond Sign\" mean or do?",
+    "option1": "Bright front lamps illuminating the road at night, in tunnels, or in fog",
+    "option2": "STOP completely behind the line and look all ways before proceeding",
+    "option3": "YIELD—slow down and let oncoming traffic or pedestrians pass first",
+    "option4": "WARNING—alerts drivers to hazards ahead like sharp curves, deer, or slippery roads",
+    "ans": 4,
+    "definition": "Yellow Diamond Sign (traffic sign): WARNING—alerts drivers to hazards ahead like sharp curves, deer, or slippery roads."
+  },
+  {
+    "question": "Which traffic sign serves this role: \"WARNING—alerts drivers to hazards ahead like sharp curves, deer, or slippery roads\"?",
+    "option1": "Yellow Diamond Sign",
+    "option2": "Red Octagon Sign",
+    "option3": "Five-Sided (Pentagon) School Sign",
+    "option4": "Orange Diamond Sign",
+    "ans": 1,
+    "definition": "The Yellow Diamond Sign is an important traffic sign because it means: WARNING—alerts drivers to hazards ahead like sharp curves, deer, or slippery roads."
+  },
+  {
+    "question": "In transportation safety, what does \"Five-Sided (Pentagon) School Sign\" mean or do?",
+    "option1": "A bright floating marker anchored in waterways to show safe shipping channels",
+    "option2": "SCHOOL ZONE—slow down and watch carefully for children crossing",
+    "option3": "CONSTRUCTION ZONE—road work ahead, slow down and watch for workers",
+    "option4": "The rear pipe on fuel-burning cars that vents combustion gases away from the cabin",
+    "ans": 2,
+    "definition": "Five-Sided (Pentagon) School Sign (traffic sign): SCHOOL ZONE—slow down and watch carefully for children crossing."
+  },
+  {
+    "question": "Which traffic sign serves this role: \"SCHOOL ZONE—slow down and watch carefully for children crossing\"?",
+    "option1": "Red Circle with Slash",
+    "option2": "Suspension Shock Absorbers",
+    "option3": "Five-Sided (Pentagon) School Sign",
+    "option4": "Tire Treads",
+    "ans": 3,
+    "definition": "The Five-Sided (Pentagon) School Sign is an important traffic sign because it means: SCHOOL ZONE—slow down and watch carefully for children crossing."
+  },
+  {
+    "question": "In transportation safety, what does \"White X-Shaped Crossbuck Sign\" mean or do?",
+    "option1": "A tall coastal tower flashing bright beams to warn ships away from rocky shores",
+    "option2": "The rear pipe on fuel-burning cars that vents combustion gases away from the cabin",
+    "option3": "Flashing amber lights showing other drivers you plan to turn left or right",
+    "option4": "RAILROAD CROSSING—look and listen carefully for trains before crossing tracks",
+    "ans": 4,
+    "definition": "White X-Shaped Crossbuck Sign (traffic sign): RAILROAD CROSSING—look and listen carefully for trains before crossing tracks."
+  },
+  {
+    "question": "Which traffic sign serves this role: \"RAILROAD CROSSING—look and listen carefully for trains before crossing tracks\"?",
+    "option1": "White X-Shaped Crossbuck Sign",
+    "option2": "Black Box (Flight Recorder)",
+    "option3": "Downward Triangle Sign",
+    "option4": "Steering Wheel",
+    "ans": 1,
+    "definition": "The White X-Shaped Crossbuck Sign is an important traffic sign because it means: RAILROAD CROSSING—look and listen carefully for trains before crossing tracks."
+  },
+  {
+    "question": "In transportation safety, what does \"White Rectangle with Black Numbers\" mean or do?",
+    "option1": "Bright front lamps illuminating the road at night, in tunnels, or in fog",
+    "option2": "REGULATORY SPEED LIMIT—shows the maximum legal safe speed in good conditions",
+    "option3": "Deep rubber grooves around tires that channel water away and grip the road",
+    "option4": "A foam-lined hard shell protecting a rider's skull and brain in falls",
+    "ans": 2,
+    "definition": "White Rectangle with Black Numbers (traffic sign): REGULATORY SPEED LIMIT—shows the maximum legal safe speed in good conditions."
+  },
+  {
+    "question": "Which traffic sign serves this role: \"REGULATORY SPEED LIMIT—shows the maximum legal safe speed in good conditions\"?",
+    "option1": "Lighthouse",
+    "option2": "Black Box (Flight Recorder)",
+    "option3": "White Rectangle with Black Numbers",
+    "option4": "Suspension Shock Absorbers",
+    "ans": 3,
+    "definition": "The White Rectangle with Black Numbers is an important traffic sign because it means: REGULATORY SPEED LIMIT—shows the maximum legal safe speed in good conditions."
+  },
+  {
+    "question": "In transportation safety, what does \"Orange Diamond Sign\" mean or do?",
+    "option1": "Deep rubber grooves around tires that channel water away and grip the road",
+    "option2": "The foot pedal drivers press to slow down and stop the vehicle",
+    "option3": "Strong retractable wheels beneath an airplane that absorb touchdown impact",
+    "option4": "CONSTRUCTION ZONE—road work ahead, slow down and watch for workers",
+    "ans": 4,
+    "definition": "Orange Diamond Sign (traffic sign): CONSTRUCTION ZONE—road work ahead, slow down and watch for workers."
+  },
+  {
+    "question": "Which traffic sign serves this role: \"CONSTRUCTION ZONE—road work ahead, slow down and watch for workers\"?",
+    "option1": "Orange Diamond Sign",
+    "option2": "Downward Triangle Sign",
+    "option3": "Airbag",
+    "option4": "Steering Wheel",
+    "ans": 1,
+    "definition": "The Orange Diamond Sign is an important traffic sign because it means: CONSTRUCTION ZONE—road work ahead, slow down and watch for workers."
+  },
+  {
+    "question": "In transportation safety, what does \"Seatbelt\" mean or do?",
+    "option1": "Deep rubber grooves around tires that channel water away and grip the road",
+    "option2": "A strong lap-and-shoulder strap keeping riders safely anchored in a crash",
+    "option3": "REGULATORY SPEED LIMIT—shows the maximum legal safe speed in good conditions",
+    "option4": "RAILROAD CROSSING—look and listen carefully for trains before crossing tracks",
+    "ans": 2,
+    "definition": "Seatbelt (safety feature): A strong lap-and-shoulder strap keeping riders safely anchored in a crash."
+  },
+  {
+    "question": "Which safety feature serves this role: \"A strong lap-and-shoulder strap keeping riders safely anchored in a crash\"?",
+    "option1": "Suspension Shock Absorbers",
+    "option2": "Downward Triangle Sign",
+    "option3": "Seatbelt",
+    "option4": "White X-Shaped Crossbuck Sign",
+    "ans": 3,
+    "definition": "The Seatbelt is an important safety feature because it means: A strong lap-and-shoulder strap keeping riders safely anchored in a crash."
+  },
+  {
+    "question": "In transportation safety, what does \"Airbag\" mean or do?",
+    "option1": "Bright front lamps illuminating the road at night, in tunnels, or in fog",
+    "option2": "The round wheel drivers turn to angle the front tires left or right",
+    "option3": "The foot pedal drivers press to slow down and stop the vehicle",
+    "option4": "A hidden fabric cushion that inflates in a split second during impact",
+    "ans": 4,
+    "definition": "Airbag (safety feature): A hidden fabric cushion that inflates in a split second during impact."
+  },
+  {
+    "question": "Which safety feature serves this role: \"A hidden fabric cushion that inflates in a split second during impact\"?",
+    "option1": "Airbag",
+    "option2": "Lighthouse",
+    "option3": "Yellow Diamond Sign",
+    "option4": "White X-Shaped Crossbuck Sign",
+    "ans": 1,
+    "definition": "The Airbag is an important safety feature because it means: A hidden fabric cushion that inflates in a split second during impact."
+  },
+  {
+    "question": "In transportation safety, what does \"Bicycle Helmet\" mean or do?",
+    "option1": "SCHOOL ZONE—slow down and watch carefully for children crossing",
+    "option2": "A foam-lined hard shell protecting a rider's skull and brain in falls",
+    "option3": "Deep rubber grooves around tires that channel water away and grip the road",
+    "option4": "A bright floating marker anchored in waterways to show safe shipping channels",
+    "ans": 2,
+    "definition": "Bicycle Helmet (safety feature): A foam-lined hard shell protecting a rider's skull and brain in falls."
+  },
+  {
+    "question": "Which safety feature serves this role: \"A foam-lined hard shell protecting a rider's skull and brain in falls\"?",
+    "option1": "Five-Sided (Pentagon) School Sign",
+    "option2": "Orange Diamond Sign",
+    "option3": "Bicycle Helmet",
+    "option4": "White X-Shaped Crossbuck Sign",
+    "ans": 3,
+    "definition": "The Bicycle Helmet is an important safety feature because it means: A foam-lined hard shell protecting a rider's skull and brain in falls."
+  },
+  {
+    "question": "In transportation safety, what does \"Rearview Mirror\" mean or do?",
+    "option1": "A bright floating marker anchored in waterways to show safe shipping channels",
+    "option2": "Springs and dampers that smooth out bumps and potholes for a steady ride",
+    "option3": "YIELD—slow down and let oncoming traffic or pedestrians pass first",
+    "option4": "An angled mirror letting the driver see cars and hazards behind the vehicle",
+    "ans": 4,
+    "definition": "Rearview Mirror (vehicle part): An angled mirror letting the driver see cars and hazards behind the vehicle."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"An angled mirror letting the driver see cars and hazards behind the vehicle\"?",
+    "option1": "Rearview Mirror",
+    "option2": "Brake Pedal",
+    "option3": "Turn Signal (Blinker)",
+    "option4": "Red Circle with Slash",
+    "ans": 1,
+    "definition": "The Rearview Mirror is an important vehicle part because it means: An angled mirror letting the driver see cars and hazards behind the vehicle."
+  },
+  {
+    "question": "In transportation safety, what does \"Turn Signal (Blinker)\" mean or do?",
+    "option1": "A tall coastal tower flashing bright beams to warn ships away from rocky shores",
+    "option2": "Flashing amber lights showing other drivers you plan to turn left or right",
+    "option3": "A hidden fabric cushion that inflates in a split second during impact",
+    "option4": "Springs and dampers that smooth out bumps and potholes for a steady ride",
+    "ans": 2,
+    "definition": "Turn Signal (Blinker) (vehicle part): Flashing amber lights showing other drivers you plan to turn left or right."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"Flashing amber lights showing other drivers you plan to turn left or right\"?",
+    "option1": "Bicycle Helmet",
+    "option2": "Red Circle with Slash",
+    "option3": "Turn Signal (Blinker)",
+    "option4": "Exhaust Pipe (Tailpipe)",
+    "ans": 3,
+    "definition": "The Turn Signal (Blinker) is an important vehicle part because it means: Flashing amber lights showing other drivers you plan to turn left or right."
+  },
+  {
+    "question": "In transportation safety, what does \"Headlights\" mean or do?",
+    "option1": "A bright floating marker anchored in waterways to show safe shipping channels",
+    "option2": "Strong retractable wheels beneath an airplane that absorb touchdown impact",
+    "option3": "Flashing amber lights showing other drivers you plan to turn left or right",
+    "option4": "Bright front lamps illuminating the road at night, in tunnels, or in fog",
+    "ans": 4,
+    "definition": "Headlights (vehicle part): Bright front lamps illuminating the road at night, in tunnels, or in fog."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"Bright front lamps illuminating the road at night, in tunnels, or in fog\"?",
+    "option1": "Headlights",
+    "option2": "Red Circle with Slash",
+    "option3": "Bicycle Helmet",
+    "option4": "Rearview Mirror",
+    "ans": 1,
+    "definition": "The Headlights is an important vehicle part because it means: Bright front lamps illuminating the road at night, in tunnels, or in fog."
+  },
+  {
+    "question": "In transportation safety, what does \"Steering Wheel\" mean or do?",
+    "option1": "A tall coastal tower flashing bright beams to warn ships away from rocky shores",
+    "option2": "The round wheel drivers turn to angle the front tires left or right",
+    "option3": "WARNING—alerts drivers to hazards ahead like sharp curves, deer, or slippery roads",
+    "option4": "PROHIBITED—do NOT do the action shown (such as No U-Turn or No Parking)",
+    "ans": 2,
+    "definition": "Steering Wheel (vehicle part): The round wheel drivers turn to angle the front tires left or right."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"The round wheel drivers turn to angle the front tires left or right\"?",
+    "option1": "Rearview Mirror",
+    "option2": "Landing Gear",
+    "option3": "Steering Wheel",
+    "option4": "Exhaust Pipe (Tailpipe)",
+    "ans": 3,
+    "definition": "The Steering Wheel is an important vehicle part because it means: The round wheel drivers turn to angle the front tires left or right."
+  },
+  {
+    "question": "In transportation safety, what does \"Brake Pedal\" mean or do?",
+    "option1": "The round wheel drivers turn to angle the front tires left or right",
+    "option2": "Strong retractable wheels beneath an airplane that absorb touchdown impact",
+    "option3": "A loud warning sound used briefly only to alert others of danger",
+    "option4": "The foot pedal drivers press to slow down and stop the vehicle",
+    "ans": 4,
+    "definition": "Brake Pedal (vehicle part): The foot pedal drivers press to slow down and stop the vehicle."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"The foot pedal drivers press to slow down and stop the vehicle\"?",
+    "option1": "Brake Pedal",
+    "option2": "Life Jacket (Personal Flotation Device)",
+    "option3": "Lighthouse",
+    "option4": "Steering Wheel",
+    "ans": 1,
+    "definition": "The Brake Pedal is an important vehicle part because it means: The foot pedal drivers press to slow down and stop the vehicle."
+  },
+  {
+    "question": "In transportation safety, what does \"Tire Treads\" mean or do?",
+    "option1": "PROHIBITED—do NOT do the action shown (such as No U-Turn or No Parking)",
+    "option2": "Deep rubber grooves around tires that channel water away and grip the road",
+    "option3": "A foam-lined hard shell protecting a rider's skull and brain in falls",
+    "option4": "The foot pedal drivers press to slow down and stop the vehicle",
+    "ans": 2,
+    "definition": "Tire Treads (vehicle part): Deep rubber grooves around tires that channel water away and grip the road."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"Deep rubber grooves around tires that channel water away and grip the road\"?",
+    "option1": "White X-Shaped Crossbuck Sign",
+    "option2": "Suspension Shock Absorbers",
+    "option3": "Tire Treads",
+    "option4": "Downward Triangle Sign",
+    "ans": 3,
+    "definition": "The Tire Treads is an important vehicle part because it means: Deep rubber grooves around tires that channel water away and grip the road."
+  },
+  {
+    "question": "In transportation safety, what does \"Suspension Shock Absorbers\" mean or do?",
+    "option1": "A strong lap-and-shoulder strap keeping riders safely anchored in a crash",
+    "option2": "RAILROAD CROSSING—look and listen carefully for trains before crossing tracks",
+    "option3": "YIELD—slow down and let oncoming traffic or pedestrians pass first",
+    "option4": "Springs and dampers that smooth out bumps and potholes for a steady ride",
+    "ans": 4,
+    "definition": "Suspension Shock Absorbers (vehicle part): Springs and dampers that smooth out bumps and potholes for a steady ride."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"Springs and dampers that smooth out bumps and potholes for a steady ride\"?",
+    "option1": "Suspension Shock Absorbers",
+    "option2": "Rearview Mirror",
+    "option3": "Buoy",
+    "option4": "Brake Pedal",
+    "ans": 1,
+    "definition": "The Suspension Shock Absorbers is an important vehicle part because it means: Springs and dampers that smooth out bumps and potholes for a steady ride."
+  },
+  {
+    "question": "In transportation safety, what does \"Horn\" mean or do?",
+    "option1": "WARNING—alerts drivers to hazards ahead like sharp curves, deer, or slippery roads",
+    "option2": "A loud warning sound used briefly only to alert others of danger",
+    "option3": "A bright floating marker anchored in waterways to show safe shipping channels",
+    "option4": "An angled mirror letting the driver see cars and hazards behind the vehicle",
+    "ans": 2,
+    "definition": "Horn (vehicle part): A loud warning sound used briefly only to alert others of danger."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"A loud warning sound used briefly only to alert others of danger\"?",
+    "option1": "Yellow Diamond Sign",
+    "option2": "Seatbelt",
+    "option3": "Horn",
+    "option4": "Tire Treads",
+    "ans": 3,
+    "definition": "The Horn is an important vehicle part because it means: A loud warning sound used briefly only to alert others of danger."
+  },
+  {
+    "question": "In transportation safety, what does \"Exhaust Pipe (Tailpipe)\" mean or do?",
+    "option1": "A bright floating marker anchored in waterways to show safe shipping channels",
+    "option2": "A buoyant vest worn on boats to keep swimmers floating safely head-up in water",
+    "option3": "Flashing amber lights showing other drivers you plan to turn left or right",
+    "option4": "The rear pipe on fuel-burning cars that vents combustion gases away from the cabin",
+    "ans": 4,
+    "definition": "Exhaust Pipe (Tailpipe) (vehicle part): The rear pipe on fuel-burning cars that vents combustion gases away from the cabin."
+  },
+  {
+    "question": "Which vehicle part serves this role: \"The rear pipe on fuel-burning cars that vents combustion gases away from the cabin\"?",
+    "option1": "Exhaust Pipe (Tailpipe)",
+    "option2": "Orange Diamond Sign",
+    "option3": "Landing Gear",
+    "option4": "Lighthouse",
+    "ans": 1,
+    "definition": "The Exhaust Pipe (Tailpipe) is an important vehicle part because it means: The rear pipe on fuel-burning cars that vents combustion gases away from the cabin."
+  },
+  {
+    "question": "In transportation safety, what does \"Landing Gear\" mean or do?",
+    "option1": "A tall coastal tower flashing bright beams to warn ships away from rocky shores",
+    "option2": "Strong retractable wheels beneath an airplane that absorb touchdown impact",
+    "option3": "Deep rubber grooves around tires that channel water away and grip the road",
+    "option4": "The round wheel drivers turn to angle the front tires left or right",
+    "ans": 2,
+    "definition": "Landing Gear (aircraft part): Strong retractable wheels beneath an airplane that absorb touchdown impact."
+  },
+  {
+    "question": "Which aircraft part serves this role: \"Strong retractable wheels beneath an airplane that absorb touchdown impact\"?",
+    "option1": "Turn Signal (Blinker)",
+    "option2": "Orange Diamond Sign",
+    "option3": "Landing Gear",
+    "option4": "Brake Pedal",
+    "ans": 3,
+    "definition": "The Landing Gear is an important aircraft part because it means: Strong retractable wheels beneath an airplane that absorb touchdown impact."
+  },
+  {
+    "question": "In transportation safety, what does \"Black Box (Flight Recorder)\" mean or do?",
+    "option1": "A hidden fabric cushion that inflates in a split second during impact",
+    "option2": "A foam-lined hard shell protecting a rider's skull and brain in falls",
+    "option3": "STOP completely behind the line and look all ways before proceeding",
+    "option4": "A rugged bright-orange device on airliners that records flight data and cockpit audio",
+    "ans": 4,
+    "definition": "Black Box (Flight Recorder) (aircraft part): A rugged bright-orange device on airliners that records flight data and cockpit audio."
+  },
+  {
+    "question": "Which aircraft part serves this role: \"A rugged bright-orange device on airliners that records flight data and cockpit audio\"?",
+    "option1": "Black Box (Flight Recorder)",
+    "option2": "Life Jacket (Personal Flotation Device)",
+    "option3": "Turn Signal (Blinker)",
+    "option4": "Landing Gear",
+    "ans": 1,
+    "definition": "The Black Box (Flight Recorder) is an important aircraft part because it means: A rugged bright-orange device on airliners that records flight data and cockpit audio."
+  },
+  {
+    "question": "In transportation safety, what does \"Life Jacket (Personal Flotation Device)\" mean or do?",
+    "option1": "An angled mirror letting the driver see cars and hazards behind the vehicle",
+    "option2": "A buoyant vest worn on boats to keep swimmers floating safely head-up in water",
+    "option3": "CONSTRUCTION ZONE—road work ahead, slow down and watch for workers",
+    "option4": "The foot pedal drivers press to slow down and stop the vehicle",
+    "ans": 2,
+    "definition": "Life Jacket (Personal Flotation Device) (water safety gear): A buoyant vest worn on boats to keep swimmers floating safely head-up in water."
+  }
+]

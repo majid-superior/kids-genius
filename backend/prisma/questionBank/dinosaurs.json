@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "How do paleontologists protect fragile dinosaur fossils when lifting them out of the ground?",
+    "option1": "They wrap them in plaster jackets",
+    "option2": "They freeze them in liquid gold",
+    "option3": "They melt them in buckets",
+    "option4": "They tie them with rubber bands",
+    "ans": 1,
+    "definition": "Scientists wrap rock-encased bones in burlap and plaster casts—just like a cast for a broken arm—for safe transport."
+  },
+  {
+    "question": "What does the dinosaur name 'Apatosaurus' mean?",
+    "option1": "Fused lizard",
+    "option2": "Deceptive lizard",
+    "option3": "Iguana tooth",
+    "option4": "Horned lizard",
+    "ans": 2,
+    "definition": "Paleontologists named Apatosaurus 'Deceptive lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "Which Canadian province's badlands contain Dinosaur Provincial Park, packed with Cretaceous fossils?",
+    "option1": "Quebec",
+    "option2": "Nova Scotia",
+    "option3": "Alberta",
+    "option4": "Ontario",
+    "ans": 3,
+    "definition": "Dinosaur Provincial Park in Alberta, Canada, is one of the richest dinosaur fossil beds on Earth."
+  },
+  {
+    "question": "Which fierce Cretaceous predator had teeth the size of bananas?",
+    "option1": "Gallimimus",
+    "option2": "Tyrannosaurus rex",
+    "option3": "Protoceratops",
+    "option4": "Stegosaurus",
+    "ans": 2,
+    "definition": "T. rex's thickest teeth were up to 30 centimeters long including the root—roughly the size and curve of bananas!"
+  },
+  {
+    "question": "During which time period did Microraptor live?",
+    "option1": "Late Cretaceous",
+    "option2": "Late Jurassic",
+    "option3": "Early Cretaceous",
+    "option4": "Early Jurassic",
+    "ans": 3,
+    "definition": "Microraptor lived during the Early Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "During which time period did Spinosaurus live?",
+    "option1": "Cretaceous",
+    "option2": "Early Jurassic",
+    "option3": "Late Jurassic",
+    "option4": "Late Triassic",
+    "ans": 1,
+    "definition": "Spinosaurus lived during the Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "During which time period did Oviraptor live?",
+    "option1": "Late Triassic",
+    "option2": "Late Cretaceous",
+    "option3": "Early Jurassic",
+    "option4": "Late Jurassic",
+    "ans": 2,
+    "definition": "Oviraptor lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What kind of diet did Kentrosaurus have?",
+    "option1": "Omnivore",
+    "option2": "Herbivore",
+    "option3": "Insectivore",
+    "option4": "Filter feeder",
+    "ans": 2,
+    "definition": "Kentrosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Who was the famous 19th-century English fossil hunter who found Ichthyosaur and Plesiosaur skeletons along the cliffs?",
+    "option1": "Mary Anning",
+    "option2": "Jane Goodall",
+    "option3": "Marie Curie",
+    "option4": "Rosalind Franklin",
+    "ans": 1,
+    "definition": "Mary Anning began finding amazing marine reptile fossils in Lyme Regis, England, when she was just a child."
+  },
+  {
+    "question": "Which ancient marine reptile had a super-long neck and four large flippers?",
+    "option1": "Triceratops",
+    "option2": "Plesiosaurus",
+    "option3": "Iguanodon",
+    "option4": "Stegosaurus",
+    "ans": 2,
+    "definition": "Plesiosaurus swam through Jurassic seas using four paddle-like flippers and caught fish with its long neck."
+  },
+  {
+    "question": "Which long-necked sauropod was famous for its super-long whip-like tail?",
+    "option1": "Ankylosaurus",
+    "option2": "Diplodocus",
+    "option3": "Pachycephalosaurus",
+    "option4": "Velociraptor",
+    "ans": 2,
+    "definition": "Diplodocus measured over 25 meters long, with a slender neck and a whip-like tail to balance and defend itself."
+  },
+  {
+    "question": "What kind of diet did Corythosaurus have?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Insectivore",
+    "option4": "Herbivore",
+    "ans": 4,
+    "definition": "Corythosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Which dinosaur had two tall, sharp spikes sticking out of its shoulders AND a spiked tail?",
+    "option1": "Kentrosaurus",
+    "option2": "Compsognathus",
+    "option3": "Gallimimus",
+    "option4": "Brachiosaurus",
+    "ans": 1,
+    "definition": "Kentrosaurus had intimidating long shoulder spikes plus sharp tail spikes for defense."
+  },
+  {
+    "question": "In which part of the world have fossils of Apatosaurus mainly been discovered?",
+    "option1": "North Africa",
+    "option2": "Antarctica",
+    "option3": "Asia (China)",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Fossils of Apatosaurus have been unearthed in North America."
+  },
+  {
+    "question": "What does the dinosaur name 'Spinosaurus' mean?",
+    "option1": "Meat-eating bull",
+    "option2": "Argentina lizard",
+    "option3": "Terrible claw",
+    "option4": "Spine lizard",
+    "ans": 4,
+    "definition": "Paleontologists named Spinosaurus 'Spine lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What is the scientific name of the boundary layer of rock containing high levels of asteroid dust (iridium)?",
+    "option1": "Ice boundary",
+    "option2": "Solar ring",
+    "option3": "Tidal line",
+    "option4": "K-Pg boundary",
+    "ans": 4,
+    "definition": "The K-Pg (Cretaceous-Paleogene) boundary layer worldwide contains iridium, a metal rare on Earth but common in asteroids."
+  },
+  {
+    "question": "During which time period did Corythosaurus live?",
+    "option1": "Late Triassic",
+    "option2": "Late Cretaceous",
+    "option3": "Early Jurassic",
+    "option4": "Early Cretaceous",
+    "ans": 2,
+    "definition": "Corythosaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What does the dinosaur name 'Edmontosaurus' mean?",
+    "option1": "Broad lizard",
+    "option2": "Good mother lizard",
+    "option3": "Deceptive lizard",
+    "option4": "Edmonton lizard",
+    "ans": 4,
+    "definition": "Paleontologists named Edmontosaurus 'Edmonton lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "During which time period did Protoceratops live?",
+    "option1": "Late Cretaceous",
+    "option2": "Late Jurassic",
+    "option3": "Early Cretaceous",
+    "option4": "Early Jurassic",
+    "ans": 1,
+    "definition": "Protoceratops lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "Which dinosaur had huge, meter-long scythe-like claws on its hands?",
+    "option1": "Therizinosaurus",
+    "option2": "Protoceratops",
+    "option3": "Compsognathus",
+    "option4": "Oviraptor",
+    "ans": 1,
+    "definition": "Therizinosaurus had the longest claws of any known land animal—up to 1 meter long—likely used to pull down branches!"
+  },
+  {
+    "question": "Which early feathered dinosaur was named 'dawn bird' and lived in Jurassic Germany?",
+    "option1": "Spinosaurus",
+    "option2": "Triceratops",
+    "option3": "Archaeopteryx",
+    "option4": "Diplodocus",
+    "ans": 3,
+    "definition": "Discovered in 1861, Archaeopteryx ('ancient wing') helped prove birds evolved from small dinosaurs."
+  },
+  {
+    "question": "Which prehistoric marine reptile had an extra-long neck—sometimes half its total body length?",
+    "option1": "Velociraptor",
+    "option2": "Elasmosaurus",
+    "option3": "Triceratops",
+    "option4": "Ankylosaurus",
+    "ans": 2,
+    "definition": "Elasmosaurus was a Late Cretaceous plesiosaur whose neck contained over 70 vertebrae!"
+  },
+  {
+    "question": "Which sharp feature on each foot made Velociraptor and Deinonychus famous?",
+    "option1": "Suction-cup pads",
+    "option2": "A curved sickle-shaped claw",
+    "option3": "Hooves like a horse",
+    "option4": "Webbed swimming toes",
+    "ans": 2,
+    "definition": "Dromaeosaur dinosaurs like Velociraptor had an enlarged, curved sickle claw on the second toe of each foot."
+  },
+  {
+    "question": "What does the dinosaur name 'Coelophysis' mean?",
+    "option1": "Edmonton lizard",
+    "option2": "Hollow form",
+    "option3": "Terrible claw",
+    "option4": "Meat-eating bull",
+    "ans": 2,
+    "definition": "Paleontologists named Coelophysis 'Hollow form' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What does the dinosaur name 'Protoceratops' mean?",
+    "option1": "Good mother lizard",
+    "option2": "Meat-eating bull",
+    "option3": "Tiny thief",
+    "option4": "First horned face",
+    "ans": 4,
+    "definition": "Paleontologists named Protoceratops 'First horned face' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "Which dinosaur had a wide duck bill, walked on two or four legs, and lived in huge herds in Cretaceous Montana?",
+    "option1": "Allosaurus",
+    "option2": "Dilophosaurus",
+    "option3": "Plateosaurus",
+    "option4": "Maiasaura",
+    "ans": 4,
+    "definition": "Thousands of Maiasaura bones and nests were found together at Egg Mountain in Montana."
+  },
+  {
+    "question": "What kind of diet did Tyrannosaurus rex have?",
+    "option1": "Carnivore",
+    "option2": "Filter feeder",
+    "option3": "Omnivore",
+    "option4": "Insectivore",
+    "ans": 1,
+    "definition": "Tyrannosaurus rex was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "In which part of the world have fossils of Maiasaura mainly been discovered?",
+    "option1": "Asia (China)",
+    "option2": "Antarctica",
+    "option3": "Asia (Mongolia)",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Fossils of Maiasaura have been unearthed in North America."
+  },
+  {
+    "question": "Which giant carnivore from Argentina rivaled or slightly exceeded T. rex in length?",
+    "option1": "Kentrosaurus",
+    "option2": "Protoceratops",
+    "option3": "Compsognathus",
+    "option4": "Giganotosaurus",
+    "ans": 4,
+    "definition": "Giganotosaurus roamed South America in the Cretaceous and grew around 12 to 13 meters long."
+  },
+  {
+    "question": "Which dinosaur name means 'deceptive lizard' even though it was a massive, real sauropod?",
+    "option1": "Spinosaurus",
+    "option2": "Stegosaurus",
+    "option3": "Triceratops",
+    "option4": "Apatosaurus",
+    "ans": 4,
+    "definition": "Apatosaurus means 'deceptive lizard' because its tail bones resembled those of marine mosasaurs."
+  },
+  {
+    "question": "During which time period did Compsognathus live?",
+    "option1": "Late Triassic",
+    "option2": "Late Jurassic",
+    "option3": "Cretaceous",
+    "option4": "Early Jurassic",
+    "ans": 2,
+    "definition": "Compsognathus lived during the Late Jurassic part of the Age of Dinosaurs."
+  },
+  {
+    "question": "In which part of the world have fossils of Triceratops mainly been discovered?",
+    "option1": "South America",
+    "option2": "North America",
+    "option3": "North Africa",
+    "option4": "Antarctica",
+    "ans": 2,
+    "definition": "Fossils of Triceratops have been unearthed in North America."
+  },
+  {
+    "question": "What do we call a dinosaur that ate only meat?",
+    "option1": "Decomposer",
+    "option2": "Carnivore",
+    "option3": "Frugivore",
+    "option4": "Herbivore",
+    "ans": 2,
+    "definition": "Carnivores like T. rex and Allosaurus usually had sharp, serrated teeth and strong jaws for catching prey."
+  },
+  {
+    "question": "Which four-winged tiny feathered dinosaur could glide between trees in the Cretaceous?",
+    "option1": "Triceratops",
+    "option2": "Microraptor",
+    "option3": "Spinosaurus",
+    "option4": "Apatosaurus",
+    "ans": 2,
+    "definition": "Microraptor was a crow-sized dinosaur with long flight feathers on both its arms and its legs."
+  },
+  {
+    "question": "Which giant dinosaur footprint site is famous for preserving tracks of dinosaurs walking side by side?",
+    "option1": "Icebergs in the Arctic",
+    "option2": "Lava tubes in Hawaii",
+    "option3": "Coral heads in oceans",
+    "option4": "Trackways in mudstone",
+    "ans": 4,
+    "definition": "Mudflats hardened into mudstone preserve dinosaur trackways showing stride length, speed, and herd behavior."
+  },
+  {
+    "question": "During which time period did Pachycephalosaurus live?",
+    "option1": "Late Cretaceous",
+    "option2": "Late Triassic",
+    "option3": "Early Cretaceous",
+    "option4": "Late Jurassic",
+    "ans": 1,
+    "definition": "Pachycephalosaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What was the large bony shield behind Triceratops's head called?",
+    "option1": "A shell",
+    "option2": "A frill",
+    "option3": "A sail",
+    "option4": "A fin",
+    "ans": 2,
+    "definition": "Triceratops had a huge bony frill at the back of its skull that protected its neck and may have been brightly colored."
+  },
+  {
+    "question": "How many fingers did Tyrannosaurus rex have on each tiny front arm?",
+    "option1": "Seven",
+    "option2": "Two",
+    "option3": "Four",
+    "option4": "Five",
+    "ans": 2,
+    "definition": "T. rex had short, muscular front arms with just two clawed fingers on each hand."
+  },
+  {
+    "question": "What are the two main hip types scientists use to classify dinosaurs?",
+    "option1": "Lizard-hipped (Saurischia) and Bird-hipped (Ornithischia)",
+    "option2": "Soft-hipped and Hard-hipped",
+    "option3": "Round-hipped and Square-hipped",
+    "option4": "Wing-hipped and Fin-hipped",
+    "ans": 1,
+    "definition": "Ironically, modern birds evolved from lizard-hipped dinosaurs, not the 'bird-hipped' group!"
+  },
+  {
+    "question": "In which part of the world have fossils of Edmontosaurus mainly been discovered?",
+    "option1": "Africa",
+    "option2": "North America",
+    "option3": "South America",
+    "option4": "Europe",
+    "ans": 2,
+    "definition": "Fossils of Edmontosaurus have been unearthed in North America."
+  },
+  {
+    "question": "Which Early Cretaceous meat-eating dinosaur from Spain had a pointed hump on its back like a shark fin?",
+    "option1": "Brachiosaurus",
+    "option2": "Plesiosaurus",
+    "option3": "Triceratops",
+    "option4": "Concavenator",
+    "ans": 4,
+    "definition": "Concavenator had two extra-tall back vertebrae forming a distinctive pointed hump above its hips."
+  },
+  {
+    "question": "Which kind of rock most commonly holds dinosaur fossils?",
+    "option1": "Sedimentary rock",
+    "option2": "Lava rock",
+    "option3": "Pure diamond",
+    "option4": "Igneous rock",
+    "ans": 1,
+    "definition": "Sedimentary rock forms in layers of sand and mud that gently bury and preserve bones over millions of years."
+  },
+  {
+    "question": "Why do scientists think many theropod dinosaurs had colorful feathers even if they couldn't fly?",
+    "option1": "To make louder footsteps",
+    "option2": "For warmth, camouflage, and showing off to mates",
+    "option3": "To clean river water",
+    "option4": "To dig deep caves",
+    "ans": 2,
+    "definition": "Feathers originally evolved for insulation and display long before birds used them for powered flight."
+  },
+  {
+    "question": "Which group of long-necked, long-tailed plant-eaters includes Brachiosaurus and Diplodocus?",
+    "option1": "Ceratopsians",
+    "option2": "Sauropods",
+    "option3": "Pterosaurs",
+    "option4": "Theropods",
+    "ans": 2,
+    "definition": "Sauropods were the gigantic four-legged plant-eaters with long necks, tiny heads, and pillar-like legs."
+  },
+  {
+    "question": "Which group of dinosaurs is famous for walking on four legs and having gigantic long necks?",
+    "option1": "Hadrosaurs",
+    "option2": "Raptors",
+    "option3": "Pterosaurs",
+    "option4": "Sauropods",
+    "ans": 4,
+    "definition": "Sauropods like Brachiosaurus, Diplodocus, and Argentinosaurus were the largest land animals ever."
+  },
+  {
+    "question": "What is fossilized dinosaur poop called?",
+    "option1": "Amber",
+    "option2": "Coprolite",
+    "option3": "Stalactite",
+    "option4": "Obsidian",
+    "ans": 2,
+    "definition": "Coprolite is fossilized dung, and it helps scientists figure out what dinosaurs ate!"
+  },
+  {
+    "question": "How many claws did most large sauropods have on each front foot?",
+    "option1": "Five sharp raptor claws",
+    "option2": "One large thumb claw",
+    "option3": "Zero claws",
+    "option4": "Ten tiny claws",
+    "ans": 2,
+    "definition": "Many sauropods had sturdy elephant-like pillar feet with one prominent claw on the inner thumb."
+  },
+  {
+    "question": "Which dinosaur had a pair of short, bull-like horns above its eyes and tiny, stubby arms?",
+    "option1": "Parasaurolophus",
+    "option2": "Carnotaurus",
+    "option3": "Brachiosaurus",
+    "option4": "Stegosaurus",
+    "ans": 2,
+    "definition": "Carnotaurus, whose name means 'meat-eating bull,' was a fast South American predator with horns over its eyes."
+  },
+  {
+    "question": "What did the dinosaur name 'Bambiraptor' get named after?",
+    "option1": "The cartoon deer Bambi, because it was small and young",
+    "option2": "A volcano",
+    "option3": "A bamboo forest",
+    "option4": "A famous baseball player",
+    "ans": 1,
+    "definition": "Bambiraptor was a tiny, turkey-sized raptor fossil found in Montana and nicknamed after Bambi because it was a juvenile."
+  },
+  {
+    "question": "In which part of the world have fossils of Coelophysis mainly been discovered?",
+    "option1": "Europe",
+    "option2": "North Africa",
+    "option3": "Africa",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Fossils of Coelophysis have been unearthed in North America."
+  },
+  {
+    "question": "What kind of diet did Oviraptor have?",
+    "option1": "Carnivore",
+    "option2": "Filter feeder",
+    "option3": "Herbivore",
+    "option4": "Omnivore",
+    "ans": 4,
+    "definition": "Oviraptor was a omnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What kind of diet did Cryolophosaurus have?",
+    "option1": "Herbivore",
+    "option2": "Filter feeder",
+    "option3": "Omnivore",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "Cryolophosaurus was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "During which time period did Diplodocus live?",
+    "option1": "Late Jurassic",
+    "option2": "Early Jurassic",
+    "option3": "Early Cretaceous",
+    "option4": "Cretaceous",
+    "ans": 1,
+    "definition": "Diplodocus lived during the Late Jurassic part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What does the dinosaur name 'Microraptor' mean?",
+    "option1": "Giant southern lizard",
+    "option2": "Tiny thief",
+    "option3": "Helmet lizard",
+    "option4": "Frozen crested lizard",
+    "ans": 2,
+    "definition": "Paleontologists named Microraptor 'Tiny thief' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "In which part of the world have fossils of Therizinosaurus mainly been discovered?",
+    "option1": "Africa",
+    "option2": "Asia (Mongolia)",
+    "option3": "Antarctica",
+    "option4": "Asia (China)",
+    "ans": 2,
+    "definition": "Fossils of Therizinosaurus have been unearthed in Asia (Mongolia)."
+  },
+  {
+    "question": "What kind of diet did Argentinosaurus have?",
+    "option1": "Herbivore",
+    "option2": "Omnivore",
+    "option3": "Carnivore",
+    "option4": "Insectivore",
+    "ans": 1,
+    "definition": "Argentinosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What does the word 'Mesozoic' mean?",
+    "option1": "Future world",
+    "option2": "First rock",
+    "option3": "Middle life",
+    "option4": "Frozen age",
+    "ans": 3,
+    "definition": "Mesozoic means 'middle life,' sitting between the older Paleozoic Era and our modern Cenozoic Era."
+  },
+  {
+    "question": "In which part of the world have fossils of Spinosaurus mainly been discovered?",
+    "option1": "South America",
+    "option2": "North Africa",
+    "option3": "North America",
+    "option4": "Asia (China)",
+    "ans": 2,
+    "definition": "Fossils of Spinosaurus have been unearthed in North Africa."
+  },
+  {
+    "question": "Which huge meat-eating dinosaur had a giant sail on its back and ate fish?",
+    "option1": "Stegosaurus",
+    "option2": "Brachiosaurus",
+    "option3": "Spinosaurus",
+    "option4": "Triceratops",
+    "ans": 3,
+    "definition": "Spinosaurus had long spines forming a tall sail on its back and a crocodile-like snout for catching fish."
+  },
+  {
+    "question": "What does the dinosaur name 'Brachiosaurus' mean?",
+    "option1": "Arm lizard",
+    "option2": "First horned face",
+    "option3": "Terrible claw",
+    "option4": "Two-crested lizard",
+    "ans": 1,
+    "definition": "Paleontologists named Brachiosaurus 'Arm lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "In which geological period did Tyrannosaurus rex actually live?",
+    "option1": "Late Permian",
+    "option2": "Middle Jurassic",
+    "option3": "Late Cretaceous",
+    "option4": "Early Triassic",
+    "ans": 3,
+    "definition": "Even though 'Jurassic' is in a famous movie title, T. rex lived millions of years later in the Late Cretaceous Period."
+  },
+  {
+    "question": "What does the dinosaur name 'Argentinosaurus' mean?",
+    "option1": "Three-horned face",
+    "option2": "Argentina lizard",
+    "option3": "First horned face",
+    "option4": "Tiny thief",
+    "ans": 2,
+    "definition": "Paleontologists named Argentinosaurus 'Argentina lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What do we call a large group of dinosaur fossils buried together in one rock layer?",
+    "option1": "A bonebed",
+    "option2": "A coral reef",
+    "option3": "A magma chamber",
+    "option4": "A featherbed",
+    "ans": 1,
+    "definition": "Bonebeds preserve dozens or even hundreds of individuals together, often giving clues about herds or floods."
+  },
+  {
+    "question": "What likely caused the mass extinction of non-avian dinosaurs 66 million years ago?",
+    "option1": "The Sun disappearing",
+    "option2": "A giant asteroid impact",
+    "option3": "A giant flood of saltwater",
+    "option4": "Early humans hunting them",
+    "ans": 2,
+    "definition": "About 66 million years ago, a huge asteroid hit Earth near Mexico, causing wildfires, darkness, and climate cooling."
+  },
+  {
+    "question": "Near which modern country did the Chicxulub dinosaur-killing asteroid strike?",
+    "option1": "Egypt",
+    "option2": "Norway",
+    "option3": "Mexico",
+    "option4": "Australia",
+    "ans": 3,
+    "definition": "The Chicxulub crater lies along the Yucatan Peninsula in Mexico and marks the asteroid impact 66 million years ago."
+  },
+  {
+    "question": "What body covering did fossils show Velociraptor actually had?",
+    "option1": "Feathers",
+    "option2": "Metal scales",
+    "option3": "Thick wool",
+    "option4": "Smooth frog skin",
+    "ans": 1,
+    "definition": "Fossil quill knobs on Velociraptor arm bones prove it had feathers, though it was too heavy to fly."
+  },
+  {
+    "question": "During which time period did Iguanodon live?",
+    "option1": "Late Cretaceous",
+    "option2": "Late Triassic",
+    "option3": "Late Jurassic",
+    "option4": "Early Cretaceous",
+    "ans": 4,
+    "definition": "Iguanodon lived during the Early Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "In which part of the world have fossils of Kentrosaurus mainly been discovered?",
+    "option1": "Africa",
+    "option2": "Europe",
+    "option3": "Asia (China)",
+    "option4": "North America",
+    "ans": 1,
+    "definition": "Fossils of Kentrosaurus have been unearthed in Africa."
+  },
+  {
+    "question": "Which dinosaur's name means 'terrible hand' because scientists first found only its 2.4-meter arms?",
+    "option1": "Ankylosaurus",
+    "option2": "Deinocheirus",
+    "option3": "Stegosaurus",
+    "option4": "Triceratops",
+    "ans": 2,
+    "definition": "Deinocheirus ('terrible hand') had massive 2.4-meter-long arms with big blunt claws."
+  },
+  {
+    "question": "Which dinosaur had a long neck made of extremely elongated neck bones, sometimes over 15 meters long just for the neck?",
+    "option1": "Velociraptor",
+    "option2": "Oviraptor",
+    "option3": "Sauroposeidon",
+    "option4": "Pachycephalosaurus",
+    "ans": 3,
+    "definition": "Sauroposeidon had a neck up to 12 meters long, letting it reach treetops as high as a six-story building!"
+  },
+  {
+    "question": "What are the preserved remains or traces of ancient living things called?",
+    "option1": "Fossils",
+    "option2": "Glaciers",
+    "option3": "Minerals",
+    "option4": "Comets",
+    "ans": 1,
+    "definition": "Fossils are preserved bones, teeth, footprints, or impressions of organisms that lived long ago."
+  },
+  {
+    "question": "Which dinosaur had a tall, thin neural-spine sail or ridge and lived in Early Cretaceous Africa?",
+    "option1": "Triceratops",
+    "option2": "Ankylosaurus",
+    "option3": "Ouranosaurus",
+    "option4": "Compsognathus",
+    "ans": 3,
+    "definition": "Ouranosaurus was an iguanodontian plant-eater with tall spines forming a sail or hump along its back."
+  },
+  {
+    "question": "What giant meat-eating dinosaur of the Jurassic Period was the top predator before T. rex?",
+    "option1": "Allosaurus",
+    "option2": "Triceratops",
+    "option3": "Ankylosaurus",
+    "option4": "Diplodocus",
+    "ans": 1,
+    "definition": "Allosaurus prowled Late Jurassic North America and Europe tens of millions of years before T. rex appeared."
+  },
+  {
+    "question": "What does the dinosaur name 'Compsognathus' mean?",
+    "option1": "Pretty jaw",
+    "option2": "Tiny thief",
+    "option3": "Edmonton lizard",
+    "option4": "Tyrant lizard king",
+    "ans": 1,
+    "definition": "Paleontologists named Compsognathus 'Pretty jaw' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "In which part of the world have fossils of Allosaurus mainly been discovered?",
+    "option1": "Antarctica",
+    "option2": "South America",
+    "option3": "Africa",
+    "option4": "North America & Europe",
+    "ans": 4,
+    "definition": "Fossils of Allosaurus have been unearthed in North America & Europe."
+  },
+  {
+    "question": "What kind of diet did Allosaurus have?",
+    "option1": "Carnivore",
+    "option2": "Omnivore",
+    "option3": "Insectivore",
+    "option4": "Filter feeder",
+    "ans": 1,
+    "definition": "Allosaurus was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Which duck-billed dinosaur had a flat head with NO crest, unlike Parasaurolophus?",
+    "option1": "Stegosaurus",
+    "option2": "Edmontosaurus",
+    "option3": "Corythosaurus",
+    "option4": "Triceratops",
+    "ans": 2,
+    "definition": "Edmontosaurus was a huge, crestless duck-billed hadrosaur that lived alongside T. rex and Triceratops."
+  },
+  {
+    "question": "Which scientific era is known as the Age of Dinosaurs?",
+    "option1": "Cenozoic Era",
+    "option2": "Paleozoic Era",
+    "option3": "Mesozoic Era",
+    "option4": "Ice Age",
+    "ans": 3,
+    "definition": "The Mesozoic Era, lasting from about 252 to 66 million years ago, is called the Age of Dinosaurs."
+  },
+  {
+    "question": "Which famous fossil discovery showed a Velociraptor and a Protoceratops locked together in combat?",
+    "option1": "The Fighting Dinosaurs",
+    "option2": "The Sleeping Giants",
+    "option3": "The Flying Dragons",
+    "option4": "The Singing Fossils",
+    "ans": 1,
+    "definition": "Found in Mongolia in 1971, the 'Fighting Dinosaurs' fossil preserved a Velociraptor and Protoceratops buried mid-battle by sand."
+  },
+  {
+    "question": "Why might Spinosaurus or Ouranosaurus have had a large sail on its back?",
+    "option1": "To carry baby dinosaurs",
+    "option2": "To slice through icebergs",
+    "option3": "To catch wind and fly",
+    "option4": "To help regulate heat or attract mates",
+    "ans": 4,
+    "definition": "Scientists think dinosaur sails helped display to mates/rivals or absorb and release body heat."
+  },
+  {
+    "question": "Which group of mostly two-legged dinosaurs includes T. rex, Velociraptor, and birds?",
+    "option1": "Hadrosaurs",
+    "option2": "Ankylosaurs",
+    "option3": "Theropods",
+    "option4": "Sauropods",
+    "ans": 3,
+    "definition": "Theropods ('beast-footed' dinosaurs) walked on two legs and include both giant predators and modern birds."
+  },
+  {
+    "question": "What are the big openings in the sides of a dinosaur's skull behind and in front of the eyes called?",
+    "option1": "Barnacles",
+    "option2": "Tendrils",
+    "option3": "Gill slits",
+    "option4": "Fenestrae",
+    "ans": 4,
+    "definition": "Skull openings called fenestrae made dinosaur heads lighter while giving strong places for jaw muscles to attach."
+  },
+  {
+    "question": "Which crested meat-eating dinosaur was discovered in Antarctica?",
+    "option1": "Spinosaurus",
+    "option2": "Stegosaurus",
+    "option3": "Triceratops",
+    "option4": "Cryolophosaurus",
+    "ans": 4,
+    "definition": "Cryolophosaurus, nicknamed 'frozen crested lizard,' was found on Mount Kirkpatrick in Antarctica."
+  },
+  {
+    "question": "Who discovered the very first recognized Tyrannosaurus rex fossils in Montana in 1902?",
+    "option1": "Galileo Galilei",
+    "option2": "Mary Anning",
+    "option3": "Albert Einstein",
+    "option4": "Barnum Brown",
+    "ans": 4,
+    "definition": "Fossil hunter Barnum Brown uncovered the first T. rex bones in Hell Creek, Montana, in 1902."
+  },
+  {
+    "question": "Which dinosaur had a long, narrow snout and lived in Europe and North America during the Jurassic?",
+    "option1": "Triceratops",
+    "option2": "Ankylosaurus",
+    "option3": "Ceratosaurus",
+    "option4": "Parasaurolophus",
+    "ans": 3,
+    "definition": "Ceratosaurus was a Jurassic predator with a small horn on its nose and a row of bony bumps down its back."
+  },
+  {
+    "question": "What does 'extinct' mean when talking about dinosaurs like Stegosaurus?",
+    "option1": "They turned into rocks",
+    "option2": "They are sleeping underground",
+    "option3": "Every single member of that species has died out",
+    "option4": "They moved to another planet",
+    "ans": 3,
+    "definition": "When a species is extinct, there are no living individuals left anywhere on Earth."
+  },
+  {
+    "question": "Which metal found in rocks from 66 million years ago gave scientists a clue about the asteroid impact?",
+    "option1": "Iridium",
+    "option2": "Sodium",
+    "option3": "Silver",
+    "option4": "Aluminum",
+    "ans": 1,
+    "definition": "High levels of iridium in a thin clay layer around the globe pointed to a huge space rock striking Earth."
+  },
+  {
+    "question": "What is an Ichthyologist NOT studying—who studies dinosaur tracks specifically?",
+    "option1": "Volcanologist",
+    "option2": "Ichnologist",
+    "option3": "Cardiologist",
+    "option4": "Meteorologist",
+    "ans": 2,
+    "definition": "An ichnologist specializes in trace fossils like footprints and trackways left behind by ancient creatures."
+  },
+  {
+    "question": "How many facial horns did Triceratops have?",
+    "option1": "Three",
+    "option2": "One",
+    "option3": "Five",
+    "option4": "Zero",
+    "ans": 1,
+    "definition": "The name 'Triceratops' means 'three-horned face': two long brow horns above the eyes and one shorter nose horn."
+  },
+  {
+    "question": "What is a 'living fossil' animal alive today that also swam in oceans during the dinosaur age?",
+    "option1": "Polar bear",
+    "option2": "Blue whale",
+    "option3": "Emperor penguin",
+    "option4": "Coelacanth",
+    "ans": 4,
+    "definition": "The coelacanth is a deep-sea lobe-finned fish thought extinct for 66 million years until one was caught in 1938."
+  },
+  {
+    "question": "How fast-running Gallimimus got its name from looking similar to which modern animal?",
+    "option1": "A whale",
+    "option2": "A turtle",
+    "option3": "A lion",
+    "option4": "A chicken",
+    "ans": 4,
+    "definition": "Gallimimus means 'chicken mimic,' though this speedy, toothless dinosaur was as tall as a person and ran like an ostrich."
+  },
+  {
+    "question": "What does the Greek word 'dinosaur' mean?",
+    "option1": "Terrible lizard",
+    "option2": "Flying reptile",
+    "option3": "Giant dragon",
+    "option4": "Stone monster",
+    "ans": 1,
+    "definition": "Sir Richard Owen coined the word 'dinosaur' in 1842 from Greek words meaning 'terrible lizard'."
+  },
+  {
+    "question": "What kind of diet did Apatosaurus have?",
+    "option1": "Herbivore",
+    "option2": "Filter feeder",
+    "option3": "Carnivore",
+    "option4": "Omnivore",
+    "ans": 1,
+    "definition": "Apatosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "During which time period did Therizinosaurus live?",
+    "option1": "Late Cretaceous",
+    "option2": "Late Jurassic",
+    "option3": "Late Triassic",
+    "option4": "Early Cretaceous",
+    "ans": 1,
+    "definition": "Therizinosaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "Which small, horned plant-eater from Mongolia lacked large brow horns but had a big frill?",
+    "option1": "Protoceratops",
+    "option2": "Allosaurus",
+    "option3": "T. rex",
+    "option4": "Spinosaurus",
+    "ans": 1,
+    "definition": "Protoceratops was a sheep-sized early ceratopsian common in Mongolia's Gobi Desert."
+  },
+  {
+    "question": "What does the name 'Megalosaurus' mean?",
+    "option1": "Armored shell",
+    "option2": "Fast swimmer",
+    "option3": "Great lizard",
+    "option4": "Tiny bird",
+    "ans": 3,
+    "definition": "Megalosaurus was named 'great lizard' in 1824 from jawbones and limb bones found in Oxfordshire, England."
+  },
+  {
+    "question": "During which time period did Edmontosaurus live?",
+    "option1": "Late Cretaceous",
+    "option2": "Early Jurassic",
+    "option3": "Late Triassic",
+    "option4": "Early Cretaceous",
+    "ans": 1,
+    "definition": "Edmontosaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "Which early thumb-spiked plant-eater was one of the very first dinosaurs ever scientifically named?",
+    "option1": "Gallimimus",
+    "option2": "Spinosaurus",
+    "option3": "Iguanodon",
+    "option4": "Velociraptor",
+    "ans": 3,
+    "definition": "Named in 1825, Iguanodon had sharp thumb spikes—originally mistakenly placed on its nose in early drawings!"
+  },
+  {
+    "question": "Which three geological periods make up the Age of Dinosaurs?",
+    "option1": "Jurassic, Ice Age, and Holocene",
+    "option2": "Cambrian, Permian, and Ice Age",
+    "option3": "Silurian, Devonian, and Modern",
+    "option4": "Triassic, Jurassic, and Cretaceous",
+    "ans": 4,
+    "definition": "The Mesozoic Era is divided into three periods: the Triassic, the Jurassic, and the Cretaceous."
+  },
+  {
+    "question": "What does the dinosaur name 'Ankylosaurus' mean?",
+    "option1": "Pretty jaw",
+    "option2": "Fused lizard",
+    "option3": "Chicken mimic",
+    "option4": "Thick-headed lizard",
+    "ans": 2,
+    "definition": "Paleontologists named Ankylosaurus 'Fused lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "Which prehistoric crocodile relative grew as big as a bus and could prey on dinosaurs at rivers?",
+    "option1": "Archaeopteryx",
+    "option2": "Compsognathus",
+    "option3": "Pteranodon",
+    "option4": "Sarcosuchus",
+    "ans": 4,
+    "definition": "Sarcosuchus ('flesh crocodile') lived in Cretaceous Africa and reached around 9 to 12 meters long!"
+  },
+  {
+    "question": "Which group of animals alive today are direct descendants of theropod dinosaurs?",
+    "option1": "Crocodiles",
+    "option2": "Turtles",
+    "option3": "Frogs",
+    "option4": "Birds",
+    "ans": 4,
+    "definition": "Modern birds evolved from small feathered theropod dinosaurs, making birds living avian dinosaurs!"
+  },
+  {
+    "question": "During which time period did Dilophosaurus live?",
+    "option1": "Late Triassic",
+    "option2": "Early Jurassic",
+    "option3": "Early Cretaceous",
+    "option4": "Late Cretaceous",
+    "ans": 2,
+    "definition": "Dilophosaurus lived during the Early Jurassic part of the Age of Dinosaurs."
+  },
+  {
+    "question": "How do we know some dinosaurs could swim or wade in water?",
+    "option1": "Waterproof feathers in amber",
+    "option2": "Dinosaur swimsuits",
+    "option3": "Submarine fossils",
+    "option4": "Scrape marks from claws on ancient riverbeds",
+    "ans": 4,
+    "definition": "Parallel toe-scrape fossils on ancient lake bottoms show buoyant theropods kicking along in shallow water."
+  },
+  {
+    "question": "What does the name 'Pachycephalosaurus' mean?",
+    "option1": "Fast-running lizard",
+    "option2": "Water-swimming lizard",
+    "option3": "Thick-headed lizard",
+    "option4": "Sharp-toothed lizard",
+    "ans": 3,
+    "definition": "Pachycephalosaurus had a domed skull roof up to 25 centimeters thick, earning the name 'thick-headed lizard'."
+  },
+  {
+    "question": "In which part of the world have fossils of Corythosaurus mainly been discovered?",
+    "option1": "Asia (China)",
+    "option2": "South America",
+    "option3": "North America",
+    "option4": "Antarctica",
+    "ans": 3,
+    "definition": "Fossils of Corythosaurus have been unearthed in North America."
+  },
+  {
+    "question": "What does the dinosaur name 'Stegosaurus' mean?",
+    "option1": "Broad lizard",
+    "option2": "Tiny thief",
+    "option3": "Three-horned face",
+    "option4": "Roofed lizard",
+    "ans": 4,
+    "definition": "Paleontologists named Stegosaurus 'Roofed lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What kind of diet did Carnotaurus have?",
+    "option1": "Filter feeder",
+    "option2": "Herbivore",
+    "option3": "Omnivore",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "Carnotaurus was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "How do paleontologists know some dinosaurs had reddish-brown or striped tails?",
+    "option1": "From neon bones",
+    "option2": "From fossilized pigment packets called melanosomes",
+    "option3": "From tree rings",
+    "option4": "From colorful dinosaur paintings",
+    "ans": 2,
+    "definition": "Tiny fossilized structures called melanosomes preserved in feathered dinosaurs like Sinosauropteryx reveal real colors!"
+  },
+  {
+    "question": "In which part of the world have fossils of Parasaurolophus mainly been discovered?",
+    "option1": "Asia (China)",
+    "option2": "North America",
+    "option3": "South America",
+    "option4": "North Africa",
+    "ans": 2,
+    "definition": "Fossils of Parasaurolophus have been unearthed in North America."
+  },
+  {
+    "question": "During which time period did Ceratosaurus live?",
+    "option1": "Cretaceous",
+    "option2": "Late Jurassic",
+    "option3": "Late Triassic",
+    "option4": "Late Cretaceous",
+    "ans": 2,
+    "definition": "Ceratosaurus lived during the Late Jurassic part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What do we call a dinosaur that ate both plants and meat?",
+    "option1": "Carnivore",
+    "option2": "Herbivore",
+    "option3": "Omnivore",
+    "option4": "Photosynthesizer",
+    "ans": 3,
+    "definition": "Omnivores such as Oviraptor and Gallimimus likely ate seeds, plants, insects, and small animals."
+  },
+  {
+    "question": "Which dinosaur lived in Cretaceous Africa and had a narrower snout than T. rex for grabbing fish?",
+    "option1": "Stegosaurus",
+    "option2": "Triceratops",
+    "option3": "Spinosaurus",
+    "option4": "Iguanodon",
+    "ans": 3,
+    "definition": "Spinosaurus had cone-shaped teeth ideal for holding slippery fish, rather than bone-crushing teeth like T. rex."
+  },
+  {
+    "question": "What does the dinosaur name 'Corythosaurus' mean?",
+    "option1": "Helmet lizard",
+    "option2": "Two-crested lizard",
+    "option3": "Roofed lizard",
+    "option4": "Chicken mimic",
+    "ans": 1,
+    "definition": "Paleontologists named Corythosaurus 'Helmet lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "Which dinosaur's name means 'double beam,' referring to special bones underneath its tail?",
+    "option1": "Allosaurus",
+    "option2": "Diplodocus",
+    "option3": "Ankylosaurus",
+    "option4": "Carnotaurus",
+    "ans": 2,
+    "definition": "Diplodocus was named for the double-beamed chevron bones beneath its tail vertebrae."
+  },
+  {
+    "question": "During which time period did Giganotosaurus live?",
+    "option1": "Late Triassic",
+    "option2": "Early Cretaceous",
+    "option3": "Late Jurassic",
+    "option4": "Late Cretaceous",
+    "ans": 4,
+    "definition": "Giganotosaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "Which horned dinosaur had a huge heart-shaped frill with two big openings to keep its head lighter?",
+    "option1": "Ankylosaurus",
+    "option2": "Stegosaurus",
+    "option3": "Compsognathus",
+    "option4": "Torosaurus",
+    "ans": 4,
+    "definition": "Big holes (fenestrae) inside ceratopsian frills were covered by skin and muscle, reducing skull weight!"
+  },
+  {
+    "question": "Which group of animals survived the dinosaur-ending asteroid impact better than big dinosaurs?",
+    "option1": "Pteranodons",
+    "option2": "Giant sauropods",
+    "option3": "Mosasaurus and plesiosaurs",
+    "option4": "Small mammals, birds, turtles, and crocodiles",
+    "ans": 4,
+    "definition": "Small burrowing or aquatic animals needed less food and could shelter from heat and darkness after the impact."
+  },
+  {
+    "question": "Which dinosaur was famous for having a huge nose crest shaped like a helmet?",
+    "option1": "Corythosaurus",
+    "option2": "Velociraptor",
+    "option3": "Diplodocus",
+    "option4": "Allosaurus",
+    "ans": 1,
+    "definition": "Corythosaurus means 'helmet lizard' because its hollow semicircular crest looked like an ancient Greek helmet."
+  },
+  {
+    "question": "During which time period did Ankylosaurus live?",
+    "option1": "Late Triassic",
+    "option2": "Early Cretaceous",
+    "option3": "Late Cretaceous",
+    "option4": "Early Jurassic",
+    "ans": 3,
+    "definition": "Ankylosaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "In which part of the world have fossils of Compsognathus mainly been discovered?",
+    "option1": "Antarctica",
+    "option2": "South America",
+    "option3": "Europe",
+    "option4": "North America",
+    "ans": 3,
+    "definition": "Fossils of Compsognathus have been unearthed in Europe."
+  },
+  {
+    "question": "Why did many large dinosaurs walk with their legs straight underneath their bodies rather than sprawling out to the side?",
+    "option1": "It kept their feet warmer",
+    "option2": "It let them swim faster underwater",
+    "option3": "It supported heavy weight and efficient walking",
+    "option4": "It helped them climb glass walls",
+    "ans": 3,
+    "definition": "Upright legs tucked directly under the hips gave dinosaurs great balance, speed, and support for huge bodies."
+  },
+  {
+    "question": "In which part of the world have fossils of Baryonyx mainly been discovered?",
+    "option1": "North America",
+    "option2": "South America",
+    "option3": "Europe",
+    "option4": "Antarctica",
+    "ans": 3,
+    "definition": "Fossils of Baryonyx have been unearthed in Europe."
+  },
+  {
+    "question": "What does the dinosaur name 'Plateosaurus' mean?",
+    "option1": "Terrible claw",
+    "option2": "Double beam",
+    "option3": "Spine lizard",
+    "option4": "Broad lizard",
+    "ans": 4,
+    "definition": "Paleontologists named Plateosaurus 'Broad lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "In which part of the world have fossils of Deinonychus mainly been discovered?",
+    "option1": "Antarctica",
+    "option2": "South America",
+    "option3": "North America",
+    "option4": "Asia (China)",
+    "ans": 3,
+    "definition": "Fossils of Deinonychus have been unearthed in North America."
+  },
+  {
+    "question": "What kind of diet did Therizinosaurus have?",
+    "option1": "Omnivore",
+    "option2": "Filter feeder",
+    "option3": "Herbivore",
+    "option4": "Insectivore",
+    "ans": 3,
+    "definition": "Therizinosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "In which part of the world have fossils of Argentinosaurus mainly been discovered?",
+    "option1": "Asia (Mongolia)",
+    "option2": "Africa",
+    "option3": "North America",
+    "option4": "South America",
+    "ans": 4,
+    "definition": "Fossils of Argentinosaurus have been unearthed in South America."
+  },
+  {
+    "question": "Which desert in Asia is famous for preserving amazing dinosaur nests, embryos, and feathered fossils?",
+    "option1": "Sahara Desert",
+    "option2": "Gobi Desert",
+    "option3": "Atacama Desert",
+    "option4": "Mojave Desert",
+    "ans": 2,
+    "definition": "The Gobi Desert in Mongolia has yielded Troodon, Oviraptor nests, Velociraptor, and Protoceratops fossils."
+  },
+  {
+    "question": "Which single supercontinent held all of Earth's land together when the first dinosaurs appeared?",
+    "option1": "Antarctica",
+    "option2": "Atlantis",
+    "option3": "Eurasia",
+    "option4": "Pangaea",
+    "ans": 4,
+    "definition": "During the Triassic Period, Earth's continents were joined in one giant landmass called Pangaea, letting dinosaurs spread widely."
+  },
+  {
+    "question": "In which part of the world have fossils of Protoceratops mainly been discovered?",
+    "option1": "Europe",
+    "option2": "Asia (Mongolia)",
+    "option3": "Africa",
+    "option4": "North Africa",
+    "ans": 2,
+    "definition": "Fossils of Protoceratops have been unearthed in Asia (Mongolia)."
+  },
+  {
+    "question": "Which dinosaur had two thin curved crests on the top of its snout and lived in the Early Jurassic?",
+    "option1": "Brachiosaurus",
+    "option2": "Ankylosaurus",
+    "option3": "Dilophosaurus",
+    "option4": "Stegosaurus",
+    "ans": 3,
+    "definition": "Dilophosaurus had two fragile head crests; unlike in movies, real fossils show no neck frill or venom spitting."
+  },
+  {
+    "question": "What does the dinosaur name 'Triceratops' mean?",
+    "option1": "Giant southern lizard",
+    "option2": "Chinese horned face",
+    "option3": "Meat-eating bull",
+    "option4": "Three-horned face",
+    "ans": 4,
+    "definition": "Paleontologists named Triceratops 'Three-horned face' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What did prehistoric ammonites use their spiral chambers for?",
+    "option1": "Adjusting gas and water to float at different ocean depths",
+    "option2": "Catching raindrops",
+    "option3": "Hiding from volcanoes",
+    "option4": "Storing dinosaur eggs",
+    "ans": 1,
+    "definition": "Like modern nautiluses, ammonites filled chambers inside their shells with gas to control buoyancy in ancient seas."
+  },
+  {
+    "question": "What is a 'Plesiosaur' best described as?",
+    "option1": "A long-necked marine reptile with four flippers",
+    "option2": "A feathered tree-gliding dinosaur",
+    "option3": "An armored desert tortoise",
+    "option4": "A horned plant-eater",
+    "ans": 1,
+    "definition": "Plesiosaurs lived in Mesozoic oceans and paddled with four big wing-like flippers."
+  },
+  {
+    "question": "During which time period did Kentrosaurus live?",
+    "option1": "Early Jurassic",
+    "option2": "Late Triassic",
+    "option3": "Late Cretaceous",
+    "option4": "Late Jurassic",
+    "ans": 4,
+    "definition": "Kentrosaurus lived during the Late Jurassic part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What does the dinosaur name 'Deinonychus' mean?",
+    "option1": "Terrible claw",
+    "option2": "Different lizard",
+    "option3": "Roofed lizard",
+    "option4": "Double beam",
+    "ans": 1,
+    "definition": "Paleontologists named Deinonychus 'Terrible claw' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What does the dinosaur name 'Giganotosaurus' mean?",
+    "option1": "Terrible claw",
+    "option2": "Spine lizard",
+    "option3": "Giant southern lizard",
+    "option4": "Heavy claw",
+    "ans": 3,
+    "definition": "Paleontologists named Giganotosaurus 'Giant southern lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "Which tiny Cretaceous mammal scurried among dinosaur shadows and ate insects?",
+    "option1": "Woolly mammoths",
+    "option2": "Polar bears",
+    "option3": "Early mouse-sized mammals",
+    "option4": "Blue whales",
+    "ans": 3,
+    "definition": "During the Age of Dinosaurs, mammals were mostly small, nocturnal insect- and seed-eaters hiding from giant reptiles."
+  },
+  {
+    "question": "What happens when you compare a T. rex tooth to a Diplodocus tooth?",
+    "option1": "T. rex had thick serrated cones; Diplodocus had thin pencil-like pegs",
+    "option2": "T. rex had no teeth",
+    "option3": "Both had flat molar teeth",
+    "option4": "Diplodocus had sharper fangs",
+    "ans": 1,
+    "definition": "Pencil-like teeth at the front of Diplodocus's mouth acted like a rake to strip fern fronds and needles."
+  },
+  {
+    "question": "What did paleontologists learn from finding dinosaur eggs arranged in neat spirals or circles?",
+    "option1": "Some dinosaurs laid eggs carefully in organized nests",
+    "option2": "Eggs rolled downhill randomly",
+    "option3": "Eggs grew on bushes",
+    "option4": "Eggs fell from trees",
+    "ans": 1,
+    "definition": "Oviraptorid fossils show mothers arranged pairs of eggs in tidy rings and sat in the center to keep them warm."
+  },
+  {
+    "question": "What does the dinosaur name 'Sinoceratops' mean?",
+    "option1": "Double beam",
+    "option2": "Chinese horned face",
+    "option3": "Tiny thief",
+    "option4": "First horned face",
+    "ans": 2,
+    "definition": "Paleontologists named Sinoceratops 'Chinese horned face' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What kind of diet did Deinonychus have?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Insectivore",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "Deinonychus was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "In which part of the world have fossils of Stegosaurus mainly been discovered?",
+    "option1": "Asia (China)",
+    "option2": "North America",
+    "option3": "North Africa",
+    "option4": "Asia (Mongolia)",
+    "ans": 2,
+    "definition": "Fossils of Stegosaurus have been unearthed in North America."
+  },
+  {
+    "question": "In which part of the world have fossils of Ceratosaurus mainly been discovered?",
+    "option1": "South America",
+    "option2": "Africa",
+    "option3": "North America & Europe",
+    "option4": "North Africa",
+    "ans": 3,
+    "definition": "Fossils of Ceratosaurus have been unearthed in North America & Europe."
+  },
+  {
+    "question": "What did Apatosaurus used to be widely called in older books and museums?",
+    "option1": "Megalodon",
+    "option2": "Triceratops",
+    "option3": "Brontosaurus",
+    "option4": "Pterodactyl",
+    "ans": 3,
+    "definition": "For decades scientists thought Brontosaurus and Apatosaurus were the same, though recent studies suggest Brontosaurus may be distinct again!"
+  },
+  {
+    "question": "What kind of diet did Iguanodon have?",
+    "option1": "Insectivore",
+    "option2": "Herbivore",
+    "option3": "Omnivore",
+    "option4": "Filter feeder",
+    "ans": 2,
+    "definition": "Iguanodon was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What does the dinosaur name 'Styracosaurus' mean?",
+    "option1": "Chinese horned face",
+    "option2": "Terrible claw",
+    "option3": "Pretty jaw",
+    "option4": "Spiked lizard",
+    "ans": 4,
+    "definition": "Paleontologists named Styracosaurus 'Spiked lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "Which tiny flying reptile is NOT a dinosaur, even though its name often gets shortened to 'pterodactyl'?",
+    "option1": "Velociraptor",
+    "option2": "Pterodactylus",
+    "option3": "Microraptor",
+    "option4": "Archaeopteryx",
+    "ans": 2,
+    "definition": "Pterodactylus was the first pterosaur ever identified; people often use 'pterodactyl' loosely for winged reptiles."
+  },
+  {
+    "question": "What kind of diet did Dilophosaurus have?",
+    "option1": "Omnivore",
+    "option2": "Insectivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "Dilophosaurus was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Which group of dinosaurs is known as 'duck-billed' dinosaurs?",
+    "option1": "Sauropods",
+    "option2": "Hadrosaurs",
+    "option3": "Ceratopsians",
+    "option4": "Stegosaurs",
+    "ans": 2,
+    "definition": "Hadrosaurs like Parasaurolophus and Edmontosaurus had broad, flat snouts shaped somewhat like a duck's bill."
+  },
+  {
+    "question": "What does a dinosaur's 'fossilized skin impression' look like?",
+    "option1": "A bumpy, scaly, or feathered print pressed into rock",
+    "option2": "Actual soft pink skin",
+    "option3": "A glass statue",
+    "option4": "A melted puddle",
+    "ans": 1,
+    "definition": "Rarely, mud hardened quickly around a dinosaur, preserving bumpy scale patterns or feather outlines in stone."
+  },
+  {
+    "question": "In which part of the world have fossils of Sinoceratops mainly been discovered?",
+    "option1": "Asia (Mongolia)",
+    "option2": "Antarctica",
+    "option3": "Europe",
+    "option4": "Asia (China)",
+    "ans": 4,
+    "definition": "Fossils of Sinoceratops have been unearthed in Asia (China)."
+  },
+  {
+    "question": "What did duck-billed Parasaurolophus likely use its long, hollow head crest for?",
+    "option1": "Digging deep tunnels",
+    "option2": "Catching flying insects",
+    "option3": "Storing extra water",
+    "option4": "Making loud trumpeting sounds",
+    "ans": 4,
+    "definition": "Air passed through tubes inside Parasaurolophus's curved crest like a trombone to call to its herd."
+  },
+  {
+    "question": "During which time period did Brachiosaurus live?",
+    "option1": "Cretaceous",
+    "option2": "Late Jurassic",
+    "option3": "Late Cretaceous",
+    "option4": "Late Triassic",
+    "ans": 2,
+    "definition": "Brachiosaurus lived during the Late Jurassic part of the Age of Dinosaurs."
+  },
+  {
+    "question": "Where were the nostrils located on Brachiosaurus's skull?",
+    "option1": "High on top of its head",
+    "option2": "On its knees",
+    "option3": "Under its chin",
+    "option4": "At the tip of its tail",
+    "ans": 1,
+    "definition": "Brachiosaurus had a tall crest on top of its skull where its large nasal openings sat."
+  },
+  {
+    "question": "What kind of diet did Ankylosaurus have?",
+    "option1": "Herbivore",
+    "option2": "Insectivore",
+    "option3": "Omnivore",
+    "option4": "Carnivore",
+    "ans": 1,
+    "definition": "Ankylosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What kind of diet did Gallimimus have?",
+    "option1": "Insectivore",
+    "option2": "Omnivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 2,
+    "definition": "Gallimimus was a omnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Which famous fossil site in Utah, USA, preserves a quarry wall packed with Jurassic dinosaur bones?",
+    "option1": "Yellowstone Geysers",
+    "option2": "Everglades Park",
+    "option3": "Mount Rushmore",
+    "option4": "Dinosaur National Monument",
+    "ans": 4,
+    "definition": "At Dinosaur National Monument, visitors can see hundreds of real Jurassic bones still embedded in a sandstone cliff!"
+  },
+  {
+    "question": "What kind of diet did Maiasaura have?",
+    "option1": "Herbivore",
+    "option2": "Carnivore",
+    "option3": "Filter feeder",
+    "option4": "Omnivore",
+    "ans": 1,
+    "definition": "Maiasaura was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What is unusual about the front legs of Brachiosaurus compared to its back legs?",
+    "option1": "Its front legs were wings",
+    "option2": "Its front legs had flippers",
+    "option3": "Its front legs were missing",
+    "option4": "Its front legs were longer",
+    "ans": 4,
+    "definition": "Unlike most dinosaurs, Brachiosaurus had longer front legs than back legs, giving it a tall giraffe-like posture."
+  },
+  {
+    "question": "Which dinosaur's name means 'egg thief,' even though fossils later showed it was brooding its own nest?",
+    "option1": "Oviraptor",
+    "option2": "Diplodocus",
+    "option3": "Allosaurus",
+    "option4": "Triceratops",
+    "ans": 1,
+    "definition": "Oviraptor was first found atop a nest and misnamed 'egg thief,' but scientists later realized those were its own eggs!"
+  },
+  {
+    "question": "In which part of the world have fossils of Cryolophosaurus mainly been discovered?",
+    "option1": "Asia (Mongolia)",
+    "option2": "Africa",
+    "option3": "Antarctica",
+    "option4": "Asia (China)",
+    "ans": 3,
+    "definition": "Fossils of Cryolophosaurus have been unearthed in Antarctica."
+  },
+  {
+    "question": "What kind of diet did Stegosaurus have?",
+    "option1": "Omnivore",
+    "option2": "Insectivore",
+    "option3": "Herbivore",
+    "option4": "Carnivore",
+    "ans": 3,
+    "definition": "Stegosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "During which time period did Parasaurolophus live?",
+    "option1": "Late Cretaceous",
+    "option2": "Early Cretaceous",
+    "option3": "Late Triassic",
+    "option4": "Early Jurassic",
+    "ans": 1,
+    "definition": "Parasaurolophus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "Why did many plant-eating dinosaurs swallow big mouthfuls without chewing carefully?",
+    "option1": "They had invisible teeth",
+    "option2": "Their stomachs and gizzards broke down plants with bacteria and stones",
+    "option3": "They only drank fruit juice",
+    "option4": "They dissolved leaves in sunlight",
+    "ans": 2,
+    "definition": "Sauropods stripped leaves with peg teeth and let huge fermenting stomachs digest the plants over days."
+  },
+  {
+    "question": "What is a scientist who studies fossils called?",
+    "option1": "Botanist",
+    "option2": "Meteorologist",
+    "option3": "Astronomer",
+    "option4": "Paleontologist",
+    "ans": 4,
+    "definition": "A paleontologist studies fossils to learn about ancient plants, animals, and dinosaurs."
+  },
+  {
+    "question": "Which period came FIRST in the Age of Dinosaurs?",
+    "option1": "Triassic Period",
+    "option2": "Jurassic Period",
+    "option3": "Cretaceous Period",
+    "option4": "Cenozoic Period",
+    "ans": 1,
+    "definition": "Dinosaurs first appeared during the Triassic Period, around 230 to 240 million years ago."
+  },
+  {
+    "question": "In which part of the world have fossils of Giganotosaurus mainly been discovered?",
+    "option1": "South America",
+    "option2": "Europe",
+    "option3": "Antarctica",
+    "option4": "North Africa",
+    "ans": 1,
+    "definition": "Fossils of Giganotosaurus have been unearthed in South America."
+  },
+  {
+    "question": "What does the dinosaur name 'Dilophosaurus' mean?",
+    "option1": "Two-crested lizard",
+    "option2": "Meat-eating bull",
+    "option3": "Edmonton lizard",
+    "option4": "Arm lizard",
+    "ans": 1,
+    "definition": "Paleontologists named Dilophosaurus 'Two-crested lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "Which giant ancient insect ancestor lived BEFORE dinosaurs, with dragonfly wings 70 cm across?",
+    "option1": "Velociraptor",
+    "option2": "Meganeura",
+    "option3": "Pteranodon",
+    "option4": "Compsognathus",
+    "ans": 2,
+    "definition": "Meganeura was a giant dragonfly-like insect from the Carboniferous Period when Earth had extra oxygen in the air."
+  },
+  {
+    "question": "During which time period did Carnotaurus live?",
+    "option1": "Early Cretaceous",
+    "option2": "Late Cretaceous",
+    "option3": "Late Triassic",
+    "option4": "Late Jurassic",
+    "ans": 2,
+    "definition": "Carnotaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What heavy weapon did Ankylosaurus carry at the tip of its tail?",
+    "option1": "Venomous stingers",
+    "option2": "A solid bony club",
+    "option3": "A pair of horns",
+    "option4": "A sticky tongue",
+    "ans": 2,
+    "definition": "Ankylosaurus had a massive fused bone club at the end of its tail to swing at predators like T. rex."
+  },
+  {
+    "question": "In which part of the world have fossils of Ankylosaurus mainly been discovered?",
+    "option1": "Africa",
+    "option2": "South America",
+    "option3": "North Africa",
+    "option4": "North America",
+    "ans": 4,
+    "definition": "Fossils of Ankylosaurus have been unearthed in North America."
+  },
+  {
+    "question": "What is the name of the famous fossil formation in the western USA where Stegosaurus and Allosaurus are found?",
+    "option1": "Grand Canyon Rim",
+    "option2": "Morrison Formation",
+    "option3": "Mariana Trench",
+    "option4": "Sahara Basin",
+    "ans": 2,
+    "definition": "The Jurassic Morrison Formation spans several US states and has produced tons of Stegosaurus, Allosaurus, and Diplodocus bones."
+  },
+  {
+    "question": "What kind of diet did Giganotosaurus have?",
+    "option1": "Insectivore",
+    "option2": "Carnivore",
+    "option3": "Omnivore",
+    "option4": "Filter feeder",
+    "ans": 2,
+    "definition": "Giganotosaurus was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What is a museum's 'mounted skeleton'?",
+    "option1": "A dinosaur footprint in mud",
+    "option2": "A painting on canvas",
+    "option3": "Fossil bones or casts assembled onto a metal frame in a lifelike pose",
+    "option4": "A pile of loose pebbles",
+    "ans": 3,
+    "definition": "Mounted skeletons use hidden steel supports so visitors can see how tall and long a dinosaur really was."
+  },
+  {
+    "question": "Which tool do paleontologists use for tiny, delicate fossil cleaning in a lab?",
+    "option1": "Chainsaws",
+    "option2": "Small brushes and dental picks",
+    "option3": "Giant wrecking balls",
+    "option4": "Garden lawnmowers",
+    "ans": 2,
+    "definition": "After heavy rock is removed, fossil preparators use fine brushes, needles, and tiny air scribes to uncover details."
+  },
+  {
+    "question": "Which period came LAST in the Age of Dinosaurs?",
+    "option1": "Permian Period",
+    "option2": "Cretaceous Period",
+    "option3": "Triassic Period",
+    "option4": "Jurassic Period",
+    "ans": 2,
+    "definition": "The Cretaceous Period was the final chapter of the non-avian dinosaurs, ending 66 million years ago."
+  },
+  {
+    "question": "What kind of diet did Triceratops have?",
+    "option1": "Omnivore",
+    "option2": "Filter feeder",
+    "option3": "Herbivore",
+    "option4": "Insectivore",
+    "ans": 3,
+    "definition": "Triceratops was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "During which time period did Triceratops live?",
+    "option1": "Late Cretaceous",
+    "option2": "Late Jurassic",
+    "option3": "Early Jurassic",
+    "option4": "Late Triassic",
+    "ans": 1,
+    "definition": "Triceratops lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "About how big was the brain of a Stegosaurus compared to everyday objects?",
+    "option1": "About the size of a walnut",
+    "option2": "About the size of a basketball",
+    "option3": "About the size of a watermelon",
+    "option4": "About the size of a car",
+    "ans": 1,
+    "definition": "Even though Stegosaurus was as heavy as an elephant, its brain was tiny—roughly the size of a walnut or plum."
+  },
+  {
+    "question": "Why could a plant-eating dinosaur's teeth tell scientists what it ate?",
+    "option1": "Flat or leaf-shaped teeth grind plants, sharp teeth slice meat",
+    "option2": "Only carnivores had teeth",
+    "option3": "Herbivores had metal teeth",
+    "option4": "Teeth change color after death",
+    "ans": 1,
+    "definition": "Teeth shape matches diet: serrated steak-knife teeth belonged to meat-eaters, while peg or grinding teeth belonged to plant-eaters."
+  },
+  {
+    "question": "What kind of diet did Compsognathus have?",
+    "option1": "Omnivore",
+    "option2": "Herbivore",
+    "option3": "Insectivore",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "Compsognathus was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Which famous fossil hunter was the first person to recognize that fossils came from extinct reptiles like Iguanodon?",
+    "option1": "Gideon Mantell",
+    "option2": "Isaac Newton",
+    "option3": "Louis Pasteur",
+    "option4": "Neil Armstrong",
+    "ans": 1,
+    "definition": "English doctor Gideon Mantell and his wife Mary Ann Mantell studied fossil teeth in the 1820s and named Iguanodon."
+  },
+  {
+    "question": "What kind of diet did Baryonyx have?",
+    "option1": "Insectivore",
+    "option2": "Herbivore",
+    "option3": "Omnivore",
+    "option4": "Carnivore (fish-eater)",
+    "ans": 4,
+    "definition": "Baryonyx was a carnivore (fish-eater), identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Why did many meat-eating dinosaurs have hollow limb bones?",
+    "option1": "To store rainwater",
+    "option2": "To stay light, fast, and agile",
+    "option3": "To float on oceans",
+    "option4": "To play musical notes",
+    "ans": 2,
+    "definition": "Hollow bones reinforced from the inside kept theropods strong without weighing them down."
+  },
+  {
+    "question": "During which time period did Styracosaurus live?",
+    "option1": "Late Cretaceous",
+    "option2": "Late Triassic",
+    "option3": "Early Jurassic",
+    "option4": "Early Cretaceous",
+    "ans": 1,
+    "definition": "Styracosaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "How did giant sauropods reach high tree branches without getting dizzy?",
+    "option1": "Strong hearts and long necks held diagonally or swept side to side",
+    "option2": "They jumped onto branches",
+    "option3": "They stood on their tails",
+    "option4": "They climbed like monkeys",
+    "ans": 1,
+    "definition": "Sauropods swung their long necks across wide arcs of trees so they could eat huge amounts of leaves with little walking."
+  },
+  {
+    "question": "What kind of diet did Microraptor have?",
+    "option1": "Carnivore",
+    "option2": "Herbivore",
+    "option3": "Omnivore",
+    "option4": "Filter feeder",
+    "ans": 1,
+    "definition": "Microraptor was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What kind of diet did Pachycephalosaurus have?",
+    "option1": "Herbivore",
+    "option2": "Insectivore",
+    "option3": "Omnivore",
+    "option4": "Carnivore",
+    "ans": 3,
+    "definition": "Pachycephalosaurus was a omnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "In which part of the world have fossils of Carnotaurus mainly been discovered?",
+    "option1": "Asia (China)",
+    "option2": "North Africa",
+    "option3": "South America",
+    "option4": "Antarctica",
+    "ans": 3,
+    "definition": "Fossils of Carnotaurus have been unearthed in South America."
+  },
+  {
+    "question": "What is the difference between ankylosaurids and nodosaurids?",
+    "option1": "Ankylosaurids lived in deep oceans",
+    "option2": "Nodosaurids had feathers only",
+    "option3": "Ankylosaurids had tail clubs while nodosaurids did not",
+    "option4": "Nodosaurids could fly",
+    "ans": 3,
+    "definition": "Both were heavily armored plant-eaters, but nodosaurids lacked the heavy bony tail club of ankylosaurids."
+  },
+  {
+    "question": "Which creature is a prehistoric flying reptile with a huge head crest that helped it steer in the air?",
+    "option1": "Diplodocus",
+    "option2": "Ankylosaurus",
+    "option3": "Pteranodon",
+    "option4": "Stegosaurus",
+    "ans": 3,
+    "definition": "Pteranodon had a sleek, toothless beak for scooping fish and a long backward-pointing crest on its head."
+  },
+  {
+    "question": "What golden material is actually fossilized tree resin that can trap ancient insects?",
+    "option1": "Granite",
+    "option2": "Limestone",
+    "option3": "Quartz",
+    "option4": "Amber",
+    "ans": 4,
+    "definition": "Amber is hardened, fossilized tree sap that sometimes preserves tiny insects and feathers from dinosaur times."
+  },
+  {
+    "question": "Why didn't dinosaurs freeze in Antarctica during the Cretaceous Period?",
+    "option1": "Antarctica had giant heaters",
+    "option2": "Dinosaurs wore wool coats",
+    "option3": "Earth's climate was much warmer and Antarctica had forests",
+    "option4": "Antarctica was underwater",
+    "ans": 3,
+    "definition": "During the Cretaceous, Earth had no polar ice caps, and dinosaurs like Cryolophosaurus lived in polar forests!"
+  },
+  {
+    "question": "Why was the dinosaur Maiasaura given a name meaning 'good mother lizard'?",
+    "option1": "It lived in the ocean",
+    "option2": "It fed babies with milk",
+    "option3": "Fossils showed it cared for babies in nests",
+    "option4": "It carried babies in a pouch",
+    "ans": 3,
+    "definition": "Fossil nests in Montana showed Maiasaura babies stayed in nests and were fed by parents until they grew bigger."
+  },
+  {
+    "question": "What kind of diet did Protoceratops have?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Herbivore",
+    "option4": "Insectivore",
+    "ans": 3,
+    "definition": "Protoceratops was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Which famous fossil bird-like dinosaur sat on its eggs just like a brooding hen?",
+    "option1": "Ankylosaurus",
+    "option2": "Brachiosaurus",
+    "option3": "Citipati",
+    "option4": "Stegosaurus",
+    "ans": 3,
+    "definition": "Several Citipati skeletons were found in Mongolia with their feathered arms spread right over clutches of eggs."
+  },
+  {
+    "question": "Which giant Cretaceous sea turtle grew over 4 meters wide from flipper to flipper?",
+    "option1": "Compsognathus",
+    "option2": "Protoceratops",
+    "option3": "Archelon",
+    "option4": "Stegosaurus",
+    "ans": 3,
+    "definition": "Archelon was the largest sea turtle ever discovered, gliding through the ancient sea that once covered central North America."
+  },
+  {
+    "question": "In which part of the world have fossils of Pachycephalosaurus mainly been discovered?",
+    "option1": "Asia (China)",
+    "option2": "North America",
+    "option3": "South America",
+    "option4": "Africa",
+    "ans": 2,
+    "definition": "Fossils of Pachycephalosaurus have been unearthed in North America."
+  },
+  {
+    "question": "What does the name 'Tyrannosaurus rex' mean?",
+    "option1": "Tyrant lizard king",
+    "option2": "Three-horned face",
+    "option3": "Swift thief",
+    "option4": "Armored tank",
+    "ans": 1,
+    "definition": "'Tyrannosaurus' means tyrant lizard and 'rex' means king in Latin, fitting this giant predator."
+  },
+  {
+    "question": "Who coined the scientific name 'Dinosauria' in 1842?",
+    "option1": "Mary Anning",
+    "option2": "Richard Owen",
+    "option3": "Charles Darwin",
+    "option4": "Isaac Newton",
+    "ans": 2,
+    "definition": "British scientist Sir Richard Owen invented the name 'Dinosauria' after studying giant fossil bones."
+  },
+  {
+    "question": "Which part of a dinosaur skeleton is almost always the hardest and most common fossil found?",
+    "option1": "Teeth",
+    "option2": "Eyeballs",
+    "option3": "Ears",
+    "option4": "Lungs",
+    "ans": 1,
+    "definition": "Tooth enamel is the hardest tissue in the body, so fossil dinosaur teeth survive far more often than soft tissues."
+  },
+  {
+    "question": "What did the first dinosaur fossil ever scientifically named in 1824 get called?",
+    "option1": "Brachiosaurus",
+    "option2": "Megalosaurus",
+    "option3": "Velociraptor",
+    "option4": "Tyrannosaurus",
+    "ans": 2,
+    "definition": "William Buckland named Megalosaurus ('great lizard') in 1824, twenty years before the word 'dinosaur' even existed."
+  },
+  {
+    "question": "During which time period did Sinoceratops live?",
+    "option1": "Early Jurassic",
+    "option2": "Early Cretaceous",
+    "option3": "Late Cretaceous",
+    "option4": "Late Triassic",
+    "ans": 3,
+    "definition": "Sinoceratops lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What do we call a dinosaur that ate only plants?",
+    "option1": "Herbivore",
+    "option2": "Insectivore",
+    "option3": "Omnivore",
+    "option4": "Carnivore",
+    "ans": 1,
+    "definition": "Herbivores had flat or peg-like teeth designed for chewing, stripping, or grinding leaves and plants."
+  },
+  {
+    "question": "Which horned dinosaur had a huge nose horn and a massive curved pair of hooks at the top of its frill?",
+    "option1": "Stegosaurus",
+    "option2": "Diplodocus",
+    "option3": "Centrosaurus",
+    "option4": "Compsognathus",
+    "ans": 3,
+    "definition": "Centrosaurus lived in large herds in Late Cretaceous North America and had a prominent horn on its nose."
+  },
+  {
+    "question": "Were flying reptiles like Pteranodon actually dinosaurs?",
+    "option1": "No, they were giant bats",
+    "option2": "Yes, they were sauropods",
+    "option3": "No, they were pterosaurs",
+    "option4": "Yes, they were theropods",
+    "ans": 3,
+    "definition": "Pteranodon and Quetzalcoatlus were pterosaurs—flying reptiles closely related to dinosaurs, not true dinosaurs."
+  },
+  {
+    "question": "What does the dinosaur name 'Iguanodon' mean?",
+    "option1": "Three-horned face",
+    "option2": "Frozen crested lizard",
+    "option3": "Iguana tooth",
+    "option4": "Heavy claw",
+    "ans": 3,
+    "definition": "Paleontologists named Iguanodon 'Iguana tooth' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What kind of diet did Edmontosaurus have?",
+    "option1": "Insectivore",
+    "option2": "Carnivore",
+    "option3": "Herbivore",
+    "option4": "Filter feeder",
+    "ans": 3,
+    "definition": "Edmontosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What covered the back and sides of Ankylosaurus for protection?",
+    "option1": "Slippery fish scales",
+    "option2": "Soft fur",
+    "option3": "Thick bony armor plates",
+    "option4": "Long peacock feathers",
+    "ans": 3,
+    "definition": "Ankylosaurus was like a living tank covered in tough bony plates called osteoderms."
+  },
+  {
+    "question": "During which time period did Maiasaura live?",
+    "option1": "Late Triassic",
+    "option2": "Early Jurassic",
+    "option3": "Late Cretaceous",
+    "option4": "Early Cretaceous",
+    "ans": 3,
+    "definition": "Maiasaura lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "During which time period did Stegosaurus live?",
+    "option1": "Late Jurassic",
+    "option2": "Early Jurassic",
+    "option3": "Late Cretaceous",
+    "option4": "Cretaceous",
+    "ans": 1,
+    "definition": "Stegosaurus lived during the Late Jurassic part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What happens to dinosaur bones during fossilization so they turn hard like rock?",
+    "option1": "Tree roots glue them together",
+    "option2": "Minerals slowly replace the bone spaces",
+    "option3": "Sunbeams bake them into glass",
+    "option4": "Saltwater freezes them into ice",
+    "ans": 2,
+    "definition": "Over millions of years, groundwater deposits minerals into tiny pores in buried bones, turning them to stone."
+  },
+  {
+    "question": "What kind of diet did Plateosaurus have?",
+    "option1": "Omnivore",
+    "option2": "Filter feeder",
+    "option3": "Herbivore",
+    "option4": "Insectivore",
+    "ans": 3,
+    "definition": "Plateosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "How did giant sauropods like Brachiosaurus breathe efficiently despite their huge size?",
+    "option1": "Through their toenails",
+    "option2": "Through gills on their necks",
+    "option3": "They held one breath all day",
+    "option4": "With bird-like air sacs connected to hollow bones",
+    "ans": 4,
+    "definition": "Sauropods had hollow vertebrae filled with air sacs like modern birds, making their skeletons lighter and breathing super efficient."
+  },
+  {
+    "question": "In which part of the world have fossils of Velociraptor mainly been discovered?",
+    "option1": "Europe",
+    "option2": "North America",
+    "option3": "Africa",
+    "option4": "Asia (Mongolia)",
+    "ans": 4,
+    "definition": "Fossils of Velociraptor have been unearthed in Asia (Mongolia)."
+  },
+  {
+    "question": "About how big was a real Velociraptor in life?",
+    "option1": "As tall as a giraffe",
+    "option2": "Larger than a school bus",
+    "option3": "Tiny as a bumblebee",
+    "option4": "About the size of a turkey",
+    "ans": 4,
+    "definition": "Real Velociraptors were around 2 meters long including their tail and only about half a meter tall at the hip!"
+  },
+  {
+    "question": "Which giant plant-eating dinosaur from South America is among the heaviest land animals ever?",
+    "option1": "Compsognathus",
+    "option2": "Microraptor",
+    "option3": "Velociraptor",
+    "option4": "Argentinosaurus",
+    "ans": 4,
+    "definition": "Argentinosaurus was a colossal titanosaur estimated to weigh 65 to 80 metric tons!"
+  },
+  {
+    "question": "How did T. rex's bite compare to other land predators?",
+    "option1": "It had weak jaws and only lapped soup",
+    "option2": "It swallowed rocks instead of biting",
+    "option3": "It had one of the strongest bites of any land animal ever",
+    "option4": "It had no teeth",
+    "ans": 3,
+    "definition": "T. rex's thick jaws and banana-shaped teeth could crunch straight through solid bone!"
+  },
+  {
+    "question": "Which giant sea reptile of the Late Cretaceous could grow up to 15 meters long with double-hinged jaws?",
+    "option1": "Mosasaurus",
+    "option2": "Triceratops",
+    "option3": "Stegosaurus",
+    "option4": "Compsognathus",
+    "ans": 1,
+    "definition": "Mosasaurus was a huge ocean-going lizard related to monitor lizards, ruling Cretaceous seas."
+  },
+  {
+    "question": "What was the climate like during most of the Jurassic and Cretaceous Periods?",
+    "option1": "Covered completely in lava",
+    "option2": "Dry with zero oceans",
+    "option3": "Frozen solid from pole to pole",
+    "option4": "Warm with lush forests and almost no polar ice",
+    "ans": 4,
+    "definition": "High carbon dioxide and warm oceans kept even polar regions green and mild during much of the Mesozoic."
+  },
+  {
+    "question": "Why are dinosaur footprints usually found without any dinosaur bones right next to them?",
+    "option1": "Footprints were carved by rocks",
+    "option2": "Footprints harden in mud quickly, while bones wash away or decay",
+    "option3": "Dinosaurs dropped their feet off",
+    "option4": "Bones turn into clouds",
+    "ans": 2,
+    "definition": "An animal makes thousands of footprints in its life, whereas it leaves only one skeleton that must be buried fast to fossilize."
+  },
+  {
+    "question": "What does the dinosaur name 'Kentrosaurus' mean?",
+    "option1": "Terrible claw",
+    "option2": "Egg thief",
+    "option3": "Spiked lizard",
+    "option4": "Three-horned face",
+    "ans": 3,
+    "definition": "Paleontologists named Kentrosaurus 'Spiked lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What kind of diet did Brachiosaurus have?",
+    "option1": "Filter feeder",
+    "option2": "Omnivore",
+    "option3": "Carnivore",
+    "option4": "Herbivore",
+    "ans": 4,
+    "definition": "Brachiosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "Which famous prehistoric giant sloth lived AFTER dinosaurs—during the Ice Age?",
+    "option1": "Brachiosaurus",
+    "option2": "Stegosaurus",
+    "option3": "Allosaurus",
+    "option4": "Megatherium",
+    "ans": 4,
+    "definition": "Giant ground sloths like Megatherium lived millions of years after dinosaurs, alongside mammoths and saber-toothed cats."
+  },
+  {
+    "question": "Which spiked dinosaur from China had huge shoulder spikes and lived in the Late Jurassic?",
+    "option1": "Velociraptor",
+    "option2": "T. rex",
+    "option3": "Triceratops",
+    "option4": "Tuojiangosaurus",
+    "ans": 4,
+    "definition": "Tuojiangosaurus was a Chinese stegosaur with 15 pairs of pointed plates and sharp tail spikes."
+  },
+  {
+    "question": "What kind of diet did Spinosaurus have?",
+    "option1": "Filter feeder",
+    "option2": "Herbivore",
+    "option3": "Carnivore (fish-eater)",
+    "option4": "Omnivore",
+    "ans": 3,
+    "definition": "Spinosaurus was a carnivore (fish-eater), identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "How many rows of bony plates ran down the back of Stegosaurus?",
+    "option1": "Four rows",
+    "option2": "One row",
+    "option3": "Two rows",
+    "option4": "Six rows",
+    "ans": 3,
+    "definition": "Stegosaurus had two alternating rows of flat, kite-shaped bony plates along its back."
+  },
+  {
+    "question": "During which time period did Baryonyx live?",
+    "option1": "Early Jurassic",
+    "option2": "Early Cretaceous",
+    "option3": "Late Triassic",
+    "option4": "Late Cretaceous",
+    "ans": 2,
+    "definition": "Baryonyx lived during the Early Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What kind of diet did Ceratosaurus have?",
+    "option1": "Insectivore",
+    "option2": "Herbivore",
+    "option3": "Filter feeder",
+    "option4": "Carnivore",
+    "ans": 4,
+    "definition": "Ceratosaurus was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "In which part of the world have fossils of Brachiosaurus mainly been discovered?",
+    "option1": "Europe",
+    "option2": "North Africa",
+    "option3": "North America",
+    "option4": "Africa",
+    "ans": 3,
+    "definition": "Fossils of Brachiosaurus have been unearthed in North America."
+  },
+  {
+    "question": "What was the nickname for the four sharp spikes at the end of a Stegosaurus's tail?",
+    "option1": "Raptortip",
+    "option2": "Ankyloclub",
+    "option3": "Ceratops",
+    "option4": "Thagomizer",
+    "ans": 4,
+    "definition": "Paleontologists playfully adopted the word 'thagomizer' from a comic strip for Stegosaurus's four tail spikes."
+  },
+  {
+    "question": "Did early humans ever live at the same time as non-avian dinosaurs like T. rex?",
+    "option1": "Yes, in ancient Egypt",
+    "option2": "No, humans appeared over 60 million years later",
+    "option3": "Yes, they kept T. rex as pets",
+    "option4": "Yes, during the Jurassic Period",
+    "ans": 2,
+    "definition": "Non-avian dinosaurs went extinct 66 million years ago, while early humans evolved only a few million years ago."
+  },
+  {
+    "question": "What does the dinosaur name 'Cryolophosaurus' mean?",
+    "option1": "Frozen crested lizard",
+    "option2": "Argentina lizard",
+    "option3": "Two-crested lizard",
+    "option4": "Scythe lizard",
+    "ans": 1,
+    "definition": "Paleontologists named Cryolophosaurus 'Frozen crested lizard' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What do we call a skeleton made mostly of plastic casts modeled from real fossils for museum display?",
+    "option1": "A fossil egg",
+    "option2": "A robot",
+    "option3": "A fossil cast",
+    "option4": "A trace footprint",
+    "ans": 3,
+    "definition": "Real dinosaur bones are super heavy and fragile, so museums often mount lightweight casts while storing originals safely for study."
+  },
+  {
+    "question": "In which part of the world have fossils of Oviraptor mainly been discovered?",
+    "option1": "Asia (China)",
+    "option2": "Europe",
+    "option3": "Asia (Mongolia)",
+    "option4": "North Africa",
+    "ans": 3,
+    "definition": "Fossils of Oviraptor have been unearthed in Asia (Mongolia)."
+  },
+  {
+    "question": "Which famous T. rex skeleton is one of the largest and most complete ever found, displayed in Chicago?",
+    "option1": "Nessie",
+    "option2": "Rexy",
+    "option3": "Sue",
+    "option4": "Lucy",
+    "ans": 3,
+    "definition": "Discovered in South Dakota in 1990, 'Sue' is a remarkably complete T. rex skeleton at the Field Museum."
+  },
+  {
+    "question": "Which fish-eating dinosaur discovered in England had a huge curved claw on each thumb?",
+    "option1": "Baryonyx",
+    "option2": "Apatosaurus",
+    "option3": "Stegosaurus",
+    "option4": "Triceratops",
+    "ans": 1,
+    "definition": "Baryonyx means 'heavy claw' after the 30-centimeter claw on its hand, which likely helped snag slippery fish."
+  },
+  {
+    "question": "What made Herrerasaurus special among Triassic dinosaurs?",
+    "option1": "It swam in deep oceans",
+    "option2": "It was one of the earliest large meat-eating dinosaurs",
+    "option3": "It was smaller than an ant",
+    "option4": "It had a club tail",
+    "ans": 2,
+    "definition": "Herrerasaurus hunted in Late Triassic Argentina about 230 million years ago."
+  },
+  {
+    "question": "Which huge ancient shark lived millions of years AFTER the dinosaurs went extinct (not alongside T. rex)?",
+    "option1": "Megalodon",
+    "option2": "Ichthyosaurus",
+    "option3": "Mosasaurus",
+    "option4": "Plesiosaurus",
+    "ans": 1,
+    "definition": "Megalodon lived roughly 23 to 3.6 million years ago—long after T. rex disappeared 66 million years ago!"
+  },
+  {
+    "question": "Which dinosaur from Africa had two long rows of hollow spines along its neck and back, possibly covered in keratin horns?",
+    "option1": "Amargasaurus",
+    "option2": "Velociraptor",
+    "option3": "Triceratops",
+    "option4": "Stegosaurus",
+    "ans": 1,
+    "definition": "Amargasaurus was a smaller sauropod from Argentina with dramatic twin rows of tall neck spines!"
+  },
+  {
+    "question": "What do we call fossilized footprints, burrows, or tracks left by dinosaurs?",
+    "option1": "Body fossils",
+    "option2": "Crystal fossils",
+    "option3": "Trace fossils",
+    "option4": "Lava fossils",
+    "ans": 3,
+    "definition": "Trace fossils record an animal's activity, such as footprints or nest impressions, rather than its actual bones."
+  },
+  {
+    "question": "Which early dinosaur from South America was one of the first small, fast meat-eaters in the Late Triassic?",
+    "option1": "Triceratops",
+    "option2": "Eoraptor",
+    "option3": "Parasaurolophus",
+    "option4": "Ankylosaurus",
+    "ans": 2,
+    "definition": "Eoraptor ('dawn thief') lived about 230 million years ago in Argentina and was only about 1 meter long."
+  },
+  {
+    "question": "During which time period did Velociraptor live?",
+    "option1": "Early Jurassic",
+    "option2": "Early Cretaceous",
+    "option3": "Late Cretaceous",
+    "option4": "Late Triassic",
+    "ans": 3,
+    "definition": "Velociraptor lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "During which time period did Argentinosaurus live?",
+    "option1": "Early Cretaceous",
+    "option2": "Late Triassic",
+    "option3": "Late Cretaceous",
+    "option4": "Early Jurassic",
+    "ans": 3,
+    "definition": "Argentinosaurus lived during the Late Cretaceous part of the Age of Dinosaurs."
+  },
+  {
+    "question": "What kind of diet did Diplodocus have?",
+    "option1": "Carnivore",
+    "option2": "Filter feeder",
+    "option3": "Herbivore",
+    "option4": "Omnivore",
+    "ans": 3,
+    "definition": "Diplodocus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "During which time period did Coelophysis live?",
+    "option1": "Late Jurassic",
+    "option2": "Late Cretaceous",
+    "option3": "Late Triassic",
+    "option4": "Early Jurassic",
+    "ans": 3,
+    "definition": "Coelophysis lived during the Late Triassic part of the Age of Dinosaurs."
+  },
+  {
+    "question": "In which part of the world have fossils of Gallimimus mainly been discovered?",
+    "option1": "Asia (Mongolia)",
+    "option2": "North America",
+    "option3": "Antarctica",
+    "option4": "Europe",
+    "ans": 1,
+    "definition": "Fossils of Gallimimus have been unearthed in Asia (Mongolia)."
+  },
+  {
+    "question": "What kind of diet did Styracosaurus have?",
+    "option1": "Insectivore",
+    "option2": "Filter feeder",
+    "option3": "Herbivore",
+    "option4": "Omnivore",
+    "ans": 3,
+    "definition": "Styracosaurus was a herbivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "In which country was the twin-spined sauropod Amargasaurus discovered?",
+    "option1": "Japan",
+    "option2": "Canada",
+    "option3": "Australia",
+    "option4": "Argentina",
+    "ans": 4,
+    "definition": "Amargasaurus was discovered in La Amarga in Argentina and is famous for its twin rows of tall neck spines."
+  },
+  {
+    "question": "How can scientists tell how old a dinosaur was when it died?",
+    "option1": "By counting its teeth",
+    "option2": "By weighing its skull",
+    "option3": "By measuring the length of its shadow",
+    "option4": "By counting growth rings inside sliced leg bones",
+    "ans": 4,
+    "definition": "Just like tree rings, dinosaur bones formed annual growth lines as the animal grew faster in warm seasons and slower in cool ones."
+  },
+  {
+    "question": "What kind of diet did Velociraptor have?",
+    "option1": "Carnivore",
+    "option2": "Filter feeder",
+    "option3": "Omnivore",
+    "option4": "Herbivore",
+    "ans": 1,
+    "definition": "Velociraptor was a carnivore, identifiable from the shape of its teeth and jaws."
+  },
+  {
+    "question": "What special feature did Troodon (a small bird-like dinosaur) have compared to most other dinosaurs?",
+    "option1": "Ten horns on its nose",
+    "option2": "A shell like a crab",
+    "option3": "Very large eyes and a relatively big brain",
+    "option4": "Two sets of wings",
+    "ans": 3,
+    "definition": "Troodon and related dinosaurs had large eyes for good vision and one of the largest brain-to-body ratios among dinosaurs."
+  },
+  {
+    "question": "Which marine reptile looked somewhat like a dolphin and gave birth to live young in the sea?",
+    "option1": "Brachiosaurus",
+    "option2": "Ankylosaurus",
+    "option3": "Ichthyosaurus",
+    "option4": "Carnotaurus",
+    "ans": 3,
+    "definition": "Ichthyosaurus was a streamlined marine reptile whose name means 'fish lizard,' though it breathed air."
+  },
+  {
+    "question": "In which part of the world have fossils of Plateosaurus mainly been discovered?",
+    "option1": "Asia (China)",
+    "option2": "Europe",
+    "option3": "South America",
+    "option4": "North America",
+    "ans": 2,
+    "definition": "Fossils of Plateosaurus have been unearthed in Europe."
+  },
+  {
+    "question": "What does the dinosaur name 'Carnotaurus' mean?",
+    "option1": "Meat-eating bull",
+    "option2": "Horned lizard",
+    "option3": "Iguana tooth",
+    "option4": "Spiked lizard",
+    "ans": 1,
+    "definition": "Paleontologists named Carnotaurus 'Meat-eating bull' based on its distinctive fossil features or where it was found."
+  },
+  {
+    "question": "What does the dinosaur name 'Velociraptor' mean?",
+    "option1": "Double beam",
+    "option2": "Swift thief",
+    "option3": "Egg thief",
+    "option4": "Argentina lizard",
+    "ans": 2,
+    "definition": "Paleontologists named Velociraptor 'Swift thief' based on its distinctive fossil features or where it was found."
+  }
+]

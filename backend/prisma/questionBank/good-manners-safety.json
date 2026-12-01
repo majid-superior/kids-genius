@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "When you ask a friend or adult for something, which magic word shows good manners?",
+    "option1": "Hurry",
+    "option2": "Please",
+    "option3": "Whatever",
+    "option4": "Gimme",
+    "ans": 2,
+    "definition": "Saying 'please' shows respect and makes people happy to help you."
+  },
+  {
+    "question": "When someone gives you a gift, holds a door, or helps you, what should you say?",
+    "option1": "Thank you",
+    "option2": "Go away",
+    "option3": "Not enough",
+    "option4": "Nothing",
+    "ans": 1,
+    "definition": "Saying 'thank you' shows gratitude and brightens the helper's day."
+  },
+  {
+    "question": "When someone says 'Thank you!' to you, what is a polite reply?",
+    "option1": "Never mind",
+    "option2": "Forget it",
+    "option3": "You're welcome",
+    "option4": "I know",
+    "ans": 3,
+    "definition": "Answering 'You're welcome' or 'My pleasure' finishes a polite exchange warmly."
+  },
+  {
+    "question": "What should you say if you accidentally bump into someone or need to walk past them?",
+    "option1": "Move over",
+    "option2": "Watch it",
+    "option3": "Excuse me",
+    "option4": "Out of my way",
+    "ans": 3,
+    "definition": "Saying 'excuse me' politely lets people know you didn't mean to bump them."
+  },
+  {
+    "question": "If you accidentally break a friend's crayon or hurt someone's feelings, what is the right thing to do?",
+    "option1": "Hide and run away",
+    "option2": "Laugh about it",
+    "option3": "Blame someone else",
+    "option4": "Say 'I'm sorry' sincerely and try to make it right",
+    "ans": 4,
+    "definition": "A real apology owns up to a mistake and shows you care about others' feelings."
+  },
+  {
+    "question": "Before entering someone's closed bedroom or office, what polite habit should you practice?",
+    "option1": "Yell from outside",
+    "option2": "Kick the door open",
+    "option3": "Knock gently and wait to be invited in",
+    "option4": "Peek through the keyhole",
+    "ans": 3,
+    "definition": "Knocking respects other people's privacy and personal space."
+  },
+  {
+    "question": "What should you do when two adults or classmates are already speaking together and you need to ask something?",
+    "option1": "Tap a loud drum",
+    "option2": "Wait politely for a pause and say 'Excuse me'",
+    "option3": "Shout loudly over their voices",
+    "option4": "Pull on their sleeves repeatedly",
+    "ans": 2,
+    "definition": "Waiting for a pause without interrupting shows patience and respect."
+  },
+  {
+    "question": "What is the polite thing to do while eating at the dinner table?",
+    "option1": "Reach across everyone's plates",
+    "option2": "Chew with your mouth closed and wait until everyone is ready",
+    "option3": "Talk with a mouth full of food",
+    "option4": "Throw peas across the table",
+    "ans": 2,
+    "definition": "Good table manners make mealtime pleasant and comfortable for everyone."
+  },
+  {
+    "question": "What should you do when you feel a cough or sneeze coming on?",
+    "option1": "Sneeze onto shared snacks",
+    "option2": "Wipe your nose on your sleeve",
+    "option3": "Cough straight toward a friend's face",
+    "option4": "Cover your mouth and nose with a tissue or the inside of your elbow",
+    "ans": 4,
+    "definition": "Coughing into your elbow stops germs from spreading in the air, then wash your hands!"
+  },
+  {
+    "question": "How should you treat a book or toy that you borrowed from a friend or library?",
+    "option1": "Scribble inside it",
+    "option2": "Leave it out in the rain",
+    "option3": "Keep it forever without asking",
+    "option4": "Keep it clean, handle it gently, and return it on time",
+    "ans": 4,
+    "definition": "Taking care of borrowed items shows trustworthiness and respect."
+  },
+  {
+    "question": "When a new student joins your class looking shy or lonely, what is a kind thing to do?",
+    "option1": "Whisper and stare at them",
+    "option2": "Tell them your group is full",
+    "option3": "Ignore them all week",
+    "option4": "Smile, introduce yourself, and invite them to sit or play with you",
+    "ans": 4,
+    "definition": "A friendly welcome can turn someone's nervous first day into a great day."
+  },
+  {
+    "question": "What should you do if you see a classmate being teased or bullied on the playground?",
+    "option1": "Film it on a phone",
+    "option2": "Join in the teasing",
+    "option3": "Stand up kindly for them or get help from a teacher or trusted adult",
+    "option4": "Stand there and laugh",
+    "ans": 3,
+    "definition": "Upstanders support classmates safely and report bullying to adults who can stop it."
+  },
+  {
+    "question": "If someone is bullying you online or at school, what is the smartest step to take?",
+    "option1": "Tell a trusted adult like a parent, teacher, or school counselor right away",
+    "option2": "Bully someone smaller back",
+    "option3": "Blame yourself",
+    "option4": "Keep it a secret forever",
+    "ans": 1,
+    "definition": "Bullying is never your fault, and trusted adults are there to protect and support you."
+  },
+  {
+    "question": "When two friends both want to play with the same swing or toy at the same time, what is fair?",
+    "option1": "Push the other kid off",
+    "option2": "Take turns or set a fair timer so both kids get to enjoy it",
+    "option3": "Hide the toy from everyone",
+    "option4": "Fight over it until it breaks",
+    "ans": 2,
+    "definition": "Sharing and taking turns keeps games fun and builds strong friendships."
+  },
+  {
+    "question": "What does being honest mean even when you made a mistake?",
+    "option1": "Hiding the broken piece",
+    "option2": "Inventing a story to stay out of trouble",
+    "option3": "Telling the truth instead of making up a lie",
+    "option4": "Blaming your little sibling",
+    "ans": 3,
+    "definition": "Honesty builds trust—parents and teachers respect kids who tell the truth."
+  },
+  {
+    "question": "When someone is speaking to you, how can you show you are a good listener?",
+    "option1": "Walk away mid-sentence",
+    "option2": "Look at them calmly, stay quiet, and listen to their full idea",
+    "option3": "Interrupt every three words",
+    "option4": "Stare at a tablet screen",
+    "ans": 2,
+    "definition": "Active listening helps us understand others and makes friends feel valued."
+  },
+  {
+    "question": "How should you speak to bus drivers, janitors, waiters, and store cashiers?",
+    "option1": "In a bossy tone",
+    "option2": "Politely, with smiles, 'please,' and 'thank you'",
+    "option3": "As if they are invisible",
+    "option4": "By snapping your fingers",
+    "ans": 2,
+    "definition": "Every worker deserves respect and kindness for helping our community."
+  },
+  {
+    "question": "What should you do if you win a board game or sports match?",
+    "option1": "Brag all week long",
+    "option2": "Tease the losing team",
+    "option3": "Refuse to play again",
+    "option4": "Be a good sport—shake hands and say 'Good game!' without bragging",
+    "ans": 4,
+    "definition": "Good sportsmanship means winning gracefully and losing cheerfully."
+  },
+  {
+    "question": "What should you do if you lose a game?",
+    "option1": "Accuse everyone of cheating",
+    "option2": "Throw the game pieces",
+    "option3": "Congratulate the winner and remember games are for fun and learning",
+    "option4": "Cry and quit friendships",
+    "ans": 3,
+    "definition": "Losing kindly shows maturity and makes people love playing with you."
+  },
+  {
+    "question": "When visiting a friend's house, what is an important rule about their family's rules?",
+    "option1": "Follow their house rules politely and clean up toys before leaving",
+    "option2": "Raid their fridge without asking",
+    "option3": "Jump on their couches with muddy shoes",
+    "option4": "Leave toys scattered everywhere",
+    "ans": 1,
+    "definition": "Respecting another family's home ensures you'll be invited back gladly."
+  },
+  {
+    "question": "Why is it important to return a lost wallet, pencil, or toy you find at school?",
+    "option1": "Because it belongs to someone else who may be worried about losing it",
+    "option2": "So you can ask for money",
+    "option3": "Because lost items are ugly",
+    "option4": "Only if a camera is watching",
+    "ans": 1,
+    "definition": "Returning lost things to the owner or Lost & Found is honest and caring."
+  },
+  {
+    "question": "What is empathy?",
+    "option1": "Copying someone's homework",
+    "option2": "Trying to understand and care about how another person is feeling",
+    "option3": "Always wanting to be first in line",
+    "option4": "Ignoring people who are sad",
+    "ans": 2,
+    "definition": "Empathy helps us notice when a friend needs a hug, a helping hand, or kind words."
+  },
+  {
+    "question": "When an elderly grandparent or neighbor is carrying heavy groceries, what is a thoughtful thing to offer?",
+    "option1": "Block the doorway",
+    "option2": "Offer politely to carry a light bag or hold the door open",
+    "option3": "Run past them quickly",
+    "option4": "Laugh if they walk slowly",
+    "ans": 2,
+    "definition": "Helping elders shows kindness and appreciation for people in our community."
+  },
+  {
+    "question": "How should you treat school desks, library books, and park benches?",
+    "option1": "Carve your name into the wood",
+    "option2": "Keep them clean and undamaged so everyone can enjoy them",
+    "option3": "Drop trash underneath",
+    "option4": "Stand on top of chairs",
+    "ans": 2,
+    "definition": "Caring for shared spaces shows pride and respect for the whole community."
+  },
+  {
+    "question": "What should you do with candy wrappers or juice boxes when no trash bin is nearby?",
+    "option1": "Toss them out a car window",
+    "option2": "Keep them in your pocket or backpack until you find a trash or recycling bin",
+    "option3": "Stuff them into bushes",
+    "option4": "Drop them on the sidewalk",
+    "ans": 2,
+    "definition": "Putting trash in bins keeps neighborhoods clean and protects wildlife."
+  },
+  {
+    "question": "When someone makes a mistake in class, like mispronouncing a word, how should classmates react?",
+    "option1": "Laugh loudly at them",
+    "option2": "Stay patient and encouraging, because everyone learns by practicing",
+    "option3": "Call them silly names",
+    "option4": "Point and giggle",
+    "ans": 2,
+    "definition": "A supportive classroom helps every student feel brave enough to try new things."
+  },
+  {
+    "question": "What does it mean to keep a promise?",
+    "option1": "Doing what you kindly agreed to do, unless a safety reason stops you",
+    "option2": "Forgetting on purpose",
+    "option3": "Breaking promises for fun",
+    "option4": "Promising things you never plan to do",
+    "ans": 1,
+    "definition": "Keeping promises shows people they can count on you."
+  },
+  {
+    "question": "Why should you put your toys, backpack, and shoes away after getting home?",
+    "option1": "To make your parents do it",
+    "option2": "Only if guests are coming",
+    "option3": "So you can never find them",
+    "option4": "So nobody trips over them and your family shares a neat home",
+    "ans": 4,
+    "definition": "Putting things in their place prevents trips and teaches responsibility."
+  },
+  {
+    "question": "When eating at someone's house and you see a food you haven't tried or don't like, what is polite?",
+    "option1": "Say the cooking is gross",
+    "option2": "Say 'No, thank you' politely or try a tiny bite without saying 'Yuck!'",
+    "option3": "Throw it under the table",
+    "option4": "Make gagging noises",
+    "ans": 2,
+    "definition": "Saying 'Yuck!' at food hurts the cook's feelings; polite refusal is always kind."
+  },
+  {
+    "question": "When waiting in a line at the water fountain, slide, or cafeteria, what should you do?",
+    "option1": "Pretend you were first",
+    "option2": "Step on heels",
+    "option3": "Wait your turn patiently without pushing or cutting ahead",
+    "option4": "Shove your way to the front",
+    "ans": 3,
+    "definition": "Waiting in line keeps everyone safe and fair."
+  },
+  {
+    "question": "What should you do before petting someone else's dog on a walk?",
+    "option1": "Run up and hug the dog suddenly",
+    "option2": "Ask the owner politely for permission first and let the dog sniff your hand gently",
+    "option3": "Pull the dog's tail",
+    "option4": "Scream right beside the dog",
+    "ans": 2,
+    "definition": "Asking first keeps both you and the dog safe and calm."
+  },
+  {
+    "question": "What is a respectful way to disagree with a friend during a group project?",
+    "option1": "Say their idea is stupid",
+    "option2": "Quit the group immediately",
+    "option3": "Yell until they give up",
+    "option4": "Explain your idea calmly using 'I think...' instead of insulting their idea",
+    "ans": 4,
+    "definition": "Teamwork works best when everyone's ideas are heard respectfully."
+  },
+  {
+    "question": "Why should you thank your teacher, parent, or coach when they teach you something new?",
+    "option1": "To skip homework",
+    "option2": "Only on the last day of school",
+    "option3": "Appreciation encourages people and shows you value their time and care",
+    "option4": "Because you want extra candy",
+    "ans": 3,
+    "definition": "A simple thank-you card or kind sentence makes teachers feel deeply appreciated."
+  },
+  {
+    "question": "What does 'personal space' mean?",
+    "option1": "Owning a rocket ship",
+    "option2": "Standing nose-to-nose",
+    "option3": "Giving others comfortable breathing room instead of crowding or touching without asking",
+    "option4": "Sitting on someone's lap without asking",
+    "ans": 3,
+    "definition": "Respecting personal space helps classmates feel safe and comfortable."
+  },
+  {
+    "question": "If you accidentally spill water or juice on the floor, what should you do?",
+    "option1": "Walk away and pretend it wasn't you",
+    "option2": "Leave it as a trap",
+    "option3": "Blame the dog",
+    "option4": "Tell an adult if needed and help wipe it up so nobody slips",
+    "ans": 4,
+    "definition": "Cleaning up spills prevents painful falls and shows responsibility."
+  },
+  {
+    "question": "What should you do when you hear a library sign says 'Quiet Zone'?",
+    "option1": "Race rolling chairs",
+    "option2": "Play loud music",
+    "option3": "Shout across bookshelves",
+    "option4": "Use a soft whisper voice and walk gently",
+    "ans": 4,
+    "definition": "Quiet voices help everyone concentrate on reading and studying."
+  },
+  {
+    "question": "How can you be kind to nature in a park?",
+    "option1": "Snap tree branches off",
+    "option2": "Dump paint in ponds",
+    "option3": "Chase ducks with sticks",
+    "option4": "Stay on walking trails, admire flowers without picking them all, and leave animals in peace",
+    "ans": 4,
+    "definition": "Respecting nature keeps parks green and welcoming for birds, squirrels, and future visitors."
+  },
+  {
+    "question": "What should you say when answering a family phone call politely?",
+    "option1": "Speak louder!",
+    "option2": "Hello, who is calling, please?",
+    "option3": "Wrong number! (hang up)",
+    "option4": "Who is this?!",
+    "ans": 2,
+    "definition": "Polite phone manners make callers feel welcome, and kids should only answer calls from known contacts with permission."
+  },
+  {
+    "question": "When receiving a compliment like 'Great drawing!', what is a friendly response?",
+    "option1": "Say 'No, it's terrible' angrily",
+    "option2": "Say 'Obviously, I'm the best'",
+    "option3": "Smile and say 'Thank you!'",
+    "option4": "Run out of the room",
+    "ans": 3,
+    "definition": "Saying a warm 'Thank you!' accepts kindness gracefully."
+  },
+  {
+    "question": "Why is sharing positive notes or compliments with classmates a great habit?",
+    "option1": "Only to get prizes",
+    "option2": "To distract the teacher",
+    "option3": "Kind words lift people's confidence and build a happier school",
+    "option4": "So they give you toys",
+    "ans": 3,
+    "definition": "Complimenting someone's effort or kindness spreads encouragement all around."
+  },
+  {
+    "question": "On a traffic light, what does the RED light tell drivers and cyclists to do?",
+    "option1": "Turn without looking",
+    "option2": "Stop completely behind the line",
+    "option3": "Speed up quickly",
+    "option4": "Honk the horn",
+    "ans": 2,
+    "definition": "Red always means STOP so crossing cars and pedestrians stay safe."
+  },
+  {
+    "question": "On a traffic light, what does the YELLOW (amber) light mean?",
+    "option1": "Drive twice as fast",
+    "option2": "Close your eyes",
+    "option3": "Slow down and prepare to stop safely",
+    "option4": "Do a U-turn immediately",
+    "ans": 3,
+    "definition": "Yellow warns that the light is about to turn red."
+  },
+  {
+    "question": "On a traffic light, what does the GREEN light mean for drivers?",
+    "option1": "Never check for walkers",
+    "option2": "Drive on the sidewalk",
+    "option3": "Go only after checking that the intersection is clear",
+    "option4": "Close your eyes and go",
+    "ans": 3,
+    "definition": "Even on green, drivers and walkers check to be sure no one is still crossing."
+  },
+  {
+    "question": "What are the painted white stripes across a road where pedestrians safely cross called?",
+    "option1": "A parking spot",
+    "option2": "A racing lane",
+    "option3": "A bike ramp",
+    "option4": "A zebra crossing (crosswalk)",
+    "ans": 4,
+    "definition": "Drivers must yield to people walking across a zebra crossing."
+  },
+  {
+    "question": "Before stepping off the curb to cross a street, what should you always do?",
+    "option1": "Sprint across as fast as possible",
+    "option2": "Stop, look left, look right, and look left again while listening for traffic",
+    "option3": "Look only at your shoes",
+    "option4": "Wear headphones at max volume",
+    "ans": 2,
+    "definition": "Checking both ways—and checking left again—catches cars approaching from your nearest lane."
+  },
+  {
+    "question": "Why should you wear a properly fitted helmet every single time you ride a bicycle, scooter, or skateboard?",
+    "option1": "Only racers need helmets",
+    "option2": "It replaces brakes",
+    "option3": "It protects your brain and head from serious injury if you fall",
+    "option4": "It makes the bike go 100 km/h",
+    "ans": 3,
+    "definition": "A snug, buckled helmet sits level over your forehead and protects your skull in a crash."
+  },
+  {
+    "question": "Whenever you ride inside a car, what must you buckle before the car starts moving?",
+    "option1": "Your seatbelt (and booster seat if needed for your height)",
+    "option2": "Nothing on short trips",
+    "option3": "Your backpack strap",
+    "option4": "Only your shoelaces",
+    "ans": 1,
+    "definition": "Most accidents happen close to home, so seatbelts save lives on every single trip."
+  },
+  {
+    "question": "Where is the safest place for children under 13 to sit in a car?",
+    "option1": "In the front passenger seat",
+    "option2": "In the back seat, properly buckled in a seat or booster",
+    "option3": "In the trunk",
+    "option4": "Standing between seats",
+    "ans": 2,
+    "definition": "Airbags in the front seat open forcefully and are designed for adult bodies, so the back seat is safest for kids."
+  },
+  {
+    "question": "If a ball rolls into the street while you are playing, what should you do?",
+    "option1": "Chase after it immediately",
+    "option2": "Crawl under parked cars",
+    "option3": "Stop at the curb and ask an adult to get it after checking for cars",
+    "option4": "Dive into the road",
+    "ans": 3,
+    "definition": "Drivers cannot stop instantly and may not see a small child darting out after a ball."
+  },
+  {
+    "question": "Why is wearing bright or reflective clothing helpful when walking near roads at dusk or dawn?",
+    "option1": "It makes you invisible",
+    "option2": "It helps drivers spot you much sooner in dim light",
+    "option3": "It keeps rain off",
+    "option4": "It turns traffic lights green",
+    "ans": 2,
+    "definition": "Reflective strips bounce car headlights back so drivers see walkers and cyclists clearly."
+  },
+  {
+    "question": "Where should you walk if a street does not have a sidewalk?",
+    "option1": "In the middle of the road",
+    "option2": "With your back to oncoming cars",
+    "option3": "On the far edge facing oncoming traffic, with an adult",
+    "option4": "Behind tall bushes",
+    "ans": 3,
+    "definition": "Facing oncoming traffic lets you see approaching cars and step safely aside if needed."
+  },
+  {
+    "question": "How should you behave around a parked or stopping school bus?",
+    "option1": "Run right behind the bus",
+    "option2": "Stay out of the driver's blind spots and wait until the bus stops completely and signals before crossing",
+    "option3": "Crawl under the bus for dropped pencils",
+    "option4": "Push friends near the curb",
+    "ans": 2,
+    "definition": "Take 10 giant steps away from the front of the bus so the bus driver can clearly see your face."
+  },
+  {
+    "question": "Why shouldn't kids wear loud headphones or stare at a phone screen while crossing a street?",
+    "option1": "Phones get sunburned outdoors",
+    "option2": "Traffic lights turn off",
+    "option3": "Music slows down your feet",
+    "option4": "You need both eyes and ears alert to hear sirens, horns, and approaching cars",
+    "ans": 4,
+    "definition": "Heads up, phones down, and ears open keeps pedestrians safe near traffic."
+  },
+  {
+    "question": "On a pedestrian crossing signal, what does a glowing walking person symbol usually mean?",
+    "option1": "Start jogging backward",
+    "option2": "Cars are speeding up",
+    "option3": "Climb the traffic pole",
+    "option4": "You may begin crossing carefully after checking that cars have stopped",
+    "ans": 4,
+    "definition": "Always make eye contact with stopped drivers before stepping in front of their cars."
+  },
+  {
+    "question": "What does a flashing red hand or red standing person on a crosswalk signal mean?",
+    "option1": "Wave at trucks",
+    "option2": "Sit on the curb road",
+    "option3": "Do not start crossing—wait on the sidewalk for the next signal",
+    "option4": "Run across fast",
+    "ans": 3,
+    "definition": "Wait patiently on the sidewalk until a fresh safe crossing signal appears."
+  },
+  {
+    "question": "How should you ride a bicycle when turning on a street or path?",
+    "option1": "Turn suddenly without warning",
+    "option2": "Ride with no hands",
+    "option3": "Use clear hand signals and look over your shoulder before turning",
+    "option4": "Close both eyes",
+    "ans": 3,
+    "definition": "Hand signals tell drivers and other cyclists which way you are about to turn."
+  },
+  {
+    "question": "Which side of a parking lot or driveway is dangerous to play behind?",
+    "option1": "Behind parked cars, because drivers backing up may not see short children",
+    "option2": "On soft grass far from cars",
+    "option3": "On a porch with an adult",
+    "option4": "Inside a fenced playground",
+    "ans": 1,
+    "definition": "Always stay far away from reversing vehicles and never sit behind a parked car."
+  },
+  {
+    "question": "What is the safest way to get out of a car parked next to a street?",
+    "option1": "Exit on the sidewalk (curb) side rather than stepping into moving traffic",
+    "option2": "Climb out the sunroof",
+    "option3": "Open the door without looking",
+    "option4": "Jump out into the busy traffic lane",
+    "ans": 1,
+    "definition": "Stepping out onto the sidewalk keeps you safely away from passing cars and bikes."
+  },
+  {
+    "question": "What does a yellow diamond road sign showing children walking near a school mean for drivers?",
+    "option1": "No buses allowed",
+    "option2": "School zone ahead—slow down and watch carefully for kids",
+    "option3": "Playground closed",
+    "option4": "Speed up to 120 km/h",
+    "ans": 2,
+    "definition": "Drivers must obey slower speed limits in school zones to protect students."
+  },
+  {
+    "question": "What should you do at a railroad crossing when the red lights flash and gates lower?",
+    "option1": "Walk along the train tracks",
+    "option2": "Stand right beside the rails",
+    "option3": "Stop far back behind the line and wait until the train passes and gates rise completely",
+    "option4": "Duck under the gate to race the train",
+    "ans": 3,
+    "definition": "Trains are wider than the tracks and take up to a kilometer or more to stop, so never play near tracks."
+  },
+  {
+    "question": "Which traffic sign is an eight-sided (octagon) red sign?",
+    "option1": "Speed limit sign",
+    "option2": "Hospital sign",
+    "option3": "YIELD sign",
+    "option4": "STOP sign",
+    "ans": 4,
+    "definition": "Its unique 8-sided shape lets drivers recognize a STOP sign from any angle, even in snow."
+  },
+  {
+    "question": "What shape is a Yield sign?",
+    "option1": "A circle",
+    "option2": "An upside-down triangle",
+    "option3": "A square",
+    "option4": "A star",
+    "ans": 2,
+    "definition": "A Yield sign tells drivers to slow down and let other traffic or walkers go first."
+  },
+  {
+    "question": "Why should cyclists have a working bell and front/rear reflectors on their bicycles?",
+    "option1": "For decoration only",
+    "option2": "To make the bike heavier",
+    "option3": "To replace pedals",
+    "option4": "So pedestrians can hear you coming and drivers can see you clearly",
+    "ans": 4,
+    "definition": "A gentle ring of your bell warns walkers on shared paths before you pass on the left."
+  },
+  {
+    "question": "What must you always keep safely inside the window of a moving car or school bus?",
+    "option1": "Fresh outdoor air",
+    "option2": "Warm sunlight",
+    "option3": "The window glass",
+    "option4": "Your head, arms, and hands",
+    "ans": 4,
+    "definition": "Branches, signs, and passing vehicles can injure arms or heads outside a window."
+  },
+  {
+    "question": "If your clothes ever catch fire, what three lifesaving actions should you remember?",
+    "option1": "Spin, Shout, and Wave",
+    "option2": "Run, Jump, and Hide",
+    "option3": "Stop, Drop, and Roll",
+    "option4": "Sit, Wait, and Cry",
+    "ans": 3,
+    "definition": "Running feeds fire with oxygen; stopping, dropping to the ground, covering your face, and rolling smothers flames."
+  },
+  {
+    "question": "If a room fills with smoke during a fire, how should you move toward the exit?",
+    "option1": "Open every window slowly",
+    "option2": "Stay low and crawl near the floor where the air is cleaner and cooler",
+    "option3": "Stand tall and run upright",
+    "option4": "Hide inside a closet",
+    "ans": 2,
+    "definition": "Smoke and toxic gases rise toward the ceiling, so cleaner air stays close to the floor."
+  },
+  {
+    "question": "Why should every home have working smoke alarms on every floor?",
+    "option1": "They put out fires with water",
+    "option2": "They beep loudly right away to warn families of smoke or fire, even while sleeping",
+    "option3": "They cook breakfast faster",
+    "option4": "They block burglars",
+    "ans": 2,
+    "definition": "Test smoke alarm batteries with an adult once a month so they are always ready."
+  },
+  {
+    "question": "Before opening a closed door during a house fire, what should you check gently with the back of your hand?",
+    "option1": "Spray water on the carpet",
+    "option2": "Check if the door or doorknob feels hot",
+    "option3": "Kick the handle off",
+    "option4": "Look for toys",
+    "ans": 2,
+    "definition": "If the door is hot, fire may be on the other side—use another escape route instead!"
+  },
+  {
+    "question": "What should every family choose outside the house as part of a fire escape plan?",
+    "option1": "The garage roof",
+    "option2": "A safe outside meeting spot (like a big tree or neighbor's mailbox)",
+    "option3": "The kitchen pantry",
+    "option4": "A hiding spot under the bed",
+    "ans": 2,
+    "definition": "Meeting at one spot lets everyone—and firefighters—know immediately that the whole family is safely outside."
+  },
+  {
+    "question": "Once you escape outside from a burning building, should you ever go back inside for toys or pets?",
+    "option1": "Yes, if you hold your breath",
+    "option2": "No, never go back inside—stay outside and tell firefighters right away",
+    "option3": "Yes, run back for your backpack",
+    "option4": "Only to grab snacks",
+    "ans": 2,
+    "definition": "Firefighters have protective suits and air tanks to rescue pets and check inside safely."
+  },
+  {
+    "question": "What should kids do if they find matches or a cigarette lighter lying around?",
+    "option1": "Test them on dry paper",
+    "option2": "Hide them in your pocket",
+    "option3": "Never touch them and tell an adult right away so they can put them safely away",
+    "option4": "Light birthday candles alone",
+    "ans": 3,
+    "definition": "Matches and lighters are adult tools, not toys, and can start dangerous fires in seconds."
+  },
+  {
+    "question": "Why should you never pour water onto a grease or cooking-oil fire on a stove?",
+    "option1": "Water causes burning oil to splatter and flare up violently",
+    "option2": "Water turns oil into ice",
+    "option3": "Water tastes bad in soup",
+    "option4": "Water freezes the pan",
+    "ans": 1,
+    "definition": "Adults cover grease fires with a metal lid or use a proper fire extinguisher—and call emergency services."
+  },
+  {
+    "question": "What is an important safety rule when cooking near a stove with adults?",
+    "option1": "Let handles hang over the edge",
+    "option2": "Turn pot handles inward toward the back of the stove so nobody bumps or pulls them",
+    "option3": "Wear long loose scarves over burners",
+    "option4": "Lean against the hot oven",
+    "ans": 2,
+    "definition": "Turning pot handles inward stops accidental spills of hot soup or boiling water."
+  },
+  {
+    "question": "What is the ONLY thing that should ever go into a home wall electrical outlet?",
+    "option1": "Wet plastic toys",
+    "option2": "A proper, undamaged electrical plug handled carefully",
+    "option3": "Metal forks or keys",
+    "option4": "Fingers or paperclips",
+    "ans": 2,
+    "definition": "Metal and water conduct electricity and can cause a dangerous electric shock or fire."
+  },
+  {
+    "question": "Why must you keep hair dryers, radios, and phones far away from bathtubs and sinks full of water?",
+    "option1": "Water conducts electricity and can cause a severe electric shock",
+    "option2": "Water washes off stickers",
+    "option3": "They will float away",
+    "option4": "Soap turns them blue",
+    "ans": 1,
+    "definition": "Always dry your hands completely before touching any light switch or electrical plug."
+  },
+  {
+    "question": "When should a child take pills, syrups, or vitamins?",
+    "option1": "Whenever a friend offers one",
+    "option2": "Whenever they look like colorful candy",
+    "option3": "Only when given by a parent, guardian, or doctor—never on your own",
+    "option4": "Double the dose if you feel tired",
+    "ans": 3,
+    "definition": "Many medicines look like small candies, so taking them without an adult can be very dangerous."
+  },
+  {
+    "question": "Where should household cleaners like bleach or bug spray be stored?",
+    "option1": "Inside empty juice bottles",
+    "option2": "Under the TV near snacks",
+    "option3": "Next to toothbrushes",
+    "option4": "High up or in locked cabinets out of reach of young children, in original labeled bottles",
+    "ans": 4,
+    "definition": "Never drink anything from an unlabeled bottle or cleaning container."
+  },
+  {
+    "question": "In an emergency—such as a fire, serious injury, or danger—what should you know how to do on a phone?",
+    "option1": "Hang up as a prank",
+    "option2": "Whisper without giving an address",
+    "option3": "Dial your local emergency number (like 911, 999, or 1122) and calmly state your name, location, and emergency",
+    "option4": "Order pizza loudly",
+    "ans": 3,
+    "definition": "Never call emergency numbers as a joke—they must stay free for real emergencies."
+  },
+  {
+    "question": "What is the golden rule before swimming in a pool, lake, or ocean?",
+    "option1": "Swim out past safety buoys",
+    "option2": "Hold your breath for two minutes",
+    "option3": "Jump in before anyone arrives",
+    "option4": "Never swim alone—always swim with a supervising adult or lifeguard present",
+    "ans": 4,
+    "definition": "Even strong swimmers use the buddy system and stay where trained adults can watch."
+  },
+  {
+    "question": "What should every child wear when riding in a boat, kayak, or near deep open water?",
+    "option1": "A properly fitted, buckled life jacket (personal flotation device)",
+    "option2": "Two backpacks",
+    "option3": "Heavy winter boots",
+    "option4": "Sunglasses only",
+    "ans": 1,
+    "definition": "Floaties or inflatable pool toys are not substitutes for a tested, fitted life jacket."
+  },
+  {
+    "question": "Why is running on the wet deck around a swimming pool dangerous?",
+    "option1": "It cools the pool water",
+    "option2": "It breaks pool noodles",
+    "option3": "It splashes lifeguards' shoes",
+    "option4": "Wet tiles are slippery and running can cause hard falls or hitting the pool edge",
+    "ans": 4,
+    "definition": "Always walk slowly around pool decks and check water depth before entering."
+  },
+  {
+    "question": "Why should you never dive headfirst into shallow water or murky rivers you haven't checked?",
+    "option1": "It ruins your swimsuit",
+    "option2": "Hitting the bottom or hidden rocks can cause severe head and neck injuries",
+    "option3": "Fish don't like splashes",
+    "option4": "Water turns icy",
+    "ans": 2,
+    "definition": "Enter unfamiliar or shallow water feet-first every time."
+  },
+  {
+    "question": "What should you do on a sunny day outdoors to protect your skin and body?",
+    "option1": "Stare straight at the Sun",
+    "option2": "Wear sunscreen, a hat, and drink plenty of water",
+    "option3": "Skip water all afternoon",
+    "option4": "Stay in direct sun without shade",
+    "ans": 2,
+    "definition": "Hydrating and wearing SPF sunscreen prevents painful sunburns and heat exhaustion."
+  },
+  {
+    "question": "When you hear thunder or see lightning while swimming or playing outside, what should you do right away?",
+    "option1": "Hold a metal umbrella high",
+    "option2": "Stand under the tallest lone tree",
+    "option3": "Keep swimming one more lap",
+    "option4": "Get out of the water and go indoors into a sturdy building right away",
+    "ans": 4,
+    "definition": "Wait at least 30 minutes after the last thunderclap before going back outdoors."
+  },
+  {
+    "question": "How should you use a playground slide safely?",
+    "option1": "Push the child ahead of you",
+    "option2": "Climb up the slippery slide while kids come down",
+    "option3": "Wait until the bottom is clear, then slide down feet-first sitting up",
+    "option4": "Slide headfirst on your tummy",
+    "ans": 3,
+    "definition": "Sliding feet-first one at a time avoids collisions at the bottom."
+  },
+  {
+    "question": "On playground swings, why should you walk well around moving swings instead of crossing in front or behind?",
+    "option1": "A swinging child moves fast and could accidentally kick or knock you down",
+    "option2": "The chains are invisible",
+    "option3": "Swings drop mud",
+    "option4": "To save energy",
+    "ans": 1,
+    "definition": "Hold onto swing chains with both hands and stop completely before stepping off."
+  },
+  {
+    "question": "What is a good safety rule if a stranger in a car offers you candy, a puppy, or a ride?",
+    "option1": "Walk close to look inside the car",
+    "option2": "Get in if they seem friendly",
+    "option3": "Say 'No!' loudly, back away, and run straight to a trusted adult or safe public place",
+    "option4": "Keep it a secret",
+    "ans": 3,
+    "definition": "Safe adults do not ask kids for help finding lost pets or offer rides without parents' permission."
+  },
+  {
+    "question": "What important family information should kids memorize in case of an emergency or getting lost?",
+    "option1": "A superhero's secret base",
+    "option2": "Your pet's birthday",
+    "option3": "Only your favorite video game",
+    "option4": "Your parents' full names, phone number, and your home address",
+    "ans": 4,
+    "definition": "Knowing a parent's phone number helps police officers or store staff reunite you quickly."
+  },
+  {
+    "question": "If you get separated from your parents inside a busy grocery store or mall, what is the safest thing to do?",
+    "option1": "Leave the building with a random shopper",
+    "option2": "Walk out into the parking lot looking for the car",
+    "option3": "Stay near where you last saw them or ask a store employee with a name tag or security guard for help",
+    "option4": "Hide inside a clothing rack silently",
+    "ans": 3,
+    "definition": "Stay inside the building and look for a uniformed worker or another parent with children."
+  },
+  {
+    "question": "What is a 'trusted adult'?",
+    "option1": "Any driver passing by",
+    "option2": "A safe grown-up you know well—like your parent, teacher, relative, or police officer—who helps protect you",
+    "option3": "Someone you just met online",
+    "option4": "A stranger offering gifts",
+    "ans": 2,
+    "definition": "If anyone ever makes you feel uncomfortable or asks you to keep an unsafe secret, tell a trusted adult immediately."
+  },
+  {
+    "question": "What personal information should you NEVER share publicly online or in game chats?",
+    "option1": "Whether you like apples",
+    "option2": "Your full name, home address, school name, phone number, or passwords",
+    "option3": "A drawing of a cat",
+    "option4": "Your favorite color",
+    "ans": 2,
+    "definition": "Keeping personal details private protects you and your family in the real world."
+  },
+  {
+    "question": "Who should know your account passwords besides you?",
+    "option1": "Your entire soccer team",
+    "option2": "Everyone in a game lobby",
+    "option3": "Only your parents or legal guardians—never friends or online strangers",
+    "option4": "Post it on your profile",
+    "ans": 3,
+    "definition": "Strong passwords keep strangers out of your accounts and devices."
+  },
+  {
+    "question": "What makes a password strong and safe?",
+    "option1": "The word 'password'",
+    "option2": "Your birthday alone",
+    "option3": "A mix of letters, numbers, and symbols that isn't easy to guess (not '123456' or your name)",
+    "option4": "Just your first name",
+    "ans": 3,
+    "definition": "A strong password acts like a sturdy lock on your digital backpack."
+  },
+  {
+    "question": "If someone sends you a mean message or strange link in a game or chat, what should you do?",
+    "option1": "Do not click or reply—show a parent or trusted adult right away and block/report them",
+    "option2": "Send mean messages back",
+    "option3": "Click the link to see what happens",
+    "option4": "Give them your phone number",
+    "ans": 1,
+    "definition": "Saving a screenshot helps adults block bullies and keep online spaces safe."
+  },
+  {
+    "question": "Why should you ask a parent before downloading a new app, game, or file?",
+    "option1": "To waste Wi-Fi",
+    "option2": "Only on weekends",
+    "option3": "Because apps weigh down the tablet",
+    "option4": "Some downloads contain viruses, hidden charges, or unsafe content not meant for kids",
+    "ans": 4,
+    "definition": "Checking with parents keeps your family's devices and privacy safe."
+  },
+  {
+    "question": "Why is it important to take breaks from screens for outdoor play, reading, and sleep?",
+    "option1": "Books disappear",
+    "option2": "Too much screen time tires your eyes, hurts sleep, and keeps your body from moving",
+    "option3": "Screens run out of colors",
+    "option4": "Sleep is optional",
+    "ans": 2,
+    "definition": "Balancing screen time with active play and rest keeps your brain and body healthy."
+  },
+  {
+    "question": "How long should you scrub your hands with soap and water to wash away germs properly?",
+    "option1": "2 seconds under cold water only",
+    "option2": "Without using soap",
+    "option3": "At least 20 seconds (about singing 'Happy Birthday' twice)",
+    "option4": "Once a week",
+    "ans": 3,
+    "definition": "Remember to scrub between your fingers, under nails, and the backs of your hands."
+  },
+  {
+    "question": "When are the most important times to wash your hands?",
+    "option1": "Only when hands look muddy",
+    "option2": "Before eating, after using the bathroom, after playing outside, and after coughing or petting animals",
+    "option3": "Only before bedtime",
+    "option4": "Never after petting dogs",
+    "ans": 2,
+    "definition": "Clean hands are one of the best ways to stop colds and tummy bugs from spreading."
+  },
+  {
+    "question": "How often and how long should you brush your teeth each day?",
+    "option1": "Only after eating candy",
+    "option2": "Twice a day for two minutes each time with fluoride toothpaste",
+    "option3": "Never before bed",
+    "option4": "Once a month for 10 seconds",
+    "ans": 2,
+    "definition": "Brushing morning and night sweeps away sticky plaque and keeps cavities away."
+  },
+  {
+    "question": "Why should you wear shoes or sandals outdoors instead of running barefoot on streets or unknown grass?",
+    "option1": "Grass is magnetic",
+    "option2": "To look taller",
+    "option3": "Because socks get lonely",
+    "option4": "Shoes protect your feet from broken glass, sharp thorns, hot pavement, and bites",
+    "ans": 4,
+    "definition": "Checking where you step keeps your feet cut-free and clean."
+  },
+  {
+    "question": "Why should you never share personal items like toothbrushes, hairbrushes, or water bottles?",
+    "option1": "They change color",
+    "option2": "Only teachers can share bottles",
+    "option3": "Sharing them can easily pass germs, colds, or scalp bugs from person to person",
+    "option4": "They shrink when shared",
+    "ans": 3,
+    "definition": "Keeping your own labeled water bottle and toothbrush keeps germs to yourself."
+  },
+  {
+    "question": "When someone is trying to sleep or study in your home, how can you show good manners?",
+    "option1": "Keep voices, TV, and music low and play quietly",
+    "option2": "Bounce basketballs indoors",
+    "option3": "Slam every door",
+    "option4": "Shout down the hallway",
+    "ans": 1,
+    "definition": "Being considerate of others' rest and quiet time helps the whole family get along."
+  },
+  {
+    "question": "What should you do before opening a car door after parking along a busy street?",
+    "option1": "Push it with your foot",
+    "option2": "Swing it open fast",
+    "option3": "Look behind you for bicycles or cars first—using the 'Dutch Reach' with your far hand helps!",
+    "option4": "Open it without checking",
+    "ans": 3,
+    "definition": "Reaching with your far hand turns your shoulders naturally so you spot approaching cyclists before opening the door."
+  },
+  {
+    "question": "What should you do if you see a fallen power line lying on the ground after a storm?",
+    "option1": "Pick it up with a stick",
+    "option2": "Stay far away—at least 10 meters back—and tell an adult right away to call the power company",
+    "option3": "Pour water on it",
+    "option4": "Jump over it",
+    "ans": 2,
+    "definition": "Downed wires can still carry deadly electricity even if they aren't sparking."
+  },
+  {
+    "question": "What does a green cross or red cross sign on a box or door usually show?",
+    "option1": "Toy store aisle",
+    "option2": "Swimming pool depth",
+    "option3": "Bus stop schedule",
+    "option4": "First aid supplies or medical help",
+    "ans": 4,
+    "definition": "Knowing where the first aid kit is kept at home and school helps in minor scrapes."
+  },
+  {
+    "question": "If you get a small paper cut or scraped knee on the playground, what should you do?",
+    "option1": "Wrap it in duct tape",
+    "option2": "Rub dirt on it",
+    "option3": "Ignore it if it bleeds",
+    "option4": "Tell an adult, wash it gently with clean water and soap, and cover it with a clean bandage",
+    "ans": 4,
+    "definition": "Cleaning cuts quickly keeps dirt and germs out so skin heals cleanly."
+  },
+  {
+    "question": "What should you do if a friend has a serious food allergy (like to peanuts) at school?",
+    "option1": "Tell them allergies are fake",
+    "option2": "Trade sandwiches silently",
+    "option3": "Follow school rules, don't share food without checking, and wash hands after eating",
+    "option4": "Sneak peanuts into their lunchbox as a joke",
+    "ans": 3,
+    "definition": "Food allergies can be life-threatening, so caring classmates help keep allergy-safe tables clean."
+  },
+  {
+    "question": "What is a fire drill at school for?",
+    "option1": "To practice walking out calmly, quietly, and quickly to the safe meeting spot before a real emergency ever happens",
+    "option2": "To yell loudly in hallways",
+    "option3": "To win a running race",
+    "option4": "To skip math class",
+    "ans": 1,
+    "definition": "Practicing fire drills helps every student know the exact exit route without panicking."
+  },
+  {
+    "question": "Why should you walk, not run, when carrying scissors or sharp pencils?",
+    "option1": "Walking makes paper thicker",
+    "option2": "If you trip while running, sharp points can hurt you or someone nearby",
+    "option3": "Running breaks crayons",
+    "option4": "Scissors get dizzy",
+    "ans": 2,
+    "definition": "Carry scissors closed with the blades pointing down inside your closed fist."
+  },
+  {
+    "question": "What does 'recycling' have to do with good citizenship and manners?",
+    "option1": "It turns glass into candy",
+    "option2": "Only scientists recycle",
+    "option3": "Sorting paper, plastic, and cans shows care for our shared Earth and future generations",
+    "option4": "It makes trash cans heavier",
+    "ans": 3,
+    "definition": "Putting recyclables in the right bin saves energy, trees, and ocean wildlife."
+  },
+  {
+    "question": "If you break a rule by accident at home or school, what shows strong character?",
+    "option1": "Admit it honestly, accept the fair consequence, and learn how to do better next time",
+    "option2": "Make excuses all day",
+    "option3": "Hide under a desk",
+    "option4": "Blame the teacher",
+    "ans": 1,
+    "definition": "Mistakes happen to everyone—honesty turns mistakes into wisdom."
+  },
+  {
+    "question": "What should you check before diving into or jumping into a backyard inflatable pool?",
+    "option1": "How cold the grass is",
+    "option2": "If the hose is long",
+    "option3": "Whether your shoes match",
+    "option4": "That an adult is watching and that the pool is too shallow for diving (feet-first entry only!)",
+    "ans": 4,
+    "definition": "Never dive into shallow pools—always step or sit in gently."
+  },
+  {
+    "question": "When riding on an escalator at a mall, how should you stay safe?",
+    "option1": "Face forward, hold the handrail, keep shoelaces tied, and step cleanly off at the end",
+    "option2": "Run the wrong way up",
+    "option3": "Sit down on the moving steps",
+    "option4": "Press the emergency button for fun",
+    "ans": 1,
+    "definition": "Loose shoelaces and long clothes can catch in escalator edges, so stand cleanly in the middle of a step."
+  },
+  {
+    "question": "Why is it dangerous to climb on bookshelves, dressers, or TV stands at home?",
+    "option1": "Paint scratches off",
+    "option2": "Books get jealous",
+    "option3": "Shelves don't like shoes",
+    "option4": "Heavy furniture can tip over and fall onto you",
+    "ans": 4,
+    "definition": "Adults can anchor tall furniture to walls, and kids should keep both feet on the floor."
+  },
+  {
+    "question": "When riding a scooter or skateboard, besides a helmet, what other safety gear protects your joints?",
+    "option1": "Knee pads, elbow pads, and wrist guards",
+    "option2": "Winter mittens",
+    "option3": "Party hats",
+    "option4": "Flip-flops",
+    "ans": 1,
+    "definition": "Wrist guards and knee pads prevent painful scrapes and sprains when learning tricks or turning."
+  },
+  {
+    "question": "What should you do if someone asks you to keep a secret that makes you feel scared, sad, or unsafe?",
+    "option1": "Hide in your room",
+    "option2": "Tell a trusted adult right away—unsafe secrets should NEVER be kept",
+    "option3": "Wait a whole year",
+    "option4": "Promise never to tell anyone",
+    "ans": 2,
+    "definition": "Surprise birthday gifts are fun surprises, whereas anything hurtful or scary must always be shared with a safe grown-up."
+  },
+  {
+    "question": "What is 'cyberbullying'?",
+    "option1": "Using phones, games, or the internet to send mean messages, exclude someone, or spread rumors",
+    "option2": "Playing chess online",
+    "option3": "Helping a friend fix a level",
+    "option4": "Doing math homework on a tablet",
+    "ans": 1,
+    "definition": "Just like in real life, kindness online means treating people behind screens with respect."
+  },
+  {
+    "question": "Why shouldn't you post photos of your friends online without their and their parents' permission?",
+    "option1": "Respecting others' privacy means letting them and their families decide what is shared online",
+    "option2": "Cameras break",
+    "option3": "Only pets can be photographed",
+    "option4": "Photos make Wi-Fi slow",
+    "ans": 1,
+    "definition": "Being a good digital citizen protects both your privacy and your friends' privacy."
+  },
+  {
+    "question": "What should you do before opening the front door when the doorbell rings at home?",
+    "option1": "Unlock it right away for anyone",
+    "option2": "Let an adult answer the door, or check with an adult first—never open the door to strangers",
+    "option3": "Step onto the porch alone",
+    "option4": "Invite delivery strangers inside",
+    "ans": 2,
+    "definition": "Checking through a window or letting parents answer keeps home safe."
+  },
+  {
+    "question": "How can you help keep younger brothers, sisters, or toddlers safe at home?",
+    "option1": "Put plastic bags near cribs",
+    "option2": "Give them whole grapes and coins",
+    "option3": "Leave stairs wide open",
+    "option4": "Keep tiny choking hazards (marbles, coins, small batteries) off the floor and close stair gates",
+    "ans": 4,
+    "definition": "Tiny button batteries and small toys can choke little ones, so older kids make great safety helpers!"
+  },
+  {
+    "question": "Why should plastic bags never be put over anyone's head or used as space helmets in play?",
+    "option1": "They block Wi-Fi signals",
+    "option2": "Plastic bags can block breathing and cause suffocation very quickly",
+    "option3": "They ruin hairstyles",
+    "option4": "They turn purple",
+    "ans": 2,
+    "definition": "Always tie knots in unused plastic shopping bags and keep them away from babies and play."
+  },
+  {
+    "question": "When using a crosswalk with a Crossing Guard (lollipop person), what should you do?",
+    "option1": "Ignore their whistle",
+    "option2": "Dash past them before they step out",
+    "option3": "Ride your bike fast between them and cars",
+    "option4": "Wait on the curb until the Crossing Guard signals clearly that traffic has stopped and it is safe to walk",
+    "ans": 4,
+    "definition": "Crossing guards wear bright reflective vests to help kids cross busy school streets safely."
+  },
+  {
+    "question": "What is the safest way to carry a heavy school backpack?",
+    "option1": "Drag it across roads",
+    "option2": "Carry it on top of your head",
+    "option3": "Hang it off one shoulder loosely",
+    "option4": "Use both padded shoulder straps snugly so the weight balances evenly across your back",
+    "ans": 4,
+    "definition": "Packing only what you need and using both straps protects your back and posture."
+  },
+  {
+    "question": "If your nose starts bleeding, what is the calm, correct first-aid step?",
+    "option1": "Run laps around the yard",
+    "option2": "Stuff paper clips inside",
+    "option3": "Sit upright, lean slightly forward, and pinch the soft part of your nose gently for about 10 minutes",
+    "option4": "Tilt your head far backward",
+    "ans": 3,
+    "definition": "Leaning slightly forward keeps blood from dripping down your throat while pressure helps it stop."
+  },
+  {
+    "question": "What should you do if a bee or wasp flies near your picnic?",
+    "option1": "Step on the nest",
+    "option2": "Throw stones at the hive",
+    "option3": "Wave your arms wildly and scream",
+    "option4": "Stay calm, move slowly away without swatting at it",
+    "ans": 4,
+    "definition": "Swatting makes bees feel threatened; staying calm lets them fly away peacefully."
+  },
+  {
+    "question": "What is a kind way to end a phone call or visit with grandparents or friends?",
+    "option1": "Walk out without saying bye",
+    "option2": "Drop the phone abruptly",
+    "option3": "Say 'Goodbye, have a wonderful day!' or 'It was great seeing you!'",
+    "option4": "Make a silly face and slam the door",
+    "ans": 3,
+    "definition": "Warm goodbyes leave people feeling happy and remembered."
+  },
+  {
+    "question": "What should you do when you see a 'Wet Floor' yellow cone sign in a school hallway or store?",
+    "option1": "Kick the yellow cone over",
+    "option2": "Run faster",
+    "option3": "Walk slowly around the wet area or take tiny careful steps",
+    "option4": "Slide across it like an ice rink",
+    "ans": 3,
+    "definition": "Yellow caution signs warn everyone about slippery surfaces before someone falls."
+  },
+  {
+    "question": "Why is it good manners to say 'Bless you' or 'YarhamukAllah' when someone sneezes?",
+    "option1": "To make them sneeze again",
+    "option2": "Because sneezing is against the rules",
+    "option3": "It shows care and friendliness toward someone nearby",
+    "option4": "Only doctors say it",
+    "ans": 3,
+    "definition": "Small polite habits make classrooms and homes warm and welcoming."
+  },
+  {
+    "question": "What should you do if you feel very angry and want to hit or yell at a friend?",
+    "option1": "Call them mean names",
+    "option2": "Stop, take three slow deep breaths, count to ten, or step away to cool down and use calm words",
+    "option3": "Bite their arm",
+    "option4": "Throw a chair",
+    "ans": 2,
+    "definition": "Cooling down before speaking helps solve problems without hurting anyone."
+  },
+  {
+    "question": "How can you show gratitude to your parents or caregivers every week?",
+    "option1": "Demand new toys every evening",
+    "option2": "Say 'thank you' for meals and help, clean up after yourself, and give hugs or helpful hands",
+    "option3": "Leave dirty socks everywhere",
+    "option4": "Complain about chores daily",
+    "ans": 2,
+    "definition": "Helping out at home shows love in action, not just words."
+  },
+  {
+    "question": "When an ambulance or fire truck approaches with flashing lights and sirens, what must all drivers do?",
+    "option1": "Honk back at it",
+    "option2": "Race the ambulance",
+    "option3": "Safely pull over to the side of the road and stop so the emergency vehicle can pass quickly",
+    "option4": "Block the middle lane",
+    "ans": 3,
+    "definition": "Clearing the way saves precious minutes for paramedics and firefighters helping someone in danger."
+  },
+  {
+    "question": "What does a green exit sign above a doorway in a theater, school, or mall show?",
+    "option1": "The snack bar entrance",
+    "option2": "The elevator shaft",
+    "option3": "The VIP movie room",
+    "option4": "The nearest safe way out of the building in case of an emergency",
+    "ans": 4,
+    "definition": "Always notice where the green EXIT signs are whenever you enter a new building."
+  },
+  {
+    "question": "Why should you never use an elevator during a fire alarm?",
+    "option1": "Stairs are carpeted",
+    "option2": "Elevators can lose power, trap people inside, or open onto a smoky floor—always use the stairs",
+    "option3": "Elevators go too fast",
+    "option4": "Only firefighters take elevators to play",
+    "ans": 2,
+    "definition": "Stairs are the safest exit during fires and power outages."
+  },
+  {
+    "question": "What does 'Earthquake safety: Drop, Cover, and Hold On' mean?",
+    "option1": "Jump up and down",
+    "option2": "Stand next to tall glass windows",
+    "option3": "Run outside under falling bricks",
+    "option4": "Drop to hands and knees, take cover under a sturdy table or desk away from windows, and hold on until shaking stops",
+    "ans": 4,
+    "definition": "Covering your head and neck under a sturdy desk protects you from falling books or ceiling tiles."
+  },
+  {
+    "question": "Why should you wash fruits and vegetables with clean water before eating them?",
+    "option1": "Washing removes dirt, germs, and leftover spray residues from the farm or store",
+    "option2": "Only bananas need peeling",
+    "option3": "So they bounce higher",
+    "option4": "To make apples heavier",
+    "ans": 1,
+    "definition": "Clean produce tastes fresh and keeps your tummy healthy."
+  },
+  {
+    "question": "What is a respectful way to act when a guest speaker or classmate is giving a presentation?",
+    "option1": "Talk loudly to your neighbor",
+    "option2": "Sit attentively, keep hands quiet, and applaud politely when they finish",
+    "option3": "Make funny noises",
+    "option4": "Play with noisy toys",
+    "ans": 2,
+    "definition": "Giving speakers your attention helps everyone learn and shows respect."
+  },
+  {
+    "question": "Why is \"wearing sunscreen outdoors\" an important skin safety habit?",
+    "option1": "protects toes from stubbing and gives better grip so you don't slip",
+    "option2": "ensures nobody gets lost in crowded museums, zoos, or parks",
+    "option3": "prevents painful sunburn and protects skin from strong UV rays",
+    "option4": "helps prevent bike theft at school or parks",
+    "ans": 3,
+    "definition": "Practicing wearing sunscreen outdoors prevents painful sunburn and protects skin from strong UV rays."
+  },
+  {
+    "question": "Which smart habit prevents painful sunburn and protects skin from strong UV rays?",
+    "option1": "wearing closed-toe sneakers in gym class and PE",
+    "option2": "checking both ways even on a one-way street before crossing",
+    "option3": "wearing sunscreen outdoors",
+    "option4": "telling a teacher right away if you see broken glass on the playground",
+    "ans": 3,
+    "definition": "Skin safety: wearing sunscreen outdoors prevents painful sunburn and protects skin from strong UV rays."
+  },
+  {
+    "question": "Why is \"checking bathwater temperature with your wrist or elbow first\" an important bath safety habit?",
+    "option1": "prevents accidental scalding burns from water that is too hot",
+    "option2": "prevents painful bites, scratches, and passing diseases",
+    "option3": "prevents wire damage and electrical sparks",
+    "option4": "keeps you safe in case a bike or car is traveling the wrong way",
+    "ans": 1,
+    "definition": "Practicing checking bathwater temperature with your wrist or elbow first prevents accidental scalding burns from water that is too hot."
+  },
+  {
+    "question": "Which smart habit prevents accidental scalding burns from water that is too hot?",
+    "option1": "keeping hot drinks like tea or coffee away from table edges",
+    "option2": "never touching wild mushrooms or unknown berries in the woods",
+    "option3": "checking bathwater temperature with your wrist or elbow first",
+    "option4": "using oven mitts when adults take hot trays out of the oven",
+    "ans": 3,
+    "definition": "Bath safety: checking bathwater temperature with your wrist or elbow first prevents accidental scalding burns from water that is too hot."
+  },
+  {
+    "question": "Why is \"keeping hot drinks like tea or coffee away from table edges\" an important burn prevention habit?",
+    "option1": "protects your health and personal safety",
+    "option2": "helps catch crumbs and keeps clothes clean",
+    "option3": "stops toddlers and kids from accidentally pulling hot cups onto themselves",
+    "option4": "prevents painful bites, scratches, and passing diseases",
+    "ans": 3,
+    "definition": "Practicing keeping hot drinks like tea or coffee away from table edges stops toddlers and kids from accidentally pulling hot cups onto themselves."
+  },
+  {
+    "question": "Which smart habit stops toddlers and kids from accidentally pulling hot cups onto themselves?",
+    "option1": "passing bowls politely at the dinner table instead of grabbing across others",
+    "option2": "keeping hot drinks like tea or coffee away from table edges",
+    "option3": "checking bathwater temperature with your wrist or elbow first",
+    "option4": "never putting pencils, marbles, or small toys in your mouth",
+    "ans": 2,
+    "definition": "Burn prevention: keeping hot drinks like tea or coffee away from table edges stops toddlers and kids from accidentally pulling hot cups onto themselves."
+  },
+  {
+    "question": "Why is \"using oven mitts when adults take hot trays out of the oven\" an important kitchen safety habit?",
+    "option1": "ensures nobody gets lost in crowded museums, zoos, or parks",
+    "option2": "prevents wire damage and electrical sparks",
+    "option3": "prevents people from tripping and falling",
+    "option4": "protects hands from severe heat burns",
+    "ans": 4,
+    "definition": "Practicing using oven mitts when adults take hot trays out of the oven protects hands from severe heat burns."
+  },
+  {
+    "question": "Which smart habit protects hands from severe heat burns?",
+    "option1": "drinking water before, during, and after active sports",
+    "option2": "wiping muddy shoes on the doormat before walking inside",
+    "option3": "keeping electrical cords tucked neatly along walls instead of across walkways",
+    "option4": "using oven mitts when adults take hot trays out of the oven",
+    "ans": 4,
+    "definition": "Kitchen safety: using oven mitts when adults take hot trays out of the oven protects hands from severe heat burns."
+  },
+  {
+    "question": "Why is \"never touching wild mushrooms or unknown berries in the woods\" an important nature safety habit?",
+    "option1": "saves electricity and helps protect our environment",
+    "option2": "protects children's digital privacy online",
+    "option3": "saves precious clean water and prevents sink overflows",
+    "option4": "keeps you safe because some wild plants and mushrooms are poisonous",
+    "ans": 4,
+    "definition": "Practicing never touching wild mushrooms or unknown berries in the woods keeps you safe because some wild plants and mushrooms are poisonous."
+  },
+  {
+    "question": "Which smart habit keeps you safe because some wild plants and mushrooms are poisonous?",
+    "option1": "never touching wild mushrooms or unknown berries in the woods",
+    "option2": "never accepting open drinks or snacks from people you don't know",
+    "option3": "never feeding wild raccoons, monkeys, or stray animals by hand",
+    "option4": "keeping hot drinks like tea or coffee away from table edges",
+    "ans": 1,
+    "definition": "Nature safety: never touching wild mushrooms or unknown berries in the woods keeps you safe because some wild plants and mushrooms are poisonous."
+  },
+  {
+    "question": "Why is \"wearing closed-toe sneakers in gym class and PE\" an important sports safety habit?",
+    "option1": "ensures nobody gets lost in crowded museums, zoos, or parks",
+    "option2": "shows polite awareness of others around you",
+    "option3": "protects toes from stubbing and gives better grip so you don't slip",
+    "option4": "prevents wire damage and electrical sparks",
+    "ans": 3,
+    "definition": "Practicing wearing closed-toe sneakers in gym class and PE protects toes from stubbing and gives better grip so you don't slip."
+  },
+  {
+    "question": "Which smart habit protects toes from stubbing and gives better grip so you don't slip?",
+    "option1": "wearing closed-toe sneakers in gym class and PE",
+    "option2": "logging out of shared school or library computers when you finish",
+    "option3": "keeping passwords completely private even from close friends",
+    "option4": "stretching gently and warming up before running hard",
+    "ans": 1,
+    "definition": "Sports safety: wearing closed-toe sneakers in gym class and PE protects toes from stubbing and gives better grip so you don't slip."
+  },
+  {
+    "question": "Why is \"drinking water before, during, and after active sports\" an important health safety habit?",
+    "option1": "keeps your body hydrated and prevents dizziness or heat cramps",
+    "option2": "helps students stay calm and follow teacher directions in any emergency",
+    "option3": "stops toddlers and kids from accidentally pulling hot cups onto themselves",
+    "option4": "shows polite awareness of others around you",
+    "ans": 1,
+    "definition": "Practicing drinking water before, during, and after active sports keeps your body hydrated and prevents dizziness or heat cramps."
+  },
+  {
+    "question": "Which smart habit keeps your body hydrated and prevents dizziness or heat cramps?",
+    "option1": "passing bowls politely at the dinner table instead of grabbing across others",
+    "option2": "drinking water before, during, and after active sports",
+    "option3": "saying 'Excuse me' if you burp accidentally",
+    "option4": "checking the weather forecast with a parent before hiking or biking far",
+    "ans": 2,
+    "definition": "Health safety: drinking water before, during, and after active sports keeps your body hydrated and prevents dizziness or heat cramps."
+  },
+  {
+    "question": "Why is \"stretching gently and warming up before running hard\" an important sports safety habit?",
+    "option1": "prevents people from tripping and falling",
+    "option2": "keeps the next student from accessing your work or account",
+    "option3": "protects your health and personal safety",
+    "option4": "prepares muscles and helps prevent sprains and strains",
+    "ans": 4,
+    "definition": "Practicing stretching gently and warming up before running hard prepares muscles and helps prevent sprains and strains."
+  },
+  {
+    "question": "Which smart habit prepares muscles and helps prevent sprains and strains?",
+    "option1": "logging out of shared school or library computers when you finish",
+    "option2": "passing bowls politely at the dinner table instead of grabbing across others",
+    "option3": "stretching gently and warming up before running hard",
+    "option4": "putting your napkin gently on your lap while eating",
+    "ans": 3,
+    "definition": "Sports safety: stretching gently and warming up before running hard prepares muscles and helps prevent sprains and strains."
+  },
+  {
+    "question": "Why is \"never putting pencils, marbles, or small toys in your mouth\" an important choking safety habit?",
+    "option1": "prevents painful bites, scratches, and passing diseases",
+    "option2": "prevents accidental choking or swallowing germs",
+    "option3": "keeps the next student from accessing your work or account",
+    "option4": "prevents people from tripping and falling",
+    "ans": 2,
+    "definition": "Practicing never putting pencils, marbles, or small toys in your mouth prevents accidental choking or swallowing germs."
+  },
+  {
+    "question": "Which smart habit prevents accidental choking or swallowing germs?",
+    "option1": "wearing sunscreen outdoors",
+    "option2": "saying 'Excuse me' if you burp accidentally",
+    "option3": "never putting pencils, marbles, or small toys in your mouth",
+    "option4": "turning off water faucets tightly after washing your hands",
+    "ans": 3,
+    "definition": "Choking safety: never putting pencils, marbles, or small toys in your mouth prevents accidental choking or swallowing germs."
+  },
+  {
+    "question": "Why is \"cutting grapes and hot dogs lengthwise for toddlers\" an important toddler safety habit?",
+    "option1": "reduces choking hazards for babies and little siblings",
+    "option2": "helps catch crumbs and keeps clothes clean",
+    "option3": "keeps the next student from accessing your work or account",
+    "option4": "saves precious clean water and prevents sink overflows",
+    "ans": 1,
+    "definition": "Practicing cutting grapes and hot dogs lengthwise for toddlers reduces choking hazards for babies and little siblings."
+  },
+  {
+    "question": "Which smart habit reduces choking hazards for babies and little siblings?",
+    "option1": "knowing your school's emergency lock-down and evacuation instructions",
+    "option2": "cutting grapes and hot dogs lengthwise for toddlers",
+    "option3": "telling a teacher right away if you see broken glass on the playground",
+    "option4": "using oven mitts when adults take hot trays out of the oven",
+    "ans": 2,
+    "definition": "Toddler safety: cutting grapes and hot dogs lengthwise for toddlers reduces choking hazards for babies and little siblings."
+  },
+  {
+    "question": "Why is \"keeping electrical cords tucked neatly along walls instead of across walkways\" an important home safety habit?",
+    "option1": "prevents accidental scalding burns from water that is too hot",
+    "option2": "keeps classmates from cutting themselves while an adult cleans it safely",
+    "option3": "protects your health and personal safety",
+    "option4": "prevents people from tripping and falling",
+    "ans": 4,
+    "definition": "Practicing keeping electrical cords tucked neatly along walls instead of across walkways prevents people from tripping and falling."
+  },
+  {
+    "question": "Which smart habit prevents people from tripping and falling?",
+    "option1": "keeping electrical cords tucked neatly along walls instead of across walkways",
+    "option2": "putting your napkin gently on your lap while eating",
+    "option3": "wiping muddy shoes on the doormat before walking inside",
+    "option4": "checking the weather forecast with a parent before hiking or biking far",
+    "ans": 1,
+    "definition": "Home safety: keeping electrical cords tucked neatly along walls instead of across walkways prevents people from tripping and falling."
+  },
+  {
+    "question": "Why is \"turning off lamps and unplugging chargers safely by pulling the plug—not the cord\" an important electrical safety habit?",
+    "option1": "prevents wire damage and electrical sparks",
+    "option2": "keeps meals calm and avoids spills",
+    "option3": "prevents accidental scalding burns from water that is too hot",
+    "option4": "stops toddlers and kids from accidentally pulling hot cups onto themselves",
+    "ans": 1,
+    "definition": "Practicing turning off lamps and unplugging chargers safely by pulling the plug—not the cord prevents wire damage and electrical sparks."
+  },
+  {
+    "question": "Which smart habit prevents wire damage and electrical sparks?",
+    "option1": "drinking water before, during, and after active sports",
+    "option2": "keeping hot drinks like tea or coffee away from table edges",
+    "option3": "locking bicycle wheels to a bike rack with a sturdy lock",
+    "option4": "turning off lamps and unplugging chargers safely by pulling the plug—not the cord",
+    "ans": 4,
+    "definition": "Electrical safety: turning off lamps and unplugging chargers safely by pulling the plug—not the cord prevents wire damage and electrical sparks."
+  },
+  {
+    "question": "Why is \"never feeding wild raccoons, monkeys, or stray animals by hand\" an important animal safety habit?",
+    "option1": "shows polite awareness of others around you",
+    "option2": "helps catch crumbs and keeps clothes clean",
+    "option3": "keeps you safe in case a bike or car is traveling the wrong way",
+    "option4": "prevents painful bites, scratches, and passing diseases",
+    "ans": 4,
+    "definition": "Practicing never feeding wild raccoons, monkeys, or stray animals by hand prevents painful bites, scratches, and passing diseases."
+  },
+  {
+    "question": "Which smart habit prevents painful bites, scratches, and passing diseases?",
+    "option1": "wearing closed-toe sneakers in gym class and PE",
+    "option2": "never feeding wild raccoons, monkeys, or stray animals by hand",
+    "option3": "never accepting open drinks or snacks from people you don't know",
+    "option4": "checking the weather forecast with a parent before hiking or biking far",
+    "ans": 2,
+    "definition": "Animal safety: never feeding wild raccoons, monkeys, or stray animals by hand prevents painful bites, scratches, and passing diseases."
+  },
+  {
+    "question": "Why is \"leaving stray dogs alone if they are eating, sleeping, or caring for puppies\" an important animal safety habit?",
+    "option1": "protects children's digital privacy online",
+    "option2": "helps catch crumbs and keeps clothes clean",
+    "option3": "prevents startled dogs from snapping to protect their food or babies",
+    "option4": "keeps classmates from cutting themselves while an adult cleans it safely",
+    "ans": 3,
+    "definition": "Practicing leaving stray dogs alone if they are eating, sleeping, or caring for puppies prevents startled dogs from snapping to protect their food or babies."
+  },
+  {
+    "question": "Which smart habit prevents startled dogs from snapping to protect their food or babies?",
+    "option1": "leaving stray dogs alone if they are eating, sleeping, or caring for puppies",
+    "option2": "telling a teacher right away if you see broken glass on the playground",
+    "option3": "turning off water faucets tightly after washing your hands",
+    "option4": "using oven mitts when adults take hot trays out of the oven",
+    "ans": 1,
+    "definition": "Animal safety: leaving stray dogs alone if they are eating, sleeping, or caring for puppies prevents startled dogs from snapping to protect their food or babies."
+  },
+  {
+    "question": "Why is \"checking the weather forecast with a parent before hiking or biking far\" an important outdoor safety habit?",
+    "option1": "keeps you safe in case a bike or car is traveling the wrong way",
+    "option2": "prevents painful sunburn and protects skin from strong UV rays",
+    "option3": "helps you avoid getting caught in sudden storms or extreme heat",
+    "option4": "prevents accidental scalding burns from water that is too hot",
+    "ans": 3,
+    "definition": "Practicing checking the weather forecast with a parent before hiking or biking far helps you avoid getting caught in sudden storms or extreme heat."
+  },
+  {
+    "question": "Which smart habit helps you avoid getting caught in sudden storms or extreme heat?",
+    "option1": "checking the weather forecast with a parent before hiking or biking far",
+    "option2": "putting your napkin gently on your lap while eating",
+    "option3": "checking with a parent before entering your email or photo on any website",
+    "option4": "checking bathwater temperature with your wrist or elbow first",
+    "ans": 1,
+    "definition": "Outdoor safety: checking the weather forecast with a parent before hiking or biking far helps you avoid getting caught in sudden storms or extreme heat."
+  },
+  {
+    "question": "Why is \"sticking with your group or buddy on school field trips\" an important field trip safety habit?",
+    "option1": "protects your health and personal safety",
+    "option2": "helps you avoid getting caught in sudden storms or extreme heat",
+    "option3": "prevents wire damage and electrical sparks",
+    "option4": "ensures nobody gets lost in crowded museums, zoos, or parks",
+    "ans": 4,
+    "definition": "Practicing sticking with your group or buddy on school field trips ensures nobody gets lost in crowded museums, zoos, or parks."
+  },
+  {
+    "question": "Which smart habit ensures nobody gets lost in crowded museums, zoos, or parks?",
+    "option1": "leaving stray dogs alone if they are eating, sleeping, or caring for puppies",
+    "option2": "drinking water before, during, and after active sports",
+    "option3": "saying 'Excuse me' if you burp accidentally",
+    "option4": "sticking with your group or buddy on school field trips",
+    "ans": 4,
+    "definition": "Field trip safety: sticking with your group or buddy on school field trips ensures nobody gets lost in crowded museums, zoos, or parks."
+  },
+  {
+    "question": "Why is \"telling a teacher right away if you see broken glass on the playground\" an important playground safety habit?",
+    "option1": "keeps you safe because some wild plants and mushrooms are poisonous",
+    "option2": "keeps classmates from cutting themselves while an adult cleans it safely",
+    "option3": "stops toddlers and kids from accidentally pulling hot cups onto themselves",
+    "option4": "keeps you safe in case a bike or car is traveling the wrong way",
+    "ans": 2,
+    "definition": "Practicing telling a teacher right away if you see broken glass on the playground keeps classmates from cutting themselves while an adult cleans it safely."
+  },
+  {
+    "question": "Which smart habit keeps classmates from cutting themselves while an adult cleans it safely?",
+    "option1": "keeping electrical cords tucked neatly along walls instead of across walkways",
+    "option2": "telling a teacher right away if you see broken glass on the playground",
+    "option3": "locking bicycle wheels to a bike rack with a sturdy lock",
+    "option4": "logging out of shared school or library computers when you finish",
+    "ans": 2,
+    "definition": "Playground safety: telling a teacher right away if you see broken glass on the playground keeps classmates from cutting themselves while an adult cleans it safely."
+  },
+  {
+    "question": "Why is \"wiping muddy shoes on the doormat before walking inside\" an important home manners habit?",
+    "option1": "shows respect for whoever cleans the floors and keeps halls from getting slippery",
+    "option2": "helps catch crumbs and keeps clothes clean",
+    "option3": "ensures nobody gets lost in crowded museums, zoos, or parks",
+    "option4": "protects toes from stubbing and gives better grip so you don't slip",
+    "ans": 1,
+    "definition": "Practicing wiping muddy shoes on the doormat before walking inside shows respect for whoever cleans the floors and keeps halls from getting slippery."
+  },
+  {
+    "question": "Which smart habit shows respect for whoever cleans the floors and keeps halls from getting slippery?",
+    "option1": "drinking water before, during, and after active sports",
+    "option2": "wearing closed-toe sneakers in gym class and PE",
+    "option3": "wiping muddy shoes on the doormat before walking inside",
+    "option4": "logging out of shared school or library computers when you finish",
+    "ans": 3,
+    "definition": "Home manners: wiping muddy shoes on the doormat before walking inside shows respect for whoever cleans the floors and keeps halls from getting slippery."
+  },
+  {
+    "question": "Why is \"turning off water faucets tightly after washing your hands\" an important resource manners habit?",
+    "option1": "saves precious clean water and prevents sink overflows",
+    "option2": "prepares muscles and helps prevent sprains and strains",
+    "option3": "protects toes from stubbing and gives better grip so you don't slip",
+    "option4": "helps students stay calm and follow teacher directions in any emergency",
+    "ans": 1,
+    "definition": "Practicing turning off water faucets tightly after washing your hands saves precious clean water and prevents sink overflows."
+  },
+  {
+    "question": "Which smart habit saves precious clean water and prevents sink overflows?",
+    "option1": "turning off water faucets tightly after washing your hands",
+    "option2": "never accepting open drinks or snacks from people you don't know",
+    "option3": "checking bathwater temperature with your wrist or elbow first",
+    "option4": "checking with a parent before entering your email or photo on any website",
+    "ans": 1,
+    "definition": "Resource manners: turning off water faucets tightly after washing your hands saves precious clean water and prevents sink overflows."
+  },
+  {
+    "question": "Why is \"turning off bedroom lights when you are the last person to leave\" an important home responsibility habit?",
+    "option1": "keeps you safe because some wild plants and mushrooms are poisonous",
+    "option2": "shows polite awareness of others around you",
+    "option3": "saves electricity and helps protect our environment",
+    "option4": "protects toes from stubbing and gives better grip so you don't slip",
+    "ans": 3,
+    "definition": "Practicing turning off bedroom lights when you are the last person to leave saves electricity and helps protect our environment."
+  },
+  {
+    "question": "Which smart habit saves electricity and helps protect our environment?",
+    "option1": "turning off bedroom lights when you are the last person to leave",
+    "option2": "passing bowls politely at the dinner table instead of grabbing across others",
+    "option3": "using oven mitts when adults take hot trays out of the oven",
+    "option4": "logging out of shared school or library computers when you finish",
+    "ans": 1,
+    "definition": "Home responsibility: turning off bedroom lights when you are the last person to leave saves electricity and helps protect our environment."
+  },
+  {
+    "question": "Why is \"saying 'Excuse me' if you burp accidentally\" an important table manners habit?",
+    "option1": "protects your health and personal safety",
+    "option2": "helps prevent bike theft at school or parks",
+    "option3": "keeps classmates from cutting themselves while an adult cleans it safely",
+    "option4": "shows polite awareness of others around you",
+    "ans": 4,
+    "definition": "Practicing saying 'Excuse me' if you burp accidentally shows polite awareness of others around you."
+  },
+  {
+    "question": "Which smart habit shows polite awareness of others around you?",
+    "option1": "wearing closed-toe sneakers in gym class and PE",
+    "option2": "locking bicycle wheels to a bike rack with a sturdy lock",
+    "option3": "saying 'Excuse me' if you burp accidentally",
+    "option4": "checking both ways even on a one-way street before crossing",
+    "ans": 3,
+    "definition": "Table manners: saying 'Excuse me' if you burp accidentally shows polite awareness of others around you."
+  },
+  {
+    "question": "Why is \"passing bowls politely at the dinner table instead of grabbing across others\" an important table manners habit?",
+    "option1": "keeps meals calm and avoids spills",
+    "option2": "prevents accidental scalding burns from water that is too hot",
+    "option3": "protects children's digital privacy online",
+    "option4": "prevents painful sunburn and protects skin from strong UV rays",
+    "ans": 1,
+    "definition": "Practicing passing bowls politely at the dinner table instead of grabbing across others keeps meals calm and avoids spills."
+  },
+  {
+    "question": "Which smart habit keeps meals calm and avoids spills?",
+    "option1": "checking both ways even on a one-way street before crossing",
+    "option2": "passing bowls politely at the dinner table instead of grabbing across others",
+    "option3": "checking bathwater temperature with your wrist or elbow first",
+    "option4": "never putting pencils, marbles, or small toys in your mouth",
+    "ans": 2,
+    "definition": "Table manners: passing bowls politely at the dinner table instead of grabbing across others keeps meals calm and avoids spills."
+  },
+  {
+    "question": "Why is \"putting your napkin gently on your lap while eating\" an important table manners habit?",
+    "option1": "protects children's digital privacy online",
+    "option2": "prevents painful sunburn and protects skin from strong UV rays",
+    "option3": "helps catch crumbs and keeps clothes clean",
+    "option4": "prevents people from tripping and falling",
+    "ans": 3,
+    "definition": "Practicing putting your napkin gently on your lap while eating helps catch crumbs and keeps clothes clean."
+  },
+  {
+    "question": "Which smart habit helps catch crumbs and keeps clothes clean?",
+    "option1": "saying 'Excuse me' if you burp accidentally",
+    "option2": "putting your napkin gently on your lap while eating",
+    "option3": "never feeding wild raccoons, monkeys, or stray animals by hand",
+    "option4": "keeping hot drinks like tea or coffee away from table edges",
+    "ans": 2,
+    "definition": "Table manners: putting your napkin gently on your lap while eating helps catch crumbs and keeps clothes clean."
+  },
+  {
+    "question": "Why is \"checking both ways even on a one-way street before crossing\" an important street safety habit?",
+    "option1": "keeps you safe in case a bike or car is traveling the wrong way",
+    "option2": "keeps meals calm and avoids spills",
+    "option3": "helps students stay calm and follow teacher directions in any emergency",
+    "option4": "prevents painful sunburn and protects skin from strong UV rays",
+    "ans": 1,
+    "definition": "Practicing checking both ways even on a one-way street before crossing keeps you safe in case a bike or car is traveling the wrong way."
+  },
+  {
+    "question": "Which smart habit keeps you safe in case a bike or car is traveling the wrong way?",
+    "option1": "wiping muddy shoes on the doormat before walking inside",
+    "option2": "keeping hot drinks like tea or coffee away from table edges",
+    "option3": "checking both ways even on a one-way street before crossing",
+    "option4": "drinking water before, during, and after active sports",
+    "ans": 3,
+    "definition": "Street safety: checking both ways even on a one-way street before crossing keeps you safe in case a bike or car is traveling the wrong way."
+  },
+  {
+    "question": "Why is \"never accepting open drinks or snacks from people you don't know\" an important stranger safety habit?",
+    "option1": "protects your health and personal safety",
+    "option2": "helps catch crumbs and keeps clothes clean",
+    "option3": "shows respect for whoever cleans the floors and keeps halls from getting slippery",
+    "option4": "prepares muscles and helps prevent sprains and strains",
+    "ans": 1,
+    "definition": "Practicing never accepting open drinks or snacks from people you don't know protects your health and personal safety."
+  },
+  {
+    "question": "Which smart habit protects your health and personal safety?",
+    "option1": "leaving stray dogs alone if they are eating, sleeping, or caring for puppies",
+    "option2": "keeping passwords completely private even from close friends",
+    "option3": "telling a teacher right away if you see broken glass on the playground",
+    "option4": "never accepting open drinks or snacks from people you don't know",
+    "ans": 4,
+    "definition": "Stranger safety: never accepting open drinks or snacks from people you don't know protects your health and personal safety."
+  },
+  {
+    "question": "Why is \"knowing your school's emergency lock-down and evacuation instructions\" an important school safety habit?",
+    "option1": "keeps meals calm and avoids spills",
+    "option2": "protects toes from stubbing and gives better grip so you don't slip",
+    "option3": "helps catch crumbs and keeps clothes clean",
+    "option4": "helps students stay calm and follow teacher directions in any emergency",
+    "ans": 4,
+    "definition": "Practicing knowing your school's emergency lock-down and evacuation instructions helps students stay calm and follow teacher directions in any emergency."
+  },
+  {
+    "question": "Which smart habit helps students stay calm and follow teacher directions in any emergency?",
+    "option1": "knowing your school's emergency lock-down and evacuation instructions",
+    "option2": "never accepting open drinks or snacks from people you don't know",
+    "option3": "checking with a parent before entering your email or photo on any website",
+    "option4": "passing bowls politely at the dinner table instead of grabbing across others",
+    "ans": 1,
+    "definition": "School safety: knowing your school's emergency lock-down and evacuation instructions helps students stay calm and follow teacher directions in any emergency."
+  },
+  {
+    "question": "Why is \"locking bicycle wheels to a bike rack with a sturdy lock\" an important property care habit?",
+    "option1": "helps students stay calm and follow teacher directions in any emergency",
+    "option2": "protects hands from severe heat burns",
+    "option3": "helps prevent bike theft at school or parks",
+    "option4": "protects toes from stubbing and gives better grip so you don't slip",
+    "ans": 3,
+    "definition": "Practicing locking bicycle wheels to a bike rack with a sturdy lock helps prevent bike theft at school or parks."
+  },
+  {
+    "question": "Which smart habit helps prevent bike theft at school or parks?",
+    "option1": "using oven mitts when adults take hot trays out of the oven",
+    "option2": "locking bicycle wheels to a bike rack with a sturdy lock",
+    "option3": "never touching wild mushrooms or unknown berries in the woods",
+    "option4": "sticking with your group or buddy on school field trips",
+    "ans": 2,
+    "definition": "Property care: locking bicycle wheels to a bike rack with a sturdy lock helps prevent bike theft at school or parks."
+  },
+  {
+    "question": "Why is \"keeping passwords completely private even from close friends\" an important cyber safety habit?",
+    "option1": "helps you avoid getting caught in sudden storms or extreme heat",
+    "option2": "prevents accidental pranks or someone else getting into your account",
+    "option3": "stops toddlers and kids from accidentally pulling hot cups onto themselves",
+    "option4": "prevents accidental scalding burns from water that is too hot",
+    "ans": 2,
+    "definition": "Practicing keeping passwords completely private even from close friends prevents accidental pranks or someone else getting into your account."
+  },
+  {
+    "question": "Which smart habit prevents accidental pranks or someone else getting into your account?",
+    "option1": "keeping passwords completely private even from close friends",
+    "option2": "leaving stray dogs alone if they are eating, sleeping, or caring for puppies",
+    "option3": "drinking water before, during, and after active sports",
+    "option4": "wiping muddy shoes on the doormat before walking inside",
+    "ans": 1,
+    "definition": "Cyber safety: keeping passwords completely private even from close friends prevents accidental pranks or someone else getting into your account."
+  },
+  {
+    "question": "Why is \"logging out of shared school or library computers when you finish\" an important cyber safety habit?",
+    "option1": "keeps the next student from accessing your work or account",
+    "option2": "prevents accidental pranks or someone else getting into your account",
+    "option3": "stops toddlers and kids from accidentally pulling hot cups onto themselves",
+    "option4": "keeps classmates from cutting themselves while an adult cleans it safely",
+    "ans": 1,
+    "definition": "Practicing logging out of shared school or library computers when you finish keeps the next student from accessing your work or account."
+  },
+  {
+    "question": "Which smart habit keeps the next student from accessing your work or account?",
+    "option1": "logging out of shared school or library computers when you finish",
+    "option2": "cutting grapes and hot dogs lengthwise for toddlers",
+    "option3": "turning off water faucets tightly after washing your hands",
+    "option4": "sticking with your group or buddy on school field trips",
+    "ans": 1,
+    "definition": "Cyber safety: logging out of shared school or library computers when you finish keeps the next student from accessing your work or account."
+  },
+  {
+    "question": "Why is \"checking with a parent before entering your email or photo on any website\" an important cyber safety habit?",
+    "option1": "keeps meals calm and avoids spills",
+    "option2": "prevents accidental choking or swallowing germs",
+    "option3": "protects children's digital privacy online",
+    "option4": "protects hands from severe heat burns",
+    "ans": 3,
+    "definition": "Practicing checking with a parent before entering your email or photo on any website protects children's digital privacy online."
+  },
+  {
+    "question": "Which smart habit protects children's digital privacy online?",
+    "option1": "checking with a parent before entering your email or photo on any website",
+    "option2": "drinking water before, during, and after active sports",
+    "option3": "stretching gently and warming up before running hard",
+    "option4": "sticking with your group or buddy on school field trips",
+    "ans": 1,
+    "definition": "Cyber safety: checking with a parent before entering your email or photo on any website protects children's digital privacy online."
+  },
+  {
+    "question": "What should you do if a friend tells you a secret like 'I broke Mom's mug and I'm hiding it'?",
+    "option1": "Help hide the pieces under the sofa",
+    "option2": "Blackmail your friend for candy",
+    "option3": "Laugh and tell the whole school",
+    "option4": "Encourage your friend kindly to tell the truth, because hiding mistakes usually makes them worse",
+    "ans": 4,
+    "definition": "True friends help each other be honest and brave."
+  },
+  {
+    "question": "When walking through a swinging door with someone right behind you, what is a thoughtful habit?",
+    "option1": "Lock it behind you",
+    "option2": "Push it harder backward",
+    "option3": "Let it slam right in their face",
+    "option4": "Hold the door open for a moment until they catch it",
+    "ans": 4,
+    "definition": "Holding the door is a quick, kind gesture that makes public places friendlier."
+  },
+  {
+    "question": "How should you hand a pair of scissors to a classmate?",
+    "option1": "Hold the closed blades in your hand and offer the handles first",
+    "option2": "Wave them in the air",
+    "option3": "Point the sharp tips toward them",
+    "option4": "Toss them across the desk",
+    "ans": 1,
+    "definition": "Handing scissors handle-first keeps everyone's fingers safe."
+  },
+  {
+    "question": "Why should you always tie loose shoelaces right away?",
+    "option1": "Loose laces can trip you on stairs, sidewalks, or playgrounds",
+    "option2": "Socks get embarrassed",
+    "option3": "Only racers tie shoes",
+    "option4": "Shoes fall off into space",
+    "ans": 1,
+    "definition": "Double-knotting sneakers keeps you steady while running and climbing."
+  },
+  {
+    "question": "What should you do if you see smoke coming from a toaster or microwave?",
+    "option1": "Keep cooking lunch",
+    "option2": "Pour a bucket of water onto the plug",
+    "option3": "Open it and blow hard",
+    "option4": "Unplug it only if safe with an adult's help—never pour water on a plugged-in appliance—and step away",
+    "ans": 4,
+    "definition": "Tell an adult right away; electrical fires require unplugging power or using a fire extinguisher, never water while plugged in."
+  },
+  {
+    "question": "What is the safest way to carry a hot bowl of soup from the kitchen to the table?",
+    "option1": "Ask an adult to carry hot liquids, or let it cool first and walk slowly with both hands",
+    "option2": "Toss it from the counter",
+    "option3": "Run fast while balancing it on one palm",
+    "option4": "Walk backward",
+    "ans": 1,
+    "definition": "Hot spills happen fast when rushing—let grown-ups handle steaming pots and bowls."
+  },
+  {
+    "question": "Why should you stay away from frozen ponds or lakes unless an adult and safety signs say the ice is thick enough?",
+    "option1": "Thin ice can crack suddenly and drop someone into freezing water",
+    "option2": "Ice melts your sneakers",
+    "option3": "Snowmen guard ponds",
+    "option4": "Fish will bite your skates",
+    "ans": 1,
+    "definition": "Never test ice on ponds by yourself—wait for supervised, tested ice rinks."
+  },
+  {
+    "question": "What should you do if a friend falls off their bike and can't get up or hits their head hard?",
+    "option1": "Pull them up roughly by one arm",
+    "option2": "Keep them still, call an adult right away, and call emergency help if needed",
+    "option3": "Tell them to jump up fast",
+    "option4": "Ride away and leave them",
+    "ans": 2,
+    "definition": "Keeping someone calm and getting adult medical help prevents making injuries worse."
+  },
+  {
+    "question": "When riding an escalator or moving walkway with a stroller or suitcase, what is safer to use?",
+    "option1": "The elevator",
+    "option2": "Climbing the railing",
+    "option3": "Sitting on the suitcase",
+    "option4": "Jumping two steps at once",
+    "ans": 1,
+    "definition": "Elevators keep strollers and luggage steady without tipping on moving steps."
+  },
+  {
+    "question": "Why is wearing sunglasses with UV protection good on bright sunny days or snowy afternoons?",
+    "option1": "They help you see in dark caves",
+    "option2": "They turn rain into snow",
+    "option3": "Only movie stars need them",
+    "option4": "They protect your eyes from harmful ultraviolet rays and bright glare",
+    "ans": 4,
+    "definition": "Snow and water reflect sunlight strongly, making eye protection extra helpful."
+  },
+  {
+    "question": "If a dog runs toward you looking scared or aggressive, what should you do?",
+    "option1": "Run screaming and waving sticks",
+    "option2": "Kick dirt at it",
+    "option3": "Jump onto the dog",
+    "option4": "Stand still like a tree, keep arms at your sides, and avoid staring directly in its eyes",
+    "ans": 4,
+    "definition": "Standing calm and quiet like a tree makes most dogs lose interest and walk away."
+  },
+  {
+    "question": "How can you be respectful when watching a movie in a theater?",
+    "option1": "Shine a flashlight around",
+    "option2": "Talk loudly about the ending",
+    "option3": "Stay quiet, keep feet off the seat in front of you, and turn phones silent",
+    "option4": "Kick the seat ahead",
+    "ans": 3,
+    "definition": "Quiet audience manners let everyone enjoy the story together."
+  },
+  {
+    "question": "When you receive a gift from a grandparent or friend, even if you already have one, what should you say?",
+    "option1": "Ask how much it cost",
+    "option2": "Thank them warmly for thinking of you",
+    "option3": "Say 'I already have this!'",
+    "option4": "Toss it aside",
+    "ans": 2,
+    "definition": "Being thankful for the thought behind a gift shows true kindness."
+  },
+  {
+    "question": "What does 'Respecting differences' mean at school?",
+    "option1": "Making fun of different lunches",
+    "option2": "Ignoring new kids",
+    "option3": "Treating everyone fairly and kindly, no matter what they look like, wear, eat, or speak at home",
+    "option4": "Only befriending kids with identical shoes",
+    "ans": 3,
+    "definition": "Different cultures, abilities, and ideas make classrooms richer and more interesting."
+  },
+  {
+    "question": "What should you do before borrowing your sibling's marker, shirt, or headphones?",
+    "option1": "Hide it under your pillow",
+    "option2": "Ask permission first",
+    "option3": "Take it secretly while they sleep",
+    "option4": "Claim you found it",
+    "ans": 2,
+    "definition": "Asking before borrowing prevents arguments and builds trust between siblings."
+  },
+  {
+    "question": "Why is chewing gum in bed or right before falling asleep unsafe?",
+    "option1": "You could accidentally choke on it while sleeping",
+    "option2": "It sticks to dreams",
+    "option3": "Teeth fall out overnight",
+    "option4": "Pillows taste minty",
+    "ans": 1,
+    "definition": "Always spit gum into a wrapper and trash bin before sleep or sports."
+  },
+  {
+    "question": "What should you do when you finish riding your bike or scooter at home?",
+    "option1": "Lean it on glass windows",
+    "option2": "Park it neatly out of walkways, driveways, and doorways",
+    "option3": "Drop it behind the family car",
+    "option4": "Leave it lying across the sidewalk",
+    "ans": 2,
+    "definition": "Parking gear neatly stops neighbors from tripping and stops cars from backing over your bike."
+  },
+  {
+    "question": "Why is it important to know left from right when walking or biking?",
+    "option1": "Shoes grow backward",
+    "option2": "Only pilots need left and right",
+    "option3": "It helps you follow crossing instructions, traffic flow, and bike-lane signs safely",
+    "option4": "Maps spin around",
+    "ans": 3,
+    "definition": "Practicing 'look left, look right, look left' builds lifelong street awareness."
+  },
+  {
+    "question": "If someone online pretends to be a kid and asks to meet you in person without your parents knowing, what is that?",
+    "option1": "A fun surprise adventure",
+    "option2": "Something to hide",
+    "option3": "A major safety warning sign—never go, and tell your parents right away",
+    "option4": "A normal game rule",
+    "ans": 3,
+    "definition": "People online are not always who they claim to be; real friends never ask you to keep secrets from parents."
+  },
+  {
+    "question": "What is a helpful habit at the end of a playdate or art class?",
+    "option1": "Help put away toys, crayons, and supplies without waiting to be asked twice",
+    "option2": "Spill glitter everywhere",
+    "option3": "Run out the door first",
+    "option4": "Leave messes for one helper",
+    "ans": 1,
+    "definition": "Many hands make quick work when everyone pitches in to tidy up."
+  },
+  {
+    "question": "Why should you never run inside school hallways, libraries, or wet grocery aisles?",
+    "option1": "Running indoors can cause painful slips or collisions with people coming around corners",
+    "option2": "Walls move when you run",
+    "option3": "Walking is slower than snails",
+    "option4": "Hallways hate sneakers",
+    "ans": 1,
+    "definition": "Walking feet keep hallways calm, quiet, and crash-free."
+  },
+  {
+    "question": "When walking up or down stairs at school or home, what safety habit helps prevent tumbles?",
+    "option1": "Jump four steps at once",
+    "option2": "Slide backward down railings",
+    "option3": "Stare at a tablet while walking stairs",
+    "option4": "Hold the handrail, take one step at a time, and keep eyes on the steps",
+    "ans": 4,
+    "definition": "Holding the handrail gives instant balance if a shoe slips."
+  },
+  {
+    "question": "What should you do if a stranger knocks on the door while you are home with an older sibling or babysitter?",
+    "option1": "Give them spare keys",
+    "option2": "Invite them in for juice",
+    "option3": "Tell them parents aren't home",
+    "option4": "Never unlock or open the door without the adult in charge checking first",
+    "ans": 4,
+    "definition": "Keep doors locked and let the responsible adult handle visitors."
+  },
+  {
+    "question": "Why should kids never climb into empty refrigerators, car trunks, or tight toy chests during hide-and-seek?",
+    "option1": "Dust messes up shirts",
+    "option2": "Heavy doors or lids can latch shut from the outside, trapping you without fresh air",
+    "option3": "They ruin hiding games",
+    "option4": "Monsters live inside trunks",
+    "ans": 2,
+    "definition": "Always choose safe, open hiding spots where you can get out easily."
+  },
+  {
+    "question": "When playing tag or sports near a street or driveway, what should your group set first?",
+    "option1": "Clear boundaries far back from the road so nobody chases into traffic",
+    "option2": "No boundaries at all",
+    "option3": "Behind parked cars",
+    "option4": "The middle of the road as safe base",
+    "ans": 1,
+    "definition": "Playing inside fenced yards, parks, or driveways blocked from traffic keeps games carefree."
+  },
+  {
+    "question": "What does 'stranger' mean in safety lessons?",
+    "option1": "Anyone you and your parents do not personally know well—even if they smile or look friendly",
+    "option2": "Only scary movie characters",
+    "option3": "Only people wearing dark hats",
+    "option4": "Someone wearing glasses",
+    "ans": 1,
+    "definition": "Most people are good, yet kids should always check with parents before trusting anyone they don't know."
+  },
+  {
+    "question": "What is a 'family safe word' (code word)?",
+    "option1": "A secret word chosen by parents that any safe adult picking you up in an emergency would know",
+    "option2": "A magic spell from cartoons",
+    "option3": "Your school Wi-Fi password",
+    "option4": "Your favorite ice cream flavor publicly posted",
+    "ans": 1,
+    "definition": "If someone unexpected claims your parents sent them, ask for the family code word—and never go if they don't know it."
+  },
+  {
+    "question": "Why is wearing bright neon or orange safety vests helpful during outdoor school walks or bike rides?",
+    "option1": "They help you jump higher",
+    "option2": "Bright colors stand out clearly against gray roads and green trees so drivers spot kids early",
+    "option3": "They keep shoes dry",
+    "option4": "They block thunder",
+    "ans": 2,
+    "definition": "High-visibility colors are one of the easiest ways to stay seen near streets."
+  },
+  {
+    "question": "When riding a bike on a shared park path with walkers, what should you do before passing?",
+    "option1": "Honk an air horn right behind them",
+    "option2": "Ride onto flowerbeds",
+    "option3": "Zoom silently inches past their elbows",
+    "option4": "Slow down, ring your bell politely, and call 'Passing on your left!'",
+    "ans": 4,
+    "definition": "Giving walkers a friendly warning avoids startling anyone into stepping sideways."
+  },
+  {
+    "question": "Why should you check bicycle brakes, tires, and reflectors before riding?",
+    "option1": "Working brakes stop you safely, firm tires prevent skids, and reflectors keep you visible",
+    "option2": "Because chains turn to gold",
+    "option3": "To win beauty contests",
+    "option4": "Only cars have brakes",
+    "ans": 1,
+    "definition": "A quick ABC check (Air, Brakes, Chain) takes 30 seconds before every bike ride."
+  },
+  {
+    "question": "What should you do if you feel dizzy, super thirsty, or get a headache while playing outside in hot weather?",
+    "option1": "Stop playing, move into cool shade or indoors, drink water, and tell an adult",
+    "option2": "Drink soda instead of water",
+    "option3": "Put on a winter coat",
+    "option4": "Keep sprinting faster",
+    "ans": 1,
+    "definition": "Resting in shade and sipping water prevents heat exhaustion on hot summer days."
+  },
+  {
+    "question": "During winter snow or chilly weather, why should you wear warm gloves, a hat, and dry layers?",
+    "option1": "Cold air turns hair green",
+    "option2": "Mittens make snowballs illegal",
+    "option3": "Snow melts gloves instantly",
+    "option4": "They trap body heat and prevent frostbite on fingers, toes, and ears",
+    "ans": 4,
+    "definition": "Change out of wet socks and mittens promptly after playing in snow."
+  },
+  {
+    "question": "What should you do if a pet cat or dog scratches or bites you, even during play?",
+    "option1": "Tell an adult right away and wash the wound thoroughly with soap and running water",
+    "option2": "Rub mud on it",
+    "option3": "Hide the scratch under sleeves",
+    "option4": "Ignore deep bites",
+    "ans": 1,
+    "definition": "Washing promptly and having an adult or doctor check animal bites prevents infection."
+  },
+  {
+    "question": "Why should you never pull a dog's ears or tail or wake a sleeping dog suddenly?",
+    "option1": "Startled or hurt animals can nip out of fear to protect themselves",
+    "option2": "They turn into cats",
+    "option3": "Their tails fall off",
+    "option4": "Dogs forget how to bark",
+    "ans": 1,
+    "definition": "Pet dogs gently along their back or shoulders when they are awake and calm."
+  },
+  {
+    "question": "How should you carry a glass cup or ceramic plate if helping clear the dinner table?",
+    "option1": "Toss plastic bowls across the room",
+    "option2": "Use both hands carefully, carry one item at a time, and walk slowly",
+    "option3": "Stack ten plates high while jogging",
+    "option4": "Balance a glass on your head",
+    "ans": 2,
+    "definition": "Taking calm trips prevents broken glass and cut fingers."
+  },
+  {
+    "question": "If a glass cup breaks on the kitchen floor, what should kids do?",
+    "option1": "Walk across it with bare feet",
+    "option2": "Sweep it under the rug",
+    "option3": "Freeze, step back safely, keep pets away, and call an adult to sweep up the glass",
+    "option4": "Pick up tiny shards with bare fingers",
+    "ans": 3,
+    "definition": "Tiny invisible glass slivers stay on floors, so adults vacuum or wipe carefully with damp paper towels."
+  },
+  {
+    "question": "What should you do before opening a bottle of juice or snack in a classmate's home?",
+    "option1": "Hide snacks in your pockets",
+    "option2": "Ask politely first—never help yourself to someone else's kitchen without permission",
+    "option3": "Drink straight from the milk carton",
+    "option4": "Open every cabinet searching for cookies",
+    "ans": 2,
+    "definition": "Asking first shows wonderful guest manners."
+  },
+  {
+    "question": "Why is drinking straight out of a shared milk carton or juice jug impolite and unhygienic?",
+    "option1": "It transfers mouth germs into the whole family's drink—pour into a clean cup instead",
+    "option2": "Milk turns sour in cups",
+    "option3": "Cups taste like wood",
+    "option4": "Cartons explode",
+    "ans": 1,
+    "definition": "Using your own glass keeps drinks fresh and germ-free for everyone."
+  },
+  {
+    "question": "When borrowing a friend's video game, bike, or book, what if it accidentally gets damaged?",
+    "option1": "Hide it in a closet",
+    "option2": "Pretend you never borrowed it",
+    "option3": "Sneak it back broken and blame someone else",
+    "option4": "Tell your friend and parents honestly right away and offer to help fix or replace it",
+    "ans": 4,
+    "definition": "Owning up to accidents earns respect and keeps friendships strong."
+  },
+  {
+    "question": "What is a polite way to ask to join a game that classmates are already playing at recess?",
+    "option1": "Kick the game board over",
+    "option2": "Grab the ball and run away",
+    "option3": "Walk up smiling and ask, 'Excuse me, may I play too?'",
+    "option4": "Stand silently glaring at them",
+    "ans": 3,
+    "definition": "Asking politely almost always gets a friendly welcome!"
+  },
+  {
+    "question": "If a group says a game already has enough players right now, what is a respectful response?",
+    "option1": "Say 'Okay, maybe next round!' and find another fun activity or friend",
+    "option2": "Push someone out of the game",
+    "option3": "Scream and cry on the grass",
+    "option4": "Destroy their chalk drawing",
+    "ans": 1,
+    "definition": "Handling 'no' calmly shows real maturity and self-control."
+  },
+  {
+    "question": "Why is saying 'Thank you' to school bus drivers, cafeteria helpers, and crossing guards so meaningful?",
+    "option1": "They work hard every day for kids' safety and comfort, and appreciation brightens their whole day",
+    "option2": "Only rich people get thank-yous",
+    "option3": "To skip homework",
+    "option4": "They will give you free candy",
+    "ans": 1,
+    "definition": "Kindness toward everyday helpers builds a grateful, caring school."
+  },
+  {
+    "question": "When writing a thank-you note after a birthday or gift, what three things make it great?",
+    "option1": "Asking for money next time",
+    "option2": "Complaining about the color",
+    "option3": "Greeting the person, naming the specific gift you liked, and thanking them warmly",
+    "option4": "Just writing 'Ok bye'",
+    "ans": 3,
+    "definition": "Specific thank-you notes show you truly noticed the giver's thoughtfulness."
+  },
+  {
+    "question": "Why should you never leave toys, skates, or backpacks on staircases?",
+    "option1": "Only adults can use stairs",
+    "option2": "Stairs eat socks",
+    "option3": "Toys dislike steps",
+    "option4": "Stairs are easy places for family members to trip and suffer bad falls",
+    "ans": 4,
+    "definition": "Keep staircases 100% clear from top to bottom at all times."
+  },
+  {
+    "question": "What should you do if a smoke alarm starts beeping with a loud continuous siren?",
+    "option1": "Leave the building right away using your escape plan and meet at your outside meeting spot",
+    "option2": "Take batteries out and go back to sleep",
+    "option3": "Hide under your blanket",
+    "option4": "Look for toys first",
+    "ans": 1,
+    "definition": "Get out fast and stay out—call firefighters from outside safely."
+  },
+  {
+    "question": "What does a quick single chirp from a smoke alarm every minute usually mean?",
+    "option1": "The smoke alarm battery is getting low and an adult needs to replace it soon",
+    "option2": "Dinner is ready",
+    "option3": "Time to paint the ceiling",
+    "option4": "A spaceship is landing",
+    "ans": 1,
+    "definition": "Remind an adult when you hear a low-battery chirp so the alarm keeps protecting your home."
+  },
+  {
+    "question": "Why should kids never play near lawnmowers, leaf blowers, or snowblowers while an adult is running them?",
+    "option1": "Noise stops birds singing forever",
+    "option2": "Grass turns blue",
+    "option3": "Spinning blades can throw small rocks or twigs fast and cause serious injuries",
+    "option4": "Machines get shy",
+    "ans": 3,
+    "definition": "Stay indoors or far away until yard power tools are turned completely off."
+  },
+  {
+    "question": "What is an important safety rule when roasting marshmallows or sitting near a campfire with adults?",
+    "option1": "Leave hot coals glowing unattended",
+    "option2": "Stay behind the safety circle, walk calmly (never run near fire), and have water or sand ready to put it completely out",
+    "option3": "Throw aerosol cans into flames",
+    "option4": "Jump over the campfire",
+    "ans": 2,
+    "definition": "Douse campfires with water and stir ashes until they are cool to the touch."
+  },
+  {
+    "question": "Why should you never click pop-up ads saying 'Congratulations! You won a free tablet!' on a screen?",
+    "option1": "Tablets are too heavy to mail",
+    "option2": "Pop-ups are always real prizes",
+    "option3": "Those pop-ups are often tricks (scams or malware) trying to steal info or harm the device",
+    "option4": "Ads turn screens green",
+    "ans": 3,
+    "definition": "Close pop-ups or ask a parent before clicking unfamiliar links online."
+  },
+  {
+    "question": "Why should you turn off location sharing in games or apps unless a parent sets it up for safety?",
+    "option1": "GPS uses up sunlight",
+    "option2": "Friends forget your name",
+    "option3": "Maps get confused",
+    "option4": "Sharing live location lets strangers see exactly where you live, play, or go to school",
+    "ans": 4,
+    "definition": "Keeping location private is a smart everyday cyber safety habit."
+  },
+  {
+    "question": "What is 'digital footprint'?",
+    "option1": "The trail of photos, comments, searches, and posts you leave behind online that can last a long time",
+    "option2": "A shoe size in a video game",
+    "option3": "Muddy footprints on a laptop",
+    "option4": "A broken keyboard key",
+    "ans": 1,
+    "definition": "Think before you post: would you be proud if your parents and teacher read it next year?"
+  },
+  {
+    "question": "When speaking with a doctor, police officer, or teacher, what helps them understand you clearly?",
+    "option1": "Mumble with your hands over your mouth",
+    "option2": "Run in circles",
+    "option3": "Make up silly stories",
+    "option4": "Look at them politely, speak in a clear calm voice, and tell the exact truth",
+    "ans": 4,
+    "definition": "Clear, honest answers help community helpers assist you quickly."
+  },
+  {
+    "question": "What should you do when you finish using scissors, glue sticks, or markers at school?",
+    "option1": "Leave markers uncapped to dry out",
+    "option2": "Toss glue in the trash",
+    "option3": "Hide scissors under chairs",
+    "option4": "Put caps firmly back on markers and glue and return scissors to their tray neatly",
+    "ans": 4,
+    "definition": "Putting caps back on keeps classroom art supplies fresh for everyone."
+  },
+  {
+    "question": "Why is keeping fingernails trimmed and clean important for hygiene?",
+    "option1": "Dirt and germs easily hide under long fingernails and get into food or scratches",
+    "option2": "Short nails help you type slower",
+    "option3": "Long nails attract lightning",
+    "option4": "Only pianists trim nails",
+    "ans": 1,
+    "definition": "Clean nails and scrubbed hands keep tummies and skin healthy."
+  },
+  {
+    "question": "Why should you take a bath or shower regularly and wear clean clothes?",
+    "option1": "Water washes away math skills",
+    "option2": "Soap makes you invisible",
+    "option3": "Clothes melt after two days",
+    "option4": "Washing removes sweat, dirt, and germs, keeping skin healthy and helping you feel fresh",
+    "ans": 4,
+    "definition": "Good daily hygiene boosts health, comfort, and confidence."
+  },
+  {
+    "question": "What should you do if a classmate has a visible disability, uses a wheelchair, or wears hearing aids?",
+    "option1": "Push their wheelchair as a toy",
+    "option2": "Whisper and point",
+    "option3": "Treat them warmly with normal respect, never stare or mock, and ask before touching their wheelchair or gear",
+    "option4": "Leave them out of games",
+    "ans": 3,
+    "definition": "A wheelchair or hearing aid is part of someone's personal space—respect it and include everyone!"
+  },
+  {
+    "question": "How should you treat school buses and public parks?",
+    "option1": "Rip flowers out of flowerbeds",
+    "option2": "Draw on bus seats with markers",
+    "option3": "Shout out of bus windows",
+    "option4": "Keep seats clean without writing on them, keep voices respectful, and take all trash out with you",
+    "ans": 4,
+    "definition": "Caring for shared buses and parks makes communities nicer for everyone."
+  },
+  {
+    "question": "When you make a mistake and hurt someone's feelings, what makes an apology truly meaningful?",
+    "option1": "Saying 'You made me do it'",
+    "option2": "Laughing right after",
+    "option3": "Saying what you are sorry for, listening to how they feel, and changing your behavior next time",
+    "option4": "Saying 'Sorry, whatever!' while rolling your eyes",
+    "ans": 3,
+    "definition": "A genuine apology repairs trust and strengthens friendships."
+  },
+  {
+    "question": "Why is saying 'Good morning' or smiling politely to neighbors and teachers a great habit?",
+    "option1": "Neighbors hate mornings",
+    "option2": "It wastes oxygen",
+    "option3": "Only principals say hello",
+    "option4": "Friendly greetings build kindness, safety, and connection across your community",
+    "ans": 4,
+    "definition": "Warm everyday manners make schools and neighborhoods happier places to live."
+  },
+  {
+    "question": "What should you do if your school backpack or jacket goes missing at school?",
+    "option1": "Take someone else's jacket instead",
+    "option2": "Check the school Lost & Found bin and tell your teacher right away—and put your name label inside gear!",
+    "option3": "Buy five new backpacks quietly",
+    "option4": "Never tell anyone",
+    "ans": 2,
+    "definition": "Writing your name inside coats, lunchboxes, and water bottles makes lost items easy to return."
+  },
+  {
+    "question": "Why should kids never accept rides home from anyone whose name isn't on the parents' pickup list?",
+    "option1": "Schools and parents only allow approved trusted adults to pick kids up safely",
+    "option2": "Walk home alone through dark alleys",
+    "option3": "Cars run out of gas",
+    "option4": "Only yellow cars are safe",
+    "ans": 1,
+    "definition": "Wait safely inside the school pickup zone with teachers until your approved adult arrives."
+  },
+  {
+    "question": "What should you do when an adult is backing a car out of a home driveway?",
+    "option1": "Stand well back on the porch or grass where the driver can clearly see you",
+    "option2": "Chase the tires",
+    "option3": "Pick up chalk right behind the car",
+    "option4": "Play behind the rear bumper",
+    "ans": 1,
+    "definition": "Staying out of driveway blind spots prevents tragic backing accidents."
+  }
+]

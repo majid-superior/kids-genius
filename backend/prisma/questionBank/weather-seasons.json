@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What is the continuous movement of water between Earth's surface and the air called?",
+    "option1": "Photosynthesis",
+    "option2": "The rock cycle",
+    "option3": "The jet stream",
+    "option4": "The water cycle",
+    "ans": 4,
+    "definition": "The Sun powers the water cycle, lifting water into the sky as vapor and returning it as rain and snow."
+  },
+  {
+    "question": "What process turns liquid water in oceans, lakes, and puddles into invisible water vapor?",
+    "option1": "Freezing",
+    "option2": "Precipitation",
+    "option3": "Evaporation",
+    "option4": "Condensation",
+    "ans": 3,
+    "definition": "When the Sun warms liquid water, water molecules escape upward into the air as invisible gas called water vapor."
+  },
+  {
+    "question": "What process turns rising water vapor into tiny liquid droplets or ice crystals to form clouds?",
+    "option1": "Melting",
+    "option2": "Condensation",
+    "option3": "Erosion",
+    "option4": "Evaporation",
+    "ans": 2,
+    "definition": "High in the cooler sky, water vapor condenses around tiny dust particles to make visible cloud droplets."
+  },
+  {
+    "question": "What do we call water falling from clouds to Earth as rain, snow, sleet, or hail?",
+    "option1": "Transpiration",
+    "option2": "Condensation",
+    "option3": "Evaporation",
+    "option4": "Precipitation",
+    "ans": 4,
+    "definition": "When water droplets or ice crystals inside clouds grow too heavy to stay floating, gravity pulls them down as precipitation."
+  },
+  {
+    "question": "What happens during collection (runoff) in the water cycle?",
+    "option1": "Rain and melted snow flow back into rivers, lakes, oceans, and underground soil",
+    "option2": "Water turns into rock",
+    "option3": "Lightning evaporates oceans",
+    "option4": "Clouds spin into tornadoes",
+    "ans": 1,
+    "definition": "Gravity pulls fallen rainwater downhill into streams, aquifers, lakes, and oceans where the cycle starts again."
+  },
+  {
+    "question": "Which puffy, white, cotton-ball clouds usually mean fair sunny weather?",
+    "option1": "Cumulus clouds",
+    "option2": "Stratus clouds",
+    "option3": "Cumulonimbus clouds",
+    "option4": "Nimbostratus clouds",
+    "ans": 1,
+    "definition": "Cumulus clouds have flat bases and fluffy white tops, floating across blue skies on pleasant days."
+  },
+  {
+    "question": "Which flat, gray, layered clouds spread across the sky like a blanket and often bring drizzle or fog?",
+    "option1": "Stratus clouds",
+    "option2": "Cumulus clouds",
+    "option3": "Cirrus clouds",
+    "option4": "Anvil clouds",
+    "ans": 1,
+    "definition": "Stratus clouds hang low in smooth gray sheets; when stratus clouds touch the ground, we call them fog!"
+  },
+  {
+    "question": "Which high, thin, wispy clouds look like feathery curls and are made of tiny ice crystals?",
+    "option1": "Cirrus clouds",
+    "option2": "Cumulus clouds",
+    "option3": "Fog",
+    "option4": "Stratus clouds",
+    "ans": 1,
+    "definition": "Cirrus clouds form very high in freezing upper air and often signal that a change in weather is coming soon."
+  },
+  {
+    "question": "Which giant, towering dark thunderhead clouds bring heavy rain, lightning, thunder, and sometimes hail?",
+    "option1": "Cirrus clouds",
+    "option2": "Cumulonimbus clouds",
+    "option3": "Fair-weather cumulus",
+    "option4": "Cirrostratus",
+    "ans": 2,
+    "definition": "Cumulonimbus clouds grow tall like mountains or anvils and power dramatic thunderstorms."
+  },
+  {
+    "question": "What is fog?",
+    "option1": "A cloud forming right down near the ground",
+    "option2": "Smoke from distant forests",
+    "option3": "Dust blown from deserts",
+    "option4": "Frozen hailstones",
+    "ans": 1,
+    "definition": "Fog is simply a stratus cloud sitting at ground level when moist air cools enough for water vapor to condense."
+  },
+  {
+    "question": "What weather instrument measures how hot or cold the air is?",
+    "option1": "A barometer",
+    "option2": "A thermometer",
+    "option3": "An anemometer",
+    "option4": "A rain gauge",
+    "ans": 2,
+    "definition": "Thermometers measure air temperature in degrees Celsius (°C) or Fahrenheit (°F)."
+  },
+  {
+    "question": "What weather instrument measures air pressure (barometric pressure)?",
+    "option1": "A wind vane",
+    "option2": "A thermometer",
+    "option3": "A hygrometer",
+    "option4": "A barometer",
+    "ans": 4,
+    "definition": "Falling air pressure on a barometer often warns that cloudy, windy, or stormy weather is approaching."
+  },
+  {
+    "question": "What weather instrument measures how fast the wind is blowing?",
+    "option1": "An anemometer",
+    "option2": "A barometer",
+    "option3": "A rain gauge",
+    "option4": "A thermometer",
+    "ans": 1,
+    "definition": "An anemometer has spinning cups or propellers that turn faster as wind speed increases."
+  },
+  {
+    "question": "What weather instrument shows which direction the wind is blowing FROM?",
+    "option1": "A wind vane (weather vane)",
+    "option2": "A barometer",
+    "option3": "An anemometer",
+    "option4": "A hygrometer",
+    "ans": 1,
+    "definition": "A wind vane pivots freely so its arrow points into the oncoming wind—a 'north wind' blows from the north."
+  },
+  {
+    "question": "What weather instrument measures how much rain has fallen in one spot?",
+    "option1": "A compass",
+    "option2": "A hygrometer",
+    "option3": "A rain gauge",
+    "option4": "A barometer",
+    "ans": 3,
+    "definition": "A rain gauge is a marked cylinder that catches falling rain so meteorologists can read exact millimeters or inches."
+  },
+  {
+    "question": "What weather instrument measures humidity (how much water vapor is in the air)?",
+    "option1": "A wind sock",
+    "option2": "A barometer",
+    "option3": "An anemometer",
+    "option4": "A hygrometer",
+    "ans": 4,
+    "definition": "A hygrometer tells you how muggy or dry the air feels by measuring relative humidity."
+  },
+  {
+    "question": "What is a scientist who studies the atmosphere and forecasts the weather called?",
+    "option1": "A meteorologist",
+    "option2": "A botanist",
+    "option3": "An astronomer",
+    "option4": "A geologist",
+    "ans": 1,
+    "definition": "Meteorologists use radar, weather balloons, satellites, and computer models to predict upcoming weather."
+  },
+  {
+    "question": "What really causes Earth's four seasons (spring, summer, autumn, winter)?",
+    "option1": "The Moon blocking winter light",
+    "option2": "Earth moving much closer to the Sun in summer",
+    "option3": "The Sun turning hotter every July",
+    "option4": "Earth's tilted axis as it orbits the Sun",
+    "ans": 4,
+    "definition": "Earth tilts about 23.5 degrees; when your hemisphere tilts toward the Sun, days are longer and sunlight hits more directly, making summer!"
+  },
+  {
+    "question": "When it is summer in the Northern Hemisphere (like the USA, Europe, and Pakistan), what season is it in the Southern Hemisphere (like Australia)?",
+    "option1": "Autumn",
+    "option2": "Spring",
+    "option3": "Summer",
+    "option4": "Winter",
+    "ans": 4,
+    "definition": "Because Earth is tilted, while the Northern Hemisphere leans toward the Sun in June–August, the Southern Hemisphere leans away in winter."
+  },
+  {
+    "question": "Why are winter days colder than summer days?",
+    "option1": "The Sun stops burning in winter",
+    "option2": "Clouds freeze the Sun",
+    "option3": "Sunlight hits at a lower slant and days have fewer hours of sunshine",
+    "option4": "Snow falls from outer space",
+    "ans": 3,
+    "definition": "Slanted winter sunbeams spread the same solar energy over a wider patch of ground, warming it much less."
+  },
+  {
+    "question": "What happens on an equinox (around March 20 and September 22)?",
+    "option1": "It snows on the equator",
+    "option2": "The Sun stays up 24 hours everywhere",
+    "option3": "The Moon turns green",
+    "option4": "Day and night are nearly equal in length—about 12 hours each—all around the world",
+    "ans": 4,
+    "definition": "Equinox means 'equal night,' marking the start of spring or autumn when neither hemisphere tilts toward the Sun."
+  },
+  {
+    "question": "What is the summer solstice?",
+    "option1": "The coldest day of winter",
+    "option2": "The day with the longest night",
+    "option3": "The day of the year with the longest period of daylight",
+    "option4": "A solar eclipse",
+    "ans": 3,
+    "definition": "On the summer solstice (around June 21 in the north), the tilted hemisphere faces the Sun most directly for the longest daylight."
+  },
+  {
+    "question": "What is the winter solstice?",
+    "option1": "The first day of spring",
+    "option2": "The day with 12 hours of sun",
+    "option3": "The day of the year with the shortest period of daylight and longest night",
+    "option4": "The hottest day of summer",
+    "ans": 3,
+    "definition": "On the winter solstice (around December 21 in the north), the Sun traces its lowest, shortest path across the sky."
+  },
+  {
+    "question": "Why do you almost always see a flash of lightning BEFORE you hear the boom of thunder?",
+    "option1": "Light travels millions of times faster than sound through air",
+    "option2": "Clouds muffle light",
+    "option3": "Lightning happens an hour before thunder",
+    "option4": "Ears work slower than eyes",
+    "ans": 1,
+    "definition": "Both happen at the same moment! Light zips to your eyes almost instantly, while thunder sound travels about 340 meters per second."
+  },
+  {
+    "question": "What actually causes the loud boom of thunder during a storm?",
+    "option1": "Super-hot lightning instantly heats the air, making it expand explosively",
+    "option2": "Raindrops popping on roofs",
+    "option3": "Wind hitting airplanes",
+    "option4": "Clouds crashing together like rocks",
+    "ans": 1,
+    "definition": "A lightning bolt heats air around it to over 25,000°C in a split second, sending out a booming shock wave of sound."
+  },
+  {
+    "question": "What is lightning?",
+    "option1": "Hot lava in the sky",
+    "option2": "Fire falling from stars",
+    "option3": "A giant spark of static electricity jumping inside clouds or between clouds and ground",
+    "option4": "Sunlight bouncing off hail",
+    "ans": 3,
+    "definition": "Ice crystals and water droplets bumping inside storm clouds build up opposite electric charges until a huge spark leaps across."
+  },
+  {
+    "question": "What is the safest place to be if you hear thunder or see lightning outdoors?",
+    "option1": "Holding a metal umbrella in an open field",
+    "option2": "Standing under a tall lone tree",
+    "option3": "Inside a sturdy enclosed building or hard-topped car",
+    "option4": "Swimming in an outdoor pool",
+    "ans": 3,
+    "definition": "If thunder roars, go indoors! Trees and open water attract dangerous lightning strikes."
+  },
+  {
+    "question": "How are hailstones formed inside a strong thunderstorm?",
+    "option1": "Rain freezes after hitting warm grass",
+    "option2": "Icebergs float into clouds",
+    "option3": "Updraft winds toss raindrops high into freezing air repeatedly, adding layers of ice",
+    "option4": "Snowflakes melt together on roofs",
+    "ans": 3,
+    "definition": "Strong rising winds inside cumulonimbus clouds bounce ice pellets up and down, coating them in onion-like ice layers until they fall as hail."
+  },
+  {
+    "question": "How does snow form in clouds?",
+    "option1": "Hailstones shatter into dust",
+    "option2": "Fog freezes on tree bark",
+    "option3": "Water vapor freezes directly into delicate six-sided ice crystals in cold clouds",
+    "option4": "Rain freezes into round pebbles midair",
+    "ans": 3,
+    "definition": "Inside freezing clouds, water vapor turns straight into intricate hexagonal ice crystals that clump into snowflakes."
+  },
+  {
+    "question": "What is sleet?",
+    "option1": "Raindrops that freeze into small clear ice pellets before hitting the ground",
+    "option2": "Fluffy six-sided snow",
+    "option3": "Giant summer hailstones",
+    "option4": "Warm morning mist",
+    "ans": 1,
+    "definition": "Sleet happens when snow melts in a warm air layer and then refreezes into icy pellets in a cold layer near the ground."
+  },
+  {
+    "question": "What creates a colorful rainbow in the sky?",
+    "option1": "Paint washing off clouds",
+    "option2": "Sunlight bending (refract), bouncing inside, and splitting into colors through millions of raindrops",
+    "option3": "Lightning coloring air",
+    "option4": "Auroras reflecting off oceans",
+    "ans": 2,
+    "definition": "White sunlight holds all rainbow colors; water droplets act like tiny prisms bending each color at a slightly different angle."
+  },
+  {
+    "question": "In what order do the seven traditional colors appear from the top outer arc to the inner arc of a rainbow?",
+    "option1": "Blue, red, green, orange, yellow",
+    "option2": "Red, orange, yellow, green, blue, indigo, violet",
+    "option3": "Violet, blue, green, yellow, orange, red",
+    "option4": "Green, yellow, blue, red, purple",
+    "ans": 2,
+    "definition": "You can remember the classic rainbow order with the name ROY G BIV!"
+  },
+  {
+    "question": "Where must the Sun be in the sky for you to spot a rainbow?",
+    "option1": "Behind you, shining toward rain showers in front of you",
+    "option2": "Inside the dark cloud",
+    "option3": "Directly in front of you above the rain",
+    "option4": "Hidden completely below Earth at midnight",
+    "ans": 1,
+    "definition": "Stand with your back to the Sun looking toward falling rain so sunlight reflects back to your eyes."
+  },
+  {
+    "question": "What makes wind blow across Earth?",
+    "option1": "Air moving from areas of high air pressure toward areas of low air pressure",
+    "option2": "Oceans pushing the sky",
+    "option3": "Earth's crust sliding",
+    "option4": "Trees waving their branches",
+    "ans": 1,
+    "definition": "Uneven heating from the Sun warms air in some places more than others; warm air rises and cooler air rushes in as wind."
+  },
+  {
+    "question": "What happens to warm air compared to cool air?",
+    "option1": "Cool air floats to space",
+    "option2": "Warm air is lighter (less dense) and rises, while cooler air sinks",
+    "option3": "Warm air sinks into oceans",
+    "option4": "Warm air freezes instantly",
+    "ans": 2,
+    "definition": "Because warm air molecules spread farther apart, warm air rises—just like a hot air balloon!"
+  },
+  {
+    "question": "What is the difference between weather and climate?",
+    "option1": "Weather happens only in winter; climate in summer",
+    "option2": "Weather is day-to-day conditions; climate is the average weather over decades (30+ years)",
+    "option3": "They mean the exact same thing",
+    "option4": "Climate means earthquakes; weather means rain",
+    "ans": 2,
+    "definition": "You dress for today's weather (raincoat or shorts), while a desert's dry heat year after year describes its climate."
+  },
+  {
+    "question": "What is a hurricane (also called a typhoon or cyclone in other oceans)?",
+    "option1": "A massive spinning storm system that forms over warm tropical ocean water",
+    "option2": "A blizzard on a dry mountain",
+    "option3": "A heat wave in a desert",
+    "option4": "A small dust whirl in a playground",
+    "ans": 1,
+    "definition": "Warm ocean water fuels hurricanes with rising moist air, creating huge spiral bands of fierce wind and rain."
+  },
+  {
+    "question": "What is the calm, often sunny center of a hurricane called?",
+    "option1": "The tail of the wind",
+    "option2": "The cloud cap",
+    "option3": "The nose of the storm",
+    "option4": "The eye of the storm",
+    "ans": 4,
+    "definition": "Around the calm eye sits the eyewall—the fiercest ring of winds and heavy rain in the entire hurricane."
+  },
+  {
+    "question": "What is a tornado?",
+    "option1": "A violent, rapidly spinning column of air reaching from a thunderstorm down to the ground",
+    "option2": "A slow foggy breeze",
+    "option3": "A giant ocean wave",
+    "option4": "A spinning tropical ocean storm hundreds of miles wide",
+    "ans": 1,
+    "definition": "Tornadoes form inside severe thunderstorms when shifting winds create a spinning funnel cloud that touches land."
+  },
+  {
+    "question": "What is a drought?",
+    "option1": "A long period with much less rain or snow than normal, leaving soil and rivers dry",
+    "option2": "A sudden flood after a storm",
+    "option3": "A week of heavy snowstorms",
+    "option4": "A giant thunderstorm",
+    "ans": 1,
+    "definition": "Extended droughts dry out crops, lower reservoirs, and raise the risk of wildfires."
+  },
+  {
+    "question": "What is a blizzard?",
+    "option1": "A severe winter snowstorm with strong winds and blowing snow that makes it hard to see",
+    "option2": "A foggy autumn morning",
+    "option3": "A summer thunderstorm with hail",
+    "option4": "A gentle snowfall with no wind",
+    "ans": 1,
+    "definition": "Even if snow stops falling from clouds, fierce winds whipping ground snow into whiteouts define a blizzard."
+  },
+  {
+    "question": "What is frost that coats grass and car windshields on crisp mornings?",
+    "option1": "Snowflakes that fell at midnight",
+    "option2": "Water vapor in chilly air freezing directly into tiny ice crystals on cold surfaces",
+    "option3": "Frozen raindrops from high clouds",
+    "option4": "White tree pollen",
+    "ans": 2,
+    "definition": "When surfaces cool below 0°C (32°F), nearby air's moisture turns straight into feathery frost crystals instead of liquid dew."
+  },
+  {
+    "question": "What is morning dew on grass blades?",
+    "option1": "Melted snow",
+    "option2": "Water squeezed out of grass roots only",
+    "option3": "Light rain from invisible clouds",
+    "option4": "Water vapor in the air condensing into liquid drops on cool surfaces overnight",
+    "ans": 4,
+    "definition": "On clear cool nights, grass cools down fast and moisture from surrounding air condenses onto it as shiny dew drops."
+  },
+  {
+    "question": "At what temperature does pure liquid water freeze into ice at normal sea-level pressure?",
+    "option1": "-50°C (-58°F)",
+    "option2": "0°C (32°F)",
+    "option3": "100°C (212°F)",
+    "option4": "20°C (68°F)",
+    "ans": 2,
+    "definition": "Water freezes at 0 degrees Celsius (32 degrees Fahrenheit), turning rain into snow, sleet, or ice."
+  },
+  {
+    "question": "Why do coastal cities near the ocean often have milder summers and winters than inland cities?",
+    "option1": "Ocean water heats up and cools down much more slowly than land",
+    "option2": "Sand absorbs snow",
+    "option3": "Whales stir the ocean",
+    "option4": "Coastal clouds block gravity",
+    "ans": 1,
+    "definition": "Water holds heat remarkably well, so ocean breezes cool nearby beaches in summer and warm them slightly in winter."
+  },
+  {
+    "question": "What is a monsoon?",
+    "option1": "A frozen waterfall",
+    "option2": "A tiny tornado over snow",
+    "option3": "A type of rainbow",
+    "option4": "A seasonal shift in wind direction that brings heavy rainy seasons to places like South Asia",
+    "ans": 4,
+    "definition": "Summer monsoons blow warm, moisture-packed air off warm oceans onto land, bringing vital rains for farming."
+  },
+  {
+    "question": "What do we call the imaginary line around Earth's middle that gets strong direct sunlight all year and has warm tropical weather?",
+    "option1": "The Karman line",
+    "option2": "The North Pole",
+    "option3": "The Arctic Circle",
+    "option4": "The equator",
+    "ans": 4,
+    "definition": "Near the equator, sunbeams strike nearly straight down year-round, creating warm climates without snowy winters."
+  },
+  {
+    "question": "Why are the North and South Poles freezing cold all year long?",
+    "option1": "Ice blocks out oxygen",
+    "option2": "They sit farther from the Sun than Mars",
+    "option3": "Sunlight always strikes the poles at a very low angle, and they get months of darkness in winter",
+    "option4": "Clouds cover them permanently",
+    "ans": 3,
+    "definition": "Slanted polar sunlight spreads thinly and bright white snow and ice reflect much of it back into space."
+  },
+  {
+    "question": "What is the greenhouse effect on Earth?",
+    "option1": "Painting houses green to cool cities",
+    "option2": "Clouds blocking all sunlight forever",
+    "option3": "Growing tomatoes indoors only",
+    "option4": "Gases in the atmosphere trapping some outgoing heat to keep Earth warm enough for life",
+    "ans": 4,
+    "definition": "Natural greenhouse gases like water vapor and carbon dioxide act like a cozy blanket—though too much extra carbon dioxide warms the planet too fast."
+  },
+  {
+    "question": "What happens when dark storm clouds block sunlight and make the day look dim?",
+    "option1": "Clouds turn off the Sun",
+    "option2": "Thick water droplets and ice crystals scatter and absorb sunlight before it reaches the ground",
+    "option3": "The Moon moves in front",
+    "option4": "Rain washes away light",
+    "ans": 2,
+    "definition": "Tall dense storm clouds contain lots of droplets that bounce sunlight back into space, leaving shadows underneath."
+  },
+  {
+    "question": "What is humidity?",
+    "option1": "The amount of water vapor in the air",
+    "option2": "The weight of snow on a roof",
+    "option3": "The speed of wind gusts",
+    "option4": "The brightness of lightning",
+    "ans": 1,
+    "definition": "High humidity makes warm days feel sticky because sweat evaporates more slowly into already-moist air."
+  },
+  {
+    "question": "Which season comes right after winter, bringing warmer days, melting snow, and sprouting buds?",
+    "option1": "Autumn",
+    "option2": "Summer",
+    "option3": "Monsoon",
+    "option4": "Spring",
+    "ans": 4,
+    "definition": "Spring brings lengthening daylight, gentle rains, returning migratory birds, and blooming flowers."
+  },
+  {
+    "question": "Which season brings the warmest weather and longest days of the year?",
+    "option1": "Summer",
+    "option2": "Winter",
+    "option3": "Autumn",
+    "option4": "Spring",
+    "ans": 1,
+    "definition": "In summer, your hemisphere tilts toward the Sun, delivering long bright days and warm temperatures."
+  },
+  {
+    "question": "Which season—also called fall—brings cooler air, shorter days, and colorful leaves dropping from deciduous trees?",
+    "option1": "Spring",
+    "option2": "Summer",
+    "option3": "Winter",
+    "option4": "Autumn",
+    "ans": 4,
+    "definition": "Autumn prepares plants and animals for cold weather as daylight shrinks and crisp nights arrive."
+  },
+  {
+    "question": "Which season brings the coldest weather, shortest days, and frost or snow in many regions?",
+    "option1": "Spring",
+    "option2": "Summer",
+    "option3": "Winter",
+    "option4": "Autumn",
+    "ans": 3,
+    "definition": "During winter, your hemisphere tilts away from the Sun, creating long nights and chilly temperatures."
+  },
+  {
+    "question": "What do we call birds flying thousands of kilometers to warmer places before winter arrives?",
+    "option1": "Migration",
+    "option2": "Germination",
+    "option3": "Hibernation",
+    "option4": "Evaporation",
+    "ans": 1,
+    "definition": "Geese, swallows, and monarch butterflies migrate to warmer areas where food stays plentiful during winter."
+  },
+  {
+    "question": "What is a weather front on a weather map?",
+    "option1": "The boundary where two different air masses (like cold dry air and warm moist air) meet",
+    "option2": "The front porch of a weather station",
+    "option3": "A type of rain gauge",
+    "option4": "The top edge of a rainbow",
+    "ans": 1,
+    "definition": "When a cold front pushes under warm moist air, it lifts the warm air fast—often sparking clouds, showers, or storms!"
+  },
+  {
+    "question": "What kind of weather does a cold front often bring as it moves through?",
+    "option1": "Zero wind for a month",
+    "option2": "Instant summer drought",
+    "option3": "Sudden gusty winds, clouds, showers or thunderstorms, followed by cooler clearer skies",
+    "option4": "Weeks of calm foggy heat",
+    "ans": 3,
+    "definition": "A fast-moving cold front shoves warm air upward quickly, creating towering clouds and brief heavy rain before cooler air settles in."
+  },
+  {
+    "question": "What does 'high pressure' on a weather forecast usually mean?",
+    "option1": "Violent hurricanes",
+    "option2": "Calm, clear, sunny skies because sinking air stops clouds from forming",
+    "option3": "Heavy blizzards",
+    "option4": "Constant thunder",
+    "ans": 2,
+    "definition": "In a high-pressure system, air slowly sinks and warms, drying out moisture and bringing pleasant fair weather."
+  },
+  {
+    "question": "What does 'low pressure' on a weather forecast usually mean?",
+    "option1": "No wind anywhere",
+    "option2": "Clear blue desert skies",
+    "option3": "Frozen oceans",
+    "option4": "Cloudy, windy, rainy, or stormy weather as moist air rises and cools",
+    "ans": 4,
+    "definition": "In a low-pressure system, air spirals inward and rises, cooling to form clouds and precipitation."
+  },
+  {
+    "question": "What is the ozone layer high in Earth's stratosphere important for?",
+    "option1": "Making snow fall in July",
+    "option2": "Absorbing most of the Sun's harmful ultraviolet (UV) rays",
+    "option3": "Causing thunder",
+    "option4": "Creating ocean tides",
+    "ans": 2,
+    "definition": "Earth's ozone layer acts like invisible sunglasses protecting plants, animals, and human skin from harsh UV radiation."
+  },
+  {
+    "question": "What fast high-altitude river of wind blowing west to east helps steer storms across the globe?",
+    "option1": "The Gulf Stream",
+    "option2": "A sea breeze",
+    "option3": "A dust devil",
+    "option4": "The jet stream",
+    "ans": 4,
+    "definition": "Airplanes flying east often ride the jet stream high in the sky to save fuel and arrive faster!"
+  },
+  {
+    "question": "What causes a cool sea breeze to blow from the ocean onto a sunny beach during the afternoon?",
+    "option1": "Tides pull wind forward",
+    "option2": "Boats push air onto beaches",
+    "option3": "Fish splash air upward",
+    "option4": "Warm air rises over fast-heating sand, and cooler ocean air glides in to replace it",
+    "ans": 4,
+    "definition": "Land warms up much faster than water in sunlight, creating rising warm air over the beach that draws cool sea air inland."
+  },
+  {
+    "question": "What is a flash flood?",
+    "option1": "Slow melting over six months",
+    "option2": "A gentle trickle in a garden hose",
+    "option3": "A sudden dangerous rise of fast-moving water after intense rainfall or a burst dam",
+    "option4": "A sunny heat wave",
+    "ans": 3,
+    "definition": "Flash floods happen fast when heavy downpours overwhelm dry ground, storm drains, or narrow valleys."
+  },
+  {
+    "question": "What should you NEVER do if you see a flooded road or fast-moving stream?",
+    "option1": "Call an adult for help",
+    "option2": "Watch from safe high ground",
+    "option3": "Walk or drive across it ('Turn Around, Don't Drown')",
+    "option4": "Wait for water to go down",
+    "ans": 3,
+    "definition": "Just 15 centimeters of rushing water can knock a person off their feet, and 30 centimeters can float a car!"
+  },
+  {
+    "question": "What is a dust devil?",
+    "option1": "A small, short-lived spinning swirl of wind lifting dust on hot sunny afternoons",
+    "option2": "A blizzard cloud",
+    "option3": "A giant ocean hurricane",
+    "option4": "A winter hailstorm",
+    "ans": 1,
+    "definition": "Unlike tornadoes born inside thunderstorms, harmless dust devils spin up from hot sun-baked ground on clear days."
+  },
+  {
+    "question": "How does a weather balloon help meteorologists make accurate forecasts?",
+    "option1": "It measures ocean depth",
+    "option2": "It pops clouds to stop rain",
+    "option3": "It carries sensors (radiosondes) high into the sky to measure temperature, pressure, and wind",
+    "option4": "It steers airplanes away from hail",
+    "ans": 3,
+    "definition": "Hundreds of weather balloons launch worldwide twice a day to gather upper-air data for forecast computers."
+  },
+  {
+    "question": "How do weather satellites orbiting high above Earth help save lives?",
+    "option1": "They heat up winter cities",
+    "option2": "They stop rain from falling",
+    "option3": "They track hurricanes, wildfires, and storm systems across oceans before they hit land",
+    "option4": "They block tornadoes with lasers",
+    "ans": 3,
+    "definition": "Satellites give early warnings days before huge storms reach coastal towns so families can prepare safely."
+  },
+  {
+    "question": "What does Doppler weather radar detect to show green, yellow, and red spots on TV weather maps?",
+    "option1": "Airplanes' paint colors",
+    "option2": "Underground rocks",
+    "option3": "Raindrops, hail, and wind motion inside approaching storms",
+    "option4": "Birds' favorite songs",
+    "ans": 3,
+    "definition": "Doppler radar bounces radio waves off raindrops and snowflakes, showing how heavy precipitation is and which way it moves."
+  },
+  {
+    "question": "What is a heat wave?",
+    "option1": "A sunny winter morning",
+    "option2": "One warm afternoon in spring",
+    "option3": "Hot ocean currents only",
+    "option4": "Several days or more of unusually hot—and often humid—weather for that season and place",
+    "ans": 4,
+    "definition": "During heat waves, drinking plenty of water, resting in shade, and checking on elderly neighbors and pets keeps everyone safe."
+  },
+  {
+    "question": "What is wind chill?",
+    "option1": "How much colder windy air feels on exposed skin compared to calm air at the same temperature",
+    "option2": "Ice falling inside wind",
+    "option3": "Wind blowing only in July",
+    "option4": "Cold air coming from trees",
+    "ans": 1,
+    "definition": "Wind sweeps away the thin blanket of warm air next to your skin, making 0°C feel much colder on a blustery day!"
+  },
+  {
+    "question": "What is the Beaufort scale used to describe?",
+    "option1": "Earthquake strength",
+    "option2": "Wind speed and its visible effects on land and sea (from calm to hurricane force)",
+    "option3": "Snowflake crystal shapes",
+    "option4": "Cloud height in miles",
+    "ans": 2,
+    "definition": "Invented by Admiral Francis Beaufort, this 0-to-12 scale links wind speeds to everyday clues like rustling leaves or swaying trees."
+  },
+  {
+    "question": "What makes every real snowflake unique in fine detail while sharing six-sided symmetry?",
+    "option1": "Artists carve them in clouds",
+    "option2": "Each crystal tumbles through slightly different temperatures and moisture levels as it falls",
+    "option3": "Wind cuts them with scissors",
+    "option4": "Rainbows dye them",
+    "ans": 2,
+    "definition": "Ice molecules naturally bond in six-sided hexagons, and every snow crystal's bumpy trip through the cloud grows unique arms!"
+  },
+  {
+    "question": "What is a rainbow-like bright ring or bright spots sometimes seen flanking the winter Sun through high ice crystals?",
+    "option1": "A tornado",
+    "option2": "A dust devil",
+    "option3": "A sun dog (halo)",
+    "option4": "A lunar eclipse",
+    "ans": 3,
+    "definition": "When sunlight bends through flat hexagonal ice crystals in high cirrus clouds, it can create glowing halos and bright sun dogs."
+  },
+  {
+    "question": "What happens to air pressure as you climb higher up a tall mountain?",
+    "option1": "Gravity disappears",
+    "option2": "Air pressure decreases because there is less air pressing down from above",
+    "option3": "Air pressure doubles",
+    "option4": "Air turns into liquid",
+    "ans": 2,
+    "definition": "At high mountain peaks, air is thinner with fewer oxygen molecules in each breath—and water boils at a lower temperature too!"
+  },
+  {
+    "question": "Which cloud type is described as fluffy white cotton-ball puffs with flat bottoms?",
+    "option1": "Lenticular cloud",
+    "option2": "Stratus",
+    "option3": "Altostratus",
+    "option4": "Cumulus",
+    "ans": 4,
+    "definition": "Cumulus clouds look like fluffy white cotton-ball puffs with flat bottoms and are typically found in the low to middle sky."
+  },
+  {
+    "question": "What kind of weather is most closely associated with cumulus clouds?",
+    "option1": "Fair sunny weather",
+    "option2": "Strong moist winds blowing up and over mountain ridges",
+    "option3": "Widening cloud cover ahead of steady rain or snow",
+    "option4": "Turbulent air often seen near severe thunderstorms",
+    "ans": 1,
+    "definition": "Cumulus clouds usually bring fair sunny weather."
+  },
+  {
+    "question": "How do cumulus clouds typically appear in the sky?",
+    "option1": "Fluffy white cotton-ball puffs with flat bottoms",
+    "option2": "Thin, wispy, feathery streaks made of ice crystals",
+    "option3": "Flat gray layers covering the sky like a blanket",
+    "option4": "Smooth lens or flying-saucer shaped clouds hovering over mountain peaks",
+    "ans": 1,
+    "definition": "Look for fluffy white cotton-ball puffs with flat bottoms to identify cumulus clouds."
+  },
+  {
+    "question": "Which cloud type is described as flat gray layers covering the sky like a blanket?",
+    "option1": "Lenticular cloud",
+    "option2": "Nimbostratus",
+    "option3": "Altostratus",
+    "option4": "Stratus",
+    "ans": 4,
+    "definition": "Stratus clouds look like flat gray layers covering the sky like a blanket and are typically found in the low sky."
+  },
+  {
+    "question": "What kind of weather is most closely associated with stratus clouds?",
+    "option1": "Steady, long-lasting rain or snow",
+    "option2": "Overcast skies, mist, or light drizzle",
+    "option3": "Widening cloud cover ahead of steady rain or snow",
+    "option4": "Fair sunny weather",
+    "ans": 2,
+    "definition": "Stratus clouds usually bring overcast skies, mist, or light drizzle."
+  },
+  {
+    "question": "How do stratus clouds typically appear in the sky?",
+    "option1": "Flat gray layers covering the sky like a blanket",
+    "option2": "Thin, wispy, feathery streaks made of ice crystals",
+    "option3": "Fluffy white cotton-ball puffs with flat bottoms",
+    "option4": "Tiny high white ripples resembling fish scales ('mackerel sky')",
+    "ans": 1,
+    "definition": "Look for flat gray layers covering the sky like a blanket to identify stratus clouds."
+  },
+  {
+    "question": "Which cloud type is described as thin, wispy, feathery streaks made of ice crystals?",
+    "option1": "Mammatus cloud",
+    "option2": "Cumulonimbus",
+    "option3": "Cirrus",
+    "option4": "Altocumulus",
+    "ans": 3,
+    "definition": "Cirrus clouds look like thin, wispy, feathery streaks made of ice crystals and are typically found in the very high sky."
+  },
+  {
+    "question": "What kind of weather is most closely associated with cirrus clouds?",
+    "option1": "Overcast skies, mist, or light drizzle",
+    "option2": "Cold crisp air and changing weather ahead",
+    "option3": "Steady, long-lasting rain or snow",
+    "option4": "Fair weather now, often hinting a warm front is coming",
+    "ans": 4,
+    "definition": "Cirrus clouds usually bring fair weather now, often hinting a warm front is coming."
+  },
+  {
+    "question": "How do cirrus clouds typically appear in the sky?",
+    "option1": "Thin, wispy, feathery streaks made of ice crystals",
+    "option2": "Smooth bluish-gray sheet that makes the Sun look dimly frosted",
+    "option3": "Towering dark mountains of cloud often shaped like an anvil at top",
+    "option4": "Fluffy white cotton-ball puffs with flat bottoms",
+    "ans": 1,
+    "definition": "Look for thin, wispy, feathery streaks made of ice crystals to identify cirrus clouds."
+  },
+  {
+    "question": "Which cloud type is described as towering dark mountains of cloud often shaped like an anvil at top?",
+    "option1": "Nimbostratus",
+    "option2": "Stratus",
+    "option3": "Cirrocumulus",
+    "option4": "Cumulonimbus",
+    "ans": 4,
+    "definition": "Cumulonimbus clouds look like towering dark mountains of cloud often shaped like an anvil at top and are typically found in the spanning from low to very high sky."
+  },
+  {
+    "question": "What kind of weather is most closely associated with cumulonimbus clouds?",
+    "option1": "Widening cloud cover ahead of steady rain or snow",
+    "option2": "Partly cloudy skies, sometimes signaling afternoon storms",
+    "option3": "Thunderstorms with lightning, heavy rain, and sometimes hail",
+    "option4": "Turbulent air often seen near severe thunderstorms",
+    "ans": 3,
+    "definition": "Cumulonimbus clouds usually bring thunderstorms with lightning, heavy rain, and sometimes hail."
+  },
+  {
+    "question": "How do cumulonimbus clouds typically appear in the sky?",
+    "option1": "Rows or patches of gray-white puffy rolls looking like sheep wool",
+    "option2": "Smooth lens or flying-saucer shaped clouds hovering over mountain peaks",
+    "option3": "Towering dark mountains of cloud often shaped like an anvil at top",
+    "option4": "Tiny high white ripples resembling fish scales ('mackerel sky')",
+    "ans": 3,
+    "definition": "Look for towering dark mountains of cloud often shaped like an anvil at top to identify cumulonimbus clouds."
+  },
+  {
+    "question": "Which cloud type is described as thick dark gray seamless cloud sheets blocking the Sun?",
+    "option1": "Nimbostratus",
+    "option2": "Mammatus cloud",
+    "option3": "Cirrocumulus",
+    "option4": "Cumulonimbus",
+    "ans": 1,
+    "definition": "Nimbostratus clouds look like thick dark gray seamless cloud sheets blocking the Sun and are typically found in the low to middle sky."
+  },
+  {
+    "question": "What kind of weather is most closely associated with nimbostratus clouds?",
+    "option1": "Fair sunny weather",
+    "option2": "Turbulent air often seen near severe thunderstorms",
+    "option3": "Steady, long-lasting rain or snow",
+    "option4": "Thunderstorms with lightning, heavy rain, and sometimes hail",
+    "ans": 3,
+    "definition": "Nimbostratus clouds usually bring steady, long-lasting rain or snow."
+  },
+  {
+    "question": "How do nimbostratus clouds typically appear in the sky?",
+    "option1": "Smooth lens or flying-saucer shaped clouds hovering over mountain peaks",
+    "option2": "Fluffy white cotton-ball puffs with flat bottoms",
+    "option3": "Thick dark gray seamless cloud sheets blocking the Sun",
+    "option4": "Pouch-like rounded bumps hanging underneath a storm cloud",
+    "ans": 3,
+    "definition": "Look for thick dark gray seamless cloud sheets blocking the Sun to identify nimbostratus clouds."
+  },
+  {
+    "question": "Which cloud type is described as rows or patches of gray-white puffy rolls looking like sheep wool?",
+    "option1": "Mammatus cloud",
+    "option2": "Lenticular cloud",
+    "option3": "Cirrus",
+    "option4": "Altocumulus",
+    "ans": 4,
+    "definition": "Altocumulus clouds look like rows or patches of gray-white puffy rolls looking like sheep wool and are typically found in the middle sky."
+  },
+  {
+    "question": "What kind of weather is most closely associated with altocumulus clouds?",
+    "option1": "Partly cloudy skies, sometimes signaling afternoon storms",
+    "option2": "Steady, long-lasting rain or snow",
+    "option3": "Fair sunny weather",
+    "option4": "Overcast skies, mist, or light drizzle",
+    "ans": 1,
+    "definition": "Altocumulus clouds usually bring partly cloudy skies, sometimes signaling afternoon storms."
+  },
+  {
+    "question": "How do altocumulus clouds typically appear in the sky?",
+    "option1": "Rows or patches of gray-white puffy rolls looking like sheep wool",
+    "option2": "Flat gray layers covering the sky like a blanket",
+    "option3": "Towering dark mountains of cloud often shaped like an anvil at top",
+    "option4": "Tiny high white ripples resembling fish scales ('mackerel sky')",
+    "ans": 1,
+    "definition": "Look for rows or patches of gray-white puffy rolls looking like sheep wool to identify altocumulus clouds."
+  },
+  {
+    "question": "Which cloud type is described as smooth bluish-gray sheet that makes the Sun look dimly frosted?",
+    "option1": "Mammatus cloud",
+    "option2": "Cumulus",
+    "option3": "Altostratus",
+    "option4": "Cirrus",
+    "ans": 3,
+    "definition": "Altostratus clouds look like smooth bluish-gray sheet that makes the Sun look dimly frosted and are typically found in the middle sky."
+  },
+  {
+    "question": "What kind of weather is most closely associated with altostratus clouds?",
+    "option1": "Cold crisp air and changing weather ahead",
+    "option2": "Fair weather now, often hinting a warm front is coming",
+    "option3": "Widening cloud cover ahead of steady rain or snow",
+    "option4": "Thunderstorms with lightning, heavy rain, and sometimes hail",
+    "ans": 3,
+    "definition": "Altostratus clouds usually bring widening cloud cover ahead of steady rain or snow."
+  },
+  {
+    "question": "How do altostratus clouds typically appear in the sky?",
+    "option1": "Pouch-like rounded bumps hanging underneath a storm cloud",
+    "option2": "Smooth bluish-gray sheet that makes the Sun look dimly frosted",
+    "option3": "Towering dark mountains of cloud often shaped like an anvil at top",
+    "option4": "Fluffy white cotton-ball puffs with flat bottoms",
+    "ans": 2,
+    "definition": "Look for smooth bluish-gray sheet that makes the Sun look dimly frosted to identify altostratus clouds."
+  },
+  {
+    "question": "Which cloud type is described as tiny high white ripples resembling fish scales ('mackerel sky')?",
+    "option1": "Cirrus",
+    "option2": "Cumulus",
+    "option3": "Lenticular cloud",
+    "option4": "Cirrocumulus",
+    "ans": 4,
+    "definition": "Cirrocumulus clouds look like tiny high white ripples resembling fish scales ('mackerel sky') and are typically found in the very high sky."
+  },
+  {
+    "question": "What kind of weather is most closely associated with cirrocumulus clouds?",
+    "option1": "Cold crisp air and changing weather ahead",
+    "option2": "Turbulent air often seen near severe thunderstorms",
+    "option3": "Fair sunny weather",
+    "option4": "Widening cloud cover ahead of steady rain or snow",
+    "ans": 1,
+    "definition": "Cirrocumulus clouds usually bring cold crisp air and changing weather ahead."
+  },
+  {
+    "question": "How do cirrocumulus clouds typically appear in the sky?",
+    "option1": "Tiny high white ripples resembling fish scales ('mackerel sky')",
+    "option2": "Thin, wispy, feathery streaks made of ice crystals",
+    "option3": "Smooth lens or flying-saucer shaped clouds hovering over mountain peaks",
+    "option4": "Flat gray layers covering the sky like a blanket",
+    "ans": 1,
+    "definition": "Look for tiny high white ripples resembling fish scales ('mackerel sky') to identify cirrocumulus clouds."
+  },
+  {
+    "question": "Which cloud type is described as smooth lens or flying-saucer shaped clouds hovering over mountain peaks?",
+    "option1": "Lenticular cloud",
+    "option2": "Cumulus",
+    "option3": "Altocumulus",
+    "option4": "Cirrocumulus",
+    "ans": 1,
+    "definition": "Lenticular cloud clouds look like smooth lens or flying-saucer shaped clouds hovering over mountain peaks and are typically found in the middle to high sky near mountains."
+  },
+  {
+    "question": "What kind of weather is most closely associated with lenticular cloud clouds?",
+    "option1": "Steady, long-lasting rain or snow",
+    "option2": "Overcast skies, mist, or light drizzle",
+    "option3": "Strong moist winds blowing up and over mountain ridges",
+    "option4": "Cold crisp air and changing weather ahead",
+    "ans": 3,
+    "definition": "Lenticular cloud clouds usually bring strong moist winds blowing up and over mountain ridges."
+  },
+  {
+    "question": "How do lenticular cloud clouds typically appear in the sky?",
+    "option1": "Flat gray layers covering the sky like a blanket",
+    "option2": "Thin, wispy, feathery streaks made of ice crystals",
+    "option3": "Smooth lens or flying-saucer shaped clouds hovering over mountain peaks",
+    "option4": "Tiny high white ripples resembling fish scales ('mackerel sky')",
+    "ans": 3,
+    "definition": "Look for smooth lens or flying-saucer shaped clouds hovering over mountain peaks to identify lenticular cloud clouds."
+  },
+  {
+    "question": "Which cloud type is described as pouch-like rounded bumps hanging underneath a storm cloud?",
+    "option1": "Lenticular cloud",
+    "option2": "Altostratus",
+    "option3": "Cumulonimbus",
+    "option4": "Mammatus cloud",
+    "ans": 4,
+    "definition": "Mammatus cloud clouds look like pouch-like rounded bumps hanging underneath a storm cloud and are typically found in the underside of tall storm clouds."
+  },
+  {
+    "question": "What kind of weather is most closely associated with mammatus cloud clouds?",
+    "option1": "Thunderstorms with lightning, heavy rain, and sometimes hail",
+    "option2": "Fair weather now, often hinting a warm front is coming",
+    "option3": "Widening cloud cover ahead of steady rain or snow",
+    "option4": "Turbulent air often seen near severe thunderstorms",
+    "ans": 4,
+    "definition": "Mammatus cloud clouds usually bring turbulent air often seen near severe thunderstorms."
+  },
+  {
+    "question": "How do mammatus cloud clouds typically appear in the sky?",
+    "option1": "Smooth bluish-gray sheet that makes the Sun look dimly frosted",
+    "option2": "Fluffy white cotton-ball puffs with flat bottoms",
+    "option3": "Pouch-like rounded bumps hanging underneath a storm cloud",
+    "option4": "Smooth lens or flying-saucer shaped clouds hovering over mountain peaks",
+    "ans": 3,
+    "definition": "Look for pouch-like rounded bumps hanging underneath a storm cloud to identify mammatus cloud clouds."
+  },
+  {
+    "question": "Which weather tool is used to measure air temperature?",
+    "option1": "Snow gauge",
+    "option2": "Thermometer",
+    "option3": "Rain gauge",
+    "option4": "Barometer",
+    "ans": 2,
+    "definition": "Meteorologists rely on a thermometer to track air temperature (in degrees Celsius or Fahrenheit)."
+  },
+  {
+    "question": "What does a thermometer help meteorologists measure?",
+    "option1": "Upper-atmosphere temperature, pressure, and winds",
+    "option2": "Depth of fallen snow",
+    "option3": "Air temperature",
+    "option4": "Wind speed",
+    "ans": 3,
+    "definition": "A thermometer measures air temperature."
+  },
+  {
+    "question": "Which weather tool is used to measure atmospheric air pressure?",
+    "option1": "Snow gauge",
+    "option2": "Barometer",
+    "option3": "Anemometer",
+    "option4": "Weather balloon",
+    "ans": 2,
+    "definition": "Meteorologists rely on a barometer to track atmospheric air pressure (in hectopascals or millibars)."
+  },
+  {
+    "question": "What does a barometer help meteorologists measure?",
+    "option1": "Atmospheric air pressure",
+    "option2": "Global cloud cover, hurricanes, and sea temperatures from space",
+    "option3": "Wind speed",
+    "option4": "Amount of rainfall",
+    "ans": 1,
+    "definition": "A barometer measures atmospheric air pressure."
+  },
+  {
+    "question": "Which weather tool is used to measure wind speed?",
+    "option1": "Anemometer",
+    "option2": "Weather satellite",
+    "option3": "Thermometer",
+    "option4": "Wind vane",
+    "ans": 1,
+    "definition": "Meteorologists rely on a anemometer to track wind speed (in kilometers or miles per hour)."
+  },
+  {
+    "question": "What does a anemometer help meteorologists measure?",
+    "option1": "Wind direction",
+    "option2": "Wind speed",
+    "option3": "Atmospheric air pressure",
+    "option4": "Upper-atmosphere temperature, pressure, and winds",
+    "ans": 2,
+    "definition": "A anemometer measures wind speed."
+  },
+  {
+    "question": "Which weather tool is used to measure wind direction?",
+    "option1": "Thermometer",
+    "option2": "Weather satellite",
+    "option3": "Hygrometer",
+    "option4": "Wind vane",
+    "ans": 4,
+    "definition": "Meteorologists rely on a wind vane to track wind direction (in compass directions (N, S, E, W))."
+  },
+  {
+    "question": "What does a wind vane help meteorologists measure?",
+    "option1": "Upper-atmosphere temperature, pressure, and winds",
+    "option2": "Wind direction",
+    "option3": "Wind speed",
+    "option4": "Global cloud cover, hurricanes, and sea temperatures from space",
+    "ans": 2,
+    "definition": "A wind vane measures wind direction."
+  },
+  {
+    "question": "Which weather tool is used to measure amount of rainfall?",
+    "option1": "Weather balloon",
+    "option2": "Barometer",
+    "option3": "Rain gauge",
+    "option4": "Weather satellite",
+    "ans": 3,
+    "definition": "Meteorologists rely on a rain gauge to track amount of rainfall (in millimeters or inches)."
+  },
+  {
+    "question": "What does a rain gauge help meteorologists measure?",
+    "option1": "Air temperature",
+    "option2": "Amount of rainfall",
+    "option3": "Atmospheric air pressure",
+    "option4": "Relative humidity (air moisture)",
+    "ans": 2,
+    "definition": "A rain gauge measures amount of rainfall."
+  },
+  {
+    "question": "Which weather tool is used to measure relative humidity (air moisture)?",
+    "option1": "Barometer",
+    "option2": "Weather balloon",
+    "option3": "Hygrometer",
+    "option4": "Weather satellite",
+    "ans": 3,
+    "definition": "Meteorologists rely on a hygrometer to track relative humidity (air moisture) (in percentage (%))."
+  },
+  {
+    "question": "What does a hygrometer help meteorologists measure?",
+    "option1": "Air temperature",
+    "option2": "Atmospheric air pressure",
+    "option3": "Relative humidity (air moisture)",
+    "option4": "Amount of rainfall",
+    "ans": 3,
+    "definition": "A hygrometer measures relative humidity (air moisture)."
+  },
+  {
+    "question": "Which weather tool is used to measure precipitation intensity and storm motion?",
+    "option1": "Snow gauge",
+    "option2": "Doppler radar",
+    "option3": "Wind vane",
+    "option4": "Hygrometer",
+    "ans": 2,
+    "definition": "Meteorologists rely on a doppler radar to track precipitation intensity and storm motion (in reflectivity and velocity)."
+  },
+  {
+    "question": "What does a doppler radar help meteorologists measure?",
+    "option1": "Upper-atmosphere temperature, pressure, and winds",
+    "option2": "Amount of rainfall",
+    "option3": "Wind direction",
+    "option4": "Precipitation intensity and storm motion",
+    "ans": 4,
+    "definition": "A doppler radar measures precipitation intensity and storm motion."
+  },
+  {
+    "question": "Which weather tool is used to measure upper-atmosphere temperature, pressure, and winds?",
+    "option1": "Hygrometer",
+    "option2": "Weather balloon",
+    "option3": "Barometer",
+    "option4": "Doppler radar",
+    "ans": 2,
+    "definition": "Meteorologists rely on a weather balloon to track upper-atmosphere temperature, pressure, and winds (in altitude readings)."
+  },
+  {
+    "question": "What does a weather balloon help meteorologists measure?",
+    "option1": "Amount of rainfall",
+    "option2": "Wind speed",
+    "option3": "Upper-atmosphere temperature, pressure, and winds",
+    "option4": "Depth of fallen snow",
+    "ans": 3,
+    "definition": "A weather balloon measures upper-atmosphere temperature, pressure, and winds."
+  },
+  {
+    "question": "Which weather tool is used to measure global cloud cover, hurricanes, and sea temperatures from space?",
+    "option1": "Weather satellite",
+    "option2": "Rain gauge",
+    "option3": "Snow gauge",
+    "option4": "Weather balloon",
+    "ans": 1,
+    "definition": "Meteorologists rely on a weather satellite to track global cloud cover, hurricanes, and sea temperatures from space (in space imagery)."
+  },
+  {
+    "question": "What does a weather satellite help meteorologists measure?",
+    "option1": "Wind speed",
+    "option2": "Amount of rainfall",
+    "option3": "Global cloud cover, hurricanes, and sea temperatures from space",
+    "option4": "Depth of fallen snow",
+    "ans": 3,
+    "definition": "A weather satellite measures global cloud cover, hurricanes, and sea temperatures from space."
+  },
+  {
+    "question": "Which weather tool is used to measure depth of fallen snow?",
+    "option1": "Snow gauge",
+    "option2": "Hygrometer",
+    "option3": "Doppler radar",
+    "option4": "Barometer",
+    "ans": 1,
+    "definition": "Meteorologists rely on a snow gauge to track depth of fallen snow (in centimeters or inches)."
+  },
+  {
+    "question": "What does a snow gauge help meteorologists measure?",
+    "option1": "Upper-atmosphere temperature, pressure, and winds",
+    "option2": "Relative humidity (air moisture)",
+    "option3": "Depth of fallen snow",
+    "option4": "Precipitation intensity and storm motion",
+    "ans": 3,
+    "definition": "A snow gauge measures depth of fallen snow."
+  },
+  {
+    "question": "Which climate type features hot temperatures and heavy rainfall all year near the equator?",
+    "option1": "Tropical rainforest climate",
+    "option2": "Polar ice-cap climate",
+    "option3": "Tundra climate",
+    "option4": "Tropical savanna climate",
+    "ans": 1,
+    "definition": "A tropical rainforest climate is characterized by hot temperatures and heavy rainfall all year near the equator."
+  },
+  {
+    "question": "What best describes a tropical rainforest climate?",
+    "option1": "Hot temperatures and heavy rainfall all year near the equator",
+    "option2": "Bitterly cold winters, short cool summers, and frozen subsoil called permafrost",
+    "option3": "Four distinct seasons with mild to warm summers and cool to cold winters",
+    "option4": "Warm year-round with distinct wet rainy seasons and dry grassy seasons",
+    "ans": 1,
+    "definition": "Regions with a tropical rainforest climate experience hot temperatures and heavy rainfall all year near the equator."
+  },
+  {
+    "question": "Which climate type features very little annual rain, scorching days, and often chilly clear nights?",
+    "option1": "Temperate climate",
+    "option2": "Tropical savanna climate",
+    "option3": "Arid desert climate",
+    "option4": "Polar ice-cap climate",
+    "ans": 3,
+    "definition": "A arid desert climate is characterized by very little annual rain, scorching days, and often chilly clear nights."
+  },
+  {
+    "question": "What best describes a arid desert climate?",
+    "option1": "Warm dry summers and mild rainy winters along mid-latitude coasts",
+    "option2": "Four distinct seasons with mild to warm summers and cool to cold winters",
+    "option3": "Very little annual rain, scorching days, and often chilly clear nights",
+    "option4": "Warm year-round with distinct wet rainy seasons and dry grassy seasons",
+    "ans": 3,
+    "definition": "Regions with a arid desert climate experience very little annual rain, scorching days, and often chilly clear nights."
+  },
+  {
+    "question": "Which climate type features freezing temperatures year-round with snow and ice covering the ground?",
+    "option1": "Arid desert climate",
+    "option2": "Tropical savanna climate",
+    "option3": "Mediterranean climate",
+    "option4": "Polar ice-cap climate",
+    "ans": 4,
+    "definition": "A polar ice-cap climate is characterized by freezing temperatures year-round with snow and ice covering the ground."
+  },
+  {
+    "question": "What best describes a polar ice-cap climate?",
+    "option1": "Bitterly cold winters, short cool summers, and frozen subsoil called permafrost",
+    "option2": "Warm year-round with distinct wet rainy seasons and dry grassy seasons",
+    "option3": "Freezing temperatures year-round with snow and ice covering the ground",
+    "option4": "Hot temperatures and heavy rainfall all year near the equator",
+    "ans": 3,
+    "definition": "Regions with a polar ice-cap climate experience freezing temperatures year-round with snow and ice covering the ground."
+  },
+  {
+    "question": "Which climate type features four distinct seasons with mild to warm summers and cool to cold winters?",
+    "option1": "Temperate climate",
+    "option2": "Tropical rainforest climate",
+    "option3": "Tropical savanna climate",
+    "option4": "Mediterranean climate",
+    "ans": 1,
+    "definition": "A temperate climate is characterized by four distinct seasons with mild to warm summers and cool to cold winters."
+  },
+  {
+    "question": "What best describes a temperate climate?",
+    "option1": "Warm dry summers and mild rainy winters along mid-latitude coasts",
+    "option2": "Bitterly cold winters, short cool summers, and frozen subsoil called permafrost",
+    "option3": "Four distinct seasons with mild to warm summers and cool to cold winters",
+    "option4": "Cold temperatures and snowy peaks caused by high mountain elevation",
+    "ans": 3,
+    "definition": "Regions with a temperate climate experience four distinct seasons with mild to warm summers and cool to cold winters."
+  },
+  {
+    "question": "Which climate type features warm dry summers and mild rainy winters along mid-latitude coasts?",
+    "option1": "Tropical savanna climate",
+    "option2": "Arid desert climate",
+    "option3": "Mediterranean climate",
+    "option4": "Tundra climate",
+    "ans": 3,
+    "definition": "A mediterranean climate is characterized by warm dry summers and mild rainy winters along mid-latitude coasts."
+  },
+  {
+    "question": "What best describes a mediterranean climate?",
+    "option1": "Warm dry summers and mild rainy winters along mid-latitude coasts",
+    "option2": "Warm year-round with distinct wet rainy seasons and dry grassy seasons",
+    "option3": "Cold temperatures and snowy peaks caused by high mountain elevation",
+    "option4": "Hot temperatures and heavy rainfall all year near the equator",
+    "ans": 1,
+    "definition": "Regions with a mediterranean climate experience warm dry summers and mild rainy winters along mid-latitude coasts."
+  },
+  {
+    "question": "Which climate type features bitterly cold winters, short cool summers, and frozen subsoil called permafrost?",
+    "option1": "Tundra climate",
+    "option2": "Tropical savanna climate",
+    "option3": "Polar ice-cap climate",
+    "option4": "Arid desert climate",
+    "ans": 1,
+    "definition": "A tundra climate is characterized by bitterly cold winters, short cool summers, and frozen subsoil called permafrost."
+  },
+  {
+    "question": "What best describes a tundra climate?",
+    "option1": "Freezing temperatures year-round with snow and ice covering the ground",
+    "option2": "Bitterly cold winters, short cool summers, and frozen subsoil called permafrost",
+    "option3": "Cold temperatures and snowy peaks caused by high mountain elevation",
+    "option4": "Warm dry summers and mild rainy winters along mid-latitude coasts",
+    "ans": 2,
+    "definition": "Regions with a tundra climate experience bitterly cold winters, short cool summers, and frozen subsoil called permafrost."
+  },
+  {
+    "question": "Which climate type features warm year-round with distinct wet rainy seasons and dry grassy seasons?",
+    "option1": "Tropical savanna climate",
+    "option2": "Temperate climate",
+    "option3": "Tropical rainforest climate",
+    "option4": "Mediterranean climate",
+    "ans": 1,
+    "definition": "A tropical savanna climate is characterized by warm year-round with distinct wet rainy seasons and dry grassy seasons."
+  },
+  {
+    "question": "What best describes a tropical savanna climate?",
+    "option1": "Four distinct seasons with mild to warm summers and cool to cold winters",
+    "option2": "Hot temperatures and heavy rainfall all year near the equator",
+    "option3": "Warm year-round with distinct wet rainy seasons and dry grassy seasons",
+    "option4": "Bitterly cold winters, short cool summers, and frozen subsoil called permafrost",
+    "ans": 3,
+    "definition": "Regions with a tropical savanna climate experience warm year-round with distinct wet rainy seasons and dry grassy seasons."
+  },
+  {
+    "question": "Which climate type features cold temperatures and snowy peaks caused by high mountain elevation?",
+    "option1": "Mediterranean climate",
+    "option2": "Arid desert climate",
+    "option3": "Highland (alpine) climate",
+    "option4": "Tropical rainforest climate",
+    "ans": 3,
+    "definition": "A highland (alpine) climate is characterized by cold temperatures and snowy peaks caused by high mountain elevation."
+  },
+  {
+    "question": "What best describes a highland (alpine) climate?",
+    "option1": "Cold temperatures and snowy peaks caused by high mountain elevation",
+    "option2": "Freezing temperatures year-round with snow and ice covering the ground",
+    "option3": "Warm dry summers and mild rainy winters along mid-latitude coasts",
+    "option4": "Hot temperatures and heavy rainfall all year near the equator",
+    "ans": 1,
+    "definition": "Regions with a highland (alpine) climate experience cold temperatures and snowy peaks caused by high mountain elevation."
+  },
+  {
+    "question": "In the water cycle, what energy source drives evaporation from Earth's oceans?",
+    "option1": "Moonlight",
+    "option2": "Volcanoes only",
+    "option3": "Windmills",
+    "option4": "Energy from the Sun",
+    "ans": 4,
+    "definition": "Solar radiation warms surface water in oceans, lakes, and rivers so it evaporates into water vapor."
+  },
+  {
+    "question": "Which layer of Earth's atmosphere is closest to the ground and holds almost all clouds and weather?",
+    "option1": "The stratosphere",
+    "option2": "The exosphere",
+    "option3": "The troposphere",
+    "option4": "The thermosphere",
+    "ans": 3,
+    "definition": "All rain, snow, winds, and everyday weather happen in the lowest atmospheric layer—the troposphere."
+  },
+  {
+    "question": "Which atmospheric layer sits just above the troposphere and holds the protective ozone layer?",
+    "option1": "The stratosphere",
+    "option2": "The troposphere",
+    "option3": "The core",
+    "option4": "The mantle",
+    "ans": 1,
+    "definition": "Jet airplanes often cruise near the lower stratosphere above bumpy storm clouds, and the ozone layer sits higher in it."
+  },
+  {
+    "question": "Which layer of Earth's atmosphere is where most meteors burn up as shooting stars?",
+    "option1": "The ocean",
+    "option2": "The mesosphere",
+    "option3": "The troposphere",
+    "option4": "The crust",
+    "ans": 2,
+    "definition": "The cold middle layer called the mesosphere slows and burns up millions of tiny meteors every day."
+  },
+  {
+    "question": "Which gas makes up about 78% of Earth's dry atmosphere?",
+    "option1": "Carbon dioxide",
+    "option2": "Oxygen",
+    "option3": "Nitrogen",
+    "option4": "Helium",
+    "ans": 3,
+    "definition": "Most of the air around us is nitrogen (78%), followed by oxygen (21%) and tiny amounts of argon and carbon dioxide."
+  },
+  {
+    "question": "Which gas makes up about 21% of Earth's air and is essential for humans and animals to breathe?",
+    "option1": "Methane",
+    "option2": "Nitrogen",
+    "option3": "Oxygen",
+    "option4": "Hydrogen",
+    "ans": 3,
+    "definition": "Oxygen makes up roughly one-fifth of Earth's atmosphere and keeps living animals and fires burning."
+  },
+  {
+    "question": "What is the boiling point of pure water at sea level in Fahrenheit?",
+    "option1": "212°F",
+    "option2": "100°F",
+    "option3": "32°F",
+    "option4": "180°F",
+    "ans": 1,
+    "definition": "At normal sea-level air pressure, water boils at 100°C, which equals 212°F on the Fahrenheit scale."
+  },
+  {
+    "question": "What is the freezing point of pure water in Fahrenheit?",
+    "option1": "32°F",
+    "option2": "100°F",
+    "option3": "68°F",
+    "option4": "0°F",
+    "ans": 1,
+    "definition": "Zero degrees Celsius equals 32 degrees Fahrenheit—the freezing/melting point of ice."
+  },
+  {
+    "question": "What temperature is comfortably warm room temperature—about 20°C to 22°C—in Fahrenheit?",
+    "option1": "About 68°F to 72°F",
+    "option2": "About 120°F",
+    "option3": "About 10°F",
+    "option4": "About 32°F",
+    "ans": 1,
+    "definition": "Around 21°C (70°F) feels mild and comfortable indoors without a heavy coat or fan."
+  },
+  {
+    "question": "What temperature on the Celsius scale matches a hot summer day of 95°F?",
+    "option1": "95°C",
+    "option2": "5°C",
+    "option3": "15°C",
+    "option4": "35°C",
+    "ans": 4,
+    "definition": "35°C is very hot summer weather—just two degrees below normal human body temperature (37°C)!"
+  },
+  {
+    "question": "If a weather forecast predicts -5°C and wet precipitation, what is most likely to fall?",
+    "option1": "Snow",
+    "option2": "Dry monsoon rain",
+    "option3": "Summer heat",
+    "option4": "Warm rain showers",
+    "ans": 1,
+    "definition": "Since -5°C is below water's freezing point (0°C), falling moisture will likely freeze into snow!"
+  },
+  {
+    "question": "Why do snowflakes melt right away when they land on a street in early April?",
+    "option1": "Rain eats them",
+    "option2": "Sunlight turns snow into salt",
+    "option3": "The warm ground and air above 0°C melt the ice crystals back into liquid water",
+    "option4": "Wind blows them invisible",
+    "ans": 3,
+    "definition": "Even if cold clouds drop snow, surfaces warmer than 0°C quickly melt snowflakes into puddles."
+  },
+  {
+    "question": "What is 'freezing rain'?",
+    "option1": "Giant hailstones",
+    "option2": "Liquid rain that freezes instantly into a slick sheet of ice when it hits freezing streets and branches",
+    "option3": "Dry powdery snow",
+    "option4": "Soft summer mist",
+    "ans": 2,
+    "definition": "Freezing rain looks like ordinary rain falling, then coats power lines, roads, and trees in dangerous clear glaze ice."
+  },
+  {
+    "question": "What is a 'whiteout' during a severe snowstorm?",
+    "option1": "When heavy falling and blowing snow makes ground and sky blend into pure white so you can't see far",
+    "option2": "Painting snow fences white",
+    "option3": "When clouds turn clear",
+    "option4": "Ice melting off roofs",
+    "ans": 1,
+    "definition": "Blizzard whiteouts make driving and walking dangerous because landmarks disappear in swirling snow."
+  },
+  {
+    "question": "What does a 'Tornado Watch' mean compared to a 'Tornado Warning'?",
+    "option1": "A Warning means the storm is over",
+    "option2": "A Watch means go outside and watch the sky",
+    "option3": "A Watch means weather conditions could form tornadoes; a Warning means one has been spotted or detected on radar",
+    "option4": "They mean the same thing",
+    "ans": 3,
+    "definition": "Watch = be ready and stay tuned; Warning = take shelter immediately in a basement or interior room!"
+  },
+  {
+    "question": "Where is the safest place inside a house during a tornado warning?",
+    "option1": "Next to a large glass window",
+    "option2": "Inside a wooden shed",
+    "option3": "On the roof",
+    "option4": "A basement, storm cellar, or windowless interior room on the lowest floor",
+    "ans": 4,
+    "definition": "Stay away from windows on the lowest level, and cover your head with cushions or a mattress if needed."
+  },
+  {
+    "question": "What is a storm surge during a hurricane?",
+    "option1": "A dry desert breeze",
+    "option2": "A giant dome of ocean water pushed onto the coast by fierce hurricane winds",
+    "option3": "A lightning bolt in a pond",
+    "option4": "A snowstorm on a mountain",
+    "ans": 2,
+    "definition": "Storm surge often causes the worst coastal flooding when a hurricane makes landfall."
+  },
+  {
+    "question": "Why do hurricanes weaken quickly after moving over land or cool ocean water?",
+    "option1": "They lose their fuel of warm ocean water and moist rising air",
+    "option2": "Mountains push them back to space",
+    "option3": "Land freezes the eye",
+    "option4": "Trees drink all the wind",
+    "ans": 1,
+    "definition": "Warm tropical seas (above ~26°C) evaporate huge amounts of water to power hurricanes; once cut off over land, they lose strength."
+  },
+  {
+    "question": "Why are hurricanes in the Northern Hemisphere spinning counterclockwise while cyclones in the Southern Hemisphere spin clockwise?",
+    "option1": "The Moon pulls them sideways",
+    "option2": "Earth's rotation bends moving winds (the Coriolis effect)",
+    "option3": "Compass magnets flip them",
+    "option4": "Boats stir the oceans",
+    "ans": 2,
+    "definition": "As air rushes toward a storm's low-pressure center, Earth's spin deflects winds into giant spirals—called the Coriolis effect."
+  },
+  {
+    "question": "What is a monsoon season famous for bringing to countries like India, Pakistan, and Bangladesh?",
+    "option1": "Zero clouds all year",
+    "option2": "Essential summer rains that fill rivers and water crops, though sometimes causing floods",
+    "option3": "Constant winter blizzards",
+    "option4": "Dry desert sandstorms only",
+    "ans": 2,
+    "definition": "Hundreds of millions of farmers depend on seasonal monsoon rains for rice, wheat, and drinking water."
+  },
+  {
+    "question": "Which months bring summer to countries in the Southern Hemisphere like Australia, Brazil, and South Africa?",
+    "option1": "September, October, and November",
+    "option2": "March, April, and May",
+    "option3": "December, January, and February",
+    "option4": "June, July, and August",
+    "ans": 3,
+    "definition": "Because Earth's seasons are opposite across the equator, Australians celebrate summer beach days in December and January!"
+  },
+  {
+    "question": "Which months bring winter to countries in the Northern Hemisphere like Canada, Japan, and the UK?",
+    "option1": "June, July, and August",
+    "option2": "April and May",
+    "option3": "December, January, and February",
+    "option4": "September and October",
+    "ans": 3,
+    "definition": "Northern winter begins around December 21 and stretches through January and February."
+  },
+  {
+    "question": "What happens to trees and animals like bears and chipmunks when autumn turns into winter?",
+    "option1": "Bears learn to fly south",
+    "option2": "Squirrels melt into puddles",
+    "option3": "Trees grow flowers in January",
+    "option4": "Trees go dormant and some animals hibernate or store extra food",
+    "ans": 4,
+    "definition": "Hibernation lowers an animal's heartbeat and temperature so it can survive winter on stored body fat."
+  },
+  {
+    "question": "Why do Arctic foxes and snowshoe hares turn white in winter and brown in summer?",
+    "option1": "Cold freezes their fur color",
+    "option2": "They get sunburned in summer",
+    "option3": "Snow dyes their fur",
+    "option4": "Seasonal camouflage helps them blend into snow in winter and tundra soil in summer",
+    "ans": 4,
+    "definition": "Changing coat colors with the seasons helps predators sneak up on food and helps prey hide from owls and wolves."
+  },
+  {
+    "question": "What are the bright colorful spring blooms like tulips and crocuses responding to when they open up?",
+    "option1": "Falling autumn leaves",
+    "option2": "Longer daylight hours and warmer soil temperatures",
+    "option3": "Loud thunderclaps",
+    "option4": "Dry desert winds",
+    "ans": 2,
+    "definition": "Plants sense both lengthening days and warming soil to time their spring flowers when pollinators wake up."
+  },
+  {
+    "question": "What is 'acid rain'?",
+    "option1": "Normal clean rainwater",
+    "option2": "Rain mixed with air pollution gases from factories and cars that harms lakes, trees, and stone statues",
+    "option3": "Lemon juice falling from clouds",
+    "option4": "Snow from mountain peaks",
+    "ans": 2,
+    "definition": "Burning fossil fuels releases sulfur and nitrogen gases that dissolve in cloud droplets; cleaner energy helps prevent acid rain."
+  },
+  {
+    "question": "What is 'urban heat island' effect in big cities?",
+    "option1": "Islands floating inside clouds",
+    "option2": "Parks freezing in summer",
+    "option3": "Subways heating oceans",
+    "option4": "Cities stay warmer than nearby forests because dark pavement and buildings absorb and trap heat",
+    "ans": 4,
+    "definition": "Planting city trees and using lighter-colored roofs helps cool hot summer neighborhoods!"
+  },
+  {
+    "question": "What is a 'rain shadow' behind a tall mountain range?",
+    "option1": "A rainbow at midnight",
+    "option2": "A dry area on the far side of mountains where air loses its moisture climbing up the windward side",
+    "option3": "A puddle under an umbrella",
+    "option4": "The dark shadow cast by a single raindrop",
+    "ans": 2,
+    "definition": "Moist ocean winds drop heavy rain or snow rising up one side of mountains, leaving dry deserts on the sheltered leeward side."
+  },
+  {
+    "question": "What do we call the water stored deep underground in spaces between soil and rock layers?",
+    "option1": "Cloud vapor",
+    "option2": "Jet streams",
+    "option3": "Groundwater (in aquifers)",
+    "option4": "Surface frost",
+    "ans": 3,
+    "definition": "Rainwater slowly soaks down through soil into aquifers, supplying wells and keeping springs flowing even in dry weeks."
+  },
+  {
+    "question": "What is 'permafrost' found in cold Arctic tundra regions?",
+    "option1": "Frosting on winter cakes",
+    "option2": "Hailstones in summer",
+    "option3": "Snow on palm trees",
+    "option4": "Ground that stays completely frozen for at least two years in a row",
+    "ans": 4,
+    "definition": "Permafrost lies beneath Arctic soil; keeping Earth's climate cool prevents permafrost from thawing and buckling roads."
+  },
+  {
+    "question": "Why does warm air hold MORE invisible water vapor than freezing cold air?",
+    "option1": "Faster-moving warm air molecules keep more water molecules bounced apart as gas",
+    "option2": "Cold air pushes water into space",
+    "option3": "Ice eats water vapor",
+    "option4": "Warm air has bigger buckets",
+    "ans": 1,
+    "definition": "That's why chilly autumn nights condense extra moisture into morning dew and fog!"
+  },
+  {
+    "question": "What happens when you breathe warm moist air onto a cold windowpane?",
+    "option1": "Air turns into oxygen bubbles",
+    "option2": "Tiny droplets of liquid water condense on the glass, fogging it up",
+    "option3": "Frost evaporates off the glass",
+    "option4": "The window melts",
+    "ans": 2,
+    "definition": "The cold glass cools your warm breath below its dew point, turning invisible vapor into tiny water drops."
+  },
+  {
+    "question": "What is the 'dew point' in a weather report?",
+    "option1": "The exact time rain stops",
+    "option2": "The hottest temperature of summer",
+    "option3": "The temperature at which air becomes completely full of moisture and droplets begin to condense",
+    "option4": "The speed of a tornado",
+    "ans": 3,
+    "definition": "High dew points feel sticky and muggy, while low dew points feel crisp and dry."
+  },
+  {
+    "question": "Why do desert days get blazing hot while desert nights often drop surprisingly cold?",
+    "option1": "Sand freezes at noon",
+    "option2": "Snow blows in every night",
+    "option3": "The Sun disappears behind Mars",
+    "option4": "Dry desert air and cloudless skies let heat escape fast after sunset",
+    "ans": 4,
+    "definition": "Without humid air or clouds acting like a nighttime blanket, desert heat radiates quickly into space once the Sun sets."
+  },
+  {
+    "question": "What is an 'El Nino' weather pattern?",
+    "option1": "A type of wind vane",
+    "option2": "A mountain cloud",
+    "option3": "A tiny snow crystal",
+    "option4": "A periodic warming of Pacific Ocean surface waters near the equator that shifts rainfall and storms worldwide",
+    "ans": 4,
+    "definition": "Every few years, El Nino shifts global wind patterns, bringing extra rain to some regions and dry spells to others."
+  },
+  {
+    "question": "What is a 'microclimate'?",
+    "option1": "A hurricane inside a teacup",
+    "option2": "A planet smaller than Mercury",
+    "option3": "A thermometer under a microscope",
+    "option4": "The slightly different weather in a small spot—like a shady garden, sunny brick wall, or city park",
+    "ans": 4,
+    "definition": "Even in one backyard, a sunny south-facing wall warms up earlier in spring than a shady north-facing corner!"
+  },
+  {
+    "question": "How can counting seconds between a lightning flash and thunder roughly estimate how far away lightning struck?",
+    "option1": "Counting clouds instead",
+    "option2": "Dividing the seconds by 3 gives the rough distance in kilometers (or by 5 for miles)",
+    "option3": "Multiplying seconds by 100",
+    "option4": "Measuring puddle depth",
+    "ans": 2,
+    "definition": "Since sound takes about 3 seconds to travel 1 kilometer, a 6-second gap means the strike was roughly 2 kilometers away—time to stay indoors!"
+  },
+  {
+    "question": "Why should kids wear light-colored, loose clothing and drink water on hot sunny days?",
+    "option1": "Water freezes your stomach",
+    "option2": "Dark clothes attract mosquitoes only",
+    "option3": "Light colors reflect more sunlight and water replaces sweat lost cooling your body",
+    "option4": "Loose shirts block wind",
+    "ans": 3,
+    "definition": "Dark clothes absorb solar energy and heat up faster, while white or pastel fabrics reflect more sunlight."
+  },
+  {
+    "question": "What is a 'chinook' or 'foehn' wind?",
+    "option1": "A warm, dry wind rushing down the side of a mountain range that can melt snow rapidly",
+    "option2": "An icy ocean current",
+    "option3": "A tropical typhoon",
+    "option4": "A desert sand dune",
+    "ans": 1,
+    "definition": "As air sinks down mountain slopes, pressure squeezes and warms it, sometimes raising temperatures dramatically in hours."
+  },
+  {
+    "question": "What is 'graupel' (also called snow pellets) in winter weather?",
+    "option1": "Soft white pellets formed when supercooled cloud droplets freeze onto a falling snowflake",
+    "option2": "Giant hailstones the size of baseballs",
+    "option3": "Yellow pollen dust",
+    "option4": "Warm summer rain",
+    "ans": 1,
+    "definition": "Graupel looks like tiny soft white styrofoam balls—crispier than snowflakes, softer than clear sleet."
+  },
+  {
+    "question": "Why does a wet sidewalk puddle disappear on a breezy sunny afternoon even though it isn't boiling at 100°C?",
+    "option1": "Sidewalks drink every puddle",
+    "option2": "Air turns water into rock",
+    "option3": "Evaporation happens slowly at any temperature, and sun warmth plus wind speed it up",
+    "option4": "Gravity pulls water into clouds",
+    "ans": 3,
+    "definition": "Fast-moving surface water molecules escape into dry air bit by bit—breezes carry moist air away so more can evaporate."
+  },
+  {
+    "question": "What happens to atmospheric visibility when thick smog or wildfire smoke fills the air?",
+    "option1": "Wind stops permanently",
+    "option2": "Rainbows appear indoors",
+    "option3": "Sky turns crystal clear",
+    "option4": "Tiny particles scatter light, making distant hills look hazy and air unhealthy to breathe",
+    "ans": 4,
+    "definition": "Checking daily Air Quality Index (AQI) alerts helps kids know when to play indoors if smoke or pollution is high."
+  },
+  {
+    "question": "What does the UV Index in a weather forecast tell you?",
+    "option1": "How fast wind blows",
+    "option2": "How strong the Sun's ultraviolet rays are so you know when to wear sunscreen, hats, and sunglasses",
+    "option3": "How much rain will fall",
+    "option4": "How cold the ocean is",
+    "ans": 2,
+    "definition": "Higher UV Index numbers—especially around midday—mean skin can sunburn faster without sun protection."
+  },
+  {
+    "question": "What is a watershed?",
+    "option1": "A wooden shed for raincoats",
+    "option2": "All the land area where rain and melting snow drain downhill into the same river, lake, or bay",
+    "option3": "A cloud full of hail",
+    "option4": "A weather forecast studio",
+    "ans": 2,
+    "definition": "Keeping trash and chemicals out of streets protects your entire local watershed and downstream wildlife."
+  },
+  {
+    "question": "What are the 'trade winds'?",
+    "option1": "Steady winds blowing from east to west near the tropics that historic sailing ships used to cross oceans",
+    "option2": "Winds only near shopping malls",
+    "option3": "Winter blizzards at the poles",
+    "option4": "Tornadoes over farms",
+    "ans": 1,
+    "definition": "Powered by tropical heat and Earth's spin, trade winds blow steadily toward the equator from the northeast and southeast."
+  },
+  {
+    "question": "What happens to sunlight when it hits bright white snow compared to dark black asphalt?",
+    "option1": "Dark asphalt freezes faster",
+    "option2": "Both stay the exact same temperature",
+    "option3": "White snow reflects most sunlight away, while dark asphalt absorbs sunlight and gets hot",
+    "option4": "White snow absorbs all heat",
+    "ans": 3,
+    "definition": "Scientists call reflectivity 'albedo'—fresh snow has high albedo, helping keep polar regions cold."
+  },
+  {
+    "question": "Why do hurricanes get named alphabetically (like Ana, Bill, Claudette) by meteorologists?",
+    "option1": "Short names make emergency warnings much clearer and easier to track when multiple storms form",
+    "option2": "To celebrate birthdays",
+    "option3": "To match cloud shapes",
+    "option4": "Because storms respond to names",
+    "ans": 1,
+    "definition": "Using distinct names avoids confusion on TV, radio, and emergency alerts when two storms exist at the same time."
+  },
+  {
+    "question": "Which season is harvest time for apples, pumpkins, and many autumn crops in temperate regions?",
+    "option1": "Mid-winter",
+    "option2": "Early spring",
+    "option3": "Autumn (fall)",
+    "option4": "Winter",
+    "ans": 3,
+    "definition": "Cool crisp autumn days arrive right when apples, squash, and pumpkins finish ripening on farms."
+  },
+  {
+    "question": "What is a 'heat dome' in weather news?",
+    "option1": "A volcano under a lake",
+    "option2": "A stubborn high-pressure system trapping hot sinking air over a region like a lid on a pot",
+    "option3": "A cloud full of snow",
+    "option4": "A giant greenhouse in Alaska",
+    "ans": 2,
+    "definition": "Under a heat dome, sinking air warms up and pushes storm clouds away, causing long sunny hot spells."
+  },
+  {
+    "question": "How can tree rings tell weather scientists about droughts from hundreds of years ago?",
+    "option1": "Roots hold thermometers",
+    "option2": "Leaves freeze in amber",
+    "option3": "Trees write dates on bark",
+    "option4": "Very narrow rings show dry drought years, while wide rings show wet favorable years",
+    "ans": 4,
+    "definition": "Studying old tree rings—called dendrochronology—gives scientists a natural weather diary stretching back centuries!"
+  },
+  {
+    "question": "What is a 'flash freeze'?",
+    "option1": "Warm fog over oceans",
+    "option2": "A sunny day in July",
+    "option3": "A rapid drop in temperature below 0°C that turns wet roads and puddles into slick ice fast",
+    "option4": "Instant ice cream making",
+    "ans": 3,
+    "definition": "After rain or snowmelt, a sudden cold blast can glaze roads in minutes—so watching forecasts keeps travelers safe."
+  },
+  {
+    "question": "Why do weather forecasters show 'isobars'—curved lines on weather maps?",
+    "option1": "They count lightning bolts",
+    "option2": "They connect places with equal air pressure so you can spot highs, lows, and windy areas",
+    "option3": "They show state borders",
+    "option4": "They mark highway speed limits",
+    "ans": 2,
+    "definition": "When isobar lines sit packed close together on a map, expect strong gusty winds!"
+  },
+  {
+    "question": "What is a 'haboob'?",
+    "option1": "A winter ice crystal",
+    "option2": "A small pond frog",
+    "option3": "A tropical rainbow",
+    "option4": "A towering wall of blowing dust swept forward by strong outflow winds from a desert thunderstorm",
+    "ans": 4,
+    "definition": "Common in dry places like Arizona and the Sahara, a haboob rolls across the desert like a giant brown dust cloud."
+  },
+  {
+    "question": "What causes the crisp smell after a summer rainstorm—often called 'petrichor'?",
+    "option1": "Lightning burning trees",
+    "option2": "Oceans spilling salt",
+    "option3": "Raindrops knocking natural plant oils and harmless soil bacteria scents into the air",
+    "option4": "Clouds dropping perfume",
+    "ans": 3,
+    "definition": "When rain hits dry soil, tiny air bubbles fizz upward carrying earthy petrichor molecules to your nose!"
+  },
+  {
+    "question": "Why does a cold front symbol on a weather map use blue triangles pointing in the direction it moves?",
+    "option1": "Triangles show ocean waves",
+    "option2": "The sharp triangles show advancing cold air pushing underneath warmer air",
+    "option3": "Blue means sunny desert",
+    "option4": "Triangles stand for mountains",
+    "ans": 2,
+    "definition": "Red half-circles show warm fronts, blue triangles show cold fronts, and alternating triangles/half-circles show a stationary front!"
+  },
+  {
+    "question": "What does a 'stationary front' mean on a weather forecast?",
+    "option1": "A tornado moving at 100 mph",
+    "option2": "A hurricane over a desert",
+    "option3": "A clear cloudless week",
+    "option4": "A boundary between cold and warm air masses that stalls in one place, often bringing days of clouds and rain",
+    "ans": 4,
+    "definition": "Because neither air mass is strong enough to push the other away, a stationary front lingers and brings prolonged wet weather."
+  },
+  {
+    "question": "What is 'black ice' on winter roads?",
+    "option1": "A thin, nearly invisible glaze of clear ice over dark pavement that looks just like a wet spot",
+    "option2": "Frozen coal dust",
+    "option3": "Thick white snowbanks",
+    "option4": "Ice painted black",
+    "ans": 1,
+    "definition": "Because clear ice lets dark road asphalt show through, drivers and walkers must tread extra carefully in freezing weather."
+  },
+  {
+    "question": "Why do birds fluff up their feathers on cold winter mornings?",
+    "option1": "To catch snowflakes for drinking",
+    "option2": "To look bigger than eagles",
+    "option3": "To cool down fast",
+    "option4": "Fluffed feathers trap pockets of warm air close to their bodies like a puffy winter coat",
+    "ans": 4,
+    "definition": "Trapped still air is a great insulator—the same reason puffy winter jackets keep kids warm!"
+  },
+  {
+    "question": "What happens during a 'polar vortex' cold snap?",
+    "option1": "Snow turns into lava",
+    "option2": "Summer arrives in January",
+    "option3": "Frigid Arctic air dips unusually far south when the swirling polar jet stream weakens and wobbles",
+    "option4": "The North Pole flips south",
+    "ans": 3,
+    "definition": "Normally a spinning band of cold air stays penned near the pole, but wavy jet streams can spill Arctic cold southward."
+  },
+  {
+    "question": "Why is planting coastal wetlands and mangroves helpful against severe weather?",
+    "option1": "Wetlands soak up storm floodwaters like giant sponges and slow down hurricane waves",
+    "option2": "They block sunlight from oceans",
+    "option3": "They turn rain into snow",
+    "option4": "They freeze hurricanes solid",
+    "ans": 1,
+    "definition": "Healthy marshes and mangroves naturally buffer coastal towns from flooding and erosion."
+  },
+  {
+    "question": "What kind of cloud often produces 'virga'—wispy streaks of rain that evaporate before hitting the ground?",
+    "option1": "Clouds over dry air layers where falling rain turns back into vapor midair",
+    "option2": "Snowbanks on highways",
+    "option3": "Fog touching oceans",
+    "option4": "Underwater clouds",
+    "ans": 1,
+    "definition": "In dry desert regions, you can often see dark curtains of virga hanging under clouds without a drop reaching your shoes!"
+  },
+  {
+    "question": "What is a 'waterspout'?",
+    "option1": "A whale blowing air",
+    "option2": "A swirling funnel column of mist and air forming over an ocean or lake",
+    "option3": "A river waterfall",
+    "option4": "A garden sprinkler",
+    "ans": 2,
+    "definition": "Waterspouts look like tornadoes over water; fair-weather waterspouts are usually gentler, while tornadic ones come from strong storms."
+  },
+  {
+    "question": "Why do days get longer in spring and shorter in autumn?",
+    "option1": "The Moon pushes Earth",
+    "option2": "As Earth travels around the Sun, its tilted axis gradually points your hemisphere more toward or away from sunlight",
+    "option3": "Clocks change Earth's spin",
+    "option4": "The Sun speeds up and slows down",
+    "ans": 2,
+    "definition": "Only Earth's steady 23.5-degree tilt along its orbit changes how many daylight hours each season gets."
+  },
+  {
+    "question": "What causes 'lake-effect snow' near large unfrozen lakes like the Great Lakes in early winter?",
+    "option1": "Lake-effect snow happens when frigid air sweeps across warm unfrozen lake water, picking up moisture to dump heavy snow downwind",
+    "option2": "It happens only in deserts",
+    "option3": "Lake-effect snow melts all lakes",
+    "option4": "It creates summer droughts",
+    "ans": 1,
+    "definition": "Cities downwind of the Great Lakes get huge snowfalls in early winter before the lakes freeze over!"
+  },
+  {
+    "question": "What does 'renewable solar and wind energy' have to do with weather and climate?",
+    "option1": "They cool the Sun down",
+    "option2": "They turn snow into rain",
+    "option3": "They make tornadoes stop",
+    "option4": "Sunlight and wind generate clean electricity without adding heat-trapping carbon dioxide to the atmosphere",
+    "ans": 4,
+    "definition": "Using solar panels and wind turbines cuts greenhouse gas emissions and helps keep Earth's climate healthy."
+  },
+  {
+    "question": "Why are thunderheads (cumulonimbus clouds) flat on top like an anvil?",
+    "option1": "Gravity pushes them square",
+    "option2": "Airplanes flatten them",
+    "option3": "Rising warm air hits the stable stratosphere lid and spreads sideways instead of climbing higher",
+    "option4": "Moonlight melts the peak",
+    "ans": 3,
+    "definition": "The stable stratosphere acts like a ceiling, spreading the icy cloud top into a wide anvil shape."
+  },
+  {
+    "question": "What is 'sleet' made of compared to 'hail'?",
+    "option1": "Both are liquid water",
+    "option2": "Sleet forms in cold winter layers as tiny frozen rain pellets; hail grows in warm-season thunderstorm updrafts",
+    "option3": "Hail falls only in calm winter fog",
+    "option4": "Sleet is always larger than baseballs",
+    "ans": 2,
+    "definition": "Sleet clicks softly against winter windows, whereas summer hailstones can grow golf-ball sized inside violent storms!"
+  },
+  {
+    "question": "What do you call the average weather pattern of an entire region—like desert, tundra, or rainforest—over many decades?",
+    "option1": "Barometric pressure",
+    "option2": "Climate",
+    "option3": "Humidity",
+    "option4": "Forecast",
+    "ans": 2,
+    "definition": "Climate tells us what seasons and rainfall a region normally expects over decades, while weather tells us today's sky."
+  },
+  {
+    "question": "Which instrument uses a spinning cup rotor to tell firefighters and pilots how strong wind gusts are?",
+    "option1": "A thermometer",
+    "option2": "An anemometer",
+    "option3": "A barometer",
+    "option4": "A rain gauge",
+    "ans": 2,
+    "definition": "Knowing wind speed with an anemometer helps pilots land safely and helps firefighters predict wildfire spread."
+  },
+  {
+    "question": "What happens when warm moist air rises up a hillside or mountain slope?",
+    "option1": "It evaporates all clouds",
+    "option2": "It turns into lava",
+    "option3": "It expands and cools, condensing water vapor into clouds and often mountain rain or snow",
+    "option4": "It spins backward",
+    "ans": 3,
+    "definition": "Mountain slopes often look cloudy at the top because rising air cools as it climbs."
+  },
+  {
+    "question": "What is a 'monsoon' climate famous for having two main contrasting seasons instead of four snowy ones?",
+    "option1": "No wind ever",
+    "option2": "Two icy winters",
+    "option3": "A wet rainy season and a dry sunny season",
+    "option4": "Constant blizzards",
+    "ans": 3,
+    "definition": "Many tropical regions experience lush wet monsoon months followed by sunny dry months."
+  },
+  {
+    "question": "Why do lightning safety rules tell you to wait 30 minutes after the LAST rumble of thunder before going back outside to play?",
+    "option1": "Sunsets last 30 minutes",
+    "option2": "Lightning can strike miles away from the rain core even as a storm is moving off",
+    "option3": "Rain stays electrified on grass",
+    "option4": "Clouds take 30 minutes to dry",
+    "ans": 2,
+    "definition": "Following the '30-30 rule' ensures the storm has truly moved a safe distance away before returning to fields or pools."
+  },
+  {
+    "question": "What do we call a bright moonlit ring seen around the Moon on frosty nights?",
+    "option1": "Snow stuck to your window",
+    "option2": "A lunar eclipse",
+    "option3": "Saturn's rings moving closer",
+    "option4": "A lunar halo caused by moonlight bending through high ice-crystal cirrostratus clouds",
+    "ans": 4,
+    "definition": "An old weather saying notes 'ring around the moon, rain or snow soon,' because high ice clouds often arrive ahead of warm fronts!"
+  },
+  {
+    "question": "What keeps Earth's global water supply nearly constant over millions of years?",
+    "option1": "Plants destroy water",
+    "option2": "Mountains create brand new water daily",
+    "option3": "The water cycle continuously recycles the same water through air, land, and oceans",
+    "option4": "Comets drop oceans every Tuesday",
+    "ans": 3,
+    "definition": "The water in your glass today has been recycled countless times through ancient oceans, clouds, dinosaurs, and rivers!"
+  },
+  {
+    "question": "Which weather phenomenon is best described as a colorful arch formed when sunlight bends and reflects inside raindrops?",
+    "option1": "Rainbow",
+    "option2": "Thunder",
+    "option3": "Hurricane",
+    "option4": "Heat wave",
+    "ans": 1,
+    "definition": "Rainbow is defined as a colorful arch formed when sunlight bends and reflects inside raindrops."
+  },
+  {
+    "question": "What happens during or creates rainbow?",
+    "option1": "A cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime",
+    "option2": "A huge spinning tropical ocean storm with an eye, eyewall, and storm surge",
+    "option3": "A seasonal reversal of winds bringing heavy rainy seasons to tropical regions",
+    "option4": "A colorful arch formed when sunlight bends and reflects inside raindrops",
+    "ans": 4,
+    "definition": "In meteorology, rainbow refers to a colorful arch formed when sunlight bends and reflects inside raindrops."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a storm dropping hard balls of layered ice grown inside strong thunderstorm updrafts?",
+    "option1": "Freezing rain",
+    "option2": "Frost",
+    "option3": "Blizzard",
+    "option4": "Hailstorm",
+    "ans": 4,
+    "definition": "Hailstorm is defined as a storm dropping hard balls of layered ice grown inside strong thunderstorm updrafts."
+  },
+  {
+    "question": "What happens during or creates hailstorm?",
+    "option1": "A storm dropping hard balls of layered ice grown inside strong thunderstorm updrafts",
+    "option2": "A liquid rain that freezes on contact with icy streets, branches, and power lines",
+    "option3": "A booming shock wave of sound created when lightning suddenly superheats air",
+    "option4": "A giant spark of static electricity jumping inside or beneath thunderclouds",
+    "ans": 1,
+    "definition": "In meteorology, hailstorm refers to a storm dropping hard balls of layered ice grown inside strong thunderstorm updrafts."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a severe snowstorm with strong winds and blowing snow causing poor visibility?",
+    "option1": "Heat wave",
+    "option2": "Drought",
+    "option3": "Hurricane",
+    "option4": "Blizzard",
+    "ans": 4,
+    "definition": "Blizzard is defined as a severe snowstorm with strong winds and blowing snow causing poor visibility."
+  },
+  {
+    "question": "What happens during or creates blizzard?",
+    "option1": "A feathery ice crystals forming directly on freezing surfaces from water vapor",
+    "option2": "A severe snowstorm with strong winds and blowing snow causing poor visibility",
+    "option3": "A long dry period with far less rain than normal, drying rivers and crops",
+    "option4": "A violently rotating funnel of air reaching from a storm cloud to the ground",
+    "ans": 2,
+    "definition": "In meteorology, blizzard refers to a severe snowstorm with strong winds and blowing snow causing poor visibility."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a huge spinning tropical ocean storm with an eye, eyewall, and storm surge?",
+    "option1": "Drought",
+    "option2": "Tornado",
+    "option3": "Hurricane",
+    "option4": "Flash flood",
+    "ans": 3,
+    "definition": "Hurricane is defined as a huge spinning tropical ocean storm with an eye, eyewall, and storm surge."
+  },
+  {
+    "question": "What happens during or creates hurricane?",
+    "option1": "A huge spinning tropical ocean storm with an eye, eyewall, and storm surge",
+    "option2": "A feathery ice crystals forming directly on freezing surfaces from water vapor",
+    "option3": "A cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime",
+    "option4": "A sudden fast-rising floodwater triggered by heavy rain in a short time",
+    "ans": 1,
+    "definition": "In meteorology, hurricane refers to a huge spinning tropical ocean storm with an eye, eyewall, and storm surge."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a violently rotating funnel of air reaching from a storm cloud to the ground?",
+    "option1": "Tornado",
+    "option2": "Rainbow",
+    "option3": "Jet stream",
+    "option4": "Fog",
+    "ans": 1,
+    "definition": "Tornado is defined as a violently rotating funnel of air reaching from a storm cloud to the ground."
+  },
+  {
+    "question": "What happens during or creates tornado?",
+    "option1": "A sudden fast-rising floodwater triggered by heavy rain in a short time",
+    "option2": "A violently rotating funnel of air reaching from a storm cloud to the ground",
+    "option3": "A seasonal reversal of winds bringing heavy rainy seasons to tropical regions",
+    "option4": "A extended stretch of unusually hot weather lasting several days or weeks",
+    "ans": 2,
+    "definition": "In meteorology, tornado refers to a violently rotating funnel of air reaching from a storm cloud to the ground."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a long dry period with far less rain than normal, drying rivers and crops?",
+    "option1": "Tornado",
+    "option2": "Drought",
+    "option3": "Fog",
+    "option4": "Blizzard",
+    "ans": 2,
+    "definition": "Drought is defined as a long dry period with far less rain than normal, drying rivers and crops."
+  },
+  {
+    "question": "What happens during or creates drought?",
+    "option1": "A long dry period with far less rain than normal, drying rivers and crops",
+    "option2": "A cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime",
+    "option3": "A violently rotating funnel of air reaching from a storm cloud to the ground",
+    "option4": "A feathery ice crystals forming directly on freezing surfaces from water vapor",
+    "ans": 1,
+    "definition": "In meteorology, drought refers to a long dry period with far less rain than normal, drying rivers and crops."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a seasonal reversal of winds bringing heavy rainy seasons to tropical regions?",
+    "option1": "Heat wave",
+    "option2": "Jet stream",
+    "option3": "Flash flood",
+    "option4": "Monsoon",
+    "ans": 4,
+    "definition": "Monsoon is defined as a seasonal reversal of winds bringing heavy rainy seasons to tropical regions."
+  },
+  {
+    "question": "What happens during or creates monsoon?",
+    "option1": "A long dry period with far less rain than normal, drying rivers and crops",
+    "option2": "A violently rotating funnel of air reaching from a storm cloud to the ground",
+    "option3": "A seasonal reversal of winds bringing heavy rainy seasons to tropical regions",
+    "option4": "A storm dropping hard balls of layered ice grown inside strong thunderstorm updrafts",
+    "ans": 3,
+    "definition": "In meteorology, monsoon refers to a seasonal reversal of winds bringing heavy rainy seasons to tropical regions."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a giant spark of static electricity jumping inside or beneath thunderclouds?",
+    "option1": "Fog",
+    "option2": "Lightning",
+    "option3": "Frost",
+    "option4": "Hurricane",
+    "ans": 2,
+    "definition": "Lightning is defined as a giant spark of static electricity jumping inside or beneath thunderclouds."
+  },
+  {
+    "question": "What happens during or creates lightning?",
+    "option1": "A fast narrow river of high-altitude wind steering storms from west to east",
+    "option2": "A giant spark of static electricity jumping inside or beneath thunderclouds",
+    "option3": "A extended stretch of unusually hot weather lasting several days or weeks",
+    "option4": "A clear little ice pellets formed when raindrops freeze before hitting the ground",
+    "ans": 2,
+    "definition": "In meteorology, lightning refers to a giant spark of static electricity jumping inside or beneath thunderclouds."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a booming shock wave of sound created when lightning suddenly superheats air?",
+    "option1": "Freezing rain",
+    "option2": "Sea breeze",
+    "option3": "Thunder",
+    "option4": "Sleet",
+    "ans": 3,
+    "definition": "Thunder is defined as a booming shock wave of sound created when lightning suddenly superheats air."
+  },
+  {
+    "question": "What happens during or creates thunder?",
+    "option1": "A booming shock wave of sound created when lightning suddenly superheats air",
+    "option2": "A fast narrow river of high-altitude wind steering storms from west to east",
+    "option3": "A long dry period with far less rain than normal, drying rivers and crops",
+    "option4": "A storm dropping hard balls of layered ice grown inside strong thunderstorm updrafts",
+    "ans": 1,
+    "definition": "In meteorology, thunder refers to a booming shock wave of sound created when lightning suddenly superheats air."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a tiny water droplets condensing from cool night air onto chilly grass blades?",
+    "option1": "Lightning",
+    "option2": "Morning dew",
+    "option3": "Hurricane",
+    "option4": "Flash flood",
+    "ans": 2,
+    "definition": "Morning dew is defined as a tiny water droplets condensing from cool night air onto chilly grass blades."
+  },
+  {
+    "question": "What happens during or creates morning dew?",
+    "option1": "A seasonal reversal of winds bringing heavy rainy seasons to tropical regions",
+    "option2": "A tiny water droplets condensing from cool night air onto chilly grass blades",
+    "option3": "A extended stretch of unusually hot weather lasting several days or weeks",
+    "option4": "A severe snowstorm with strong winds and blowing snow causing poor visibility",
+    "ans": 2,
+    "definition": "In meteorology, morning dew refers to a tiny water droplets condensing from cool night air onto chilly grass blades."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a feathery ice crystals forming directly on freezing surfaces from water vapor?",
+    "option1": "Heat wave",
+    "option2": "Morning dew",
+    "option3": "Thunder",
+    "option4": "Frost",
+    "ans": 4,
+    "definition": "Frost is defined as a feathery ice crystals forming directly on freezing surfaces from water vapor."
+  },
+  {
+    "question": "What happens during or creates frost?",
+    "option1": "A sudden fast-rising floodwater triggered by heavy rain in a short time",
+    "option2": "A feathery ice crystals forming directly on freezing surfaces from water vapor",
+    "option3": "A colorful arch formed when sunlight bends and reflects inside raindrops",
+    "option4": "A severe snowstorm with strong winds and blowing snow causing poor visibility",
+    "ans": 2,
+    "definition": "In meteorology, frost refers to a feathery ice crystals forming directly on freezing surfaces from water vapor."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a a low cloud touching the ground that reduces visibility for drivers and ships?",
+    "option1": "Sea breeze",
+    "option2": "Fog",
+    "option3": "Jet stream",
+    "option4": "Morning dew",
+    "ans": 2,
+    "definition": "Fog is defined as a a low cloud touching the ground that reduces visibility for drivers and ships."
+  },
+  {
+    "question": "What happens during or creates fog?",
+    "option1": "A liquid rain that freezes on contact with icy streets, branches, and power lines",
+    "option2": "A seasonal reversal of winds bringing heavy rainy seasons to tropical regions",
+    "option3": "A sudden fast-rising floodwater triggered by heavy rain in a short time",
+    "option4": "A a low cloud touching the ground that reduces visibility for drivers and ships",
+    "ans": 4,
+    "definition": "In meteorology, fog refers to a a low cloud touching the ground that reduces visibility for drivers and ships."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a clear little ice pellets formed when raindrops freeze before hitting the ground?",
+    "option1": "Sleet",
+    "option2": "Heat wave",
+    "option3": "Hurricane",
+    "option4": "Lightning",
+    "ans": 1,
+    "definition": "Sleet is defined as a clear little ice pellets formed when raindrops freeze before hitting the ground."
+  },
+  {
+    "question": "What happens during or creates sleet?",
+    "option1": "A clear little ice pellets formed when raindrops freeze before hitting the ground",
+    "option2": "A violently rotating funnel of air reaching from a storm cloud to the ground",
+    "option3": "A cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime",
+    "option4": "A long dry period with far less rain than normal, drying rivers and crops",
+    "ans": 1,
+    "definition": "In meteorology, sleet refers to a clear little ice pellets formed when raindrops freeze before hitting the ground."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a liquid rain that freezes on contact with icy streets, branches, and power lines?",
+    "option1": "Freezing rain",
+    "option2": "Lightning",
+    "option3": "Blizzard",
+    "option4": "Tornado",
+    "ans": 1,
+    "definition": "Freezing rain is defined as a liquid rain that freezes on contact with icy streets, branches, and power lines."
+  },
+  {
+    "question": "What happens during or creates freezing rain?",
+    "option1": "A clear little ice pellets formed when raindrops freeze before hitting the ground",
+    "option2": "A liquid rain that freezes on contact with icy streets, branches, and power lines",
+    "option3": "A long dry period with far less rain than normal, drying rivers and crops",
+    "option4": "A fast narrow river of high-altitude wind steering storms from west to east",
+    "ans": 2,
+    "definition": "In meteorology, freezing rain refers to a liquid rain that freezes on contact with icy streets, branches, and power lines."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a fast narrow river of high-altitude wind steering storms from west to east?",
+    "option1": "Jet stream",
+    "option2": "Freezing rain",
+    "option3": "Drought",
+    "option4": "Thunder",
+    "ans": 1,
+    "definition": "Jet stream is defined as a fast narrow river of high-altitude wind steering storms from west to east."
+  },
+  {
+    "question": "What happens during or creates jet stream?",
+    "option1": "A fast narrow river of high-altitude wind steering storms from west to east",
+    "option2": "A a low cloud touching the ground that reduces visibility for drivers and ships",
+    "option3": "A cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime",
+    "option4": "A liquid rain that freezes on contact with icy streets, branches, and power lines",
+    "ans": 1,
+    "definition": "In meteorology, jet stream refers to a fast narrow river of high-altitude wind steering storms from west to east."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime?",
+    "option1": "Drought",
+    "option2": "Sea breeze",
+    "option3": "Hurricane",
+    "option4": "Monsoon",
+    "ans": 2,
+    "definition": "Sea breeze is defined as a cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime."
+  },
+  {
+    "question": "What happens during or creates sea breeze?",
+    "option1": "A cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime",
+    "option2": "A long dry period with far less rain than normal, drying rivers and crops",
+    "option3": "A feathery ice crystals forming directly on freezing surfaces from water vapor",
+    "option4": "A booming shock wave of sound created when lightning suddenly superheats air",
+    "ans": 1,
+    "definition": "In meteorology, sea breeze refers to a cool refreshing wind blowing from ocean onto sun-warmed coastal land in daytime."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a extended stretch of unusually hot weather lasting several days or weeks?",
+    "option1": "Thunder",
+    "option2": "Heat wave",
+    "option3": "Fog",
+    "option4": "Flash flood",
+    "ans": 2,
+    "definition": "Heat wave is defined as a extended stretch of unusually hot weather lasting several days or weeks."
+  },
+  {
+    "question": "What happens during or creates heat wave?",
+    "option1": "A clear little ice pellets formed when raindrops freeze before hitting the ground",
+    "option2": "A extended stretch of unusually hot weather lasting several days or weeks",
+    "option3": "A seasonal reversal of winds bringing heavy rainy seasons to tropical regions",
+    "option4": "A liquid rain that freezes on contact with icy streets, branches, and power lines",
+    "ans": 2,
+    "definition": "In meteorology, heat wave refers to a extended stretch of unusually hot weather lasting several days or weeks."
+  },
+  {
+    "question": "Which weather phenomenon is best described as a sudden fast-rising floodwater triggered by heavy rain in a short time?",
+    "option1": "Morning dew",
+    "option2": "Jet stream",
+    "option3": "Tornado",
+    "option4": "Flash flood",
+    "ans": 4,
+    "definition": "Flash flood is defined as a sudden fast-rising floodwater triggered by heavy rain in a short time."
+  },
+  {
+    "question": "What happens during or creates flash flood?",
+    "option1": "A sudden fast-rising floodwater triggered by heavy rain in a short time",
+    "option2": "A severe snowstorm with strong winds and blowing snow causing poor visibility",
+    "option3": "A seasonal reversal of winds bringing heavy rainy seasons to tropical regions",
+    "option4": "A a low cloud touching the ground that reduces visibility for drivers and ships",
+    "ans": 1,
+    "definition": "In meteorology, flash flood refers to a sudden fast-rising floodwater triggered by heavy rain in a short time."
+  },
+  {
+    "question": "At sea level, at what Celsius temperature does water boil into steam?",
+    "option1": "0°C",
+    "option2": "50°C",
+    "option3": "212°C",
+    "option4": "100°C",
+    "ans": 4,
+    "definition": "On the Celsius scale, pure water freezes at 0°C and boils at 100°C."
+  },
+  {
+    "question": "If outdoor temperature drops from 5°C down to -2°C overnight while rain is falling, what is likely to coat sidewalks by morning?",
+    "option1": "Dew",
+    "option2": "Steam",
+    "option3": "Ice",
+    "option4": "Dust devils",
+    "ans": 3,
+    "definition": "When temperatures drop below 0°C, leftover water on sidewalks freezes into slippery ice."
+  },
+  {
+    "question": "Which season in the Northern Hemisphere includes March, April, and May?",
+    "option1": "Spring",
+    "option2": "Winter",
+    "option3": "Summer",
+    "option4": "Autumn",
+    "ans": 1,
+    "definition": "Spring spans late March through May in the Northern Hemisphere as plants leaf out and bloom."
+  },
+  {
+    "question": "Which season in the Northern Hemisphere includes June, July, and August?",
+    "option1": "Summer",
+    "option2": "Autumn",
+    "option3": "Winter",
+    "option4": "Spring",
+    "ans": 1,
+    "definition": "June, July, and August are the warmest summer months north of the equator."
+  },
+  {
+    "question": "Which season in the Northern Hemisphere includes September, October, and November?",
+    "option1": "Spring",
+    "option2": "Winter",
+    "option3": "Autumn (fall)",
+    "option4": "Summer",
+    "ans": 3,
+    "definition": "Autumn fills September through November with cooler nights, harvest festivals, and falling leaves."
+  },
+  {
+    "question": "In the Southern Hemisphere, what season happens during March, April, and May?",
+    "option1": "Spring",
+    "option2": "Autumn (fall)",
+    "option3": "Summer",
+    "option4": "Winter",
+    "ans": 2,
+    "definition": "While northern countries enjoy spring in March–May, southern countries like Argentina and Australia experience autumn!"
+  },
+  {
+    "question": "In the Southern Hemisphere, what season happens during September, October, and November?",
+    "option1": "Autumn",
+    "option2": "Summer",
+    "option3": "Spring",
+    "option4": "Winter",
+    "ans": 3,
+    "definition": "Spring arrives in September–November south of the equator as Earth's tilt brings longer sunny days there."
+  }
+]

@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What is the capital city of Japan?",
+    "option1": "Osaka",
+    "option2": "Kyoto",
+    "option3": "Tokyo",
+    "option4": "Yokohama",
+    "ans": 3,
+    "definition": "Tokyo is Japan's bustling capital on Honshu Island."
+  },
+  {
+    "question": "Which city serves as the capital of China?",
+    "option1": "Shanghai",
+    "option2": "Guangzhou",
+    "option3": "Beijing",
+    "option4": "Xi'an",
+    "ans": 3,
+    "definition": "Beijing is the capital of China and home to the Forbidden City."
+  },
+  {
+    "question": "If you travel to the capital of India, which city are you visiting?",
+    "option1": "Mumbai",
+    "option2": "Kolkata",
+    "option3": "New Delhi",
+    "option4": "Bengaluru",
+    "ans": 3,
+    "definition": "New Delhi is the capital of India, located within Delhi."
+  },
+  {
+    "question": "Which city serves as the capital of Pakistan?",
+    "option1": "Rawalpindi",
+    "option2": "Lahore",
+    "option3": "Islamabad",
+    "option4": "Karachi",
+    "ans": 3,
+    "definition": "Islamabad became Pakistan's capital in the 1960s and is known for its greenery."
+  },
+  {
+    "question": "Which city serves as the capital of Bangladesh?",
+    "option1": "Dhaka",
+    "option2": "Khulna",
+    "option3": "Chittagong",
+    "option4": "Sylhet",
+    "ans": 1,
+    "definition": "Dhaka is the capital and largest city of Bangladesh."
+  },
+  {
+    "question": "If you travel to the capital of Afghanistan, which city are you visiting?",
+    "option1": "Kabul",
+    "option2": "Mazar-i-Sharif",
+    "option3": "Kandahar",
+    "option4": "Herat",
+    "ans": 1,
+    "definition": "Kabul sits in a high mountain valley and is the capital of Afghanistan."
+  },
+  {
+    "question": "What is the capital city of Iran?",
+    "option1": "Mashhad",
+    "option2": "Isfahan",
+    "option3": "Shiraz",
+    "option4": "Tehran",
+    "ans": 4,
+    "definition": "Tehran lies near the Alborz Mountains and is the capital of Iran."
+  },
+  {
+    "question": "Which city serves as the capital of Iraq?",
+    "option1": "Mosul",
+    "option2": "Baghdad",
+    "option3": "Erbil",
+    "option4": "Basra",
+    "ans": 2,
+    "definition": "Baghdad sits along the Tigris River and is the capital of Iraq."
+  },
+  {
+    "question": "If you travel to the capital of Saudi Arabia, which city are you visiting?",
+    "option1": "Mecca",
+    "option2": "Riyadh",
+    "option3": "Medina",
+    "option4": "Jeddah",
+    "ans": 2,
+    "definition": "Riyadh is the capital of Saudi Arabia, located in the center of the Arabian Peninsula."
+  },
+  {
+    "question": "What is the capital city of United Arab Emirates?",
+    "option1": "Abu Dhabi",
+    "option2": "Dubai",
+    "option3": "Sharjah",
+    "option4": "Al Ain",
+    "ans": 1,
+    "definition": "Abu Dhabi is the capital of the United Arab Emirates, while Dubai is its largest city."
+  },
+  {
+    "question": "Which city serves as the capital of Qatar?",
+    "option1": "Al Wakrah",
+    "option2": "Doha",
+    "option3": "Al Khor",
+    "option4": "Lusail",
+    "ans": 2,
+    "definition": "Doha is the coastal capital of Qatar on the Persian Gulf."
+  },
+  {
+    "question": "If you travel to the capital of Kuwait, which city are you visiting?",
+    "option1": "Al Ahmadi",
+    "option2": "Hawalli",
+    "option3": "Salmiya",
+    "option4": "Kuwait City",
+    "ans": 4,
+    "definition": "Kuwait City is the capital of Kuwait, famous for the Kuwait Towers."
+  },
+  {
+    "question": "What is the capital city of Oman?",
+    "option1": "Nizwa",
+    "option2": "Sohar",
+    "option3": "Salalah",
+    "option4": "Muscat",
+    "ans": 4,
+    "definition": "Muscat is the historic port capital of Oman."
+  },
+  {
+    "question": "Which city serves as the capital of Jordan?",
+    "option1": "Aqaba",
+    "option2": "Irbid",
+    "option3": "Amman",
+    "option4": "Petra",
+    "ans": 3,
+    "definition": "Amman is the capital of Jordan, built across many hills."
+  },
+  {
+    "question": "If you travel to the capital of Lebanon, which city are you visiting?",
+    "option1": "Byblos",
+    "option2": "Tripoli",
+    "option3": "Sidon",
+    "option4": "Beirut",
+    "ans": 4,
+    "definition": "Beirut is the Mediterranean coastal capital of Lebanon."
+  },
+  {
+    "question": "What is the capital city of Syria?",
+    "option1": "Damascus",
+    "option2": "Latakia",
+    "option3": "Aleppo",
+    "option4": "Homs",
+    "ans": 1,
+    "definition": "Damascus is the capital of Syria and one of the oldest continuously inhabited cities."
+  },
+  {
+    "question": "Which city serves as the capital of Turkey?",
+    "option1": "Ankara",
+    "option2": "Antalya",
+    "option3": "Izmir",
+    "option4": "Istanbul",
+    "ans": 1,
+    "definition": "Ankara became the capital of Turkey in 1923, though Istanbul is larger."
+  },
+  {
+    "question": "If you travel to the capital of South Korea, which city are you visiting?",
+    "option1": "Daegu",
+    "option2": "Seoul",
+    "option3": "Incheon",
+    "option4": "Busan",
+    "ans": 2,
+    "definition": "Seoul is the capital of South Korea, blending ancient palaces with modern skyscrapers."
+  },
+  {
+    "question": "What is the capital city of North Korea?",
+    "option1": "Hamhung",
+    "option2": "Kaesong",
+    "option3": "Pyongyang",
+    "option4": "Wonsan",
+    "ans": 3,
+    "definition": "Pyongyang is the capital city of North Korea."
+  },
+  {
+    "question": "Which city serves as the capital of Thailand?",
+    "option1": "Chiang Mai",
+    "option2": "Bangkok",
+    "option3": "Phuket",
+    "option4": "Pattaya",
+    "ans": 2,
+    "definition": "Bangkok is the capital of Thailand, known for its canals and ornate temples."
+  },
+  {
+    "question": "If you travel to the capital of Vietnam, which city are you visiting?",
+    "option1": "Hanoi",
+    "option2": "Ho Chi Minh City",
+    "option3": "Da Nang",
+    "option4": "Hue",
+    "ans": 1,
+    "definition": "Hanoi is the capital of Vietnam in the northern part of the country."
+  },
+  {
+    "question": "What is the capital city of Malaysia?",
+    "option1": "George Town",
+    "option2": "Malacca",
+    "option3": "Johor Bahru",
+    "option4": "Kuala Lumpur",
+    "ans": 4,
+    "definition": "Kuala Lumpur is the capital of Malaysia and home to the Petronas Twin Towers."
+  },
+  {
+    "question": "Which city serves as the capital of Philippines?",
+    "option1": "Quezon City",
+    "option2": "Manila",
+    "option3": "Cebu City",
+    "option4": "Davao City",
+    "ans": 2,
+    "definition": "Manila is the capital of the Philippines on the island of Luzon."
+  },
+  {
+    "question": "If you travel to the capital of Singapore, which city are you visiting?",
+    "option1": "Bangkok",
+    "option2": "Jakarta",
+    "option3": "Singapore",
+    "option4": "Kuala Lumpur",
+    "ans": 3,
+    "definition": "Singapore is a city-state, so the city of Singapore is its own capital."
+  },
+  {
+    "question": "What is the capital city of Nepal?",
+    "option1": "Lalitpur",
+    "option2": "Kathmandu",
+    "option3": "Pokhara",
+    "option4": "Biratnagar",
+    "ans": 2,
+    "definition": "Kathmandu is the Himalayan valley capital of Nepal."
+  },
+  {
+    "question": "Which city serves as the capital of Bhutan?",
+    "option1": "Thimphu",
+    "option2": "Phuntsholing",
+    "option3": "Paro",
+    "option4": "Punakha",
+    "ans": 1,
+    "definition": "Thimphu is the mountain capital of Bhutan."
+  },
+  {
+    "question": "If you travel to the capital of Maldives, which city are you visiting?",
+    "option1": "Fuvahmulah",
+    "option2": "Malé",
+    "option3": "Addu City",
+    "option4": "Colombo",
+    "ans": 2,
+    "definition": "Malé is the island capital of the Maldives in the Indian Ocean."
+  },
+  {
+    "question": "What is the capital city of Mongolia?",
+    "option1": "Astana",
+    "option2": "Erdenet",
+    "option3": "Ulaanbaatar",
+    "option4": "Darkhan",
+    "ans": 3,
+    "definition": "Ulaanbaatar is the capital of Mongolia and the coldest capital city by average temperature."
+  },
+  {
+    "question": "Which city serves as the capital of Cambodia?",
+    "option1": "Battambang",
+    "option2": "Phnom Penh",
+    "option3": "Sihanoukville",
+    "option4": "Siem Reap",
+    "ans": 2,
+    "definition": "Phnom Penh is the capital of Cambodia where the Mekong and Tonlé Sap rivers meet."
+  },
+  {
+    "question": "If you travel to the capital of Laos, which city are you visiting?",
+    "option1": "Luang Prabang",
+    "option2": "Savannakhet",
+    "option3": "Vientiane",
+    "option4": "Pakse",
+    "ans": 3,
+    "definition": "Vientiane lies along the Mekong River and is the capital of Laos."
+  },
+  {
+    "question": "What is the capital city of Kazakhstan?",
+    "option1": "Karaganda",
+    "option2": "Shymkent",
+    "option3": "Almaty",
+    "option4": "Astana",
+    "ans": 4,
+    "definition": "Astana is the modern capital of Kazakhstan in Central Asia."
+  },
+  {
+    "question": "Which city serves as the capital of Uzbekistan?",
+    "option1": "Tashkent",
+    "option2": "Samarkand",
+    "option3": "Bukhara",
+    "option4": "Khiva",
+    "ans": 1,
+    "definition": "Tashkent is the capital of Uzbekistan along the historic Silk Road."
+  },
+  {
+    "question": "If you travel to the capital of Azerbaijan, which city are you visiting?",
+    "option1": "Ganja",
+    "option2": "Baku",
+    "option3": "Sumqayit",
+    "option4": "Tbilisi",
+    "ans": 2,
+    "definition": "Baku sits on the Caspian Sea and is the capital of Azerbaijan."
+  },
+  {
+    "question": "What is the capital city of Georgia?",
+    "option1": "Yerevan",
+    "option2": "Tbilisi",
+    "option3": "Kutaisi",
+    "option4": "Batumi",
+    "ans": 2,
+    "definition": "Tbilisi is the capital of Georgia, known for its hilltop fortress and old town."
+  },
+  {
+    "question": "Which city serves as the capital of Armenia?",
+    "option1": "Baku",
+    "option2": "Yerevan",
+    "option3": "Gyumri",
+    "option4": "Vanadzor",
+    "ans": 2,
+    "definition": "Yerevan is the capital of Armenia, nicknamed the 'Pink City' for its volcanic stone buildings."
+  },
+  {
+    "question": "If you travel to the capital of Bahrain, which city are you visiting?",
+    "option1": "Muharraq",
+    "option2": "Doha",
+    "option3": "Riffa",
+    "option4": "Manama",
+    "ans": 4,
+    "definition": "Manama is the island capital of Bahrain in the Persian Gulf."
+  },
+  {
+    "question": "What is the capital city of Brunei?",
+    "option1": "Kuala Belait",
+    "option2": "Kuching",
+    "option3": "Bandar Seri Begawan",
+    "option4": "Tutong",
+    "ans": 3,
+    "definition": "Bandar Seri Begawan is the capital of Brunei on the island of Borneo."
+  },
+  {
+    "question": "Which city serves as the capital of Kyrgyzstan?",
+    "option1": "Almaty",
+    "option2": "Karakol",
+    "option3": "Osh",
+    "option4": "Bishkek",
+    "ans": 4,
+    "definition": "Bishkek sits near the Tian Shan mountains and is the capital of Kyrgyzstan."
+  },
+  {
+    "question": "If you travel to the capital of Tajikistan, which city are you visiting?",
+    "option1": "Kulob",
+    "option2": "Dushanbe",
+    "option3": "Tashkent",
+    "option4": "Khujand",
+    "ans": 2,
+    "definition": "Dushanbe is the capital city of Tajikistan in Central Asia."
+  },
+  {
+    "question": "What is the capital city of Turkmenistan?",
+    "option1": "Turkmenabat",
+    "option2": "Ashgabat",
+    "option3": "Mary",
+    "option4": "Dashoguz",
+    "ans": 2,
+    "definition": "Ashgabat is the capital of Turkmenistan, famous for its white marble buildings."
+  },
+  {
+    "question": "Which city serves as the capital of United Kingdom?",
+    "option1": "Birmingham",
+    "option2": "Manchester",
+    "option3": "London",
+    "option4": "Edinburgh",
+    "ans": 3,
+    "definition": "London sits on the River Thames and is the capital of the United Kingdom."
+  },
+  {
+    "question": "If you travel to the capital of France, which city are you visiting?",
+    "option1": "Lyon",
+    "option2": "Paris",
+    "option3": "Marseille",
+    "option4": "Nice",
+    "ans": 2,
+    "definition": "Paris is the capital of France, famous for the Eiffel Tower and Louvre Museum."
+  },
+  {
+    "question": "What is the capital city of Germany?",
+    "option1": "Frankfurt",
+    "option2": "Hamburg",
+    "option3": "Munich",
+    "option4": "Berlin",
+    "ans": 4,
+    "definition": "Berlin is the capital and largest city of Germany."
+  },
+  {
+    "question": "Which city serves as the capital of Italy?",
+    "option1": "Milan",
+    "option2": "Rome",
+    "option3": "Florence",
+    "option4": "Venice",
+    "ans": 2,
+    "definition": "Rome is the capital of Italy, nicknamed the 'Eternal City' for its ancient history."
+  },
+  {
+    "question": "If you travel to the capital of Spain, which city are you visiting?",
+    "option1": "Barcelona",
+    "option2": "Valencia",
+    "option3": "Madrid",
+    "option4": "Seville",
+    "ans": 3,
+    "definition": "Madrid lies in the center of Spain and is its capital city."
+  },
+  {
+    "question": "What is the capital city of Portugal?",
+    "option1": "Coimbra",
+    "option2": "Porto",
+    "option3": "Faro",
+    "option4": "Lisbon",
+    "ans": 4,
+    "definition": "Lisbon is the hilly coastal capital of Portugal on the Atlantic Ocean."
+  },
+  {
+    "question": "Which city serves as the capital of Netherlands?",
+    "option1": "Amsterdam",
+    "option2": "The Hague",
+    "option3": "Utrecht",
+    "option4": "Rotterdam",
+    "ans": 1,
+    "definition": "Amsterdam is the official capital of the Netherlands, famous for its canals."
+  },
+  {
+    "question": "If you travel to the capital of Belgium, which city are you visiting?",
+    "option1": "Bruges",
+    "option2": "Antwerp",
+    "option3": "Ghent",
+    "option4": "Brussels",
+    "ans": 4,
+    "definition": "Brussels is the capital of Belgium and headquarters of the European Union."
+  },
+  {
+    "question": "What is the capital city of Austria?",
+    "option1": "Innsbruck",
+    "option2": "Vienna",
+    "option3": "Salzburg",
+    "option4": "Graz",
+    "ans": 2,
+    "definition": "Vienna lies on the Danube River and is the capital of Austria."
+  },
+  {
+    "question": "Which city serves as the capital of Poland?",
+    "option1": "Kraków",
+    "option2": "Gdańsk",
+    "option3": "Wrocław",
+    "option4": "Warsaw",
+    "ans": 4,
+    "definition": "Warsaw sits on the Vistula River and is the capital of Poland."
+  },
+  {
+    "question": "If you travel to the capital of Czechia, which city are you visiting?",
+    "option1": "Ostrava",
+    "option2": "Prague",
+    "option3": "Brno",
+    "option4": "Plzeň",
+    "ans": 2,
+    "definition": "Prague is the capital of Czechia, nicknamed the 'City of a Hundred Spires'."
+  },
+  {
+    "question": "What is the capital city of Hungary?",
+    "option1": "Debrecen",
+    "option2": "Pécs",
+    "option3": "Szeged",
+    "option4": "Budapest",
+    "ans": 4,
+    "definition": "Budapest was formed by uniting Buda and Pest across the Danube River and is Hungary's capital."
+  },
+  {
+    "question": "Which city serves as the capital of Greece?",
+    "option1": "Heraklion",
+    "option2": "Thessaloniki",
+    "option3": "Athens",
+    "option4": "Patras",
+    "ans": 3,
+    "definition": "Athens is the capital of Greece and home to the ancient Acropolis."
+  },
+  {
+    "question": "If you travel to the capital of Sweden, which city are you visiting?",
+    "option1": "Uppsala",
+    "option2": "Gothenburg",
+    "option3": "Stockholm",
+    "option4": "Malmö",
+    "ans": 3,
+    "definition": "Stockholm is the capital of Sweden, built across 14 islands."
+  },
+  {
+    "question": "What is the capital city of Norway?",
+    "option1": "Trondheim",
+    "option2": "Stavanger",
+    "option3": "Oslo",
+    "option4": "Bergen",
+    "ans": 3,
+    "definition": "Oslo sits at the head of a fjord and is the capital of Norway."
+  },
+  {
+    "question": "Which city serves as the capital of Denmark?",
+    "option1": "Aalborg",
+    "option2": "Odense",
+    "option3": "Aarhus",
+    "option4": "Copenhagen",
+    "ans": 4,
+    "definition": "Copenhagen is the capital of Denmark, famous for Nyhavn harbor and bicycles."
+  },
+  {
+    "question": "If you travel to the capital of Finland, which city are you visiting?",
+    "option1": "Turku",
+    "option2": "Helsinki",
+    "option3": "Oulu",
+    "option4": "Tampere",
+    "ans": 2,
+    "definition": "Helsinki sits on the Gulf of Finland and is the capital of Finland."
+  },
+  {
+    "question": "What is the capital city of Iceland?",
+    "option1": "Keflavík",
+    "option2": "Reykjavik",
+    "option3": "Oslo",
+    "option4": "Akureyri",
+    "ans": 2,
+    "definition": "Reykjavik is the capital of Iceland and the world's northernmost capital of a sovereign nation."
+  },
+  {
+    "question": "Which city serves as the capital of Ireland?",
+    "option1": "Belfast",
+    "option2": "Galway",
+    "option3": "Cork",
+    "option4": "Dublin",
+    "ans": 4,
+    "definition": "Dublin is the capital of Ireland, located at the mouth of the River Liffey."
+  },
+  {
+    "question": "If you travel to the capital of Ukraine, which city are you visiting?",
+    "option1": "Kharkiv",
+    "option2": "Lviv",
+    "option3": "Odesa",
+    "option4": "Kyiv",
+    "ans": 4,
+    "definition": "Kyiv sits along the Dnieper River and is the capital of Ukraine."
+  },
+  {
+    "question": "What is the capital city of Russia?",
+    "option1": "Saint Petersburg",
+    "option2": "Novosibirsk",
+    "option3": "Moscow",
+    "option4": "Kazan",
+    "ans": 3,
+    "definition": "Moscow is the capital of Russia and home to the Kremlin and Red Square."
+  },
+  {
+    "question": "Which city serves as the capital of Romania?",
+    "option1": "Cluj-Napoca",
+    "option2": "Brașov",
+    "option3": "Bucharest",
+    "option4": "Timișoara",
+    "ans": 3,
+    "definition": "Bucharest is the capital and largest city of Romania."
+  },
+  {
+    "question": "If you travel to the capital of Bulgaria, which city are you visiting?",
+    "option1": "Plovdiv",
+    "option2": "Sofia",
+    "option3": "Varna",
+    "option4": "Burgas",
+    "ans": 2,
+    "definition": "Sofia lies near Vitosha Mountain and is the capital of Bulgaria."
+  },
+  {
+    "question": "What is the capital city of Croatia?",
+    "option1": "Dubrovnik",
+    "option2": "Split",
+    "option3": "Zagreb",
+    "option4": "Rijeka",
+    "ans": 3,
+    "definition": "Zagreb is the capital of Croatia in the northwest of the country."
+  },
+  {
+    "question": "Which city serves as the capital of Serbia?",
+    "option1": "Zagreb",
+    "option2": "Niš",
+    "option3": "Novi Sad",
+    "option4": "Belgrade",
+    "ans": 4,
+    "definition": "Belgrade sits where the Sava and Danube rivers meet and is the capital of Serbia."
+  },
+  {
+    "question": "If you travel to the capital of Slovakia, which city are you visiting?",
+    "option1": "Bratislava",
+    "option2": "Prešov",
+    "option3": "Košice",
+    "option4": "Prague",
+    "ans": 1,
+    "definition": "Bratislava sits on the Danube River and is the capital of Slovakia."
+  },
+  {
+    "question": "What is the capital city of Slovenia?",
+    "option1": "Maribor",
+    "option2": "Koper",
+    "option3": "Ljubljana",
+    "option4": "Zagreb",
+    "ans": 3,
+    "definition": "Ljubljana is the capital of Slovenia, known for its dragon bridge."
+  },
+  {
+    "question": "Which city serves as the capital of Estonia?",
+    "option1": "Riga",
+    "option2": "Tartu",
+    "option3": "Pärnu",
+    "option4": "Tallinn",
+    "ans": 4,
+    "definition": "Tallinn sits on the Baltic Sea and is the capital of Estonia."
+  },
+  {
+    "question": "If you travel to the capital of Latvia, which city are you visiting?",
+    "option1": "Riga",
+    "option2": "Tallinn",
+    "option3": "Daugavpils",
+    "option4": "Liepāja",
+    "ans": 1,
+    "definition": "Riga is the capital of Latvia and the largest city in the Baltic states."
+  },
+  {
+    "question": "What is the capital city of Lithuania?",
+    "option1": "Vilnius",
+    "option2": "Klaipėda",
+    "option3": "Riga",
+    "option4": "Kaunas",
+    "ans": 1,
+    "definition": "Vilnius is the capital city of Lithuania."
+  },
+  {
+    "question": "Which city serves as the capital of Albania?",
+    "option1": "Shkodër",
+    "option2": "Durrës",
+    "option3": "Vlorë",
+    "option4": "Tirana",
+    "ans": 4,
+    "definition": "Tirana is the colorful capital of Albania."
+  },
+  {
+    "question": "If you travel to the capital of Bosnia and Herzegovina, which city are you visiting?",
+    "option1": "Sarajevo",
+    "option2": "Mostar",
+    "option3": "Banja Luka",
+    "option4": "Tuzla",
+    "ans": 1,
+    "definition": "Sarajevo sits in a mountain valley and is the capital of Bosnia and Herzegovina."
+  },
+  {
+    "question": "What is the capital city of North Macedonia?",
+    "option1": "Skopje",
+    "option2": "Ohrid",
+    "option3": "Tirana",
+    "option4": "Bitola",
+    "ans": 1,
+    "definition": "Skopje is the capital of North Macedonia on the Vardar River."
+  },
+  {
+    "question": "Which city serves as the capital of Moldova?",
+    "option1": "Tiraspol",
+    "option2": "Chișinău",
+    "option3": "Bălți",
+    "option4": "Bucharest",
+    "ans": 2,
+    "definition": "Chișinău is the capital and largest city of Moldova."
+  },
+  {
+    "question": "If you travel to the capital of Belarus, which city are you visiting?",
+    "option1": "Gomel",
+    "option2": "Vilnius",
+    "option3": "Brest",
+    "option4": "Minsk",
+    "ans": 4,
+    "definition": "Minsk is the capital city of Belarus."
+  },
+  {
+    "question": "What is the capital city of Luxembourg?",
+    "option1": "Brussels",
+    "option2": "Differdange",
+    "option3": "Esch-sur-Alzette",
+    "option4": "Luxembourg City",
+    "ans": 4,
+    "definition": "Luxembourg City is the historic fortified capital of Luxembourg."
+  },
+  {
+    "question": "Which city serves as the capital of Malta?",
+    "option1": "Victoria",
+    "option2": "Valletta",
+    "option3": "Mdina",
+    "option4": "Sliema",
+    "ans": 2,
+    "definition": "Valletta is the sunny Mediterranean capital of the island nation of Malta."
+  },
+  {
+    "question": "If you travel to the capital of Cyprus, which city are you visiting?",
+    "option1": "Limassol",
+    "option2": "Nicosia",
+    "option3": "Larnaca",
+    "option4": "Paphos",
+    "ans": 2,
+    "definition": "Nicosia is the capital city of Cyprus."
+  },
+  {
+    "question": "What is the capital city of Egypt?",
+    "option1": "Alexandria",
+    "option2": "Luxor",
+    "option3": "Cairo",
+    "option4": "Aswan",
+    "ans": 3,
+    "definition": "Cairo sits near the Nile Delta and Giza Pyramids and is the capital of Egypt."
+  },
+  {
+    "question": "Which city serves as the capital of Morocco?",
+    "option1": "Casablanca",
+    "option2": "Rabat",
+    "option3": "Marrakesh",
+    "option4": "Fez",
+    "ans": 2,
+    "definition": "Rabat is the capital of Morocco, while Casablanca is its largest city."
+  },
+  {
+    "question": "If you travel to the capital of Algeria, which city are you visiting?",
+    "option1": "Oran",
+    "option2": "Annaba",
+    "option3": "Constantine",
+    "option4": "Algiers",
+    "ans": 4,
+    "definition": "Algiers sits on the Mediterranean coast and is the capital of Algeria."
+  },
+  {
+    "question": "What is the capital city of Tunisia?",
+    "option1": "Sfax",
+    "option2": "Carthage",
+    "option3": "Tunis",
+    "option4": "Sousse",
+    "ans": 3,
+    "definition": "Tunis is the capital of Tunisia in North Africa."
+  },
+  {
+    "question": "Which city serves as the capital of Libya?",
+    "option1": "Misrata",
+    "option2": "Tripoli",
+    "option3": "Sabha",
+    "option4": "Benghazi",
+    "ans": 2,
+    "definition": "Tripoli is the coastal capital of Libya."
+  },
+  {
+    "question": "If you travel to the capital of Sudan, which city are you visiting?",
+    "option1": "Port Sudan",
+    "option2": "Khartoum",
+    "option3": "Omdurman",
+    "option4": "Kassala",
+    "ans": 2,
+    "definition": "Khartoum sits where the Blue Nile and White Nile meet and is Sudan's capital."
+  },
+  {
+    "question": "What is the capital city of Ethiopia?",
+    "option1": "Dire Dawa",
+    "option2": "Mekelle",
+    "option3": "Addis Ababa",
+    "option4": "Gondar",
+    "ans": 3,
+    "definition": "Addis Ababa sits high in the Ethiopian Highlands and is the capital of Ethiopia."
+  },
+  {
+    "question": "Which city serves as the capital of Kenya?",
+    "option1": "Nairobi",
+    "option2": "Nakuru",
+    "option3": "Mombasa",
+    "option4": "Kisumu",
+    "ans": 1,
+    "definition": "Nairobi is the capital of Kenya and even has a national park inside city limits."
+  },
+  {
+    "question": "If you travel to the capital of Tanzania, which city are you visiting?",
+    "option1": "Zanzibar City",
+    "option2": "Dodoma",
+    "option3": "Arusha",
+    "option4": "Dar es Salaam",
+    "ans": 2,
+    "definition": "Dodoma is the official capital of Tanzania, though Dar es Salaam is larger."
+  },
+  {
+    "question": "What is the capital city of Uganda?",
+    "option1": "Kampala",
+    "option2": "Entebbe",
+    "option3": "Gulu",
+    "option4": "Jinja",
+    "ans": 1,
+    "definition": "Kampala sits near Lake Victoria and is the capital of Uganda."
+  },
+  {
+    "question": "Which city serves as the capital of Nigeria?",
+    "option1": "Abuja",
+    "option2": "Kano",
+    "option3": "Lagos",
+    "option4": "Ibadan",
+    "ans": 1,
+    "definition": "Abuja became Nigeria's planned capital in 1991, replacing Lagos."
+  },
+  {
+    "question": "If you travel to the capital of Ghana, which city are you visiting?",
+    "option1": "Takoradi",
+    "option2": "Tamale",
+    "option3": "Kumasi",
+    "option4": "Accra",
+    "ans": 4,
+    "definition": "Accra lies on the Atlantic coast and is the capital of Ghana."
+  },
+  {
+    "question": "What is the capital city of Senegal?",
+    "option1": "Thiès",
+    "option2": "Dakar",
+    "option3": "Saint-Louis",
+    "option4": "Touba",
+    "ans": 2,
+    "definition": "Dakar sits on a peninsula on Africa's westernmost tip and is Senegal's capital."
+  },
+  {
+    "question": "Which city serves as the capital of Mali?",
+    "option1": "Timbuktu",
+    "option2": "Gao",
+    "option3": "Sikasso",
+    "option4": "Bamako",
+    "ans": 4,
+    "definition": "Bamako sits on the Niger River and is the capital of Mali."
+  },
+  {
+    "question": "If you travel to the capital of Niger, which city are you visiting?",
+    "option1": "Maradi",
+    "option2": "Niamey",
+    "option3": "Zinder",
+    "option4": "Agadez",
+    "ans": 2,
+    "definition": "Niamey sits along the Niger River and is the capital of Niger."
+  },
+  {
+    "question": "What is the capital city of Cameroon?",
+    "option1": "Bamenda",
+    "option2": "Yaoundé",
+    "option3": "Garoua",
+    "option4": "Douala",
+    "ans": 2,
+    "definition": "Yaoundé is the capital of Cameroon, while Douala is its main port."
+  },
+  {
+    "question": "Which city serves as the capital of Angola?",
+    "option1": "Luanda",
+    "option2": "Lobito",
+    "option3": "Huambo",
+    "option4": "Benguela",
+    "ans": 1,
+    "definition": "Luanda is the Atlantic port capital of Angola."
+  },
+  {
+    "question": "If you travel to the capital of Zambia, which city are you visiting?",
+    "option1": "Lusaka",
+    "option2": "Ndola",
+    "option3": "Livingstone",
+    "option4": "Kitwe",
+    "ans": 1,
+    "definition": "Lusaka is the capital and largest city of Zambia."
+  },
+  {
+    "question": "What is the capital city of Zimbabwe?",
+    "option1": "Mutare",
+    "option2": "Bulawayo",
+    "option3": "Harare",
+    "option4": "Gweru",
+    "ans": 3,
+    "definition": "Harare is the capital city of Zimbabwe."
+  },
+  {
+    "question": "Which city serves as the capital of Botswana?",
+    "option1": "Maun",
+    "option2": "Gaborone",
+    "option3": "Kasane",
+    "option4": "Francistown",
+    "ans": 2,
+    "definition": "Gaborone is the capital of Botswana in southern Africa."
+  },
+  {
+    "question": "If you travel to the capital of Namibia, which city are you visiting?",
+    "option1": "Walvis Bay",
+    "option2": "Windhoek",
+    "option3": "Swakopmund",
+    "option4": "Lüderitz",
+    "ans": 2,
+    "definition": "Windhoek sits in a highland basin and is the capital of Namibia."
+  },
+  {
+    "question": "What is the capital city of Mozambique?",
+    "option1": "Beira",
+    "option2": "Pemba",
+    "option3": "Nampula",
+    "option4": "Maputo",
+    "ans": 4,
+    "definition": "Maputo is the Indian Ocean port capital of Mozambique."
+  },
+  {
+    "question": "Which city serves as the capital of Madagascar?",
+    "option1": "Mahajanga",
+    "option2": "Toamasina",
+    "option3": "Antsirabe",
+    "option4": "Antananarivo",
+    "ans": 4,
+    "definition": "Antananarivo sits in the central highlands and is the capital of Madagascar."
+  },
+  {
+    "question": "If you travel to the capital of Rwanda, which city are you visiting?",
+    "option1": "Butare",
+    "option2": "Nairobi",
+    "option3": "Kigali",
+    "option4": "Gisenyi",
+    "ans": 3,
+    "definition": "Kigali is the clean, hilly capital city of Rwanda."
+  },
+  {
+    "question": "What is the capital city of Somalia?",
+    "option1": "Hargeisa",
+    "option2": "Berbera",
+    "option3": "Mogadishu",
+    "option4": "Kismayo",
+    "ans": 3,
+    "definition": "Mogadishu is the Indian Ocean coastal capital of Somalia."
+  },
+  {
+    "question": "Which city serves as the capital of Democratic Republic of the Congo?",
+    "option1": "Kinshasa",
+    "option2": "Lubumbashi",
+    "option3": "Goma",
+    "option4": "Kisangani",
+    "ans": 1,
+    "definition": "Kinshasa sits on the Congo River and is the capital of the Democratic Republic of the Congo."
+  },
+  {
+    "question": "If you travel to the capital of Chad, which city are you visiting?",
+    "option1": "Abéché",
+    "option2": "Sarh",
+    "option3": "N'Djamena",
+    "option4": "Moundou",
+    "ans": 3,
+    "definition": "N'Djamena is the capital city of Chad in Central Africa."
+  },
+  {
+    "question": "What is the capital city of Mauritania?",
+    "option1": "Nouakchott",
+    "option2": "Kaédi",
+    "option3": "Atar",
+    "option4": "Nouadhibou",
+    "ans": 1,
+    "definition": "Nouakchott sits on the Atlantic coast and is the capital of Mauritania."
+  },
+  {
+    "question": "Which city serves as the capital of Mauritius?",
+    "option1": "Victoria",
+    "option2": "Port Louis",
+    "option3": "Vacoas",
+    "option4": "Curepipe",
+    "ans": 2,
+    "definition": "Port Louis is the capital of the island nation of Mauritius."
+  },
+  {
+    "question": "If you travel to the capital of Seychelles, which city are you visiting?",
+    "option1": "Antananarivo",
+    "option2": "Victoria",
+    "option3": "Moroni",
+    "option4": "Port Louis",
+    "ans": 2,
+    "definition": "Victoria is one of the world's smallest capitals and the capital of Seychelles."
+  },
+  {
+    "question": "What is the capital city of United States?",
+    "option1": "Los Angeles",
+    "option2": "Washington, D.C.",
+    "option3": "Chicago",
+    "option4": "New York City",
+    "ans": 2,
+    "definition": "Washington, D.C. is the capital of the United States, named after George Washington."
+  },
+  {
+    "question": "Which city serves as the capital of Canada?",
+    "option1": "Vancouver",
+    "option2": "Montreal",
+    "option3": "Toronto",
+    "option4": "Ottawa",
+    "ans": 4,
+    "definition": "Ottawa in Ontario is the capital of Canada, famous for the Rideau Canal."
+  },
+  {
+    "question": "If you travel to the capital of Mexico, which city are you visiting?",
+    "option1": "Guadalajara",
+    "option2": "Mexico City",
+    "option3": "Monterrey",
+    "option4": "Cancún",
+    "ans": 2,
+    "definition": "Mexico City sits in a high valley and is the capital of Mexico."
+  },
+  {
+    "question": "What is the capital city of Cuba?",
+    "option1": "Santiago de Cuba",
+    "option2": "Camagüey",
+    "option3": "Havana",
+    "option4": "Varadero",
+    "ans": 3,
+    "definition": "Havana is the colorful Caribbean capital of Cuba."
+  },
+  {
+    "question": "Which city serves as the capital of Jamaica?",
+    "option1": "Kingston",
+    "option2": "Montego Bay",
+    "option3": "Spanish Town",
+    "option4": "Ocho Rios",
+    "ans": 1,
+    "definition": "Kingston sits on a natural harbor and is the capital of Jamaica."
+  },
+  {
+    "question": "If you travel to the capital of Bahamas, which city are you visiting?",
+    "option1": "Freeport",
+    "option2": "Marsh Harbour",
+    "option3": "Nassau",
+    "option4": "George Town",
+    "ans": 3,
+    "definition": "Nassau on New Providence Island is the capital of the Bahamas."
+  },
+  {
+    "question": "What is the capital city of Dominican Republic?",
+    "option1": "La Romana",
+    "option2": "Santiago",
+    "option3": "Punta Cana",
+    "option4": "Santo Domingo",
+    "ans": 4,
+    "definition": "Santo Domingo is the capital of the Dominican Republic and the oldest European-founded city in the Americas."
+  },
+  {
+    "question": "Which city serves as the capital of Haiti?",
+    "option1": "Jacmel",
+    "option2": "Port-au-Prince",
+    "option3": "Cap-Haïtien",
+    "option4": "Gonaïves",
+    "ans": 2,
+    "definition": "Port-au-Prince is the capital city of Haiti."
+  },
+  {
+    "question": "If you travel to the capital of Guatemala, which city are you visiting?",
+    "option1": "Guatemala City",
+    "option2": "Escuintla",
+    "option3": "Antigua Guatemala",
+    "option4": "Quetzaltenango",
+    "ans": 1,
+    "definition": "Guatemala City is the capital and largest city of Guatemala."
+  },
+  {
+    "question": "What is the capital city of Costa Rica?",
+    "option1": "San José",
+    "option2": "Liberia",
+    "option3": "Alajuela",
+    "option4": "Limón",
+    "ans": 1,
+    "definition": "San José sits in the Central Valley and is the capital of Costa Rica."
+  },
+  {
+    "question": "Which city serves as the capital of Panama?",
+    "option1": "Panama City",
+    "option2": "Santiago",
+    "option3": "Colón",
+    "option4": "David",
+    "ans": 1,
+    "definition": "Panama City sits near the Pacific entrance of the Panama Canal and is Panama's capital."
+  },
+  {
+    "question": "If you travel to the capital of Honduras, which city are you visiting?",
+    "option1": "Tegucigalpa",
+    "option2": "Comayagua",
+    "option3": "San Pedro Sula",
+    "option4": "La Ceiba",
+    "ans": 1,
+    "definition": "Tegucigalpa is the mountain-ringed capital of Honduras."
+  },
+  {
+    "question": "What is the capital city of Nicaragua?",
+    "option1": "Granada",
+    "option2": "Masaya",
+    "option3": "Managua",
+    "option4": "León",
+    "ans": 3,
+    "definition": "Managua sits on Lake Managua and is the capital of Nicaragua."
+  },
+  {
+    "question": "Which city serves as the capital of El Salvador?",
+    "option1": "Santa Ana",
+    "option2": "San Miguel",
+    "option3": "San Salvador",
+    "option4": "Sonsonate",
+    "ans": 3,
+    "definition": "San Salvador is the capital city of El Salvador."
+  },
+  {
+    "question": "If you travel to the capital of Trinidad and Tobago, which city are you visiting?",
+    "option1": "San Fernando",
+    "option2": "Scarborough",
+    "option3": "Chaguanas",
+    "option4": "Port of Spain",
+    "ans": 4,
+    "definition": "Port of Spain is the capital of the twin-island nation of Trinidad and Tobago."
+  },
+  {
+    "question": "What is the capital city of Barbados?",
+    "option1": "Bridgetown",
+    "option2": "Oistins",
+    "option3": "Speightstown",
+    "option4": "Holetown",
+    "ans": 1,
+    "definition": "Bridgetown is the capital and port city of Barbados."
+  },
+  {
+    "question": "Which city serves as the capital of Brazil?",
+    "option1": "Salvador",
+    "option2": "Rio de Janeiro",
+    "option3": "São Paulo",
+    "option4": "Brasília",
+    "ans": 4,
+    "definition": "Brasília was specially designed and inaugurated in 1960 as Brazil's capital."
+  },
+  {
+    "question": "If you travel to the capital of Argentina, which city are you visiting?",
+    "option1": "Rosario",
+    "option2": "Córdoba",
+    "option3": "Mendoza",
+    "option4": "Buenos Aires",
+    "ans": 4,
+    "definition": "Buenos Aires sits on the Río de la Plata and is the capital of Argentina."
+  },
+  {
+    "question": "What is the capital city of Chile?",
+    "option1": "Concepción",
+    "option2": "Santiago",
+    "option3": "Antofagasta",
+    "option4": "Valparaíso",
+    "ans": 2,
+    "definition": "Santiago sits in a valley beside the snow-capped Andes and is Chile's capital."
+  },
+  {
+    "question": "Which city serves as the capital of Colombia?",
+    "option1": "Medellín",
+    "option2": "Cartagena",
+    "option3": "Cali",
+    "option4": "Bogotá",
+    "ans": 4,
+    "definition": "Bogotá sits high in the Andes Mountains and is the capital of Colombia."
+  },
+  {
+    "question": "If you travel to the capital of Peru, which city are you visiting?",
+    "option1": "Trujillo",
+    "option2": "Cusco",
+    "option3": "Lima",
+    "option4": "Arequipa",
+    "ans": 3,
+    "definition": "Lima sits on the Pacific coast and is the capital of Peru."
+  },
+  {
+    "question": "What is the capital city of Ecuador?",
+    "option1": "Cuenca",
+    "option2": "Manta",
+    "option3": "Guayaquil",
+    "option4": "Quito",
+    "ans": 4,
+    "definition": "Quito sits high in the Andes near the Equator and is the capital of Ecuador."
+  },
+  {
+    "question": "Which city serves as the capital of Venezuela?",
+    "option1": "Valencia",
+    "option2": "Maracaibo",
+    "option3": "Barquisimeto",
+    "option4": "Caracas",
+    "ans": 4,
+    "definition": "Caracas sits in a mountain valley near the Caribbean Sea and is Venezuela's capital."
+  },
+  {
+    "question": "If you travel to the capital of Uruguay, which city are you visiting?",
+    "option1": "Salto",
+    "option2": "Punta del Este",
+    "option3": "Montevideo",
+    "option4": "Paysandú",
+    "ans": 3,
+    "definition": "Montevideo is the coastal capital of Uruguay."
+  },
+  {
+    "question": "What is the capital city of Paraguay?",
+    "option1": "Ciudad del Este",
+    "option2": "Concepción",
+    "option3": "Encarnación",
+    "option4": "Asunción",
+    "ans": 4,
+    "definition": "Asunción sits along the Paraguay River and is the capital of Paraguay."
+  },
+  {
+    "question": "Which city serves as the capital of Guyana?",
+    "option1": "Georgetown",
+    "option2": "New Amsterdam",
+    "option3": "Paramaribo",
+    "option4": "Linden",
+    "ans": 1,
+    "definition": "Georgetown sits on the Atlantic coast and is the capital of Guyana."
+  },
+  {
+    "question": "If you travel to the capital of Suriname, which city are you visiting?",
+    "option1": "Lelydorp",
+    "option2": "Georgetown",
+    "option3": "Nieuw Nickerie",
+    "option4": "Paramaribo",
+    "ans": 4,
+    "definition": "Paramaribo is the capital of Suriname on the Suriname River."
+  },
+  {
+    "question": "What is the capital city of Australia?",
+    "option1": "Brisbane",
+    "option2": "Melbourne",
+    "option3": "Sydney",
+    "option4": "Canberra",
+    "ans": 4,
+    "definition": "Canberra was chosen as a compromise between Sydney and Melbourne to be Australia's capital."
+  },
+  {
+    "question": "Which city serves as the capital of New Zealand?",
+    "option1": "Auckland",
+    "option2": "Wellington",
+    "option3": "Queenstown",
+    "option4": "Christchurch",
+    "ans": 2,
+    "definition": "Wellington sits at the southern tip of the North Island and is New Zealand's capital."
+  },
+  {
+    "question": "If you travel to the capital of Fiji, which city are you visiting?",
+    "option1": "Nadi",
+    "option2": "Labasa",
+    "option3": "Suva",
+    "option4": "Lautoka",
+    "ans": 3,
+    "definition": "Suva on Viti Levu island is the capital of Fiji."
+  },
+  {
+    "question": "What is the capital city of Papua New Guinea?",
+    "option1": "Mount Hagen",
+    "option2": "Madang",
+    "option3": "Lae",
+    "option4": "Port Moresby",
+    "ans": 4,
+    "definition": "Port Moresby is the coastal capital of Papua New Guinea."
+  },
+  {
+    "question": "Which city serves as the capital of Samoa?",
+    "option1": "Suva",
+    "option2": "Apia",
+    "option3": "Nadi",
+    "option4": "Pago Pago",
+    "ans": 2,
+    "definition": "Apia on Upolu island is the capital of Samoa."
+  },
+  {
+    "question": "If you travel to the capital of Tonga, which city are you visiting?",
+    "option1": "Apia",
+    "option2": "Port Vila",
+    "option3": "Suva",
+    "option4": "Nuku'alofa",
+    "ans": 4,
+    "definition": "Nuku'alofa is the capital city of the Polynesian kingdom of Tonga."
+  },
+  {
+    "question": "Which country has Tokyo as its capital city?",
+    "option1": "Japan",
+    "option2": "South Korea",
+    "option3": "Tajikistan",
+    "option4": "Lebanon",
+    "ans": 1,
+    "definition": "Tokyo is Japan's bustling capital on Honshu Island."
+  },
+  {
+    "question": "Beijing is the capital city of which country?",
+    "option1": "China",
+    "option2": "Armenia",
+    "option3": "Tajikistan",
+    "option4": "Syria",
+    "ans": 1,
+    "definition": "Beijing is the capital of China and home to the Forbidden City."
+  },
+  {
+    "question": "Which country has New Delhi as its capital city?",
+    "option1": "Iran",
+    "option2": "Laos",
+    "option3": "India",
+    "option4": "Philippines",
+    "ans": 3,
+    "definition": "New Delhi is the capital of India, located within Delhi."
+  },
+  {
+    "question": "Islamabad is the capital city of which country?",
+    "option1": "Vietnam",
+    "option2": "United Arab Emirates",
+    "option3": "Pakistan",
+    "option4": "South Korea",
+    "ans": 3,
+    "definition": "Islamabad became Pakistan's capital in the 1960s and is known for its greenery."
+  },
+  {
+    "question": "Which country has Dhaka as its capital city?",
+    "option1": "Pakistan",
+    "option2": "Cambodia",
+    "option3": "Bangladesh",
+    "option4": "Qatar",
+    "ans": 3,
+    "definition": "Dhaka is the capital and largest city of Bangladesh."
+  },
+  {
+    "question": "Kabul is the capital city of which country?",
+    "option1": "Philippines",
+    "option2": "Afghanistan",
+    "option3": "South Korea",
+    "option4": "Bahrain",
+    "ans": 2,
+    "definition": "Kabul sits in a high mountain valley and is the capital of Afghanistan."
+  },
+  {
+    "question": "Which country has Tehran as its capital city?",
+    "option1": "Iran",
+    "option2": "Nepal",
+    "option3": "Bahrain",
+    "option4": "China",
+    "ans": 1,
+    "definition": "Tehran lies near the Alborz Mountains and is the capital of Iran."
+  },
+  {
+    "question": "Baghdad is the capital city of which country?",
+    "option1": "Vietnam",
+    "option2": "Nepal",
+    "option3": "Iraq",
+    "option4": "Tajikistan",
+    "ans": 3,
+    "definition": "Baghdad sits along the Tigris River and is the capital of Iraq."
+  },
+  {
+    "question": "Which country has Riyadh as its capital city?",
+    "option1": "Cambodia",
+    "option2": "Saudi Arabia",
+    "option3": "Maldives",
+    "option4": "Laos",
+    "ans": 2,
+    "definition": "Riyadh is the capital of Saudi Arabia, located in the center of the Arabian Peninsula."
+  },
+  {
+    "question": "Abu Dhabi is the capital city of which country?",
+    "option1": "United Arab Emirates",
+    "option2": "Georgia",
+    "option3": "Malaysia",
+    "option4": "Singapore",
+    "ans": 1,
+    "definition": "Abu Dhabi is the capital of the United Arab Emirates, while Dubai is its largest city."
+  },
+  {
+    "question": "Which country has Doha as its capital city?",
+    "option1": "Afghanistan",
+    "option2": "Bahrain",
+    "option3": "Lebanon",
+    "option4": "Qatar",
+    "ans": 4,
+    "definition": "Doha is the coastal capital of Qatar on the Persian Gulf."
+  },
+  {
+    "question": "Kuwait City is the capital city of which country?",
+    "option1": "Philippines",
+    "option2": "South Korea",
+    "option3": "Kuwait",
+    "option4": "Kazakhstan",
+    "ans": 3,
+    "definition": "Kuwait City is the capital of Kuwait, famous for the Kuwait Towers."
+  },
+  {
+    "question": "Which country has Muscat as its capital city?",
+    "option1": "Iraq",
+    "option2": "Kyrgyzstan",
+    "option3": "Oman",
+    "option4": "Japan",
+    "ans": 3,
+    "definition": "Muscat is the historic port capital of Oman."
+  },
+  {
+    "question": "Amman is the capital city of which country?",
+    "option1": "Bahrain",
+    "option2": "Jordan",
+    "option3": "Mongolia",
+    "option4": "Oman",
+    "ans": 2,
+    "definition": "Amman is the capital of Jordan, built across many hills."
+  },
+  {
+    "question": "Which country has Beirut as its capital city?",
+    "option1": "Bhutan",
+    "option2": "Lebanon",
+    "option3": "Jordan",
+    "option4": "South Korea",
+    "ans": 2,
+    "definition": "Beirut is the Mediterranean coastal capital of Lebanon."
+  },
+  {
+    "question": "Damascus is the capital city of which country?",
+    "option1": "Syria",
+    "option2": "Tajikistan",
+    "option3": "United Arab Emirates",
+    "option4": "Bhutan",
+    "ans": 1,
+    "definition": "Damascus is the capital of Syria and one of the oldest continuously inhabited cities."
+  },
+  {
+    "question": "Which country has Ankara as its capital city?",
+    "option1": "Iran",
+    "option2": "Pakistan",
+    "option3": "Turkey",
+    "option4": "Philippines",
+    "ans": 3,
+    "definition": "Ankara became the capital of Turkey in 1923, though Istanbul is larger."
+  },
+  {
+    "question": "Seoul is the capital city of which country?",
+    "option1": "Oman",
+    "option2": "Pakistan",
+    "option3": "South Korea",
+    "option4": "Jordan",
+    "ans": 3,
+    "definition": "Seoul is the capital of South Korea, blending ancient palaces with modern skyscrapers."
+  },
+  {
+    "question": "Which country has Pyongyang as its capital city?",
+    "option1": "North Korea",
+    "option2": "Armenia",
+    "option3": "Kyrgyzstan",
+    "option4": "Bhutan",
+    "ans": 1,
+    "definition": "Pyongyang is the capital city of North Korea."
+  },
+  {
+    "question": "Bangkok is the capital city of which country?",
+    "option1": "Iran",
+    "option2": "Vietnam",
+    "option3": "Afghanistan",
+    "option4": "Thailand",
+    "ans": 4,
+    "definition": "Bangkok is the capital of Thailand, known for its canals and ornate temples."
+  },
+  {
+    "question": "Which country has Hanoi as its capital city?",
+    "option1": "Vietnam",
+    "option2": "Laos",
+    "option3": "United Arab Emirates",
+    "option4": "Tajikistan",
+    "ans": 1,
+    "definition": "Hanoi is the capital of Vietnam in the northern part of the country."
+  },
+  {
+    "question": "Kuala Lumpur is the capital city of which country?",
+    "option1": "Malaysia",
+    "option2": "Nepal",
+    "option3": "Georgia",
+    "option4": "Saudi Arabia",
+    "ans": 1,
+    "definition": "Kuala Lumpur is the capital of Malaysia and home to the Petronas Twin Towers."
+  },
+  {
+    "question": "Which country has Manila as its capital city?",
+    "option1": "Philippines",
+    "option2": "Kazakhstan",
+    "option3": "Bahrain",
+    "option4": "Nepal",
+    "ans": 1,
+    "definition": "Manila is the capital of the Philippines on the island of Luzon."
+  },
+  {
+    "question": "Which country has Kathmandu as its capital city?",
+    "option1": "Nepal",
+    "option2": "Mongolia",
+    "option3": "Afghanistan",
+    "option4": "Japan",
+    "ans": 1,
+    "definition": "Kathmandu is the Himalayan valley capital of Nepal."
+  },
+  {
+    "question": "Thimphu is the capital city of which country?",
+    "option1": "Cambodia",
+    "option2": "Uzbekistan",
+    "option3": "Bhutan",
+    "option4": "Afghanistan",
+    "ans": 3,
+    "definition": "Thimphu is the mountain capital of Bhutan."
+  },
+  {
+    "question": "Which country has Malé as its capital city?",
+    "option1": "Iraq",
+    "option2": "Malaysia",
+    "option3": "Mongolia",
+    "option4": "Maldives",
+    "ans": 4,
+    "definition": "Malé is the island capital of the Maldives in the Indian Ocean."
+  },
+  {
+    "question": "Ulaanbaatar is the capital city of which country?",
+    "option1": "Pakistan",
+    "option2": "Bahrain",
+    "option3": "Mongolia",
+    "option4": "Maldives",
+    "ans": 3,
+    "definition": "Ulaanbaatar is the capital of Mongolia and the coldest capital city by average temperature."
+  },
+  {
+    "question": "Which country has Phnom Penh as its capital city?",
+    "option1": "Pakistan",
+    "option2": "Philippines",
+    "option3": "Bhutan",
+    "option4": "Cambodia",
+    "ans": 4,
+    "definition": "Phnom Penh is the capital of Cambodia where the Mekong and Tonlé Sap rivers meet."
+  },
+  {
+    "question": "Vientiane is the capital city of which country?",
+    "option1": "Philippines",
+    "option2": "China",
+    "option3": "Vietnam",
+    "option4": "Laos",
+    "ans": 4,
+    "definition": "Vientiane lies along the Mekong River and is the capital of Laos."
+  },
+  {
+    "question": "Which country has Astana as its capital city?",
+    "option1": "Singapore",
+    "option2": "Afghanistan",
+    "option3": "Kazakhstan",
+    "option4": "Turkey",
+    "ans": 3,
+    "definition": "Astana is the modern capital of Kazakhstan in Central Asia."
+  },
+  {
+    "question": "Tashkent is the capital city of which country?",
+    "option1": "Thailand",
+    "option2": "Brunei",
+    "option3": "Uzbekistan",
+    "option4": "Tajikistan",
+    "ans": 3,
+    "definition": "Tashkent is the capital of Uzbekistan along the historic Silk Road."
+  },
+  {
+    "question": "Which country has Baku as its capital city?",
+    "option1": "United Arab Emirates",
+    "option2": "Qatar",
+    "option3": "Nepal",
+    "option4": "Azerbaijan",
+    "ans": 4,
+    "definition": "Baku sits on the Caspian Sea and is the capital of Azerbaijan."
+  },
+  {
+    "question": "Tbilisi is the capital city of which country?",
+    "option1": "Afghanistan",
+    "option2": "Syria",
+    "option3": "Georgia",
+    "option4": "South Korea",
+    "ans": 3,
+    "definition": "Tbilisi is the capital of Georgia, known for its hilltop fortress and old town."
+  },
+  {
+    "question": "Which country has Yerevan as its capital city?",
+    "option1": "United Arab Emirates",
+    "option2": "Qatar",
+    "option3": "Armenia",
+    "option4": "Jordan",
+    "ans": 3,
+    "definition": "Yerevan is the capital of Armenia, nicknamed the 'Pink City' for its volcanic stone buildings."
+  },
+  {
+    "question": "Manama is the capital city of which country?",
+    "option1": "Singapore",
+    "option2": "Syria",
+    "option3": "Bahrain",
+    "option4": "Lebanon",
+    "ans": 3,
+    "definition": "Manama is the island capital of Bahrain in the Persian Gulf."
+  },
+  {
+    "question": "Which country has Bandar Seri Begawan as its capital city?",
+    "option1": "Laos",
+    "option2": "Kazakhstan",
+    "option3": "Iran",
+    "option4": "Brunei",
+    "ans": 4,
+    "definition": "Bandar Seri Begawan is the capital of Brunei on the island of Borneo."
+  },
+  {
+    "question": "Bishkek is the capital city of which country?",
+    "option1": "Bahrain",
+    "option2": "Afghanistan",
+    "option3": "Kyrgyzstan",
+    "option4": "Qatar",
+    "ans": 3,
+    "definition": "Bishkek sits near the Tian Shan mountains and is the capital of Kyrgyzstan."
+  },
+  {
+    "question": "Which country has Dushanbe as its capital city?",
+    "option1": "South Korea",
+    "option2": "Brunei",
+    "option3": "Tajikistan",
+    "option4": "Kyrgyzstan",
+    "ans": 3,
+    "definition": "Dushanbe is the capital city of Tajikistan in Central Asia."
+  },
+  {
+    "question": "Ashgabat is the capital city of which country?",
+    "option1": "Turkmenistan",
+    "option2": "India",
+    "option3": "Saudi Arabia",
+    "option4": "Iraq",
+    "ans": 1,
+    "definition": "Ashgabat is the capital of Turkmenistan, famous for its white marble buildings."
+  },
+  {
+    "question": "Which country has London as its capital city?",
+    "option1": "Iceland",
+    "option2": "United Kingdom",
+    "option3": "Spain",
+    "option4": "Poland",
+    "ans": 2,
+    "definition": "London sits on the River Thames and is the capital of the United Kingdom."
+  },
+  {
+    "question": "Paris is the capital city of which country?",
+    "option1": "Belgium",
+    "option2": "France",
+    "option3": "Spain",
+    "option4": "Greece",
+    "ans": 2,
+    "definition": "Paris is the capital of France, famous for the Eiffel Tower and Louvre Museum."
+  },
+  {
+    "question": "Which country has Berlin as its capital city?",
+    "option1": "United Kingdom",
+    "option2": "Germany",
+    "option3": "Bulgaria",
+    "option4": "Portugal",
+    "ans": 2,
+    "definition": "Berlin is the capital and largest city of Germany."
+  },
+  {
+    "question": "Rome is the capital city of which country?",
+    "option1": "Italy",
+    "option2": "Romania",
+    "option3": "Belgium",
+    "option4": "Finland",
+    "ans": 1,
+    "definition": "Rome is the capital of Italy, nicknamed the 'Eternal City' for its ancient history."
+  },
+  {
+    "question": "Which country has Madrid as its capital city?",
+    "option1": "Germany",
+    "option2": "Ukraine",
+    "option3": "Spain",
+    "option4": "Iceland",
+    "ans": 3,
+    "definition": "Madrid lies in the center of Spain and is its capital city."
+  },
+  {
+    "question": "Lisbon is the capital city of which country?",
+    "option1": "Portugal",
+    "option2": "Denmark",
+    "option3": "Germany",
+    "option4": "Netherlands",
+    "ans": 1,
+    "definition": "Lisbon is the hilly coastal capital of Portugal on the Atlantic Ocean."
+  },
+  {
+    "question": "Which country has Amsterdam as its capital city?",
+    "option1": "Norway",
+    "option2": "Malta",
+    "option3": "Bulgaria",
+    "option4": "Netherlands",
+    "ans": 4,
+    "definition": "Amsterdam is the official capital of the Netherlands, famous for its canals."
+  },
+  {
+    "question": "Brussels is the capital city of which country?",
+    "option1": "Denmark",
+    "option2": "Bulgaria",
+    "option3": "Romania",
+    "option4": "Belgium",
+    "ans": 4,
+    "definition": "Brussels is the capital of Belgium and headquarters of the European Union."
+  },
+  {
+    "question": "Which country has Vienna as its capital city?",
+    "option1": "Bosnia and Herzegovina",
+    "option2": "Belarus",
+    "option3": "Austria",
+    "option4": "Albania",
+    "ans": 3,
+    "definition": "Vienna lies on the Danube River and is the capital of Austria."
+  },
+  {
+    "question": "Warsaw is the capital city of which country?",
+    "option1": "United Kingdom",
+    "option2": "Greece",
+    "option3": "Serbia",
+    "option4": "Poland",
+    "ans": 4,
+    "definition": "Warsaw sits on the Vistula River and is the capital of Poland."
+  },
+  {
+    "question": "Which country has Prague as its capital city?",
+    "option1": "Hungary",
+    "option2": "Netherlands",
+    "option3": "Belgium",
+    "option4": "Czechia",
+    "ans": 4,
+    "definition": "Prague is the capital of Czechia, nicknamed the 'City of a Hundred Spires'."
+  },
+  {
+    "question": "Budapest is the capital city of which country?",
+    "option1": "United Kingdom",
+    "option2": "Hungary",
+    "option3": "Poland",
+    "option4": "Albania",
+    "ans": 2,
+    "definition": "Budapest was formed by uniting Buda and Pest across the Danube River and is Hungary's capital."
+  },
+  {
+    "question": "Which country has Athens as its capital city?",
+    "option1": "Slovakia",
+    "option2": "Poland",
+    "option3": "Spain",
+    "option4": "Greece",
+    "ans": 4,
+    "definition": "Athens is the capital of Greece and home to the ancient Acropolis."
+  },
+  {
+    "question": "Stockholm is the capital city of which country?",
+    "option1": "Sweden",
+    "option2": "Serbia",
+    "option3": "Germany",
+    "option4": "Netherlands",
+    "ans": 1,
+    "definition": "Stockholm is the capital of Sweden, built across 14 islands."
+  },
+  {
+    "question": "Which country has Oslo as its capital city?",
+    "option1": "Finland",
+    "option2": "Albania",
+    "option3": "Norway",
+    "option4": "Russia",
+    "ans": 3,
+    "definition": "Oslo sits at the head of a fjord and is the capital of Norway."
+  },
+  {
+    "question": "Copenhagen is the capital city of which country?",
+    "option1": "Croatia",
+    "option2": "Czechia",
+    "option3": "Denmark",
+    "option4": "United Kingdom",
+    "ans": 3,
+    "definition": "Copenhagen is the capital of Denmark, famous for Nyhavn harbor and bicycles."
+  },
+  {
+    "question": "Which country has Helsinki as its capital city?",
+    "option1": "Bulgaria",
+    "option2": "Finland",
+    "option3": "Poland",
+    "option4": "Luxembourg",
+    "ans": 2,
+    "definition": "Helsinki sits on the Gulf of Finland and is the capital of Finland."
+  },
+  {
+    "question": "Reykjavik is the capital city of which country?",
+    "option1": "Austria",
+    "option2": "Iceland",
+    "option3": "Latvia",
+    "option4": "Lithuania",
+    "ans": 2,
+    "definition": "Reykjavik is the capital of Iceland and the world's northernmost capital of a sovereign nation."
+  },
+  {
+    "question": "Which country has Dublin as its capital city?",
+    "option1": "Finland",
+    "option2": "Czechia",
+    "option3": "Slovenia",
+    "option4": "Ireland",
+    "ans": 4,
+    "definition": "Dublin is the capital of Ireland, located at the mouth of the River Liffey."
+  },
+  {
+    "question": "Kyiv is the capital city of which country?",
+    "option1": "Belarus",
+    "option2": "Netherlands",
+    "option3": "Ukraine",
+    "option4": "Spain",
+    "ans": 3,
+    "definition": "Kyiv sits along the Dnieper River and is the capital of Ukraine."
+  },
+  {
+    "question": "Which country has Moscow as its capital city?",
+    "option1": "Russia",
+    "option2": "Sweden",
+    "option3": "Netherlands",
+    "option4": "Slovenia",
+    "ans": 1,
+    "definition": "Moscow is the capital of Russia and home to the Kremlin and Red Square."
+  },
+  {
+    "question": "Bucharest is the capital city of which country?",
+    "option1": "Romania",
+    "option2": "Bulgaria",
+    "option3": "United Kingdom",
+    "option4": "Belarus",
+    "ans": 1,
+    "definition": "Bucharest is the capital and largest city of Romania."
+  },
+  {
+    "question": "Which country has Sofia as its capital city?",
+    "option1": "United Kingdom",
+    "option2": "Luxembourg",
+    "option3": "Moldova",
+    "option4": "Bulgaria",
+    "ans": 4,
+    "definition": "Sofia lies near Vitosha Mountain and is the capital of Bulgaria."
+  },
+  {
+    "question": "Zagreb is the capital city of which country?",
+    "option1": "Spain",
+    "option2": "Croatia",
+    "option3": "Cyprus",
+    "option4": "Poland",
+    "ans": 2,
+    "definition": "Zagreb is the capital of Croatia in the northwest of the country."
+  },
+  {
+    "question": "Which country has Belgrade as its capital city?",
+    "option1": "Serbia",
+    "option2": "Austria",
+    "option3": "Ireland",
+    "option4": "Greece",
+    "ans": 1,
+    "definition": "Belgrade sits where the Sava and Danube rivers meet and is the capital of Serbia."
+  },
+  {
+    "question": "Bratislava is the capital city of which country?",
+    "option1": "Moldova",
+    "option2": "Romania",
+    "option3": "Bulgaria",
+    "option4": "Slovakia",
+    "ans": 4,
+    "definition": "Bratislava sits on the Danube River and is the capital of Slovakia."
+  },
+  {
+    "question": "Which country has Ljubljana as its capital city?",
+    "option1": "Slovakia",
+    "option2": "Slovenia",
+    "option3": "Sweden",
+    "option4": "Austria",
+    "ans": 2,
+    "definition": "Ljubljana is the capital of Slovenia, known for its dragon bridge."
+  },
+  {
+    "question": "Tallinn is the capital city of which country?",
+    "option1": "Latvia",
+    "option2": "United Kingdom",
+    "option3": "Estonia",
+    "option4": "Romania",
+    "ans": 3,
+    "definition": "Tallinn sits on the Baltic Sea and is the capital of Estonia."
+  },
+  {
+    "question": "Which country has Riga as its capital city?",
+    "option1": "Slovenia",
+    "option2": "Denmark",
+    "option3": "Latvia",
+    "option4": "Bosnia and Herzegovina",
+    "ans": 3,
+    "definition": "Riga is the capital of Latvia and the largest city in the Baltic states."
+  },
+  {
+    "question": "Vilnius is the capital city of which country?",
+    "option1": "Luxembourg",
+    "option2": "Netherlands",
+    "option3": "Lithuania",
+    "option4": "Italy",
+    "ans": 3,
+    "definition": "Vilnius is the capital city of Lithuania."
+  },
+  {
+    "question": "Which country has Tirana as its capital city?",
+    "option1": "Albania",
+    "option2": "Malta",
+    "option3": "North Macedonia",
+    "option4": "Denmark",
+    "ans": 1,
+    "definition": "Tirana is the colorful capital of Albania."
+  },
+  {
+    "question": "Sarajevo is the capital city of which country?",
+    "option1": "Iceland",
+    "option2": "Lithuania",
+    "option3": "Bosnia and Herzegovina",
+    "option4": "Hungary",
+    "ans": 3,
+    "definition": "Sarajevo sits in a mountain valley and is the capital of Bosnia and Herzegovina."
+  },
+  {
+    "question": "Which country has Skopje as its capital city?",
+    "option1": "United Kingdom",
+    "option2": "North Macedonia",
+    "option3": "Lithuania",
+    "option4": "Moldova",
+    "ans": 2,
+    "definition": "Skopje is the capital of North Macedonia on the Vardar River."
+  },
+  {
+    "question": "Chișinău is the capital city of which country?",
+    "option1": "Moldova",
+    "option2": "Croatia",
+    "option3": "Iceland",
+    "option4": "Denmark",
+    "ans": 1,
+    "definition": "Chișinău is the capital and largest city of Moldova."
+  },
+  {
+    "question": "Which country has Minsk as its capital city?",
+    "option1": "Belgium",
+    "option2": "Malta",
+    "option3": "Belarus",
+    "option4": "Russia",
+    "ans": 3,
+    "definition": "Minsk is the capital city of Belarus."
+  },
+  {
+    "question": "Luxembourg City is the capital city of which country?",
+    "option1": "Portugal",
+    "option2": "Luxembourg",
+    "option3": "Finland",
+    "option4": "Cyprus",
+    "ans": 2,
+    "definition": "Luxembourg City is the historic fortified capital of Luxembourg."
+  },
+  {
+    "question": "Which country has Valletta as its capital city?",
+    "option1": "Bulgaria",
+    "option2": "Croatia",
+    "option3": "Malta",
+    "option4": "Slovakia",
+    "ans": 3,
+    "definition": "Valletta is the sunny Mediterranean capital of the island nation of Malta."
+  },
+  {
+    "question": "Nicosia is the capital city of which country?",
+    "option1": "Portugal",
+    "option2": "Cyprus",
+    "option3": "Albania",
+    "option4": "Czechia",
+    "ans": 2,
+    "definition": "Nicosia is the capital city of Cyprus."
+  },
+  {
+    "question": "Which country has Cairo as its capital city?",
+    "option1": "Egypt",
+    "option2": "Mauritius",
+    "option3": "Rwanda",
+    "option4": "Morocco",
+    "ans": 1,
+    "definition": "Cairo sits near the Nile Delta and Giza Pyramids and is the capital of Egypt."
+  },
+  {
+    "question": "Rabat is the capital city of which country?",
+    "option1": "Namibia",
+    "option2": "Chad",
+    "option3": "Nigeria",
+    "option4": "Morocco",
+    "ans": 4,
+    "definition": "Rabat is the capital of Morocco, while Casablanca is its largest city."
+  },
+  {
+    "question": "Which country has Algiers as its capital city?",
+    "option1": "Angola",
+    "option2": "Zimbabwe",
+    "option3": "Algeria",
+    "option4": "Madagascar",
+    "ans": 3,
+    "definition": "Algiers sits on the Mediterranean coast and is the capital of Algeria."
+  },
+  {
+    "question": "Tunis is the capital city of which country?",
+    "option1": "Nigeria",
+    "option2": "Tunisia",
+    "option3": "Angola",
+    "option4": "Zambia",
+    "ans": 2,
+    "definition": "Tunis is the capital of Tunisia in North Africa."
+  },
+  {
+    "question": "Which country has Tripoli as its capital city?",
+    "option1": "Niger",
+    "option2": "Libya",
+    "option3": "Egypt",
+    "option4": "Mauritania",
+    "ans": 2,
+    "definition": "Tripoli is the coastal capital of Libya."
+  },
+  {
+    "question": "Khartoum is the capital city of which country?",
+    "option1": "Egypt",
+    "option2": "Sudan",
+    "option3": "Somalia",
+    "option4": "Mozambique",
+    "ans": 2,
+    "definition": "Khartoum sits where the Blue Nile and White Nile meet and is Sudan's capital."
+  },
+  {
+    "question": "Which country has Addis Ababa as its capital city?",
+    "option1": "Rwanda",
+    "option2": "Namibia",
+    "option3": "Kenya",
+    "option4": "Ethiopia",
+    "ans": 4,
+    "definition": "Addis Ababa sits high in the Ethiopian Highlands and is the capital of Ethiopia."
+  },
+  {
+    "question": "Nairobi is the capital city of which country?",
+    "option1": "Cameroon",
+    "option2": "Zimbabwe",
+    "option3": "Kenya",
+    "option4": "Mozambique",
+    "ans": 3,
+    "definition": "Nairobi is the capital of Kenya and even has a national park inside city limits."
+  },
+  {
+    "question": "Which country has Dodoma as its capital city?",
+    "option1": "Morocco",
+    "option2": "Madagascar",
+    "option3": "Tanzania",
+    "option4": "Zambia",
+    "ans": 3,
+    "definition": "Dodoma is the official capital of Tanzania, though Dar es Salaam is larger."
+  },
+  {
+    "question": "Kampala is the capital city of which country?",
+    "option1": "Uganda",
+    "option2": "Tanzania",
+    "option3": "Senegal",
+    "option4": "Angola",
+    "ans": 1,
+    "definition": "Kampala sits near Lake Victoria and is the capital of Uganda."
+  },
+  {
+    "question": "Which country has Abuja as its capital city?",
+    "option1": "Tanzania",
+    "option2": "Nigeria",
+    "option3": "Morocco",
+    "option4": "Ethiopia",
+    "ans": 2,
+    "definition": "Abuja became Nigeria's planned capital in 1991, replacing Lagos."
+  },
+  {
+    "question": "Accra is the capital city of which country?",
+    "option1": "Angola",
+    "option2": "Chad",
+    "option3": "Ghana",
+    "option4": "Tanzania",
+    "ans": 3,
+    "definition": "Accra lies on the Atlantic coast and is the capital of Ghana."
+  },
+  {
+    "question": "Which country has Dakar as its capital city?",
+    "option1": "Senegal",
+    "option2": "Mauritania",
+    "option3": "Somalia",
+    "option4": "Mauritius",
+    "ans": 1,
+    "definition": "Dakar sits on a peninsula on Africa's westernmost tip and is Senegal's capital."
+  },
+  {
+    "question": "Bamako is the capital city of which country?",
+    "option1": "Mali",
+    "option2": "Senegal",
+    "option3": "Kenya",
+    "option4": "Algeria",
+    "ans": 1,
+    "definition": "Bamako sits on the Niger River and is the capital of Mali."
+  },
+  {
+    "question": "Which country has Niamey as its capital city?",
+    "option1": "Uganda",
+    "option2": "Tunisia",
+    "option3": "Niger",
+    "option4": "Seychelles",
+    "ans": 3,
+    "definition": "Niamey sits along the Niger River and is the capital of Niger."
+  },
+  {
+    "question": "Yaoundé is the capital city of which country?",
+    "option1": "Cameroon",
+    "option2": "Chad",
+    "option3": "Morocco",
+    "option4": "Mauritania",
+    "ans": 1,
+    "definition": "Yaoundé is the capital of Cameroon, while Douala is its main port."
+  },
+  {
+    "question": "Which country has Luanda as its capital city?",
+    "option1": "Mauritius",
+    "option2": "Democratic Republic of the Congo",
+    "option3": "Angola",
+    "option4": "Tunisia",
+    "ans": 3,
+    "definition": "Luanda is the Atlantic port capital of Angola."
+  },
+  {
+    "question": "Lusaka is the capital city of which country?",
+    "option1": "Rwanda",
+    "option2": "Zambia",
+    "option3": "Senegal",
+    "option4": "Seychelles",
+    "ans": 2,
+    "definition": "Lusaka is the capital and largest city of Zambia."
+  },
+  {
+    "question": "Which country has Harare as its capital city?",
+    "option1": "Zimbabwe",
+    "option2": "Chad",
+    "option3": "Democratic Republic of the Congo",
+    "option4": "Zambia",
+    "ans": 1,
+    "definition": "Harare is the capital city of Zimbabwe."
+  },
+  {
+    "question": "Gaborone is the capital city of which country?",
+    "option1": "Chad",
+    "option2": "Rwanda",
+    "option3": "Mauritania",
+    "option4": "Botswana",
+    "ans": 4,
+    "definition": "Gaborone is the capital of Botswana in southern Africa."
+  },
+  {
+    "question": "Which country has Windhoek as its capital city?",
+    "option1": "Sudan",
+    "option2": "Egypt",
+    "option3": "Ghana",
+    "option4": "Namibia",
+    "ans": 4,
+    "definition": "Windhoek sits in a highland basin and is the capital of Namibia."
+  },
+  {
+    "question": "Maputo is the capital city of which country?",
+    "option1": "Mozambique",
+    "option2": "Somalia",
+    "option3": "Namibia",
+    "option4": "Morocco",
+    "ans": 1,
+    "definition": "Maputo is the Indian Ocean port capital of Mozambique."
+  },
+  {
+    "question": "Which country has Antananarivo as its capital city?",
+    "option1": "Kenya",
+    "option2": "Madagascar",
+    "option3": "Nigeria",
+    "option4": "Rwanda",
+    "ans": 2,
+    "definition": "Antananarivo sits in the central highlands and is the capital of Madagascar."
+  },
+  {
+    "question": "Kigali is the capital city of which country?",
+    "option1": "Cameroon",
+    "option2": "Namibia",
+    "option3": "Rwanda",
+    "option4": "Somalia",
+    "ans": 3,
+    "definition": "Kigali is the clean, hilly capital city of Rwanda."
+  },
+  {
+    "question": "Which country has Mogadishu as its capital city?",
+    "option1": "Somalia",
+    "option2": "Rwanda",
+    "option3": "Kenya",
+    "option4": "Seychelles",
+    "ans": 1,
+    "definition": "Mogadishu is the Indian Ocean coastal capital of Somalia."
+  },
+  {
+    "question": "Kinshasa is the capital city of which country?",
+    "option1": "Sudan",
+    "option2": "Egypt",
+    "option3": "Mauritania",
+    "option4": "Democratic Republic of the Congo",
+    "ans": 4,
+    "definition": "Kinshasa sits on the Congo River and is the capital of the Democratic Republic of the Congo."
+  },
+  {
+    "question": "Which country has N'Djamena as its capital city?",
+    "option1": "Morocco",
+    "option2": "Chad",
+    "option3": "Zambia",
+    "option4": "Mali",
+    "ans": 2,
+    "definition": "N'Djamena is the capital city of Chad in Central Africa."
+  },
+  {
+    "question": "Nouakchott is the capital city of which country?",
+    "option1": "Uganda",
+    "option2": "Mauritania",
+    "option3": "Rwanda",
+    "option4": "Namibia",
+    "ans": 2,
+    "definition": "Nouakchott sits on the Atlantic coast and is the capital of Mauritania."
+  },
+  {
+    "question": "Which country has Port Louis as its capital city?",
+    "option1": "Mauritius",
+    "option2": "Senegal",
+    "option3": "Cameroon",
+    "option4": "Botswana",
+    "ans": 1,
+    "definition": "Port Louis is the capital of the island nation of Mauritius."
+  },
+  {
+    "question": "Victoria is the capital city of which country?",
+    "option1": "Seychelles",
+    "option2": "Tunisia",
+    "option3": "Somalia",
+    "option4": "Rwanda",
+    "ans": 1,
+    "definition": "Victoria is one of the world's smallest capitals and the capital of Seychelles."
+  },
+  {
+    "question": "Which country has Washington, D.C. as its capital city?",
+    "option1": "Jamaica",
+    "option2": "Costa Rica",
+    "option3": "United States",
+    "option4": "Nicaragua",
+    "ans": 3,
+    "definition": "Washington, D.C. is the capital of the United States, named after George Washington."
+  },
+  {
+    "question": "Ottawa is the capital city of which country?",
+    "option1": "Costa Rica",
+    "option2": "Panama",
+    "option3": "Barbados",
+    "option4": "Canada",
+    "ans": 4,
+    "definition": "Ottawa in Ontario is the capital of Canada, famous for the Rideau Canal."
+  },
+  {
+    "question": "Which country has Mexico City as its capital city?",
+    "option1": "Haiti",
+    "option2": "Bahamas",
+    "option3": "Honduras",
+    "option4": "Mexico",
+    "ans": 4,
+    "definition": "Mexico City sits in a high valley and is the capital of Mexico."
+  },
+  {
+    "question": "Havana is the capital city of which country?",
+    "option1": "Dominican Republic",
+    "option2": "Honduras",
+    "option3": "Costa Rica",
+    "option4": "Cuba",
+    "ans": 4,
+    "definition": "Havana is the colorful Caribbean capital of Cuba."
+  },
+  {
+    "question": "Which country has Kingston as its capital city?",
+    "option1": "Barbados",
+    "option2": "Jamaica",
+    "option3": "Bahamas",
+    "option4": "Canada",
+    "ans": 2,
+    "definition": "Kingston sits on a natural harbor and is the capital of Jamaica."
+  },
+  {
+    "question": "Nassau is the capital city of which country?",
+    "option1": "Nicaragua",
+    "option2": "Trinidad and Tobago",
+    "option3": "Bahamas",
+    "option4": "El Salvador",
+    "ans": 3,
+    "definition": "Nassau on New Providence Island is the capital of the Bahamas."
+  },
+  {
+    "question": "Which country has Santo Domingo as its capital city?",
+    "option1": "Dominican Republic",
+    "option2": "Barbados",
+    "option3": "Haiti",
+    "option4": "Nicaragua",
+    "ans": 1,
+    "definition": "Santo Domingo is the capital of the Dominican Republic and the oldest European-founded city in the Americas."
+  },
+  {
+    "question": "Port-au-Prince is the capital city of which country?",
+    "option1": "El Salvador",
+    "option2": "Bahamas",
+    "option3": "Haiti",
+    "option4": "Honduras",
+    "ans": 3,
+    "definition": "Port-au-Prince is the capital city of Haiti."
+  },
+  {
+    "question": "Which country has Guatemala City as its capital city?",
+    "option1": "Guatemala",
+    "option2": "Bahamas",
+    "option3": "Dominican Republic",
+    "option4": "Cuba",
+    "ans": 1,
+    "definition": "Guatemala City is the capital and largest city of Guatemala."
+  },
+  {
+    "question": "San José is the capital city of which country?",
+    "option1": "United States",
+    "option2": "Costa Rica",
+    "option3": "Honduras",
+    "option4": "Panama",
+    "ans": 2,
+    "definition": "San José sits in the Central Valley and is the capital of Costa Rica."
+  }
+]

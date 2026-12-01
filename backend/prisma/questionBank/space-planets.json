@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which planet is closest to the Sun?",
+    "option1": "Mercury",
+    "option2": "Mars",
+    "option3": "Venus",
+    "option4": "Earth",
+    "ans": 1,
+    "definition": "Mercury orbits closer to the Sun than any other planet, completing one trip around it in just 88 Earth days."
+  },
+  {
+    "question": "Which planet is the farthest known planet from the Sun?",
+    "option1": "Jupiter",
+    "option2": "Uranus",
+    "option3": "Neptune",
+    "option4": "Saturn",
+    "ans": 3,
+    "definition": "Neptune is the eighth and farthest major planet from the Sun, orbiting more than 4.5 billion kilometers away."
+  },
+  {
+    "question": "Which planet spins almost completely on its side?",
+    "option1": "Uranus",
+    "option2": "Saturn",
+    "option3": "Mars",
+    "option4": "Neptune",
+    "ans": 1,
+    "definition": "Uranus has an extreme tilt of about 98 degrees, making it look like it rolls around the Sun on its side."
+  },
+  {
+    "question": "Which planet has a giant storm called the Great Red Spot?",
+    "option1": "Mars",
+    "option2": "Neptune",
+    "option3": "Jupiter",
+    "option4": "Saturn",
+    "ans": 3,
+    "definition": "Jupiter's Great Red Spot is a huge swirling storm larger than Earth that has been raging for hundreds of years."
+  },
+  {
+    "question": "What is the name of Earth's natural satellite?",
+    "option1": "Titan",
+    "option2": "Europa",
+    "option3": "The Moon",
+    "option4": "Phobos",
+    "ans": 3,
+    "definition": "The Moon is Earth's only natural satellite and orbits our planet roughly once every 27 to 29 days."
+  },
+  {
+    "question": "Which galaxy do Earth and our solar system belong to?",
+    "option1": "The Milky Way",
+    "option2": "Andromeda",
+    "option3": "Sombrero",
+    "option4": "Whirlpool",
+    "ans": 1,
+    "definition": "Our solar system is located inside the Milky Way, a huge barred spiral galaxy containing billions of stars."
+  },
+  {
+    "question": "How long does it take Earth to complete one orbit around the Sun?",
+    "option1": "About 10 years",
+    "option2": "About 30 days",
+    "option3": "About 24 hours",
+    "option4": "About 365 days (one year)",
+    "ans": 4,
+    "definition": "Earth takes about 365.25 days to travel once around the Sun, which is why we add an extra day every leap year."
+  },
+  {
+    "question": "How long does it take Earth to spin once on its axis?",
+    "option1": "About 7 days",
+    "option2": "About 12 hours",
+    "option3": "About 365 days",
+    "option4": "About 24 hours (one day)",
+    "ans": 4,
+    "definition": "One full rotation of Earth on its axis takes about 24 hours, giving us daytime and nighttime."
+  },
+  {
+    "question": "Who was the first human to walk on the Moon?",
+    "option1": "Sally Ride",
+    "option2": "Yuri Gagarin",
+    "option3": "Neil Armstrong",
+    "option4": "Buzz Aldrin",
+    "ans": 3,
+    "definition": "American astronaut Neil Armstrong stepped onto the Moon on July 20, 1969, during the Apollo 11 mission."
+  },
+  {
+    "question": "Who was the first human to travel into space?",
+    "option1": "John Glenn",
+    "option2": "Yuri Gagarin",
+    "option3": "Neil Armstrong",
+    "option4": "Alan Shepard",
+    "ans": 2,
+    "definition": "Soviet cosmonaut Yuri Gagarin became the first person in space on April 12, 1961, aboard Vostok 1."
+  },
+  {
+    "question": "Who was the first woman to travel into space?",
+    "option1": "Sally Ride",
+    "option2": "Peggy Whitson",
+    "option3": "Mae Jemison",
+    "option4": "Valentina Tereshkova",
+    "ans": 4,
+    "definition": "Valentina Tereshkova orbited Earth 48 times aboard Vostok 6 in June 1963, becoming the first woman in space."
+  },
+  {
+    "question": "Who was the first American woman to fly in space?",
+    "option1": "Valentina Tereshkova",
+    "option2": "Christa McAuliffe",
+    "option3": "Sally Ride",
+    "option4": "Sunita Williams",
+    "ans": 3,
+    "definition": "Astronaut Sally Ride flew aboard the Space Shuttle Challenger in 1983, becoming the first American woman in space."
+  },
+  {
+    "question": "What was the name of the mission that first landed humans on the Moon?",
+    "option1": "Voyager 1",
+    "option2": "Apollo 13",
+    "option3": "Gemini 4",
+    "option4": "Apollo 11",
+    "ans": 4,
+    "definition": "NASA's Apollo 11 mission successfully landed Neil Armstrong and Buzz Aldrin on the Moon in July 1969."
+  },
+  {
+    "question": "What was the first artificial satellite ever launched into space?",
+    "option1": "Voyager 2",
+    "option2": "Hubble",
+    "option3": "Sputnik 1",
+    "option4": "Explorer 1",
+    "ans": 3,
+    "definition": "Launched in October 1957, Sputnik 1 was a metal sphere with four radio antennas and the first human-made satellite."
+  },
+  {
+    "question": "What does ISS stand for in space exploration?",
+    "option1": "Internal Solar System",
+    "option2": "Interstellar Star Ship",
+    "option3": "International Sun Satellite",
+    "option4": "International Space Station",
+    "ans": 4,
+    "definition": "The International Space Station is a giant orbiting laboratory where astronauts from many countries live and work."
+  },
+  {
+    "question": "Which force keeps the planets in orbit around the Sun?",
+    "option1": "Friction",
+    "option2": "Gravity",
+    "option3": "Magnetism",
+    "option4": "Static electricity",
+    "ans": 2,
+    "definition": "The Sun's strong gravitational pull keeps all the planets moving in curved orbits around it."
+  },
+  {
+    "question": "What is a dwarf planet located in the asteroid belt between Mars and Jupiter?",
+    "option1": "Haumea",
+    "option2": "Eris",
+    "option3": "Ceres",
+    "option4": "Pluto",
+    "ans": 3,
+    "definition": "Ceres is the largest object in the main asteroid belt and the only dwarf planet in the inner solar system."
+  },
+  {
+    "question": "In 2006, Pluto was reclassified as what kind of object?",
+    "option1": "A dwarf planet",
+    "option2": "A comet",
+    "option3": "A moon",
+    "option4": "An asteroid",
+    "ans": 1,
+    "definition": "Astronomers classified Pluto as a dwarf planet because it shares its orbital neighborhood with other icy Kuiper Belt objects."
+  },
+  {
+    "question": "Where is the main asteroid belt located?",
+    "option1": "Between Saturn and Uranus",
+    "option2": "Between Earth and Venus",
+    "option3": "Between Mars and Jupiter",
+    "option4": "Inside the Sun",
+    "ans": 3,
+    "definition": "Most asteroids in our solar system orbit the Sun in a wide ring between Mars and Jupiter called the asteroid belt."
+  },
+  {
+    "question": "What are comets mostly made of?",
+    "option1": "Molten lava",
+    "option2": "Ice, dust, and rock",
+    "option3": "Pure oxygen gas",
+    "option4": "Liquid iron and gold",
+    "ans": 2,
+    "definition": "Comets are like dirty snowballs made of frozen gases, water ice, dust, and rock that glow when they near the Sun."
+  },
+  {
+    "question": "What causes a comet's tail to glow and stretch away from the Sun?",
+    "option1": "Earth's gravity",
+    "option2": "Moonlight",
+    "option3": "Ocean tides",
+    "option4": "Solar heat and solar wind",
+    "ans": 4,
+    "definition": "As a comet approaches the Sun, ice turns into gas and dust, which the Sun's radiation and solar wind push into a tail."
+  },
+  {
+    "question": "What do we call a space rock that survives falling through the atmosphere and lands on Earth?",
+    "option1": "A meteorite",
+    "option2": "A nebula",
+    "option3": "A pulsar",
+    "option4": "A meteoroid",
+    "ans": 1,
+    "definition": "When a meteoroid passes through the atmosphere and actually hits the ground, scientists call it a meteorite."
+  },
+  {
+    "question": "What is the Sun mostly made of?",
+    "option1": "Liquid mercury",
+    "option2": "Solid rock and iron",
+    "option3": "Frozen water and ice",
+    "option4": "Hydrogen and helium gases",
+    "ans": 4,
+    "definition": "The Sun is a huge ball of hot glowing plasma made mainly of hydrogen (about 70%) and helium (about 28%)."
+  },
+  {
+    "question": "How does the Sun produce its light and heat?",
+    "option1": "Reflecting moonlight",
+    "option2": "Nuclear fusion",
+    "option3": "Lightning storms",
+    "option4": "Burning coal",
+    "ans": 2,
+    "definition": "Deep inside the Sun's core, immense pressure and heat fuse hydrogen atoms into helium, releasing enormous energy."
+  },
+  {
+    "question": "About how long does it take light from the Sun to reach Earth?",
+    "option1": "About 8 seconds",
+    "option2": "About 8 minutes",
+    "option3": "About 8 days",
+    "option4": "About 8 hours",
+    "ans": 2,
+    "definition": "Sunlight travels at 300,000 kilometers per second and still takes roughly 8 minutes and 20 seconds to reach Earth."
+  },
+  {
+    "question": "Which star is the closest star to Earth after the Sun?",
+    "option1": "Proxima Centauri",
+    "option2": "Sirius",
+    "option3": "Polaris",
+    "option4": "Betelgeuse",
+    "ans": 1,
+    "definition": "Proxima Centauri is our Sun's nearest stellar neighbor, located a little over 4 light-years away."
+  },
+  {
+    "question": "What is a light-year a measurement of?",
+    "option1": "Weight",
+    "option2": "Distance",
+    "option3": "Temperature",
+    "option4": "Time",
+    "ans": 2,
+    "definition": "A light-year measures how far light travels in one year—about 9.46 trillion kilometers!"
+  },
+  {
+    "question": "Which star is known as the North Star because it stays almost directly above Earth's North Pole?",
+    "option1": "Rigel",
+    "option2": "Sirius",
+    "option3": "Polaris",
+    "option4": "Vega",
+    "ans": 3,
+    "definition": "Polaris sits very close to the sky's north pole, so travelers have used it for centuries to find north."
+  },
+  {
+    "question": "Which star is the brightest star in Earth's night sky?",
+    "option1": "Sirius",
+    "option2": "Proxima Centauri",
+    "option3": "Altair",
+    "option4": "Polaris",
+    "ans": 1,
+    "definition": "Sirius, also called the Dog Star in Canis Major, shines brighter than any other star in the night sky."
+  },
+  {
+    "question": "What is a constellation?",
+    "option1": "A pattern of stars in the sky",
+    "option2": "A ring around a planet",
+    "option3": "A baby moon",
+    "option4": "A type of space telescope",
+    "ans": 1,
+    "definition": "A constellation is a group of stars that forms an imaginary picture or pattern from our view on Earth."
+  },
+  {
+    "question": "What famous star pattern shaped like a spoon is part of Ursa Major?",
+    "option1": "The Southern Cross",
+    "option2": "The Big Dipper",
+    "option3": "Cassiopeia",
+    "option4": "Orion's Belt",
+    "ans": 2,
+    "definition": "The Big Dipper is a famous asterism of seven bright stars inside the larger constellation Ursa Major, the Great Bear."
+  },
+  {
+    "question": "Which constellation is famous for the three bright stars in a row forming a hunter's belt?",
+    "option1": "Leo",
+    "option2": "Scorpius",
+    "option3": "Taurus",
+    "option4": "Orion",
+    "ans": 4,
+    "definition": "Orion the Hunter features three bright stars lined up neatly in the middle, known as Orion's Belt."
+  },
+  {
+    "question": "Which famous space telescope launched in 1990 orbits Earth and takes deep-space photos?",
+    "option1": "Voyager 1",
+    "option2": "Hubble Space Telescope",
+    "option3": "Apollo 11",
+    "option4": "Sputnik 1",
+    "ans": 2,
+    "definition": "The Hubble Space Telescope has orbited above Earth's blurry atmosphere since 1990, capturing iconic images of galaxies and nebulae."
+  },
+  {
+    "question": "Which powerful infrared space telescope launched in 2021 looks deep into the early universe?",
+    "option1": "Cassini",
+    "option2": "James Webb Space Telescope",
+    "option3": "Pioneer 10",
+    "option4": "Apollo Lunar Module",
+    "ans": 2,
+    "definition": "The James Webb Space Telescope uses a giant gold-coated mirror to study distant galaxies, stars, and exoplanets."
+  },
+  {
+    "question": "What is a nebula?",
+    "option1": "A metal asteroid",
+    "option2": "A crater on the Moon",
+    "option3": "A giant cloud of gas and dust in space",
+    "option4": "A rocket fuel tank",
+    "ans": 3,
+    "definition": "Nebulae are huge clouds of gas and dust in space where new stars are often born."
+  },
+  {
+    "question": "What is an exoplanet?",
+    "option1": "A planet made only of water",
+    "option2": "An abandoned space station",
+    "option3": "A planet that orbits a star outside our solar system",
+    "option4": "A moon orbiting Mars",
+    "ans": 3,
+    "definition": "Astronomers have discovered thousands of exoplanets orbiting distant stars beyond our own solar system."
+  },
+  {
+    "question": "What is a black hole?",
+    "option1": "A dark cloud over Earth",
+    "option2": "A burned-out comet",
+    "option3": "An empty hole in the Moon",
+    "option4": "A region in space with gravity so strong not even light can escape",
+    "ans": 4,
+    "definition": "A black hole packs enormous mass into a tiny space, creating gravity so intense that nothing—not even light—can escape it."
+  },
+  {
+    "question": "Why do astronauts float inside the International Space Station?",
+    "option1": "Airplanes carry them",
+    "option2": "Magnets push them up",
+    "option3": "There is zero gravity anywhere in space",
+    "option4": "They are in constant free fall around Earth",
+    "ans": 4,
+    "definition": "Gravity is still strong at the ISS's height, but both the station and astronauts fall around Earth together in free fall."
+  },
+  {
+    "question": "What special suit protects astronauts when they walk outside a spacecraft?",
+    "option1": "A winter parka",
+    "option2": "A spacesuit",
+    "option3": "A fireproof blanket",
+    "option4": "A diving wetsuit",
+    "ans": 2,
+    "definition": "Spacesuits provide oxygen, air pressure, temperature control, and protection from micrometeoroids and radiation."
+  },
+  {
+    "question": "Which planet has the most prominent, bright icy ring system?",
+    "option1": "Mercury",
+    "option2": "Venus",
+    "option3": "Mars",
+    "option4": "Saturn",
+    "ans": 4,
+    "definition": "Saturn's dazzling rings are made of billions of pieces of water ice and rock ranging from dust grains to house-sized boulders."
+  },
+  {
+    "question": "Which four planets are known as the rocky terrestrial planets?",
+    "option1": "Venus, Saturn, Neptune, and Ceres",
+    "option2": "Jupiter, Saturn, Uranus, and Neptune",
+    "option3": "Earth, Mars, Jupiter, and Pluto",
+    "option4": "Mercury, Venus, Earth, and Mars",
+    "ans": 4,
+    "definition": "The four inner planets—Mercury, Venus, Earth, and Mars—have solid rocky surfaces."
+  },
+  {
+    "question": "Which planets are called gas giants?",
+    "option1": "Mercury and Venus",
+    "option2": "Jupiter and Saturn",
+    "option3": "Uranus and Neptune",
+    "option4": "Earth and Mars",
+    "ans": 2,
+    "definition": "Jupiter and Saturn are massive gas giants made mostly of hydrogen and helium without a solid ground surface."
+  },
+  {
+    "question": "Which two planets are classified as ice giants?",
+    "option1": "Venus and Earth",
+    "option2": "Uranus and Neptune",
+    "option3": "Jupiter and Saturn",
+    "option4": "Mercury and Mars",
+    "ans": 2,
+    "definition": "Uranus and Neptune are called ice giants because much of their mass consists of icy materials like water, ammonia, and methane."
+  },
+  {
+    "question": "Why does Mars look reddish from Earth?",
+    "option1": "Sunlight turning purple",
+    "option2": "Red lava oceans",
+    "option3": "Red plants covering it",
+    "option4": "Iron oxide (rust) in its soil and dust",
+    "ans": 4,
+    "definition": "Mars's surface is covered in iron-rich dust that has rusted over time, giving the planet its famous red color."
+  },
+  {
+    "question": "What is Olympus Mons on Mars?",
+    "option1": "A giant crater on the Moon",
+    "option2": "A space rover",
+    "option3": "The tallest known volcano in the solar system",
+    "option4": "A deep ocean trench",
+    "ans": 3,
+    "definition": "Olympus Mons is a massive shield volcano on Mars that rises nearly three times higher than Mount Everest!"
+  },
+  {
+    "question": "Which planet has a day that is longer than its year?",
+    "option1": "Earth",
+    "option2": "Mercury",
+    "option3": "Jupiter",
+    "option4": "Venus",
+    "ans": 4,
+    "definition": "Venus spins so slowly—taking 243 Earth days for one rotation—that its day is longer than its 225-day orbit around the Sun."
+  },
+  {
+    "question": "Which planet spins the fastest, completing one rotation in under 10 hours?",
+    "option1": "Earth",
+    "option2": "Jupiter",
+    "option3": "Mars",
+    "option4": "Venus",
+    "ans": 2,
+    "definition": "Despite being the largest planet, Jupiter whips around on its axis in just about 9 hours and 55 minutes."
+  },
+  {
+    "question": "Which planet would float in a giant bathtub of water because its average density is less than water?",
+    "option1": "Mercury",
+    "option2": "Jupiter",
+    "option3": "Earth",
+    "option4": "Saturn",
+    "ans": 4,
+    "definition": "Saturn is mostly light gases and has an average density lower than liquid water, making it the least dense planet."
+  },
+  {
+    "question": "Which moon of Saturn has thick golden haze and liquid methane lakes?",
+    "option1": "Io",
+    "option2": "Titan",
+    "option3": "Phobos",
+    "option4": "Europa",
+    "ans": 2,
+    "definition": "Titan is Saturn's largest moon and the only moon in our solar system with a thick atmosphere and liquid lakes on its surface."
+  },
+  {
+    "question": "Which icy moon of Jupiter is believed to hide a huge salty ocean beneath its crust?",
+    "option1": "Charon",
+    "option2": "Europa",
+    "option3": "Triton",
+    "option4": "Deimos",
+    "ans": 2,
+    "definition": "Europa has a smooth icy shell covering a global subsurface ocean, making it a top place scientists look for signs of life."
+  },
+  {
+    "question": "Which moon of Jupiter is the most volcanically active world in the solar system?",
+    "option1": "Ganymede",
+    "option2": "Callisto",
+    "option3": "Io",
+    "option4": "Titan",
+    "ans": 3,
+    "definition": "Jupiter's powerful gravity squeezes Io as it orbits, heating its interior and causing hundreds of active volcanoes."
+  },
+  {
+    "question": "What is the largest moon in our entire solar system?",
+    "option1": "Ganymede",
+    "option2": "Triton",
+    "option3": "Titan",
+    "option4": "The Moon",
+    "ans": 1,
+    "definition": "Ganymede, which orbits Jupiter, is so big that it is even larger than the planet Mercury!"
+  },
+  {
+    "question": "What are the names of Mars's two small moons?",
+    "option1": "Io and Europa",
+    "option2": "Titan and Enceladus",
+    "option3": "Miranda and Ariel",
+    "option4": "Phobos and Deimos",
+    "ans": 4,
+    "definition": "Mars has two small, lumpy moons named Phobos and Deimos, which look similar to captured asteroids."
+  },
+  {
+    "question": "What causes ocean tides on Earth?",
+    "option1": "Clouds pressing on waves",
+    "option2": "Mostly the Moon's gravitational pull",
+    "option3": "Earthquakes under water",
+    "option4": "Submarine engines",
+    "ans": 2,
+    "definition": "The Moon's gravity pulls on Earth's oceans, creating high and low tides as Earth rotates."
+  },
+  {
+    "question": "Why does the Moon appear to change shape during the month?",
+    "option1": "The Moon actually grows and shrinks",
+    "option2": "Earth eats part of it",
+    "option3": "Clouds cover half of it every night",
+    "option4": "We see different amounts of its sunlit side as it orbits Earth",
+    "ans": 4,
+    "definition": "Moon phases—from crescent to full moon—happen because our angle of seeing the Moon's sunlit half changes as it orbits."
+  },
+  {
+    "question": "What phase is the Moon in when its entire Earth-facing side is lit up?",
+    "option1": "New moon",
+    "option2": "First quarter",
+    "option3": "Waxing crescent",
+    "option4": "Full moon",
+    "ans": 4,
+    "definition": "During a full moon, the Moon is opposite the Sun from Earth so its entire facing side is brightly illuminated."
+  },
+  {
+    "question": "What phase is the Moon in when the side facing Earth is completely dark?",
+    "option1": "Full moon",
+    "option2": "Waning gibbous",
+    "option3": "New moon",
+    "option4": "Third quarter",
+    "ans": 3,
+    "definition": "During a new moon, the Moon sits roughly between Earth and the Sun, so its lit side faces away from us."
+  },
+  {
+    "question": "What does 'waxing' mean when describing Moon phases?",
+    "option1": "The lit part we see appears to grow larger",
+    "option2": "The Moon moves faster",
+    "option3": "The Moon turns orange",
+    "option4": "The lit part appears to shrink",
+    "ans": 1,
+    "definition": "Waxing means growing, so a waxing moon looks fuller each night on its way toward a full moon."
+  },
+  {
+    "question": "What does 'waning' mean when describing Moon phases?",
+    "option1": "The Moon stops orbiting",
+    "option2": "The lit part we see appears to shrink",
+    "option3": "The lit part appears to grow",
+    "option4": "The Moon turns blue",
+    "ans": 2,
+    "definition": "Waning means shrinking, as the Moon's visible lit portion gets smaller after a full moon."
+  },
+  {
+    "question": "What are the dark flat plains on the Moon called?",
+    "option1": "Maria",
+    "option2": "Dunes",
+    "option3": "Craters",
+    "option4": "Rings",
+    "ans": 1,
+    "definition": "Early astronomers thought the Moon's dark areas were seas and named them maria (Latin for seas), though they are actually cooled lava plains."
+  },
+  {
+    "question": "How did most craters on the Moon form?",
+    "option1": "River erosion",
+    "option2": "Impacts from asteroids and meteoroids",
+    "option3": "Windstorms",
+    "option4": "Rainstorms",
+    "ans": 2,
+    "definition": "Because the Moon has almost no air or weather to erase them, impact craters from space rocks stay visible for billions of years."
+  },
+  {
+    "question": "Why do astronauts leave footprints on the Moon that can last for millions of years?",
+    "option1": "The Moon is made of wet cement",
+    "option2": "The Moon has no wind or rain to blow the dust away",
+    "option3": "Gravity freezes the footprints",
+    "option4": "Astronauts glue their boots",
+    "ans": 2,
+    "definition": "Without wind, flowing water, or weather, footprints pressed into lunar dust remain undisturbed for ages."
+  },
+  {
+    "question": "Which NASA rover landed on Mars in 2021 carrying a tiny helicopter named Ingenuity?",
+    "option1": "Perseverance",
+    "option2": "Pathfinder",
+    "option3": "Viking 1",
+    "option4": "Spirit",
+    "ans": 1,
+    "definition": "NASA's Perseverance rover landed in Jezero Crater in 2021 to hunt for signs of ancient microbial life and fly the Ingenuity helicopter."
+  },
+  {
+    "question": "What was the name of the first tiny helicopter to fly on another planet?",
+    "option1": "Ingenuity",
+    "option2": "Artemis",
+    "option3": "Voyager",
+    "option4": "Curiosity",
+    "ans": 1,
+    "definition": "Ingenuity made the first powered, controlled flight on Mars in April 2021, proving aircraft can fly in Mars's thin air."
+  },
+  {
+    "question": "Which nuclear-powered NASA rover has been exploring Mars's Gale Crater since 2012?",
+    "option1": "Sojourner",
+    "option2": "Apollo 17",
+    "option3": "Curiosity",
+    "option4": "Opportunity",
+    "ans": 3,
+    "definition": "The car-sized Curiosity rover landed on Mars in 2012 and discovered evidence of ancient freshwater lakes."
+  },
+  {
+    "question": "What was the name of the very first rover to drive on Mars in 1997?",
+    "option1": "Hubble",
+    "option2": "Curiosity",
+    "option3": "Perseverance",
+    "option4": "Sojourner",
+    "ans": 4,
+    "definition": "The microwave-sized Sojourner rover rolled onto Mars in 1997 as part of the Mars Pathfinder mission."
+  },
+  {
+    "question": "Which spacecraft launched in 1977 is now the farthest human-made object from Earth?",
+    "option1": "Voyager 1",
+    "option2": "Apollo 11",
+    "option3": "Hubble",
+    "option4": "Perseverance",
+    "ans": 1,
+    "definition": "Voyager 1 has traveled beyond the Sun's main bubble of solar wind into interstellar space, billions of kilometers away."
+  },
+  {
+    "question": "What Golden Record did Voyager 1 and Voyager 2 carry into deep space?",
+    "option1": "Sounds and images of Earth for any alien finders",
+    "option2": "Lists of moon craters",
+    "option3": "Maps of Earth's subways",
+    "option4": "Recipes for astronaut food",
+    "ans": 1,
+    "definition": "Each Voyager probe carries a gold-plated phonograph record with music, greetings in 55 languages, and nature sounds from Earth."
+  },
+  {
+    "question": "Which spacecraft orbited Saturn for 13 years and sent back close-up photos of its rings?",
+    "option1": "New Horizons",
+    "option2": "Cassini",
+    "option3": "Juno",
+    "option4": "Galileo",
+    "ans": 2,
+    "definition": "The Cassini mission explored Saturn, its rings, and its moons from 2004 until 2017."
+  },
+  {
+    "question": "Which spacecraft flew past Pluto in 2015 and revealed its giant heart-shaped glacier?",
+    "option1": "Voyager 1",
+    "option2": "New Horizons",
+    "option3": "Cassini",
+    "option4": "Apollo 11",
+    "ans": 2,
+    "definition": "New Horizons zipped past Pluto in July 2015, sending back our first sharp photos of Pluto and its icy mountains."
+  },
+  {
+    "question": "Which NASA spacecraft is currently studying Jupiter from orbit?",
+    "option1": "Sojourner",
+    "option2": "Juno",
+    "option3": "Cassini",
+    "option4": "Sputnik",
+    "ans": 2,
+    "definition": "NASA's Juno spacecraft arrived at Jupiter in 2016 to peer beneath the giant planet's swirling clouds."
+  },
+  {
+    "question": "What is NASA's modern program aimed at returning astronauts to the Moon?",
+    "option1": "Mercury",
+    "option2": "Voyager",
+    "option3": "Artemis",
+    "option4": "Skylab",
+    "ans": 3,
+    "definition": "Named after Apollo's twin sister in mythology, the Artemis program aims to send astronauts back to the Moon."
+  },
+  {
+    "question": "What vehicle uses powerful engines pushing exhaust downward to launch payloads into space?",
+    "option1": "A glider",
+    "option2": "A submarine",
+    "option3": "A hot air balloon",
+    "option4": "A rocket",
+    "ans": 4,
+    "definition": "Rockets work in airless space by pushing hot exhaust gas out one end, which pushes the rocket forward (action and reaction)."
+  },
+  {
+    "question": "What is the boundary often used to mark where Earth's atmosphere ends and space begins?",
+    "option1": "The Karman line",
+    "option2": "The equator",
+    "option3": "The jet stream",
+    "option4": "The prime meridian",
+    "ans": 1,
+    "definition": "The Karman line, at 100 kilometers (62 miles) above sea level, is widely recognized as the edge of space."
+  },
+  {
+    "question": "Why is the sky black when viewed from the Moon even during daytime?",
+    "option1": "Moon dust absorbs all light",
+    "option2": "The Moon has no thick atmosphere to scatter sunlight",
+    "option3": "The Moon is behind Jupiter",
+    "option4": "The Sun does not shine on the Moon",
+    "ans": 2,
+    "definition": "On Earth, air molecules scatter blue sunlight across the sky. With almost no air, the Moon's sky stays dark."
+  },
+  {
+    "question": "Why do astronauts weigh less on the Moon than on Earth?",
+    "option1": "The Moon spins faster",
+    "option2": "Space suits float like balloons",
+    "option3": "The Moon has weaker gravity than Earth",
+    "option4": "Astronauts lose muscles instantly",
+    "ans": 3,
+    "definition": "Because the Moon has much less mass than Earth, its gravity is only about one-sixth as strong."
+  },
+  {
+    "question": "What is the Kuiper Belt?",
+    "option1": "A wide ring of icy objects beyond Neptune's orbit",
+    "option2": "A belt worn by astronauts",
+    "option3": "A ring around Mercury",
+    "option4": "A storm on Jupiter",
+    "ans": 1,
+    "definition": "The Kuiper Belt lies beyond Neptune and is home to icy dwarf planets like Pluto, Eris, Haumea, and Makemake."
+  },
+  {
+    "question": "What is a supernova?",
+    "option1": "The huge explosion of a massive star at the end of its life",
+    "option2": "A new planet forming",
+    "option3": "A telescope mirror",
+    "option4": "A ring of asteroids",
+    "ans": 1,
+    "definition": "When a massive star runs out of fuel, it can collapse and explode brilliantly as a supernova, spreading elements across space."
+  },
+  {
+    "question": "What do astronomers call the swirling disk of gas and dust around a newborn star where planets form?",
+    "option1": "A lunar eclipse",
+    "option2": "A solar flare",
+    "option3": "An asteroid belt",
+    "option4": "A protoplanetary disk",
+    "ans": 4,
+    "definition": "Planets gradually grow from dust and rock clumping together inside a protoplanetary disk around a young star."
+  },
+  {
+    "question": "What is a solar flare?",
+    "option1": "A glowing comet tail",
+    "option2": "A sudden burst of energy and light from the Sun's surface",
+    "option3": "A meteor shower",
+    "option4": "A fire on Mars",
+    "ans": 2,
+    "definition": "Solar flares happen when magnetic energy builds up in the Sun's atmosphere and suddenly releases a bright burst of radiation."
+  },
+  {
+    "question": "What colorful lights in Earth's polar skies are caused by solar wind particles hitting our atmosphere?",
+    "option1": "Shooting stars",
+    "option2": "Comet tails",
+    "option3": "Auroras (Northern and Southern Lights)",
+    "option4": "Rainbows",
+    "ans": 3,
+    "definition": "Charged particles from the Sun get guided toward Earth's poles by our magnetic field, making atmospheric gases glow as auroras."
+  },
+  {
+    "question": "What protects Earth from most harmful solar wind and cosmic radiation?",
+    "option1": "Ocean waves",
+    "option2": "Saturn's rings",
+    "option3": "The Moon's craters",
+    "option4": "Earth's magnetic field and atmosphere",
+    "ans": 4,
+    "definition": "Earth's invisible magnetic field deflects most charged solar particles, while our atmosphere shields us from radiation and small rocks."
+  },
+  {
+    "question": "Which gas makes up most of Mars's very thin atmosphere?",
+    "option1": "Carbon dioxide",
+    "option2": "Neon",
+    "option3": "Oxygen",
+    "option4": "Helium",
+    "ans": 1,
+    "definition": "Mars's thin atmosphere is about 95% carbon dioxide, so humans cannot breathe it without spacesuits or habitats."
+  },
+  {
+    "question": "Which gas makes up most of Venus's thick, heat-trapping atmosphere?",
+    "option1": "Argon",
+    "option2": "Hydrogen",
+    "option3": "Carbon dioxide",
+    "option4": "Oxygen",
+    "ans": 3,
+    "definition": "Venus's dense carbon dioxide atmosphere creates a runaway greenhouse effect, making its surface hot enough to melt lead."
+  },
+  {
+    "question": "What is the hottest part of the Sun?",
+    "option1": "The photosphere",
+    "option2": "The corona's outer edge",
+    "option3": "Sunspots",
+    "option4": "The core",
+    "ans": 4,
+    "definition": "At the Sun's center, the core reaches around 15 million degrees Celsius, hot enough for nuclear fusion."
+  },
+  {
+    "question": "What are dark, slightly cooler patches that sometimes appear on the Sun's surface?",
+    "option1": "Sunspots",
+    "option2": "Moon shadows",
+    "option3": "Black holes",
+    "option4": "Craters",
+    "ans": 1,
+    "definition": "Sunspots look dark because strong magnetic fields slow down heat rising there, making them cooler than the glowing surface around them."
+  },
+  {
+    "question": "What is the bright outer halo of the Sun that is easily seen during a total solar eclipse?",
+    "option1": "The crust",
+    "option2": "The equator",
+    "option3": "The mantle",
+    "option4": "The corona",
+    "ans": 4,
+    "definition": "The corona is the Sun's wispy outer atmosphere, glowing pearly white around the dark Moon during a total solar eclipse."
+  },
+  {
+    "question": "Which planet has bright blue clouds colored mainly by methane gas and fierce supersonic winds?",
+    "option1": "Mars",
+    "option2": "Venus",
+    "option3": "Neptune",
+    "option4": "Mercury",
+    "ans": 3,
+    "definition": "Methane in Neptune's upper atmosphere absorbs red light and reflects blue, while winds there whip faster than 1,900 km/h!"
+  },
+  {
+    "question": "How many Earths could roughly fit inside the volume of Jupiter?",
+    "option1": "About 100 Earths",
+    "option2": "About 5 Earths",
+    "option3": "Over 1,300 Earths",
+    "option4": "About 50 Earths",
+    "ans": 3,
+    "definition": "Jupiter is so gigantic that more than 1,300 Earth-sized planets could fit inside it."
+  },
+  {
+    "question": "How many Earths could roughly fit inside the Sun?",
+    "option1": "About 1.3 million Earths",
+    "option2": "About 100 Earths",
+    "option3": "About 1,000 Earths",
+    "option4": "About 50,000 Earths",
+    "ans": 1,
+    "definition": "The Sun holds over 99.8% of all the mass in our solar system and could fit about 1.3 million Earths inside it."
+  },
+  {
+    "question": "What is the name of the NASA rover that explored Mars for nearly 15 years from 2004 to 2018?",
+    "option1": "Opportunity",
+    "option2": "Apollo 11",
+    "option3": "Voyager 2",
+    "option4": "Sputnik 2",
+    "ans": 1,
+    "definition": "Built to last just 90 Martian days, the solar-powered Opportunity rover kept exploring Mars for more than 14 years!"
+  },
+  {
+    "question": "Which famous galaxy is the nearest major spiral galaxy to our Milky Way?",
+    "option1": "Triangulum Nebula",
+    "option2": "Orion Belt",
+    "option3": "Kuiper Galaxy",
+    "option4": "Andromeda Galaxy",
+    "ans": 4,
+    "definition": "The Andromeda Galaxy is our Milky Way's largest nearby spiral neighbor, about 2.5 million light-years away."
+  },
+  {
+    "question": "What kind of star will our Sun eventually become in billions of years before shrinking to a white dwarf?",
+    "option1": "A neutron star",
+    "option2": "A black hole",
+    "option3": "A comet",
+    "option4": "A red giant",
+    "ans": 4,
+    "definition": "In about 5 billion years, the Sun will swell into a red giant and later gently shed its outer layers, leaving a white dwarf."
+  },
+  {
+    "question": "What happens to a star roughly the size of our Sun when it finishes its life?",
+    "option1": "It leaves behind a dense white dwarf",
+    "option2": "It turns into a moon",
+    "option3": "It turns into a comet",
+    "option4": "It becomes a gas planet",
+    "ans": 1,
+    "definition": "Medium-sized stars like the Sun do not explode as supernovas; instead they end up as hot, Earth-sized embers called white dwarfs."
+  },
+  {
+    "question": "What is the imaginary line through Earth's North and South Poles that Earth spins around?",
+    "option1": "Its equator",
+    "option2": "Its horizon",
+    "option3": "Its orbit",
+    "option4": "Its axis",
+    "ans": 4,
+    "definition": "Earth rotates once a day around an imaginary tilted line called its axis."
+  },
+  {
+    "question": "What shape are the paths that planets follow around the Sun?",
+    "option1": "Slightly oval ellipses",
+    "option2": "Straight lines",
+    "option3": "Zigzag lines",
+    "option4": "Perfect squares",
+    "ans": 1,
+    "definition": "Johannes Kepler discovered that planets orbit the Sun in oval shapes called ellipses, though most are nearly circular."
+  },
+  {
+    "question": "Which planet has the shortest year, taking only 88 Earth days to orbit the Sun?",
+    "option1": "Neptune",
+    "option2": "Venus",
+    "option3": "Mars",
+    "option4": "Mercury",
+    "ans": 4,
+    "definition": "Because Mercury is closest to the Sun, it races around its short orbit faster than any other planet."
+  },
+  {
+    "question": "Which planet takes the longest time—about 165 Earth years—to orbit the Sun once?",
+    "option1": "Neptune",
+    "option2": "Uranus",
+    "option3": "Jupiter",
+    "option4": "Saturn",
+    "ans": 1,
+    "definition": "Far-off Neptune moves slowly along its huge orbit, taking nearly 165 Earth years to finish one trip around the Sun."
+  },
+  {
+    "question": "What instrument collects light with lenses or mirrors to make distant objects in space look closer?",
+    "option1": "A telescope",
+    "option2": "A microscope",
+    "option3": "A barometer",
+    "option4": "A stethoscope",
+    "ans": 1,
+    "definition": "Astronomers use optical, radio, and infrared telescopes to gather faint light and signals from distant worlds."
+  },
+  {
+    "question": "Who improved the telescope in 1609 and discovered Jupiter's four largest moons?",
+    "option1": "Isaac Newton",
+    "option2": "Neil Armstrong",
+    "option3": "Galileo Galilei",
+    "option4": "Albert Einstein",
+    "ans": 3,
+    "definition": "Italian scientist Galileo Galilei pointed an improved telescope at the sky and spotted Io, Europa, Ganymede, and Callisto."
+  },
+  {
+    "question": "Which planet's four largest moons—Io, Europa, Ganymede, and Callisto—are called the Galilean moons?",
+    "option1": "Jupiter",
+    "option2": "Mars",
+    "option3": "Saturn",
+    "option4": "Neptune",
+    "ans": 1,
+    "definition": "They are named the Galilean moons in honor of Galileo Galilei, who discovered them orbiting Jupiter in 1610."
+  },
+  {
+    "question": "Which bright icy moon of Saturn shoots tall geysers of water vapor into space?",
+    "option1": "Enceladus",
+    "option2": "Mercury",
+    "option3": "Phobos",
+    "option4": "Deimos",
+    "ans": 1,
+    "definition": "Saturn's small moon Enceladus sprays plumes of water ice from cracks near its south pole, hinting at an underground ocean."
+  },
+  {
+    "question": "Which large moon of Neptune orbits backward compared to Neptune's spin?",
+    "option1": "Titan",
+    "option2": "Triton",
+    "option3": "Europa",
+    "option4": "Luna",
+    "ans": 2,
+    "definition": "Triton orbits Neptune in the opposite direction of the planet's rotation, suggesting it may be a captured Kuiper Belt object."
+  },
+  {
+    "question": "What is the largest known dwarf planet by mass (and second largest by width after Pluto)?",
+    "option1": "Eris",
+    "option2": "Ceres",
+    "option3": "Io",
+    "option4": "Phobos",
+    "ans": 1,
+    "definition": "Eris is a distant icy dwarf planet beyond Pluto whose discovery helped lead astronomers to define what a dwarf planet is."
+  },
+  {
+    "question": "Which dwarf planet is shaped like a stretched oval egg because it spins so fast?",
+    "option1": "Mercury",
+    "option2": "Haumea",
+    "option3": "Ceres",
+    "option4": "Pluto",
+    "ans": 2,
+    "definition": "Haumea spins once in less than four hours, stretching the icy dwarf planet in the Kuiper Belt into a rugby-ball shape."
+  },
+  {
+    "question": "What is the name of the path a moon or planet follows around a larger body?",
+    "option1": "A crater",
+    "option2": "An orbit",
+    "option3": "An axis",
+    "option4": "A nebula",
+    "ans": 2,
+    "definition": "An orbit is the curved path an object takes around a star, planet, or moon due to gravity."
+  },
+  {
+    "question": "Why do astronauts on the Moon jump much higher than on Earth?",
+    "option1": "The Moon's gravity pulls them down with less force",
+    "option2": "Moon boots have springs",
+    "option3": "Air pushes them upward",
+    "option4": "There is wind lifting them",
+    "ans": 1,
+    "definition": "With only one-sixth of Earth's gravity, the same leg push sends an astronaut much higher off the Moon's surface."
+  },
+  {
+    "question": "Which planet is sometimes called Earth's 'sister planet' because it is nearly the same size as Earth?",
+    "option1": "Mars",
+    "option2": "Venus",
+    "option3": "Mercury",
+    "option4": "Neptune",
+    "ans": 2,
+    "definition": "Venus is almost identical to Earth in diameter and mass, though its thick carbon dioxide air makes it scorching hot."
+  },
+  {
+    "question": "Which planet has polar ice caps made of water ice and frozen carbon dioxide (dry ice)?",
+    "option1": "Jupiter",
+    "option2": "Mars",
+    "option3": "Venus",
+    "option4": "Mercury",
+    "ans": 2,
+    "definition": "Mars has white caps at its north and south poles that grow in winter with dry ice and shrink in summer."
+  },
+  {
+    "question": "What is Valles Marineris on Mars?",
+    "option1": "A giant canyon system far wider and deeper than Earth's Grand Canyon",
+    "option2": "A ring around Saturn",
+    "option3": "A rocket launchpad",
+    "option4": "A mountain on the Moon",
+    "ans": 1,
+    "definition": "Valles Marineris stretches over 4,000 kilometers across Mars, making it one of the largest canyons in the solar system."
+  },
+  {
+    "question": "Which planet has a moon named Charon that is half as wide as the dwarf planet itself?",
+    "option1": "Mars",
+    "option2": "Pluto",
+    "option3": "Venus",
+    "option4": "Uranus",
+    "ans": 2,
+    "definition": "Pluto and its largest moon Charon are so close in size that they actually orbit a shared point in space between them."
+  },
+  {
+    "question": "What is the bright streak of dust and gas left in the sky by an orbiting comet that Earth passes through during a meteor shower?",
+    "option1": "Comet debris trail",
+    "option2": "Moon dust",
+    "option3": "Saturn's rings",
+    "option4": "Solar flare",
+    "ans": 1,
+    "definition": "When Earth crosses a comet's dusty trail, hundreds of tiny grains burn up in our atmosphere as a meteor shower."
+  },
+  {
+    "question": "Which famous bright comet returns near Earth roughly every 75 to 76 years?",
+    "option1": "Hubble's Comet",
+    "option2": "Orion's Comet",
+    "option3": "Halley's Comet",
+    "option4": "Apollo's Comet",
+    "ans": 3,
+    "definition": "Halley's Comet last visited the inner solar system in 1986 and is expected to return again in 2061."
+  },
+  {
+    "question": "What kind of eclipse can only happen during a Full Moon?",
+    "option1": "A solar eclipse",
+    "option2": "A lunar eclipse",
+    "option3": "A crescent eclipse",
+    "option4": "A ring eclipse",
+    "ans": 2,
+    "definition": "A lunar eclipse happens when Earth sits directly between the Sun and the Moon, which only occurs at Full Moon."
+  },
+  {
+    "question": "What kind of eclipse can only happen during a New Moon?",
+    "option1": "A solar eclipse",
+    "option2": "A gibbous eclipse",
+    "option3": "A harvest eclipse",
+    "option4": "A lunar eclipse",
+    "ans": 1,
+    "definition": "A solar eclipse occurs when the Moon passes directly between the Sun and Earth, which only happens at New Moon."
+  },
+  {
+    "question": "Why should you never look directly at the Sun without special certified eclipse glasses?",
+    "option1": "It makes the Sun disappear",
+    "option2": "It breaks telescope batteries",
+    "option3": "Intense sunlight can permanently damage your eyes",
+    "option4": "It turns clouds purple",
+    "ans": 3,
+    "definition": "Even during a partial solar eclipse, the Sun's concentrated light can burn your retina without causing pain right away."
+  },
+  {
+    "question": "What do astronauts drink and breathe with aboard the International Space Station?",
+    "option1": "Water shipped daily by airplanes",
+    "option2": "Liquid nitrogen",
+    "option3": "Melted moon rocks",
+    "option4": "Recycled water and oxygen produced from water",
+    "ans": 4,
+    "definition": "The ISS recycles almost all water—even moisture from breath and sweat—and splits water using electricity to make oxygen."
+  },
+  {
+    "question": "Which country launched the Shenzhou spacecraft and built the Tiangong space station?",
+    "option1": "China",
+    "option2": "Brazil",
+    "option3": "Australia",
+    "option4": "Canada",
+    "ans": 1,
+    "definition": "China operates the Tiangong space station in low Earth orbit, where astronauts conduct science experiments."
+  },
+  {
+    "question": "Which Indian lunar mission successfully landed near the Moon's south pole in 2023?",
+    "option1": "Apollo 1",
+    "option2": "Voyager 3",
+    "option3": "Sputnik 5",
+    "option4": "Chandrayaan-3",
+    "ans": 4,
+    "definition": "India's Chandrayaan-3 mission made a soft landing near the Moon's south pole in August 2023 and deployed the Pragyan rover."
+  },
+  {
+    "question": "What is the name of the famous robotic arm built by Canada for space shuttles and the ISS?",
+    "option1": "AstroArm",
+    "option2": "RoboHand",
+    "option3": "Canadarm",
+    "option4": "MoonCrane",
+    "ans": 3,
+    "definition": "Canadarm (and Canadarm2 on the ISS) helps astronauts move heavy equipment and catch visiting supply spacecraft."
+  },
+  {
+    "question": "What does 'lunar' refer to?",
+    "option1": "The Moon",
+    "option2": "The Sun",
+    "option3": "Comets",
+    "option4": "Mars",
+    "ans": 1,
+    "definition": "The word 'lunar' comes from Luna, the Latin name for the Moon—like lunar eclipse or lunar rover."
+  },
+  {
+    "question": "What does 'solar' refer to?",
+    "option1": "Saturn",
+    "option2": "Stars far away",
+    "option3": "The Sun",
+    "option4": "The Moon",
+    "ans": 3,
+    "definition": "The word 'solar' comes from Sol, the Latin name for the Sun—like solar energy, solar flare, and solar system."
+  },
+  {
+    "question": "How many Earths wide is Jupiter's diameter (roughly)?",
+    "option1": "About 100 Earths wide",
+    "option2": "About half an Earth wide",
+    "option3": "About 2 Earths wide",
+    "option4": "About 11 Earths wide",
+    "ans": 4,
+    "definition": "Jupiter measures about 140,000 kilometers across, making it roughly 11 times wider than Earth."
+  },
+  {
+    "question": "Which planet is the only known world in our solar system with liquid water oceans on its surface and abundant life?",
+    "option1": "Earth",
+    "option2": "Europa",
+    "option3": "Venus",
+    "option4": "Mars",
+    "ans": 1,
+    "definition": "Earth sits in the Sun's habitable 'Goldilocks' zone, where temperatures allow liquid water oceans to cover most of its surface."
+  },
+  {
+    "question": "What is the 'Goldilocks zone' around a star?",
+    "option1": "The center of a black hole",
+    "option2": "The region where temperatures are just right for liquid water on a planet's surface",
+    "option3": "A ring around Saturn",
+    "option4": "A belt made of gold asteroids",
+    "ans": 2,
+    "definition": "Just like Goldilocks's porridge, the habitable zone is neither too hot nor too cold for liquid water to exist on a rocky planet."
+  },
+  {
+    "question": "Which bright star is part of the constellation Canis Major?",
+    "option1": "Sirius",
+    "option2": "Polaris",
+    "option3": "Betelgeuse",
+    "option4": "Vega",
+    "ans": 1,
+    "definition": "Sirius is the brightest star in the constellation Canis Major (the Great Dog) and in the entire night sky."
+  },
+  {
+    "question": "Which reddish giant star marks the shoulder of the constellation Orion?",
+    "option1": "Polaris",
+    "option2": "Sirius",
+    "option3": "Proxima Centauri",
+    "option4": "Betelgeuse",
+    "ans": 4,
+    "definition": "Betelgeuse is a huge, glowing red supergiant star visible at the upper shoulder of Orion."
+  },
+  {
+    "question": "What type of object is a pulsar?",
+    "option1": "A baby galaxy",
+    "option2": "A rocky asteroid",
+    "option3": "A rapidly spinning neutron star that beams radiation like a lighthouse",
+    "option4": "A type of space helmet",
+    "ans": 3,
+    "definition": "When a massive star explodes, its leftover core can become a fast-spinning neutron star called a pulsar."
+  },
+  {
+    "question": "What happens to gravity as two objects move farther apart?",
+    "option1": "The pull of gravity gets weaker",
+    "option2": "Gravity turns into magnetism",
+    "option3": "The pull of gravity gets stronger",
+    "option4": "Gravity reverses direction",
+    "ans": 1,
+    "definition": "Gravity grows weaker rapidly as the distance between two objects increases."
+  },
+  {
+    "question": "Which planet has the strongest surface gravity of any planet in our solar system?",
+    "option1": "Mercury",
+    "option2": "Jupiter",
+    "option3": "Mars",
+    "option4": "Earth",
+    "ans": 2,
+    "definition": "Because Jupiter is by far the most massive planet, its gravity at the cloud tops is more than twice as strong as Earth's."
+  },
+  {
+    "question": "Why don't Mercury and Venus have any moons?",
+    "option1": "Moons melted into lava",
+    "option2": "They are close to the Sun's strong gravity, which makes holding moons difficult",
+    "option3": "They spin too fast",
+    "option4": "Asteroids pushed them to Saturn",
+    "ans": 2,
+    "definition": "Mercury and Venus have zero moons, largely because the Sun's strong gravitational pull makes nearby moon orbits unstable."
+  },
+  {
+    "question": "Which planet has the most confirmed moons in our solar system (over 140)?",
+    "option1": "Mercury",
+    "option2": "Mars",
+    "option3": "Uranus",
+    "option4": "Saturn",
+    "ans": 4,
+    "definition": "Astronomers have confirmed more than 140 moons orbiting Saturn, even more than Jupiter's 90-plus moons!"
+  },
+  {
+    "question": "What are Saturn's rings mostly made of?",
+    "option1": "Burning fire",
+    "option2": "Solid gold bands",
+    "option3": "Liquid clouds",
+    "option4": "Chunks of water ice and rocky dust",
+    "ans": 4,
+    "definition": "Saturn's rings look solid from afar, but they are actually made of countless orbiting pieces of bright ice and rock."
+  },
+  {
+    "question": "Why does a rocket have multiple stages that drop off during launch?",
+    "option1": "To shed empty fuel tanks so the rocket gets lighter as it climbs",
+    "option2": "To slow down the spacecraft",
+    "option3": "Because the engines melt",
+    "option4": "To decorate the ocean",
+    "ans": 1,
+    "definition": "Dropping empty lower stages reduces dead weight, making it much easier for the upper stage to reach orbital speed."
+  },
+  {
+    "question": "How fast does a spacecraft in low Earth orbit need to travel to stay in orbit?",
+    "option1": "About 1,000 kilometers per hour",
+    "option2": "About 28,000 kilometers per hour",
+    "option3": "About 500 kilometers per hour",
+    "option4": "About 100 kilometers per hour",
+    "ans": 2,
+    "definition": "To keep falling around Earth instead of crashing back down, orbital spacecraft speed along at roughly 28,000 km/h (17,500 mph)."
+  },
+  {
+    "question": "Why do astronauts do daily exercise aboard the International Space Station?",
+    "option1": "To make the station spin",
+    "option2": "Because there are no chairs",
+    "option3": "To power the lights with bicycles",
+    "option4": "To keep their bones and muscles from getting weak in microgravity",
+    "ans": 4,
+    "definition": "Without Earth's pull on their legs, astronauts' bones and muscles lose strength unless they exercise about two hours every day."
+  },
+  {
+    "question": "Counting outward from the Sun, what position is Mercury?",
+    "option1": "8th",
+    "option2": "2nd",
+    "option3": "4th",
+    "option4": "1st",
+    "ans": 4,
+    "definition": "Mercury is the 1st planet from the Sun in our solar system."
+  },
+  {
+    "question": "Which planet is a rocky inner planet known for extreme swings between scorching days and freezing nights due to almost no air?",
+    "option1": "Neptune",
+    "option2": "Mars",
+    "option3": "Jupiter",
+    "option4": "Mercury",
+    "ans": 4,
+    "definition": "Mercury is a rocky inner planet famous for extreme swings between scorching days and freezing nights due to almost no air."
+  },
+  {
+    "question": "About how long does it take Mercury to complete one trip (year) around the Sun?",
+    "option1": "365 days",
+    "option2": "225 Earth days",
+    "option3": "88 Earth days",
+    "option4": "84 Earth years",
+    "ans": 3,
+    "definition": "Mercury orbits the Sun once every 88 Earth days."
+  },
+  {
+    "question": "Which feature best describes the planet Mercury?",
+    "option1": "Rust-colored iron oxide dust, giant volcanoes, and polar ice caps",
+    "option2": "Extreme swings between scorching days and freezing nights due to almost no air",
+    "option3": "A pale blue-green color and a 98-degree sideways tilt",
+    "option4": "Deep blue methane clouds and the fastest winds in the solar system",
+    "ans": 2,
+    "definition": "Mercury is well known for extreme swings between scorching days and freezing nights due to almost no air."
+  },
+  {
+    "question": "Counting outward from the Sun, what position is Venus?",
+    "option1": "6th",
+    "option2": "2nd",
+    "option3": "1st",
+    "option4": "7th",
+    "ans": 2,
+    "definition": "Venus is the 2nd planet from the Sun in our solar system."
+  },
+  {
+    "question": "Which planet is a rocky inner planet known for thick sulfuric acid clouds and the hottest surface of any planet?",
+    "option1": "Earth",
+    "option2": "Jupiter",
+    "option3": "Mars",
+    "option4": "Venus",
+    "ans": 4,
+    "definition": "Venus is a rocky inner planet famous for thick sulfuric acid clouds and the hottest surface of any planet."
+  },
+  {
+    "question": "About how long does it take Venus to complete one trip (year) around the Sun?",
+    "option1": "12 Earth years",
+    "option2": "84 Earth years",
+    "option3": "225 Earth days",
+    "option4": "165 Earth years",
+    "ans": 3,
+    "definition": "Venus orbits the Sun once every 225 Earth days."
+  },
+  {
+    "question": "Which feature best describes the planet Venus?",
+    "option1": "Colorful cloud bands and the Great Red Spot storm",
+    "option2": "Liquid water oceans and a nitrogen-oxygen atmosphere supporting life",
+    "option3": "Thick sulfuric acid clouds and the hottest surface of any planet",
+    "option4": "Deep blue methane clouds and the fastest winds in the solar system",
+    "ans": 3,
+    "definition": "Venus is well known for thick sulfuric acid clouds and the hottest surface of any planet."
+  },
+  {
+    "question": "Counting outward from the Sun, what position is Earth?",
+    "option1": "4th",
+    "option2": "6th",
+    "option3": "3rd",
+    "option4": "1st",
+    "ans": 3,
+    "definition": "Earth is the 3rd planet from the Sun in our solar system."
+  },
+  {
+    "question": "Which planet is a rocky inner planet known for liquid water oceans and a nitrogen-oxygen atmosphere supporting life?",
+    "option1": "Mercury",
+    "option2": "Uranus",
+    "option3": "Saturn",
+    "option4": "Earth",
+    "ans": 4,
+    "definition": "Earth is a rocky inner planet famous for liquid water oceans and a nitrogen-oxygen atmosphere supporting life."
+  },
+  {
+    "question": "About how long does it take Earth to complete one trip (year) around the Sun?",
+    "option1": "29.5 Earth years",
+    "option2": "12 Earth years",
+    "option3": "225 Earth days",
+    "option4": "365 days",
+    "ans": 4,
+    "definition": "Earth orbits the Sun once every 365 days."
+  },
+  {
+    "question": "Which feature best describes the planet Earth?",
+    "option1": "Liquid water oceans and a nitrogen-oxygen atmosphere supporting life",
+    "option2": "Wide, bright rings made of ice and rock",
+    "option3": "A pale blue-green color and a 98-degree sideways tilt",
+    "option4": "Deep blue methane clouds and the fastest winds in the solar system",
+    "ans": 1,
+    "definition": "Earth is well known for liquid water oceans and a nitrogen-oxygen atmosphere supporting life."
+  },
+  {
+    "question": "Counting outward from the Sun, what position is Mars?",
+    "option1": "2nd",
+    "option2": "6th",
+    "option3": "8th",
+    "option4": "4th",
+    "ans": 4,
+    "definition": "Mars is the 4th planet from the Sun in our solar system."
+  },
+  {
+    "question": "Which planet is a rocky inner planet known for rust-colored iron oxide dust, giant volcanoes, and polar ice caps?",
+    "option1": "Venus",
+    "option2": "Saturn",
+    "option3": "Mars",
+    "option4": "Jupiter",
+    "ans": 3,
+    "definition": "Mars is a rocky inner planet famous for rust-colored iron oxide dust, giant volcanoes, and polar ice caps."
+  },
+  {
+    "question": "About how long does it take Mars to complete one trip (year) around the Sun?",
+    "option1": "84 Earth years",
+    "option2": "687 Earth days",
+    "option3": "29.5 Earth years",
+    "option4": "88 Earth days",
+    "ans": 2,
+    "definition": "Mars orbits the Sun once every 687 Earth days."
+  },
+  {
+    "question": "Which feature best describes the planet Mars?",
+    "option1": "Thick sulfuric acid clouds and the hottest surface of any planet",
+    "option2": "Rust-colored iron oxide dust, giant volcanoes, and polar ice caps",
+    "option3": "A pale blue-green color and a 98-degree sideways tilt",
+    "option4": "Deep blue methane clouds and the fastest winds in the solar system",
+    "ans": 2,
+    "definition": "Mars is well known for rust-colored iron oxide dust, giant volcanoes, and polar ice caps."
+  },
+  {
+    "question": "Counting outward from the Sun, what position is Jupiter?",
+    "option1": "1st",
+    "option2": "5th",
+    "option3": "4th",
+    "option4": "3rd",
+    "ans": 2,
+    "definition": "Jupiter is the 5th planet from the Sun in our solar system."
+  },
+  {
+    "question": "Which planet is a gas giant known for colorful cloud bands and the Great Red Spot storm?",
+    "option1": "Uranus",
+    "option2": "Jupiter",
+    "option3": "Venus",
+    "option4": "Neptune",
+    "ans": 2,
+    "definition": "Jupiter is a gas giant famous for colorful cloud bands and the Great Red Spot storm."
+  },
+  {
+    "question": "About how long does it take Jupiter to complete one trip (year) around the Sun?",
+    "option1": "225 Earth days",
+    "option2": "687 Earth days",
+    "option3": "12 Earth years",
+    "option4": "165 Earth years",
+    "ans": 3,
+    "definition": "Jupiter orbits the Sun once every 12 Earth years."
+  },
+  {
+    "question": "Which feature best describes the planet Jupiter?",
+    "option1": "Colorful cloud bands and the Great Red Spot storm",
+    "option2": "Wide, bright rings made of ice and rock",
+    "option3": "Thick sulfuric acid clouds and the hottest surface of any planet",
+    "option4": "A pale blue-green color and a 98-degree sideways tilt",
+    "ans": 1,
+    "definition": "Jupiter is well known for colorful cloud bands and the Great Red Spot storm."
+  },
+  {
+    "question": "Counting outward from the Sun, what position is Saturn?",
+    "option1": "3rd",
+    "option2": "8th",
+    "option3": "2nd",
+    "option4": "6th",
+    "ans": 4,
+    "definition": "Saturn is the 6th planet from the Sun in our solar system."
+  },
+  {
+    "question": "Which planet is a gas giant known for wide, bright rings made of ice and rock?",
+    "option1": "Neptune",
+    "option2": "Saturn",
+    "option3": "Uranus",
+    "option4": "Venus",
+    "ans": 2,
+    "definition": "Saturn is a gas giant famous for wide, bright rings made of ice and rock."
+  },
+  {
+    "question": "About how long does it take Saturn to complete one trip (year) around the Sun?",
+    "option1": "225 Earth days",
+    "option2": "29.5 Earth years",
+    "option3": "365 days",
+    "option4": "687 Earth days",
+    "ans": 2,
+    "definition": "Saturn orbits the Sun once every 29.5 Earth years."
+  },
+  {
+    "question": "Which feature best describes the planet Saturn?",
+    "option1": "Colorful cloud bands and the Great Red Spot storm",
+    "option2": "Liquid water oceans and a nitrogen-oxygen atmosphere supporting life",
+    "option3": "Wide, bright rings made of ice and rock",
+    "option4": "Deep blue methane clouds and the fastest winds in the solar system",
+    "ans": 3,
+    "definition": "Saturn is well known for wide, bright rings made of ice and rock."
+  },
+  {
+    "question": "Counting outward from the Sun, what position is Uranus?",
+    "option1": "4th",
+    "option2": "5th",
+    "option3": "2nd",
+    "option4": "7th",
+    "ans": 4,
+    "definition": "Uranus is the 7th planet from the Sun in our solar system."
+  },
+  {
+    "question": "Which planet is a ice giant known for a pale blue-green color and a 98-degree sideways tilt?",
+    "option1": "Saturn",
+    "option2": "Venus",
+    "option3": "Uranus",
+    "option4": "Earth",
+    "ans": 3,
+    "definition": "Uranus is a ice giant famous for a pale blue-green color and a 98-degree sideways tilt."
+  },
+  {
+    "question": "About how long does it take Uranus to complete one trip (year) around the Sun?",
+    "option1": "29.5 Earth years",
+    "option2": "84 Earth years",
+    "option3": "12 Earth years",
+    "option4": "88 Earth days",
+    "ans": 2,
+    "definition": "Uranus orbits the Sun once every 84 Earth years."
+  },
+  {
+    "question": "Which feature best describes the planet Uranus?",
+    "option1": "Wide, bright rings made of ice and rock",
+    "option2": "A pale blue-green color and a 98-degree sideways tilt",
+    "option3": "Rust-colored iron oxide dust, giant volcanoes, and polar ice caps",
+    "option4": "Deep blue methane clouds and the fastest winds in the solar system",
+    "ans": 2,
+    "definition": "Uranus is well known for a pale blue-green color and a 98-degree sideways tilt."
+  },
+  {
+    "question": "Counting outward from the Sun, what position is Neptune?",
+    "option1": "6th",
+    "option2": "8th",
+    "option3": "5th",
+    "option4": "3rd",
+    "ans": 2,
+    "definition": "Neptune is the 8th planet from the Sun in our solar system."
+  },
+  {
+    "question": "Which planet is a ice giant known for deep blue methane clouds and the fastest winds in the solar system?",
+    "option1": "Neptune",
+    "option2": "Earth",
+    "option3": "Saturn",
+    "option4": "Venus",
+    "ans": 1,
+    "definition": "Neptune is a ice giant famous for deep blue methane clouds and the fastest winds in the solar system."
+  },
+  {
+    "question": "About how long does it take Neptune to complete one trip (year) around the Sun?",
+    "option1": "687 Earth days",
+    "option2": "165 Earth years",
+    "option3": "12 Earth years",
+    "option4": "29.5 Earth years",
+    "ans": 2,
+    "definition": "Neptune orbits the Sun once every 165 Earth years."
+  },
+  {
+    "question": "Which feature best describes the planet Neptune?",
+    "option1": "Thick sulfuric acid clouds and the hottest surface of any planet",
+    "option2": "Liquid water oceans and a nitrogen-oxygen atmosphere supporting life",
+    "option3": "Deep blue methane clouds and the fastest winds in the solar system",
+    "option4": "Colorful cloud bands and the Great Red Spot storm",
+    "ans": 3,
+    "definition": "Neptune is well known for deep blue methane clouds and the fastest winds in the solar system."
+  },
+  {
+    "question": "Which planet's orbit comes right after Mercury moving outward from the Sun?",
+    "option1": "Venus",
+    "option2": "Uranus",
+    "option3": "Mars",
+    "option4": "Neptune",
+    "ans": 1,
+    "definition": "Moving outward from the Sun, Venus (2nd) orbits directly beyond Mercury (1st)."
+  },
+  {
+    "question": "Which planet orbits directly closer to the Sun than Venus?",
+    "option1": "Mercury",
+    "option2": "Mars",
+    "option3": "Neptune",
+    "option4": "Jupiter",
+    "ans": 1,
+    "definition": "Mercury (1st) is the planet immediately inside the orbit of Venus (2nd)."
+  },
+  {
+    "question": "Which planet's orbit comes right after Venus moving outward from the Sun?",
+    "option1": "Earth",
+    "option2": "Mercury",
+    "option3": "Uranus",
+    "option4": "Mars",
+    "ans": 1,
+    "definition": "Moving outward from the Sun, Earth (3rd) orbits directly beyond Venus (2nd)."
+  },
+  {
+    "question": "Which planet orbits directly closer to the Sun than Earth?",
+    "option1": "Venus",
+    "option2": "Saturn",
+    "option3": "Uranus",
+    "option4": "Mercury",
+    "ans": 1,
+    "definition": "Venus (2nd) is the planet immediately inside the orbit of Earth (3rd)."
+  },
+  {
+    "question": "Which planet's orbit comes right after Earth moving outward from the Sun?",
+    "option1": "Mercury",
+    "option2": "Uranus",
+    "option3": "Venus",
+    "option4": "Mars",
+    "ans": 4,
+    "definition": "Moving outward from the Sun, Mars (4th) orbits directly beyond Earth (3rd)."
+  },
+  {
+    "question": "Which planet orbits directly closer to the Sun than Mars?",
+    "option1": "Venus",
+    "option2": "Mercury",
+    "option3": "Neptune",
+    "option4": "Earth",
+    "ans": 4,
+    "definition": "Earth (3rd) is the planet immediately inside the orbit of Mars (4th)."
+  },
+  {
+    "question": "Which planet's orbit comes right after Mars moving outward from the Sun?",
+    "option1": "Saturn",
+    "option2": "Jupiter",
+    "option3": "Mercury",
+    "option4": "Earth",
+    "ans": 2,
+    "definition": "Moving outward from the Sun, Jupiter (5th) orbits directly beyond Mars (4th)."
+  },
+  {
+    "question": "Which planet orbits directly closer to the Sun than Jupiter?",
+    "option1": "Mars",
+    "option2": "Earth",
+    "option3": "Mercury",
+    "option4": "Uranus",
+    "ans": 1,
+    "definition": "Mars (4th) is the planet immediately inside the orbit of Jupiter (5th)."
+  },
+  {
+    "question": "Which planet's orbit comes right after Jupiter moving outward from the Sun?",
+    "option1": "Uranus",
+    "option2": "Mercury",
+    "option3": "Saturn",
+    "option4": "Earth",
+    "ans": 3,
+    "definition": "Moving outward from the Sun, Saturn (6th) orbits directly beyond Jupiter (5th)."
+  },
+  {
+    "question": "Which planet orbits directly closer to the Sun than Saturn?",
+    "option1": "Mercury",
+    "option2": "Jupiter",
+    "option3": "Neptune",
+    "option4": "Earth",
+    "ans": 2,
+    "definition": "Jupiter (5th) is the planet immediately inside the orbit of Saturn (6th)."
+  },
+  {
+    "question": "Which planet's orbit comes right after Saturn moving outward from the Sun?",
+    "option1": "Earth",
+    "option2": "Venus",
+    "option3": "Jupiter",
+    "option4": "Uranus",
+    "ans": 4,
+    "definition": "Moving outward from the Sun, Uranus (7th) orbits directly beyond Saturn (6th)."
+  },
+  {
+    "question": "Which planet orbits directly closer to the Sun than Uranus?",
+    "option1": "Saturn",
+    "option2": "Mercury",
+    "option3": "Venus",
+    "option4": "Jupiter",
+    "ans": 1,
+    "definition": "Saturn (6th) is the planet immediately inside the orbit of Uranus (7th)."
+  },
+  {
+    "question": "Which planet's orbit comes right after Uranus moving outward from the Sun?",
+    "option1": "Neptune",
+    "option2": "Saturn",
+    "option3": "Venus",
+    "option4": "Jupiter",
+    "ans": 1,
+    "definition": "Moving outward from the Sun, Neptune (8th) orbits directly beyond Uranus (7th)."
+  },
+  {
+    "question": "Which planet orbits directly closer to the Sun than Neptune?",
+    "option1": "Venus",
+    "option2": "Mercury",
+    "option3": "Saturn",
+    "option4": "Uranus",
+    "ans": 4,
+    "definition": "Uranus (7th) is the planet immediately inside the orbit of Neptune (8th)."
+  },
+  {
+    "question": "Which space mission is famous for first crewed landing on the Moon?",
+    "option1": "Apollo 11",
+    "option2": "Apollo 8",
+    "option3": "Chandrayaan-3",
+    "option4": "James Webb Space Telescope",
+    "ans": 1,
+    "definition": "Apollo 11 (launched in 1969) became famous for first crewed landing on the Moon."
+  },
+  {
+    "question": "What was the main achievement of the Apollo 11 mission?",
+    "option1": "First crewed landing on the Moon",
+    "option2": "Orbiting Jupiter and dropping a probe into its atmosphere",
+    "option3": "Safely returning its crew to Earth after an oxygen tank explosion",
+    "option4": "First crewed mission to orbit the Moon and photograph Earthrise",
+    "ans": 1,
+    "definition": "Apollo 11 launched in 1969 and accomplished first crewed landing on the Moon."
+  },
+  {
+    "question": "In which year did Apollo 11 launch?",
+    "option1": "1977",
+    "option2": "1997",
+    "option3": "1969",
+    "option4": "2023",
+    "ans": 3,
+    "definition": "Apollo 11 launched into space in 1969."
+  },
+  {
+    "question": "Which space mission is famous for first artificial satellite in Earth orbit?",
+    "option1": "Mars Pathfinder",
+    "option2": "Sputnik 1",
+    "option3": "James Webb Space Telescope",
+    "option4": "Apollo 11",
+    "ans": 2,
+    "definition": "Sputnik 1 (launched in 1957) became famous for first artificial satellite in Earth orbit."
+  },
+  {
+    "question": "What was the main achievement of the Sputnik 1 mission?",
+    "option1": "First crewed landing on the Moon",
+    "option2": "Exploring Jupiter and Saturn before entering interstellar space",
+    "option3": "First artificial satellite in Earth orbit",
+    "option4": "Orbiting Saturn and studying its rings and moons for 13 years",
+    "ans": 3,
+    "definition": "Sputnik 1 launched in 1957 and accomplished first artificial satellite in Earth orbit."
+  },
+  {
+    "question": "In which year did Sputnik 1 launch?",
+    "option1": "1957",
+    "option2": "2021",
+    "option3": "1969",
+    "option4": "1990",
+    "ans": 1,
+    "definition": "Sputnik 1 launched into space in 1957."
+  },
+  {
+    "question": "Which space mission is famous for carrying the first human into space?",
+    "option1": "Vostok 1",
+    "option2": "Perseverance",
+    "option3": "Voyager 1",
+    "option4": "OSIRIS-REx",
+    "ans": 1,
+    "definition": "Vostok 1 (launched in 1961) became famous for carrying the first human into space."
+  },
+  {
+    "question": "What was the main achievement of the Vostok 1 mission?",
+    "option1": "Safely returning its crew to Earth after an oxygen tank explosion",
+    "option2": "Collecting and returning a rock sample from asteroid Bennu",
+    "option3": "Exploring Jupiter and Saturn before entering interstellar space",
+    "option4": "Carrying the first human into space",
+    "ans": 4,
+    "definition": "Vostok 1 launched in 1961 and accomplished carrying the first human into space."
+  },
+  {
+    "question": "In which year did Vostok 1 launch?",
+    "option1": "1961",
+    "option2": "2011",
+    "option3": "1977",
+    "option4": "1990",
+    "ans": 1,
+    "definition": "Vostok 1 launched into space in 1961."
+  },
+  {
+    "question": "Which space mission is famous for capturing deep-space images from Earth orbit?",
+    "option1": "Hubble Space Telescope",
+    "option2": "Apollo 13",
+    "option3": "Parker Solar Probe",
+    "option4": "James Webb Space Telescope",
+    "ans": 1,
+    "definition": "Hubble Space Telescope (launched in 1990) became famous for capturing deep-space images from Earth orbit."
+  },
+  {
+    "question": "What was the main achievement of the Hubble Space Telescope mission?",
+    "option1": "Flying past Pluto and objects in the Kuiper Belt",
+    "option2": "First crewed mission to orbit the Moon and photograph Earthrise",
+    "option3": "Capturing deep-space images from Earth orbit",
+    "option4": "Landing near the Moon's south pole for India",
+    "ans": 3,
+    "definition": "Hubble Space Telescope launched in 1990 and accomplished capturing deep-space images from Earth orbit."
+  },
+  {
+    "question": "In which year did Hubble Space Telescope launch?",
+    "option1": "2006",
+    "option2": "1961",
+    "option3": "2011",
+    "option4": "1990",
+    "ans": 4,
+    "definition": "Hubble Space Telescope launched into space in 1990."
+  },
+  {
+    "question": "Which space mission is famous for studying the universe in infrared light from beyond the Moon?",
+    "option1": "Galileo probe",
+    "option2": "Sputnik 1",
+    "option3": "Parker Solar Probe",
+    "option4": "James Webb Space Telescope",
+    "ans": 4,
+    "definition": "James Webb Space Telescope (launched in 2021) became famous for studying the universe in infrared light from beyond the Moon."
+  },
+  {
+    "question": "What was the main achievement of the James Webb Space Telescope mission?",
+    "option1": "Orbiting Jupiter and dropping a probe into its atmosphere",
+    "option2": "Studying the universe in infrared light from beyond the Moon",
+    "option3": "Discovering thousands of exoplanets around distant stars",
+    "option4": "Capturing deep-space images from Earth orbit",
+    "ans": 2,
+    "definition": "James Webb Space Telescope launched in 2021 and accomplished studying the universe in infrared light from beyond the Moon."
+  },
+  {
+    "question": "In which year did James Webb Space Telescope launch?",
+    "option1": "1961",
+    "option2": "2021",
+    "option3": "2011",
+    "option4": "2023",
+    "ans": 2,
+    "definition": "James Webb Space Telescope launched into space in 2021."
+  },
+  {
+    "question": "Which space mission is famous for exploring Jupiter and Saturn before entering interstellar space?",
+    "option1": "OSIRIS-REx",
+    "option2": "Parker Solar Probe",
+    "option3": "Hubble Space Telescope",
+    "option4": "Voyager 1",
+    "ans": 4,
+    "definition": "Voyager 1 (launched in 1977) became famous for exploring Jupiter and Saturn before entering interstellar space."
+  },
+  {
+    "question": "What was the main achievement of the Voyager 1 mission?",
+    "option1": "First crewed mission to orbit the Moon and photograph Earthrise",
+    "option2": "First artificial satellite in Earth orbit",
+    "option3": "Collecting Mars rock samples and carrying the Ingenuity helicopter",
+    "option4": "Exploring Jupiter and Saturn before entering interstellar space",
+    "ans": 4,
+    "definition": "Voyager 1 launched in 1977 and accomplished exploring Jupiter and Saturn before entering interstellar space."
+  },
+  {
+    "question": "In which year did Voyager 1 launch?",
+    "option1": "2011",
+    "option2": "1977",
+    "option3": "2006",
+    "option4": "1990",
+    "ans": 2,
+    "definition": "Voyager 1 launched into space in 1977."
+  },
+  {
+    "question": "Which space mission is famous for flying past Pluto and objects in the Kuiper Belt?",
+    "option1": "New Horizons",
+    "option2": "James Webb Space Telescope",
+    "option3": "Apollo 13",
+    "option4": "Apollo 11",
+    "ans": 1,
+    "definition": "New Horizons (launched in 2006) became famous for flying past Pluto and objects in the Kuiper Belt."
+  },
+  {
+    "question": "What was the main achievement of the New Horizons mission?",
+    "option1": "Collecting Mars rock samples and carrying the Ingenuity helicopter",
+    "option2": "Exploring Jupiter and Saturn before entering interstellar space",
+    "option3": "Safely returning its crew to Earth after an oxygen tank explosion",
+    "option4": "Flying past Pluto and objects in the Kuiper Belt",
+    "ans": 4,
+    "definition": "New Horizons launched in 2006 and accomplished flying past Pluto and objects in the Kuiper Belt."
+  },
+  {
+    "question": "Which space mission is famous for delivering the first tiny rover, Sojourner, to Mars?",
+    "option1": "Voyager 1",
+    "option2": "Galileo probe",
+    "option3": "Mars Pathfinder",
+    "option4": "Cassini",
+    "ans": 3,
+    "definition": "Mars Pathfinder (launched in 1996) became famous for delivering the first tiny rover, Sojourner, to Mars."
+  },
+  {
+    "question": "What was the main achievement of the Mars Pathfinder mission?",
+    "option1": "Delivering the first tiny rover, Sojourner, to Mars",
+    "option2": "Studying the universe in infrared light from beyond the Moon",
+    "option3": "Exploring Jupiter and Saturn before entering interstellar space",
+    "option4": "Carrying the first human into space",
+    "ans": 1,
+    "definition": "Mars Pathfinder launched in 1996 and accomplished delivering the first tiny rover, Sojourner, to Mars."
+  },
+  {
+    "question": "Which space mission is famous for exploring Gale Crater on Mars with a nuclear-powered science lab?",
+    "option1": "Curiosity",
+    "option2": "New Horizons",
+    "option3": "Chandrayaan-3",
+    "option4": "Apollo 11",
+    "ans": 1,
+    "definition": "Curiosity (launched in 2011) became famous for exploring Gale Crater on Mars with a nuclear-powered science lab."
+  },
+  {
+    "question": "What was the main achievement of the Curiosity mission?",
+    "option1": "Carrying the first human into space",
+    "option2": "Exploring Gale Crater on Mars with a nuclear-powered science lab",
+    "option3": "First crewed landing on the Moon",
+    "option4": "Orbiting Jupiter to study its deep clouds and magnetic field",
+    "ans": 2,
+    "definition": "Curiosity launched in 2011 and accomplished exploring Gale Crater on Mars with a nuclear-powered science lab."
+  },
+  {
+    "question": "Which space mission is famous for collecting Mars rock samples and carrying the Ingenuity helicopter?",
+    "option1": "Perseverance",
+    "option2": "Curiosity",
+    "option3": "Cassini",
+    "option4": "Chandrayaan-3",
+    "ans": 1,
+    "definition": "Perseverance (launched in 2020) became famous for collecting Mars rock samples and carrying the Ingenuity helicopter."
+  },
+  {
+    "question": "What was the main achievement of the Perseverance mission?",
+    "option1": "Discovering thousands of exoplanets around distant stars",
+    "option2": "Flying closer to the Sun's corona than any spacecraft before",
+    "option3": "First crewed landing on the Moon",
+    "option4": "Collecting Mars rock samples and carrying the Ingenuity helicopter",
+    "ans": 4,
+    "definition": "Perseverance launched in 2020 and accomplished collecting Mars rock samples and carrying the Ingenuity helicopter."
+  },
+  {
+    "question": "Which space mission is famous for orbiting Saturn and studying its rings and moons for 13 years?",
+    "option1": "Cassini",
+    "option2": "Chandrayaan-3",
+    "option3": "New Horizons",
+    "option4": "Apollo 13",
+    "ans": 1,
+    "definition": "Cassini (launched in 1997) became famous for orbiting Saturn and studying its rings and moons for 13 years."
+  },
+  {
+    "question": "What was the main achievement of the Cassini mission?",
+    "option1": "First crewed landing on the Moon",
+    "option2": "First artificial satellite in Earth orbit",
+    "option3": "Orbiting Jupiter and dropping a probe into its atmosphere",
+    "option4": "Orbiting Saturn and studying its rings and moons for 13 years",
+    "ans": 4,
+    "definition": "Cassini launched in 1997 and accomplished orbiting Saturn and studying its rings and moons for 13 years."
+  },
+  {
+    "question": "Which space mission is famous for orbiting Jupiter to study its deep clouds and magnetic field?",
+    "option1": "Voyager 1",
+    "option2": "Apollo 8",
+    "option3": "Juno",
+    "option4": "Curiosity",
+    "ans": 3,
+    "definition": "Juno (launched in 2011) became famous for orbiting Jupiter to study its deep clouds and magnetic field."
+  },
+  {
+    "question": "What was the main achievement of the Juno mission?",
+    "option1": "Discovering thousands of exoplanets around distant stars",
+    "option2": "Flying closer to the Sun's corona than any spacecraft before",
+    "option3": "Landing near the Moon's south pole for India",
+    "option4": "Orbiting Jupiter to study its deep clouds and magnetic field",
+    "ans": 4,
+    "definition": "Juno launched in 2011 and accomplished orbiting Jupiter to study its deep clouds and magnetic field."
+  },
+  {
+    "question": "Which space mission is famous for landing near the Moon's south pole for India?",
+    "option1": "Apollo 13",
+    "option2": "Chandrayaan-3",
+    "option3": "New Horizons",
+    "option4": "Galileo probe",
+    "ans": 2,
+    "definition": "Chandrayaan-3 (launched in 2023) became famous for landing near the Moon's south pole for India."
+  },
+  {
+    "question": "What was the main achievement of the Chandrayaan-3 mission?",
+    "option1": "Landing near the Moon's south pole for India",
+    "option2": "Orbiting Saturn and studying its rings and moons for 13 years",
+    "option3": "Exploring Jupiter and Saturn before entering interstellar space",
+    "option4": "Testing asteroid deflection by crashing into moonlet Dimorphos",
+    "ans": 1,
+    "definition": "Chandrayaan-3 launched in 2023 and accomplished landing near the Moon's south pole for India."
+  },
+  {
+    "question": "In which year did Chandrayaan-3 launch?",
+    "option1": "1990",
+    "option2": "2023",
+    "option3": "2018",
+    "option4": "2011",
+    "ans": 2,
+    "definition": "Chandrayaan-3 launched into space in 2023."
+  },
+  {
+    "question": "Which space mission is famous for first crewed mission to orbit the Moon and photograph Earthrise?",
+    "option1": "Cassini",
+    "option2": "Parker Solar Probe",
+    "option3": "Apollo 8",
+    "option4": "Juno",
+    "ans": 3,
+    "definition": "Apollo 8 (launched in 1968) became famous for first crewed mission to orbit the Moon and photograph Earthrise."
+  },
+  {
+    "question": "What was the main achievement of the Apollo 8 mission?",
+    "option1": "First crewed mission to orbit the Moon and photograph Earthrise",
+    "option2": "Orbiting Saturn and studying its rings and moons for 13 years",
+    "option3": "First artificial satellite in Earth orbit",
+    "option4": "Orbiting Jupiter and dropping a probe into its atmosphere",
+    "ans": 1,
+    "definition": "Apollo 8 launched in 1968 and accomplished first crewed mission to orbit the Moon and photograph Earthrise."
+  },
+  {
+    "question": "Which space mission is famous for safely returning its crew to Earth after an oxygen tank explosion?",
+    "option1": "Apollo 13",
+    "option2": "Cassini",
+    "option3": "OSIRIS-REx",
+    "option4": "Juno",
+    "ans": 1,
+    "definition": "Apollo 13 (launched in 1970) became famous for safely returning its crew to Earth after an oxygen tank explosion."
+  },
+  {
+    "question": "What was the main achievement of the Apollo 13 mission?",
+    "option1": "Studying the universe in infrared light from beyond the Moon",
+    "option2": "Safely returning its crew to Earth after an oxygen tank explosion",
+    "option3": "First crewed landing on the Moon",
+    "option4": "Exploring Gale Crater on Mars with a nuclear-powered science lab",
+    "ans": 2,
+    "definition": "Apollo 13 launched in 1970 and accomplished safely returning its crew to Earth after an oxygen tank explosion."
+  },
+  {
+    "question": "Which space mission is famous for orbiting Jupiter and dropping a probe into its atmosphere?",
+    "option1": "Galileo probe",
+    "option2": "Perseverance",
+    "option3": "DART mission",
+    "option4": "Kepler Space Telescope",
+    "ans": 1,
+    "definition": "Galileo probe (launched in 1989) became famous for orbiting Jupiter and dropping a probe into its atmosphere."
+  },
+  {
+    "question": "What was the main achievement of the Galileo probe mission?",
+    "option1": "Carrying the first human into space",
+    "option2": "Orbiting Jupiter to study its deep clouds and magnetic field",
+    "option3": "Orbiting Jupiter and dropping a probe into its atmosphere",
+    "option4": "Safely returning its crew to Earth after an oxygen tank explosion",
+    "ans": 3,
+    "definition": "Galileo probe launched in 1989 and accomplished orbiting Jupiter and dropping a probe into its atmosphere."
+  },
+  {
+    "question": "Which space mission is famous for discovering thousands of exoplanets around distant stars?",
+    "option1": "OSIRIS-REx",
+    "option2": "Kepler Space Telescope",
+    "option3": "Chandrayaan-3",
+    "option4": "Galileo probe",
+    "ans": 2,
+    "definition": "Kepler Space Telescope (launched in 2009) became famous for discovering thousands of exoplanets around distant stars."
+  },
+  {
+    "question": "What was the main achievement of the Kepler Space Telescope mission?",
+    "option1": "Flying closer to the Sun's corona than any spacecraft before",
+    "option2": "Testing asteroid deflection by crashing into moonlet Dimorphos",
+    "option3": "Delivering the first tiny rover, Sojourner, to Mars",
+    "option4": "Discovering thousands of exoplanets around distant stars",
+    "ans": 4,
+    "definition": "Kepler Space Telescope launched in 2009 and accomplished discovering thousands of exoplanets around distant stars."
+  },
+  {
+    "question": "Which space mission is famous for flying closer to the Sun's corona than any spacecraft before?",
+    "option1": "Sputnik 1",
+    "option2": "Apollo 11",
+    "option3": "Parker Solar Probe",
+    "option4": "James Webb Space Telescope",
+    "ans": 3,
+    "definition": "Parker Solar Probe (launched in 2018) became famous for flying closer to the Sun's corona than any spacecraft before."
+  },
+  {
+    "question": "What was the main achievement of the Parker Solar Probe mission?",
+    "option1": "Discovering thousands of exoplanets around distant stars",
+    "option2": "First crewed landing on the Moon",
+    "option3": "Flying closer to the Sun's corona than any spacecraft before",
+    "option4": "Exploring Jupiter and Saturn before entering interstellar space",
+    "ans": 3,
+    "definition": "Parker Solar Probe launched in 2018 and accomplished flying closer to the Sun's corona than any spacecraft before."
+  },
+  {
+    "question": "Which space mission is famous for collecting and returning a rock sample from asteroid Bennu?",
+    "option1": "Curiosity",
+    "option2": "Kepler Space Telescope",
+    "option3": "Chandrayaan-3",
+    "option4": "OSIRIS-REx",
+    "ans": 4,
+    "definition": "OSIRIS-REx (launched in 2016) became famous for collecting and returning a rock sample from asteroid Bennu."
+  },
+  {
+    "question": "What was the main achievement of the OSIRIS-REx mission?",
+    "option1": "Collecting and returning a rock sample from asteroid Bennu",
+    "option2": "Collecting Mars rock samples and carrying the Ingenuity helicopter",
+    "option3": "Orbiting Saturn and studying its rings and moons for 13 years",
+    "option4": "Safely returning its crew to Earth after an oxygen tank explosion",
+    "ans": 1,
+    "definition": "OSIRIS-REx launched in 2016 and accomplished collecting and returning a rock sample from asteroid Bennu."
+  },
+  {
+    "question": "Which space mission is famous for testing asteroid deflection by crashing into moonlet Dimorphos?",
+    "option1": "Mars Pathfinder",
+    "option2": "DART mission",
+    "option3": "Galileo probe",
+    "option4": "Cassini",
+    "ans": 2,
+    "definition": "DART mission (launched in 2021) became famous for testing asteroid deflection by crashing into moonlet Dimorphos."
+  },
+  {
+    "question": "What was the main achievement of the DART mission mission?",
+    "option1": "Flying past Pluto and objects in the Kuiper Belt",
+    "option2": "Exploring Jupiter and Saturn before entering interstellar space",
+    "option3": "Capturing deep-space images from Earth orbit",
+    "option4": "Testing asteroid deflection by crashing into moonlet Dimorphos",
+    "ans": 4,
+    "definition": "DART mission launched in 2021 and accomplished testing asteroid deflection by crashing into moonlet Dimorphos."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Hunter with three bright belt stars?",
+    "option1": "Draco",
+    "option2": "Orion",
+    "option3": "Pegasus",
+    "option4": "Gemini",
+    "ans": 2,
+    "definition": "Orion is well known to stargazers as the Hunter with three bright belt stars, best spotted during winter in the Northern Hemisphere."
+  },
+  {
+    "question": "What is the constellation or star cluster Orion famous for representing?",
+    "option1": "The Twins marked by bright stars Castor and Pollux",
+    "option2": "The Winged Horse recognized by a giant square of four stars",
+    "option3": "The Southern Cross used to find south in the Southern Hemisphere",
+    "option4": "The Hunter with three bright belt stars",
+    "ans": 4,
+    "definition": "In sky maps, Orion is recognized as the Hunter with three bright belt stars."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Great Bear that contains the Big Dipper?",
+    "option1": "Aquila",
+    "option2": "Ursa Major",
+    "option3": "Ursa Minor",
+    "option4": "Lyra",
+    "ans": 2,
+    "definition": "Ursa Major is well known to stargazers as the Great Bear that contains the Big Dipper, best spotted during all year from northern skies."
+  },
+  {
+    "question": "What is the constellation or star cluster Ursa Major famous for representing?",
+    "option1": "The Little Bear whose tail ends at Polaris",
+    "option2": "The Hunter with three bright belt stars",
+    "option3": "The Great Bear that contains the Big Dipper",
+    "option4": "A small harp constellation holding the bright blue-white star Vega",
+    "ans": 3,
+    "definition": "In sky maps, Ursa Major is recognized as the Great Bear that contains the Big Dipper."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Little Bear whose tail ends at Polaris?",
+    "option1": "Scorpius",
+    "option2": "Crux",
+    "option3": "Ursa Minor",
+    "option4": "Cassiopeia",
+    "ans": 3,
+    "definition": "Ursa Minor is well known to stargazers as the Little Bear whose tail ends at Polaris, best spotted during all year from northern skies."
+  },
+  {
+    "question": "What is the constellation or star cluster Ursa Minor famous for representing?",
+    "option1": "The Dragon winding around the Little Dipper",
+    "option2": "A small harp constellation holding the bright blue-white star Vega",
+    "option3": "The Little Bear whose tail ends at Polaris",
+    "option4": "The Bull featuring the Pleiades star cluster and red star Aldebaran",
+    "ans": 3,
+    "definition": "In sky maps, Ursa Minor is recognized as the Little Bear whose tail ends at Polaris."
+  },
+  {
+    "question": "Which star pattern or constellation is known as a queen shaped like a giant W or M in the sky?",
+    "option1": "Cassiopeia",
+    "option2": "Draco",
+    "option3": "Ursa Major",
+    "option4": "Canis Major",
+    "ans": 1,
+    "definition": "Cassiopeia is well known to stargazers as a queen shaped like a giant W or M in the sky, best spotted during autumn and winter evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Cassiopeia famous for representing?",
+    "option1": "A queen shaped like a giant W or M in the sky",
+    "option2": "The Lion with a backwards question mark of stars",
+    "option3": "The Twins marked by bright stars Castor and Pollux",
+    "option4": "The Little Bear whose tail ends at Polaris",
+    "ans": 1,
+    "definition": "In sky maps, Cassiopeia is recognized as a queen shaped like a giant W or M in the sky."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Lion with a backwards question mark of stars?",
+    "option1": "Pegasus",
+    "option2": "Leo",
+    "option3": "Cassiopeia",
+    "option4": "Aquila",
+    "ans": 2,
+    "definition": "Leo is well known to stargazers as the Lion with a backwards question mark of stars, best spotted during spring evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Leo famous for representing?",
+    "option1": "The Scorpion with a curved tail and bright red star Antares",
+    "option2": "A small harp constellation holding the bright blue-white star Vega",
+    "option3": "The Winged Horse recognized by a giant square of four stars",
+    "option4": "The Lion with a backwards question mark of stars",
+    "ans": 4,
+    "definition": "In sky maps, Leo is recognized as the Lion with a backwards question mark of stars."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Scorpion with a curved tail and bright red star Antares?",
+    "option1": "Crux",
+    "option2": "Scorpius",
+    "option3": "Cassiopeia",
+    "option4": "Orion",
+    "ans": 2,
+    "definition": "Scorpius is well known to stargazers as the Scorpion with a curved tail and bright red star Antares, best spotted during summer evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Scorpius famous for representing?",
+    "option1": "The Bull featuring the Pleiades star cluster and red star Aldebaran",
+    "option2": "The Scorpion with a curved tail and bright red star Antares",
+    "option3": "The Dragon winding around the Little Dipper",
+    "option4": "A small harp constellation holding the bright blue-white star Vega",
+    "ans": 2,
+    "definition": "In sky maps, Scorpius is recognized as the Scorpion with a curved tail and bright red star Antares."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Swan flying along the Milky Way (also called the Northern Cross)?",
+    "option1": "Cygnus",
+    "option2": "Cassiopeia",
+    "option3": "Leo",
+    "option4": "Pegasus",
+    "ans": 1,
+    "definition": "Cygnus is well known to stargazers as the Swan flying along the Milky Way (also called the Northern Cross), best spotted during summer and autumn evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Cygnus famous for representing?",
+    "option1": "The Bull featuring the Pleiades star cluster and red star Aldebaran",
+    "option2": "The Eagle led by the bright star Altair",
+    "option3": "The Winged Horse recognized by a giant square of four stars",
+    "option4": "The Swan flying along the Milky Way (also called the Northern Cross)",
+    "ans": 4,
+    "definition": "In sky maps, Cygnus is recognized as the Swan flying along the Milky Way (also called the Northern Cross)."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Bull featuring the Pleiades star cluster and red star Aldebaran?",
+    "option1": "Taurus",
+    "option2": "Pegasus",
+    "option3": "Lyra",
+    "option4": "Pleiades",
+    "ans": 1,
+    "definition": "Taurus is well known to stargazers as the Bull featuring the Pleiades star cluster and red star Aldebaran, best spotted during winter evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Taurus famous for representing?",
+    "option1": "The Hunter with three bright belt stars",
+    "option2": "The Bull featuring the Pleiades star cluster and red star Aldebaran",
+    "option3": "A queen shaped like a giant W or M in the sky",
+    "option4": "The Great Bear that contains the Big Dipper",
+    "ans": 2,
+    "definition": "In sky maps, Taurus is recognized as the Bull featuring the Pleiades star cluster and red star Aldebaran."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Twins marked by bright stars Castor and Pollux?",
+    "option1": "Canis Major",
+    "option2": "Cygnus",
+    "option3": "Gemini",
+    "option4": "Cassiopeia",
+    "ans": 3,
+    "definition": "Gemini is well known to stargazers as the Twins marked by bright stars Castor and Pollux, best spotted during winter and spring evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Gemini famous for representing?",
+    "option1": "The Lion with a backwards question mark of stars",
+    "option2": "The Swan flying along the Milky Way (also called the Northern Cross)",
+    "option3": "A queen shaped like a giant W or M in the sky",
+    "option4": "The Twins marked by bright stars Castor and Pollux",
+    "ans": 4,
+    "definition": "In sky maps, Gemini is recognized as the Twins marked by bright stars Castor and Pollux."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Southern Cross used to find south in the Southern Hemisphere?",
+    "option1": "Lyra",
+    "option2": "Crux",
+    "option3": "Ursa Major",
+    "option4": "Taurus",
+    "ans": 2,
+    "definition": "Crux is well known to stargazers as the Southern Cross used to find south in the Southern Hemisphere, best spotted during all year in southern skies."
+  },
+  {
+    "question": "What is the constellation or star cluster Crux famous for representing?",
+    "option1": "The Southern Cross used to find south in the Southern Hemisphere",
+    "option2": "The Seven Sisters open star cluster",
+    "option3": "The Bull featuring the Pleiades star cluster and red star Aldebaran",
+    "option4": "The Swan flying along the Milky Way (also called the Northern Cross)",
+    "ans": 1,
+    "definition": "In sky maps, Crux is recognized as the Southern Cross used to find south in the Southern Hemisphere."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Seven Sisters open star cluster?",
+    "option1": "Pleiades",
+    "option2": "Lyra",
+    "option3": "Scorpius",
+    "option4": "Gemini",
+    "ans": 1,
+    "definition": "Pleiades is well known to stargazers as the Seven Sisters open star cluster, best spotted during winter evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Pleiades famous for representing?",
+    "option1": "The Scorpion with a curved tail and bright red star Antares",
+    "option2": "The Seven Sisters open star cluster",
+    "option3": "A queen shaped like a giant W or M in the sky",
+    "option4": "The Southern Cross used to find south in the Southern Hemisphere",
+    "ans": 2,
+    "definition": "In sky maps, Pleiades is recognized as the Seven Sisters open star cluster."
+  },
+  {
+    "question": "Which star pattern or constellation is known as a small harp constellation holding the bright blue-white star Vega?",
+    "option1": "Gemini",
+    "option2": "Cassiopeia",
+    "option3": "Taurus",
+    "option4": "Lyra",
+    "ans": 4,
+    "definition": "Lyra is well known to stargazers as a small harp constellation holding the bright blue-white star Vega, best spotted during summer evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Lyra famous for representing?",
+    "option1": "The Southern Cross used to find south in the Southern Hemisphere",
+    "option2": "The Hunter with three bright belt stars",
+    "option3": "The Dragon winding around the Little Dipper",
+    "option4": "A small harp constellation holding the bright blue-white star Vega",
+    "ans": 4,
+    "definition": "In sky maps, Lyra is recognized as a small harp constellation holding the bright blue-white star Vega."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Eagle led by the bright star Altair?",
+    "option1": "Pleiades",
+    "option2": "Aquila",
+    "option3": "Draco",
+    "option4": "Crux",
+    "ans": 2,
+    "definition": "Aquila is well known to stargazers as the Eagle led by the bright star Altair, best spotted during summer evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Aquila famous for representing?",
+    "option1": "The Hunter with three bright belt stars",
+    "option2": "The Eagle led by the bright star Altair",
+    "option3": "The Twins marked by bright stars Castor and Pollux",
+    "option4": "The Southern Cross used to find south in the Southern Hemisphere",
+    "ans": 2,
+    "definition": "In sky maps, Aquila is recognized as the Eagle led by the bright star Altair."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Great Dog containing Sirius, the brightest night star?",
+    "option1": "Orion",
+    "option2": "Pegasus",
+    "option3": "Canis Major",
+    "option4": "Draco",
+    "ans": 3,
+    "definition": "Canis Major is well known to stargazers as the Great Dog containing Sirius, the brightest night star, best spotted during winter evenings."
+  },
+  {
+    "question": "What is the constellation or star cluster Canis Major famous for representing?",
+    "option1": "A queen shaped like a giant W or M in the sky",
+    "option2": "The Great Dog containing Sirius, the brightest night star",
+    "option3": "The Winged Horse recognized by a giant square of four stars",
+    "option4": "The Great Bear that contains the Big Dipper",
+    "ans": 2,
+    "definition": "In sky maps, Canis Major is recognized as the Great Dog containing Sirius, the brightest night star."
+  },
+  {
+    "question": "Which star pattern or constellation is known as the Dragon winding around the Little Dipper?",
+    "option1": "Lyra",
+    "option2": "Crux",
+    "option3": "Draco",
+    "option4": "Ursa Major",
+    "ans": 3,
+    "definition": "Draco is well known to stargazers as the Dragon winding around the Little Dipper, best spotted during all year from northern skies."
+  }
+]

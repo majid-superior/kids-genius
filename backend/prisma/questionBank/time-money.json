@@ -1,0 +1,2297 @@
+[
+  {
+    "question": "How many hours are in 1 full day?",
+    "option1": "12",
+    "option2": "60",
+    "option3": "36",
+    "option4": "24",
+    "ans": 4,
+    "definition": "A full day (daytime plus night) has 24 hours."
+  },
+  {
+    "question": "How many minutes are in half an hour?",
+    "option1": "45",
+    "option2": "15",
+    "option3": "60",
+    "option4": "30",
+    "ans": 4,
+    "definition": "Half of 60 minutes is 30 minutes."
+  },
+  {
+    "question": "How many minutes are in a quarter of an hour?",
+    "option1": "45",
+    "option2": "25",
+    "option3": "15",
+    "option4": "30",
+    "ans": 3,
+    "definition": "One-fourth of 60 minutes is 60 ÷ 4 = 15 minutes."
+  },
+  {
+    "question": "How many minutes are in three-quarters of an hour?",
+    "option1": "45",
+    "option2": "50",
+    "option3": "15",
+    "option4": "30",
+    "ans": 1,
+    "definition": "3/4 of 60 minutes is 15 × 3 = 45 minutes."
+  },
+  {
+    "question": "How many minutes are in 2 hours?",
+    "option1": "100",
+    "option2": "120",
+    "option3": "60",
+    "option4": "180",
+    "ans": 2,
+    "definition": "2 × 60 = 120 minutes."
+  },
+  {
+    "question": "How many minutes are in 3 hours?",
+    "option1": "240",
+    "option2": "150",
+    "option3": "120",
+    "option4": "180",
+    "ans": 4,
+    "definition": "3 × 60 = 180 minutes."
+  },
+  {
+    "question": "How many minutes are in 4 hours?",
+    "option1": "180",
+    "option2": "300",
+    "option3": "200",
+    "option4": "240",
+    "ans": 4,
+    "definition": "4 × 60 = 240 minutes."
+  },
+  {
+    "question": "How many minutes are in 1 hour and 25 minutes?",
+    "option1": "95",
+    "option2": "125",
+    "option3": "85",
+    "option4": "75",
+    "ans": 3,
+    "definition": "60 + 25 = 85 minutes."
+  },
+  {
+    "question": "How many minutes are in 2 hours and 15 minutes?",
+    "option1": "125",
+    "option2": "145",
+    "option3": "115",
+    "option4": "135",
+    "ans": 4,
+    "definition": "120 + 15 = 135 minutes."
+  },
+  {
+    "question": "How many seconds are in 2 minutes?",
+    "option1": "60",
+    "option2": "180",
+    "option3": "100",
+    "option4": "120",
+    "ans": 4,
+    "definition": "2 × 60 = 120 seconds."
+  },
+  {
+    "question": "How many seconds are in 5 minutes?",
+    "option1": "500",
+    "option2": "360",
+    "option3": "300",
+    "option4": "250",
+    "ans": 3,
+    "definition": "5 × 60 = 300 seconds."
+  },
+  {
+    "question": "How many seconds are in 1 minute and 30 seconds?",
+    "option1": "100",
+    "option2": "90",
+    "option3": "75",
+    "option4": "130",
+    "ans": 2,
+    "definition": "60 + 30 = 90 seconds."
+  },
+  {
+    "question": "How many hours are in 2 days?",
+    "option1": "24",
+    "option2": "36",
+    "option3": "72",
+    "option4": "48",
+    "ans": 4,
+    "definition": "2 × 24 = 48 hours."
+  },
+  {
+    "question": "How many hours are in 3 days?",
+    "option1": "96",
+    "option2": "60",
+    "option3": "72",
+    "option4": "48",
+    "ans": 3,
+    "definition": "3 × 24 = 72 hours."
+  },
+  {
+    "question": "If a movie is 150 minutes long, how many hours and minutes is that?",
+    "option1": "2 hours 15 minutes",
+    "option2": "1 hour 50 minutes",
+    "option3": "2 hours 30 minutes",
+    "option4": "3 hours",
+    "ans": 3,
+    "definition": "120 minutes is 2 hours, plus 30 minutes remaining = 2 hours 30 minutes."
+  },
+  {
+    "question": "Convert 95 minutes into hours and minutes.",
+    "option1": "2 hours 5 minutes",
+    "option2": "1 hour 35 minutes",
+    "option3": "1 hour 25 minutes",
+    "option4": "1 hour 45 minutes",
+    "ans": 2,
+    "definition": "95 - 60 = 35, so 95 minutes is 1 hour 35 minutes."
+  },
+  {
+    "question": "On an analog clock, how many minutes does it take the minute hand to move from 12 to 4?",
+    "option1": "25 minutes",
+    "option2": "15 minutes",
+    "option3": "20 minutes",
+    "option4": "4 minutes",
+    "ans": 3,
+    "definition": "Each number on the clock stands for 5 minutes: 4 × 5 = 20 minutes."
+  },
+  {
+    "question": "On an analog clock, if the minute hand points to 9, how many minutes past the hour is it?",
+    "option1": "50 minutes",
+    "option2": "45 minutes",
+    "option3": "35 minutes",
+    "option4": "9 minutes",
+    "ans": 2,
+    "definition": "9 × 5 = 45 minutes past the hour (also called quarter to the next hour)."
+  },
+  {
+    "question": "On an analog clock, which number does the minute hand point to at 'half past 4'?",
+    "option1": "12",
+    "option2": "3",
+    "option3": "6",
+    "option4": "4",
+    "ans": 3,
+    "definition": "Half past means 30 minutes, and 30 ÷ 5 = 6."
+  },
+  {
+    "question": "On an analog clock, which number does the minute hand point to at 'quarter past 7'?",
+    "option1": "4",
+    "option2": "3",
+    "option3": "7",
+    "option4": "9",
+    "ans": 2,
+    "definition": "Quarter past is 15 minutes, and 15 ÷ 5 = 3."
+  },
+  {
+    "question": "What digital time means the same as 'quarter to 5'?",
+    "option1": "5:45",
+    "option2": "4:45",
+    "option3": "5:15",
+    "option4": "4:15",
+    "ans": 2,
+    "definition": "Quarter to 5 means 15 minutes before 5:00, which is 4:45."
+  },
+  {
+    "question": "What digital time means the same as 'quarter past 9'?",
+    "option1": "9:15",
+    "option2": "8:45",
+    "option3": "9:30",
+    "option4": "9:45",
+    "ans": 1,
+    "definition": "Quarter past 9 means 15 minutes after 9:00, which is 9:15."
+  },
+  {
+    "question": "What digital time means the same as 'half past 11'?",
+    "option1": "11:45",
+    "option2": "11:15",
+    "option3": "10:30",
+    "option4": "11:30",
+    "ans": 4,
+    "definition": "Half past 11 means 30 minutes after 11:00, which is 11:30."
+  },
+  {
+    "question": "What time is 12:00 during the daytime when the sun is high?",
+    "option1": "Dusk",
+    "option2": "Midnight",
+    "option3": "Dawn",
+    "option4": "Noon",
+    "ans": 4,
+    "definition": "12:00 PM during the day is called noon."
+  },
+  {
+    "question": "What time is 12:00 in the middle of the night?",
+    "option1": "Midnight",
+    "option2": "Noon",
+    "option3": "Sunset",
+    "option4": "Morning",
+    "ans": 1,
+    "definition": "12:00 AM at night is called midnight."
+  },
+  {
+    "question": "What does AM stand for when telling time?",
+    "option1": "Afternoon minutes",
+    "option2": "After noon (evening)",
+    "option3": "Before noon (morning)",
+    "option4": "At midnight",
+    "ans": 3,
+    "definition": "AM refers to times from midnight (12:00 AM) up to just before noon."
+  },
+  {
+    "question": "Which time is in the evening: 7:30 AM or 7:30 PM?",
+    "option1": "Both are evening",
+    "option2": "7:30 AM",
+    "option3": "7:30 PM",
+    "option4": "Neither",
+    "ans": 3,
+    "definition": "PM is used from noon until midnight, so 7:30 PM is in the evening."
+  },
+  {
+    "question": "In 24-hour clock time, what is 2:00 PM?",
+    "option1": "20:00",
+    "option2": "14:00",
+    "option3": "12:00",
+    "option4": "16:00",
+    "ans": 2,
+    "definition": "Add 12 to PM hours: 2 + 12 = 14:00."
+  },
+  {
+    "question": "In 24-hour clock time, what is 5:30 PM?",
+    "option1": "17:30",
+    "option2": "16:30",
+    "option3": "18:30",
+    "option4": "15:30",
+    "ans": 1,
+    "definition": "5 + 12 = 17, so 5:30 PM is 17:30."
+  },
+  {
+    "question": "In 24-hour clock time, what is 9:15 PM?",
+    "option1": "21:15",
+    "option2": "19:15",
+    "option3": "22:15",
+    "option4": "20:15",
+    "ans": 1,
+    "definition": "9 + 12 = 21, so 9:15 PM is 21:15."
+  },
+  {
+    "question": "What 12-hour time is equal to 16:00?",
+    "option1": "6:00 PM",
+    "option2": "8:00 PM",
+    "option3": "4:00 PM",
+    "option4": "4:00 AM",
+    "ans": 3,
+    "definition": "16 - 12 = 4, so 16:00 is 4:00 PM."
+  },
+  {
+    "question": "What 12-hour time is equal to 20:45?",
+    "option1": "8:45 PM",
+    "option2": "8:45 AM",
+    "option3": "10:45 PM",
+    "option4": "6:45 PM",
+    "ans": 1,
+    "definition": "20 - 12 = 8, so 20:45 is 8:45 PM."
+  },
+  {
+    "question": "How many times does the hour hand go completely around an analog clock in one 24-hour day?",
+    "option1": "12 times",
+    "option2": "1 time",
+    "option3": "2 times",
+    "option4": "24 times",
+    "ans": 3,
+    "definition": "Since a clock face has 12 hours, the hour hand goes around twice in 24 hours."
+  },
+  {
+    "question": "How many minutes are in 5 hours?",
+    "option1": "300",
+    "option2": "330",
+    "option3": "285",
+    "option4": "315",
+    "ans": 1,
+    "definition": "5 × 60 = 300 minutes."
+  },
+  {
+    "question": "How many minutes are in 6 hours?",
+    "option1": "375",
+    "option2": "345",
+    "option3": "390",
+    "option4": "360",
+    "ans": 4,
+    "definition": "6 × 60 = 360 minutes."
+  },
+  {
+    "question": "How many minutes are in 1 hour and 45 minutes?",
+    "option1": "120",
+    "option2": "90",
+    "option3": "105",
+    "option4": "135",
+    "ans": 3,
+    "definition": "60 + 45 = 105 minutes."
+  },
+  {
+    "question": "How many minutes are in 2 hours and 40 minutes?",
+    "option1": "160",
+    "option2": "145",
+    "option3": "190",
+    "option4": "175",
+    "ans": 1,
+    "definition": "120 + 40 = 160 minutes."
+  },
+  {
+    "question": "How many seconds are in 3 minutes?",
+    "option1": "165",
+    "option2": "210",
+    "option3": "180",
+    "option4": "195",
+    "ans": 3,
+    "definition": "3 × 60 = 180 seconds."
+  },
+  {
+    "question": "How many seconds are in 4 minutes?",
+    "option1": "270",
+    "option2": "240",
+    "option3": "225",
+    "option4": "255",
+    "ans": 2,
+    "definition": "4 × 60 = 240 seconds."
+  },
+  {
+    "question": "How many seconds are in 2 minutes and 15 seconds?",
+    "option1": "165",
+    "option2": "120",
+    "option3": "135",
+    "option4": "150",
+    "ans": 3,
+    "definition": "120 + 15 = 135 seconds."
+  },
+  {
+    "question": "How many hours are in 180 minutes?",
+    "option1": "18",
+    "option2": "63",
+    "option3": "33",
+    "option4": "3",
+    "ans": 4,
+    "definition": "180 ÷ 60 = 3 hours."
+  },
+  {
+    "question": "How many hours are in 240 minutes?",
+    "option1": "64",
+    "option2": "19",
+    "option3": "34",
+    "option4": "4",
+    "ans": 4,
+    "definition": "240 ÷ 60 = 4 hours."
+  },
+  {
+    "question": "How many hours are in 300 minutes?",
+    "option1": "35",
+    "option2": "65",
+    "option3": "20",
+    "option4": "5",
+    "ans": 4,
+    "definition": "300 ÷ 60 = 5 hours."
+  },
+  {
+    "question": "How many minutes are in 180 seconds?",
+    "option1": "18",
+    "option2": "33",
+    "option3": "3",
+    "option4": "63",
+    "ans": 3,
+    "definition": "180 ÷ 60 = 3 minutes."
+  },
+  {
+    "question": "How many minutes are in 420 seconds?",
+    "option1": "22",
+    "option2": "37",
+    "option3": "7",
+    "option4": "67",
+    "ans": 3,
+    "definition": "420 ÷ 60 = 7 minutes."
+  },
+  {
+    "question": "How many hours are in 4 days?",
+    "option1": "96",
+    "option2": "126",
+    "option3": "111",
+    "option4": "81",
+    "ans": 1,
+    "definition": "4 × 24 = 96 hours."
+  },
+  {
+    "question": "How many days are in 72 hours?",
+    "option1": "63",
+    "option2": "33",
+    "option3": "3",
+    "option4": "18",
+    "ans": 3,
+    "definition": "72 ÷ 24 = 3 days."
+  },
+  {
+    "question": "How many days are in 48 hours?",
+    "option1": "62",
+    "option2": "17",
+    "option3": "2",
+    "option4": "32",
+    "ans": 3,
+    "definition": "48 ÷ 24 = 2 days."
+  },
+  {
+    "question": "How many hours are in 1 week (7 days)?",
+    "option1": "198",
+    "option2": "183",
+    "option3": "168",
+    "option4": "153",
+    "ans": 3,
+    "definition": "7 × 24 = 168 hours."
+  },
+  {
+    "question": "How many minutes are in half of half an hour?",
+    "option1": "75",
+    "option2": "15",
+    "option3": "45",
+    "option4": "30",
+    "ans": 2,
+    "definition": "Half of 30 minutes is 15 minutes."
+  },
+  {
+    "question": "How many seconds are in half a minute?",
+    "option1": "15",
+    "option2": "30",
+    "option3": "45",
+    "option4": "60",
+    "ans": 2,
+    "definition": "60 ÷ 2 = 30 seconds."
+  },
+  {
+    "question": "How many seconds are in a quarter of a minute?",
+    "option1": "75",
+    "option2": "15",
+    "option3": "45",
+    "option4": "30",
+    "ans": 2,
+    "definition": "60 ÷ 4 = 15 seconds."
+  },
+  {
+    "question": "How many minutes are in 10 hours?",
+    "option1": "630",
+    "option2": "585",
+    "option3": "600",
+    "option4": "615",
+    "ans": 3,
+    "definition": "10 × 60 = 600 minutes."
+  },
+  {
+    "question": "A math class starts at 9:00 AM and lasts 45 minutes. When does it end?",
+    "option1": "10:00 AM",
+    "option2": "9:45 AM",
+    "option3": "10:45 AM",
+    "option4": "9:30 AM",
+    "ans": 2,
+    "definition": "Starting at 9:00 AM and adding 45 minutes gives 9:45 AM."
+  },
+  {
+    "question": "Recess starts at 10:15 AM and lasts 30 minutes. What time does recess end?",
+    "option1": "11:45 AM",
+    "option2": "11:00 AM",
+    "option3": "10:30 AM",
+    "option4": "10:45 AM",
+    "ans": 4,
+    "definition": "Starting at 10:15 AM and adding 30 minutes gives 10:45 AM."
+  },
+  {
+    "question": "A soccer practice starts at 2:00 PM and lasts 1 hour 30 minutes. When does it finish?",
+    "option1": "3:45 PM",
+    "option2": "3:15 PM",
+    "option3": "4:30 PM",
+    "option4": "3:30 PM",
+    "ans": 4,
+    "definition": "Starting at 2:00 PM and adding 90 minutes gives 3:30 PM."
+  },
+  {
+    "question": "Maya starts reading at 3:20 PM and reads for 40 minutes. What time does she stop?",
+    "option1": "4:00 PM",
+    "option2": "5:00 PM",
+    "option3": "3:45 PM",
+    "option4": "4:15 PM",
+    "ans": 1,
+    "definition": "Starting at 3:20 PM and adding 40 minutes gives 4:00 PM."
+  },
+  {
+    "question": "A cake goes into the oven at 4:45 PM for 35 minutes. When is it ready?",
+    "option1": "5:35 PM",
+    "option2": "5:05 PM",
+    "option3": "5:20 PM",
+    "option4": "6:20 PM",
+    "ans": 3,
+    "definition": "Starting at 4:45 PM and adding 35 minutes gives 5:20 PM."
+  },
+  {
+    "question": "Ali starts homework at 8:30 AM and works for 1 hour 15 minutes. When does he finish?",
+    "option1": "9:45 AM",
+    "option2": "9:30 AM",
+    "option3": "10:00 AM",
+    "option4": "10:45 AM",
+    "ans": 1,
+    "definition": "Starting at 8:30 AM and adding 75 minutes gives 9:45 AM."
+  },
+  {
+    "question": "A cartoon starts at 1:10 PM and lasts 50 minutes. What time does it end?",
+    "option1": "3:00 PM",
+    "option2": "2:00 PM",
+    "option3": "2:15 PM",
+    "option4": "1:45 PM",
+    "ans": 2,
+    "definition": "Starting at 1:10 PM and adding 50 minutes gives 2:00 PM."
+  },
+  {
+    "question": "Lunch begins at 11:40 AM and lasts 45 minutes. When does lunch end?",
+    "option1": "12:25 PM",
+    "option2": "12:40 PM",
+    "option3": "1:25 PM",
+    "option4": "12:10 PM",
+    "ans": 1,
+    "definition": "Starting at 11:40 AM and adding 45 minutes gives 12:25 PM."
+  },
+  {
+    "question": "A train leaves at 5:15 PM and the trip takes 1 hour 45 minutes. When does it arrive?",
+    "option1": "7:00 PM",
+    "option2": "8:00 PM",
+    "option3": "6:45 PM",
+    "option4": "7:15 PM",
+    "ans": 1,
+    "definition": "Starting at 5:15 PM and adding 105 minutes gives 7:00 PM."
+  },
+  {
+    "question": "A family game starts at 7:30 PM and lasts 55 minutes. When does it end?",
+    "option1": "8:25 PM",
+    "option2": "9:25 PM",
+    "option3": "8:40 PM",
+    "option4": "8:10 PM",
+    "ans": 1,
+    "definition": "Starting at 7:30 PM and adding 55 minutes gives 8:25 PM."
+  },
+  {
+    "question": "A school bus leaves at 7:50 AM and takes 25 minutes. When does it arrive at school?",
+    "option1": "8:00 AM",
+    "option2": "8:30 AM",
+    "option3": "8:15 AM",
+    "option4": "9:15 AM",
+    "ans": 3,
+    "definition": "Starting at 7:50 AM and adding 25 minutes gives 8:15 AM."
+  },
+  {
+    "question": "A movie begins at 12:20 PM and lasts 1 hour 35 minutes. What time does it end?",
+    "option1": "2:10 PM",
+    "option2": "1:40 PM",
+    "option3": "1:55 PM",
+    "option4": "2:55 PM",
+    "ans": 3,
+    "definition": "Starting at 12:20 PM and adding 95 minutes gives 1:55 PM."
+  },
+  {
+    "question": "A science fair runs from 3:45 PM for 2 hours. When does it close?",
+    "option1": "6:00 PM",
+    "option2": "6:45 PM",
+    "option3": "5:30 PM",
+    "option4": "5:45 PM",
+    "ans": 4,
+    "definition": "Starting at 3:45 PM and adding 120 minutes gives 5:45 PM."
+  },
+  {
+    "question": "Art class starts at 10:05 AM and lasts 55 minutes. When does it finish?",
+    "option1": "12:00 PM",
+    "option2": "11:00 AM",
+    "option3": "10:45 AM",
+    "option4": "11:15 AM",
+    "ans": 2,
+    "definition": "Starting at 10:05 AM and adding 55 minutes gives 11:00 AM."
+  },
+  {
+    "question": "Dinner prep starts at 6:10 PM and takes 1 hour 5 minutes. When is dinner ready?",
+    "option1": "7:30 PM",
+    "option2": "7:00 PM",
+    "option3": "8:15 PM",
+    "option4": "7:15 PM",
+    "ans": 4,
+    "definition": "Starting at 6:10 PM and adding 65 minutes gives 7:15 PM."
+  },
+  {
+    "question": "A museum tour starts at 11:25 AM and lasts 1 hour 30 minutes. When does it end?",
+    "option1": "1:10 PM",
+    "option2": "12:55 PM",
+    "option3": "12:40 PM",
+    "option4": "1:55 PM",
+    "ans": 2,
+    "definition": "Starting at 11:25 AM and adding 90 minutes gives 12:55 PM."
+  },
+  {
+    "question": "Sara begins piano practice at 2:50 PM and plays for 40 minutes. What time does she stop?",
+    "option1": "3:30 PM",
+    "option2": "4:30 PM",
+    "option3": "3:15 PM",
+    "option4": "3:45 PM",
+    "ans": 1,
+    "definition": "Starting at 2:50 PM and adding 40 minutes gives 3:30 PM."
+  },
+  {
+    "question": "A hike starts at 9:35 AM and takes 1 hour 25 minutes. When do hikers return?",
+    "option1": "11:00 AM",
+    "option2": "11:15 AM",
+    "option3": "10:45 AM",
+    "option4": "12:00 PM",
+    "ans": 1,
+    "definition": "Starting at 9:35 AM and adding 85 minutes gives 11:00 AM."
+  },
+  {
+    "question": "Leo starts painting at 4:05 PM and finishes 1 hour 10 minutes later. What time is that?",
+    "option1": "6:15 PM",
+    "option2": "5:30 PM",
+    "option3": "5:00 PM",
+    "option4": "5:15 PM",
+    "ans": 4,
+    "definition": "Starting at 4:05 PM and adding 70 minutes gives 5:15 PM."
+  },
+  {
+    "question": "Bedtime reading starts at 8:15 PM and lasts 45 minutes. When is lights out?",
+    "option1": "10:00 PM",
+    "option2": "9:15 PM",
+    "option3": "9:00 PM",
+    "option4": "8:45 PM",
+    "ans": 3,
+    "definition": "Starting at 8:15 PM and adding 45 minutes gives 9:00 PM."
+  },
+  {
+    "question": "A birthday party starts at 1:45 PM and lasts 1 hour 15 minutes. When does it end?",
+    "option1": "3:00 PM",
+    "option2": "2:45 PM",
+    "option3": "4:00 PM",
+    "option4": "3:15 PM",
+    "ans": 1,
+    "definition": "Starting at 1:45 PM and adding 75 minutes gives 3:00 PM."
+  },
+  {
+    "question": "A morning workshop starts at 8:15 AM and lasts 2 hours 30 minutes. When does it end?",
+    "option1": "10:30 AM",
+    "option2": "11:00 AM",
+    "option3": "10:45 AM",
+    "option4": "11:45 AM",
+    "ans": 3,
+    "definition": "Starting at 8:15 AM and adding 150 minutes gives 10:45 AM."
+  },
+  {
+    "question": "A bike ride starts at 5:40 PM and takes 35 minutes. When does it finish?",
+    "option1": "6:15 PM",
+    "option2": "6:00 PM",
+    "option3": "7:15 PM",
+    "option4": "6:30 PM",
+    "ans": 1,
+    "definition": "Starting at 5:40 PM and adding 35 minutes gives 6:15 PM."
+  },
+  {
+    "question": "It is 11:50 AM right now. What time will it be in 30 minutes?",
+    "option1": "12:20 PM",
+    "option2": "1:20 PM",
+    "option3": "12:35 PM",
+    "option4": "12:05 PM",
+    "ans": 1,
+    "definition": "Starting at 11:50 AM and adding 30 minutes gives 12:20 PM."
+  },
+  {
+    "question": "A flight takes off at 2:35 PM and lands 1 hour 40 minutes later. What time does it land?",
+    "option1": "4:30 PM",
+    "option2": "4:15 PM",
+    "option3": "5:15 PM",
+    "option4": "4:00 PM",
+    "ans": 2,
+    "definition": "Starting at 2:35 PM and adding 100 minutes gives 4:15 PM."
+  },
+  {
+    "question": "A race starts at 9:00 AM and ends at 10:30 AM. How long did the race last?",
+    "option1": "2 hours",
+    "option2": "1 hour 15 minutes",
+    "option3": "45 minutes",
+    "option4": "1 hour 30 minutes",
+    "ans": 4,
+    "definition": "From 9:00 AM to 10:00 AM is 1 hour, plus 30 more minutes = 1 hour 30 minutes."
+  },
+  {
+    "question": "School begins at 8:15 AM and ends at 2:15 PM. How long is the school day?",
+    "option1": "6 hours",
+    "option2": "5 hours",
+    "option3": "6 hours 30 minutes",
+    "option4": "7 hours",
+    "ans": 1,
+    "definition": "From 8:15 AM to 2:15 PM is exactly 6 hours."
+  },
+  {
+    "question": "A movie runs from 4:20 PM to 5:50 PM. How long is the movie?",
+    "option1": "2 hours",
+    "option2": "1 hour 40 minutes",
+    "option3": "1 hour 30 minutes",
+    "option4": "1 hour 20 minutes",
+    "ans": 3,
+    "definition": "From 4:20 to 5:20 is 1 hour, and from 5:20 to 5:50 is 30 minutes."
+  },
+  {
+    "question": "Omar started studying at 3:45 PM and finished at 4:30 PM. How many minutes did he study?",
+    "option1": "35 minutes",
+    "option2": "45 minutes",
+    "option3": "55 minutes",
+    "option4": "1 hour 15 minutes",
+    "ans": 2,
+    "definition": "15 minutes to reach 4:00 PM plus 30 minutes to 4:30 PM = 45 minutes."
+  },
+  {
+    "question": "A train left at 10:50 AM and arrived at 12:10 PM. How long was the journey?",
+    "option1": "1 hour 40 minutes",
+    "option2": "2 hours 20 minutes",
+    "option3": "1 hour 10 minutes",
+    "option4": "1 hour 20 minutes",
+    "ans": 4,
+    "definition": "10 minutes to 11:00, 1 hour to 12:00, and 10 minutes to 12:10 = 1 hour 20 minutes."
+  },
+  {
+    "question": "A basketball game started at 6:15 PM and ended at 7:45 PM. How long did it last?",
+    "option1": "1 hour 15 minutes",
+    "option2": "1 hour 30 minutes",
+    "option3": "2 hours",
+    "option4": "1 hour 45 minutes",
+    "ans": 2,
+    "definition": "From 6:15 to 7:15 is 1 hour, plus 30 minutes to 7:45 = 1 hour 30 minutes."
+  },
+  {
+    "question": "Noah slept from 9:00 PM to 6:30 AM. How long did he sleep?",
+    "option1": "10 hours 30 minutes",
+    "option2": "9 hours 30 minutes",
+    "option3": "9 hours",
+    "option4": "8 hours 30 minutes",
+    "ans": 2,
+    "definition": "From 9:00 PM to midnight is 3 hours, plus 6 hours 30 minutes = 9 hours 30 minutes."
+  },
+  {
+    "question": "Zara practiced violin from 5:40 PM to 6:15 PM. How many minutes did she practice?",
+    "option1": "35 minutes",
+    "option2": "30 minutes",
+    "option3": "45 minutes",
+    "option4": "25 minutes",
+    "ans": 1,
+    "definition": "20 minutes to 6:00 PM plus 15 minutes = 35 minutes."
+  },
+  {
+    "question": "A flight departs at 11:30 AM and lands at 2:00 PM. How long is the flight?",
+    "option1": "2 hours",
+    "option2": "2 hours 30 minutes",
+    "option3": "1 hour 30 minutes",
+    "option4": "3 hours 30 minutes",
+    "ans": 2,
+    "definition": "From 11:30 to 1:30 is 2 hours, plus 30 minutes to 2:00 PM = 2 hours 30 minutes."
+  },
+  {
+    "question": "Baking cookies started at 2:55 PM and ended at 3:20 PM. How many minutes did it take?",
+    "option1": "25 minutes",
+    "option2": "15 minutes",
+    "option3": "35 minutes",
+    "option4": "30 minutes",
+    "ans": 1,
+    "definition": "5 minutes to 3:00 PM plus 20 minutes = 25 minutes."
+  },
+  {
+    "question": "A picnic ran from 12:15 PM to 3:00 PM. How long did the picnic last?",
+    "option1": "3 hours 15 minutes",
+    "option2": "2 hours 30 minutes",
+    "option3": "2 hours 45 minutes",
+    "option4": "2 hours 15 minutes",
+    "ans": 3,
+    "definition": "45 minutes to 1:00 PM plus 2 hours to 3:00 PM = 2 hours 45 minutes."
+  },
+  {
+    "question": "If a bus arrives at 8:25 AM after a 35-minute ride, what time did it leave?",
+    "option1": "7:55 AM",
+    "option2": "7:40 AM",
+    "option3": "8:00 AM",
+    "option4": "7:50 AM",
+    "ans": 4,
+    "definition": "Counting back 25 minutes reaches 8:00 AM, and 10 more minutes back is 7:50 AM."
+  },
+  {
+    "question": "If dinner is ready at 7:10 PM after cooking for 45 minutes, when did cooking start?",
+    "option1": "6:45 PM",
+    "option2": "6:35 PM",
+    "option3": "6:15 PM",
+    "option4": "6:25 PM",
+    "ans": 4,
+    "definition": "Count back 10 minutes to 7:00 PM, then 35 more minutes back to 6:25 PM."
+  },
+  {
+    "question": "If a show ends at 4:00 PM and lasted 1 hour 25 minutes, when did it start?",
+    "option1": "2:35 PM",
+    "option2": "2:25 PM",
+    "option3": "3:35 PM",
+    "option4": "2:45 PM",
+    "ans": 1,
+    "definition": "1 hour before 4:00 PM is 3:00 PM, and 25 minutes before 3:00 PM is 2:35 PM."
+  },
+  {
+    "question": "A library opens at 9:30 AM and closes at 5:30 PM. How many hours is it open?",
+    "option1": "6 hours",
+    "option2": "9 hours",
+    "option3": "7 hours",
+    "option4": "8 hours",
+    "ans": 4,
+    "definition": "From 9:30 AM to 5:30 PM is 8 hours."
+  },
+  {
+    "question": "A swim lesson ends at 11:00 AM and lasted 45 minutes. What time did it start?",
+    "option1": "10:15 AM",
+    "option2": "10:45 AM",
+    "option3": "9:15 AM",
+    "option4": "10:25 AM",
+    "ans": 1,
+    "definition": "45 minutes before 11:00 AM is 10:15 AM."
+  },
+  {
+    "question": "A soccer match ended at 5:15 PM after lasting 1 hour 30 minutes. When did it kick off?",
+    "option1": "3:45 PM",
+    "option2": "3:15 PM",
+    "option3": "3:30 PM",
+    "option4": "4:15 PM",
+    "ans": 1,
+    "definition": "1 hour before 5:15 PM is 4:15 PM, and 30 minutes earlier is 3:45 PM."
+  },
+  {
+    "question": "Sam arrived at the park at 4:05 PM after walking for 25 minutes. When did he leave home?",
+    "option1": "3:40 PM",
+    "option2": "3:35 PM",
+    "option3": "3:45 PM",
+    "option4": "3:30 PM",
+    "ans": 1,
+    "definition": "5 minutes before 4:05 PM is 4:00 PM, and 20 minutes earlier is 3:40 PM."
+  },
+  {
+    "question": "A science video ended at 2:20 PM and was 50 minutes long. When did it start?",
+    "option1": "1:50 PM",
+    "option2": "1:20 PM",
+    "option3": "1:30 PM",
+    "option4": "1:40 PM",
+    "ans": 3,
+    "definition": "20 minutes before 2:20 PM is 2:00 PM, and 30 minutes earlier is 1:30 PM."
+  },
+  {
+    "question": "It is 10:40 AM now. What time was it 55 minutes ago?",
+    "option1": "9:45 AM",
+    "option2": "9:55 AM",
+    "option3": "9:35 AM",
+    "option4": "10:05 AM",
+    "ans": 1,
+    "definition": "40 minutes ago was 10:00 AM, and 15 minutes before that was 9:45 AM."
+  },
+  {
+    "question": "It is 6:15 PM now. What time will it be in 2 hours and 50 minutes?",
+    "option1": "9:05 PM",
+    "option2": "8:55 PM",
+    "option3": "8:05 PM",
+    "option4": "9:15 PM",
+    "ans": 1,
+    "definition": "2 hours after 6:15 PM is 8:15 PM, plus 50 minutes is 9:05 PM."
+  },
+  {
+    "question": "A train leaves at 9:45 AM and arrives at 11:20 AM. How long is the trip?",
+    "option1": "1 hour 25 minutes",
+    "option2": "1 hour 45 minutes",
+    "option3": "1 hour 35 minutes",
+    "option4": "2 hours 35 minutes",
+    "ans": 3,
+    "definition": "15 minutes to 10:00 AM, 1 hour to 11:00 AM, plus 20 minutes = 1 hour 35 minutes."
+  },
+  {
+    "question": "An art project took from 1:15 PM to 3:05 PM. How long did it take?",
+    "option1": "2 hours 10 minutes",
+    "option2": "1 hour 45 minutes",
+    "option3": "1 hour 40 minutes",
+    "option4": "1 hour 50 minutes",
+    "ans": 4,
+    "definition": "1:15 to 2:15 is 1 hour, plus 50 minutes to 3:05 = 1 hour 50 minutes."
+  },
+  {
+    "question": "A clock shows 3:55. In 20 minutes, what time will it show?",
+    "option1": "3:75",
+    "option2": "4:15",
+    "option3": "4:25",
+    "option4": "4:05",
+    "ans": 2,
+    "definition": "5 minutes reaches 4:00, and 15 more minutes reaches 4:15."
+  },
+  {
+    "question": "A baker puts bread in at 7:25 AM and takes it out at 8:05 AM. How many minutes did it bake?",
+    "option1": "40 minutes",
+    "option2": "50 minutes",
+    "option3": "45 minutes",
+    "option4": "30 minutes",
+    "ans": 1,
+    "definition": "35 minutes to 8:00 AM plus 5 minutes = 40 minutes."
+  },
+  {
+    "question": "How many days are in a regular (non-leap) year?",
+    "option1": "365",
+    "option2": "364",
+    "option3": "366",
+    "option4": "360",
+    "ans": 1,
+    "definition": "A standard year has 365 days."
+  },
+  {
+    "question": "How many months are in 1 year?",
+    "option1": "10",
+    "option2": "14",
+    "option3": "12",
+    "option4": "52",
+    "ans": 3,
+    "definition": "There are 12 months in a year, from January to December."
+  },
+  {
+    "question": "How many weeks are in 1 year (about)?",
+    "option1": "50",
+    "option2": "52",
+    "option3": "60",
+    "option4": "48",
+    "ans": 2,
+    "definition": "365 ÷ 7 is 52 weeks with 1 extra day, so a year has 52 full weeks."
+  },
+  {
+    "question": "How many days are in 4 weeks?",
+    "option1": "30",
+    "option2": "21",
+    "option3": "35",
+    "option4": "28",
+    "ans": 4,
+    "definition": "4 × 7 = 28 days."
+  },
+  {
+    "question": "How many days are in 6 weeks?",
+    "option1": "36",
+    "option2": "42",
+    "option3": "49",
+    "option4": "40",
+    "ans": 2,
+    "definition": "6 × 7 = 42 days."
+  },
+  {
+    "question": "How many days are in 9 weeks?",
+    "option1": "63",
+    "option2": "72",
+    "option3": "56",
+    "option4": "60",
+    "ans": 1,
+    "definition": "9 × 7 = 63 days."
+  },
+  {
+    "question": "How many weeks are in 35 days?",
+    "option1": "7",
+    "option2": "6",
+    "option3": "5",
+    "option4": "4",
+    "ans": 3,
+    "definition": "35 ÷ 7 = 5 weeks."
+  },
+  {
+    "question": "How many weeks are in 49 days?",
+    "option1": "7",
+    "option2": "6",
+    "option3": "8",
+    "option4": "9",
+    "ans": 1,
+    "definition": "49 ÷ 7 = 7 weeks."
+  },
+  {
+    "question": "How many months are in 3 years?",
+    "option1": "48",
+    "option2": "30",
+    "option3": "36",
+    "option4": "24",
+    "ans": 3,
+    "definition": "3 × 12 = 36 months."
+  },
+  {
+    "question": "How many months are in 5 years?",
+    "option1": "50",
+    "option2": "48",
+    "option3": "72",
+    "option4": "60",
+    "ans": 4,
+    "definition": "5 × 12 = 60 months."
+  },
+  {
+    "question": "How many years are in 1 decade?",
+    "option1": "100",
+    "option2": "5",
+    "option3": "50",
+    "option4": "10",
+    "ans": 4,
+    "definition": "A decade is a period of 10 years."
+  },
+  {
+    "question": "How many years are in 1 century?",
+    "option1": "50",
+    "option2": "100",
+    "option3": "10",
+    "option4": "1000",
+    "ans": 2,
+    "definition": "A century is a period of 100 years."
+  },
+  {
+    "question": "How many years are in 1 millennium?",
+    "option1": "500",
+    "option2": "10,000",
+    "option3": "100",
+    "option4": "1,000",
+    "ans": 4,
+    "definition": "A millennium equals 1,000 years."
+  },
+  {
+    "question": "How many days are in January?",
+    "option1": "31",
+    "option2": "28",
+    "option3": "29",
+    "option4": "30",
+    "ans": 1,
+    "definition": "January has 31 days."
+  },
+  {
+    "question": "How many days are in February during a non-leap year?",
+    "option1": "28",
+    "option2": "31",
+    "option3": "29",
+    "option4": "30",
+    "ans": 1,
+    "definition": "In a regular year, February has 28 days."
+  },
+  {
+    "question": "How many days are in February during a leap year?",
+    "option1": "28",
+    "option2": "30",
+    "option3": "29",
+    "option4": "31",
+    "ans": 3,
+    "definition": "Every leap year adds an extra day to February, giving it 29 days."
+  },
+  {
+    "question": "How many days are in April?",
+    "option1": "30",
+    "option2": "31",
+    "option3": "28",
+    "option4": "29",
+    "ans": 1,
+    "definition": "April is one of the four months with 30 days."
+  },
+  {
+    "question": "How many days are in June?",
+    "option1": "31",
+    "option2": "30",
+    "option3": "29",
+    "option4": "28",
+    "ans": 2,
+    "definition": "June has 30 days."
+  },
+  {
+    "question": "How many days are in July?",
+    "option1": "31",
+    "option2": "28",
+    "option3": "29",
+    "option4": "30",
+    "ans": 1,
+    "definition": "July has 31 days."
+  },
+  {
+    "question": "How many days are in August?",
+    "option1": "30",
+    "option2": "31",
+    "option3": "29",
+    "option4": "28",
+    "ans": 2,
+    "definition": "Both July and August have 31 days."
+  },
+  {
+    "question": "How many days are in September?",
+    "option1": "28",
+    "option2": "30",
+    "option3": "29",
+    "option4": "31",
+    "ans": 2,
+    "definition": "September has 30 days."
+  },
+  {
+    "question": "How many days are in October?",
+    "option1": "30",
+    "option2": "31",
+    "option3": "28",
+    "option4": "29",
+    "ans": 2,
+    "definition": "October has 31 days."
+  },
+  {
+    "question": "How many days are in November?",
+    "option1": "30",
+    "option2": "31",
+    "option3": "29",
+    "option4": "28",
+    "ans": 1,
+    "definition": "November has 30 days."
+  },
+  {
+    "question": "How many days are in December?",
+    "option1": "30",
+    "option2": "28",
+    "option3": "29",
+    "option4": "31",
+    "ans": 4,
+    "definition": "December has 31 days."
+  },
+  {
+    "question": "Which month has the fewest days?",
+    "option1": "February",
+    "option2": "April",
+    "option3": "November",
+    "option4": "January",
+    "ans": 1,
+    "definition": "February has only 28 days (or 29 in a leap year), fewer than any other month."
+  },
+  {
+    "question": "How often does a leap year usually happen?",
+    "option1": "Every 2 years",
+    "option2": "Every 4 years",
+    "option3": "Every 10 years",
+    "option4": "Every 5 years",
+    "ans": 2,
+    "definition": "Leap years normally occur every 4 years to keep our calendar lined up with Earth's orbit."
+  },
+  {
+    "question": "Which of these years is a leap year: 2021, 2022, 2024, or 2025?",
+    "option1": "2025",
+    "option2": "2024",
+    "option3": "2022",
+    "option4": "2021",
+    "ans": 2,
+    "definition": "2024 is divisible by 4, making it a leap year."
+  },
+  {
+    "question": "Which of these years was a leap year: 2018, 2019, 2020, or 2021?",
+    "option1": "2020",
+    "option2": "2018",
+    "option3": "2019",
+    "option4": "2021",
+    "ans": 1,
+    "definition": "2020 is divisible by 4, so 2020 was a leap year."
+  },
+  {
+    "question": "How many months in a year have 31 days?",
+    "option1": "8",
+    "option2": "7",
+    "option3": "6",
+    "option4": "5",
+    "ans": 2,
+    "definition": "Seven months have 31 days: Jan, Mar, May, Jul, Aug, Oct, and Dec."
+  },
+  {
+    "question": "If today is Tuesday, what day will it be in 7 days?",
+    "option1": "Wednesday",
+    "option2": "Tuesday",
+    "option3": "Monday",
+    "option4": "Sunday",
+    "ans": 2,
+    "definition": "7 days is 1 full week, so it lands on the exact same day of the week: Tuesday."
+  },
+  {
+    "question": "If today is Friday, what day will it be in 3 days?",
+    "option1": "Saturday",
+    "option2": "Monday",
+    "option3": "Tuesday",
+    "option4": "Sunday",
+    "ans": 2,
+    "definition": "Counting 3 days past Friday: Saturday (1), Sunday (2), Monday (3)."
+  },
+  {
+    "question": "If today is Wednesday, what day was it 2 days ago?",
+    "option1": "Sunday",
+    "option2": "Monday",
+    "option3": "Tuesday",
+    "option4": "Thursday",
+    "ans": 2,
+    "definition": "1 day before Wednesday is Tuesday, and 2 days before is Monday."
+  },
+  {
+    "question": "Which month comes right after August?",
+    "option1": "November",
+    "option2": "September",
+    "option3": "July",
+    "option4": "October",
+    "ans": 2,
+    "definition": "The order is July, August, September, October."
+  },
+  {
+    "question": "Which month comes right before April?",
+    "option1": "January",
+    "option2": "February",
+    "option3": "May",
+    "option4": "March",
+    "ans": 4,
+    "definition": "The third month, March, comes right before the fourth month, April."
+  },
+  {
+    "question": "What is the 7th month of the year?",
+    "option1": "June",
+    "option2": "July",
+    "option3": "September",
+    "option4": "August",
+    "ans": 2,
+    "definition": "Counting from January (1), July is the 7th month."
+  },
+  {
+    "question": "What is the 11th month of the year?",
+    "option1": "December",
+    "option2": "October",
+    "option3": "November",
+    "option4": "September",
+    "ans": 3,
+    "definition": "November is the 11th month, right before December (12th)."
+  },
+  {
+    "question": "How many days are there in a fortnight?",
+    "option1": "30 days",
+    "option2": "7 days",
+    "option3": "21 days",
+    "option4": "14 days",
+    "ans": 4,
+    "definition": "A fortnight means two weeks, which equals 14 days."
+  },
+  {
+    "question": "How many days are in May and June combined?",
+    "option1": "62 days",
+    "option2": "59 days",
+    "option3": "61 days",
+    "option4": "60 days",
+    "ans": 3,
+    "definition": "May has 31 days and June has 30 days: 31 + 30 = 61 days."
+  },
+  {
+    "question": "How many seasons are in a typical year?",
+    "option1": "3",
+    "option2": "2",
+    "option3": "6",
+    "option4": "4",
+    "ans": 4,
+    "definition": "The four seasons are spring, summer, autumn (fall), and winter."
+  },
+  {
+    "question": "If May 1 is a Monday, what day of the week is May 8?",
+    "option1": "Tuesday",
+    "option2": "Wednesday",
+    "option3": "Sunday",
+    "option4": "Monday",
+    "ans": 4,
+    "definition": "May 8 is 7 days (1 week) after May 1, so it is also a Monday."
+  },
+  {
+    "question": "If a library book is due in 2 weeks from March 5, on what date is it due?",
+    "option1": "March 15",
+    "option2": "March 26",
+    "option3": "March 19",
+    "option4": "March 12",
+    "ans": 3,
+    "definition": "2 weeks = 14 days, and 5 + 14 = 19, so March 19."
+  },
+  {
+    "question": "How many days are left in April after April 18?",
+    "option1": "10 days",
+    "option2": "12 days",
+    "option3": "11 days",
+    "option4": "13 days",
+    "ans": 2,
+    "definition": "April has 30 days, and 30 - 18 = 12 days left."
+  },
+  {
+    "question": "How many decades are in 50 years?",
+    "option1": "2",
+    "option2": "5",
+    "option3": "50",
+    "option4": "10",
+    "ans": 2,
+    "definition": "Each decade is 10 years, so 50 ÷ 10 = 5 decades."
+  },
+  {
+    "question": "If Maya was born in 2016, how old did she turn in 2025?",
+    "option1": "9 years old",
+    "option2": "10 years old",
+    "option3": "7 years old",
+    "option4": "8 years old",
+    "ans": 1,
+    "definition": "2025 - 2016 = 9 years old."
+  },
+  {
+    "question": "How many cents are in 1 dollar?",
+    "option1": "50 cents",
+    "option2": "100 cents",
+    "option3": "10 cents",
+    "option4": "25 cents",
+    "ans": 2,
+    "definition": "One dollar ($1.00) equals 100 cents."
+  },
+  {
+    "question": "How many cents is a quarter worth?",
+    "option1": "5 cents",
+    "option2": "10 cents",
+    "option3": "25 cents",
+    "option4": "50 cents",
+    "ans": 3,
+    "definition": "A quarter is worth 25 cents (1/4 of a dollar)."
+  },
+  {
+    "question": "How many cents is a dime worth?",
+    "option1": "1 cent",
+    "option2": "5 cents",
+    "option3": "10 cents",
+    "option4": "25 cents",
+    "ans": 3,
+    "definition": "A dime is worth 10 cents."
+  },
+  {
+    "question": "How many cents is a nickel worth?",
+    "option1": "25 cents",
+    "option2": "1 cent",
+    "option3": "10 cents",
+    "option4": "5 cents",
+    "ans": 4,
+    "definition": "A nickel is worth 5 cents."
+  },
+  {
+    "question": "How many quarters make 1 dollar ($1.00)?",
+    "option1": "10",
+    "option2": "2",
+    "option3": "5",
+    "option4": "4",
+    "ans": 4,
+    "definition": "4 × 25 cents = 100 cents = $1.00."
+  },
+  {
+    "question": "How many dimes make 1 dollar ($1.00)?",
+    "option1": "5",
+    "option2": "4",
+    "option3": "20",
+    "option4": "10",
+    "ans": 4,
+    "definition": "10 × 10 cents = 100 cents = $1.00."
+  },
+  {
+    "question": "How many nickels make 1 dollar ($1.00)?",
+    "option1": "10",
+    "option2": "20",
+    "option3": "25",
+    "option4": "5",
+    "ans": 2,
+    "definition": "20 × 5 cents = 100 cents = $1.00."
+  },
+  {
+    "question": "How many dimes equal 50 cents?",
+    "option1": "10",
+    "option2": "25",
+    "option3": "5",
+    "option4": "2",
+    "ans": 3,
+    "definition": "5 × 10 cents = 50 cents."
+  },
+  {
+    "question": "How many nickels equal 1 quarter (25 cents)?",
+    "option1": "2",
+    "option2": "5",
+    "option3": "4",
+    "option4": "10",
+    "ans": 2,
+    "definition": "5 × 5 cents = 25 cents."
+  },
+  {
+    "question": "What is the value of 3 quarters?",
+    "option1": "60 cents",
+    "option2": "50 cents",
+    "option3": "85 cents",
+    "option4": "75 cents",
+    "ans": 4,
+    "definition": "3 × 25 cents = 75 cents."
+  },
+  {
+    "question": "What is the value of 6 dimes?",
+    "option1": "60 cents",
+    "option2": "30 cents",
+    "option3": "50 cents",
+    "option4": "75 cents",
+    "ans": 1,
+    "definition": "6 × 10 cents = 60 cents."
+  },
+  {
+    "question": "What is the value of 7 nickels?",
+    "option1": "45 cents",
+    "option2": "25 cents",
+    "option3": "30 cents",
+    "option4": "35 cents",
+    "ans": 4,
+    "definition": "7 × 5 cents = 35 cents."
+  },
+  {
+    "question": "What is the total of 2 quarters and 1 dime?",
+    "option1": "55 cents",
+    "option2": "60 cents",
+    "option3": "70 cents",
+    "option4": "45 cents",
+    "ans": 2,
+    "definition": "2 quarters = 50 cents, plus 1 dime (10 cents) = 60 cents."
+  },
+  {
+    "question": "What is the total of 1 quarter, 2 dimes, and 1 nickel?",
+    "option1": "45 cents",
+    "option2": "60 cents",
+    "option3": "55 cents",
+    "option4": "50 cents",
+    "ans": 4,
+    "definition": "25 + 20 + 5 = 50 cents."
+  },
+  {
+    "question": "What is the total of 3 quarters, 1 dime, and 4 pennies?",
+    "option1": "89 cents",
+    "option2": "85 cents",
+    "option3": "79 cents",
+    "option4": "94 cents",
+    "ans": 1,
+    "definition": "75 + 10 + 4 = 89 cents."
+  },
+  {
+    "question": "What is the total of 4 dimes and 3 nickels?",
+    "option1": "55 cents",
+    "option2": "65 cents",
+    "option3": "50 cents",
+    "option4": "45 cents",
+    "ans": 1,
+    "definition": "40 + 15 = 55 cents."
+  },
+  {
+    "question": "What is the total of 2 quarters and 3 nickels?",
+    "option1": "75 cents",
+    "option2": "60 cents",
+    "option3": "65 cents",
+    "option4": "55 cents",
+    "ans": 3,
+    "definition": "50 + 15 = 65 cents."
+  },
+  {
+    "question": "What is the total of 5 quarters?",
+    "option1": "$1.00",
+    "option2": "$1.50",
+    "option3": "$1.25",
+    "option4": "$0.75",
+    "ans": 3,
+    "definition": "5 × 25 cents = 125 cents, or $1.25."
+  },
+  {
+    "question": "What is the total of 8 quarters?",
+    "option1": "$2.25",
+    "option2": "$1.75",
+    "option3": "$1.50",
+    "option4": "$2.00",
+    "ans": 4,
+    "definition": "8 × 25 cents = 200 cents, or $2.00."
+  },
+  {
+    "question": "How much money is one $5 bill, two $1 bills, and 2 quarters?",
+    "option1": "$8.00",
+    "option2": "$7.25",
+    "option3": "$6.50",
+    "option4": "$7.50",
+    "ans": 4,
+    "definition": "$5 + $2 + $0.50 = $7.50."
+  },
+  {
+    "question": "How much money is one $10 bill and three $5 bills?",
+    "option1": "$30",
+    "option2": "$25",
+    "option3": "$15",
+    "option4": "$20",
+    "ans": 2,
+    "definition": "$10 + (3 × $5) = $10 + $15 = $25."
+  },
+  {
+    "question": "How much money is two $20 bills and one $5 bill?",
+    "option1": "$40",
+    "option2": "$25",
+    "option3": "$50",
+    "option4": "$45",
+    "ans": 4,
+    "definition": "$20 + $20 + $5 = $45."
+  },
+  {
+    "question": "How many $5 bills equal one $20 bill?",
+    "option1": "5",
+    "option2": "4",
+    "option3": "10",
+    "option4": "2",
+    "ans": 2,
+    "definition": "Four $5 bills equal $20 because 4 × $5 = $20."
+  },
+  {
+    "question": "How many $10 bills equal one $100 bill?",
+    "option1": "5",
+    "option2": "50",
+    "option3": "10",
+    "option4": "20",
+    "ans": 3,
+    "definition": "Ten $10 bills equal $100 because 10 × $10 = $100."
+  },
+  {
+    "question": "How many $20 bills equal one $100 bill?",
+    "option1": "5",
+    "option2": "20",
+    "option3": "10",
+    "option4": "4",
+    "ans": 1,
+    "definition": "Five $20 bills equal $100 because 5 × $20 = $100."
+  },
+  {
+    "question": "Which amount is more: 3 quarters or 7 dimes?",
+    "option1": "Both are 50 cents",
+    "option2": "They are equal",
+    "option3": "3 quarters",
+    "option4": "7 dimes",
+    "ans": 3,
+    "definition": "3 quarters = 75 cents, while 7 dimes = 70 cents."
+  },
+  {
+    "question": "Which amount is more: 11 nickels or 2 quarters?",
+    "option1": "Neither",
+    "option2": "2 quarters",
+    "option3": "They are equal",
+    "option4": "11 nickels",
+    "ans": 4,
+    "definition": "11 nickels = 55 cents, while 2 quarters = 50 cents."
+  },
+  {
+    "question": "How do you write 75 cents using a dollar sign?",
+    "option1": "$7.50",
+    "option2": "$0.075",
+    "option3": "$0.75",
+    "option4": "$75.00",
+    "ans": 3,
+    "definition": "75 cents is 75/100 of a dollar, written as $0.75."
+  },
+  {
+    "question": "How do you write 5 cents using a dollar sign?",
+    "option1": "$0.5",
+    "option2": "$0.05",
+    "option3": "$5.00",
+    "option4": "$0.50",
+    "ans": 2,
+    "definition": "5 cents is 5 hundredths of a dollar, written as $0.05."
+  },
+  {
+    "question": "How many cents are in $2.40?",
+    "option1": "204 cents",
+    "option2": "240 cents",
+    "option3": "2,400 cents",
+    "option4": "24 cents",
+    "ans": 2,
+    "definition": "2 dollars is 200 cents, plus 40 cents = 240 cents."
+  },
+  {
+    "question": "How many dollars is 350 cents?",
+    "option1": "$3.50",
+    "option2": "$3.05",
+    "option3": "$35.00",
+    "option4": "$0.35",
+    "ans": 1,
+    "definition": "Divide by 100: 350 cents = $3.50."
+  },
+  {
+    "question": "Ali has 6 coins worth 10 cents each and 2 coins worth 25 cents each. How much money does he have?",
+    "option1": "$1.20",
+    "option2": "$0.90",
+    "option3": "$1.10",
+    "option4": "$1.00",
+    "ans": 3,
+    "definition": "60 cents + 50 cents = 110 cents, or $1.10."
+  },
+  {
+    "question": "Sara has 4 bills of $10 and 6 bills of $1. How much money does she have?",
+    "option1": "$46",
+    "option2": "$56",
+    "option3": "$16",
+    "option4": "$40",
+    "ans": 1,
+    "definition": "4 × $10 = $40, plus 6 × $1 = $6, giving $46."
+  },
+  {
+    "question": "What is the fewest number of US coins needed to make 30 cents?",
+    "option1": "6 coins (6 nickels)",
+    "option2": "4 coins",
+    "option3": "2 coins (1 quarter and 1 nickel)",
+    "option4": "3 coins (3 dimes)",
+    "ans": 3,
+    "definition": "1 quarter (25¢) + 1 nickel (5¢) = 30¢ using only 2 coins."
+  },
+  {
+    "question": "What is the fewest number of US coins needed to make 35 cents?",
+    "option1": "3 coins",
+    "option2": "2 coins (1 quarter and 1 dime)",
+    "option3": "7 coins",
+    "option4": "4 coins",
+    "ans": 2,
+    "definition": "1 quarter (25¢) + 1 dime (10¢) = 35¢ using just 2 coins."
+  },
+  {
+    "question": "Which is worth more: $4.80 or 490 cents?",
+    "option1": "$4.80",
+    "option2": "Cannot compare",
+    "option3": "490 cents",
+    "option4": "They are equal",
+    "ans": 3,
+    "definition": "490 cents equals $4.90, which is 10 cents more than $4.80."
+  },
+  {
+    "question": "If a notebook costs $2.50, how many quarters would you need to pay for it?",
+    "option1": "12 quarters",
+    "option2": "8 quarters",
+    "option3": "10 quarters",
+    "option4": "5 quarters",
+    "ans": 3,
+    "definition": "4 quarters make $1, so 8 make $2, and 2 more make $2.50 (10 quarters)."
+  },
+  {
+    "question": "If you have $3.00 in dimes, how many dimes do you have?",
+    "option1": "15 dimes",
+    "option2": "30 dimes",
+    "option3": "60 dimes",
+    "option4": "3 dimes",
+    "ans": 2,
+    "definition": "10 dimes make $1, so 30 dimes make $3.00."
+  },
+  {
+    "question": "What is the value of 1 half-dollar (50¢), 1 quarter (25¢), and 1 dime (10¢)?",
+    "option1": "75 cents",
+    "option2": "95 cents",
+    "option3": "90 cents",
+    "option4": "85 cents",
+    "ans": 4,
+    "definition": "50 + 25 + 10 = 85 cents."
+  },
+  {
+    "question": "Maya has 2 bills of $5 and 4 quarters. How much money does she have in all?",
+    "option1": "$10.00",
+    "option2": "$12.00",
+    "option3": "$9.00",
+    "option4": "$11.00",
+    "ans": 4,
+    "definition": "2 × $5 = $10, and 4 quarters = $1, totaling $11.00."
+  },
+  {
+    "question": "A pencil costs 35 cents and an eraser costs 25 cents. What is the total cost?",
+    "option1": "70 cents",
+    "option2": "65 cents",
+    "option3": "60 cents",
+    "option4": "50 cents",
+    "ans": 3,
+    "definition": "35 + 25 = 60 cents."
+  },
+  {
+    "question": "You buy a sticker for 40 cents and pay with $1.00. How much change should you get?",
+    "option1": "60 cents",
+    "option2": "70 cents",
+    "option3": "50 cents",
+    "option4": "40 cents",
+    "ans": 1,
+    "definition": "100 cents - 40 cents = 60 cents change."
+  },
+  {
+    "question": "An apple costs 65 cents. If you pay with $1.00, how much change do you receive?",
+    "option1": "35 cents",
+    "option2": "25 cents",
+    "option3": "45 cents",
+    "option4": "55 cents",
+    "ans": 1,
+    "definition": "100 - 65 = 35 cents change."
+  },
+  {
+    "question": "A toy car costs $3.50 and a bouncy ball costs $1.50. How much do both cost together?",
+    "option1": "$5.50",
+    "option2": "$4.00",
+    "option3": "$5.00",
+    "option4": "$4.50",
+    "ans": 3,
+    "definition": "Add the two prices together: $3.50 + $1.50 = $5.00."
+  },
+  {
+    "question": "Leo buys a book for $6.25 and pays with a $10 bill. How much change should he get?",
+    "option1": "$4.75",
+    "option2": "$3.75",
+    "option3": "$3.25",
+    "option4": "$4.25",
+    "ans": 2,
+    "definition": "Subtract the price from $10.00: $10.00 - $6.25 = $3.75."
+  },
+  {
+    "question": "A cupcake costs $1.75. How much do 2 cupcakes cost?",
+    "option1": "$3.25",
+    "option2": "$2.50",
+    "option3": "$3.75",
+    "option4": "$3.50",
+    "ans": 4,
+    "definition": "Double the price of one cupcake: $1.75 + $1.75 = $3.50."
+  },
+  {
+    "question": "A bottle of juice costs $1.20. How much do 3 bottles cost?",
+    "option1": "$3.40",
+    "option2": "$3.20",
+    "option3": "$4.20",
+    "option4": "$3.60",
+    "ans": 4,
+    "definition": "Multiply the price by 3: 3 × $1.20 = $3.60."
+  },
+  {
+    "question": "Sara has $12 and spends $4.50 on lunch. How much money does she have left?",
+    "option1": "$8.50",
+    "option2": "$7.00",
+    "option3": "$6.50",
+    "option4": "$7.50",
+    "ans": 4,
+    "definition": "$12.00 - $4.50 = $7.50 left."
+  },
+  {
+    "question": "A backpack costs $18 and a lunchbox costs $9. How much do they cost together?",
+    "option1": "$26",
+    "option2": "$27",
+    "option3": "$25",
+    "option4": "$29",
+    "ans": 2,
+    "definition": "Add the two prices: $18 + $9 = $27."
+  },
+  {
+    "question": "Omar pays for a $14 board game with a $20 bill. How much change does he get?",
+    "option1": "$6",
+    "option2": "$4",
+    "option3": "$5",
+    "option4": "$8",
+    "ans": 1,
+    "definition": "$20 - $14 = $6 change."
+  },
+  {
+    "question": "A comic book costs $4.80 and a bookmark costs $1.20. What is the total cost?",
+    "option1": "$6.20",
+    "option2": "$6.00",
+    "option3": "$5.00",
+    "option4": "$5.80",
+    "ans": 2,
+    "definition": "Add the prices: $4.80 + $1.20 = $6.00."
+  },
+  {
+    "question": "Mia wants to buy a $15.00 kite. She has saved $9.50. How much more money does she need?",
+    "option1": "$5.00",
+    "option2": "$5.50",
+    "option3": "$4.50",
+    "option4": "$6.50",
+    "ans": 2,
+    "definition": "$15.00 - $9.50 = $5.50 more needed."
+  },
+  {
+    "question": "One ice cream cone costs $2.25. How much do 4 cones cost?",
+    "option1": "$9.25",
+    "option2": "$9.00",
+    "option3": "$8.50",
+    "option4": "$8.75",
+    "ans": 2,
+    "definition": "4 × $2.25 = $9.00."
+  },
+  {
+    "question": "You buy 2 notebooks at $2.50 each and pay with $10.00. How much change do you get?",
+    "option1": "$7.50",
+    "option2": "$5.50",
+    "option3": "$4.50",
+    "option4": "$5.00",
+    "ans": 4,
+    "definition": "2 × $2.50 = $5.00 spent, and $10.00 - $5.00 = $5.00 change."
+  },
+  {
+    "question": "A ruler costs 80 cents and a pen costs $1.10. How much do both cost?",
+    "option1": "$2.00",
+    "option2": "$1.90",
+    "option3": "$1.80",
+    "option4": "$1.70",
+    "ans": 2,
+    "definition": "$0.80 + $1.10 = $1.90."
+  },
+  {
+    "question": "Noah has $25. He buys a soccer ball for $16.50. How much money is left?",
+    "option1": "$8.00",
+    "option2": "$7.50",
+    "option3": "$9.50",
+    "option4": "$8.50",
+    "ans": 4,
+    "definition": "$25.00 - $16.50 = $8.50 left."
+  },
+  {
+    "question": "A bag of oranges costs $4.20 and a bunch of bananas costs $2.35. What is the total?",
+    "option1": "$6.55",
+    "option2": "$6.45",
+    "option3": "$7.55",
+    "option4": "$6.65",
+    "ans": 1,
+    "definition": "$4.20 + $2.35 = $6.55."
+  },
+  {
+    "question": "Zara saves $3 every week. How many weeks will it take her to save $24?",
+    "option1": "8 weeks",
+    "option2": "6 weeks",
+    "option3": "7 weeks",
+    "option4": "9 weeks",
+    "ans": 1,
+    "definition": "$24 ÷ $3 = 8 weeks."
+  },
+  {
+    "question": "Bilal earns $5 each time he washes the car. How much does he earn after 7 car washes?",
+    "option1": "$30",
+    "option2": "$40",
+    "option3": "$25",
+    "option4": "$35",
+    "ans": 4,
+    "definition": "Multiply $5 by 7 car washes: 7 × $5 = $35."
+  },
+  {
+    "question": "A box of 6 markers costs $3.00. What is the price of 1 marker?",
+    "option1": "75 cents",
+    "option2": "60 cents",
+    "option3": "25 cents",
+    "option4": "50 cents",
+    "ans": 4,
+    "definition": "$3.00 (300 cents) ÷ 6 = 50 cents per marker."
+  },
+  {
+    "question": "A pack of 4 yo-yos costs $8.00. How much does 1 yo-yo cost?",
+    "option1": "$2.00",
+    "option2": "$2.50",
+    "option3": "$4.00",
+    "option4": "$1.50",
+    "ans": 1,
+    "definition": "$8.00 ÷ 4 = $2.00 each."
+  },
+  {
+    "question": "Which is a better deal for pencils: 5 pencils for $2.00 or 1 pencil for 50 cents?",
+    "option1": "They cost the same",
+    "option2": "5 pencils for $2.00",
+    "option3": "1 pencil for 50 cents",
+    "option4": "Cannot tell",
+    "ans": 2,
+    "definition": "5 for $2.00 is 40 cents each, which is cheaper than 50 cents each."
+  },
+  {
+    "question": "A movie ticket for a child costs $7.50. How much do 2 child tickets cost?",
+    "option1": "$14.00",
+    "option2": "$15.00",
+    "option3": "$16.00",
+    "option4": "$14.50",
+    "ans": 2,
+    "definition": "$7.50 + $7.50 = $15.00."
+  },
+  {
+    "question": "Lily pays $20 for a $13.25 puzzle. How much change should she receive?",
+    "option1": "$7.25",
+    "option2": "$6.75",
+    "option3": "$7.75",
+    "option4": "$6.25",
+    "ans": 2,
+    "definition": "$20.00 - $13.25 = $6.75."
+  },
+  {
+    "question": "Sam buys a sandwich for $4.50, chips for $1.25, and water for $1.00. What is his total?",
+    "option1": "$7.25",
+    "option2": "$5.75",
+    "option3": "$6.75",
+    "option4": "$6.50",
+    "ans": 3,
+    "definition": "$4.50 + $1.25 + $1.00 = $6.75."
+  },
+  {
+    "question": "A hat costs $11.40 and a scarf costs $8.60. How much do they cost together?",
+    "option1": "$21.00",
+    "option2": "$19.00",
+    "option3": "$20.00",
+    "option4": "$19.80",
+    "ans": 3,
+    "definition": "$11.40 + $8.60 = $20.00."
+  },
+  {
+    "question": "Emma had $15.00. She spent $3.75 on stickers and $4.25 on crayons. How much is left?",
+    "option1": "$7.00",
+    "option2": "$8.00",
+    "option3": "$7.50",
+    "option4": "$6.50",
+    "ans": 1,
+    "definition": "$3.75 + $4.25 = $8.00 spent; $15.00 - $8.00 = $7.00 left."
+  },
+  {
+    "question": "A jump rope costs $5.99. About how much would 3 jump ropes cost?",
+    "option1": "About $15",
+    "option2": "About $18",
+    "option3": "About $12",
+    "option4": "About $24",
+    "ans": 2,
+    "definition": "$5.99 is almost $6, and 3 × $6 = $18."
+  },
+  {
+    "question": "A pair of shoes is on sale for $24 instead of $35. How much money do you save?",
+    "option1": "$11",
+    "option2": "$12",
+    "option3": "$9",
+    "option4": "$10",
+    "ans": 1,
+    "definition": "Subtract the sale price from the original price: $35 - $24 = $11 saved."
+  },
+  {
+    "question": "A shirt originally cost $18 and is now $5 off. What is the sale price?",
+    "option1": "$14",
+    "option2": "$12",
+    "option3": "$23",
+    "option4": "$13",
+    "ans": 4,
+    "definition": "Subtract the $5 discount from $18: $18 - $5 = $13."
+  },
+  {
+    "question": "Ben gets $4 allowance every week. How much allowance does he get in 10 weeks?",
+    "option1": "$40",
+    "option2": "$14",
+    "option3": "$36",
+    "option4": "$44",
+    "ans": 1,
+    "definition": "Multiply weekly allowance by 10 weeks: 10 × $4 = $40."
+  },
+  {
+    "question": "A lemonade stand sold 15 cups at $1.00 each and spent $4.00 on lemons. What is the profit?",
+    "option1": "$10.00",
+    "option2": "$15.00",
+    "option3": "$19.00",
+    "option4": "$11.00",
+    "ans": 4,
+    "definition": "Revenue $15.00 minus $4.00 cost = $11.00 profit."
+  },
+  {
+    "question": "If 3 apples cost $1.50, how much do 6 apples cost at the same price?",
+    "option1": "$4.50",
+    "option2": "$2.50",
+    "option3": "$3.50",
+    "option4": "$3.00",
+    "ans": 4,
+    "definition": "6 apples is double 3 apples, so 2 × $1.50 = $3.00."
+  },
+  {
+    "question": "If 2 muffins cost $3.00, how much do 5 muffins cost?",
+    "option1": "$7.50",
+    "option2": "$8.50",
+    "option3": "$6.00",
+    "option4": "$7.00",
+    "ans": 1,
+    "definition": "1 muffin costs $1.50, so 5 × $1.50 = $7.50."
+  },
+  {
+    "question": "Ayesha has $50. She buys a jacket for $32 and a cap for $9. How much does she have left?",
+    "option1": "$10",
+    "option2": "$8",
+    "option3": "$11",
+    "option4": "$9",
+    "ans": 4,
+    "definition": "$32 + $9 = $41 spent, and $50 - $41 = $9 left."
+  },
+  {
+    "question": "You have 3 quarters and want to buy a 95-cent lollipop. How much more money do you need?",
+    "option1": "20 cents",
+    "option2": "25 cents",
+    "option3": "15 cents",
+    "option4": "30 cents",
+    "ans": 1,
+    "definition": "3 quarters = 75 cents, and 95 - 75 = 20 cents more."
+  },
+  {
+    "question": "A pet collar costs $6.80. If you pay with a $10 bill, what is your change?",
+    "option1": "$2.20",
+    "option2": "$3.20",
+    "option3": "$4.20",
+    "option4": "$3.80",
+    "ans": 2,
+    "definition": "$10.00 - $6.80 = $3.20."
+  },
+  {
+    "question": "Two friends split a $14.00 pizza equally. How much does each friend pay?",
+    "option1": "$6.00",
+    "option2": "$7.50",
+    "option3": "$8.00",
+    "option4": "$7.00",
+    "ans": 4,
+    "definition": "$14.00 ÷ 2 = $7.00 each."
+  },
+  {
+    "question": "Four friends split a $24.00 gift equally. How much does each friend pay?",
+    "option1": "$4.00",
+    "option2": "$8.00",
+    "option3": "$6.00",
+    "option4": "$5.00",
+    "ans": 3,
+    "definition": "$24.00 ÷ 4 = $6.00 each."
+  },
+  {
+    "question": "A jar of honey costs $5.40 and a loaf of bread costs $2.60. What is their combined cost?",
+    "option1": "$7.80",
+    "option2": "$8.20",
+    "option3": "$8.00",
+    "option4": "$7.00",
+    "ans": 3,
+    "definition": "$5.40 + $2.60 = $8.00."
+  },
+  {
+    "question": "A toy robot costs $19.50. You pay with a $20 bill. How much change do you get?",
+    "option1": "25 cents",
+    "option2": "$1.50",
+    "option3": "50 cents",
+    "option4": "75 cents",
+    "ans": 3,
+    "definition": "$20.00 - $19.50 = $0.50 (50 cents)."
+  },
+  {
+    "question": "How much do 8 stickers cost if each sticker costs 25 cents?",
+    "option1": "$2.25",
+    "option2": "$1.75",
+    "option3": "$1.50",
+    "option4": "$2.00",
+    "ans": 4,
+    "definition": "8 × 25 cents = 200 cents = $2.00."
+  },
+  {
+    "question": "You spend $3.45 at a store and pay with $5.00. How much change do you receive?",
+    "option1": "$1.45",
+    "option2": "$1.55",
+    "option3": "$1.65",
+    "option4": "$2.55",
+    "ans": 2,
+    "definition": "$5.00 - $3.45 = $1.55."
+  },
+  {
+    "question": "A paint set costs $8.25 and brushes cost $3.50. What is the total price?",
+    "option1": "$11.75",
+    "option2": "$12.75",
+    "option3": "$10.75",
+    "option4": "$11.25",
+    "ans": 1,
+    "definition": "$8.25 + $3.50 = $11.75."
+  },
+  {
+    "question": "Grace has $8.60 and her dad gives her $5.40. How much money does Grace have now?",
+    "option1": "$13.00",
+    "option2": "$14.00",
+    "option3": "$13.80",
+    "option4": "$14.20",
+    "ans": 2,
+    "definition": "$8.60 + $5.40 = $14.00."
+  },
+  {
+    "question": "A movie snack combo costs $9.75. You pay with $10.00. What is your change?",
+    "option1": "75 cents",
+    "option2": "25 cents",
+    "option3": "15 cents",
+    "option4": "35 cents",
+    "ans": 2,
+    "definition": "$10.00 - $9.75 = $0.25 (25 cents)."
+  },
+  {
+    "question": "A library fine is 15 cents per day. How much is the fine for 4 days late?",
+    "option1": "55 cents",
+    "option2": "75 cents",
+    "option3": "45 cents",
+    "option4": "60 cents",
+    "ans": 4,
+    "definition": "4 × 15 cents = 60 cents."
+  },
+  {
+    "question": "Which costs less: three $4 items or two $7 items?",
+    "option1": "Three $4 items",
+    "option2": "They cost the same",
+    "option3": "Cannot tell",
+    "option4": "Two $7 items",
+    "ans": 1,
+    "definition": "3 × $4 = $12, while 2 × $7 = $14, so $12 costs less."
+  },
+  {
+    "question": "If a piggy bank has $18.00 and you take out $6.50, how much remains inside?",
+    "option1": "$11.00",
+    "option2": "$12.50",
+    "option3": "$10.50",
+    "option4": "$11.50",
+    "ans": 4,
+    "definition": "Subtract $6.50 from $18.00: $18.00 - $6.50 = $11.50."
+  },
+  {
+    "question": "What do we call money put aside in a bank or piggy bank to use later?",
+    "option1": "Savings",
+    "option2": "Change",
+    "option3": "Tax",
+    "option4": "Receipt",
+    "ans": 1,
+    "definition": "Money you keep instead of spending right away is called savings."
+  },
+  {
+    "question": "How many pennies equal 1 quarter (25 cents)?",
+    "option1": "10",
+    "option2": "25",
+    "option3": "5",
+    "option4": "50",
+    "ans": 2,
+    "definition": "Since each penny is 1 cent, 25 pennies equal 25 cents (1 quarter)."
+  },
+  {
+    "question": "How many nickels equal 45 cents?",
+    "option1": "10",
+    "option2": "9",
+    "option3": "8",
+    "option4": "7",
+    "ans": 2,
+    "definition": "Each nickel is 5 cents, and 45 ÷ 5 = 9 nickels."
+  },
+  {
+    "question": "You have 1 $10 bill and 3 $1 bills. Can you buy a $14 board game?",
+    "option1": "Yes, exact amount",
+    "option2": "No, you are $3 short",
+    "option3": "No, you are $1 short",
+    "option4": "Yes, with $1 change",
+    "ans": 3,
+    "definition": "$10 + $3 = $13, which is $1 less than $14."
+  },
+  {
+    "question": "A bus ticket costs 75 cents. How much do 2 bus tickets cost?",
+    "option1": "$2.00",
+    "option2": "$1.25",
+    "option3": "$1.75",
+    "option4": "$1.50",
+    "ans": 4,
+    "definition": "75 cents + 75 cents = 150 cents, which is $1.50."
+  },
+  {
+    "question": "A melon costs $3.20 and a pineapple costs $2.80. What is their total cost?",
+    "option1": "$5.80",
+    "option2": "$6.20",
+    "option3": "$6.00",
+    "option4": "$5.00",
+    "ans": 3,
+    "definition": "$3.20 + $2.80 = $6.00."
+  },
+  {
+    "question": "You pay $50.00 for a $36.50 winter coat. How much change should you get?",
+    "option1": "$12.50",
+    "option2": "$14.50",
+    "option3": "$13.50",
+    "option4": "$13.00",
+    "ans": 3,
+    "definition": "$50.00 - $36.50 = $13.50 change."
+  },
+  {
+    "question": "A pack of 10 balloons costs $2.00. What is the cost of 1 balloon?",
+    "option1": "25 cents",
+    "option2": "50 cents",
+    "option3": "10 cents",
+    "option4": "20 cents",
+    "ans": 4,
+    "definition": "$2.00 (200 cents) ÷ 10 = 20 cents per balloon."
+  },
+  {
+    "question": "If an item costs $4.95, which single bill is the smallest that can pay for it?",
+    "option1": "$1 bill",
+    "option2": "$5 bill",
+    "option3": "$10 bill",
+    "option4": "$20 bill",
+    "ans": 2,
+    "definition": "$4.95 is less than $5, so a $5 bill is enough to pay for it."
+  },
+  {
+    "question": "A stopwatch counts 100 seconds. How many minutes and seconds is that?",
+    "option1": "1 minute 50 seconds",
+    "option2": "1 minute 40 seconds",
+    "option3": "2 minutes",
+    "option4": "1 minute 30 seconds",
+    "ans": 2,
+    "definition": "60 seconds is 1 minute, and 100 - 60 = 40 seconds left."
+  },
+  {
+    "question": "How many hours are between 9:00 AM and 1:00 PM on the same day?",
+    "option1": "3 hours",
+    "option2": "5 hours",
+    "option3": "8 hours",
+    "option4": "4 hours",
+    "ans": 4,
+    "definition": "Count forward from 9 AM: 10, 11, 12, 1 PM — that is 4 hours."
+  },
+  {
+    "question": "How many hours are between 10:00 AM and 4:00 PM on the same day?",
+    "option1": "5 hours",
+    "option2": "4 hours",
+    "option3": "7 hours",
+    "option4": "6 hours",
+    "ans": 4,
+    "definition": "2 hours until noon plus 4 hours after noon = 6 hours."
+  },
+  {
+    "question": "A train ride takes 2 hours 10 minutes. How many minutes is that in total?",
+    "option1": "130 minutes",
+    "option2": "150 minutes",
+    "option3": "110 minutes",
+    "option4": "120 minutes",
+    "ans": 1,
+    "definition": "2 hours = 120 minutes, plus 10 minutes = 130 minutes."
+  },
+  {
+    "question": "How many minutes are in 1/3 of an hour?",
+    "option1": "15 minutes",
+    "option2": "20 minutes",
+    "option3": "12 minutes",
+    "option4": "30 minutes",
+    "ans": 2,
+    "definition": "60 minutes ÷ 3 = 20 minutes."
+  },
+  {
+    "question": "How many minutes are in 1/6 of an hour?",
+    "option1": "12 minutes",
+    "option2": "6 minutes",
+    "option3": "10 minutes",
+    "option4": "15 minutes",
+    "ans": 3,
+    "definition": "60 minutes ÷ 6 = 10 minutes."
+  },
+  {
+    "question": "How many days are in 8 weeks?",
+    "option1": "54 days",
+    "option2": "48 days",
+    "option3": "64 days",
+    "option4": "56 days",
+    "ans": 4,
+    "definition": "There are 7 days in 1 week, so 8 × 7 = 56 days."
+  },
+  {
+    "question": "Which clock time is earlier in the day: 11:45 AM or 12:15 PM?",
+    "option1": "They are the same",
+    "option2": "Cannot tell",
+    "option3": "11:45 AM",
+    "option4": "12:15 PM",
+    "ans": 3,
+    "definition": "11:45 AM is 15 minutes before noon, while 12:15 PM is 15 minutes after noon."
+  },
+  {
+    "question": "What do we call a year that has 366 days instead of 365?",
+    "option1": "Solar year",
+    "option2": "Decade",
+    "option3": "Century",
+    "option4": "Leap year",
+    "ans": 4,
+    "definition": "A leap year has 366 days because February gets an extra 29th day."
+  },
+  {
+    "question": "If a store gives you back extra money because you paid more than the price, what is that money called?",
+    "option1": "Savings",
+    "option2": "Profit",
+    "option3": "Discount",
+    "option4": "Change",
+    "ans": 4,
+    "definition": "The money returned to you after paying more than the cost is called change."
+  }
+]

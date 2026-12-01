@@ -1,9 +1,10 @@
 import "dotenv/config";
 import { PrismaClient } from "@prisma/client";
-import { categoriesData, questionsData } from "./questionsData.js";
+import { categoriesData, loadQuestionsData } from "./questionsData.js";
 import { hashPassword, SOLE_ADMIN_EMAIL } from "../src/lib/auth.js";
 
 const prisma = new PrismaClient();
+const BATCH_SIZE = 500;
 
 async function main() {
   console.log("Seeding default Admin user...");
@@ -32,7 +33,7 @@ async function main() {
   });
   console.log(`Ensured sole Admin account: ${SOLE_ADMIN_EMAIL}`);
 
-  console.log("Seeding categories...");
+  console.log(`Seeding ${categoriesData.length} categories...`);
   const categoryMap = new Map();
 
   for (const cat of categoriesData) {
@@ -45,43 +46,41 @@ async function main() {
   }
 
   console.log(`Seeded ${categoryMap.size} categories.`);
-  console.log("Seeding questions...");
+  const questionsData = loadQuestionsData();
+  console.log(`Seeding ${questionsData.length} questions in batches of ${BATCH_SIZE}...`);
 
-  let count = 0;
+  const rows = [];
   for (const item of questionsData) {
     const categoryId = categoryMap.get(item.categorySlug);
     if (!categoryId) {
       throw new Error(`Unknown categorySlug: ${item.categorySlug}`);
     }
-
-    await prisma.question.upsert({
-      where: { question: item.question },
-      update: {
-        option1: item.option1,
-        option2: item.option2,
-        option3: item.option3,
-        option4: item.option4,
-        ans: item.ans,
-        definition: item.definition,
-        categoryId,
-      },
-      create: {
-        question: item.question,
-        option1: item.option1,
-        option2: item.option2,
-        option3: item.option3,
-        option4: item.option4,
-        ans: item.ans,
-        definition: item.definition,
-        isActive: true,
-        categoryId,
-      },
+    rows.push({
+      question: item.question,
+      option1: item.option1,
+      option2: item.option2,
+      option3: item.option3,
+      option4: item.option4,
+      ans: item.ans,
+      definition: item.definition,
+      isActive: true,
+      categoryId,
     });
-    count++;
   }
 
+  let insertedTotal = 0;
+  for (let i = 0; i < rows.length; i += BATCH_SIZE) {
+    const batch = rows.slice(i, i + BATCH_SIZE);
+    const result = await prisma.question.createMany({
+      data: batch,
+      skipDuplicates: true,
+    });
+    insertedTotal += result.count || 0;
+  }
+
+  const totalInDb = await prisma.question.count();
   console.log(
-    `Successfully seeded ${count} questions across ${categoryMap.size} categories.`
+    `Seeding complete: ${insertedTotal} new question(s) added (${totalInDb} total in DB across ${categoryMap.size} categories).`
   );
 }
 

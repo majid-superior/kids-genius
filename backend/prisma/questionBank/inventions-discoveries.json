@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which ancient invention first appeared around 3500 BCE in Mesopotamia, originally on potters' tables before transforming carts and wagons?",
+    "option1": "The printing press",
+    "option2": "The wheel",
+    "option3": "The telegraph",
+    "option4": "The airplane",
+    "ans": 2,
+    "definition": "The wheel and axle allowed people to carry heavy loads far more easily and build carts, pulleys, and gears."
+  },
+  {
+    "question": "Who is credited with inventing the earliest known paper-making process using tree bark and plant fibers in ancient China around 105 CE?",
+    "option1": "Johannes Gutenberg",
+    "option2": "Isaac Newton",
+    "option3": "Thomas Edison",
+    "option4": "Cai Lun",
+    "ans": 4,
+    "definition": "Cai Lun refined paper making in Han-dynasty China, replacing heavy bamboo strips and costly silk with lightweight paper."
+  },
+  {
+    "question": "Before paper was invented, what ancient Egyptian writing material was made from woven river reeds?",
+    "option1": "Plastic film",
+    "option2": "Cardboard",
+    "option3": "Papyrus",
+    "option4": "Aluminum foil",
+    "ans": 3,
+    "definition": "Ancient Egyptians pressed strips of the papyrus plant into scrolls, giving us the English word 'paper.'"
+  },
+  {
+    "question": "Which 15th-century German inventor built the movable-type printing press in Europe, making books affordable for millions of people?",
+    "option1": "Johannes Gutenberg",
+    "option2": "Alexander Graham Bell",
+    "option3": "Galileo Galilei",
+    "option4": "Wright brothers",
+    "ans": 1,
+    "definition": "Around 1440, Gutenberg's movable metal type printing press sparked a huge boom in books, schools, and shared knowledge."
+  },
+  {
+    "question": "How did the invention of the printing press change the world forever?",
+    "option1": "Books could be printed quickly and cheaply, spreading reading, science, and education widely",
+    "option2": "It allowed ships to fly",
+    "option3": "It replaced electricity in homes",
+    "option4": "It stopped people from writing letters",
+    "ans": 1,
+    "definition": "Before the printing press, books had to be copied slowly by hand. Printing let ideas travel fast across continents."
+  },
+  {
+    "question": "Which ancient Chinese navigation invention helped sailors cross open oceans even under cloudy skies?",
+    "option1": "The steam locomotive",
+    "option2": "The magnetic compass",
+    "option3": "The X-ray machine",
+    "option4": "The microwave oven",
+    "ans": 2,
+    "definition": "Early Chinese compasses floated magnetized lodestone or needles to always point north-south, guiding explorers safely."
+  },
+  {
+    "question": "In 1609, which Italian scientist improved the telescope and used it to discover Jupiter's four largest moons and craters on our Moon?",
+    "option1": "Alexander Fleming",
+    "option2": "Louis Braille",
+    "option3": "Galileo Galilei",
+    "option4": "Samuel Morse",
+    "ans": 3,
+    "definition": "After hearing about Dutch lensmakers like Hans Lippershey, Galileo built stronger telescopes and revolutionized astronomy."
+  },
+  {
+    "question": "Which 17th-century Dutch lensmaker was the first person to see tiny single-celled bacteria and pond microbes through a handmade microscope?",
+    "option1": "Guglielmo Marconi",
+    "option2": "Henry Ford",
+    "option3": "Karl Benz",
+    "option4": "Antonie van Leeuwenhoek",
+    "ans": 4,
+    "definition": "Using tiny, super-clear glass bead lenses, Leeuwenhoek opened our eyes to the hidden microscopic world."
+  },
+  {
+    "question": "Which English scientist coined the word 'cell' in 1665 after looking at thin slices of cork under his microscope?",
+    "option1": "Robert Hooke",
+    "option2": "Thomas Edison",
+    "option3": "Wilbur Wright",
+    "option4": "Tim Berners-Lee",
+    "ans": 1,
+    "definition": "The tiny box-like chambers in cork reminded Hooke of monastery rooms ('cells'), giving biology one of its most important words."
+  },
+  {
+    "question": "Which Scottish engineer dramatically improved the steam engine in the 1760s–1770s, helping power the Industrial Revolution?",
+    "option1": "James Clerk Maxwell",
+    "option2": "Orville Wright",
+    "option3": "Louis Pasteur",
+    "option4": "James Watt",
+    "ans": 4,
+    "definition": "James Watt's separate condenser made steam engines far more efficient, powering factories, mines, ships, and locomotives—and the unit 'watt' honors him!"
+  },
+  {
+    "question": "Who built the famous early steam locomotive 'Rocket' in 1829, helping launch passenger railways?",
+    "option1": "Charles Babbage",
+    "option2": "George Stephenson (and his son Robert)",
+    "option3": "Henry Ford",
+    "option4": "Edward Jenner",
+    "ans": 2,
+    "definition": "George Stephenson helped design railways and fast steam locomotives that connected cities across continents."
+  },
+  {
+    "question": "Who invented the first electric battery (the voltaic pile) in 1800, giving scientists steady electric current for the first time?",
+    "option1": "Nikola Tesla",
+    "option2": "John Logie Baird",
+    "option3": "Alessandro Volta",
+    "option4": "Benjamin Franklin",
+    "ans": 3,
+    "definition": "Volta stacked zinc and copper discs separated by salty cloth to create steady electricity; the 'volt' is named after him."
+  },
+  {
+    "question": "Which American inventor and statesman proved lightning is electricity and invented the lightning rod to protect buildings?",
+    "option1": "Alexander Fleming",
+    "option2": "Samuel Morse",
+    "option3": "George Eastman",
+    "option4": "Benjamin Franklin",
+    "ans": 4,
+    "definition": "Benjamin Franklin's 1752 kite experiment showed lightning is electrical, leading to metal lightning rods that still protect tall buildings today."
+  },
+  {
+    "question": "Which British scientist discovered how moving magnets create electricity (electromagnetic induction), paving the way for generators and electric motors?",
+    "option1": "Wilhelm Röntgen",
+    "option2": "Johannes Gutenberg",
+    "option3": "Michael Faraday",
+    "option4": "Louis Braille",
+    "ans": 3,
+    "definition": "Faraday's 1831 discovery made modern power plants, electric motors, and transformers possible."
+  },
+  {
+    "question": "Who led the team that perfected a practical, long-lasting incandescent electric light bulb in 1879 and built early city power systems?",
+    "option1": "Thomas Edison",
+    "option2": "Alexander Graham Bell",
+    "option3": "Galileo Galilei",
+    "option4": "Cai Lun",
+    "ans": 1,
+    "definition": "Thomas Edison tested thousands of materials before finding a carbonized filament that burned reliably for hundreds of hours."
+  },
+  {
+    "question": "Which inventor pioneered alternating current (AC) motors and transformers, helping electricity travel long distances to homes?",
+    "option1": "Karl Drais",
+    "option2": "Nikola Tesla",
+    "option3": "Edward Jenner",
+    "option4": "Percy Spencer",
+    "ans": 2,
+    "definition": "Nikola Tesla's AC power system (championed with George Westinghouse) powers nearly every home electrical grid on Earth."
+  },
+  {
+    "question": "Who received the famous 1876 patent for inventing the telephone, speaking the first words 'Mr. Watson, come here, I want to see you'?",
+    "option1": "Thomas Edison",
+    "option2": "Alexander Graham Bell",
+    "option3": "Samuel Morse",
+    "option4": "Guglielmo Marconi",
+    "ans": 2,
+    "definition": "Alexander Graham Bell turned sound vibrations into electrical signals over wires so voices could travel miles instantly."
+  },
+  {
+    "question": "Before telephones, who invented the single-wire electrical telegraph and the dot-and-dash code named after him?",
+    "option1": "Louis Pasteur",
+    "option2": "James Watt",
+    "option3": "Tim Berners-Lee",
+    "option4": "Samuel Morse",
+    "ans": 4,
+    "definition": "Samuel Morse and Alfred Vail created Morse code so messages could tap across continents in seconds instead of weeks by horse."
+  },
+  {
+    "question": "Which Italian inventor sent the first long-distance wireless radio signals across the Atlantic Ocean in 1901?",
+    "option1": "Guglielmo Marconi",
+    "option2": "Karl Benz",
+    "option3": "Robert Hooke",
+    "option4": "Johannes Gutenberg",
+    "ans": 1,
+    "definition": "Marconi's wireless telegraphy became radio, saving lives at sea and bringing news and music into homes."
+  },
+  {
+    "question": "Which two American brothers made the first controlled, powered airplane flight at Kitty Hawk, North Carolina in December 1903?",
+    "option1": "Montgolfier brothers",
+    "option2": "Grimm brothers",
+    "option3": "Orville and Wilbur Wright",
+    "option4": "Lumière brothers",
+    "ans": 3,
+    "definition": "Bicycle makers Orville and Wilbur Wright solved wing steering and balance, flying 12 seconds on their historic first flight."
+  },
+  {
+    "question": "Who built the first successful hot-air balloon that carried passengers skyward in France in 1783?",
+    "option1": "Curie family",
+    "option2": "Joseph-Michel and Jacques-Étienne Montgolfier",
+    "option3": "The Wright brothers",
+    "option4": "George and Robert Stephenson",
+    "ans": 2,
+    "definition": "The Montgolfier brothers discovered that heated air inside a large silk-and-paper bag rises, launching human flight!"
+  },
+  {
+    "question": "In 1817, German inventor Karl Drais built the 'draisine'—an early wooden two-wheeler pushed with the rider's feet. What modern vehicle grew from it?",
+    "option1": "The steam train",
+    "option2": "The helicopter",
+    "option3": "The submarine",
+    "option4": "The bicycle",
+    "ans": 4,
+    "definition": "Karl Drais's two-wheeled running machine later gained pedals, chains, and air-filled tires to become the modern bicycle."
+  },
+  {
+    "question": "Which German engineer patented the first practical gasoline-powered automobile (Motorwagen) in 1886?",
+    "option1": "Karl Benz",
+    "option2": "Wright brothers",
+    "option3": "Louis Braille",
+    "option4": "Alexander Fleming",
+    "ans": 1,
+    "definition": "Karl Benz built a three-wheeled motor car with an internal combustion engine, launching the automobile age."
+  },
+  {
+    "question": "How did Henry Ford change car manufacturing in 1913 with the Model T?",
+    "option1": "He built cars out of paper",
+    "option2": "He replaced wheels with magnets",
+    "option3": "He introduced the moving assembly line, making cars much faster and cheaper to build",
+    "option4": "He invented solar rockets",
+    "ans": 3,
+    "definition": "On Ford's moving assembly line, each worker performed one quick task as the car rolled past, slashing build time from 12 hours to 93 minutes."
+  },
+  {
+    "question": "Who discovered the very first successful vaccine in 1796, protecting people against deadly smallpox using mild cowpox?",
+    "option1": "Samuel Morse",
+    "option2": "Edward Jenner",
+    "option3": "Wilhelm Röntgen",
+    "option4": "Thomas Edison",
+    "ans": 2,
+    "definition": "Dr. Edward Jenner noticed milkmaids who caught mild cowpox rarely got smallpox—his discovery eventually wiped out smallpox worldwide!"
+  },
+  {
+    "question": "Which French scientist proved tiny germs cause diseases and invented a heating process (pasteurization) to kill harmful germs in milk?",
+    "option1": "Louis Pasteur",
+    "option2": "Nikola Tesla",
+    "option3": "Cai Lun",
+    "option4": "Galileo Galilei",
+    "ans": 1,
+    "definition": "Louis Pasteur also developed vaccines for rabies and anthrax, saving millions of human and animal lives."
+  },
+  {
+    "question": "What important medicine did Scottish scientist Alexander Fleming discover by accident in 1928 when green mold killed bacteria on a lab dish?",
+    "option1": "Insulin",
+    "option2": "Vitamin C",
+    "option3": "Penicillin (the world's first widely used antibiotic)",
+    "option4": "Aspirin",
+    "ans": 3,
+    "definition": "Fleming noticed Penicillium mold stopped bacteria from growing, leading to antibiotics that cure once-deadly infections."
+  },
+  {
+    "question": "What invisible rays did German physicist Wilhelm Röntgen discover in 1895 that could photograph the bones inside a living hand?",
+    "option1": "Sound waves",
+    "option2": "Radio music",
+    "option3": "Infrared heat",
+    "option4": "X-rays",
+    "ans": 4,
+    "definition": "Röntgen named the mysterious beams 'X-rays' and won the very first Nobel Prize in Physics in 1901."
+  },
+  {
+    "question": "Why do doctors use X-rays in hospitals today?",
+    "option1": "To measure how fast hair grows",
+    "option2": "To warm up ice packs",
+    "option3": "To see broken bones and inside teeth without needing surgery",
+    "option4": "To listen to heartbeats",
+    "ans": 3,
+    "definition": "Dense bones absorb X-rays more than soft skin and muscle, creating clear shadow pictures of skeletons."
+  },
+  {
+    "question": "Who invented the raised six-dot tactile reading and writing system in 1824 so blind people could read with their fingertips?",
+    "option1": "Louis Braille",
+    "option2": "George Eastman",
+    "option3": "Robert Hooke",
+    "option4": "Alexander Graham Bell",
+    "ans": 1,
+    "definition": "Blinded as a young boy, teenager Louis Braille created a simple 6-dot code still used on books, elevator buttons, and signs worldwide."
+  },
+  {
+    "question": "Who invented the Kodak camera with flexible roll film in 1888, making photography easy for everyday families?",
+    "option1": "James Watt",
+    "option2": "Karl Benz",
+    "option3": "Alessandro Volta",
+    "option4": "George Eastman",
+    "ans": 4,
+    "definition": "Before George Eastman's lightweight roll-film camera ('You press the button, we do the rest'), cameras were huge heavy boxes using fragile glass plates."
+  },
+  {
+    "question": "What did French doctor René Laennec invent in 1816 after rolling up paper into a tube to hear a patient's heartbeat more clearly?",
+    "option1": "The thermometer",
+    "option2": "The stethoscope",
+    "option3": "The microscope",
+    "option4": "The syringe",
+    "ans": 2,
+    "definition": "Laennec later carved a wooden listening tube called the stethoscope, helping doctors diagnose heart and lung sounds."
+  },
+  {
+    "question": "Who invented the World Wide Web (HTML, URLs, and the first web browser) in 1989 so scientists could share linked documents over the internet?",
+    "option1": "Tim Berners-Lee",
+    "option2": "Charles Babbage",
+    "option3": "Thomas Edison",
+    "option4": "Guglielmo Marconi",
+    "ans": 1,
+    "definition": "Working at CERN, Tim Berners-Lee created the World Wide Web and gave it freely to the world without charging royalties."
+  },
+  {
+    "question": "Who wrote the first published computer algorithm in the 1840s for Charles Babbage's Analytical Engine, earning fame as the first computer programmer?",
+    "option1": "Florence Nightingale",
+    "option2": "Ada Lovelace",
+    "option3": "Amelia Earhart",
+    "option4": "Marie Curie",
+    "ans": 2,
+    "definition": "Ada Lovelace realized a computing machine could process music, symbols, and math—far more than simple arithmetic!"
+  },
+  {
+    "question": "What natural plant inspired Swiss engineer George de Mestral in 1941 to invent Velcro hook-and-loop fasteners?",
+    "option1": "Cactus needles",
+    "option2": "Dandelion fluff floating in wind",
+    "option3": "Banana peels",
+    "option4": "Burdock burrs sticking stubbornly to his dog's fur and his pants",
+    "ans": 4,
+    "definition": "Under a microscope, de Mestral saw tiny hooks on burrs catching loops in fabric—turning nature's trick into Velcro!"
+  },
+  {
+    "question": "How did engineer Percy Spencer accidentally discover the microwave oven in 1945?",
+    "option1": "He dropped a toaster into a swimming pool",
+    "option2": "Lightning struck his lunchbox",
+    "option3": "A chocolate peanut bar melted in his pocket while he stood near a radar microwave tube",
+    "option4": "He left bread on top of a steam train",
+    "ans": 3,
+    "definition": "Spencer tested popcorn kernels and an egg next—when the popcorn popped, he knew microwaves could cook food fast!"
+  },
+  {
+    "question": "How did Joseph Lister dramatically reduce hospital surgery infections in the 1860s?",
+    "option1": "He insisted surgeons wash hands and clean surgical tools with antiseptic chemicals",
+    "option2": "He banned bandages completely",
+    "option3": "He turned off all hospital lights",
+    "option4": "He operated only outdoors in snow",
+    "ans": 1,
+    "definition": "Inspired by Pasteur's germ theory, Lister's antiseptic methods made hospitals far safer for patients."
+  },
+  {
+    "question": "Which 19th-century American inventor patented a safety brake in 1852 that made tall passenger elevators safe to ride?",
+    "option1": "Samuel Morse",
+    "option2": "Elisha Otis",
+    "option3": "Nikola Tesla",
+    "option4": "Henry Ford",
+    "ans": 2,
+    "definition": "Otis's automatic safety catch stopped an elevator cab from falling if its cable snapped, making modern skyscrapers practical!"
+  },
+  {
+    "question": "Which Scottish engineer demonstrated one of the first working television systems in 1926, sending moving images electrically?",
+    "option1": "Orville Wright",
+    "option2": "James Watt",
+    "option3": "Alexander Graham Bell",
+    "option4": "John Logie Baird",
+    "ans": 4,
+    "definition": "John Logie Baird and American inventor Philo Farnsworth helped transform broadcasting from sound-only radio into moving television."
+  },
+  {
+    "question": "How does a modern refrigerator keep food fresh without needing blocks of river ice delivered each day?",
+    "option1": "It sprays liquid nitrogen continuously",
+    "option2": "It uses magnets to freeze sugar",
+    "option3": "It pumps a special fluid that evaporates inside to absorb heat and condenses outside to release it",
+    "option4": "It blows outer-space wind inside",
+    "ans": 3,
+    "definition": "Mechanical refrigeration changed food storage, grocery stores, and medicine preservation worldwide."
+  },
+  {
+    "question": "Why was the invention of the vulcanization process by Charles Goodyear in 1839 so important for shoes and bicycle tires?",
+    "option1": "It made rubber edible",
+    "option2": "It turned rubber into transparent glass",
+    "option3": "Heating rubber with sulfur made it tough, bouncy, and durable in both hot summer and freezing winter",
+    "option4": "It dissolved rubber in rain",
+    "ans": 3,
+    "definition": "Before vulcanization, natural tree rubber melted sticky in summer and cracked brittle in winter."
+  },
+  {
+    "question": "Which invention by John Boyd Dunlop in 1888 made bicycles (and later cars) ride smoothly over bumpy cobblestone streets?",
+    "option1": "The air-filled (pneumatic) rubber tire",
+    "option2": "Solid iron wheels",
+    "option3": "Square wooden tires",
+    "option4": "Spring-loaded handlebars",
+    "ans": 1,
+    "definition": "Dunlop invented a practical air-filled tire for his son's tricycle, cushioning bumps and cutting rolling resistance."
+  },
+  {
+    "question": "What life-saving traffic invention did Garrett Morgan patent in 1923 after witnessing a dangerous car crash at a busy intersection?",
+    "option1": "Seatbelts for airplanes",
+    "option2": "An improved three-position traffic signal with a warning (yellow/caution) light",
+    "option3": "Submarine sonar",
+    "option4": "Reflective backpacks",
+    "ans": 2,
+    "definition": "Adding a warning phase before 'Stop' gave drivers time to slow down safely, shaping modern red-yellow-green traffic lights."
+  },
+  {
+    "question": "How does GPS (Global Positioning System) tell a car or phone almost exactly where it is on Earth?",
+    "option1": "By bouncing sound echoes off clouds",
+    "option2": "By smelling ocean salt",
+    "option3": "By reading street signs with X-rays",
+    "option4": "By timing radio signals sent from several satellites orbiting high above Earth",
+    "ans": 4,
+    "definition": "Around 24+ GPS satellites circle Earth broadcasting exact time signals so receivers calculate position anywhere outdoors."
+  },
+  {
+    "question": "What invention did ancient sailors use alongside a compass to measure the angle of the Sun or North Star above the horizon to find latitude?",
+    "option1": "Stethoscope",
+    "option2": "Astrolabe or sextant",
+    "option3": "Microwave",
+    "option4": "Printing press",
+    "ans": 2,
+    "definition": "Astrolabes (widely perfected by Islamic Golden Age scholars) and later sextants helped navigators find their latitude at sea."
+  },
+  {
+    "question": "Which famous 11th-century scientist from Basra (Ibn al-Haytham) used a dark pinhole room (camera obscura) to prove how light travels in straight lines into our eyes?",
+    "option1": "Ibn al-Haytham (Alhazen)",
+    "option2": "Johannes Gutenberg",
+    "option3": "Thomas Edison",
+    "option4": "Karl Benz",
+    "ans": 1,
+    "definition": "Ibn al-Haytham's experiments with lenses, mirrors, and the camera obscura laid foundations for both optics and modern photography."
+  },
+  {
+    "question": "What did the 'camera obscura'—a darkened box or room with a tiny pinhole—do that led to modern cameras?",
+    "option1": "It boiled soup using sunlight",
+    "option2": "It played recorded music",
+    "option3": "It printed newspapers automatically",
+    "option4": "It projected an upside-down image of the bright outside scene onto the opposite wall",
+    "ans": 4,
+    "definition": "Photographers later placed light-sensitive film inside a camera obscura box to permanently capture those projected images."
+  },
+  {
+    "question": "Why was the invention of the mechanical clock in medieval Europe such a big step forward compared to sundials?",
+    "option1": "It ran forever without gears or weights",
+    "option2": "It changed how fast Earth spun",
+    "option3": "It could tell time steadily indoors, at night, and on cloudy days",
+    "option4": "It predicted earthquakes",
+    "ans": 3,
+    "definition": "Sundials needed sunshine; gear-driven clocks let towns, schools, and astronomers measure hours reliably day and night."
+  },
+  {
+    "question": "What did the invention of the marine chronometer (accurate sea clock) by John Harrison in the 1700s help sailors finally calculate at sea?",
+    "option1": "Height of clouds",
+    "option2": "Their exact east-west longitude",
+    "option3": "Depth of fish schools",
+    "option4": "Ocean water temperature",
+    "ans": 2,
+    "definition": "Knowing both home time (on a steady chronometer) and local noon sun time let ships find their east-west position safely."
+  },
+  {
+    "question": "Which 1947 invention at Bell Labs replaced bulky, hot glass vacuum tubes and made tiny pocket radios, calculators, and smartphones possible?",
+    "option1": "The transistor",
+    "option2": "The telegraph key",
+    "option3": "The steam boiler",
+    "option4": "The compass needle",
+    "ans": 1,
+    "definition": "Tiny silicon transistors act as microscopic electronic switches and amplifiers—billions of them now fit onto a single computer chip!"
+  },
+  {
+    "question": "What everyday medical device was invented in 1921 when Earle Dickson stuck gauze onto adhesive tape so his wife could bandage kitchen cuts with one hand?",
+    "option1": "Wheelchair",
+    "option2": "X-ray film",
+    "option3": "Thermometer",
+    "option4": "Adhesive bandage (Band-Aid)",
+    "ans": 4,
+    "definition": "Ready-made adhesive bandages made covering small cuts quick, clean, and easy at home."
+  },
+  {
+    "question": "Why did Alexander Graham Bell's rival-turned-partnered telegraph era give way to wireless radio and later smartphones?",
+    "option1": "Pigeons carried telephones instead",
+    "option2": "Radios used water pipes",
+    "option3": "Scientists learned how to send voices and data invisibly using electromagnetic radio waves instead of stringing poles everywhere",
+    "option4": "Wires stopped conducting electricity in 1900",
+    "ans": 3,
+    "definition": "Radio waves travel through air at the speed of light, connecting ships, planes, radios, Wi-Fi, and cell phones wirelessly."
+  },
+  {
+    "question": "Which space invention launched by the Soviet Union in October 1957 became the very first human-made satellite to orbit Earth?",
+    "option1": "Apollo 11",
+    "option2": "Hubble Space Telescope",
+    "option3": "Sputnik 1",
+    "option4": "Voyager 1",
+    "ans": 3,
+    "definition": "Sputnik 1 was a shiny metal sphere with four radio antennas that beeped from orbit, kicking off the Space Age."
+  },
+  {
+    "question": "What huge space observatory launched in 1990 orbits ABOVE Earth's blurry atmosphere to capture crisp deep-space photos?",
+    "option1": "Hubble Space Telescope",
+    "option2": "Sputnik 1",
+    "option3": "Titanic",
+    "option4": "Kitty Hawk Flyer",
+    "ans": 1,
+    "definition": "Orbiting high above clouds and air distortion, Hubble has sent back iconic images of nebulae, galaxies, and planets."
+  },
+  {
+    "question": "Which invention turns sunlight directly into electricity on rooftops, calculators, and space satellites?",
+    "option1": "Printing press",
+    "option2": "Solar panel (photovoltaic cell)",
+    "option3": "Compass",
+    "option4": "Steam turbine",
+    "ans": 2,
+    "definition": "Developed at Bell Labs in 1954 from silicon, practical solar cells power everything from spacecraft to solar homes."
+  },
+  {
+    "question": "Who invented the dishwasher in 1886 after her fine china dishes kept getting chipped during hand-washing?",
+    "option1": "Ada Lovelace",
+    "option2": "Grace Hopper",
+    "option3": "Marie Curie",
+    "option4": "Josephine Cochrane",
+    "ans": 4,
+    "definition": "Josephine Cochrane built a wooden rack spun over hot soapy water jets, winning top prize at the 1893 World's Fair."
+  },
+  {
+    "question": "Which computer pioneer helped create early compiler software that turned human-like English words into computer machine instructions?",
+    "option1": "Galileo Galilei",
+    "option2": "Grace Hopper",
+    "option3": "Louis Braille",
+    "option4": "Samuel Morse",
+    "ans": 2,
+    "definition": "Rear Admiral Grace Hopper also helped popularize the word 'debugging' after a real moth got stuck in a 1947 relay computer!"
+  },
+  {
+    "question": "What simple 1950s supermarket invention uses black-and-white stripes scanned by a laser to look up item prices in a split second?",
+    "option1": "QR vaccine",
+    "option2": "Braille wheel",
+    "option3": "Barcode",
+    "option4": "Morse needle",
+    "ans": 3,
+    "definition": "Invented by Norman Joseph Woodland and Bernard Silver, barcodes sped up store checkouts and warehouse tracking worldwide."
+  },
+  {
+    "question": "How did the invention of the sewing machine (improved by Elias Howe and Isaac Singer in the 1840s–1850s) help families?",
+    "option1": "It stitched clothes in minutes instead of hours of tiring hand-sewing",
+    "option2": "It grew cotton indoors overnight",
+    "option3": "It washed laundry with lasers",
+    "option4": "It spun wool into steel",
+    "ans": 1,
+    "definition": "Lock-stitch sewing machines made sturdy, affordable clothing much faster to produce."
+  },
+  {
+    "question": "What important measuring instrument scales did Gabriel Fahrenheit and Anders Celsius create so doctors and weather watchers could measure temperature accurately?",
+    "option1": "The compass dial",
+    "option2": "The stethoscope",
+    "option3": "The barometer pressure gauge",
+    "option4": "The thermometer temperature scales",
+    "ans": 4,
+    "definition": "Reliable mercury and alcohol thermometers paired with Fahrenheit and Celsius scales gave doctors and scientists exact temperature readings."
+  },
+  {
+    "question": "What weather instrument did Evangelista Torricelli invent in 1643 to measure air pressure and help predict storms?",
+    "option1": "The barometer",
+    "option2": "The telegraph",
+    "option3": "The telescope",
+    "option4": "The microscope",
+    "ans": 1,
+    "definition": "A falling barometer reading tells forecasters that low air pressure—and often stormy weather—is approaching."
+  },
+  {
+    "question": "How did the invention of anesthesia in the 1840s transform surgery?",
+    "option1": "It made bones grow overnight",
+    "option2": "It replaced X-ray machines",
+    "option3": "It safely put patients into a pain-free sleep during operations",
+    "option4": "It invented wheelchairs",
+    "ans": 3,
+    "definition": "Before ether and modern anesthetics, surgeries were agonizingly painful and rushed; anesthesia made life-saving operations humane and careful."
+  },
+  {
+    "question": "What indoor comfort machine did engineer Willis Carrier invent in 1902 to control heat and humidity?",
+    "option1": "Dishwashing",
+    "option2": "Electric lighting",
+    "option3": "Microwave cooking",
+    "option4": "Modern air conditioning",
+    "ans": 4,
+    "definition": "Carrier originally built his machine to keep printing-plant paper from curling in humid weather—soon making homes, hospitals, and schools cool!"
+  },
+  {
+    "question": "Which invention lets astronauts, hikers, and emergency teams purify dirty water on the spot using tiny hollow fibers?",
+    "option1": "Barometer",
+    "option2": "Portable micro-filtration straw / water filter",
+    "option3": "Compass",
+    "option4": "Periscope",
+    "ans": 2,
+    "definition": "Micro-filters trap bacteria and dirt mechanically while letting clean water pass safely through."
+  },
+  {
+    "question": "Why did early farmers' invention of the iron plow change human history thousands of years ago?",
+    "option1": "Strong metal blades broke heavy soil faster, letting communities grow much more food",
+    "option2": "Plows turned wheat directly into bread",
+    "option3": "Plows floated across oceans",
+    "option4": "Plows made rain fall on command",
+    "ans": 1,
+    "definition": "Better plows boosted harvests and allowed towns and cities to grow."
+  },
+  {
+    "question": "What invention by Nicolas-Jacques Conté in 1795 mixed powdered graphite with clay inside wood to make modern writing pencils?",
+    "option1": "The fountain pen",
+    "option2": "The printing press",
+    "option3": "The modern graphite pencil",
+    "option4": "The typewriter",
+    "ans": 3,
+    "definition": "Mixing clay with graphite let makers control how hard or dark each pencil writes (like #2 / HB pencils!)."
+  },
+  {
+    "question": "Which 19th-century writing machine let offices type neat printed letters much faster than handwriting with ink?",
+    "option1": "The phonograph",
+    "option2": "The typewriter",
+    "option3": "The barometer",
+    "option4": "The microscope",
+    "ans": 2,
+    "definition": "Typewriters introduced the familiar QWERTY keyboard layout still used on laptops and smartphones today!"
+  },
+  {
+    "question": "Which 1877 invention by Thomas Edison could record a person's voice onto a foil cylinder and play it back out loud?",
+    "option1": "The telephone",
+    "option2": "The telescope",
+    "option3": "The television",
+    "option4": "The phonograph (first practical sound recorder/player)",
+    "ans": 4,
+    "definition": "Edison sang 'Mary Had a Little Lamb' into his phonograph, inventing recorded music and audio playback."
+  },
+  {
+    "question": "Which ancient Greek inventor designed a giant spiral tube inside a pipe—still called the Archimedes' screw—to lift irrigation water uphill?",
+    "option1": "James Watt",
+    "option2": "Galileo Galilei",
+    "option3": "Archimedes",
+    "option4": "Johannes Gutenberg",
+    "ans": 3,
+    "definition": "Turning the Archimedes' screw scoops water steadily upward along its spiral blades; farmers still use the same idea today!"
+  },
+  {
+    "question": "How did the invention of concrete by the ancient Romans allow huge domes like the Pantheon to stand for nearly 2,000 years?",
+    "option1": "Roman concrete could be poured into curved molds and even hardened underwater into rock-solid stone",
+    "option2": "Roman concrete was lighter than feathers",
+    "option3": "Romans glued bricks with tree sap",
+    "option4": "Concrete grew back when cracked by lightning",
+    "ans": 1,
+    "definition": "Roman engineers mixed volcanic ash with lime and stone to build durable bridges, harbors, aqueducts, and grand domes."
+  },
+  {
+    "question": "What life-saving boat-safety invention did Maria Beasley improve and patent in 1880–1882 with guardrails and compact folding storage?",
+    "option1": "Compass rose",
+    "option2": "Improved folding life raft",
+    "option3": "Radar dish",
+    "option4": "Submarine periscope",
+    "ans": 2,
+    "definition": "Beasley's compact, fireproof folding life rafts saved hundreds of passengers aboard ships including the Titanic."
+  },
+  {
+    "question": "Which everyday kitchen invention by Mary Florence Potts in 1871 gave clothes irons a detachable cool wooden handle so people would not burn their hands?",
+    "option1": "Electric toaster",
+    "option2": "Blender",
+    "option3": "Ice-cream maker",
+    "option4": "Detachable cool-handle flatiron",
+    "ans": 4,
+    "definition": "Before electric irons, heavy metal irons were heated on stoves; Potts's snap-on wooden handle stayed cool while another iron heated."
+  },
+  {
+    "question": "Why was the invention of the steel plow and mechanical reaper in the 1830s important for feeding growing cities?",
+    "option1": "Horses stopped eating hay",
+    "option2": "Reapers turned soil into iron",
+    "option3": "One farmer could harvest grain many times faster than swinging a hand scythe all day",
+    "option4": "Machines cooked loaves right in the field",
+    "ans": 3,
+    "definition": "Cyrus McCormick's reaper and John Deere's steel plow transformed agriculture and prevented famines."
+  },
+  {
+    "question": "Which 1960s–1970s computer network created by U.S. researchers to link university computers grew into today's global Internet?",
+    "option1": "ARPANET",
+    "option2": "TeleGraphix",
+    "option3": "World Wide Steam",
+    "option4": "MorseNet",
+    "ans": 1,
+    "definition": "ARPANET pioneered packet switching—breaking messages into tiny data packets—which forms the backbone of the Internet."
+  },
+  {
+    "question": "What does a 3D printer build objects out of instead of printing ink onto flat paper?",
+    "option1": "Magnetic ink bubbles",
+    "option2": "Carved tree bark only",
+    "option3": "Solid clouds of steam",
+    "option4": "Thin melted layers of plastic, resin, or metal stacked one slice at a time",
+    "ans": 4,
+    "definition": "3D printers turn digital computer models into real physical toys, prosthetic hands, rocket parts, and models layer by layer."
+  },
+  {
+    "question": "Which 18th-century invention by Joseph-Marie Jacquard used punched cardboard cards to weave fancy patterns automatically—and later inspired early computers?",
+    "option1": "The steamship",
+    "option2": "The Jacquard loom",
+    "option3": "The camera obscura",
+    "option4": "The telegraph",
+    "ans": 2,
+    "definition": "Punch cards stored pattern instructions—an idea Charles Babbage and Herman Hollerith adapted for early computing machines!"
+  },
+  {
+    "question": "What safety device inside cars was dramatically improved with the modern three-point strap design by Nils Bohlin in 1959?",
+    "option1": "Turn signals",
+    "option2": "Car radio",
+    "option3": "Windshield wipers",
+    "option4": "The three-point seatbelt",
+    "ans": 4,
+    "definition": "Volvo engineer Nils Bohlin's lap-and-shoulder seatbelt patent was shared freely with all carmakers and has saved over a million lives!"
+  },
+  {
+    "question": "Who invented windshield wipers in 1903 after noticing streetcar drivers in New York snowstorms had to open windows to wipe sleet by hand?",
+    "option1": "Grace Hopper",
+    "option2": "Mary Anderson",
+    "option3": "Josephine Cochrane",
+    "option4": "Ada Lovelace",
+    "ans": 2,
+    "definition": "Mary Anderson designed a swinging rubber wiper blade operated by a lever inside the car—now standard on every vehicle."
+  },
+  {
+    "question": "Which 20th-century African American inventor created over 60 patents including an improved refrigerated truck system that kept food fresh on cross-country highways?",
+    "option1": "Alessandro Volta",
+    "option2": "George Eastman",
+    "option3": "Frederick McKinley Jones",
+    "option4": "Garrett Morgan",
+    "ans": 3,
+    "definition": "Jones's portable refrigeration units allowed fresh milk, produce, and life-saving medicines to travel thousands of miles safely."
+  },
+  {
+    "question": "Which American engineer invented the practical liquid-fueled rocket in 1926, proving rockets could fly even beyond Earth's atmosphere?",
+    "option1": "Robert H. Goddard",
+    "option2": "Orville Wright",
+    "option3": "Nikola Tesla",
+    "option4": "James Watt",
+    "ans": 1,
+    "definition": "Robert Goddard launched the first liquid-fueled rocket in Massachusetts, laying groundwork for Moon landings and satellites."
+  },
+  {
+    "question": "What everyday kitchen safety discovery by Stephanie Kwolek in 1965 created a fiber five times stronger than steel by weight—used in helmets, tires, and astronaut suits?",
+    "option1": "Velcro",
+    "option2": "Kevlar",
+    "option3": "Nylon",
+    "option4": "Plastic wrap",
+    "ans": 2,
+    "definition": "DuPont chemist Stephanie Kwolek discovered liquid-crystal polymer fibers (Kevlar) that protect firefighters, police, cyclists, and spacecraft!"
+  },
+  {
+    "question": "Which invention by Laszlo Bíró in 1938 used a tiny rolling metal ball at the tip to lay quick-drying ink smoothly without blotting?",
+    "option1": "The printing press",
+    "option2": "The graphite pencil",
+    "option3": "The typewriter",
+    "option4": "The ballpoint pen",
+    "ans": 4,
+    "definition": "Before ballpoint pens, fountain pens leaked messy ink easily—Bíró's rolling ball tip transformed everyday writing."
+  },
+  {
+    "question": "Who invented the laser-printed / sticky removable paper note idea (Post-it Notes) when Spencer Silver's weak adhesive met Art Fry's falling choir bookmarks?",
+    "option1": "Spencer Silver and Art Fry at 3M",
+    "option2": "Orville and Wilbur Wright",
+    "option3": "Thomas Edison and Nikola Tesla",
+    "option4": "Elias Howe and Isaac Singer",
+    "ans": 1,
+    "definition": "A glue that was 'too weak' turned out to be perfect for sticky notes that peel off cleanly without tearing pages!"
+  },
+  {
+    "question": "Which ancient invention helped Babylonian and Egyptian astronomers measure time steadily at night by letting water drip through a small hole?",
+    "option1": "Mechanical pocket watch",
+    "option2": "Sundial",
+    "option3": "Water clock (clepsydra)",
+    "option4": "Atomic clock",
+    "ans": 3,
+    "definition": "Unlike sundials, water clocks worked day and night as steady drips filled or emptied marked bowls."
+  },
+  {
+    "question": "What important medical machine did Willem Kolff invent in the 1940s using sausage casing and a rotating drum to clean blood when kidneys fail?",
+    "option1": "The artificial kidney (dialysis machine)",
+    "option2": "The X-ray scanner",
+    "option3": "The stethoscope",
+    "option4": "The thermometer",
+    "ans": 1,
+    "definition": "Working during World War II, Dr. Kolff built the first working dialysis machine, saving millions of kidney patients."
+  },
+  {
+    "question": "Which 19th-century discovery by Louis Daguerre and William Henry Fox Talbot allowed real scenes to be captured permanently with light instead of painted by hand?",
+    "option1": "Radio",
+    "option2": "Television",
+    "option3": "Microscopy",
+    "option4": "Photography",
+    "ans": 4,
+    "definition": "Daguerre's metal plates and Talbot's paper negatives launched modern photography."
+  },
+  {
+    "question": "How did the invention of canned food by Nicolas Appert in 1809 help sailors, explorers, and families?",
+    "option1": "It froze food with electricity",
+    "option2": "Heating food inside sealed airtight containers stopped bacteria from spoiling meals for months",
+    "option3": "It turned seawater into soup",
+    "option4": "It shrank apples to pill size",
+    "ans": 2,
+    "definition": "Canning preserved fruits, vegetables, and soups safely without refrigeration—though people had to wait 45 years for a proper can opener!"
+  },
+  {
+    "question": "Which American inventor's 1858 mechanical can opener made opening sealed tin cans safe and easy instead of hammering them open with a chisel?",
+    "option1": "Johannes Gutenberg",
+    "option2": "Edward Jenner",
+    "option3": "Ezra Warner (and later William Lyman's wheel cutter)",
+    "option4": "James Watt",
+    "ans": 3,
+    "definition": "Early canned food came without openers until clever lever-and-wheel can openers made kitchens much safer!"
+  },
+  {
+    "question": "What underwater invention did Cornelius Drebbel test in London's River Thames in 1620, later developed into modern deep-sea exploration craft?",
+    "option1": "The submarine",
+    "option2": "The airplane",
+    "option3": "The steam train",
+    "option4": "The bicycle",
+    "ans": 1,
+    "definition": "Drebbel's wooden oar-powered submersible stayed underwater for hours—paving the way for deep-ocean research submarines like Alvin."
+  },
+  {
+    "question": "What important invention by Guglielmo Marconi's contemporary Reginald Fessenden in 1906 made wireless radio carry human voices and violin music instead of only Morse code beeps?",
+    "option1": "Submarine sonar",
+    "option2": "X-ray photography",
+    "option3": "AM radio voice broadcasting",
+    "option4": "Braille printing",
+    "ans": 3,
+    "definition": "Ship operators in the Atlantic were stunned on Christmas Eve 1906 when music and speech came out of their wireless headsets!"
+  },
+  {
+    "question": "What tiny battery-powered medical device, perfected by Wilson Greatbatch in 1958, keeps weak or irregular human hearts beating steadily?",
+    "option1": "X-ray tube",
+    "option2": "Stethoscope",
+    "option3": "Microscope",
+    "option4": "Implantable cardiac pacemaker",
+    "ans": 4,
+    "definition": "Wilson Greatbatch accidentally grabbed the wrong resistor while building a heart monitor—and created a steady pulsing circuit that became the pacemaker!"
+  },
+  {
+    "question": "Who invented the zipper (separable fastener) in its modern interlocking-tooth form in 1913?",
+    "option1": "Charles Goodyear",
+    "option2": "Gideon Sundback",
+    "option3": "George de Mestral",
+    "option4": "Elias Howe",
+    "ans": 2,
+    "definition": "Sundback perfected the 'hookless fastener' that B.F. Goodrich later named the 'zipper' for its zippy sound on rubber boots!"
+  },
+  {
+    "question": "Which space invention launched in December 2021 uses a giant unfolding gold-coated mirror to peer back at the earliest galaxies in the universe?",
+    "option1": "James Webb Space Telescope",
+    "option2": "Sputnik 1",
+    "option3": "Kitty Hawk Flyer",
+    "option4": "Voyager 2",
+    "ans": 1,
+    "definition": "Orbiting a million miles from Earth, the James Webb Space Telescope detects faint infrared light from distant stars and exoplanets."
+  },
+  {
+    "question": "What navigation invention helped Polynesian explorers sail thousands of miles across the open Pacific Ocean using stars, ocean swells, and stick charts?",
+    "option1": "GPS satellites",
+    "option2": "Iron railways",
+    "option3": "Polynesian stick charts and star compasses",
+    "option4": "Steam turbines",
+    "ans": 3,
+    "definition": "Master Pacific navigators memorized star paths and mapped wave patterns between islands with curved coconut-rib stick charts."
+  },
+  {
+    "question": "Which 19th-century discovery by Marie and Pierre Curie revealed invisible energy released by atoms like radium and polonium—leading to cancer treatments and nuclear science?",
+    "option1": "Pasteurization",
+    "option2": "Radioactivity",
+    "option3": "Static electricity",
+    "option4": "Magnetism",
+    "ans": 2,
+    "definition": "Marie Curie coined the term 'radioactivity' and became the first person ever to win two Nobel Prizes in two different sciences!"
+  },
+  {
+    "question": "Which everyday kitchen invention by Melitta Bentz in 1908 used blotting paper inside a perforated brass cup to keep bitter coffee grounds out of drinks?",
+    "option1": "The dishwasher",
+    "option2": "The microwave oven",
+    "option3": "The electric toaster",
+    "option4": "The paper coffee filter",
+    "ans": 4,
+    "definition": "Tired of gritty coffee grounds, Melitta Bentz punched holes in a pot and lined it with school notebook blotting paper!"
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the wheel?",
+    "option1": "Ancient Mesopotamians (around 3500 BCE)",
+    "option2": "Bell Labs researchers (1954)",
+    "option3": "Orville and Wilbur Wright (1903)",
+    "option4": "Johannes Gutenberg (around 1440)",
+    "ans": 1,
+    "definition": "The wheel is credited to Ancient Mesopotamians (around 3500 BCE) and revolutionized pottery, farming carts, chariots, and nearly all wheeled transport."
+  },
+  {
+    "question": "What best describes how the wheel works or what it is?",
+    "option1": "An optical instrument using lenses or mirrors to magnify distant stars and planets",
+    "option2": "A pattern of black bars read by optical scanners to identify products instantly",
+    "option3": "A round disc rotating on an axle to roll heavy loads smoothly",
+    "option4": "A winged flying machine with engine thrust and steering controls",
+    "ans": 3,
+    "definition": "The wheel (Ancient Mesopotamians (around 3500 BCE)) is a round disc rotating on an axle to roll heavy loads smoothly."
+  },
+  {
+    "question": "How did the invention or discovery of the wheel impact the world?",
+    "option1": "It kept milk and drinks safe from spoiling and spreading illness",
+    "option2": "It revolutionized pottery, farming carts, chariots, and nearly all wheeled transport",
+    "option3": "It let everyday families capture snapshots of memories anywhere",
+    "option4": "It lit up homes, streets, and schools safely after sunset",
+    "ans": 2,
+    "definition": "Thanks to Ancient Mesopotamians (around 3500 BCE), the wheel revolutionized pottery, farming carts, chariots, and nearly all wheeled transport."
+  },
+  {
+    "question": "Which famous invention or discovery by Ancient Mesopotamians (around 3500 BCE) revolutionized pottery, farming carts, chariots, and nearly all wheeled transport?",
+    "option1": "Pneumatic bicycle tire",
+    "option2": "World Wide Web",
+    "option3": "Smallpox vaccine",
+    "option4": "Wheel",
+    "ans": 4,
+    "definition": "Ancient Mesopotamians (around 3500 BCE) pioneered the wheel, which is a round disc rotating on an axle to roll heavy loads smoothly."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the paper?",
+    "option1": "George Eastman (1888)",
+    "option2": "Cai Lun in ancient China (around 105 CE)",
+    "option3": "Joseph Lister (1865)",
+    "option4": "Louis Pasteur (1860s)",
+    "ans": 2,
+    "definition": "The paper is credited to Cai Lun in ancient China (around 105 CE) and made recording books, maps, and schoolwork light and affordable."
+  },
+  {
+    "question": "What best describes how the paper works or what it is?",
+    "option1": "Thin sheets pressed from plant fibers for writing and drawing",
+    "option2": "A pointed metal rod wired into the ground at the top of a building",
+    "option3": "An optical instrument using lenses or mirrors to magnify distant stars and planets",
+    "option4": "A wire system sending short and long electrical pulses across long distances",
+    "ans": 1,
+    "definition": "The paper (Cai Lun in ancient China (around 105 CE)) is thin sheets pressed from plant fibers for writing and drawing."
+  },
+  {
+    "question": "How did the invention or discovery of the paper impact the world?",
+    "option1": "It powers satellites in orbit and provides clean renewable energy on rooftops",
+    "option2": "It allowed instant news and emergency messages across countries in seconds",
+    "option3": "It made recording books, maps, and schoolwork light and affordable",
+    "option4": "It made tall skyscrapers safe and practical for millions of people",
+    "ans": 3,
+    "definition": "Thanks to Cai Lun in ancient China (around 105 CE), the paper made recording books, maps, and schoolwork light and affordable."
+  },
+  {
+    "question": "Which famous invention or discovery by Cai Lun in ancient China (around 105 CE) made recording books, maps, and schoolwork light and affordable?",
+    "option1": "Velcro fastener",
+    "option2": "World Wide Web",
+    "option3": "Microwave oven",
+    "option4": "Paper",
+    "ans": 4,
+    "definition": "Cai Lun in ancient China (around 105 CE) pioneered the paper, which is thin sheets pressed from plant fibers for writing and drawing."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the magnetic compass?",
+    "option1": "Ancient Chinese inventors",
+    "option2": "John Boyd Dunlop (1888)",
+    "option3": "John Logie Baird and Philo Farnsworth (1920s)",
+    "option4": "Hans Lippershey and improved by Galileo Galilei (1609)",
+    "ans": 1,
+    "definition": "The magnetic compass is credited to Ancient Chinese inventors and allowed sailors to navigate oceans safely even in fog or cloudy nights."
+  },
+  {
+    "question": "What best describes how the magnetic compass works or what it is?",
+    "option1": "An acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears",
+    "option2": "A magnetized needle or lodestone that aligns with Earth's north-south field",
+    "option3": "A tiny solid-state switch that controls electric signals on silicon chips",
+    "option4": "A factory conveyor belt bringing parts smoothly past specialized workers",
+    "ans": 2,
+    "definition": "The magnetic compass (Ancient Chinese inventors) is a magnetized needle or lodestone that aligns with Earth's north-south field."
+  },
+  {
+    "question": "How did the invention or discovery of the magnetic compass impact the world?",
+    "option1": "It let everyday families capture snapshots of memories anywhere",
+    "option2": "It made books widely available and boosted literacy and science worldwide",
+    "option3": "It allowed sailors to navigate oceans safely even in fog or cloudy nights",
+    "option4": "It let people talk directly with friends and family miles away",
+    "ans": 3,
+    "definition": "Thanks to Ancient Chinese inventors, the magnetic compass allowed sailors to navigate oceans safely even in fog or cloudy nights."
+  },
+  {
+    "question": "Which famous invention or discovery by Ancient Chinese inventors allowed sailors to navigate oceans safely even in fog or cloudy nights?",
+    "option1": "Wireless radio",
+    "option2": "Barcode",
+    "option3": "World Wide Web",
+    "option4": "Magnetic compass",
+    "ans": 4,
+    "definition": "Ancient Chinese inventors pioneered the magnetic compass, which is a magnetized needle or lodestone that aligns with Earth's north-south field."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the printing press?",
+    "option1": "Ancient Mesopotamians (around 3500 BCE)",
+    "option2": "René Laennec (1816)",
+    "option3": "Johannes Gutenberg (around 1440)",
+    "option4": "Tim Berners-Lee (1989)",
+    "ans": 3,
+    "definition": "The printing press is credited to Johannes Gutenberg (around 1440) and made books widely available and boosted literacy and science worldwide."
+  },
+  {
+    "question": "What best describes how the printing press works or what it is?",
+    "option1": "An acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears",
+    "option2": "A machine with movable metal letters that stamps ink rapidly onto paper",
+    "option3": "Cleaning surgical instruments, hands, and wounds to stop deadly germs",
+    "option4": "The first practical machine able to record sound vibrations and play them back",
+    "ans": 2,
+    "definition": "The printing press (Johannes Gutenberg (around 1440)) is a machine with movable metal letters that stamps ink rapidly onto paper."
+  },
+  {
+    "question": "How did the invention or discovery of the printing press impact the world?",
+    "option1": "It prevented countless street crashes and shaped modern traffic lights",
+    "option2": "It made riding bicycles and cars smoother, faster, and more comfortable",
+    "option3": "It kept milk and drinks safe from spoiling and spreading illness",
+    "option4": "It made books widely available and boosted literacy and science worldwide",
+    "ans": 4,
+    "definition": "Thanks to Johannes Gutenberg (around 1440), the printing press made books widely available and boosted literacy and science worldwide."
+  },
+  {
+    "question": "Which famous invention or discovery by Johannes Gutenberg (around 1440) made books widely available and boosted literacy and science worldwide?",
+    "option1": "Printing press",
+    "option2": "Lightning rod",
+    "option3": "Transistor",
+    "option4": "Braille system",
+    "ans": 1,
+    "definition": "Johannes Gutenberg (around 1440) pioneered the printing press, which is a machine with movable metal letters that stamps ink rapidly onto paper."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the telescope?",
+    "option1": "Alessandro Volta (1800)",
+    "option2": "Evangelista Torricelli (1643)",
+    "option3": "Karl Benz (1886)",
+    "option4": "Hans Lippershey and improved by Galileo Galilei (1609)",
+    "ans": 4,
+    "definition": "The telescope is credited to Hans Lippershey and improved by Galileo Galilei (1609) and revealed Moon craters, Jupiter's moons, and the vastness of the universe."
+  },
+  {
+    "question": "What best describes how the telescope works or what it is?",
+    "option1": "Strips of tiny nylon hooks and fuzzy loops inspired by sticky plant burrs",
+    "option2": "A steam-powered train engine pulling passenger and freight cars on iron rails",
+    "option3": "An optical instrument using lenses or mirrors to magnify distant stars and planets",
+    "option4": "A machine spinning coils and magnets to create electric current from motion",
+    "ans": 3,
+    "definition": "The telescope (Hans Lippershey and improved by Galileo Galilei (1609)) is an optical instrument using lenses or mirrors to magnify distant stars and planets."
+  },
+  {
+    "question": "How did the invention or discovery of the telescope impact the world?",
+    "option1": "It revealed Moon craters, Jupiter's moons, and the vastness of the universe",
+    "option2": "It made fast, reusable closures for kids' shoes, jackets, and astronaut gear",
+    "option3": "It allowed instant news and emergency messages across countries in seconds",
+    "option4": "It made automobiles and many household goods affordable for ordinary families",
+    "ans": 1,
+    "definition": "Thanks to Hans Lippershey and improved by Galileo Galilei (1609), the telescope revealed Moon craters, Jupiter's moons, and the vastness of the universe."
+  },
+  {
+    "question": "Which famous invention or discovery by Hans Lippershey and improved by Galileo Galilei (1609) revealed Moon craters, Jupiter's moons, and the vastness of the universe?",
+    "option1": "Barometer",
+    "option2": "Telescope",
+    "option3": "Wireless radio",
+    "option4": "Magnetic compass",
+    "ans": 2,
+    "definition": "Hans Lippershey and improved by Galileo Galilei (1609) pioneered the telescope, which is an optical instrument using lenses or mirrors to magnify distant stars and planets."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the microscope?",
+    "option1": "Wilhelm Röntgen (1895)",
+    "option2": "John Bardeen, Walter Brattain, and William Shockley (1947)",
+    "option3": "Antonie van Leeuwenhoek and Robert Hooke (1600s)",
+    "option4": "Cai Lun in ancient China (around 105 CE)",
+    "ans": 3,
+    "definition": "The microscope is credited to Antonie van Leeuwenhoek and Robert Hooke (1600s) and let scientists discover cells, bacteria, and how diseases spread."
+  },
+  {
+    "question": "What best describes how the microscope works or what it is?",
+    "option1": "Curved glass lenses magnifying tiny unseen cells and microbes hundreds of times",
+    "option2": "A mechanical needle-and-thread machine stitching fabric evenly at high speed",
+    "option3": "A device converting human speech into electric signals sent along wires",
+    "option4": "A steam-powered train engine pulling passenger and freight cars on iron rails",
+    "ans": 1,
+    "definition": "The microscope (Antonie van Leeuwenhoek and Robert Hooke (1600s)) is curved glass lenses magnifying tiny unseen cells and microbes hundreds of times."
+  },
+  {
+    "question": "How did the invention or discovery of the microscope impact the world?",
+    "option1": "It lit up homes, streets, and schools safely after sunset",
+    "option2": "It let scientists discover cells, bacteria, and how diseases spread",
+    "option3": "It made automobiles and many household goods affordable for ordinary families",
+    "option4": "It forms the heart of power plants supplying electricity to cities",
+    "ans": 2,
+    "definition": "Thanks to Antonie van Leeuwenhoek and Robert Hooke (1600s), the microscope let scientists discover cells, bacteria, and how diseases spread."
+  },
+  {
+    "question": "Which famous invention or discovery by Antonie van Leeuwenhoek and Robert Hooke (1600s) let scientists discover cells, bacteria, and how diseases spread?",
+    "option1": "Velcro fastener",
+    "option2": "Barometer",
+    "option3": "Stethoscope",
+    "option4": "Microscope",
+    "ans": 4,
+    "definition": "Antonie van Leeuwenhoek and Robert Hooke (1600s) pioneered the microscope, which is curved glass lenses magnifying tiny unseen cells and microbes hundreds of times."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the thermometer?",
+    "option1": "Karl Benz (1886)",
+    "option2": "Galileo, Fahrenheit, and Celsius (1600s–1700s)",
+    "option3": "Percy Spencer (1945)",
+    "option4": "Antonie van Leeuwenhoek and Robert Hooke (1600s)",
+    "ans": 2,
+    "definition": "The thermometer is credited to Galileo, Fahrenheit, and Celsius (1600s–1700s) and helped doctors check fevers and scientists measure weather and boiling points."
+  },
+  {
+    "question": "What best describes how the thermometer works or what it is?",
+    "option1": "A mechanical needle-and-thread machine stitching fabric evenly at high speed",
+    "option2": "A pointed metal rod wired into the ground at the top of a building",
+    "option3": "A compact handheld camera loaded with flexible film instead of heavy glass plates",
+    "option4": "A sealed tube showing temperature changes accurately on a numbered scale",
+    "ans": 4,
+    "definition": "The thermometer (Galileo, Fahrenheit, and Celsius (1600s–1700s)) is a sealed tube showing temperature changes accurately on a numbered scale."
+  },
+  {
+    "question": "How did the invention or discovery of the thermometer impact the world?",
+    "option1": "It helped doctors check fevers and scientists measure weather and boiling points",
+    "option2": "It let scientists discover cells, bacteria, and how diseases spread",
+    "option3": "It made riding bicycles and cars smoother, faster, and more comfortable",
+    "option4": "It made fast, reusable closures for kids' shoes, jackets, and astronaut gear",
+    "ans": 1,
+    "definition": "Thanks to Galileo, Fahrenheit, and Celsius (1600s–1700s), the thermometer helped doctors check fevers and scientists measure weather and boiling points."
+  },
+  {
+    "question": "Which famous invention or discovery by Galileo, Fahrenheit, and Celsius (1600s–1700s) helped doctors check fevers and scientists measure weather and boiling points?",
+    "option1": "Stethoscope",
+    "option2": "Barometer",
+    "option3": "Thermometer",
+    "option4": "Lightning rod",
+    "ans": 3,
+    "definition": "Galileo, Fahrenheit, and Celsius (1600s–1700s) pioneered the thermometer, which is a sealed tube showing temperature changes accurately on a numbered scale."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the barometer?",
+    "option1": "Richard Trevithick and George Stephenson (early 1800s)",
+    "option2": "Karl Benz (1886)",
+    "option3": "Evangelista Torricelli (1643)",
+    "option4": "Joseph Lister (1865)",
+    "ans": 3,
+    "definition": "The barometer is credited to Evangelista Torricelli (1643) and helps meteorologists forecast approaching storms and clear weather."
+  },
+  {
+    "question": "What best describes how the barometer works or what it is?",
+    "option1": "An instrument that measures atmospheric air pressure",
+    "option2": "A pointed metal rod wired into the ground at the top of a building",
+    "option3": "A bacteria-fighting medicine originally discovered in Penicillium mold",
+    "option4": "A device converting human speech into electric signals sent along wires",
+    "ans": 1,
+    "definition": "The barometer (Evangelista Torricelli (1643)) is an instrument that measures atmospheric air pressure."
+  },
+  {
+    "question": "How did the invention or discovery of the barometer impact the world?",
+    "option1": "It sped up grocery checkouts, library books, and shipping warehouses",
+    "option2": "It helps meteorologists forecast approaching storms and clear weather",
+    "option3": "It transformed personal travel, ambulances, and road transport",
+    "option4": "It kept milk and drinks safe from spoiling and spreading illness",
+    "ans": 2,
+    "definition": "Thanks to Evangelista Torricelli (1643), the barometer helps meteorologists forecast approaching storms and clear weather."
+  },
+  {
+    "question": "Which famous invention or discovery by Evangelista Torricelli (1643) helps meteorologists forecast approaching storms and clear weather?",
+    "option1": "Steam locomotive",
+    "option2": "Incandescent light bulb",
+    "option3": "Magnetic compass",
+    "option4": "Barometer",
+    "ans": 4,
+    "definition": "Evangelista Torricelli (1643) pioneered the barometer, which is an instrument that measures atmospheric air pressure."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the lightning rod?",
+    "option1": "Joseph Lister (1865)",
+    "option2": "Alexander Fleming (1928)",
+    "option3": "Michael Faraday (1831)",
+    "option4": "Benjamin Franklin (1752)",
+    "ans": 4,
+    "definition": "The lightning rod is credited to Benjamin Franklin (1752) and protects houses, barns, and skyscrapers from lightning fires."
+  },
+  {
+    "question": "What best describes how the lightning rod works or what it is?",
+    "option1": "High-energy invisible rays that pass through skin to photograph bones inside",
+    "option2": "A pointed metal rod wired into the ground at the top of a building",
+    "option3": "A bacteria-fighting medicine originally discovered in Penicillium mold",
+    "option4": "A round disc rotating on an axle to roll heavy loads smoothly",
+    "ans": 2,
+    "definition": "The lightning rod (Benjamin Franklin (1752)) is a pointed metal rod wired into the ground at the top of a building."
+  },
+  {
+    "question": "How did the invention or discovery of the lightning rod impact the world?",
+    "option1": "It protects houses, barns, and skyscrapers from lightning fires",
+    "option2": "It powers household outlets and city grids across the globe",
+    "option3": "It prevented countless street crashes and shaped modern traffic lights",
+    "option4": "It revolutionized pottery, farming carts, chariots, and nearly all wheeled transport",
+    "ans": 1,
+    "definition": "Thanks to Benjamin Franklin (1752), the lightning rod protects houses, barns, and skyscrapers from lightning fires."
+  },
+  {
+    "question": "Which famous invention or discovery by Benjamin Franklin (1752) protects houses, barns, and skyscrapers from lightning fires?",
+    "option1": "AC electric power system",
+    "option2": "Wheel",
+    "option3": "Lightning rod",
+    "option4": "Wireless radio",
+    "ans": 3,
+    "definition": "Benjamin Franklin (1752) pioneered the lightning rod, which is a pointed metal rod wired into the ground at the top of a building."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the steam engine?",
+    "option1": "Galileo, Fahrenheit, and Celsius (1600s–1700s)",
+    "option2": "René Laennec (1816)",
+    "option3": "Thomas Newcomen and improved by James Watt (1700s)",
+    "option4": "Norman Joseph Woodland and Bernard Silver (1952)",
+    "ans": 3,
+    "definition": "The steam engine is credited to Thomas Newcomen and improved by James Watt (1700s) and powered factories, riverboats, and locomotives during the Industrial Revolution."
+  },
+  {
+    "question": "What best describes how the steam engine works or what it is?",
+    "option1": "A tiny solid-state switch that controls electric signals on silicon chips",
+    "option2": "Cleaning surgical instruments, hands, and wounds to stop deadly germs",
+    "option3": "A pattern of black bars read by optical scanners to identify products instantly",
+    "option4": "An engine that boils water into steam to push pistons and spin wheels",
+    "ans": 4,
+    "definition": "The steam engine (Thomas Newcomen and improved by James Watt (1700s)) is an engine that boils water into steam to push pistons and spin wheels."
+  },
+  {
+    "question": "How did the invention or discovery of the steam engine impact the world?",
+    "option1": "It powered factories, riverboats, and locomotives during the Industrial Revolution",
+    "option2": "It launched recorded music, audiobooks, and sound preservation",
+    "option3": "It powers satellites in orbit and provides clean renewable energy on rooftops",
+    "option4": "It made clothing and shoes much quicker and cheaper to produce",
+    "ans": 1,
+    "definition": "Thanks to Thomas Newcomen and improved by James Watt (1700s), the steam engine powered factories, riverboats, and locomotives during the Industrial Revolution."
+  },
+  {
+    "question": "Which famous invention or discovery by Thomas Newcomen and improved by James Watt (1700s) powered factories, riverboats, and locomotives during the Industrial Revolution?",
+    "option1": "Printing press",
+    "option2": "Steam engine",
+    "option3": "Antiseptic surgery",
+    "option4": "Solar cell",
+    "ans": 2,
+    "definition": "Thomas Newcomen and improved by James Watt (1700s) pioneered the steam engine, which is an engine that boils water into steam to push pistons and spin wheels."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the smallpox vaccine?",
+    "option1": "Henry Ford (1913)",
+    "option2": "George Eastman (1888)",
+    "option3": "Johannes Gutenberg (around 1440)",
+    "option4": "Edward Jenner (1796)",
+    "ans": 4,
+    "definition": "The smallpox vaccine is credited to Edward Jenner (1796) and saved millions of lives and eventually wiped out smallpox forever."
+  },
+  {
+    "question": "What best describes how the smallpox vaccine works or what it is?",
+    "option1": "High-energy invisible rays that pass through skin to photograph bones inside",
+    "option2": "Broadcasting moving pictures and sound electronically into living rooms",
+    "option3": "A safe preventive shot teaching the immune system to fight deadly smallpox",
+    "option4": "A device converting human speech into electric signals sent along wires",
+    "ans": 3,
+    "definition": "The smallpox vaccine (Edward Jenner (1796)) is a safe preventive shot teaching the immune system to fight deadly smallpox."
+  },
+  {
+    "question": "How did the invention or discovery of the smallpox vaccine impact the world?",
+    "option1": "It saved millions of lives and eventually wiped out smallpox forever",
+    "option2": "It lit up homes, streets, and schools safely after sunset",
+    "option3": "It made automobiles and many household goods affordable for ordinary families",
+    "option4": "It made riding bicycles and cars smoother, faster, and more comfortable",
+    "ans": 1,
+    "definition": "Thanks to Edward Jenner (1796), the smallpox vaccine saved millions of lives and eventually wiped out smallpox forever."
+  },
+  {
+    "question": "Which famous invention or discovery by Edward Jenner (1796) saved millions of lives and eventually wiped out smallpox forever?",
+    "option1": "Printing press",
+    "option2": "Smallpox vaccine",
+    "option3": "Solar cell",
+    "option4": "AC electric power system",
+    "ans": 2,
+    "definition": "Edward Jenner (1796) pioneered the smallpox vaccine, which is a safe preventive shot teaching the immune system to fight deadly smallpox."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the electric battery?",
+    "option1": "Antonie van Leeuwenhoek and Robert Hooke (1600s)",
+    "option2": "John Boyd Dunlop (1888)",
+    "option3": "Alessandro Volta (1800)",
+    "option4": "Orville and Wilbur Wright (1903)",
+    "ans": 3,
+    "definition": "The electric battery is credited to Alessandro Volta (1800) and made flashlights, portable radios, phones, and circuit experiments possible."
+  },
+  {
+    "question": "What best describes how the electric battery works or what it is?",
+    "option1": "A kitchen oven warming water molecules inside food quickly using microwaves",
+    "option2": "A compact handheld camera loaded with flexible film instead of heavy glass plates",
+    "option3": "Strips of tiny nylon hooks and fuzzy loops inspired by sticky plant burrs",
+    "option4": "Stacked chemical cells producing steady electric current",
+    "ans": 4,
+    "definition": "The electric battery (Alessandro Volta (1800)) is stacked chemical cells producing steady electric current."
+  },
+  {
+    "question": "How did the invention or discovery of the electric battery impact the world?",
+    "option1": "It connected distant towns in hours instead of weeks by wagon",
+    "option2": "It made flashlights, portable radios, phones, and circuit experiments possible",
+    "option3": "It sped up grocery checkouts, library books, and shipping warehouses",
+    "option4": "It dramatically raised survival rates after hospital operations",
+    "ans": 2,
+    "definition": "Thanks to Alessandro Volta (1800), the electric battery made flashlights, portable radios, phones, and circuit experiments possible."
+  },
+  {
+    "question": "Which famous invention or discovery by Alessandro Volta (1800) made flashlights, portable radios, phones, and circuit experiments possible?",
+    "option1": "Electric battery",
+    "option2": "Transistor",
+    "option3": "Microscope",
+    "option4": "Three-color traffic signal",
+    "ans": 1,
+    "definition": "Alessandro Volta (1800) pioneered the electric battery, which is stacked chemical cells producing steady electric current."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the steam locomotive?",
+    "option1": "Richard Trevithick and George Stephenson (early 1800s)",
+    "option2": "Evangelista Torricelli (1643)",
+    "option3": "René Laennec (1816)",
+    "option4": "Orville and Wilbur Wright (1903)",
+    "ans": 1,
+    "definition": "The steam locomotive is credited to Richard Trevithick and George Stephenson (early 1800s) and connected distant towns in hours instead of weeks by wagon."
+  },
+  {
+    "question": "What best describes how the steam locomotive works or what it is?",
+    "option1": "Curved glass lenses magnifying tiny unseen cells and microbes hundreds of times",
+    "option2": "The first practical machine able to record sound vibrations and play them back",
+    "option3": "An engine that boils water into steam to push pistons and spin wheels",
+    "option4": "A steam-powered train engine pulling passenger and freight cars on iron rails",
+    "ans": 4,
+    "definition": "The steam locomotive (Richard Trevithick and George Stephenson (early 1800s)) is a steam-powered train engine pulling passenger and freight cars on iron rails."
+  },
+  {
+    "question": "How did the invention or discovery of the steam locomotive impact the world?",
+    "option1": "It made fast, reusable closures for kids' shoes, jackets, and astronaut gear",
+    "option2": "It connected distant towns in hours instead of weeks by wagon",
+    "option3": "It powers household outlets and city grids across the globe",
+    "option4": "It made books widely available and boosted literacy and science worldwide",
+    "ans": 2,
+    "definition": "Thanks to Richard Trevithick and George Stephenson (early 1800s), the steam locomotive connected distant towns in hours instead of weeks by wagon."
+  },
+  {
+    "question": "Which famous invention or discovery by Richard Trevithick and George Stephenson (early 1800s) connected distant towns in hours instead of weeks by wagon?",
+    "option1": "Solar cell",
+    "option2": "Penicillin antibiotic",
+    "option3": "Steam locomotive",
+    "option4": "Electric battery",
+    "ans": 3,
+    "definition": "Richard Trevithick and George Stephenson (early 1800s) pioneered the steam locomotive, which is a steam-powered train engine pulling passenger and freight cars on iron rails."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the stethoscope?",
+    "option1": "John Bardeen, Walter Brattain, and William Shockley (1947)",
+    "option2": "René Laennec (1816)",
+    "option3": "Thomas Edison (1877)",
+    "option4": "Louis Pasteur (1860s)",
+    "ans": 2,
+    "definition": "The stethoscope is credited to René Laennec (1816) and made diagnosing heart and breathing illnesses far more accurate."
+  },
+  {
+    "question": "What best describes how the stethoscope works or what it is?",
+    "option1": "An optical instrument using lenses or mirrors to magnify distant stars and planets",
+    "option2": "Curved glass lenses magnifying tiny unseen cells and microbes hundreds of times",
+    "option3": "An acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears",
+    "option4": "A wire system sending short and long electrical pulses across long distances",
+    "ans": 3,
+    "definition": "The stethoscope (René Laennec (1816)) is an acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears."
+  },
+  {
+    "question": "How did the invention or discovery of the stethoscope impact the world?",
+    "option1": "It made diagnosing heart and breathing illnesses far more accurate",
+    "option2": "It helped doctors check fevers and scientists measure weather and boiling points",
+    "option3": "It made clothing and shoes much quicker and cheaper to produce",
+    "option4": "It made recording books, maps, and schoolwork light and affordable",
+    "ans": 1,
+    "definition": "Thanks to René Laennec (1816), the stethoscope made diagnosing heart and breathing illnesses far more accurate."
+  },
+  {
+    "question": "Which famous invention or discovery by René Laennec (1816) made diagnosing heart and breathing illnesses far more accurate?",
+    "option1": "Electrical telegraph",
+    "option2": "Incandescent light bulb",
+    "option3": "Thermometer",
+    "option4": "Stethoscope",
+    "ans": 4,
+    "definition": "René Laennec (1816) pioneered the stethoscope, which is an acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the braille system?",
+    "option1": "Elias Howe and Isaac Singer (1840s–1850s)",
+    "option2": "Louis Braille (1824)",
+    "option3": "Joseph Lister (1865)",
+    "option4": "Tim Berners-Lee (1989)",
+    "ans": 2,
+    "definition": "The braille system is credited to Louis Braille (1824) and gave blind and low-vision readers independent access to books and signs."
+  },
+  {
+    "question": "What best describes how the braille system works or what it is?",
+    "option1": "A pattern of raised dots read by touching them with fingertips",
+    "option2": "Broadcasting moving pictures and sound electronically into living rooms",
+    "option3": "High-energy invisible rays that pass through skin to photograph bones inside",
+    "option4": "Cleaning surgical instruments, hands, and wounds to stop deadly germs",
+    "ans": 1,
+    "definition": "The braille system (Louis Braille (1824)) is a pattern of raised dots read by touching them with fingertips."
+  },
+  {
+    "question": "How did the invention or discovery of the braille system impact the world?",
+    "option1": "It revealed Moon craters, Jupiter's moons, and the vastness of the universe",
+    "option2": "It connected distant towns in hours instead of weeks by wagon",
+    "option3": "It let everyday families capture snapshots of memories anywhere",
+    "option4": "It gave blind and low-vision readers independent access to books and signs",
+    "ans": 4,
+    "definition": "Thanks to Louis Braille (1824), the braille system gave blind and low-vision readers independent access to books and signs."
+  },
+  {
+    "question": "Which famous invention or discovery by Louis Braille (1824) gave blind and low-vision readers independent access to books and signs?",
+    "option1": "Stethoscope",
+    "option2": "Pasteurization",
+    "option3": "Braille system",
+    "option4": "Incandescent light bulb",
+    "ans": 3,
+    "definition": "Louis Braille (1824) pioneered the braille system, which is a pattern of raised dots read by touching them with fingertips."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the electric generator?",
+    "option1": "Michael Faraday (1831)",
+    "option2": "Louis Braille (1824)",
+    "option3": "Thomas Edison (1877)",
+    "option4": "Tim Berners-Lee (1989)",
+    "ans": 1,
+    "definition": "The electric generator is credited to Michael Faraday (1831) and forms the heart of power plants supplying electricity to cities."
+  },
+  {
+    "question": "What best describes how the electric generator works or what it is?",
+    "option1": "A pattern of black bars read by optical scanners to identify products instantly",
+    "option2": "A steam-powered train engine pulling passenger and freight cars on iron rails",
+    "option3": "An instrument that measures atmospheric air pressure",
+    "option4": "A machine spinning coils and magnets to create electric current from motion",
+    "ans": 4,
+    "definition": "The electric generator (Michael Faraday (1831)) is a machine spinning coils and magnets to create electric current from motion."
+  },
+  {
+    "question": "How did the invention or discovery of the electric generator impact the world?",
+    "option1": "It kept milk and drinks safe from spoiling and spreading illness",
+    "option2": "It made recording books, maps, and schoolwork light and affordable",
+    "option3": "It forms the heart of power plants supplying electricity to cities",
+    "option4": "It made riding bicycles and cars smoother, faster, and more comfortable",
+    "ans": 3,
+    "definition": "Thanks to Michael Faraday (1831), the electric generator forms the heart of power plants supplying electricity to cities."
+  },
+  {
+    "question": "Which famous invention or discovery by Michael Faraday (1831) forms the heart of power plants supplying electricity to cities?",
+    "option1": "Thermometer",
+    "option2": "Electric generator",
+    "option3": "Pneumatic bicycle tire",
+    "option4": "Telephone",
+    "ans": 2,
+    "definition": "Michael Faraday (1831) pioneered the electric generator, which is a machine spinning coils and magnets to create electric current from motion."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the electrical telegraph?",
+    "option1": "Guglielmo Marconi (1895–1901)",
+    "option2": "Samuel Morse (1830s–1844)",
+    "option3": "Thomas Edison and Joseph Swan (1879)",
+    "option4": "George Eastman (1888)",
+    "ans": 2,
+    "definition": "The electrical telegraph is credited to Samuel Morse (1830s–1844) and allowed instant news and emergency messages across countries in seconds."
+  },
+  {
+    "question": "What best describes how the electrical telegraph works or what it is?",
+    "option1": "A sealed glass bulb whose glowing filament turns electricity into bright light",
+    "option2": "An automatic clamp that locks an elevator cab to its rails if a cable breaks",
+    "option3": "An engine that boils water into steam to push pistons and spin wheels",
+    "option4": "A wire system sending short and long electrical pulses across long distances",
+    "ans": 4,
+    "definition": "The electrical telegraph (Samuel Morse (1830s–1844)) is a wire system sending short and long electrical pulses across long distances."
+  },
+  {
+    "question": "How did the invention or discovery of the electrical telegraph impact the world?",
+    "option1": "It allowed instant news and emergency messages across countries in seconds",
+    "option2": "It made automobiles and many household goods affordable for ordinary families",
+    "option3": "It saved millions of lives and eventually wiped out smallpox forever",
+    "option4": "It transformed personal travel, ambulances, and road transport",
+    "ans": 1,
+    "definition": "Thanks to Samuel Morse (1830s–1844), the electrical telegraph allowed instant news and emergency messages across countries in seconds."
+  },
+  {
+    "question": "Which famous invention or discovery by Samuel Morse (1830s–1844) allowed instant news and emergency messages across countries in seconds?",
+    "option1": "Magnetic compass",
+    "option2": "Wheel",
+    "option3": "Electrical telegraph",
+    "option4": "Paper",
+    "ans": 3,
+    "definition": "Samuel Morse (1830s–1844) pioneered the electrical telegraph, which is a wire system sending short and long electrical pulses across long distances."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the vulcanized rubber?",
+    "option1": "Charles Goodyear (1839)",
+    "option2": "Karl Benz (1886)",
+    "option3": "Nikola Tesla (late 1880s)",
+    "option4": "Garrett Morgan (1923)",
+    "ans": 1,
+    "definition": "The vulcanized rubber is credited to Charles Goodyear (1839) and made durable rain boots, hoses, and vehicle tires possible."
+  },
+  {
+    "question": "What best describes how the vulcanized rubber works or what it is?",
+    "option1": "An instrument that measures atmospheric air pressure",
+    "option2": "Rubber treated with sulfur and heat so it stays strong and stretchy in any weather",
+    "option3": "A sealed tube showing temperature changes accurately on a numbered scale",
+    "option4": "A pattern of raised dots read by touching them with fingertips",
+    "ans": 2,
+    "definition": "The vulcanized rubber (Charles Goodyear (1839)) is rubber treated with sulfur and heat so it stays strong and stretchy in any weather."
+  },
+  {
+    "question": "How did the invention or discovery of the vulcanized rubber impact the world?",
+    "option1": "It shrank global travel from ocean weeks to hours in the sky",
+    "option2": "It made tall skyscrapers safe and practical for millions of people",
+    "option3": "It transformed personal travel, ambulances, and road transport",
+    "option4": "It made durable rain boots, hoses, and vehicle tires possible",
+    "ans": 4,
+    "definition": "Thanks to Charles Goodyear (1839), the vulcanized rubber made durable rain boots, hoses, and vehicle tires possible."
+  },
+  {
+    "question": "Which famous invention or discovery by Charles Goodyear (1839) made durable rain boots, hoses, and vehicle tires possible?",
+    "option1": "AC electric power system",
+    "option2": "Thermometer",
+    "option3": "Vulcanized rubber",
+    "option4": "Lightning rod",
+    "ans": 3,
+    "definition": "Charles Goodyear (1839) pioneered the vulcanized rubber, which is rubber treated with sulfur and heat so it stays strong and stretchy in any weather."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the sewing machine?",
+    "option1": "Edward Jenner (1796)",
+    "option2": "Elias Howe and Isaac Singer (1840s–1850s)",
+    "option3": "Samuel Morse (1830s–1844)",
+    "option4": "Thomas Edison (1877)",
+    "ans": 2,
+    "definition": "The sewing machine is credited to Elias Howe and Isaac Singer (1840s–1850s) and made clothing and shoes much quicker and cheaper to produce."
+  },
+  {
+    "question": "What best describes how the sewing machine works or what it is?",
+    "option1": "A mechanical needle-and-thread machine stitching fabric evenly at high speed",
+    "option2": "A rubber tire filled with cushiony air around a wheel rim",
+    "option3": "An acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears",
+    "option4": "Thin sheets pressed from plant fibers for writing and drawing",
+    "ans": 1,
+    "definition": "The sewing machine (Elias Howe and Isaac Singer (1840s–1850s)) is a mechanical needle-and-thread machine stitching fabric evenly at high speed."
+  },
+  {
+    "question": "How did the invention or discovery of the sewing machine impact the world?",
+    "option1": "It connected distant towns in hours instead of weeks by wagon",
+    "option2": "It let scientists discover cells, bacteria, and how diseases spread",
+    "option3": "It made clothing and shoes much quicker and cheaper to produce",
+    "option4": "It let everyday families capture snapshots of memories anywhere",
+    "ans": 3,
+    "definition": "Thanks to Elias Howe and Isaac Singer (1840s–1850s), the sewing machine made clothing and shoes much quicker and cheaper to produce."
+  },
+  {
+    "question": "Which famous invention or discovery by Elias Howe and Isaac Singer (1840s–1850s) made clothing and shoes much quicker and cheaper to produce?",
+    "option1": "Microscope",
+    "option2": "Smallpox vaccine",
+    "option3": "Paper",
+    "option4": "Sewing machine",
+    "ans": 4,
+    "definition": "Elias Howe and Isaac Singer (1840s–1850s) pioneered the sewing machine, which is a mechanical needle-and-thread machine stitching fabric evenly at high speed."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the elevator safety brake?",
+    "option1": "Elisha Otis (1852)",
+    "option2": "Thomas Newcomen and improved by James Watt (1700s)",
+    "option3": "Thomas Edison and Joseph Swan (1879)",
+    "option4": "Karl Benz (1886)",
+    "ans": 1,
+    "definition": "The elevator safety brake is credited to Elisha Otis (1852) and made tall skyscrapers safe and practical for millions of people."
+  },
+  {
+    "question": "What best describes how the elevator safety brake works or what it is?",
+    "option1": "Gently heating liquids like milk to kill harmful bacteria without ruining taste",
+    "option2": "An automatic clamp that locks an elevator cab to its rails if a cable breaks",
+    "option3": "A sealed glass bulb whose glowing filament turns electricity into bright light",
+    "option4": "Transmitting messages and voices through invisible radio waves without wires",
+    "ans": 2,
+    "definition": "The elevator safety brake (Elisha Otis (1852)) is an automatic clamp that locks an elevator cab to its rails if a cable breaks."
+  },
+  {
+    "question": "How did the invention or discovery of the elevator safety brake impact the world?",
+    "option1": "It revealed Moon craters, Jupiter's moons, and the vastness of the universe",
+    "option2": "It prevented countless street crashes and shaped modern traffic lights",
+    "option3": "It made riding bicycles and cars smoother, faster, and more comfortable",
+    "option4": "It made tall skyscrapers safe and practical for millions of people",
+    "ans": 4,
+    "definition": "Thanks to Elisha Otis (1852), the elevator safety brake made tall skyscrapers safe and practical for millions of people."
+  },
+  {
+    "question": "Which famous invention or discovery by Elisha Otis (1852) made tall skyscrapers safe and practical for millions of people?",
+    "option1": "Telescope",
+    "option2": "X-ray imaging",
+    "option3": "Elevator safety brake",
+    "option4": "Solar cell",
+    "ans": 3,
+    "definition": "Elisha Otis (1852) pioneered the elevator safety brake, which is an automatic clamp that locks an elevator cab to its rails if a cable breaks."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the pasteurization?",
+    "option1": "Joseph Lister (1865)",
+    "option2": "Louis Pasteur (1860s)",
+    "option3": "Percy Spencer (1945)",
+    "option4": "Henry Ford (1913)",
+    "ans": 2,
+    "definition": "The pasteurization is credited to Louis Pasteur (1860s) and kept milk and drinks safe from spoiling and spreading illness."
+  },
+  {
+    "question": "What best describes how the pasteurization works or what it is?",
+    "option1": "A silicon wafer converting sunlight directly into electric current",
+    "option2": "A mechanical needle-and-thread machine stitching fabric evenly at high speed",
+    "option3": "Gently heating liquids like milk to kill harmful bacteria without ruining taste",
+    "option4": "A self-propelled road vehicle powered by an internal combustion engine",
+    "ans": 3,
+    "definition": "The pasteurization (Louis Pasteur (1860s)) is gently heating liquids like milk to kill harmful bacteria without ruining taste."
+  },
+  {
+    "question": "How did the invention or discovery of the pasteurization impact the world?",
+    "option1": "It kept milk and drinks safe from spoiling and spreading illness",
+    "option2": "It dramatically raised survival rates after hospital operations",
+    "option3": "It helped doctors check fevers and scientists measure weather and boiling points",
+    "option4": "It kept ships safe at sea and brought news and music into every home",
+    "ans": 1,
+    "definition": "Thanks to Louis Pasteur (1860s), the pasteurization kept milk and drinks safe from spoiling and spreading illness."
+  },
+  {
+    "question": "Which famous invention or discovery by Louis Pasteur (1860s) kept milk and drinks safe from spoiling and spreading illness?",
+    "option1": "Barometer",
+    "option2": "Three-color traffic signal",
+    "option3": "Thermometer",
+    "option4": "Pasteurization",
+    "ans": 4,
+    "definition": "Louis Pasteur (1860s) pioneered the pasteurization, which is gently heating liquids like milk to kill harmful bacteria without ruining taste."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the antiseptic surgery?",
+    "option1": "George de Mestral (1941–1955)",
+    "option2": "Louis Pasteur (1860s)",
+    "option3": "John Boyd Dunlop (1888)",
+    "option4": "Joseph Lister (1865)",
+    "ans": 4,
+    "definition": "The antiseptic surgery is credited to Joseph Lister (1865) and dramatically raised survival rates after hospital operations."
+  },
+  {
+    "question": "What best describes how the antiseptic surgery works or what it is?",
+    "option1": "Cleaning surgical instruments, hands, and wounds to stop deadly germs",
+    "option2": "A device converting human speech into electric signals sent along wires",
+    "option3": "A pattern of black bars read by optical scanners to identify products instantly",
+    "option4": "Hyperlinked web pages and browsers sharing information across the Internet",
+    "ans": 1,
+    "definition": "The antiseptic surgery (Joseph Lister (1865)) is cleaning surgical instruments, hands, and wounds to stop deadly germs."
+  },
+  {
+    "question": "How did the invention or discovery of the antiseptic surgery impact the world?",
+    "option1": "It sped up grocery checkouts, library books, and shipping warehouses",
+    "option2": "It dramatically raised survival rates after hospital operations",
+    "option3": "It powers household outlets and city grids across the globe",
+    "option4": "It protects houses, barns, and skyscrapers from lightning fires",
+    "ans": 2,
+    "definition": "Thanks to Joseph Lister (1865), the antiseptic surgery dramatically raised survival rates after hospital operations."
+  },
+  {
+    "question": "Which famous invention or discovery by Joseph Lister (1865) dramatically raised survival rates after hospital operations?",
+    "option1": "Penicillin antibiotic",
+    "option2": "Sewing machine",
+    "option3": "Antiseptic surgery",
+    "option4": "Pneumatic bicycle tire",
+    "ans": 3,
+    "definition": "Joseph Lister (1865) pioneered the antiseptic surgery, which is cleaning surgical instruments, hands, and wounds to stop deadly germs."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the telephone?",
+    "option1": "Bell Labs researchers (1954)",
+    "option2": "Ancient Mesopotamians (around 3500 BCE)",
+    "option3": "Alexander Graham Bell (1876)",
+    "option4": "Thomas Edison and Joseph Swan (1879)",
+    "ans": 3,
+    "definition": "The telephone is credited to Alexander Graham Bell (1876) and let people talk directly with friends and family miles away."
+  },
+  {
+    "question": "What best describes how the telephone works or what it is?",
+    "option1": "A device converting human speech into electric signals sent along wires",
+    "option2": "An optical instrument using lenses or mirrors to magnify distant stars and planets",
+    "option3": "A bacteria-fighting medicine originally discovered in Penicillium mold",
+    "option4": "Transmitting messages and voices through invisible radio waves without wires",
+    "ans": 1,
+    "definition": "The telephone (Alexander Graham Bell (1876)) is a device converting human speech into electric signals sent along wires."
+  },
+  {
+    "question": "How did the invention or discovery of the telephone impact the world?",
+    "option1": "It made flashlights, portable radios, phones, and circuit experiments possible",
+    "option2": "It let people talk directly with friends and family miles away",
+    "option3": "It allowed sailors to navigate oceans safely even in fog or cloudy nights",
+    "option4": "It connected billions of people to online learning, maps, and communication",
+    "ans": 2,
+    "definition": "Thanks to Alexander Graham Bell (1876), the telephone let people talk directly with friends and family miles away."
+  },
+  {
+    "question": "Which famous invention or discovery by Alexander Graham Bell (1876) let people talk directly with friends and family miles away?",
+    "option1": "Microwave oven",
+    "option2": "Elevator safety brake",
+    "option3": "Smallpox vaccine",
+    "option4": "Telephone",
+    "ans": 4,
+    "definition": "Alexander Graham Bell (1876) pioneered the telephone, which is a device converting human speech into electric signals sent along wires."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the phonograph?",
+    "option1": "Wilhelm Röntgen (1895)",
+    "option2": "Henry Ford (1913)",
+    "option3": "Karl Benz (1886)",
+    "option4": "Thomas Edison (1877)",
+    "ans": 4,
+    "definition": "The phonograph is credited to Thomas Edison (1877) and launched recorded music, audiobooks, and sound preservation."
+  },
+  {
+    "question": "What best describes how the phonograph works or what it is?",
+    "option1": "A magnetized needle or lodestone that aligns with Earth's north-south field",
+    "option2": "The first practical machine able to record sound vibrations and play them back",
+    "option3": "A winged flying machine with engine thrust and steering controls",
+    "option4": "A compact handheld camera loaded with flexible film instead of heavy glass plates",
+    "ans": 2,
+    "definition": "The phonograph (Thomas Edison (1877)) is the first practical machine able to record sound vibrations and play them back."
+  },
+  {
+    "question": "How did the invention or discovery of the phonograph impact the world?",
+    "option1": "It launched recorded music, audiobooks, and sound preservation",
+    "option2": "It shrank global travel from ocean weeks to hours in the sky",
+    "option3": "It gave blind and low-vision readers independent access to books and signs",
+    "option4": "It let people talk directly with friends and family miles away",
+    "ans": 1,
+    "definition": "Thanks to Thomas Edison (1877), the phonograph launched recorded music, audiobooks, and sound preservation."
+  },
+  {
+    "question": "Which famous invention or discovery by Thomas Edison (1877) launched recorded music, audiobooks, and sound preservation?",
+    "option1": "Three-color traffic signal",
+    "option2": "X-ray imaging",
+    "option3": "Phonograph",
+    "option4": "Wireless radio",
+    "ans": 3,
+    "definition": "Thomas Edison (1877) pioneered the phonograph, which is the first practical machine able to record sound vibrations and play them back."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the incandescent light bulb?",
+    "option1": "Garrett Morgan (1923)",
+    "option2": "Galileo, Fahrenheit, and Celsius (1600s–1700s)",
+    "option3": "Thomas Newcomen and improved by James Watt (1700s)",
+    "option4": "Thomas Edison and Joseph Swan (1879)",
+    "ans": 4,
+    "definition": "The incandescent light bulb is credited to Thomas Edison and Joseph Swan (1879) and lit up homes, streets, and schools safely after sunset."
+  },
+  {
+    "question": "What best describes how the incandescent light bulb works or what it is?",
+    "option1": "A machine with movable metal letters that stamps ink rapidly onto paper",
+    "option2": "A steam-powered train engine pulling passenger and freight cars on iron rails",
+    "option3": "A sealed glass bulb whose glowing filament turns electricity into bright light",
+    "option4": "The first practical machine able to record sound vibrations and play them back",
+    "ans": 3,
+    "definition": "The incandescent light bulb (Thomas Edison and Joseph Swan (1879)) is a sealed glass bulb whose glowing filament turns electricity into bright light."
+  },
+  {
+    "question": "How did the invention or discovery of the incandescent light bulb impact the world?",
+    "option1": "It lit up homes, streets, and schools safely after sunset",
+    "option2": "It kept ships safe at sea and brought news and music into every home",
+    "option3": "It made clothing and shoes much quicker and cheaper to produce",
+    "option4": "It helps meteorologists forecast approaching storms and clear weather",
+    "ans": 1,
+    "definition": "Thanks to Thomas Edison and Joseph Swan (1879), the incandescent light bulb lit up homes, streets, and schools safely after sunset."
+  },
+  {
+    "question": "Which famous invention or discovery by Thomas Edison and Joseph Swan (1879) lit up homes, streets, and schools safely after sunset?",
+    "option1": "Electric generator",
+    "option2": "Incandescent light bulb",
+    "option3": "Microwave oven",
+    "option4": "Television",
+    "ans": 2,
+    "definition": "Thomas Edison and Joseph Swan (1879) pioneered the incandescent light bulb, which is a sealed glass bulb whose glowing filament turns electricity into bright light."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the gasoline automobile?",
+    "option1": "Karl Benz (1886)",
+    "option2": "Johannes Gutenberg (around 1440)",
+    "option3": "Bell Labs researchers (1954)",
+    "option4": "Wilhelm Röntgen (1895)",
+    "ans": 1,
+    "definition": "The gasoline automobile is credited to Karl Benz (1886) and transformed personal travel, ambulances, and road transport."
+  },
+  {
+    "question": "What best describes how the gasoline automobile works or what it is?",
+    "option1": "A pointed metal rod wired into the ground at the top of a building",
+    "option2": "A self-propelled road vehicle powered by an internal combustion engine",
+    "option3": "An automatic clamp that locks an elevator cab to its rails if a cable breaks",
+    "option4": "A silicon wafer converting sunlight directly into electric current",
+    "ans": 2,
+    "definition": "The gasoline automobile (Karl Benz (1886)) is a self-propelled road vehicle powered by an internal combustion engine."
+  },
+  {
+    "question": "How did the invention or discovery of the gasoline automobile impact the world?",
+    "option1": "It sped up grocery checkouts, library books, and shipping warehouses",
+    "option2": "It kept milk and drinks safe from spoiling and spreading illness",
+    "option3": "It cured deadly bacterial infections and saved hundreds of millions of lives",
+    "option4": "It transformed personal travel, ambulances, and road transport",
+    "ans": 4,
+    "definition": "Thanks to Karl Benz (1886), the gasoline automobile transformed personal travel, ambulances, and road transport."
+  },
+  {
+    "question": "Which famous invention or discovery by Karl Benz (1886) transformed personal travel, ambulances, and road transport?",
+    "option1": "Wheel",
+    "option2": "Electrical telegraph",
+    "option3": "Gasoline automobile",
+    "option4": "Velcro fastener",
+    "ans": 3,
+    "definition": "Karl Benz (1886) pioneered the gasoline automobile, which is a self-propelled road vehicle powered by an internal combustion engine."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the pneumatic bicycle tire?",
+    "option1": "Guglielmo Marconi (1895–1901)",
+    "option2": "Henry Ford (1913)",
+    "option3": "Ancient Mesopotamians (around 3500 BCE)",
+    "option4": "John Boyd Dunlop (1888)",
+    "ans": 4,
+    "definition": "The pneumatic bicycle tire is credited to John Boyd Dunlop (1888) and made riding bicycles and cars smoother, faster, and more comfortable."
+  },
+  {
+    "question": "What best describes how the pneumatic bicycle tire works or what it is?",
+    "option1": "Thin sheets pressed from plant fibers for writing and drawing",
+    "option2": "The first practical machine able to record sound vibrations and play them back",
+    "option3": "A rubber tire filled with cushiony air around a wheel rim",
+    "option4": "A sealed tube showing temperature changes accurately on a numbered scale",
+    "ans": 3,
+    "definition": "The pneumatic bicycle tire (John Boyd Dunlop (1888)) is a rubber tire filled with cushiony air around a wheel rim."
+  },
+  {
+    "question": "How did the invention or discovery of the pneumatic bicycle tire impact the world?",
+    "option1": "It made riding bicycles and cars smoother, faster, and more comfortable",
+    "option2": "It helped doctors check fevers and scientists measure weather and boiling points",
+    "option3": "It made recording books, maps, and schoolwork light and affordable",
+    "option4": "It let everyday families capture snapshots of memories anywhere",
+    "ans": 1,
+    "definition": "Thanks to John Boyd Dunlop (1888), the pneumatic bicycle tire made riding bicycles and cars smoother, faster, and more comfortable."
+  },
+  {
+    "question": "Which famous invention or discovery by John Boyd Dunlop (1888) made riding bicycles and cars smoother, faster, and more comfortable?",
+    "option1": "Wheel",
+    "option2": "Pneumatic bicycle tire",
+    "option3": "Smallpox vaccine",
+    "option4": "Steam engine",
+    "ans": 2,
+    "definition": "John Boyd Dunlop (1888) pioneered the pneumatic bicycle tire, which is a rubber tire filled with cushiony air around a wheel rim."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the roll-film camera (kodak)?",
+    "option1": "Richard Trevithick and George Stephenson (early 1800s)",
+    "option2": "Elias Howe and Isaac Singer (1840s–1850s)",
+    "option3": "George Eastman (1888)",
+    "option4": "Alexander Fleming (1928)",
+    "ans": 3,
+    "definition": "The roll-film camera (kodak) is credited to George Eastman (1888) and let everyday families capture snapshots of memories anywhere."
+  },
+  {
+    "question": "What best describes how the roll-film camera (kodak) works or what it is?",
+    "option1": "An engine that boils water into steam to push pistons and spin wheels",
+    "option2": "Broadcasting moving pictures and sound electronically into living rooms",
+    "option3": "Alternating current motors and transformers that carry electricity far from power plants",
+    "option4": "A compact handheld camera loaded with flexible film instead of heavy glass plates",
+    "ans": 4,
+    "definition": "The roll-film camera (kodak) (George Eastman (1888)) is a compact handheld camera loaded with flexible film instead of heavy glass plates."
+  },
+  {
+    "question": "How did the invention or discovery of the roll-film camera (kodak) impact the world?",
+    "option1": "It let everyday families capture snapshots of memories anywhere",
+    "option2": "It made durable rain boots, hoses, and vehicle tires possible",
+    "option3": "It shrank global travel from ocean weeks to hours in the sky",
+    "option4": "It allowed instant news and emergency messages across countries in seconds",
+    "ans": 1,
+    "definition": "Thanks to George Eastman (1888), the roll-film camera (kodak) let everyday families capture snapshots of memories anywhere."
+  },
+  {
+    "question": "Which famous invention or discovery by George Eastman (1888) let everyday families capture snapshots of memories anywhere?",
+    "option1": "Wheel",
+    "option2": "Roll-film camera (Kodak)",
+    "option3": "Television",
+    "option4": "Magnetic compass",
+    "ans": 2,
+    "definition": "George Eastman (1888) pioneered the roll-film camera (kodak), which is a compact handheld camera loaded with flexible film instead of heavy glass plates."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the ac electric power system?",
+    "option1": "Louis Pasteur (1860s)",
+    "option2": "Nikola Tesla (late 1880s)",
+    "option3": "Antonie van Leeuwenhoek and Robert Hooke (1600s)",
+    "option4": "Cai Lun in ancient China (around 105 CE)",
+    "ans": 2,
+    "definition": "The ac electric power system is credited to Nikola Tesla (late 1880s) and powers household outlets and city grids across the globe."
+  },
+  {
+    "question": "What best describes how the ac electric power system works or what it is?",
+    "option1": "Rubber treated with sulfur and heat so it stays strong and stretchy in any weather",
+    "option2": "A safe preventive shot teaching the immune system to fight deadly smallpox",
+    "option3": "Alternating current motors and transformers that carry electricity far from power plants",
+    "option4": "A device converting human speech into electric signals sent along wires",
+    "ans": 3,
+    "definition": "The ac electric power system (Nikola Tesla (late 1880s)) is alternating current motors and transformers that carry electricity far from power plants."
+  },
+  {
+    "question": "How did the invention or discovery of the ac electric power system impact the world?",
+    "option1": "It powers household outlets and city grids across the globe",
+    "option2": "It lets doctors spot fractures and dental cavities without surgery",
+    "option3": "It lit up homes, streets, and schools safely after sunset",
+    "option4": "It connected billions of people to online learning, maps, and communication",
+    "ans": 1,
+    "definition": "Thanks to Nikola Tesla (late 1880s), the ac electric power system powers household outlets and city grids across the globe."
+  },
+  {
+    "question": "Which famous invention or discovery by Nikola Tesla (late 1880s) powers household outlets and city grids across the globe?",
+    "option1": "Roll-film camera (Kodak)",
+    "option2": "Three-color traffic signal",
+    "option3": "Telescope",
+    "option4": "AC electric power system",
+    "ans": 4,
+    "definition": "Nikola Tesla (late 1880s) pioneered the ac electric power system, which is alternating current motors and transformers that carry electricity far from power plants."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the x-ray imaging?",
+    "option1": "René Laennec (1816)",
+    "option2": "Wilhelm Röntgen (1895)",
+    "option3": "Antonie van Leeuwenhoek and Robert Hooke (1600s)",
+    "option4": "John Bardeen, Walter Brattain, and William Shockley (1947)",
+    "ans": 2,
+    "definition": "The x-ray imaging is credited to Wilhelm Röntgen (1895) and lets doctors spot fractures and dental cavities without surgery."
+  },
+  {
+    "question": "What best describes how the x-ray imaging works or what it is?",
+    "option1": "High-energy invisible rays that pass through skin to photograph bones inside",
+    "option2": "Curved glass lenses magnifying tiny unseen cells and microbes hundreds of times",
+    "option3": "A sealed glass bulb whose glowing filament turns electricity into bright light",
+    "option4": "A rubber tire filled with cushiony air around a wheel rim",
+    "ans": 1,
+    "definition": "The x-ray imaging (Wilhelm Röntgen (1895)) is high-energy invisible rays that pass through skin to photograph bones inside."
+  },
+  {
+    "question": "How did the invention or discovery of the x-ray imaging impact the world?",
+    "option1": "It allowed sailors to navigate oceans safely even in fog or cloudy nights",
+    "option2": "It let millions watch live news, sports, and educational shows together",
+    "option3": "It lets doctors spot fractures and dental cavities without surgery",
+    "option4": "It made diagnosing heart and breathing illnesses far more accurate",
+    "ans": 3,
+    "definition": "Thanks to Wilhelm Röntgen (1895), the x-ray imaging lets doctors spot fractures and dental cavities without surgery."
+  },
+  {
+    "question": "Which famous invention or discovery by Wilhelm Röntgen (1895) lets doctors spot fractures and dental cavities without surgery?",
+    "option1": "World Wide Web",
+    "option2": "Wheel",
+    "option3": "Barcode",
+    "option4": "X-ray imaging",
+    "ans": 4,
+    "definition": "Wilhelm Röntgen (1895) pioneered the x-ray imaging, which is high-energy invisible rays that pass through skin to photograph bones inside."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the wireless radio?",
+    "option1": "John Boyd Dunlop (1888)",
+    "option2": "Guglielmo Marconi (1895–1901)",
+    "option3": "Nikola Tesla (late 1880s)",
+    "option4": "George de Mestral (1941–1955)",
+    "ans": 2,
+    "definition": "The wireless radio is credited to Guglielmo Marconi (1895–1901) and kept ships safe at sea and brought news and music into every home."
+  },
+  {
+    "question": "What best describes how the wireless radio works or what it is?",
+    "option1": "A winged flying machine with engine thrust and steering controls",
+    "option2": "Hyperlinked web pages and browsers sharing information across the Internet",
+    "option3": "High-energy invisible rays that pass through skin to photograph bones inside",
+    "option4": "Transmitting messages and voices through invisible radio waves without wires",
+    "ans": 4,
+    "definition": "The wireless radio (Guglielmo Marconi (1895–1901)) is transmitting messages and voices through invisible radio waves without wires."
+  },
+  {
+    "question": "How did the invention or discovery of the wireless radio impact the world?",
+    "option1": "It connected distant towns in hours instead of weeks by wagon",
+    "option2": "It saved millions of lives and eventually wiped out smallpox forever",
+    "option3": "It kept ships safe at sea and brought news and music into every home",
+    "option4": "It launched recorded music, audiobooks, and sound preservation",
+    "ans": 3,
+    "definition": "Thanks to Guglielmo Marconi (1895–1901), the wireless radio kept ships safe at sea and brought news and music into every home."
+  },
+  {
+    "question": "Which famous invention or discovery by Guglielmo Marconi (1895–1901) kept ships safe at sea and brought news and music into every home?",
+    "option1": "Wireless radio",
+    "option2": "Antiseptic surgery",
+    "option3": "Solar cell",
+    "option4": "AC electric power system",
+    "ans": 1,
+    "definition": "Guglielmo Marconi (1895–1901) pioneered the wireless radio, which is transmitting messages and voices through invisible radio waves without wires."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the powered airplane?",
+    "option1": "Michael Faraday (1831)",
+    "option2": "Johannes Gutenberg (around 1440)",
+    "option3": "Guglielmo Marconi (1895–1901)",
+    "option4": "Orville and Wilbur Wright (1903)",
+    "ans": 4,
+    "definition": "The powered airplane is credited to Orville and Wilbur Wright (1903) and shrank global travel from ocean weeks to hours in the sky."
+  },
+  {
+    "question": "What best describes how the powered airplane works or what it is?",
+    "option1": "A winged flying machine with engine thrust and steering controls",
+    "option2": "A tiny solid-state switch that controls electric signals on silicon chips",
+    "option3": "A compact handheld camera loaded with flexible film instead of heavy glass plates",
+    "option4": "An instrument that measures atmospheric air pressure",
+    "ans": 1,
+    "definition": "The powered airplane (Orville and Wilbur Wright (1903)) is a winged flying machine with engine thrust and steering controls."
+  },
+  {
+    "question": "How did the invention or discovery of the powered airplane impact the world?",
+    "option1": "It revealed Moon craters, Jupiter's moons, and the vastness of the universe",
+    "option2": "It shrank global travel from ocean weeks to hours in the sky",
+    "option3": "It gave blind and low-vision readers independent access to books and signs",
+    "option4": "It made books widely available and boosted literacy and science worldwide",
+    "ans": 2,
+    "definition": "Thanks to Orville and Wilbur Wright (1903), the powered airplane shrank global travel from ocean weeks to hours in the sky."
+  },
+  {
+    "question": "Which famous invention or discovery by Orville and Wilbur Wright (1903) shrank global travel from ocean weeks to hours in the sky?",
+    "option1": "Microscope",
+    "option2": "Steam engine",
+    "option3": "Powered airplane",
+    "option4": "Telescope",
+    "ans": 3,
+    "definition": "Orville and Wilbur Wright (1903) pioneered the powered airplane, which is a winged flying machine with engine thrust and steering controls."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the moving assembly line?",
+    "option1": "Thomas Newcomen and improved by James Watt (1700s)",
+    "option2": "Henry Ford (1913)",
+    "option3": "Benjamin Franklin (1752)",
+    "option4": "Thomas Edison (1877)",
+    "ans": 2,
+    "definition": "The moving assembly line is credited to Henry Ford (1913) and made automobiles and many household goods affordable for ordinary families."
+  },
+  {
+    "question": "What best describes how the moving assembly line works or what it is?",
+    "option1": "A sealed glass bulb whose glowing filament turns electricity into bright light",
+    "option2": "A pointed metal rod wired into the ground at the top of a building",
+    "option3": "A self-propelled road vehicle powered by an internal combustion engine",
+    "option4": "A factory conveyor belt bringing parts smoothly past specialized workers",
+    "ans": 4,
+    "definition": "The moving assembly line (Henry Ford (1913)) is a factory conveyor belt bringing parts smoothly past specialized workers."
+  },
+  {
+    "question": "How did the invention or discovery of the moving assembly line impact the world?",
+    "option1": "It prevented countless street crashes and shaped modern traffic lights",
+    "option2": "It made riding bicycles and cars smoother, faster, and more comfortable",
+    "option3": "It made automobiles and many household goods affordable for ordinary families",
+    "option4": "It powers household outlets and city grids across the globe",
+    "ans": 3,
+    "definition": "Thanks to Henry Ford (1913), the moving assembly line made automobiles and many household goods affordable for ordinary families."
+  },
+  {
+    "question": "Which famous invention or discovery by Henry Ford (1913) made automobiles and many household goods affordable for ordinary families?",
+    "option1": "Moving assembly line",
+    "option2": "Penicillin antibiotic",
+    "option3": "X-ray imaging",
+    "option4": "Microscope",
+    "ans": 1,
+    "definition": "Henry Ford (1913) pioneered the moving assembly line, which is a factory conveyor belt bringing parts smoothly past specialized workers."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the three-color traffic signal?",
+    "option1": "Edward Jenner (1796)",
+    "option2": "Elisha Otis (1852)",
+    "option3": "Garrett Morgan (1923)",
+    "option4": "Evangelista Torricelli (1643)",
+    "ans": 3,
+    "definition": "The three-color traffic signal is credited to Garrett Morgan (1923) and prevented countless street crashes and shaped modern traffic lights."
+  },
+  {
+    "question": "What best describes how the three-color traffic signal works or what it is?",
+    "option1": "An intersection signal adding a warning phase between Go and Stop",
+    "option2": "A pointed metal rod wired into the ground at the top of a building",
+    "option3": "An instrument that measures atmospheric air pressure",
+    "option4": "Broadcasting moving pictures and sound electronically into living rooms",
+    "ans": 1,
+    "definition": "The three-color traffic signal (Garrett Morgan (1923)) is an intersection signal adding a warning phase between Go and Stop."
+  },
+  {
+    "question": "How did the invention or discovery of the three-color traffic signal impact the world?",
+    "option1": "It revolutionized pottery, farming carts, chariots, and nearly all wheeled transport",
+    "option2": "It prevented countless street crashes and shaped modern traffic lights",
+    "option3": "It kept ships safe at sea and brought news and music into every home",
+    "option4": "It helped doctors check fevers and scientists measure weather and boiling points",
+    "ans": 2,
+    "definition": "Thanks to Garrett Morgan (1923), the three-color traffic signal prevented countless street crashes and shaped modern traffic lights."
+  },
+  {
+    "question": "Which famous invention or discovery by Garrett Morgan (1923) prevented countless street crashes and shaped modern traffic lights?",
+    "option1": "Microscope",
+    "option2": "Wireless radio",
+    "option3": "Incandescent light bulb",
+    "option4": "Three-color traffic signal",
+    "ans": 4,
+    "definition": "Garrett Morgan (1923) pioneered the three-color traffic signal, which is an intersection signal adding a warning phase between Go and Stop."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the television?",
+    "option1": "Alessandro Volta (1800)",
+    "option2": "Elisha Otis (1852)",
+    "option3": "Thomas Edison (1877)",
+    "option4": "John Logie Baird and Philo Farnsworth (1920s)",
+    "ans": 4,
+    "definition": "The television is credited to John Logie Baird and Philo Farnsworth (1920s) and let millions watch live news, sports, and educational shows together."
+  },
+  {
+    "question": "What best describes how the television works or what it is?",
+    "option1": "Gently heating liquids like milk to kill harmful bacteria without ruining taste",
+    "option2": "Broadcasting moving pictures and sound electronically into living rooms",
+    "option3": "A safe preventive shot teaching the immune system to fight deadly smallpox",
+    "option4": "An acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears",
+    "ans": 2,
+    "definition": "The television (John Logie Baird and Philo Farnsworth (1920s)) is broadcasting moving pictures and sound electronically into living rooms."
+  },
+  {
+    "question": "How did the invention or discovery of the television impact the world?",
+    "option1": "It let millions watch live news, sports, and educational shows together",
+    "option2": "It shrank global travel from ocean weeks to hours in the sky",
+    "option3": "It made recording books, maps, and schoolwork light and affordable",
+    "option4": "It revolutionized pottery, farming carts, chariots, and nearly all wheeled transport",
+    "ans": 1,
+    "definition": "Thanks to John Logie Baird and Philo Farnsworth (1920s), the television let millions watch live news, sports, and educational shows together."
+  },
+  {
+    "question": "Which famous invention or discovery by John Logie Baird and Philo Farnsworth (1920s) let millions watch live news, sports, and educational shows together?",
+    "option1": "Magnetic compass",
+    "option2": "AC electric power system",
+    "option3": "Television",
+    "option4": "Electric generator",
+    "ans": 3,
+    "definition": "John Logie Baird and Philo Farnsworth (1920s) pioneered the television, which is broadcasting moving pictures and sound electronically into living rooms."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the penicillin antibiotic?",
+    "option1": "Evangelista Torricelli (1643)",
+    "option2": "Michael Faraday (1831)",
+    "option3": "Charles Goodyear (1839)",
+    "option4": "Alexander Fleming (1928)",
+    "ans": 4,
+    "definition": "The penicillin antibiotic is credited to Alexander Fleming (1928) and cured deadly bacterial infections and saved hundreds of millions of lives."
+  },
+  {
+    "question": "What best describes how the penicillin antibiotic works or what it is?",
+    "option1": "A bacteria-fighting medicine originally discovered in Penicillium mold",
+    "option2": "A magnetized needle or lodestone that aligns with Earth's north-south field",
+    "option3": "Transmitting messages and voices through invisible radio waves without wires",
+    "option4": "Stacked chemical cells producing steady electric current",
+    "ans": 1,
+    "definition": "The penicillin antibiotic (Alexander Fleming (1928)) is a bacteria-fighting medicine originally discovered in Penicillium mold."
+  },
+  {
+    "question": "How did the invention or discovery of the penicillin antibiotic impact the world?",
+    "option1": "It revealed Moon craters, Jupiter's moons, and the vastness of the universe",
+    "option2": "It lit up homes, streets, and schools safely after sunset",
+    "option3": "It cured deadly bacterial infections and saved hundreds of millions of lives",
+    "option4": "It saved millions of lives and eventually wiped out smallpox forever",
+    "ans": 3,
+    "definition": "Thanks to Alexander Fleming (1928), the penicillin antibiotic cured deadly bacterial infections and saved hundreds of millions of lives."
+  },
+  {
+    "question": "Which famous invention or discovery by Alexander Fleming (1928) cured deadly bacterial infections and saved hundreds of millions of lives?",
+    "option1": "Microscope",
+    "option2": "Penicillin antibiotic",
+    "option3": "Electrical telegraph",
+    "option4": "Moving assembly line",
+    "ans": 2,
+    "definition": "Alexander Fleming (1928) pioneered the penicillin antibiotic, which is a bacteria-fighting medicine originally discovered in Penicillium mold."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the velcro fastener?",
+    "option1": "George de Mestral (1941–1955)",
+    "option2": "Johannes Gutenberg (around 1440)",
+    "option3": "Thomas Edison and Joseph Swan (1879)",
+    "option4": "Benjamin Franklin (1752)",
+    "ans": 1,
+    "definition": "The velcro fastener is credited to George de Mestral (1941–1955) and made fast, reusable closures for kids' shoes, jackets, and astronaut gear."
+  },
+  {
+    "question": "What best describes how the velcro fastener works or what it is?",
+    "option1": "Stacked chemical cells producing steady electric current",
+    "option2": "Strips of tiny nylon hooks and fuzzy loops inspired by sticky plant burrs",
+    "option3": "Thin sheets pressed from plant fibers for writing and drawing",
+    "option4": "An acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears",
+    "ans": 2,
+    "definition": "The velcro fastener (George de Mestral (1941–1955)) is strips of tiny nylon hooks and fuzzy loops inspired by sticky plant burrs."
+  },
+  {
+    "question": "How did the invention or discovery of the velcro fastener impact the world?",
+    "option1": "It made books widely available and boosted literacy and science worldwide",
+    "option2": "It revealed Moon craters, Jupiter's moons, and the vastness of the universe",
+    "option3": "It forms the heart of power plants supplying electricity to cities",
+    "option4": "It made fast, reusable closures for kids' shoes, jackets, and astronaut gear",
+    "ans": 4,
+    "definition": "Thanks to George de Mestral (1941–1955), the velcro fastener made fast, reusable closures for kids' shoes, jackets, and astronaut gear."
+  },
+  {
+    "question": "Which famous invention or discovery by George de Mestral (1941–1955) made fast, reusable closures for kids' shoes, jackets, and astronaut gear?",
+    "option1": "Steam locomotive",
+    "option2": "Printing press",
+    "option3": "Velcro fastener",
+    "option4": "Telescope",
+    "ans": 3,
+    "definition": "George de Mestral (1941–1955) pioneered the velcro fastener, which is strips of tiny nylon hooks and fuzzy loops inspired by sticky plant burrs."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the microwave oven?",
+    "option1": "Percy Spencer (1945)",
+    "option2": "Richard Trevithick and George Stephenson (early 1800s)",
+    "option3": "John Logie Baird and Philo Farnsworth (1920s)",
+    "option4": "Bell Labs researchers (1954)",
+    "ans": 1,
+    "definition": "The microwave oven is credited to Percy Spencer (1945) and made heating meals fast and convenient in homes around the world."
+  },
+  {
+    "question": "What best describes how the microwave oven works or what it is?",
+    "option1": "A self-propelled road vehicle powered by an internal combustion engine",
+    "option2": "A kitchen oven warming water molecules inside food quickly using microwaves",
+    "option3": "An acoustic listening tube carrying faint heartbeat and lung sounds to a doctor's ears",
+    "option4": "Strips of tiny nylon hooks and fuzzy loops inspired by sticky plant burrs",
+    "ans": 2,
+    "definition": "The microwave oven (Percy Spencer (1945)) is a kitchen oven warming water molecules inside food quickly using microwaves."
+  },
+  {
+    "question": "How did the invention or discovery of the microwave oven impact the world?",
+    "option1": "It saved millions of lives and eventually wiped out smallpox forever",
+    "option2": "It made flashlights, portable radios, phones, and circuit experiments possible",
+    "option3": "It gave blind and low-vision readers independent access to books and signs",
+    "option4": "It made heating meals fast and convenient in homes around the world",
+    "ans": 4,
+    "definition": "Thanks to Percy Spencer (1945), the microwave oven made heating meals fast and convenient in homes around the world."
+  },
+  {
+    "question": "Which famous invention or discovery by Percy Spencer (1945) made heating meals fast and convenient in homes around the world?",
+    "option1": "Wheel",
+    "option2": "Pasteurization",
+    "option3": "Microwave oven",
+    "option4": "Antiseptic surgery",
+    "ans": 3,
+    "definition": "Percy Spencer (1945) pioneered the microwave oven, which is a kitchen oven warming water molecules inside food quickly using microwaves."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the transistor?",
+    "option1": "Bell Labs researchers (1954)",
+    "option2": "Orville and Wilbur Wright (1903)",
+    "option3": "Johannes Gutenberg (around 1440)",
+    "option4": "John Bardeen, Walter Brattain, and William Shockley (1947)",
+    "ans": 4,
+    "definition": "The transistor is credited to John Bardeen, Walter Brattain, and William Shockley (1947) and made compact computers, smartphones, and digital watches possible."
+  },
+  {
+    "question": "What best describes how the transistor works or what it is?",
+    "option1": "An engine that boils water into steam to push pistons and spin wheels",
+    "option2": "A round disc rotating on an axle to roll heavy loads smoothly",
+    "option3": "A tiny solid-state switch that controls electric signals on silicon chips",
+    "option4": "A safe preventive shot teaching the immune system to fight deadly smallpox",
+    "ans": 3,
+    "definition": "The transistor (John Bardeen, Walter Brattain, and William Shockley (1947)) is a tiny solid-state switch that controls electric signals on silicon chips."
+  },
+  {
+    "question": "How did the invention or discovery of the transistor impact the world?",
+    "option1": "It let scientists discover cells, bacteria, and how diseases spread",
+    "option2": "It made compact computers, smartphones, and digital watches possible",
+    "option3": "It forms the heart of power plants supplying electricity to cities",
+    "option4": "It made flashlights, portable radios, phones, and circuit experiments possible",
+    "ans": 2,
+    "definition": "Thanks to John Bardeen, Walter Brattain, and William Shockley (1947), the transistor made compact computers, smartphones, and digital watches possible."
+  },
+  {
+    "question": "Which famous invention or discovery by John Bardeen, Walter Brattain, and William Shockley (1947) made compact computers, smartphones, and digital watches possible?",
+    "option1": "Transistor",
+    "option2": "Pneumatic bicycle tire",
+    "option3": "Television",
+    "option4": "Gasoline automobile",
+    "ans": 1,
+    "definition": "John Bardeen, Walter Brattain, and William Shockley (1947) pioneered the transistor, which is a tiny solid-state switch that controls electric signals on silicon chips."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the solar cell?",
+    "option1": "Louis Pasteur (1860s)",
+    "option2": "Karl Benz (1886)",
+    "option3": "Bell Labs researchers (1954)",
+    "option4": "Galileo, Fahrenheit, and Celsius (1600s–1700s)",
+    "ans": 3,
+    "definition": "The solar cell is credited to Bell Labs researchers (1954) and powers satellites in orbit and provides clean renewable energy on rooftops."
+  },
+  {
+    "question": "What best describes how the solar cell works or what it is?",
+    "option1": "A pattern of raised dots read by touching them with fingertips",
+    "option2": "A silicon wafer converting sunlight directly into electric current",
+    "option3": "Cleaning surgical instruments, hands, and wounds to stop deadly germs",
+    "option4": "High-energy invisible rays that pass through skin to photograph bones inside",
+    "ans": 2,
+    "definition": "The solar cell (Bell Labs researchers (1954)) is a silicon wafer converting sunlight directly into electric current."
+  },
+  {
+    "question": "How did the invention or discovery of the solar cell impact the world?",
+    "option1": "It prevented countless street crashes and shaped modern traffic lights",
+    "option2": "It let people talk directly with friends and family miles away",
+    "option3": "It made recording books, maps, and schoolwork light and affordable",
+    "option4": "It powers satellites in orbit and provides clean renewable energy on rooftops",
+    "ans": 4,
+    "definition": "Thanks to Bell Labs researchers (1954), the solar cell powers satellites in orbit and provides clean renewable energy on rooftops."
+  },
+  {
+    "question": "Which famous invention or discovery by Bell Labs researchers (1954) powers satellites in orbit and provides clean renewable energy on rooftops?",
+    "option1": "Solar cell",
+    "option2": "Magnetic compass",
+    "option3": "Paper",
+    "option4": "Telephone",
+    "ans": 1,
+    "definition": "Bell Labs researchers (1954) pioneered the solar cell, which is a silicon wafer converting sunlight directly into electric current."
+  },
+  {
+    "question": "Who is famous for inventing or pioneering the barcode?",
+    "option1": "Richard Trevithick and George Stephenson (early 1800s)",
+    "option2": "George de Mestral (1941–1955)",
+    "option3": "Nikola Tesla (late 1880s)",
+    "option4": "Norman Joseph Woodland and Bernard Silver (1952)",
+    "ans": 4,
+    "definition": "The barcode is credited to Norman Joseph Woodland and Bernard Silver (1952) and sped up grocery checkouts, library books, and shipping warehouses."
+  },
+  {
+    "question": "What best describes how the barcode works or what it is?",
+    "option1": "A pattern of black bars read by optical scanners to identify products instantly",
+    "option2": "Transmitting messages and voices through invisible radio waves without wires",
+    "option3": "A round disc rotating on an axle to roll heavy loads smoothly",
+    "option4": "Thin sheets pressed from plant fibers for writing and drawing",
+    "ans": 1,
+    "definition": "The barcode (Norman Joseph Woodland and Bernard Silver (1952)) is a pattern of black bars read by optical scanners to identify products instantly."
+  }
+]

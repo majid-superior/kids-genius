@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which community helper examines sick or injured people, diagnoses illnesses, and prescribes treatment to help them heal?",
+    "option1": "Doctor",
+    "option2": "Custodian",
+    "option3": "Gardener",
+    "option4": "Journalist",
+    "ans": 1,
+    "definition": "Doctors work at a hospital or medical clinic. Doctors study medicine for many years to care for patients of all ages."
+  },
+  {
+    "question": "Where does a doctor usually work?",
+    "option1": "a museum",
+    "option2": "a children's clinic or pediatric ward",
+    "option3": "a hospital or medical clinic",
+    "option4": "a busy crosswalk near a school",
+    "ans": 3,
+    "definition": "A doctor works in a hospital or medical clinic and examines sick or injured people, diagnoses illnesses, and prescribes treatment to help them heal."
+  },
+  {
+    "question": "Which set of tools does a doctor commonly use on the job?",
+    "option1": "a handheld STOP paddle, whistle, and bright reflective vest",
+    "option2": "a stethoscope and otoscope",
+    "option3": "binoculars, trail maps, first-aid pack, and ranger radio",
+    "option4": "a mail satchel, barcode scanner, and delivery van",
+    "ans": 2,
+    "definition": "Using a stethoscope and otoscope, a doctor examines sick or injured people, diagnoses illnesses, and prescribes treatment to help them heal."
+  },
+  {
+    "question": "How does a doctor help the community?",
+    "option1": "inspects, fixes, and tunes car engines, brakes, and tires so vehicles run safely",
+    "option2": "explains laws to people and speaks up to defend their legal rights fairly in court",
+    "option3": "examines sick or injured people, diagnoses illnesses, and prescribes treatment to help them heal",
+    "option4": "orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families",
+    "ans": 3,
+    "definition": "Doctors study medicine for many years to care for patients of all ages."
+  },
+  {
+    "question": "Which community helper cares directly for patients, checks vital signs, gives medicines safely, and comforts families?",
+    "option1": "Nurse",
+    "option2": "Museum Curator",
+    "option3": "Auto Mechanic",
+    "option4": "Journalist",
+    "ans": 1,
+    "definition": "Nurses work at a hospital, clinic, or school health office. Nurses work closely with doctors and are often the first friendly helpers you meet at a clinic."
+  },
+  {
+    "question": "Where does a nurse usually work?",
+    "option1": "a hospital, clinic, or school health office",
+    "option2": "engineering offices and bridge or road sites",
+    "option3": "a passenger or freight train",
+    "option4": "a hospital or medical clinic",
+    "ans": 1,
+    "definition": "A nurse works in a hospital, clinic, or school health office and cares directly for patients, checks vital signs, gives medicines safely, and comforts families."
+  },
+  {
+    "question": "Which set of tools does a nurse commonly use on the job?",
+    "option1": "produce scales, shopping carts, and stocked display shelves",
+    "option2": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option3": "a book barcode scanner, catalog computer, and rolling book cart",
+    "option4": "a blood pressure cuff, thermometer, and bandages",
+    "ans": 4,
+    "definition": "Using a blood pressure cuff, thermometer, and bandages, a nurse cares directly for patients, checks vital signs, gives medicines safely, and comforts families."
+  },
+  {
+    "question": "How does a nurse help the community?",
+    "option1": "examines sick or injured people, diagnoses illnesses, and prescribes treatment to help them heal",
+    "option2": "cares for historical artifacts, fossils, and artworks and arranges educational exhibits",
+    "option3": "specializes in keeping babies, children, and teenagers healthy as they grow",
+    "option4": "cares directly for patients, checks vital signs, gives medicines safely, and comforts families",
+    "ans": 4,
+    "definition": "Nurses work closely with doctors and are often the first friendly helpers you meet at a clinic."
+  },
+  {
+    "question": "Which community helper checks teeth and gums, cleans away plaque, and fixes cavities so smiles stay healthy?",
+    "option1": "Dentist",
+    "option2": "Grocer",
+    "option3": "Gardener",
+    "option4": "Tailor",
+    "ans": 1,
+    "definition": "Dentists work at a dental clinic. Dentists recommend brushing twice a day and visiting for checkups every six months."
+  },
+  {
+    "question": "Where does a dentist usually work?",
+    "option1": "a sewing or tailoring shop",
+    "option2": "a public or school library",
+    "option3": "a police station and neighborhood streets",
+    "option4": "a dental clinic",
+    "ans": 4,
+    "definition": "A dentist works in a dental clinic and checks teeth and gums, cleans away plaque, and fixes cavities so smiles stay healthy."
+  },
+  {
+    "question": "Which set of tools does a dentist commonly use on the job?",
+    "option1": "a book barcode scanner, catalog computer, and rolling book cart",
+    "option2": "legal case files, law books, and evidence documents",
+    "option3": "a small dental mirror, explorer, and tooth polisher",
+    "option4": "binoculars, trail maps, first-aid pack, and ranger radio",
+    "ans": 3,
+    "definition": "Using a small dental mirror, explorer, and tooth polisher, a dentist checks teeth and gums, cleans away plaque, and fixes cavities so smiles stay healthy."
+  },
+  {
+    "question": "How does a dentist help the community?",
+    "option1": "inspects, fixes, and tunes car engines, brakes, and tires so vehicles run safely",
+    "option2": "listens fairly to both sides in court and makes sure laws are followed justly",
+    "option3": "protects wildlife and forests, maintains hiking trails, and teaches visitors nature safety",
+    "option4": "checks teeth and gums, cleans away plaque, and fixes cavities so smiles stay healthy",
+    "ans": 4,
+    "definition": "Dentists recommend brushing twice a day and visiting for checkups every six months."
+  },
+  {
+    "question": "Which community helper specializes in keeping babies, children, and teenagers healthy as they grow?",
+    "option1": "Pediatrician",
+    "option2": "Police Officer",
+    "option3": "Sanitation Worker",
+    "option4": "Gardener",
+    "ans": 1,
+    "definition": "Pediatricians work at a children's clinic or pediatric ward. Pediatricians track height, weight, and vaccinations during kids' checkups."
+  },
+  {
+    "question": "Where does a pediatrician usually work?",
+    "option1": "a children's clinic or pediatric ward",
+    "option2": "a police station and neighborhood streets",
+    "option3": "a school main office and hallways",
+    "option4": "schools, offices, and community centers",
+    "ans": 1,
+    "definition": "A pediatrician works in a children's clinic or pediatric ward and specializes in keeping babies, children, and teenagers healthy as they grow."
+  },
+  {
+    "question": "Which set of tools does a pediatrician commonly use on the job?",
+    "option1": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option2": "a trowel, watering can, pruning shears, and wheelbarrow",
+    "option3": "a large bread oven, rolling pin, dough mixer, and baking trays",
+    "option4": "a child-sized stethoscope, growth chart, and reflex hammer",
+    "ans": 4,
+    "definition": "Using a child-sized stethoscope, growth chart, and reflex hammer, a pediatrician specializes in keeping babies, children, and teenagers healthy as they grow."
+  },
+  {
+    "question": "How does a pediatrician help the community?",
+    "option1": "specializes in keeping babies, children, and teenagers healthy as they grow",
+    "option2": "safely installs and repairs electrical wiring, outlets, lights, and circuit breakers",
+    "option3": "grows fruits, vegetables, grains, and raises livestock to provide food for communities",
+    "option4": "enforces laws, helps lost children, directs traffic in emergencies, and keeps communities safe",
+    "ans": 1,
+    "definition": "Pediatricians track height, weight, and vaccinations during kids' checkups."
+  },
+  {
+    "question": "Which community helper tests people's eyesight and prescribes eyeglasses or contact lenses so they can see clearly?",
+    "option1": "School Principal",
+    "option2": "Optometrist",
+    "option3": "School Bus Driver",
+    "option4": "Meteorologist",
+    "ans": 2,
+    "definition": "Optometrists work at an eye clinic or optical shop. Optometrists help kids read classroom boards clearly by finding the exact lens strength needed."
+  },
+  {
+    "question": "Where does a optometrist usually work?",
+    "option1": "a national park, forest, or nature reserve",
+    "option2": "an eye clinic or optical shop",
+    "option3": "a farm with fields, barns, or orchards",
+    "option4": "buildings, power panels, and construction sites",
+    "ans": 2,
+    "definition": "A optometrist works in an eye clinic or optical shop and tests people's eyesight and prescribes eyeglasses or contact lenses so they can see clearly."
+  },
+  {
+    "question": "Which set of tools does a optometrist commonly use on the job?",
+    "option1": "paintbrushes, rollers, paint trays, and drop cloths",
+    "option2": "an eye chart and lens testing machine (phoropter)",
+    "option3": "a blood pressure cuff, thermometer, and bandages",
+    "option4": "city budgets, community meeting agendas, and local laws",
+    "ans": 2,
+    "definition": "Using an eye chart and lens testing machine (phoropter), a optometrist tests people's eyesight and prescribes eyeglasses or contact lenses so they can see clearly."
+  },
+  {
+    "question": "How does a optometrist help the community?",
+    "option1": "specializes in keeping babies, children, and teenagers healthy as they grow",
+    "option2": "tests people's eyesight and prescribes eyeglasses or contact lenses so they can see clearly",
+    "option3": "puts out dangerous fires, rescues people and pets trapped in danger, and teaches fire safety",
+    "option4": "interviews people, checks facts carefully, and reports true local and world news",
+    "ans": 2,
+    "definition": "Optometrists help kids read classroom boards clearly by finding the exact lens strength needed."
+  },
+  {
+    "question": "Which community helper prepares prescribed medicines accurately and explains how to take them safely?",
+    "option1": "Pharmacist",
+    "option2": "Crossing Guard",
+    "option3": "Teacher",
+    "option4": "Nurse",
+    "ans": 1,
+    "definition": "Pharmacists work at a pharmacy or drugstore. Pharmacists double-check medicine doses so patients stay safe from harmful interactions."
+  },
+  {
+    "question": "Where does a pharmacist usually work?",
+    "option1": "a pharmacy or drugstore",
+    "option2": "a farm with fields, barns, or orchards",
+    "option3": "buildings, power panels, and construction sites",
+    "option4": "City Hall",
+    "ans": 1,
+    "definition": "A pharmacist works in a pharmacy or drugstore and prepares prescribed medicines accurately and explains how to take them safely."
+  },
+  {
+    "question": "Which set of tools does a pharmacist commonly use on the job?",
+    "option1": "a fire hose, axe, ladder, and breathing air tank",
+    "option2": "nautical charts, ship radar, compass, and marine radio",
+    "option3": "a prescription counter, pill counting tray, and medicine labels",
+    "option4": "a sewing machine, fabric shears, measuring tape, and thimble",
+    "ans": 3,
+    "definition": "Using a prescription counter, pill counting tray, and medicine labels, a pharmacist prepares prescribed medicines accurately and explains how to take them safely."
+  },
+  {
+    "question": "How does a pharmacist help the community?",
+    "option1": "cares for historical artifacts, fossils, and artworks and arranges educational exhibits",
+    "option2": "safely drives students between home and school on morning and afternoon routes",
+    "option3": "prepares prescribed medicines accurately and explains how to take them safely",
+    "option4": "helps students learn reading, math, science, and kindness every school day",
+    "ans": 3,
+    "definition": "Pharmacists double-check medicine doses so patients stay safe from harmful interactions."
+  },
+  {
+    "question": "Which community helper gives urgent life-saving medical care at the scene of accidents and rushes patients to the hospital?",
+    "option1": "Gardener",
+    "option2": "Mayor",
+    "option3": "Auto Mechanic",
+    "option4": "Paramedic",
+    "ans": 4,
+    "definition": "Paramedics work at an ambulance responding to emergencies. Paramedics and EMTs ride in ambulances with flashing lights and sirens to reach people fast."
+  },
+  {
+    "question": "Where does a paramedic usually work?",
+    "option1": "schools, offices, and community centers",
+    "option2": "an ambulance responding to emergencies",
+    "option3": "a newsroom and community events",
+    "option4": "a museum",
+    "ans": 2,
+    "definition": "A paramedic works in an ambulance responding to emergencies and gives urgent life-saving medical care at the scene of accidents and rushes patients to the hospital."
+  },
+  {
+    "question": "Which set of tools does a paramedic commonly use on the job?",
+    "option1": "a whiteboard, lesson plans, books, and markers",
+    "option2": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option3": "white cotton gloves, exhibit labels, and display cases",
+    "option4": "a stretcher, oxygen mask, and defibrillator",
+    "ans": 4,
+    "definition": "Using a stretcher, oxygen mask, and defibrillator, a paramedic gives urgent life-saving medical care at the scene of accidents and rushes patients to the hospital."
+  },
+  {
+    "question": "How does a paramedic help the community?",
+    "option1": "tests people's eyesight and prescribes eyeglasses or contact lenses so they can see clearly",
+    "option2": "gives urgent life-saving medical care at the scene of accidents and rushes patients to the hospital",
+    "option3": "grows fruits, vegetables, grains, and raises livestock to provide food for communities",
+    "option4": "plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized",
+    "ans": 2,
+    "definition": "Paramedics and EMTs ride in ambulances with flashing lights and sirens to reach people fast."
+  },
+  {
+    "question": "Which community helper treats sick or injured pets, farm animals, and zoo wildlife?",
+    "option1": "Doctor",
+    "option2": "Ship Captain",
+    "option3": "Veterinarian",
+    "option4": "Auto Mechanic",
+    "ans": 3,
+    "definition": "Veterinarians work at an animal hospital or vet clinic. Veterinarians help animals stay healthy even though pets can't use words to explain where it hurts!"
+  },
+  {
+    "question": "Where does a veterinarian usually work?",
+    "option1": "schools, offices, and community centers",
+    "option2": "an animal hospital or vet clinic",
+    "option3": "a restaurant or hotel kitchen",
+    "option4": "a police station and neighborhood streets",
+    "ans": 2,
+    "definition": "A veterinarian works in an animal hospital or vet clinic and treats sick or injured pets, farm animals, and zoo wildlife."
+  },
+  {
+    "question": "Which set of tools does a veterinarian commonly use on the job?",
+    "option1": "an animal stethoscope, pet scale, and microchip scanner",
+    "option2": "a socket wrench set, hydraulic car lift, and diagnostic computer",
+    "option3": "a fire hose, axe, ladder, and breathing air tank",
+    "option4": "a mop, broom, vacuum cleaner, and disinfectant spray",
+    "ans": 1,
+    "definition": "Using an animal stethoscope, pet scale, and microchip scanner, a veterinarian treats sick or injured pets, farm animals, and zoo wildlife."
+  },
+  {
+    "question": "How does a veterinarian help the community?",
+    "option1": "installs and repairs water pipes, sinks, faucets, toilets, and drains",
+    "option2": "gives urgent life-saving medical care at the scene of accidents and rushes patients to the hospital",
+    "option3": "treats sick or injured pets, farm animals, and zoo wildlife",
+    "option4": "explains laws to people and speaks up to defend their legal rights fairly in court",
+    "ans": 3,
+    "definition": "Veterinarians help animals stay healthy even though pets can't use words to explain where it hurts!"
+  },
+  {
+    "question": "Which community helper puts out dangerous fires, rescues people and pets trapped in danger, and teaches fire safety?",
+    "option1": "Museum Curator",
+    "option2": "Firefighter",
+    "option3": "School Bus Driver",
+    "option4": "Lifeguard",
+    "ans": 2,
+    "definition": "Firefighters work at a fire station. Firefighters wear heat-resistant turnout gear and helmets to stay safe inside smoky buildings."
+  },
+  {
+    "question": "Where does a firefighter usually work?",
+    "option1": "City Hall",
+    "option2": "an eye clinic or optical shop",
+    "option3": "a fire station",
+    "option4": "a design studio and construction sites",
+    "ans": 3,
+    "definition": "A firefighter works in a fire station and puts out dangerous fires, rescues people and pets trapped in danger, and teaches fire safety."
+  },
+  {
+    "question": "Which set of tools does a firefighter commonly use on the job?",
+    "option1": "a fire hose, axe, ladder, and breathing air tank",
+    "option2": "a pointed trowel, spirit level, bricks, and mortar",
+    "option3": "a child-sized stethoscope, growth chart, and reflex hammer",
+    "option4": "a stethoscope and otoscope",
+    "ans": 1,
+    "definition": "Using a fire hose, axe, ladder, and breathing air tank, a firefighter puts out dangerous fires, rescues people and pets trapped in danger, and teaches fire safety."
+  },
+  {
+    "question": "How does a firefighter help the community?",
+    "option1": "listens fairly to both sides in court and makes sure laws are followed justly",
+    "option2": "enforces laws, helps lost children, directs traffic in emergencies, and keeps communities safe",
+    "option3": "safely drives students between home and school on morning and afternoon routes",
+    "option4": "puts out dangerous fires, rescues people and pets trapped in danger, and teaches fire safety",
+    "ans": 4,
+    "definition": "Firefighters wear heat-resistant turnout gear and helmets to stay safe inside smoky buildings."
+  },
+  {
+    "question": "Which community helper enforces laws, helps lost children, directs traffic in emergencies, and keeps communities safe?",
+    "option1": "Pilot",
+    "option2": "Grocer",
+    "option3": "Police Officer",
+    "option4": "Mason",
+    "ans": 3,
+    "definition": "Police Officers work at a police station and neighborhood streets. Community police officers also visit schools to teach kids bicycle and street safety."
+  },
+  {
+    "question": "Where does a police officer usually work?",
+    "option1": "a sewing or tailoring shop",
+    "option2": "a fire station",
+    "option3": "an ambulance responding to emergencies",
+    "option4": "a police station and neighborhood streets",
+    "ans": 4,
+    "definition": "A police officer works in a police station and neighborhood streets and enforces laws, helps lost children, directs traffic in emergencies, and keeps communities safe."
+  },
+  {
+    "question": "Which set of tools does a police officer commonly use on the job?",
+    "option1": "a two-way radio, badge, flashlight, and patrol car",
+    "option2": "hair clippers, styling scissors, comb, and cape",
+    "option3": "a prescription counter, pill counting tray, and medicine labels",
+    "option4": "a pipe wrench, plunger, snake auger, and pipe cutter",
+    "ans": 1,
+    "definition": "Using a two-way radio, badge, flashlight, and patrol car, a police officer enforces laws, helps lost children, directs traffic in emergencies, and keeps communities safe."
+  },
+  {
+    "question": "How does a police officer help the community?",
+    "option1": "safely drives students between home and school on morning and afternoon routes",
+    "option2": "sorts and delivers letters, greeting cards, bills, and packages to homes and businesses",
+    "option3": "enforces laws, helps lost children, directs traffic in emergencies, and keeps communities safe",
+    "option4": "guides pilots safely during takeoffs, landings, and skies around busy airports",
+    "ans": 3,
+    "definition": "Community police officers also visit schools to teach kids bicycle and street safety."
+  },
+  {
+    "question": "Which community helper watches swimmers carefully, enforces pool rules, and rescues anyone struggling in the water?",
+    "option1": "Lifeguard",
+    "option2": "Librarian",
+    "option3": "School Bus Driver",
+    "option4": "Plumber",
+    "ans": 1,
+    "definition": "Lifeguards work at a swimming pool, water park, or beach. Lifeguards train in strong swimming and CPR to keep pools and beaches safe."
+  },
+  {
+    "question": "Where does a lifeguard usually work?",
+    "option1": "a police station and neighborhood streets",
+    "option2": "a swimming pool, water park, or beach",
+    "option3": "houses, schools, and commercial buildings",
+    "option4": "an airport control tower",
+    "ans": 2,
+    "definition": "A lifeguard works in a swimming pool, water park, or beach and watches swimmers carefully, enforces pool rules, and rescues anyone struggling in the water."
+  },
+  {
+    "question": "Which set of tools does a lifeguard commonly use on the job?",
+    "option1": "an eye chart and lens testing machine (phoropter)",
+    "option2": "a bright rescue buoy, whistle, and tall lookout chair",
+    "option3": "a book barcode scanner, catalog computer, and rolling book cart",
+    "option4": "school schedules, intercom announcements, and safety plans",
+    "ans": 2,
+    "definition": "Using a bright rescue buoy, whistle, and tall lookout chair, a lifeguard watches swimmers carefully, enforces pool rules, and rescues anyone struggling in the water."
+  },
+  {
+    "question": "How does a lifeguard help the community?",
+    "option1": "watches swimmers carefully, enforces pool rules, and rescues anyone struggling in the water",
+    "option2": "puts out dangerous fires, rescues people and pets trapped in danger, and teaches fire safety",
+    "option3": "interviews people, checks facts carefully, and reports true local and world news",
+    "option4": "commands the ship's crew, plans safe ocean routes, and navigates vessels into harbor",
+    "ans": 1,
+    "definition": "Lifeguards train in strong swimming and CPR to keep pools and beaches safe."
+  },
+  {
+    "question": "Which community helper helps students learn reading, math, science, and kindness every school day?",
+    "option1": "Sanitation Worker",
+    "option2": "Journalist",
+    "option3": "Plumber",
+    "option4": "Teacher",
+    "ans": 4,
+    "definition": "Teachers work at a school classroom. Teachers prepare lessons, encourage questions, and help every child discover their talents."
+  },
+  {
+    "question": "Where does a teacher usually work?",
+    "option1": "a bakery",
+    "option2": "a school classroom",
+    "option3": "a newsroom and community events",
+    "option4": "an airport control tower",
+    "ans": 2,
+    "definition": "A teacher works in a school classroom and helps students learn reading, math, science, and kindness every school day."
+  },
+  {
+    "question": "Which set of tools does a teacher commonly use on the job?",
+    "option1": "a hammer, wood saw, tape measure, and level",
+    "option2": "paintbrushes, rollers, paint trays, and drop cloths",
+    "option3": "a child-sized stethoscope, growth chart, and reflex hammer",
+    "option4": "a whiteboard, lesson plans, books, and markers",
+    "ans": 4,
+    "definition": "Using a whiteboard, lesson plans, books, and markers, a teacher helps students learn reading, math, science, and kindness every school day."
+  },
+  {
+    "question": "How does a teacher help the community?",
+    "option1": "specializes in keeping babies, children, and teenagers healthy as they grow",
+    "option2": "cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy",
+    "option3": "helps students learn reading, math, science, and kindness every school day",
+    "option4": "checks teeth and gums, cleans away plaque, and fixes cavities so smiles stay healthy",
+    "ans": 3,
+    "definition": "Teachers prepare lessons, encourage questions, and help every child discover their talents."
+  },
+  {
+    "question": "Which community helper leads the whole school, supports teachers and students, and makes sure school is safe and welcoming?",
+    "option1": "Tailor",
+    "option2": "Nurse",
+    "option3": "School Principal",
+    "option4": "Air Traffic Controller",
+    "ans": 3,
+    "definition": "School Principals work at a school main office and hallways. Principals greet students at arrival, visit classrooms, and work with families."
+  },
+  {
+    "question": "Where does a school principal usually work?",
+    "option1": "a bakery",
+    "option2": "a woodworking workshop or building site",
+    "option3": "homes, schools, and buildings with water pipes",
+    "option4": "a school main office and hallways",
+    "ans": 4,
+    "definition": "A school principal works in a school main office and hallways and leads the whole school, supports teachers and students, and makes sure school is safe and welcoming."
+  },
+  {
+    "question": "Which set of tools does a school principal commonly use on the job?",
+    "option1": "school schedules, intercom announcements, and safety plans",
+    "option2": "a fire hose, axe, ladder, and breathing air tank",
+    "option3": "nautical charts, ship radar, compass, and marine radio",
+    "option4": "a blood pressure cuff, thermometer, and bandages",
+    "ans": 1,
+    "definition": "Using school schedules, intercom announcements, and safety plans, a school principal leads the whole school, supports teachers and students, and makes sure school is safe and welcoming."
+  },
+  {
+    "question": "How does a school principal help the community?",
+    "option1": "collects household trash and recyclables so cities stay clean, fresh, and healthy",
+    "option2": "guides pilots safely during takeoffs, landings, and skies around busy airports",
+    "option3": "sorts and delivers letters, greeting cards, bills, and packages to homes and businesses",
+    "option4": "leads the whole school, supports teachers and students, and makes sure school is safe and welcoming",
+    "ans": 4,
+    "definition": "Principals greet students at arrival, visit classrooms, and work with families."
+  },
+  {
+    "question": "Which community helper organizes books and digital resources, runs story times, and helps readers find great books?",
+    "option1": "Electrician",
+    "option2": "Librarian",
+    "option3": "Auto Mechanic",
+    "option4": "Plumber",
+    "ans": 2,
+    "definition": "Librarians work at a public or school library. Librarians can help you research almost any topic—from dinosaurs to ancient Egypt!"
+  },
+  {
+    "question": "Where does a librarian usually work?",
+    "option1": "a restaurant or hotel kitchen",
+    "option2": "a barbershop or hair salon",
+    "option3": "a public or school library",
+    "option4": "a museum",
+    "ans": 3,
+    "definition": "A librarian works in a public or school library and organizes books and digital resources, runs story times, and helps readers find great books."
+  },
+  {
+    "question": "Which set of tools does a librarian commonly use on the job?",
+    "option1": "a whiteboard, lesson plans, books, and markers",
+    "option2": "a ticket puncher, timetable, and train communication radio",
+    "option3": "a book barcode scanner, catalog computer, and rolling book cart",
+    "option4": "school schedules, intercom announcements, and safety plans",
+    "ans": 3,
+    "definition": "Using a book barcode scanner, catalog computer, and rolling book cart, a librarian organizes books and digital resources, runs story times, and helps readers find great books."
+  },
+  {
+    "question": "How does a librarian help the community?",
+    "option1": "enforces laws, helps lost children, directs traffic in emergencies, and keeps communities safe",
+    "option2": "inspects, fixes, and tunes car engines, brakes, and tires so vehicles run safely",
+    "option3": "sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly",
+    "option4": "organizes books and digital resources, runs story times, and helps readers find great books",
+    "ans": 4,
+    "definition": "Librarians can help you research almost any topic—from dinosaurs to ancient Egypt!"
+  },
+  {
+    "question": "Which community helper stops cars safely so students and parents can walk across school streets without danger?",
+    "option1": "Crossing Guard",
+    "option2": "Carpenter",
+    "option3": "Lifeguard",
+    "option4": "Museum Curator",
+    "ans": 1,
+    "definition": "Crossing Guards work at a busy crosswalk near a school. School crossing guards stand out in rain, heat, and cold so kids get to class safely."
+  },
+  {
+    "question": "Where does a crossing guard usually work?",
+    "option1": "houses, schools, and commercial buildings",
+    "option2": "a busy crosswalk near a school",
+    "option3": "a fire station",
+    "option4": "a grocery store or neighborhood market",
+    "ans": 2,
+    "definition": "A crossing guard works in a busy crosswalk near a school and stops cars safely so students and parents can walk across school streets without danger."
+  },
+  {
+    "question": "Which set of tools does a crossing guard commonly use on the job?",
+    "option1": "a prescription counter, pill counting tray, and medicine labels",
+    "option2": "a handheld STOP paddle, whistle, and bright reflective vest",
+    "option3": "an animal stethoscope, pet scale, and microchip scanner",
+    "option4": "nautical charts, ship radar, compass, and marine radio",
+    "ans": 2,
+    "definition": "Using a handheld STOP paddle, whistle, and bright reflective vest, a crossing guard stops cars safely so students and parents can walk across school streets without danger."
+  },
+  {
+    "question": "How does a crossing guard help the community?",
+    "option1": "plants flowers, trees, and grass and cares for parks so communities stay green and shady",
+    "option2": "sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly",
+    "option3": "stops cars safely so students and parents can walk across school streets without danger",
+    "option4": "cares for historical artifacts, fossils, and artworks and arranges educational exhibits",
+    "ans": 3,
+    "definition": "School crossing guards stand out in rain, heat, and cold so kids get to class safely."
+  },
+  {
+    "question": "Which community helper safely drives students between home and school on morning and afternoon routes?",
+    "option1": "Librarian",
+    "option2": "Tailor",
+    "option3": "Barber",
+    "option4": "School Bus Driver",
+    "ans": 4,
+    "definition": "School Bus Drivers work at the driver's seat of a yellow school bus. Yellow school buses have extra flashing red lights and swing-out STOP arms to halt traffic."
+  },
+  {
+    "question": "Where does a school bus driver usually work?",
+    "option1": "the driver's seat of a yellow school bus",
+    "option2": "City Hall",
+    "option3": "the bridge of a ship at sea",
+    "option4": "a design studio and construction sites",
+    "ans": 1,
+    "definition": "A school bus driver works in the driver's seat of a yellow school bus and safely drives students between home and school on morning and afternoon routes."
+  },
+  {
+    "question": "Which set of tools does a school bus driver commonly use on the job?",
+    "option1": "a large steering wheel, wide safety mirrors, and stop-arm signal",
+    "option2": "a bright rescue buoy, whistle, and tall lookout chair",
+    "option3": "a reporter's notebook, microphone, camera, and laptop",
+    "option4": "city budgets, community meeting agendas, and local laws",
+    "ans": 1,
+    "definition": "Using a large steering wheel, wide safety mirrors, and stop-arm signal, a school bus driver safely drives students between home and school on morning and afternoon routes."
+  },
+  {
+    "question": "How does a school bus driver help the community?",
+    "option1": "leads the whole school, supports teachers and students, and makes sure school is safe and welcoming",
+    "option2": "specializes in keeping babies, children, and teenagers healthy as they grow",
+    "option3": "flies airplanes safely to carry passengers, mail, and cargo between cities and countries",
+    "option4": "safely drives students between home and school on morning and afternoon routes",
+    "ans": 4,
+    "definition": "Yellow school buses have extra flashing red lights and swing-out STOP arms to halt traffic."
+  },
+  {
+    "question": "Which community helper sorts and delivers letters, greeting cards, bills, and packages to homes and businesses?",
+    "option1": "Veterinarian",
+    "option2": "Postal Worker",
+    "option3": "Lawyer",
+    "option4": "Nurse",
+    "ans": 2,
+    "definition": "Postal Workers work at a post office and neighborhood delivery route. Postal workers travel routes on foot, bicycles, or mail trucks so important mail arrives reliably."
+  },
+  {
+    "question": "Where does a postal worker usually work?",
+    "option1": "a children's clinic or pediatric ward",
+    "option2": "engineering offices and bridge or road sites",
+    "option3": "a post office and neighborhood delivery route",
+    "option4": "a swimming pool, water park, or beach",
+    "ans": 3,
+    "definition": "A postal worker works in a post office and neighborhood delivery route and sorts and delivers letters, greeting cards, bills, and packages to homes and businesses."
+  },
+  {
+    "question": "Which set of tools does a postal worker commonly use on the job?",
+    "option1": "a stethoscope and otoscope",
+    "option2": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option3": "a mail satchel, barcode scanner, and delivery van",
+    "option4": "radar screens, binoculars, and radio headsets",
+    "ans": 3,
+    "definition": "Using a mail satchel, barcode scanner, and delivery van, a postal worker sorts and delivers letters, greeting cards, bills, and packages to homes and businesses."
+  },
+  {
+    "question": "How does a postal worker help the community?",
+    "option1": "tests people's eyesight and prescribes eyeglasses or contact lenses so they can see clearly",
+    "option2": "sorts and delivers letters, greeting cards, bills, and packages to homes and businesses",
+    "option3": "grows fruits, vegetables, grains, and raises livestock to provide food for communities",
+    "option4": "builds sturdy walls, chimneys, sidewalks, and stone paths using bricks, blocks, or stone",
+    "ans": 2,
+    "definition": "Postal workers travel routes on foot, bicycles, or mail trucks so important mail arrives reliably."
+  },
+  {
+    "question": "Which community helper grows fruits, vegetables, grains, and raises livestock to provide food for communities?",
+    "option1": "Baker",
+    "option2": "Judge",
+    "option3": "Air Traffic Controller",
+    "option4": "Farmer",
+    "ans": 4,
+    "definition": "Farmers work at a farm with fields, barns, or orchards. Without hardworking farmers, grocery stores wouldn't have fresh apples, bread wheat, or milk."
+  },
+  {
+    "question": "Where does a farmer usually work?",
+    "option1": "the driver's seat of a yellow school bus",
+    "option2": "buildings, power panels, and construction sites",
+    "option3": "a farm with fields, barns, or orchards",
+    "option4": "a dental clinic",
+    "ans": 3,
+    "definition": "A farmer works in a farm with fields, barns, or orchards and grows fruits, vegetables, grains, and raises livestock to provide food for communities."
+  },
+  {
+    "question": "Which set of tools does a farmer commonly use on the job?",
+    "option1": "a book barcode scanner, catalog computer, and rolling book cart",
+    "option2": "a tractor, plow, irrigation pipes, and seed planter",
+    "option3": "a pipe wrench, plunger, snake auger, and pipe cutter",
+    "option4": "an eye chart and lens testing machine (phoropter)",
+    "ans": 2,
+    "definition": "Using a tractor, plow, irrigation pipes, and seed planter, a farmer grows fruits, vegetables, grains, and raises livestock to provide food for communities."
+  },
+  {
+    "question": "How does a farmer help the community?",
+    "option1": "checks teeth and gums, cleans away plaque, and fixes cavities so smiles stay healthy",
+    "option2": "cares for historical artifacts, fossils, and artworks and arranges educational exhibits",
+    "option3": "designs safe, sturdy, and creative buildings like homes, schools, libraries, and bridges",
+    "option4": "grows fruits, vegetables, grains, and raises livestock to provide food for communities",
+    "ans": 4,
+    "definition": "Without hardworking farmers, grocery stores wouldn't have fresh apples, bread wheat, or milk."
+  },
+  {
+    "question": "Which community helper wakes up early to mix, knead, and bake fresh bread, rolls, muffins, and birthday cakes?",
+    "option1": "Painter",
+    "option2": "Air Traffic Controller",
+    "option3": "Baker",
+    "option4": "Meteorologist",
+    "ans": 3,
+    "definition": "Bakers work at a bakery. Bakers carefully measure flour, yeast, and oven temperatures so loaves rise fluffy and golden."
+  },
+  {
+    "question": "Where does a baker usually work?",
+    "option1": "an ambulance responding to emergencies",
+    "option2": "parks, botanical gardens, and neighborhood yards",
+    "option3": "a restaurant or hotel kitchen",
+    "option4": "a bakery",
+    "ans": 4,
+    "definition": "A baker works in a bakery and wakes up early to mix, knead, and bake fresh bread, rolls, muffins, and birthday cakes."
+  },
+  {
+    "question": "Which set of tools does a baker commonly use on the job?",
+    "option1": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option2": "an animal stethoscope, pet scale, and microchip scanner",
+    "option3": "a large bread oven, rolling pin, dough mixer, and baking trays",
+    "option4": "legal case files, law books, and evidence documents",
+    "ans": 3,
+    "definition": "Using a large bread oven, rolling pin, dough mixer, and baking trays, a baker wakes up early to mix, knead, and bake fresh bread, rolls, muffins, and birthday cakes."
+  },
+  {
+    "question": "How does a baker help the community?",
+    "option1": "explains laws to people and speaks up to defend their legal rights fairly in court",
+    "option2": "cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy",
+    "option3": "wakes up early to mix, knead, and bake fresh bread, rolls, muffins, and birthday cakes",
+    "option4": "cuts, trims, and styles people's hair neatly using clean, sanitized tools",
+    "ans": 3,
+    "definition": "Bakers carefully measure flour, yeast, and oven temperatures so loaves rise fluffy and golden."
+  },
+  {
+    "question": "Which community helper plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized?",
+    "option1": "Barber",
+    "option2": "Chef",
+    "option3": "Judge",
+    "option4": "Optometrist",
+    "ans": 2,
+    "definition": "Chefs work at a restaurant or hotel kitchen. Chefs often wear tall white hats and aprons while leading kitchen teams."
+  },
+  {
+    "question": "Where does a chef usually work?",
+    "option1": "a restaurant or hotel kitchen",
+    "option2": "a weather station or TV news studio",
+    "option3": "homes, schools, and buildings with water pipes",
+    "option4": "engineering offices and bridge or road sites",
+    "ans": 1,
+    "definition": "A chef works in a restaurant or hotel kitchen and plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized."
+  },
+  {
+    "question": "Which set of tools does a chef commonly use on the job?",
+    "option1": "binoculars, trail maps, first-aid pack, and ranger radio",
+    "option2": "a child-sized stethoscope, growth chart, and reflex hammer",
+    "option3": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option4": "a stethoscope and otoscope",
+    "ans": 3,
+    "definition": "Using chef's knives, stainless steel pans, ladles, and tasting spoons, a chef plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized."
+  },
+  {
+    "question": "How does a chef help the community?",
+    "option1": "collects household trash and recyclables so cities stay clean, fresh, and healthy",
+    "option2": "cares for historical artifacts, fossils, and artworks and arranges educational exhibits",
+    "option3": "plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized",
+    "option4": "orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families",
+    "ans": 3,
+    "definition": "Chefs often wear tall white hats and aprons while leading kitchen teams."
+  },
+  {
+    "question": "Which community helper collects household trash and recyclables so cities stay clean, fresh, and healthy?",
+    "option1": "Sanitation Worker",
+    "option2": "Optometrist",
+    "option3": "Pilot",
+    "option4": "Auto Mechanic",
+    "ans": 1,
+    "definition": "Sanitation Workers work at neighborhood streets on a collection route. Sanitation workers protect public health by preventing litter and pests from piling up."
+  },
+  {
+    "question": "Where does a sanitation worker usually work?",
+    "option1": "neighborhood streets on a collection route",
+    "option2": "building and wall construction sites",
+    "option3": "a museum",
+    "option4": "a public or school library",
+    "ans": 1,
+    "definition": "A sanitation worker works in neighborhood streets on a collection route and collects household trash and recyclables so cities stay clean, fresh, and healthy."
+  },
+  {
+    "question": "Which set of tools does a sanitation worker commonly use on the job?",
+    "option1": "legal case files, law books, and evidence documents",
+    "option2": "a garbage or recycling truck, heavy gloves, and hydraulic lift",
+    "option3": "a hammer, wood saw, tape measure, and level",
+    "option4": "a small dental mirror, explorer, and tooth polisher",
+    "ans": 2,
+    "definition": "Using a garbage or recycling truck, heavy gloves, and hydraulic lift, a sanitation worker collects household trash and recyclables so cities stay clean, fresh, and healthy."
+  },
+  {
+    "question": "How does a sanitation worker help the community?",
+    "option1": "coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms",
+    "option2": "collects household trash and recyclables so cities stay clean, fresh, and healthy",
+    "option3": "orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families",
+    "option4": "designs and oversees safe roads, bridges, dams, tunnels, and clean water systems",
+    "ans": 2,
+    "definition": "Sanitation workers protect public health by preventing litter and pests from piling up."
+  },
+  {
+    "question": "Which community helper installs and repairs water pipes, sinks, faucets, toilets, and drains?",
+    "option1": "Crossing Guard",
+    "option2": "Tailor",
+    "option3": "Plumber",
+    "option4": "Carpenter",
+    "ans": 3,
+    "definition": "Plumbers work at homes, schools, and buildings with water pipes. Plumbers make sure clean drinking water flows into taps and wastewater drains away cleanly."
+  },
+  {
+    "question": "Where does a plumber usually work?",
+    "option1": "a woodworking workshop or building site",
+    "option2": "homes, schools, and buildings with water pipes",
+    "option3": "a farm with fields, barns, or orchards",
+    "option4": "a school classroom",
+    "ans": 2,
+    "definition": "A plumber works in homes, schools, and buildings with water pipes and installs and repairs water pipes, sinks, faucets, toilets, and drains."
+  },
+  {
+    "question": "Which set of tools does a plumber commonly use on the job?",
+    "option1": "a whiteboard, lesson plans, books, and markers",
+    "option2": "a pipe wrench, plunger, snake auger, and pipe cutter",
+    "option3": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option4": "a sewing machine, fabric shears, measuring tape, and thimble",
+    "ans": 2,
+    "definition": "Using a pipe wrench, plunger, snake auger, and pipe cutter, a plumber installs and repairs water pipes, sinks, faucets, toilets, and drains."
+  },
+  {
+    "question": "How does a plumber help the community?",
+    "option1": "safely drives students between home and school on morning and afternoon routes",
+    "option2": "guides pilots safely during takeoffs, landings, and skies around busy airports",
+    "option3": "installs and repairs water pipes, sinks, faucets, toilets, and drains",
+    "option4": "gives urgent life-saving medical care at the scene of accidents and rushes patients to the hospital",
+    "ans": 3,
+    "definition": "Plumbers make sure clean drinking water flows into taps and wastewater drains away cleanly."
+  },
+  {
+    "question": "Which community helper safely installs and repairs electrical wiring, outlets, lights, and circuit breakers?",
+    "option1": "Mayor",
+    "option2": "Electrician",
+    "option3": "Crossing Guard",
+    "option4": "Meteorologist",
+    "ans": 2,
+    "definition": "Electricians work at buildings, power panels, and construction sites. Electricians follow strict safety rules and wear insulated gear so electricity works safely."
+  },
+  {
+    "question": "Where does a electrician usually work?",
+    "option1": "the driver's seat of a yellow school bus",
+    "option2": "a newsroom and community events",
+    "option3": "schools, offices, and community centers",
+    "option4": "buildings, power panels, and construction sites",
+    "ans": 4,
+    "definition": "A electrician works in buildings, power panels, and construction sites and safely installs and repairs electrical wiring, outlets, lights, and circuit breakers."
+  },
+  {
+    "question": "Which set of tools does a electrician commonly use on the job?",
+    "option1": "insulated screwdrivers, wire strippers, and a voltage tester",
+    "option2": "a child-sized stethoscope, growth chart, and reflex hammer",
+    "option3": "a stethoscope and otoscope",
+    "option4": "a socket wrench set, hydraulic car lift, and diagnostic computer",
+    "ans": 1,
+    "definition": "Using insulated screwdrivers, wire strippers, and a voltage tester, a electrician safely installs and repairs electrical wiring, outlets, lights, and circuit breakers."
+  },
+  {
+    "question": "How does a electrician help the community?",
+    "option1": "studies clouds, wind, and temperature to forecast daily weather and warn about big storms",
+    "option2": "listens fairly to both sides in court and makes sure laws are followed justly",
+    "option3": "safely installs and repairs electrical wiring, outlets, lights, and circuit breakers",
+    "option4": "wakes up early to mix, knead, and bake fresh bread, rolls, muffins, and birthday cakes",
+    "ans": 3,
+    "definition": "Electricians follow strict safety rules and wear insulated gear so electricity works safely."
+  },
+  {
+    "question": "Which community helper measures, cuts, and builds wooden house frames, roofs, cabinets, doors, and furniture?",
+    "option1": "Firefighter",
+    "option2": "Plumber",
+    "option3": "Carpenter",
+    "option4": "Lifeguard",
+    "ans": 3,
+    "definition": "Carpenters work at a woodworking workshop or building site. Carpenters follow the motto 'Measure twice, cut once' so every board fits tightly."
+  },
+  {
+    "question": "Where does a carpenter usually work?",
+    "option1": "houses, schools, and commercial buildings",
+    "option2": "building and wall construction sites",
+    "option3": "a woodworking workshop or building site",
+    "option4": "a barbershop or hair salon",
+    "ans": 3,
+    "definition": "A carpenter works in a woodworking workshop or building site and measures, cuts, and builds wooden house frames, roofs, cabinets, doors, and furniture."
+  },
+  {
+    "question": "Which set of tools does a carpenter commonly use on the job?",
+    "option1": "insulated screwdrivers, wire strippers, and a voltage tester",
+    "option2": "a hammer, wood saw, tape measure, and level",
+    "option3": "a garbage or recycling truck, heavy gloves, and hydraulic lift",
+    "option4": "an animal stethoscope, pet scale, and microchip scanner",
+    "ans": 2,
+    "definition": "Using a hammer, wood saw, tape measure, and level, a carpenter measures, cuts, and builds wooden house frames, roofs, cabinets, doors, and furniture."
+  },
+  {
+    "question": "How does a carpenter help the community?",
+    "option1": "measures, cuts, and builds wooden house frames, roofs, cabinets, doors, and furniture",
+    "option2": "cuts, trims, and styles people's hair neatly using clean, sanitized tools",
+    "option3": "sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly",
+    "option4": "installs and repairs water pipes, sinks, faucets, toilets, and drains",
+    "ans": 1,
+    "definition": "Carpenters follow the motto 'Measure twice, cut once' so every board fits tightly."
+  },
+  {
+    "question": "Which community helper designs safe, sturdy, and creative buildings like homes, schools, libraries, and bridges?",
+    "option1": "Architect",
+    "option2": "Civil Engineer",
+    "option3": "Dentist",
+    "option4": "Baker",
+    "ans": 1,
+    "definition": "Architects work at a design studio and construction sites. Architects plan where windows, stairs, and emergency exits go before builders even dig the foundation."
+  },
+  {
+    "question": "Where does a architect usually work?",
+    "option1": "a design studio and construction sites",
+    "option2": "a busy crosswalk near a school",
+    "option3": "a public or school library",
+    "option4": "a school main office and hallways",
+    "ans": 1,
+    "definition": "A architect works in a design studio and construction sites and designs safe, sturdy, and creative buildings like homes, schools, libraries, and bridges."
+  },
+  {
+    "question": "Which set of tools does a architect commonly use on the job?",
+    "option1": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option2": "a trowel, watering can, pruning shears, and wheelbarrow",
+    "option3": "a pointed trowel, spirit level, bricks, and mortar",
+    "option4": "blueprints, CAD design software, and scale rulers",
+    "ans": 4,
+    "definition": "Using blueprints, CAD design software, and scale rulers, a architect designs safe, sturdy, and creative buildings like homes, schools, libraries, and bridges."
+  },
+  {
+    "question": "How does a architect help the community?",
+    "option1": "interviews people, checks facts carefully, and reports true local and world news",
+    "option2": "designs safe, sturdy, and creative buildings like homes, schools, libraries, and bridges",
+    "option3": "sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly",
+    "option4": "commands the ship's crew, plans safe ocean routes, and navigates vessels into harbor",
+    "ans": 2,
+    "definition": "Architects plan where windows, stairs, and emergency exits go before builders even dig the foundation."
+  },
+  {
+    "question": "Which community helper inspects, fixes, and tunes car engines, brakes, and tires so vehicles run safely?",
+    "option1": "Chef",
+    "option2": "Paramedic",
+    "option3": "Nurse",
+    "option4": "Auto Mechanic",
+    "ans": 4,
+    "definition": "Auto Mechanics work at an auto repair garage. Mechanics check oil, brake pads, and batteries to prevent breakdowns on the road."
+  },
+  {
+    "question": "Where does a auto mechanic usually work?",
+    "option1": "parks, botanical gardens, and neighborhood yards",
+    "option2": "an auto repair garage",
+    "option3": "an eye clinic or optical shop",
+    "option4": "an airport control tower",
+    "ans": 2,
+    "definition": "A auto mechanic works in an auto repair garage and inspects, fixes, and tunes car engines, brakes, and tires so vehicles run safely."
+  },
+  {
+    "question": "Which set of tools does a auto mechanic commonly use on the job?",
+    "option1": "a socket wrench set, hydraulic car lift, and diagnostic computer",
+    "option2": "a wooden gavel, law books, and judicial robe",
+    "option3": "binoculars, trail maps, first-aid pack, and ranger radio",
+    "option4": "a fire hose, axe, ladder, and breathing air tank",
+    "ans": 1,
+    "definition": "Using a socket wrench set, hydraulic car lift, and diagnostic computer, a auto mechanic inspects, fixes, and tunes car engines, brakes, and tires so vehicles run safely."
+  },
+  {
+    "question": "How does a auto mechanic help the community?",
+    "option1": "cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy",
+    "option2": "inspects, fixes, and tunes car engines, brakes, and tires so vehicles run safely",
+    "option3": "safely drives students between home and school on morning and afternoon routes",
+    "option4": "orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families",
+    "ans": 2,
+    "definition": "Mechanics check oil, brake pads, and batteries to prevent breakdowns on the road."
+  },
+  {
+    "question": "Which community helper flies airplanes safely to carry passengers, mail, and cargo between cities and countries?",
+    "option1": "Pilot",
+    "option2": "Plumber",
+    "option3": "Pediatrician",
+    "option4": "Tailor",
+    "ans": 1,
+    "definition": "Pilots work at an airplane cockpit. Airline pilots check weather reports and complete a thorough safety checklist before every takeoff."
+  },
+  {
+    "question": "Where does a pilot usually work?",
+    "option1": "an ambulance responding to emergencies",
+    "option2": "an airplane cockpit",
+    "option3": "a bakery",
+    "option4": "a passenger or freight train",
+    "ans": 2,
+    "definition": "A pilot works in an airplane cockpit and flies airplanes safely to carry passengers, mail, and cargo between cities and countries."
+  },
+  {
+    "question": "Which set of tools does a pilot commonly use on the job?",
+    "option1": "a pointed trowel, spirit level, bricks, and mortar",
+    "option2": "flight controls, altimeter, radar screen, and headset",
+    "option3": "radar screens, binoculars, and radio headsets",
+    "option4": "a small dental mirror, explorer, and tooth polisher",
+    "ans": 2,
+    "definition": "Using flight controls, altimeter, radar screen, and headset, a pilot flies airplanes safely to carry passengers, mail, and cargo between cities and countries."
+  },
+  {
+    "question": "How does a pilot help the community?",
+    "option1": "checks teeth and gums, cleans away plaque, and fixes cavities so smiles stay healthy",
+    "option2": "wakes up early to mix, knead, and bake fresh bread, rolls, muffins, and birthday cakes",
+    "option3": "flies airplanes safely to carry passengers, mail, and cargo between cities and countries",
+    "option4": "specializes in keeping babies, children, and teenagers healthy as they grow",
+    "ans": 3,
+    "definition": "Airline pilots check weather reports and complete a thorough safety checklist before every takeoff."
+  },
+  {
+    "question": "Which community helper guides pilots safely during takeoffs, landings, and skies around busy airports?",
+    "option1": "Barber",
+    "option2": "Air Traffic Controller",
+    "option3": "Grocer",
+    "option4": "Plumber",
+    "ans": 2,
+    "definition": "Air Traffic Controllers work at an airport control tower. Air traffic controllers keep airplanes safely spaced apart like invisible sky traffic guards."
+  },
+  {
+    "question": "Where does a air traffic controller usually work?",
+    "option1": "an airplane cockpit",
+    "option2": "a sewing or tailoring shop",
+    "option3": "an airport control tower",
+    "option4": "a national park, forest, or nature reserve",
+    "ans": 3,
+    "definition": "A air traffic controller works in an airport control tower and guides pilots safely during takeoffs, landings, and skies around busy airports."
+  },
+  {
+    "question": "Which set of tools does a air traffic controller commonly use on the job?",
+    "option1": "radar screens, binoculars, and radio headsets",
+    "option2": "a ticket puncher, timetable, and train communication radio",
+    "option3": "a prescription counter, pill counting tray, and medicine labels",
+    "option4": "white cotton gloves, exhibit labels, and display cases",
+    "ans": 1,
+    "definition": "Using radar screens, binoculars, and radio headsets, a air traffic controller guides pilots safely during takeoffs, landings, and skies around busy airports."
+  },
+  {
+    "question": "How does a air traffic controller help the community?",
+    "option1": "guides pilots safely during takeoffs, landings, and skies around busy airports",
+    "option2": "grows fruits, vegetables, grains, and raises livestock to provide food for communities",
+    "option3": "cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy",
+    "option4": "flies airplanes safely to carry passengers, mail, and cargo between cities and countries",
+    "ans": 1,
+    "definition": "Air traffic controllers keep airplanes safely spaced apart like invisible sky traffic guards."
+  },
+  {
+    "question": "Which community helper checks passenger tickets, announces station stops, and coordinates train safety with the engineer?",
+    "option1": "Train Conductor",
+    "option2": "Lifeguard",
+    "option3": "Air Traffic Controller",
+    "option4": "Civil Engineer",
+    "ans": 1,
+    "definition": "Train Conductors work at a passenger or freight train. While the locomotive engineer drives the train, the conductor oversees passengers and schedule safety."
+  },
+  {
+    "question": "Where does a train conductor usually work?",
+    "option1": "a passenger or freight train",
+    "option2": "parks, botanical gardens, and neighborhood yards",
+    "option3": "a busy crosswalk near a school",
+    "option4": "a law office and courtroom",
+    "ans": 1,
+    "definition": "A train conductor works in a passenger or freight train and checks passenger tickets, announces station stops, and coordinates train safety with the engineer."
+  },
+  {
+    "question": "Which set of tools does a train conductor commonly use on the job?",
+    "option1": "nautical charts, ship radar, compass, and marine radio",
+    "option2": "city budgets, community meeting agendas, and local laws",
+    "option3": "a ticket puncher, timetable, and train communication radio",
+    "option4": "flight controls, altimeter, radar screen, and headset",
+    "ans": 3,
+    "definition": "Using a ticket puncher, timetable, and train communication radio, a train conductor checks passenger tickets, announces station stops, and coordinates train safety with the engineer."
+  },
+  {
+    "question": "How does a train conductor help the community?",
+    "option1": "enforces laws, helps lost children, directs traffic in emergencies, and keeps communities safe",
+    "option2": "checks passenger tickets, announces station stops, and coordinates train safety with the engineer",
+    "option3": "grows fruits, vegetables, grains, and raises livestock to provide food for communities",
+    "option4": "installs and repairs water pipes, sinks, faucets, toilets, and drains",
+    "ans": 2,
+    "definition": "While the locomotive engineer drives the train, the conductor oversees passengers and schedule safety."
+  },
+  {
+    "question": "Which community helper commands the ship's crew, plans safe ocean routes, and navigates vessels into harbor?",
+    "option1": "Ship Captain",
+    "option2": "Pharmacist",
+    "option3": "Park Ranger",
+    "option4": "Tailor",
+    "ans": 1,
+    "definition": "Ship Captains work at the bridge of a ship at sea. Ship captains watch weather forecasts, ocean currents, and lighthouses to protect cargo and passengers."
+  },
+  {
+    "question": "Where does a ship captain usually work?",
+    "option1": "a law office and courtroom",
+    "option2": "an airport control tower",
+    "option3": "a national park, forest, or nature reserve",
+    "option4": "the bridge of a ship at sea",
+    "ans": 4,
+    "definition": "A ship captain works in the bridge of a ship at sea and commands the ship's crew, plans safe ocean routes, and navigates vessels into harbor."
+  },
+  {
+    "question": "Which set of tools does a ship captain commonly use on the job?",
+    "option1": "nautical charts, ship radar, compass, and marine radio",
+    "option2": "a pipe wrench, plunger, snake auger, and pipe cutter",
+    "option3": "surveying instruments, calculators, and structural plans",
+    "option4": "a hammer, wood saw, tape measure, and level",
+    "ans": 1,
+    "definition": "Using nautical charts, ship radar, compass, and marine radio, a ship captain commands the ship's crew, plans safe ocean routes, and navigates vessels into harbor."
+  },
+  {
+    "question": "How does a ship captain help the community?",
+    "option1": "commands the ship's crew, plans safe ocean routes, and navigates vessels into harbor",
+    "option2": "orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families",
+    "option3": "coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms",
+    "option4": "guides pilots safely during takeoffs, landings, and skies around busy airports",
+    "ans": 1,
+    "definition": "Ship captains watch weather forecasts, ocean currents, and lighthouses to protect cargo and passengers."
+  },
+  {
+    "question": "Which community helper listens fairly to both sides in court and makes sure laws are followed justly?",
+    "option1": "Lifeguard",
+    "option2": "Judge",
+    "option3": "Pilot",
+    "option4": "Police Officer",
+    "ans": 2,
+    "definition": "Judges work at a courtroom. Judges tap a gavel to call court to order and wear robes as a symbol of fairness."
+  },
+  {
+    "question": "Where does a judge usually work?",
+    "option1": "a courtroom",
+    "option2": "a weather station or TV news studio",
+    "option3": "a fire station",
+    "option4": "an animal hospital or vet clinic",
+    "ans": 1,
+    "definition": "A judge works in a courtroom and listens fairly to both sides in court and makes sure laws are followed justly."
+  },
+  {
+    "question": "Which set of tools does a judge commonly use on the job?",
+    "option1": "a socket wrench set, hydraulic car lift, and diagnostic computer",
+    "option2": "a wooden gavel, law books, and judicial robe",
+    "option3": "blueprints, CAD design software, and scale rulers",
+    "option4": "a hammer, wood saw, tape measure, and level",
+    "ans": 2,
+    "definition": "Using a wooden gavel, law books, and judicial robe, a judge listens fairly to both sides in court and makes sure laws are followed justly."
+  },
+  {
+    "question": "How does a judge help the community?",
+    "option1": "coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms",
+    "option2": "safely drives students between home and school on morning and afternoon routes",
+    "option3": "plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized",
+    "option4": "listens fairly to both sides in court and makes sure laws are followed justly",
+    "ans": 4,
+    "definition": "Judges tap a gavel to call court to order and wear robes as a symbol of fairness."
+  },
+  {
+    "question": "Which community helper explains laws to people and speaks up to defend their legal rights fairly in court?",
+    "option1": "Meteorologist",
+    "option2": "Lawyer",
+    "option3": "Firefighter",
+    "option4": "Baker",
+    "ans": 2,
+    "definition": "Lawyers work at a law office and courtroom. Lawyers help families, businesses, and citizens solve disagreements peacefully under the law."
+  },
+  {
+    "question": "Where does a lawyer usually work?",
+    "option1": "a law office and courtroom",
+    "option2": "a restaurant or hotel kitchen",
+    "option3": "a newsroom and community events",
+    "option4": "a busy crosswalk near a school",
+    "ans": 1,
+    "definition": "A lawyer works in a law office and courtroom and explains laws to people and speaks up to defend their legal rights fairly in court."
+  },
+  {
+    "question": "Which set of tools does a lawyer commonly use on the job?",
+    "option1": "an eye chart and lens testing machine (phoropter)",
+    "option2": "a stretcher, oxygen mask, and defibrillator",
+    "option3": "a child-sized stethoscope, growth chart, and reflex hammer",
+    "option4": "legal case files, law books, and evidence documents",
+    "ans": 4,
+    "definition": "Using legal case files, law books, and evidence documents, a lawyer explains laws to people and speaks up to defend their legal rights fairly in court."
+  },
+  {
+    "question": "How does a lawyer help the community?",
+    "option1": "plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized",
+    "option2": "safely installs and repairs electrical wiring, outlets, lights, and circuit breakers",
+    "option3": "coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms",
+    "option4": "explains laws to people and speaks up to defend their legal rights fairly in court",
+    "ans": 4,
+    "definition": "Lawyers help families, businesses, and citizens solve disagreements peacefully under the law."
+  },
+  {
+    "question": "Which community helper studies clouds, wind, and temperature to forecast daily weather and warn about big storms?",
+    "option1": "Painter",
+    "option2": "Meteorologist",
+    "option3": "Architect",
+    "option4": "Baker",
+    "ans": 2,
+    "definition": "Meteorologists work at a weather station or TV news studio. Meteorologists give early warnings for hurricanes, floods, and blizzards so families stay safe."
+  },
+  {
+    "question": "Where does a meteorologist usually work?",
+    "option1": "the driver's seat of a yellow school bus",
+    "option2": "parks, botanical gardens, and neighborhood yards",
+    "option3": "a weather station or TV news studio",
+    "option4": "homes, schools, and buildings with water pipes",
+    "ans": 3,
+    "definition": "A meteorologist works in a weather station or TV news studio and studies clouds, wind, and temperature to forecast daily weather and warn about big storms."
+  },
+  {
+    "question": "Which set of tools does a meteorologist commonly use on the job?",
+    "option1": "chef's knives, stainless steel pans, ladles, and tasting spoons",
+    "option2": "binoculars, trail maps, first-aid pack, and ranger radio",
+    "option3": "weather satellites, Doppler radar, barometers, and anemometers",
+    "option4": "a trowel, watering can, pruning shears, and wheelbarrow",
+    "ans": 3,
+    "definition": "Using weather satellites, Doppler radar, barometers, and anemometers, a meteorologist studies clouds, wind, and temperature to forecast daily weather and warn about big storms."
+  },
+  {
+    "question": "How does a meteorologist help the community?",
+    "option1": "stops cars safely so students and parents can walk across school streets without danger",
+    "option2": "studies clouds, wind, and temperature to forecast daily weather and warn about big storms",
+    "option3": "protects wildlife and forests, maintains hiking trails, and teaches visitors nature safety",
+    "option4": "cares for historical artifacts, fossils, and artworks and arranges educational exhibits",
+    "ans": 2,
+    "definition": "Meteorologists give early warnings for hurricanes, floods, and blizzards so families stay safe."
+  },
+  {
+    "question": "Which community helper interviews people, checks facts carefully, and reports true local and world news?",
+    "option1": "Gardener",
+    "option2": "Journalist",
+    "option3": "Electrician",
+    "option4": "Baker",
+    "ans": 2,
+    "definition": "Journalists work at a newsroom and community events. Good journalists ask Who, What, When, Where, Why, and How to share accurate stories."
+  },
+  {
+    "question": "Where does a journalist usually work?",
+    "option1": "a newsroom and community events",
+    "option2": "the driver's seat of a yellow school bus",
+    "option3": "an airplane cockpit",
+    "option4": "schools, offices, and community centers",
+    "ans": 1,
+    "definition": "A journalist works in a newsroom and community events and interviews people, checks facts carefully, and reports true local and world news."
+  },
+  {
+    "question": "Which set of tools does a journalist commonly use on the job?",
+    "option1": "a child-sized stethoscope, growth chart, and reflex hammer",
+    "option2": "a blood pressure cuff, thermometer, and bandages",
+    "option3": "a reporter's notebook, microphone, camera, and laptop",
+    "option4": "flight controls, altimeter, radar screen, and headset",
+    "ans": 3,
+    "definition": "Using a reporter's notebook, microphone, camera, and laptop, a journalist interviews people, checks facts carefully, and reports true local and world news."
+  },
+  {
+    "question": "How does a journalist help the community?",
+    "option1": "plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized",
+    "option2": "listens fairly to both sides in court and makes sure laws are followed justly",
+    "option3": "interviews people, checks facts carefully, and reports true local and world news",
+    "option4": "leads a town or city government and works with council members to improve parks, roads, and schools",
+    "ans": 3,
+    "definition": "Good journalists ask Who, What, When, Where, Why, and How to share accurate stories."
+  },
+  {
+    "question": "Which community helper sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly?",
+    "option1": "Civil Engineer",
+    "option2": "Tailor",
+    "option3": "Postal Worker",
+    "option4": "Meteorologist",
+    "ans": 2,
+    "definition": "Tailors work at a sewing or tailoring shop. Tailors use pins and chalk to mark hems before stitching seams cleanly."
+  },
+  {
+    "question": "Where does a tailor usually work?",
+    "option1": "a sewing or tailoring shop",
+    "option2": "homes, schools, and buildings with water pipes",
+    "option3": "a busy crosswalk near a school",
+    "option4": "a courtroom",
+    "ans": 1,
+    "definition": "A tailor works in a sewing or tailoring shop and sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly."
+  },
+  {
+    "question": "Which set of tools does a tailor commonly use on the job?",
+    "option1": "weather satellites, Doppler radar, barometers, and anemometers",
+    "option2": "a pipe wrench, plunger, snake auger, and pipe cutter",
+    "option3": "a sewing machine, fabric shears, measuring tape, and thimble",
+    "option4": "a reporter's notebook, microphone, camera, and laptop",
+    "ans": 3,
+    "definition": "Using a sewing machine, fabric shears, measuring tape, and thimble, a tailor sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly."
+  },
+  {
+    "question": "How does a tailor help the community?",
+    "option1": "sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly",
+    "option2": "designs safe, sturdy, and creative buildings like homes, schools, libraries, and bridges",
+    "option3": "inspects, fixes, and tunes car engines, brakes, and tires so vehicles run safely",
+    "option4": "guides pilots safely during takeoffs, landings, and skies around busy airports",
+    "ans": 1,
+    "definition": "Tailors use pins and chalk to mark hems before stitching seams cleanly."
+  },
+  {
+    "question": "Which community helper cuts, trims, and styles people's hair neatly using clean, sanitized tools?",
+    "option1": "Museum Curator",
+    "option2": "Barber",
+    "option3": "Librarian",
+    "option4": "Postal Worker",
+    "ans": 2,
+    "definition": "Barbers work at a barbershop or hair salon. Barbers keep scissors and combs sanitized between every customer for hygiene."
+  },
+  {
+    "question": "Where does a barber usually work?",
+    "option1": "a public or school library",
+    "option2": "a bakery",
+    "option3": "a barbershop or hair salon",
+    "option4": "parks, botanical gardens, and neighborhood yards",
+    "ans": 3,
+    "definition": "A barber works in a barbershop or hair salon and cuts, trims, and styles people's hair neatly using clean, sanitized tools."
+  },
+  {
+    "question": "Which set of tools does a barber commonly use on the job?",
+    "option1": "hair clippers, styling scissors, comb, and cape",
+    "option2": "school schedules, intercom announcements, and safety plans",
+    "option3": "a mail satchel, barcode scanner, and delivery van",
+    "option4": "a stretcher, oxygen mask, and defibrillator",
+    "ans": 1,
+    "definition": "Using hair clippers, styling scissors, comb, and cape, a barber cuts, trims, and styles people's hair neatly using clean, sanitized tools."
+  },
+  {
+    "question": "How does a barber help the community?",
+    "option1": "cuts, trims, and styles people's hair neatly using clean, sanitized tools",
+    "option2": "flies airplanes safely to carry passengers, mail, and cargo between cities and countries",
+    "option3": "measures, cuts, and builds wooden house frames, roofs, cabinets, doors, and furniture",
+    "option4": "plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized",
+    "ans": 1,
+    "definition": "Barbers keep scissors and combs sanitized between every customer for hygiene."
+  },
+  {
+    "question": "Which community helper protects wildlife and forests, maintains hiking trails, and teaches visitors nature safety?",
+    "option1": "Barber",
+    "option2": "Postal Worker",
+    "option3": "Baker",
+    "option4": "Park Ranger",
+    "ans": 4,
+    "definition": "Park Rangers work at a national park, forest, or nature reserve. Park rangers also rescue lost hikers and help stop wildfires before they spread."
+  },
+  {
+    "question": "Where does a park ranger usually work?",
+    "option1": "a courtroom",
+    "option2": "a hospital, clinic, or school health office",
+    "option3": "a national park, forest, or nature reserve",
+    "option4": "a police station and neighborhood streets",
+    "ans": 3,
+    "definition": "A park ranger works in a national park, forest, or nature reserve and protects wildlife and forests, maintains hiking trails, and teaches visitors nature safety."
+  },
+  {
+    "question": "Which set of tools does a park ranger commonly use on the job?",
+    "option1": "binoculars, trail maps, first-aid pack, and ranger radio",
+    "option2": "a prescription counter, pill counting tray, and medicine labels",
+    "option3": "blueprints, CAD design software, and scale rulers",
+    "option4": "a hammer, wood saw, tape measure, and level",
+    "ans": 1,
+    "definition": "Using binoculars, trail maps, first-aid pack, and ranger radio, a park ranger protects wildlife and forests, maintains hiking trails, and teaches visitors nature safety."
+  },
+  {
+    "question": "How does a park ranger help the community?",
+    "option1": "protects wildlife and forests, maintains hiking trails, and teaches visitors nature safety",
+    "option2": "commands the ship's crew, plans safe ocean routes, and navigates vessels into harbor",
+    "option3": "checks passenger tickets, announces station stops, and coordinates train safety with the engineer",
+    "option4": "examines sick or injured people, diagnoses illnesses, and prescribes treatment to help them heal",
+    "ans": 1,
+    "definition": "Park rangers also rescue lost hikers and help stop wildfires before they spread."
+  },
+  {
+    "question": "Which community helper plants flowers, trees, and grass and cares for parks so communities stay green and shady?",
+    "option1": "Ship Captain",
+    "option2": "Lifeguard",
+    "option3": "Gardener",
+    "option4": "Auto Mechanic",
+    "ans": 3,
+    "definition": "Gardeners work at parks, botanical gardens, and neighborhood yards. Gardeners prune dead branches and water young saplings so city trees grow strong."
+  },
+  {
+    "question": "Where does a gardener usually work?",
+    "option1": "a public or school library",
+    "option2": "houses, schools, and commercial buildings",
+    "option3": "a museum",
+    "option4": "parks, botanical gardens, and neighborhood yards",
+    "ans": 4,
+    "definition": "A gardener works in parks, botanical gardens, and neighborhood yards and plants flowers, trees, and grass and cares for parks so communities stay green and shady."
+  },
+  {
+    "question": "Which set of tools does a gardener commonly use on the job?",
+    "option1": "a stethoscope and otoscope",
+    "option2": "paintbrushes, rollers, paint trays, and drop cloths",
+    "option3": "an animal stethoscope, pet scale, and microchip scanner",
+    "option4": "a trowel, watering can, pruning shears, and wheelbarrow",
+    "ans": 4,
+    "definition": "Using a trowel, watering can, pruning shears, and wheelbarrow, a gardener plants flowers, trees, and grass and cares for parks so communities stay green and shady."
+  },
+  {
+    "question": "How does a gardener help the community?",
+    "option1": "installs and repairs water pipes, sinks, faucets, toilets, and drains",
+    "option2": "watches swimmers carefully, enforces pool rules, and rescues anyone struggling in the water",
+    "option3": "collects household trash and recyclables so cities stay clean, fresh, and healthy",
+    "option4": "plants flowers, trees, and grass and cares for parks so communities stay green and shady",
+    "ans": 4,
+    "definition": "Gardeners prune dead branches and water young saplings so city trees grow strong."
+  },
+  {
+    "question": "Which community helper builds sturdy walls, chimneys, sidewalks, and stone paths using bricks, blocks, or stone?",
+    "option1": "Chef",
+    "option2": "Journalist",
+    "option3": "Mason",
+    "option4": "Veterinarian",
+    "ans": 3,
+    "definition": "Masons work at building and wall construction sites. Masons check every row with a bubble level so brick walls stand straight and strong."
+  },
+  {
+    "question": "Where does a mason usually work?",
+    "option1": "an eye clinic or optical shop",
+    "option2": "building and wall construction sites",
+    "option3": "houses, schools, and commercial buildings",
+    "option4": "a restaurant or hotel kitchen",
+    "ans": 2,
+    "definition": "A mason works in building and wall construction sites and builds sturdy walls, chimneys, sidewalks, and stone paths using bricks, blocks, or stone."
+  },
+  {
+    "question": "Which set of tools does a mason commonly use on the job?",
+    "option1": "a stretcher, oxygen mask, and defibrillator",
+    "option2": "blueprints, CAD design software, and scale rulers",
+    "option3": "a garbage or recycling truck, heavy gloves, and hydraulic lift",
+    "option4": "a pointed trowel, spirit level, bricks, and mortar",
+    "ans": 4,
+    "definition": "Using a pointed trowel, spirit level, bricks, and mortar, a mason builds sturdy walls, chimneys, sidewalks, and stone paths using bricks, blocks, or stone."
+  },
+  {
+    "question": "How does a mason help the community?",
+    "option1": "builds sturdy walls, chimneys, sidewalks, and stone paths using bricks, blocks, or stone",
+    "option2": "leads the whole school, supports teachers and students, and makes sure school is safe and welcoming",
+    "option3": "guides pilots safely during takeoffs, landings, and skies around busy airports",
+    "option4": "wakes up early to mix, knead, and bake fresh bread, rolls, muffins, and birthday cakes",
+    "ans": 1,
+    "definition": "Masons check every row with a bubble level so brick walls stand straight and strong."
+  },
+  {
+    "question": "Which community helper coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms?",
+    "option1": "Grocer",
+    "option2": "Lawyer",
+    "option3": "Veterinarian",
+    "option4": "Painter",
+    "ans": 4,
+    "definition": "Painters work at houses, schools, and commercial buildings. House painters lay drop cloths over floors and furniture before opening paint cans."
+  },
+  {
+    "question": "Where does a painter usually work?",
+    "option1": "a barbershop or hair salon",
+    "option2": "an airport control tower",
+    "option3": "houses, schools, and commercial buildings",
+    "option4": "neighborhood streets on a collection route",
+    "ans": 3,
+    "definition": "A painter works in houses, schools, and commercial buildings and coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms."
+  },
+  {
+    "question": "Which set of tools does a painter commonly use on the job?",
+    "option1": "school schedules, intercom announcements, and safety plans",
+    "option2": "paintbrushes, rollers, paint trays, and drop cloths",
+    "option3": "weather satellites, Doppler radar, barometers, and anemometers",
+    "option4": "a pipe wrench, plunger, snake auger, and pipe cutter",
+    "ans": 2,
+    "definition": "Using paintbrushes, rollers, paint trays, and drop cloths, a painter coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms."
+  },
+  {
+    "question": "How does a painter help the community?",
+    "option1": "coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms",
+    "option2": "sews, alters, and repairs clothes so shirts, coats, and uniforms fit neatly",
+    "option3": "interviews people, checks facts carefully, and reports true local and world news",
+    "option4": "measures, cuts, and builds wooden house frames, roofs, cabinets, doors, and furniture",
+    "ans": 1,
+    "definition": "House painters lay drop cloths over floors and furniture before opening paint cans."
+  },
+  {
+    "question": "Which community helper leads a town or city government and works with council members to improve parks, roads, and schools?",
+    "option1": "Mayor",
+    "option2": "Firefighter",
+    "option3": "Train Conductor",
+    "option4": "Plumber",
+    "ans": 1,
+    "definition": "Mayors work at City Hall. Citizens elect a mayor to listen to neighborhood needs and guide city services."
+  },
+  {
+    "question": "Where does a mayor usually work?",
+    "option1": "an animal hospital or vet clinic",
+    "option2": "City Hall",
+    "option3": "a swimming pool, water park, or beach",
+    "option4": "a fire station",
+    "ans": 2,
+    "definition": "A mayor works in City Hall and leads a town or city government and works with council members to improve parks, roads, and schools."
+  },
+  {
+    "question": "Which set of tools does a mayor commonly use on the job?",
+    "option1": "a pipe wrench, plunger, snake auger, and pipe cutter",
+    "option2": "flight controls, altimeter, radar screen, and headset",
+    "option3": "city budgets, community meeting agendas, and local laws",
+    "option4": "a handheld STOP paddle, whistle, and bright reflective vest",
+    "ans": 3,
+    "definition": "Using city budgets, community meeting agendas, and local laws, a mayor leads a town or city government and works with council members to improve parks, roads, and schools."
+  },
+  {
+    "question": "How does a mayor help the community?",
+    "option1": "protects wildlife and forests, maintains hiking trails, and teaches visitors nature safety",
+    "option2": "plans menus, prepares delicious cooked meals, and keeps the kitchen clean and organized",
+    "option3": "cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy",
+    "option4": "leads a town or city government and works with council members to improve parks, roads, and schools",
+    "ans": 4,
+    "definition": "Citizens elect a mayor to listen to neighborhood needs and guide city services."
+  },
+  {
+    "question": "Which community helper designs and oversees safe roads, bridges, dams, tunnels, and clean water systems?",
+    "option1": "Pilot",
+    "option2": "Civil Engineer",
+    "option3": "Chef",
+    "option4": "Lawyer",
+    "ans": 2,
+    "definition": "Civil Engineers work at engineering offices and bridge or road sites. Civil engineers test soil and concrete strength so bridges hold heavy trucks safely."
+  },
+  {
+    "question": "Where does a civil engineer usually work?",
+    "option1": "an airport control tower",
+    "option2": "engineering offices and bridge or road sites",
+    "option3": "a school main office and hallways",
+    "option4": "a fire station",
+    "ans": 2,
+    "definition": "A civil engineer works in engineering offices and bridge or road sites and designs and oversees safe roads, bridges, dams, tunnels, and clean water systems."
+  },
+  {
+    "question": "Which set of tools does a civil engineer commonly use on the job?",
+    "option1": "a handheld STOP paddle, whistle, and bright reflective vest",
+    "option2": "a hammer, wood saw, tape measure, and level",
+    "option3": "surveying instruments, calculators, and structural plans",
+    "option4": "a sewing machine, fabric shears, measuring tape, and thimble",
+    "ans": 3,
+    "definition": "Using surveying instruments, calculators, and structural plans, a civil engineer designs and oversees safe roads, bridges, dams, tunnels, and clean water systems."
+  },
+  {
+    "question": "How does a civil engineer help the community?",
+    "option1": "safely installs and repairs electrical wiring, outlets, lights, and circuit breakers",
+    "option2": "designs and oversees safe roads, bridges, dams, tunnels, and clean water systems",
+    "option3": "measures, cuts, and builds wooden house frames, roofs, cabinets, doors, and furniture",
+    "option4": "listens fairly to both sides in court and makes sure laws are followed justly",
+    "ans": 2,
+    "definition": "Civil engineers test soil and concrete strength so bridges hold heavy trucks safely."
+  },
+  {
+    "question": "Which community helper cares for historical artifacts, fossils, and artworks and arranges educational exhibits?",
+    "option1": "Pediatrician",
+    "option2": "Veterinarian",
+    "option3": "Baker",
+    "option4": "Museum Curator",
+    "ans": 4,
+    "definition": "Museum Curators work at a museum. Curators wear special gloves when handling old paintings or artifacts so skin oils don't harm them."
+  },
+  {
+    "question": "Where does a museum curator usually work?",
+    "option1": "a hospital, clinic, or school health office",
+    "option2": "an airplane cockpit",
+    "option3": "a museum",
+    "option4": "a fire station",
+    "ans": 3,
+    "definition": "A museum curator works in a museum and cares for historical artifacts, fossils, and artworks and arranges educational exhibits."
+  },
+  {
+    "question": "Which set of tools does a museum curator commonly use on the job?",
+    "option1": "white cotton gloves, exhibit labels, and display cases",
+    "option2": "a trowel, watering can, pruning shears, and wheelbarrow",
+    "option3": "weather satellites, Doppler radar, barometers, and anemometers",
+    "option4": "a handheld STOP paddle, whistle, and bright reflective vest",
+    "ans": 1,
+    "definition": "Using white cotton gloves, exhibit labels, and display cases, a museum curator cares for historical artifacts, fossils, and artworks and arranges educational exhibits."
+  },
+  {
+    "question": "How does a museum curator help the community?",
+    "option1": "designs and oversees safe roads, bridges, dams, tunnels, and clean water systems",
+    "option2": "builds sturdy walls, chimneys, sidewalks, and stone paths using bricks, blocks, or stone",
+    "option3": "coats walls and buildings with fresh paint to protect wood and plaster and brighten rooms",
+    "option4": "cares for historical artifacts, fossils, and artworks and arranges educational exhibits",
+    "ans": 4,
+    "definition": "Curators wear special gloves when handling old paintings or artifacts so skin oils don't harm them."
+  },
+  {
+    "question": "Which community helper orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families?",
+    "option1": "Tailor",
+    "option2": "Grocer",
+    "option3": "Journalist",
+    "option4": "Painter",
+    "ans": 2,
+    "definition": "Grocers work at a grocery store or neighborhood market. Grocers store milk and meat in cold refrigerators so food stays safe and fresh."
+  },
+  {
+    "question": "Where does a grocer usually work?",
+    "option1": "a newsroom and community events",
+    "option2": "a police station and neighborhood streets",
+    "option3": "a grocery store or neighborhood market",
+    "option4": "buildings, power panels, and construction sites",
+    "ans": 3,
+    "definition": "A grocer works in a grocery store or neighborhood market and orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families."
+  },
+  {
+    "question": "Which set of tools does a grocer commonly use on the job?",
+    "option1": "a sewing machine, fabric shears, measuring tape, and thimble",
+    "option2": "an eye chart and lens testing machine (phoropter)",
+    "option3": "produce scales, shopping carts, and stocked display shelves",
+    "option4": "a fire hose, axe, ladder, and breathing air tank",
+    "ans": 3,
+    "definition": "Using produce scales, shopping carts, and stocked display shelves, a grocer orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families."
+  },
+  {
+    "question": "How does a grocer help the community?",
+    "option1": "orders fresh fruit, vegetables, dairy, and pantry foods and keeps store aisles stocked for families",
+    "option2": "explains laws to people and speaks up to defend their legal rights fairly in court",
+    "option3": "flies airplanes safely to carry passengers, mail, and cargo between cities and countries",
+    "option4": "organizes books and digital resources, runs story times, and helps readers find great books",
+    "ans": 1,
+    "definition": "Grocers store milk and meat in cold refrigerators so food stays safe and fresh."
+  },
+  {
+    "question": "Which community helper cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy?",
+    "option1": "Custodian",
+    "option2": "Civil Engineer",
+    "option3": "Doctor",
+    "option4": "Paramedic",
+    "ans": 1,
+    "definition": "Custodians work at schools, offices, and community centers. School custodians work hard before and after classes so students walk into spotless rooms."
+  },
+  {
+    "question": "Where does a custodian usually work?",
+    "option1": "the bridge of a ship at sea",
+    "option2": "an airport control tower",
+    "option3": "a design studio and construction sites",
+    "option4": "schools, offices, and community centers",
+    "ans": 4,
+    "definition": "A custodian works in schools, offices, and community centers and cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy."
+  },
+  {
+    "question": "Which set of tools does a custodian commonly use on the job?",
+    "option1": "a trowel, watering can, pruning shears, and wheelbarrow",
+    "option2": "blueprints, CAD design software, and scale rulers",
+    "option3": "a mop, broom, vacuum cleaner, and disinfectant spray",
+    "option4": "a wooden gavel, law books, and judicial robe",
+    "ans": 3,
+    "definition": "Using a mop, broom, vacuum cleaner, and disinfectant spray, a custodian cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy."
+  },
+  {
+    "question": "How does a custodian help the community?",
+    "option1": "cleans hallways, classrooms, and restrooms and fixes small repairs so buildings stay healthy",
+    "option2": "collects household trash and recyclables so cities stay clean, fresh, and healthy",
+    "option3": "specializes in keeping babies, children, and teenagers healthy as they grow",
+    "option4": "safely drives students between home and school on morning and afternoon routes",
+    "ans": 1,
+    "definition": "School custodians work hard before and after classes so students walk into spotless rooms."
+  },
+  {
+    "question": "Who should you visit if you have a painful toothache or need a cavity filled?",
+    "option1": "A tailor",
+    "option2": "A barber",
+    "option3": "A dentist",
+    "option4": "A pilot",
+    "ans": 3,
+    "definition": "Dentists examine teeth, take dental X-rays, and keep gums and teeth healthy."
+  },
+  {
+    "question": "If your kitchen sink pipe starts leaking water all over the floor, which community helper fixes it?",
+    "option1": "A baker",
+    "option2": "An optometrist",
+    "option3": "A librarian",
+    "option4": "A plumber",
+    "ans": 4,
+    "definition": "Plumbers repair leaky pipes, clogged drains, and broken faucets."
+  },
+  {
+    "question": "If the lights and wall outlets in half of your house suddenly stop working, which skilled helper checks the wiring?",
+    "option1": "A veterinarian",
+    "option2": "An electrician",
+    "option3": "A pharmacist",
+    "option4": "A carpenter",
+    "ans": 2,
+    "definition": "Electricians safely inspect wires, switches, and breaker boxes."
+  },
+  {
+    "question": "If your family dog or cat stops eating and seems sick, who helps examine your pet?",
+    "option1": "A judge",
+    "option2": "A pediatrician",
+    "option3": "A train conductor",
+    "option4": "A veterinarian",
+    "ans": 4,
+    "definition": "Veterinarians care for pets, farm animals, and wildlife."
+  },
+  {
+    "question": "If you want to find a storybook about space or borrow books for a school report, who can help you?",
+    "option1": "A mason",
+    "option2": "A firefighter",
+    "option3": "A mechanic",
+    "option4": "A librarian",
+    "ans": 4,
+    "definition": "Librarians organize books by subject and love helping kids discover new reads."
+  },
+  {
+    "question": "If a wooden bookshelf breaks or a door hinge needs new wood framing, which helper works with wood?",
+    "option1": "A chef",
+    "option2": "A carpenter",
+    "option3": "A paramedic",
+    "option4": "A meteorologist",
+    "ans": 2,
+    "definition": "Carpenters cut, sand, and join wood to build and repair furniture and homes."
+  },
+  {
+    "question": "If a car makes a strange rattling noise and the brakes squeak, who inspects and repairs it?",
+    "option1": "An auto mechanic",
+    "option2": "A barber",
+    "option3": "An architect",
+    "option4": "A grocer",
+    "ans": 1,
+    "definition": "Auto mechanics check engines, brakes, tires, and oil to keep vehicles road-safe."
+  },
+  {
+    "question": "If you need eyeglasses to see the classroom chalkboard clearly, who tests your eyes?",
+    "option1": "A sanitation worker",
+    "option2": "A dentist",
+    "option3": "A pharmacist",
+    "option4": "An optometrist",
+    "ans": 4,
+    "definition": "Optometrists check vision and fit glasses or lenses."
+  },
+  {
+    "question": "When a doctor writes a prescription for antibiotic syrup, who prepares the bottle with exact dosage instructions?",
+    "option1": "A baker",
+    "option2": "A custodian",
+    "option3": "A pilot",
+    "option4": "A pharmacist",
+    "ans": 4,
+    "definition": "Pharmacists measure medicines carefully and warn about side effects or allergies."
+  },
+  {
+    "question": "If a kitchen grease fire starts and spreads in a house, which emergency helpers arrive in a red truck?",
+    "option1": "Park rangers",
+    "option2": "Firefighters",
+    "option3": "Tailors",
+    "option4": "Postal workers",
+    "ans": 2,
+    "definition": "Firefighters arrive quickly in fire engines equipped with ladders, pumps, and hoses."
+  },
+  {
+    "question": "Who rides in an ambulance and treats injured people on the way to the hospital emergency room?",
+    "option1": "Paramedics",
+    "option2": "Journalists",
+    "option3": "Architects",
+    "option4": "Grocers",
+    "ans": 1,
+    "definition": "Paramedics carry stretchers, bandages, oxygen, and heart monitors inside ambulances."
+  },
+  {
+    "question": "Who stands near school crosswalks wearing a bright vest and holding a STOP sign so kids cross safely?",
+    "option1": "A tailor",
+    "option2": "A museum curator",
+    "option3": "A crossing guard",
+    "option4": "A ship captain",
+    "ans": 3,
+    "definition": "Crossing guards pause car traffic so children can walk safely across busy roads."
+  },
+  {
+    "question": "Which helper uses Doppler radar and weather satellites to warn towns when a big storm is coming?",
+    "option1": "A meteorologist",
+    "option2": "A dentist",
+    "option3": "A carpenter",
+    "option4": "A baker",
+    "ans": 1,
+    "definition": "Meteorologists study atmospheric pressure, wind, and clouds to make weather forecasts."
+  },
+  {
+    "question": "Who wears a white coat or apron, wakes before sunrise, and pulls warm bread loaves from hot ovens?",
+    "option1": "A baker",
+    "option2": "A plumber",
+    "option3": "A lifeguard",
+    "option4": "A judge",
+    "ans": 1,
+    "definition": "Bakers mix yeast, flour, and water to bake fresh bread, rolls, and pastries."
+  },
+  {
+    "question": "Who draws the detailed building plans (blueprints) before construction workers build a new elementary school?",
+    "option1": "An architect",
+    "option2": "A barber",
+    "option3": "A bus driver",
+    "option4": "A crossing guard",
+    "ans": 1,
+    "definition": "Architects blend safety, math, and creativity when designing buildings."
+  },
+  {
+    "question": "Who climbs into the tall chair beside a swimming pool with a whistle and red rescue tube?",
+    "option1": "A farmer",
+    "option2": "A train conductor",
+    "option3": "A lifeguard",
+    "option4": "A chef",
+    "ans": 3,
+    "definition": "Lifeguards keep constant watch over swimmers to prevent drowning accidents."
+  },
+  {
+    "question": "Who helps keep neighborhood streets free of overflowing trash bins and collects recycling?",
+    "option1": "Sanitation workers",
+    "option2": "Tailors",
+    "option3": "Optometrists",
+    "option4": "Air traffic controllers",
+    "ans": 1,
+    "definition": "Sanitation crews keep towns clean, hygienic, and free from piled-up garbage."
+  },
+  {
+    "question": "Who inspects old dinosaur fossils or historic pottery at a museum wearing protective white gloves?",
+    "option1": "A crossing guard",
+    "option2": "A plumber",
+    "option3": "A mechanic",
+    "option4": "A museum curator",
+    "ans": 4,
+    "definition": "Museum curators preserve fragile treasures from history and science."
+  },
+  {
+    "question": "Who drives the bright yellow bus with flashing stop arms to bring kids safely to school?",
+    "option1": "A ship captain",
+    "option2": "A civil engineer",
+    "option3": "A pharmacist",
+    "option4": "A school bus driver",
+    "ans": 4,
+    "definition": "School bus drivers obey strict traffic safety rules and watch carefully for kids boarding and exiting."
+  },
+  {
+    "question": "Who checks passengers' tickets aboard a train and announces upcoming stations?",
+    "option1": "A dentist",
+    "option2": "A mason",
+    "option3": "A train conductor",
+    "option4": "A park ranger",
+    "ans": 3,
+    "definition": "Conductors ensure passengers travel safely and know when to get off."
+  },
+  {
+    "question": "Who sits inside an airport control tower talking by radio to pilots before planes land?",
+    "option1": "A postal worker",
+    "option2": "An air traffic controller",
+    "option3": "A veterinarian",
+    "option4": "A grocer",
+    "ans": 2,
+    "definition": "Air traffic controllers guide dozens of airplanes safely onto runways."
+  },
+  {
+    "question": "Who helps plant seedlings, trim hedges, and keep city parks blooming with flowers?",
+    "option1": "A gardener (or landscaper)",
+    "option2": "An electrician",
+    "option3": "A judge",
+    "option4": "A paramedic",
+    "ans": 1,
+    "definition": "Gardeners care for lawns, flowerbeds, and trees in public parks and yards."
+  },
+  {
+    "question": "Who reports true local stories for newspapers, radio, or TV news after interviewing witnesses?",
+    "option1": "A carpenter",
+    "option2": "A custodian",
+    "option3": "A journalist",
+    "option4": "A baker",
+    "ans": 3,
+    "definition": "Journalists investigate facts carefully so citizens know what is happening in their community."
+  },
+  {
+    "question": "Who repairs a torn school uniform jacket or shortens pants that are too long?",
+    "option1": "A farmer",
+    "option2": "A meteorologist",
+    "option3": "A tailor",
+    "option4": "A firefighter",
+    "ans": 3,
+    "definition": "Tailors use sewing machines, pins, and thread to fit and mend clothing."
+  },
+  {
+    "question": "Who builds brick walls and stone walkways using mortar and a pointed trowel?",
+    "option1": "A librarian",
+    "option2": "A mason",
+    "option3": "A nurse",
+    "option4": "A pilot",
+    "ans": 2,
+    "definition": "Masons lay bricks evenly using string lines and bubble levels."
+  },
+  {
+    "question": "Who protects forest trails, teaches visitors not to feed bears, and watches for campfires in national parks?",
+    "option1": "A pharmacist",
+    "option2": "A park ranger",
+    "option3": "A barber",
+    "option4": "A chef",
+    "ans": 2,
+    "definition": "Park rangers care for wildlife, habitats, and park visitors."
+  },
+  {
+    "question": "Who leads a city government from City Hall and listens to residents' ideas for better neighborhoods?",
+    "option1": "A mechanic",
+    "option2": "A dentist",
+    "option3": "A lifeguard",
+    "option4": "A mayor",
+    "ans": 4,
+    "definition": "Mayors work with city councils to fund parks, libraries, roads, and fire departments."
+  },
+  {
+    "question": "Who listens calmly in a courtroom, wears a black robe, and uses a gavel to keep order?",
+    "option1": "A farmer",
+    "option2": "A postman",
+    "option3": "A judge",
+    "option4": "A painter",
+    "ans": 3,
+    "definition": "Judges apply laws fairly and treat everyone in court with respect."
+  },
+  {
+    "question": "What special number should you know how to call if you need emergency community helpers like police, fire, or ambulance?",
+    "option1": "The weather hotline",
+    "option2": "Your local emergency number (like 911, 999, or 1122)",
+    "option3": "A toy store",
+    "option4": "A pizza restaurant",
+    "ans": 2,
+    "definition": "Emergency dispatchers answer immediately and send the nearest ambulance, fire truck, or police car."
+  },
+  {
+    "question": "Why do firefighters carry heavy air tanks on their backs when entering a burning house?",
+    "option1": "To weigh down ladders",
+    "option2": "To spray paint walls",
+    "option3": "To float in swimming pools",
+    "option4": "To breathe clean oxygen safely in thick smoke",
+    "ans": 4,
+    "definition": "Smoke makes air impossible to breathe, so air tanks keep firefighters safe during rescues."
+  },
+  {
+    "question": "Why do doctors and nurses wash their hands or wear gloves before examining each patient?",
+    "option1": "Because soap smells like apples",
+    "option2": "To prevent spreading germs from one patient to another",
+    "option3": "To keep hands warm",
+    "option4": "To match their uniforms",
+    "ans": 2,
+    "definition": "Clean hands and gloves keep clinics and hospitals safe for sick people."
+  },
+  {
+    "question": "Why do construction workers, carpenters, and civil engineers wear hard hats on building sites?",
+    "option1": "Because hats hold pencils",
+    "option2": "To look taller",
+    "option3": "To protect their heads from falling tools, bricks, or bumped beams",
+    "option4": "To keep hair dry in sun",
+    "ans": 3,
+    "definition": "Hard hats, safety goggles, and steel-toed boots protect workers on construction sites."
+  },
+  {
+    "question": "What special vehicle carries sick or injured people quickly to the hospital with paramedics inside?",
+    "option1": "A garbage truck",
+    "option2": "A tractor",
+    "option3": "A school bus",
+    "option4": "An ambulance",
+    "ans": 4,
+    "definition": "Ambulances carry oxygen, stretchers, bandages, and emergency medical gear."
+  },
+  {
+    "question": "Which special dog sometimes works alongside police officers or search-and-rescue teams to find lost people?",
+    "option1": "A pet goldfish",
+    "option2": "A circus poodle",
+    "option3": "A racing greyhound",
+    "option4": "A K-9 search or police dog",
+    "ans": 4,
+    "definition": "Trained rescue dogs use their amazing sense of smell to locate missing hikers after earthquakes or storms."
+  },
+  {
+    "question": "How can kids be community helpers in their own neighborhood right now?",
+    "option1": "By ignoring neighbors",
+    "option2": "By wasting water",
+    "option3": "By picking up litter, being kind, helping elders, and following safety rules",
+    "option4": "By breaking streetlights",
+    "ans": 3,
+    "definition": "You don't need to be a grown-up to help your community every single day!"
+  },
+  {
+    "question": "Which helper uses a stethoscope to listen to your heartbeat and lungs when you have a cough?",
+    "option1": "A mason",
+    "option2": "A doctor (or nurse)",
+    "option3": "A baker",
+    "option4": "A tailor",
+    "ans": 2,
+    "definition": "Stethoscopes amplify quiet sounds inside the chest so doctors can hear breathing clearly."
+  },
+  {
+    "question": "What tool does a carpenter use to check if a shelf or wall is perfectly flat and straight?",
+    "option1": "A whistle",
+    "option2": "A spirit level (bubble level)",
+    "option3": "A thermometer",
+    "option4": "A stethoscope",
+    "ans": 2,
+    "definition": "When the tiny air bubble sits right between the center lines, the shelf is perfectly level!"
+  },
+  {
+    "question": "Which helper uses a tractor and combine harvester to grow and gather wheat for our daily bread?",
+    "option1": "A farmer",
+    "option2": "A dentist",
+    "option3": "A judge",
+    "option4": "A custodian",
+    "ans": 1,
+    "definition": "Farmers work with soil, rain, and sunlight every season to grow healthy food."
+  },
+  {
+    "question": "Who cleans and paints classrooms during summer break and repairs broken desks at school?",
+    "option1": "Optometrists",
+    "option2": "Ship captains",
+    "option3": "School custodians and maintenance workers",
+    "option4": "Pilots",
+    "ans": 3,
+    "definition": "Custodians keep schools clean, safe, and ready for students every morning."
+  },
+  {
+    "question": "Why do sanitation trucks have bright flashing lights and backup beepers?",
+    "option1": "To water lawns",
+    "option2": "So drivers and pedestrians notice the large truck stopping often along streets",
+    "option3": "To play music for kids",
+    "option4": "To signal airplanes",
+    "ans": 2,
+    "definition": "Stay well back from working garbage trucks so the driver can see you clearly."
+  },
+  {
+    "question": "Which helper works in a hospital lab or clinic using a thermometer to check if you have a fever?",
+    "option1": "A carpenter",
+    "option2": "A barber",
+    "option3": "A nurse or doctor",
+    "option4": "A grocer",
+    "ans": 3,
+    "definition": "Normal human body temperature is around 37°C (98.6°F); higher temperatures show a fever."
+  },
+  {
+    "question": "Who helps design strong bridges that carry trains and cars safely across wide rivers?",
+    "option1": "A librarian",
+    "option2": "A tailor",
+    "option3": "A baker",
+    "option4": "A civil engineer",
+    "ans": 4,
+    "definition": "Civil engineers calculate weight, wind, and water forces so bridges stand safely for decades."
+  },
+  {
+    "question": "When a mail carrier brings letters to homes, what should homeowners do if they have a pet dog?",
+    "option1": "Hide the mailbox",
+    "option2": "Leave sharp toys on steps",
+    "option3": "Keep the dog safely inside or behind a gate so the postal worker doesn't get bitten",
+    "option4": "Let the dog chase the mail truck",
+    "ans": 3,
+    "definition": "Keeping paths clear and pets indoors helps postal and delivery workers stay safe."
+  },
+  {
+    "question": "Who prepares school lunches in the cafeteria every day so hundreds of students have warm food?",
+    "option1": "Plumbers",
+    "option2": "Judges",
+    "option3": "School cafeteria cooks and chefs",
+    "option4": "Air traffic controllers",
+    "ans": 3,
+    "definition": "Cafeteria workers follow food-safety rules and plan balanced meals for students."
+  },
+  {
+    "question": "Which helper teaches people how to swim safely or coaches kids' sports teams?",
+    "option1": "A pharmacist",
+    "option2": "A mason",
+    "option3": "A postman",
+    "option4": "A swim instructor or sports coach",
+    "ans": 4,
+    "definition": "Coaches teach teamwork, rules, warm-ups, and good sportsmanship."
+  },
+  {
+    "question": "Who checks fire hydrants, smoke alarms in buildings, and inspects exits to stop fires before they start?",
+    "option1": "A grocer",
+    "option2": "A fire inspector (or firefighter)",
+    "option3": "A barber",
+    "option4": "A meteorologist",
+    "ans": 2,
+    "definition": "Fire prevention inspections keep schools, malls, and theaters safe for everyone."
+  },
+  {
+    "question": "What does a pharmacist put on every prescription medicine bottle before handing it to a family?",
+    "option1": "A library due date",
+    "option2": "A riddle",
+    "option3": "A recipe for cake",
+    "option4": "A clear label with the patient's name, medicine name, and exact dosage instructions",
+    "ans": 4,
+    "definition": "Always ask an adult to read the medicine label carefully before taking any dose."
+  },
+  {
+    "question": "Why is every community helper—from doctors to sanitation workers and farmers—important?",
+    "option1": "Because only five jobs matter",
+    "option2": "Because everyone relies on one another's skills to keep our towns healthy, fed, educated, and safe",
+    "option3": "Workers work alone without anyone else",
+    "option4": "Only office jobs help people",
+    "ans": 2,
+    "definition": "Communities thrive like a big team where every helper's work matters!"
+  },
+  {
+    "question": "If a storm knocks down tree branches across a highway, which city workers clear the road and repair power lines?",
+    "option1": "Dentists and librarians",
+    "option2": "Road crews and electrical lineworkers",
+    "option3": "Judges and tailors",
+    "option4": "Bakers and barbers",
+    "ans": 2,
+    "definition": "Lineworkers and road crews work in tough weather to restore electricity and clear streets safely."
+  },
+  {
+    "question": "Who checks your passport at an airport before you fly to another country?",
+    "option1": "A plumber",
+    "option2": "An immigration / border officer",
+    "option3": "A veterinarian",
+    "option4": "A crossing guard",
+    "ans": 2,
+    "definition": "Border officers check passports and help keep international travel orderly and safe."
+  },
+  {
+    "question": "Who helps passengers check in suitcases and board safely at an airport gate?",
+    "option1": "A judge and lawyer",
+    "option2": "A farmer and grocer",
+    "option3": "A mason and carpenter",
+    "option4": "An airline gate agent and flight attendant",
+    "ans": 4,
+    "definition": "Flight attendants also demonstrate seatbelts and oxygen masks before every flight."
+  },
+  {
+    "question": "Which helper uses a large spinning mixing drum on a truck to pour sidewalks and building foundations?",
+    "option1": "A librarian",
+    "option2": "A concrete truck driver and construction crew",
+    "option3": "An optometrist",
+    "option4": "A postal carrier",
+    "ans": 2,
+    "definition": "Concrete sets hard like rock once poured and smoothed into sidewalk forms."
+  },
+  {
+    "question": "Who visits elementary classrooms as a volunteer or staff member to help students with feelings, friendships, and worries?",
+    "option1": "A baker",
+    "option2": "A school counselor",
+    "option3": "A mechanic",
+    "option4": "A ship captain",
+    "ans": 2,
+    "definition": "School counselors listen kindly and teach kids healthy ways to solve problems and manage stress."
+  },
+  {
+    "question": "Who helps a student who is learning to speak clearly or pronounce tricky sounds?",
+    "option1": "A barber",
+    "option2": "An electrician",
+    "option3": "A speech therapist",
+    "option4": "A train conductor",
+    "ans": 3,
+    "definition": "Speech therapists use fun games and exercises to strengthen speaking skills."
+  },
+  {
+    "question": "Who measures land angles with a tripod instrument before engineers build a new road or park?",
+    "option1": "A land surveyor",
+    "option2": "A chef",
+    "option3": "A lifeguard",
+    "option4": "A pharmacist",
+    "ans": 1,
+    "definition": "Surveyors map hills, property borders, and exact elevations accurately."
+  },
+  {
+    "question": "Who drives a snowplow or street sweeper early in the morning to keep city streets safe and tidy?",
+    "option1": "A tailor",
+    "option2": "A dentist",
+    "option3": "A museum curator",
+    "option4": "A municipal public works driver",
+    "ans": 4,
+    "definition": "Public works teams plow snow, sweep leaves, and patch potholes so buses and cars roll smoothly."
+  },
+  {
+    "question": "Who rescues stray or injured animals and helps families adopt healthy pets?",
+    "option1": "An animal shelter worker",
+    "option2": "A mason",
+    "option3": "An air traffic controller",
+    "option4": "A meteorologist",
+    "ans": 1,
+    "definition": "Animal shelters feed, groom, and find loving homes for homeless dogs, cats, and rabbits."
+  },
+  {
+    "question": "Which helper checks restaurant kitchens to make sure food is stored cold and counters are spotless?",
+    "option1": "A carpenter",
+    "option2": "A pilot",
+    "option3": "A food health inspector",
+    "option4": "A crossing guard",
+    "ans": 3,
+    "definition": "Health inspectors protect restaurant diners by checking cleanliness and safe cooking temperatures."
+  },
+  {
+    "question": "Who takes X-ray pictures of a broken arm bone at the hospital so the doctor can set it properly?",
+    "option1": "A radiographer (X-ray technician)",
+    "option2": "A journalist",
+    "option3": "A grocer",
+    "option4": "A gardener",
+    "ans": 1,
+    "definition": "X-ray machines let medical teams see inside bones without hurting the patient."
+  },
+  {
+    "question": "Who helps fit a lightweight plaster or fiberglass cast onto a broken wrist?",
+    "option1": "An orthopedic technician or doctor",
+    "option2": "A barber",
+    "option3": "A postman",
+    "option4": "A baker",
+    "ans": 1,
+    "definition": "A cast holds broken bones completely still so they knit back together strongly."
+  },
+  {
+    "question": "Who helps teach deaf students or translates spoken words into Sign Language in schools and events?",
+    "option1": "An auto mechanic",
+    "option2": "A sign language interpreter",
+    "option3": "A ship captain",
+    "option4": "A plumber",
+    "ans": 2,
+    "definition": "Sign language interpreters help everyone participate equally in classrooms and shows."
+  },
+  {
+    "question": "Who operates giant cranes at a construction site or seaport to lift heavy steel beams and shipping containers?",
+    "option1": "A pediatrician",
+    "option2": "A pharmacist",
+    "option3": "A librarian",
+    "option4": "A crane operator",
+    "ans": 4,
+    "definition": "Crane operators use hand levers and signal radios to move massive loads safely."
+  },
+  {
+    "question": "Who repairs broken eyeglasses frames or adjusts nose pads so your glasses fit comfortably?",
+    "option1": "A tailor",
+    "option2": "A firefighter",
+    "option3": "An optician",
+    "option4": "A judge",
+    "ans": 3,
+    "definition": "Opticians work alongside optometrists to fit frames and lenses just right."
+  },
+  {
+    "question": "Who works aboard fishing boats or fish farms to supply healthy seafood to markets?",
+    "option1": "Crossing guards",
+    "option2": "Electricians",
+    "option3": "Architects",
+    "option4": "Fishers and aquaculture workers",
+    "ans": 4,
+    "definition": "Sustainable fishers follow catch limits so ocean fish populations stay healthy."
+  },
+  {
+    "question": "Who trains guide dogs to help blind people walk safely around sidewalks and crosswalks?",
+    "option1": "A bus driver",
+    "option2": "A meteorologist",
+    "option3": "A mason",
+    "option4": "A guide dog trainer",
+    "ans": 4,
+    "definition": "Guide dogs learn to stop at curbs, avoid overhead obstacles, and stay calm in busy crowds."
+  },
+  {
+    "question": "Who repairs flat tires and bent bicycle chains at a local bike shop?",
+    "option1": "A nurse",
+    "option2": "A bicycle mechanic",
+    "option3": "A school principal",
+    "option4": "A mayor",
+    "ans": 2,
+    "definition": "Bicycle mechanics adjust brakes, oil chains, and pump tires to the right pressure."
+  },
+  {
+    "question": "Who helps families find safe homes to rent or buy in a neighborhood?",
+    "option1": "A real estate agent",
+    "option2": "A veterinarian",
+    "option3": "A baker",
+    "option4": "A lifeguard",
+    "ans": 1,
+    "definition": "Real estate agents show houses and explain neighborhood schools and parks to newcomers."
+  },
+  {
+    "question": "Who plays music on stage or teaches children piano, violin, or drums in the community?",
+    "option1": "A border officer",
+    "option2": "A sanitation worker",
+    "option3": "A musician and music teacher",
+    "option4": "A plumber",
+    "ans": 3,
+    "definition": "Music teachers bring joy, rhythm, and creativity to schools and community concerts."
+  },
+  {
+    "question": "Who photographs school picture day, weddings, and community celebrations?",
+    "option1": "A civil engineer",
+    "option2": "A photographer",
+    "option3": "A dentist",
+    "option4": "A train conductor",
+    "ans": 2,
+    "definition": "Photographers capture special memories with cameras, lighting, and framing."
+  },
+  {
+    "question": "Who repairs shoes—fixing worn soles, heels, and zippers so boots last longer?",
+    "option1": "A lifeguard",
+    "option2": "A pharmacist",
+    "option3": "A cobbler (shoemaker)",
+    "option4": "A pilot",
+    "ans": 3,
+    "definition": "Fixing worn shoes with a cobbler saves money and cuts down on waste!"
+  },
+  {
+    "question": "Who keeps track of books, supplies, and money fairly for a school or local business?",
+    "option1": "A chef",
+    "option2": "A gardener",
+    "option3": "An accountant or bookkeeper",
+    "option4": "A firefighter",
+    "ans": 3,
+    "definition": "Accountants use careful math so schools, hospitals, and stores pay workers and bills on time."
+  },
+  {
+    "question": "Who answers 911 or emergency calls calmly on a headset and sends police, fire, or ambulances right away?",
+    "option1": "A museum curator",
+    "option2": "A tailor",
+    "option3": "An emergency dispatcher",
+    "option4": "A barber",
+    "ans": 3,
+    "definition": "Dispatchers ask for your address first so help starts driving even while you keep talking."
+  },
+  {
+    "question": "Who tests drinking water at a treatment plant so tap water is clean and safe for every home?",
+    "option1": "A painter",
+    "option2": "A crossing guard",
+    "option3": "A mechanic",
+    "option4": "A water treatment specialist",
+    "ans": 4,
+    "definition": "Water plant workers filter and test tap water around the clock."
+  },
+  {
+    "question": "Who installs solar panels on rooftops to turn sunlight into clean electricity for homes and schools?",
+    "option1": "A librarian",
+    "option2": "A judge",
+    "option3": "A solar technician",
+    "option4": "A dentist",
+    "ans": 3,
+    "definition": "Solar technicians help communities use renewable sun power."
+  },
+  {
+    "question": "Who runs a local community food bank where donated groceries are sorted for families in need?",
+    "option1": "Food bank workers and volunteers",
+    "option2": "Air traffic controllers",
+    "option3": "Masons",
+    "option4": "Ship captains",
+    "ans": 1,
+    "definition": "Food banks gather cans, rice, and fresh produce so neighbors never go hungry."
+  },
+  {
+    "question": "Who checks smoke detectors and teaches kids 'Stop, Drop, and Roll' during Fire Prevention Week?",
+    "option1": "Grocers",
+    "option2": "Tailors",
+    "option3": "Firefighters",
+    "option4": "Optometrists",
+    "ans": 3,
+    "definition": "Firefighters love visiting schools to help kids prevent fires at home."
+  },
+  {
+    "question": "Who builds websites, educational apps, and safe learning games that help kids practice math and reading?",
+    "option1": "Software developers",
+    "option2": "Barbers",
+    "option3": "Plumbers",
+    "option4": "Train conductors",
+    "ans": 1,
+    "definition": "Software developers write computer code to build tools for schools, hospitals, and families."
+  },
+  {
+    "question": "Who delivers hot meals to elderly neighbors who cannot easily cook or shop for themselves?",
+    "option1": "Meteorologists",
+    "option2": "Architects",
+    "option3": "Crane operators",
+    "option4": "Meal delivery volunteers",
+    "ans": 4,
+    "definition": "Friendly volunteers check in on seniors while bringing nutritious meals."
+  }
+]

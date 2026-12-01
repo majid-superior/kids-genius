@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "In the fairy tale 'Cinderella', what does Cinderella lose on the palace stairs at midnight?",
+    "option1": "A silver ring",
+    "option2": "A golden crown",
+    "option3": "A glass slipper",
+    "option4": "A velvet cloak",
+    "ans": 3,
+    "definition": "Cinderella rushes home before midnight and leaves behind one glass slipper, which the prince uses to find her."
+  },
+  {
+    "question": "In 'Cinderella', what vegetable does the Fairy Godmother turn into a grand carriage?",
+    "option1": "A pumpkin",
+    "option2": "A cabbage",
+    "option3": "A turnip",
+    "option4": "A watermelon",
+    "ans": 1,
+    "definition": "The Fairy Godmother uses magic to transform a pumpkin into a golden coach to take Cinderella to the royal ball."
+  },
+  {
+    "question": "In 'Cinderella', what happens when the clock strikes midnight?",
+    "option1": "Snow begins to fall",
+    "option2": "The magic spell ends",
+    "option3": "The prince falls asleep",
+    "option4": "The castle gates lock forever",
+    "ans": 2,
+    "definition": "The Fairy Godmother warns Cinderella that her gown, carriage, and horses will return to normal at midnight."
+  },
+  {
+    "question": "In 'Cinderella', what animals are turned into horses to pull Cinderella's carriage?",
+    "option1": "Frogs",
+    "option2": "Pigeons",
+    "option3": "Squirrels",
+    "option4": "Mice",
+    "ans": 4,
+    "definition": "The Fairy Godmother touches the mice with her wand and turns them into fine horses for the coach."
+  },
+  {
+    "question": "In 'Snow White', how many dwarfs welcome Snow White into their cottage?",
+    "option1": "Twelve",
+    "option2": "Seven",
+    "option3": "Five",
+    "option4": "Nine",
+    "ans": 2,
+    "definition": "Snow White finds shelter in a forest cottage shared by seven kind dwarfs who work in the mines."
+  },
+  {
+    "question": "In 'Snow White', what poisoned fruit does the disguised wicked queen give to Snow White?",
+    "option1": "An apple",
+    "option2": "A pear",
+    "option3": "A cherry",
+    "option4": "A plum",
+    "ans": 1,
+    "definition": "The wicked queen disguises herself as an old peddler woman and offers Snow White a shiny poisoned apple."
+  },
+  {
+    "question": "In 'Snow White', what magical object does the wicked queen ask, 'Who is the fairest of them all?'",
+    "option1": "A crystal ball",
+    "option2": "A golden harp",
+    "option3": "A talking painting",
+    "option4": "A magic mirror",
+    "ans": 4,
+    "definition": "Every day, the vain queen asks her magic mirror who is the fairest in the land."
+  },
+  {
+    "question": "In 'Jack and the Beanstalk', what does Jack receive when he trades the family cow?",
+    "option1": "A bag of silver",
+    "option2": "A wooden sword",
+    "option3": "Magic beans",
+    "option4": "A golden flute",
+    "ans": 3,
+    "definition": "On his way to the market, Jack trades his mother's cow for a handful of magic beans."
+  },
+  {
+    "question": "In 'Jack and the Beanstalk', who lives in the giant castle at the top of the beanstalk?",
+    "option1": "A wizard",
+    "option2": "A giant",
+    "option3": "A dragon",
+    "option4": "A troll",
+    "ans": 2,
+    "definition": "Jack climbs the towering beanstalk into the clouds and discovers a castle belonging to a huge giant."
+  },
+  {
+    "question": "In 'Jack and the Beanstalk', what treasure plays music all by itself in the giant's castle?",
+    "option1": "A silver violin",
+    "option2": "A brass trumpet",
+    "option3": "A golden harp",
+    "option4": "A crystal drum",
+    "ans": 3,
+    "definition": "The giant owns a magical golden harp that sings and plays music on its own."
+  },
+  {
+    "question": "In 'Jack and the Beanstalk', how does Jack stop the giant from chasing him down to Earth?",
+    "option1": "He chops down the beanstalk with an axe",
+    "option2": "He locks a gate in the clouds",
+    "option3": "He casts a freezing spell",
+    "option4": "He hides inside a barrel",
+    "ans": 1,
+    "definition": "Once Jack reaches the ground, he grabs an axe and chops the beanstalk down so the giant cannot follow."
+  },
+  {
+    "question": "In 'Little Red Riding Hood', who is Little Red Riding Hood walking through the woods to visit?",
+    "option1": "Her teacher",
+    "option2": "Her aunt",
+    "option3": "Her cousin",
+    "option4": "Her grandmother",
+    "ans": 4,
+    "definition": "Little Red Riding Hood sets off through the forest carrying a basket of treats for her sick grandmother."
+  },
+  {
+    "question": "In 'Little Red Riding Hood', which animal tricks Little Red Riding Hood and pretends to be her grandmother?",
+    "option1": "A bear",
+    "option2": "A fox",
+    "option3": "A badger",
+    "option4": "A wolf",
+    "ans": 4,
+    "definition": "The Big Bad Wolf hurries ahead to the cottage, puts on grandmother's nightclothes, and waits in bed."
+  },
+  {
+    "question": "In 'Little Red Riding Hood', who rescues Little Red Riding Hood and her grandmother from the wolf?",
+    "option1": "A woodsman",
+    "option2": "A sailor",
+    "option3": "A baker",
+    "option4": "A knight",
+    "ans": 1,
+    "definition": "A passing woodsman (or hunter) hears the commotion at the cottage and rescues them both."
+  },
+  {
+    "question": "In 'Pinocchio', what happens to Pinocchio's nose whenever he tells a lie?",
+    "option1": "It starts ringing",
+    "option2": "It grows longer",
+    "option3": "It turns bright blue",
+    "option4": "It disappears",
+    "ans": 2,
+    "definition": "Pinocchio's wooden nose stretches longer and longer every time he tells a fib."
+  },
+  {
+    "question": "In 'Pinocchio', what is the name of the woodcarver who makes Pinocchio?",
+    "option1": "Lorenzo",
+    "option2": "Marco",
+    "option3": "Geppetto",
+    "option4": "Antonio",
+    "ans": 3,
+    "definition": "Geppetto is the kind old woodcarver who shapes Pinocchio from a piece of wood and wishes he were a real boy."
+  },
+  {
+    "question": "Who wrote the original 1883 Italian story 'The Adventures of Pinocchio'?",
+    "option1": "Carlo Collodi",
+    "option2": "Charles Perrault",
+    "option3": "Hans Christian Andersen",
+    "option4": "Jacob Grimm",
+    "ans": 1,
+    "definition": "Italian writer Carlo Collodi created Pinocchio, the wooden puppet who learns to be brave, truthful, and kind."
+  },
+  {
+    "question": "In 'Aladdin', what magical object does Aladdin rub to summon a powerful Genie?",
+    "option1": "A brass bell",
+    "option2": "A golden key",
+    "option3": "A silver teapot",
+    "option4": "An oil lamp",
+    "ans": 4,
+    "definition": "When Aladdin rubs the dusty old oil lamp, a mighty Genie appears and grants his wishes."
+  },
+  {
+    "question": "In 'Aladdin', what vehicle helps Aladdin travel through the sky?",
+    "option1": "A winged horse",
+    "option2": "A flying carpet",
+    "option3": "A wooden broomstick",
+    "option4": "A hot-air balloon",
+    "ans": 2,
+    "definition": "Aladdin discovers a magical flying carpet that carries riders smoothly through the air."
+  },
+  {
+    "question": "In 'Peter Pan', what is the name of the magical island where children never grow up?",
+    "option1": "Oz",
+    "option2": "Wonderland",
+    "option3": "Neverland",
+    "option4": "Narnia",
+    "ans": 3,
+    "definition": "Peter Pan leads Wendy, John, and Michael to Neverland, home of the Lost Boys, fairies, and pirates."
+  },
+  {
+    "question": "In 'Peter Pan', who is Peter Pan's tiny fairy friend?",
+    "option1": "Silvermist",
+    "option2": "Thumbelina",
+    "option3": "Bluebell",
+    "option4": "Tinker Bell",
+    "ans": 4,
+    "definition": "Tinker Bell is the feisty little fairy who sprinkles pixie dust so the children can fly."
+  },
+  {
+    "question": "In 'Peter Pan', who is the pirate captain afraid of a ticking crocodile?",
+    "option1": "Captain Flint",
+    "option2": "Captain Hook",
+    "option3": "Captain Nemo",
+    "option4": "Blackbeard",
+    "ans": 2,
+    "definition": "Captain Hook lost his hand to a crocodile that swallowed an alarm clock, so its ticking warns him when it is near."
+  },
+  {
+    "question": "Who wrote the play and novel 'Peter Pan'?",
+    "option1": "C.S. Lewis",
+    "option2": "A.A. Milne",
+    "option3": "J.M. Barrie",
+    "option4": "Roald Dahl",
+    "ans": 3,
+    "definition": "Scottish author J.M. Barrie created Peter Pan, the boy who wouldn't grow up."
+  },
+  {
+    "question": "In 'Alice's Adventures in Wonderland', which animal does Alice follow down a hole?",
+    "option1": "A White Rabbit",
+    "option2": "A Gray Fox",
+    "option3": "A Brown Hare",
+    "option4": "A Red Squirrel",
+    "ans": 1,
+    "definition": "Alice spots a White Rabbit checking a pocket watch and follows him down a rabbit hole into Wonderland."
+  },
+  {
+    "question": "In 'Alice's Adventures in Wonderland', which character can vanish slowly until only its grin remains?",
+    "option1": "The Caterpillar",
+    "option2": "The Dormouse",
+    "option3": "The Mock Turtle",
+    "option4": "The Cheshire Cat",
+    "ans": 4,
+    "definition": "The mischievous Cheshire Cat fades in and out of sight, often leaving just its wide smile floating in the air."
+  },
+  {
+    "question": "In 'Alice's Adventures in Wonderland', who hosts a never-ending tea party?",
+    "option1": "The White Knight",
+    "option2": "The Mad Hatter",
+    "option3": "The Knave of Hearts",
+    "option4": "The King of Clubs",
+    "ans": 2,
+    "definition": "Alice joins the Mad Hatter, the March Hare, and the sleepy Dormouse at a chaotic tea party."
+  },
+  {
+    "question": "Who wrote 'Alice's Adventures in Wonderland'?",
+    "option1": "Lewis Carroll",
+    "option2": "Rudyard Kipling",
+    "option3": "L. Frank Baum",
+    "option4": "Beatrix Potter",
+    "ans": 1,
+    "definition": "English writer Lewis Carroll (pen name of Charles Lutwidge Dodgson) published 'Alice's Adventures in Wonderland' in 1865."
+  },
+  {
+    "question": "In 'The Three Little Pigs', what material is the third pig's sturdy house made of?",
+    "option1": "Straw",
+    "option2": "Ice",
+    "option3": "Bricks",
+    "option4": "Sticks",
+    "ans": 3,
+    "definition": "The third little pig works hard to build his house out of bricks, so the wolf cannot blow it down."
+  },
+  {
+    "question": "In 'The Three Little Pigs', what does the Big Bad Wolf threaten to do to the pigs' houses?",
+    "option1": "Huff and puff and blow them down",
+    "option2": "Wash them away with water",
+    "option3": "Climb down the chimney first",
+    "option4": "Dig a tunnel beneath them",
+    "ans": 1,
+    "definition": "The wolf warns, 'I'll huff, and I'll puff, and I'll blow your house in!' before knocking down the straw and stick houses."
+  },
+  {
+    "question": "In 'Goldilocks and the Three Bears', what food does Goldilocks taste from three bowls?",
+    "option1": "Soup",
+    "option2": "Porridge",
+    "option3": "Oatmeal cookies",
+    "option4": "Pancakes",
+    "ans": 2,
+    "definition": "Goldilocks tries Papa Bear's too-hot porridge, Mama Bear's too-cold porridge, and Baby Bear's just-right porridge."
+  },
+  {
+    "question": "In 'Goldilocks and the Three Bears', whose chair and bed does Goldilocks find 'just right'?",
+    "option1": "Grandpa Bear's",
+    "option2": "Papa Bear's",
+    "option3": "Baby Bear's",
+    "option4": "Mama Bear's",
+    "ans": 3,
+    "definition": "Everything belonging to Baby Bear fits Goldilocks best—his porridge, his little chair, and his cozy bed."
+  },
+  {
+    "question": "In 'Hansel and Gretel', what is the witch's house in the forest made of?",
+    "option1": "Log cabins and moss",
+    "option2": "Gold and diamonds",
+    "option3": "Cheese and crackers",
+    "option4": "Gingerbread, cake, and candy",
+    "ans": 4,
+    "definition": "Lost in the woods, Hansel and Gretel find a tempting cottage built from gingerbread, sugar windows, and cake."
+  },
+  {
+    "question": "In 'Hansel and Gretel', what do the children drop on the forest path the second time they are lost, only for birds to eat it?",
+    "option1": "Maple leaves",
+    "option2": "Breadcrumbs",
+    "option3": "White pebbles",
+    "option4": "Pinecones",
+    "ans": 2,
+    "definition": "Their trail of white pebbles worked the first time, but birds ate the breadcrumbs they dropped the second time."
+  },
+  {
+    "question": "In 'Rapunzel', how does visitors climb up into Rapunzel's windowless tower?",
+    "option1": "By building wooden stairs",
+    "option2": "By using a rope ladder",
+    "option3": "By climbing her long hair",
+    "option4": "By riding a giant bird",
+    "ans": 3,
+    "definition": "Rapunzel lets down her remarkably long braid from the high window when someone calls, 'Rapunzel, Rapunzel, let down your hair!'"
+  },
+  {
+    "question": "In 'Rumpelstiltskin', what does the mysterious little man spin straw into?",
+    "option1": "Wool",
+    "option2": "Silk",
+    "option3": "Silver",
+    "option4": "Gold",
+    "ans": 4,
+    "definition": "Rumpelstiltskin helps the miller's daughter by spinning entire rooms full of straw into shiny gold thread."
+  },
+  {
+    "question": "In 'Rumpelstiltskin', how does the queen keep her baby from being taken by Rumpelstiltskin?",
+    "option1": "She guesses his true name",
+    "option2": "She solves three riddles",
+    "option3": "She climbs a glass mountain",
+    "option4": "She gives him a magic ring",
+    "ans": 1,
+    "definition": "A messenger overhears the little man singing his name in the forest, allowing the queen to guess 'Rumpelstiltskin!'"
+  },
+  {
+    "question": "In 'The Ugly Duckling', what beautiful bird does the ugly duckling grow up to be?",
+    "option1": "An eagle",
+    "option2": "A flamingo",
+    "option3": "A peacock",
+    "option4": "A swan",
+    "ans": 4,
+    "definition": "Written by Hans Christian Andersen, the story reveals that the bullied bird was never a duckling at all, but a graceful swan."
+  },
+  {
+    "question": "In 'The Princess and the Pea', what tiny object proves the young woman is a real princess?",
+    "option1": "A button under a rug",
+    "option2": "A pea under twenty mattresses",
+    "option3": "A needle in a haystack",
+    "option4": "A pearl inside a walnut",
+    "ans": 2,
+    "definition": "Only a true princess could feel the tiny pea placed beneath twenty mattresses and twenty feather beds."
+  },
+  {
+    "question": "In 'The Emperor's New Clothes', who finally speaks up to say the Emperor has nothing on?",
+    "option1": "A little child",
+    "option2": "The prime minister",
+    "option3": "The royal baker",
+    "option4": "A court jester",
+    "ans": 1,
+    "definition": "While adults are afraid to look foolish, an honest child cries out that the Emperor isn't wearing any clothes."
+  },
+  {
+    "question": "In 'The Little Mermaid' by Hans Christian Andersen, what does the mermaid give up to gain human legs?",
+    "option1": "Her memory",
+    "option2": "Her crown",
+    "option3": "Her voice",
+    "option4": "Her mirror",
+    "ans": 3,
+    "definition": "The sea witch demands the little mermaid's beautiful voice in exchange for a potion that gives her legs."
+  },
+  {
+    "question": "In 'The Frog Prince', what toy does the princess drop into a deep well?",
+    "option1": "A silver doll",
+    "option2": "A porcelain cup",
+    "option3": "A golden ball",
+    "option4": "A ruby necklace",
+    "ans": 3,
+    "definition": "A talking frog offers to fetch the princess's golden ball from the bottom of the well if she promises to be his friend."
+  },
+  {
+    "question": "In 'Sleeping Beauty', how does the princess fall into a hundred-year sleep?",
+    "option1": "She touches a frozen mirror",
+    "option2": "She pricks her finger on a spinning wheel spindle",
+    "option3": "She smells an enchanted flower",
+    "option4": "She drinks a sleepy tea",
+    "ans": 2,
+    "definition": "Despite the king hiding all spinning wheels, the princess finds one in a tower and pricks her finger on the spindle."
+  },
+  {
+    "question": "In 'Beauty and the Beast', what magical flower counts down the time left for the Beast's spell to be broken?",
+    "option1": "An enchanted rose",
+    "option2": "A crystal lily",
+    "option3": "A golden sunflower",
+    "option4": "A silver tulip",
+    "ans": 1,
+    "definition": "As petals fall from the enchanted rose, the Beast must learn to love and earn love in return before the last petal drops."
+  },
+  {
+    "question": "In 'The Gingerbread Man', which clever animal tricks the Gingerbread Man while carrying him across a river?",
+    "option1": "An otter",
+    "option2": "A coyote",
+    "option3": "A raccoon",
+    "option4": "A fox",
+    "ans": 4,
+    "definition": "The fox offers a ride across the river, persuading the Gingerbread Man to climb onto his snout before snapping him up."
+  },
+  {
+    "question": "In 'The Pied Piper of Hamelin', what pests does the Piper lead out of town with his music?",
+    "option1": "Mosquitoes",
+    "option2": "Locusts",
+    "option3": "Mice",
+    "option4": "Rats",
+    "ans": 4,
+    "definition": "The town hires the Pied Piper to play his magical pipe and lure away the swarms of rats troubling Hamelin."
+  },
+  {
+    "question": "In 'Puss in Boots', what does the clever cat ask his poor master to buy for him?",
+    "option1": "A boat and a net",
+    "option2": "A horse and a saddle",
+    "option3": "A pair of boots and a bag",
+    "option4": "A violin and a hat",
+    "ans": 3,
+    "definition": "With just a pair of boots and a sack, the clever cat wins wealth and respect for his master."
+  },
+  {
+    "question": "In 'Thumbelina' by Hans Christian Andersen, how tall is Thumbelina when she is born?",
+    "option1": "About the size of a thumb",
+    "option2": "As big as a teacup",
+    "option3": "As long as a broomstick",
+    "option4": "As tall as a sunflower",
+    "ans": 1,
+    "definition": "Thumbelina emerges from a flower petal no bigger than a human thumb and sleeps in a walnut shell."
+  },
+  {
+    "question": "Which famous Danish author wrote 'The Ugly Duckling', 'Thumbelina', and 'The Princess and the Pea'?",
+    "option1": "Aesop",
+    "option2": "Hans Christian Andersen",
+    "option3": "Jacob Grimm",
+    "option4": "Charles Perrault",
+    "ans": 2,
+    "definition": "Danish storyteller Hans Christian Andersen wrote many beloved original fairy tales in the 1800s."
+  },
+  {
+    "question": "Which German brothers collected and published folk tales like 'Cinderella', 'Rapunzel', and 'Hansel and Gretel'?",
+    "option1": "The Brothers Grimm",
+    "option2": "The Lumiere Brothers",
+    "option3": "The Wright Brothers",
+    "option4": "The Montgolfier Brothers",
+    "ans": 1,
+    "definition": "Jacob and Wilhelm Grimm gathered traditional European folk tales and published them in the early 1800s."
+  },
+  {
+    "question": "In 'Ali Baba and the Forty Thieves', what secret phrase opens the thieves' treasure cave?",
+    "option1": "Open Mustard",
+    "option2": "Open Sesame",
+    "option3": "Open Poppy",
+    "option4": "Open Lotus",
+    "ans": 2,
+    "definition": "Ali Baba overhears the thieves shouting 'Open Sesame!' to slide open the heavy rock door of their cave."
+  },
+  {
+    "question": "In 'Goldilocks and the Three Bears', how do the bears discover someone has been in their home?",
+    "option1": "They find muddy footprints on the roof",
+    "option2": "Goldilocks rings their doorbell",
+    "option3": "A squirrel tells them",
+    "option4": "They see eaten porridge, a broken chair, and a girl in bed",
+    "ans": 4,
+    "definition": "When the three bears return from their walk, they notice their porridge tasted, chairs sat in, and Goldilocks sleeping."
+  },
+  {
+    "question": "In 'The Little Red Hen', why does the hen refuse to share her freshly baked bread at the end?",
+    "option1": "There was only one crumb left",
+    "option2": "She lost the bread in the barn",
+    "option3": "None of the other animals helped her make it",
+    "option4": "The bread burned in the oven",
+    "ans": 3,
+    "definition": "Because the cat, dog, and duck refused to help plant, harvest, grind, or bake, the hen eats the bread with her chicks."
+  },
+  {
+    "question": "In 'The Three Billy Goats Gruff', who hides beneath the bridge to stop the goats from crossing?",
+    "option1": "A grumpy troll",
+    "option2": "A sleeping dragon",
+    "option3": "A giant toad",
+    "option4": "A stone gargoyle",
+    "ans": 1,
+    "definition": "A mean troll guards the bridge until the biggest Billy Goat Gruff knocks him into the river."
+  },
+  {
+    "question": "In 'The Elves and the Shoemaker', what gift do the shoemaker and his wife sew for the helpful elves?",
+    "option1": "Wooden beds and pillows",
+    "option2": "Warm mittens and scarves",
+    "option3": "Golden hats and belts",
+    "option4": "Tiny clothes and shoes",
+    "ans": 4,
+    "definition": "To thank the hardworking elves who made shoes every night, the couple sews them tiny suits and little shoes."
+  },
+  {
+    "question": "In 'Stone Soup', what does the clever traveler put in a pot of boiling water to start making soup for the village?",
+    "option1": "A shiny coin",
+    "option2": "A smooth stone",
+    "option3": "A wooden spoon",
+    "option4": "A pine branch",
+    "ans": 2,
+    "definition": "By starting with just a stone, the traveler encourages each villager to share a vegetable or spice until everyone enjoys a feast."
+  },
+  {
+    "question": "In 'The Snow Queen' by Hans Christian Andersen, which two friends are separated when a splinter of magic glass enters Kai's eye?",
+    "option1": "Hansel and Gretel",
+    "option2": "Jack and Jill",
+    "option3": "Gerda and Kai",
+    "option4": "Wendy and Peter",
+    "ans": 3,
+    "definition": "Brave Gerda travels all the way to the Snow Queen's icy palace to rescue her best friend Kai."
+  },
+  {
+    "question": "In 'Jack and the Beanstalk', what does the giant famously chant when he smells Jack nearby?",
+    "option1": "bibbidi-bobbidi-boo",
+    "option2": "Abracadabra",
+    "option3": "Fee-fi-fo-fum",
+    "option4": "Hickory-dickory-dock",
+    "ans": 3,
+    "definition": "The giant booms, 'Fee-fi-fo-fum, I smell the blood of an Englishman!' while searching his kitchen."
+  },
+  {
+    "question": "In 'Snow White', what do the seven dwarfs do for work every day?",
+    "option1": "Bake bread in a village",
+    "option2": "Build wooden toys",
+    "option3": "Sail ships across the sea",
+    "option4": "Mine for gems and gold in the mountains",
+    "ans": 4,
+    "definition": "Every morning, the seven dwarfs march off to the mountain mines with their pickaxes and lanterns."
+  },
+  {
+    "question": "In 'Cinderella', why do Cinderella's stepsisters fail to fit into the glass slipper?",
+    "option1": "Their feet are too big",
+    "option2": "They refuse to try it on",
+    "option3": "They lose the second slipper",
+    "option4": "The slipper melts in their hands",
+    "ans": 1,
+    "definition": "Both stepsisters try to squeeze into the dainty glass slipper, but it fits only Cinderella."
+  },
+  {
+    "question": "In Aesop's fable 'The Tortoise and the Hare', why does the Tortoise win the race?",
+    "option1": "He rides on the Hare's back",
+    "option2": "He keeps going steadily without stopping",
+    "option3": "He borrows roller skates",
+    "option4": "He takes a secret shortcut",
+    "ans": 2,
+    "definition": "While the overconfident Hare stops to nap, the Tortoise walks steadily and crosses the finish line first."
+  },
+  {
+    "question": "What is the famous moral of 'The Tortoise and the Hare'?",
+    "option1": "Birds of a feather flock together",
+    "option2": "Slow and steady wins the race",
+    "option3": "Never talk to strangers",
+    "option4": "Look before you leap",
+    "ans": 2,
+    "definition": "This classic fable teaches that steady effort and patience beat careless speed."
+  },
+  {
+    "question": "In 'The Boy Who Cried Wolf', why do the villagers ignore the boy when a real wolf finally arrives?",
+    "option1": "They moved to another village",
+    "option2": "They were all asleep at noon",
+    "option3": "They could not hear him over the rain",
+    "option4": "He had tricked them with false alarms too many times",
+    "ans": 4,
+    "definition": "Because the shepherd boy lied about seeing a wolf for fun, nobody believes him when he tells the truth."
+  },
+  {
+    "question": "What lesson does 'The Boy Who Cried Wolf' teach readers?",
+    "option1": "Liars are not believed even when they tell the truth",
+    "option2": "Kindness brings good fortune",
+    "option3": "Hard work is better than luck",
+    "option4": "Always share your food with neighbors",
+    "ans": 1,
+    "definition": "Aesop's fable warns that telling lies destroys people's trust in you."
+  },
+  {
+    "question": "In 'The Ant and the Grasshopper', what does the Ant spend all summer doing while the Grasshopper sings?",
+    "option1": "Painting tree bark",
+    "option2": "Sleeping in the shade",
+    "option3": "Storing food for winter",
+    "option4": "Building a huge kite",
+    "ans": 3,
+    "definition": "The hardworking Ant gathers grain all summer so she will have plenty to eat during the cold winter."
+  },
+  {
+    "question": "What is the main lesson of 'The Ant and the Grasshopper'?",
+    "option1": "Never judge a book by its cover",
+    "option2": "Plan ahead and work before you play",
+    "option3": "Music is more important than food",
+    "option4": "Always run away from trouble",
+    "ans": 2,
+    "definition": "The fable teaches that preparing ahead helps you stay ready when hard times arrive."
+  },
+  {
+    "question": "In 'The Lion and the Mouse', how does the tiny Mouse later repay the Lion for sparing his life?",
+    "option1": "By bringing the Lion a crown",
+    "option2": "By guiding the Lion across a desert",
+    "option3": "By scaring away an elephant",
+    "option4": "By chewing through a hunter's net to free the Lion",
+    "ans": 4,
+    "definition": "When the Lion gets trapped in ropes, the grateful Mouse gnaws through the knots and sets him free."
+  },
+  {
+    "question": "What moral does 'The Lion and the Mouse' teach?",
+    "option1": "Silence is always golden",
+    "option2": "Never trust a hungry mouse",
+    "option3": "Even the smallest friend can be a big help",
+    "option4": "Big animals should never sleep",
+    "ans": 3,
+    "definition": "No act of kindness is ever wasted, and anyone—no matter how small—can help someone strong."
+  },
+  {
+    "question": "In 'The Fox and the Grapes', what does the Fox say after failing to reach the high grapes?",
+    "option1": "The grapes are probably sour anyway",
+    "option2": "The grapes belong to the farmer",
+    "option3": "The grapes are made of wax",
+    "option4": "I will climb up tomorrow",
+    "ans": 1,
+    "definition": "Unable to jump high enough, the Fox pretends he didn't want the grapes—giving us the phrase 'sour grapes.'"
+  },
+  {
+    "question": "In 'The Crow and the Pitcher', how does the thirsty Crow get water from the bottom of a tall pitcher?",
+    "option1": "By dropping pebbles into the pitcher to raise the water",
+    "option2": "By tipping the pitcher over with a stick",
+    "option3": "By waiting for rain to fill it",
+    "option4": "By using a hollow reed as a straw",
+    "ans": 1,
+    "definition": "Smart thinking helps the Crow raise the water level one pebble at a time until he can drink."
+  },
+  {
+    "question": "In 'The Goose That Laid the Golden Eggs', why do the greedy owners lose all their gold?",
+    "option1": "They drop the golden eggs in a river",
+    "option2": "A fox steals their basket",
+    "option3": "The goose flies away to the moon",
+    "option4": "They cut open the goose looking for more gold inside",
+    "ans": 4,
+    "definition": "Out of greed, the owners destroy the goose and discover she is just like any ordinary bird inside, losing future eggs forever."
+  },
+  {
+    "question": "In 'The Dog and His Shadow', why does the dog drop his bone into the stream?",
+    "option1": "The bone slips because it is wet",
+    "option2": "He barks at his own reflection thinking it is another dog with a bigger bone",
+    "option3": "A frog jumps onto his nose",
+    "option4": "A crow snatches it away",
+    "ans": 2,
+    "definition": "Greed causes the dog to open his mouth at his reflection in the water, losing the real bone he already had."
+  },
+  {
+    "question": "In 'The Wind and the Sun', how does the Sun win the bet to make a traveler take off his coat?",
+    "option1": "By melting the buttons off the coat",
+    "option2": "By hiding behind a mountain cloud",
+    "option3": "By shining warmly so the traveler removes his coat willingly",
+    "option4": "By blowing stronger gusts than the Wind",
+    "ans": 3,
+    "definition": "While harsh wind makes the traveler hold his coat tighter, gentle warmth succeeds—teaching that kindness works better than force."
+  },
+  {
+    "question": "In 'The Town Mouse and the Country Mouse', why does the Country Mouse return home?",
+    "option1": "He misses the snow in winter",
+    "option2": "He prefers a simple, peaceful life over fancy food with constant danger",
+    "option3": "The Town Mouse forgets to invite him inside",
+    "option4": "He gets lost on a train",
+    "ans": 2,
+    "definition": "After nearly getting caught by cats and people in the fancy house, the Country Mouse chooses safety and peace at home."
+  },
+  {
+    "question": "Who was Aesop, the famous storyteller behind fables like 'The Tortoise and the Hare'?",
+    "option1": "An ancient Greek storyteller",
+    "option2": "An English king",
+    "option3": "A French painter",
+    "option4": "A Roman emperor",
+    "ans": 1,
+    "definition": "Aesop was a storyteller in ancient Greece around 600 BCE famous for short animal stories that teach life lessons."
+  },
+  {
+    "question": "In Aesop's fable 'Belling the Cat', why do the mice fail to put a warning bell on the cat?",
+    "option1": "The cat moves to another barn",
+    "option2": "The bell is too heavy to lift",
+    "option3": "No mouse is brave enough to volunteer to tie the bell on",
+    "option4": "They run out of ribbon",
+    "ans": 3,
+    "definition": "The story teaches that coming up with a plan is easy, but actually carrying it out can be much harder."
+  },
+  {
+    "question": "In 'The Fox and the Crow', how does the sly Fox trick the Crow into dropping her cheese?",
+    "option1": "He sneaks up behind her tree",
+    "option2": "He trades her a shiny marble",
+    "option3": "He shakes the branch until she falls",
+    "option4": "He flatters her voice so she opens her beak to sing",
+    "ans": 4,
+    "definition": "When the Crow opens her beak to show off her singing voice, the cheese drops straight to the Fox."
+  },
+  {
+    "question": "In 'The Shepherd's Boy and the Wolf' (another name for 'The Boy Who Cried Wolf'), what job does the boy have?",
+    "option1": "Watching over a flock of sheep",
+    "option2": "Guarding the king's treasure",
+    "option3": "Baking loaves for the town",
+    "option4": "Delivering letters by horse",
+    "ans": 1,
+    "definition": "As a young shepherd, the boy was supposed to protect the sheep grazing near the forest."
+  },
+  {
+    "question": "In E.B. White's 'Charlotte's Web', what kind of animal is Charlotte?",
+    "option1": "A cricket",
+    "option2": "A field mouse",
+    "option3": "A butterfly",
+    "option4": "A spider",
+    "ans": 4,
+    "definition": "Charlotte A. Cavatica is a wise gray spider who weaves words into her web to save her friend Wilbur."
+  },
+  {
+    "question": "In 'Charlotte's Web', what kind of animal is Wilbur?",
+    "option1": "A duckling",
+    "option2": "A sheep",
+    "option3": "A pig",
+    "option4": "A goat",
+    "ans": 3,
+    "definition": "Wilbur is the runt piglet raised by Fern and later cared for in Uncle Homer Zuckerman's barn."
+  },
+  {
+    "question": "In 'Charlotte's Web', what is the first message Charlotte weaves into her web above Wilbur's pen?",
+    "option1": "Little Hero",
+    "option2": "Some Pig",
+    "option3": "Best Friend",
+    "option4": "Super Star",
+    "ans": 2,
+    "definition": "Charlotte surprises everyone on the farm by spinning the words 'SOME PIG' in her web."
+  },
+  {
+    "question": "In 'Charlotte's Web', what is the name of the greedy barn rat who helps Charlotte find words?",
+    "option1": "Remy",
+    "option2": "Stuart",
+    "option3": "Barnaby",
+    "option4": "Templeton",
+    "ans": 4,
+    "definition": "Templeton the rat loves food and junk, and he brings newspaper clippings from the dump so Charlotte has new words to spin."
+  },
+  {
+    "question": "Who wrote both 'Charlotte's Web' and 'Stuart Little'?",
+    "option1": "Beverly Cleary",
+    "option2": "E.B. White",
+    "option3": "Laura Ingalls Wilder",
+    "option4": "Roald Dahl",
+    "ans": 2,
+    "definition": "American author E.B. White wrote the beloved classics 'Charlotte's Web', 'Stuart Little', and 'The Trumpet of the Swan'."
+  },
+  {
+    "question": "In 'Matilda' by Roald Dahl, what is Matilda Wormwood's favorite activity?",
+    "option1": "Reading books",
+    "option2": "Collecting rocks",
+    "option3": "Playing video games",
+    "option4": "Riding skateboards",
+    "ans": 1,
+    "definition": "Brilliant young Matilda teaches herself to read very early and devours shelves of books from the public library."
+  },
+  {
+    "question": "In 'Matilda', who is the kind, gentle teacher who encourages Matilda?",
+    "option1": "Miss Trunchbull",
+    "option2": "Mrs. Wormwood",
+    "option3": "Miss Honey",
+    "option4": "Miss Frizzle",
+    "ans": 3,
+    "definition": "Jennifer Honey is Matilda's warm-hearted teacher who recognizes Matilda's genius."
+  },
+  {
+    "question": "In 'Matilda', what unusual power does Matilda discover she has?",
+    "option1": "Breathing underwater",
+    "option2": "Turning invisible",
+    "option3": "Talking to trees",
+    "option4": "Moving objects with her mind",
+    "ans": 4,
+    "definition": "Matilda discovers she has telekinesis—she can tip over a glass or write on a chalkboard using only her mind."
+  },
+  {
+    "question": "In 'Matilda', who is the cruel headmistress of Crunchem Hall school?",
+    "option1": "Miss Honey",
+    "option2": "Miss Trunchbull",
+    "option3": "Cruella de Vil",
+    "option4": "Mrs. Twit",
+    "ans": 2,
+    "definition": "Agatha Trunchbull is the bullying headmistress whom Matilda and Miss Honey bravely stand up to."
+  },
+  {
+    "question": "In 'Charlie and the Chocolate Factory', what must a child find inside a candy bar to tour Willy Wonka's factory?",
+    "option1": "A Golden Ticket",
+    "option2": "A Secret Key",
+    "option3": "A Silver Coin",
+    "option4": "A Chocolate Star",
+    "ans": 1,
+    "definition": "Willy Wonka hides five shiny Golden Tickets inside Wonka chocolate bars around the world."
+  },
+  {
+    "question": "In 'Charlie and the Chocolate Factory', who are the tiny singing workers inside Willy Wonka's factory?",
+    "option1": "Smurfs",
+    "option2": "Munchkins",
+    "option3": "Oompa-Loompas",
+    "option4": "Brownies",
+    "ans": 3,
+    "definition": "The Oompa-Loompas come from Loompaland and love cacao beans while helping run Wonka's magical factory."
+  },
+  {
+    "question": "Who wrote 'Charlie and the Chocolate Factory', 'Matilda', 'The BFG', and 'James and the Giant Peach'?",
+    "option1": "Jeff Kinney",
+    "option2": "Roald Dahl",
+    "option3": "Dr. Seuss",
+    "option4": "J.K. Rowling",
+    "ans": 2,
+    "definition": "British author Roald Dahl wrote many imaginative children's classics full of humor and memorable characters."
+  },
+  {
+    "question": "In Roald Dahl's 'The BFG', what does 'BFG' stand for?",
+    "option1": "Bright Forest Giant",
+    "option2": "Best Funny Giant",
+    "option3": "Big Friendly Giant",
+    "option4": "Brave Flying Giant",
+    "ans": 3,
+    "definition": "Unlike the other mean giants, the BFG is a gentle, dream-catching Big Friendly Giant."
+  },
+  {
+    "question": "In 'The BFG', what disgusting striped vegetable is the only food the BFG eats?",
+    "option1": "Snozzcumbers",
+    "option2": "Fizzlepears",
+    "option3": "Squashberries",
+    "option4": "Gigglebeans",
+    "ans": 1,
+    "definition": "Because the BFG refuses to eat human 'beans', he survives on bumpy, awful-tasting snozzcumbers."
+  },
+  {
+    "question": "In 'James and the Giant Peach', what large fruit rolls all the way to the ocean carrying James and his insect friends?",
+    "option1": "A giant watermelon",
+    "option2": "A giant pineapple",
+    "option3": "A giant pumpkin",
+    "option4": "A giant peach",
+    "ans": 4,
+    "definition": "Magic crocodile tongues cause an enormous peach to grow on a barren tree, becoming a ship for James and the talking bugs."
+  },
+  {
+    "question": "In 'Harry Potter and the Philosopher's Stone' (or 'Sorcerer's Stone'), what is the name of the wizarding school Harry attends?",
+    "option1": "Avalon",
+    "option2": "Beauxbatons",
+    "option3": "Camelot",
+    "option4": "Hogwarts",
+    "ans": 4,
+    "definition": "Hogwarts School of Witchcraft and Wizardry is hidden inside an ancient castle in Scotland."
+  },
+  {
+    "question": "In the 'Harry Potter' books, what kind of animal is Harry's pet Hedwig?",
+    "option1": "A toad",
+    "option2": "A barn rat",
+    "option3": "A snowy owl",
+    "option4": "A black cat",
+    "ans": 3,
+    "definition": "Rubeus Hagrid buys Harry a white snowy owl named Hedwig for his eleventh birthday."
+  },
+  {
+    "question": "In 'Harry Potter', what sport do wizards play flying on broomsticks?",
+    "option1": "Wizard Polo",
+    "option2": "Quidditch",
+    "option3": "Bludgerball",
+    "option4": "Broomball",
+    "ans": 2,
+    "definition": "Quidditch uses Quaffles, Bludgers, and the fast Golden Snitch while players fly high on broomsticks."
+  },
+  {
+    "question": "In 'Harry Potter', from which train platform at King's Cross Station does the Hogwarts Express depart?",
+    "option1": "Platform 9 and 3/4",
+    "option2": "Platform 7 and 1/2",
+    "option3": "Platform 10 and 1/4",
+    "option4": "Platform 13",
+    "ans": 1,
+    "definition": "Young witches and wizards walk straight through the barrier between platforms 9 and 10 to reach Platform 9 3/4."
+  },
+  {
+    "question": "Who is the author of the 'Harry Potter' book series?",
+    "option1": "Rick Riordan",
+    "option2": "Suzanne Collins",
+    "option3": "C.S. Lewis",
+    "option4": "J.K. Rowling",
+    "ans": 4,
+    "definition": "British author J.K. Rowling wrote all seven Harry Potter novels, beginning in 1997."
+  },
+  {
+    "question": "In 'Winnie-the-Pooh', what is Winnie-the-Pooh's favorite food?",
+    "option1": "Honey",
+    "option2": "Apple pie",
+    "option3": "Peanut butter",
+    "option4": "Blueberry jam",
+    "ans": 1,
+    "definition": "Pooh Bear is famous for loving 'hunny' and often gets stuck trying to reach beehives."
+  },
+  {
+    "question": "In 'Winnie-the-Pooh', what is the name of the forest where Pooh and his friends live?",
+    "option1": "The Whispering Woods",
+    "option2": "The Hundred Acre Wood",
+    "option3": "Sherwood Forest",
+    "option4": "The Emerald Forest",
+    "ans": 2,
+    "definition": "Winnie-the-Pooh, Piglet, Eeyore, Tigger, Rabbit, and Owl live in the Hundred Acre Wood."
+  },
+  {
+    "question": "In 'Winnie-the-Pooh', which bouncy animal is known for saying 'TTFN—Ta-ta for now!'?",
+    "option1": "Eeyore",
+    "option2": "Piglet",
+    "option3": "Tigger",
+    "option4": "Kanga",
+    "ans": 3,
+    "definition": "Tigger is cheerful, striped, and loves bouncing everywhere on his springy tail."
+  },
+  {
+    "question": "In 'Winnie-the-Pooh', which gray donkey often loses his tail and feels gloomy?",
+    "option1": "Rabbit",
+    "option2": "Eeyore",
+    "option3": "Owl",
+    "option4": "Roo",
+    "ans": 2,
+    "definition": "Eeyore is Pooh's gloomy yet loyal donkey friend whose tail is attached with a nail."
+  },
+  {
+    "question": "Who wrote the 'Winnie-the-Pooh' stories inspired by his son Christopher Robin?",
+    "option1": "A.A. Milne",
+    "option2": "Michael Bond",
+    "option3": "Beatrix Potter",
+    "option4": "Kenneth Grahame",
+    "ans": 1,
+    "definition": "English writer A.A. Milne created Winnie-the-Pooh after seeing his son Christopher Robin play with stuffed toys."
+  },
+  {
+    "question": "In 'The Jungle Book' by Rudyard Kipling, what is the name of the human boy raised by wolves?",
+    "option1": "Tarzan",
+    "option2": "Rikki-Tikki",
+    "option3": "Shere Khan",
+    "option4": "Mowgli",
+    "ans": 4,
+    "definition": "Mowgli is the 'man-cub' raised by a wolf pack in the Indian jungle."
+  },
+  {
+    "question": "In 'The Jungle Book', what kind of animal is Baloo, who teaches Mowgli the Law of the Jungle?",
+    "option1": "A panther",
+    "option2": "A tiger",
+    "option3": "A bear",
+    "option4": "An elephant",
+    "ans": 3,
+    "definition": "Baloo is a big, friendly sloth bear who teaches Mowgli the laws and wisdom of the jungle."
+  },
+  {
+    "question": "In 'The Jungle Book', what kind of animal is Shere Khan, Mowgli's fierce enemy?",
+    "option1": "A leopard",
+    "option2": "A lion",
+    "option3": "A python",
+    "option4": "A tiger",
+    "ans": 4,
+    "definition": "Shere Khan is the proud Bengal tiger who wants to drive Mowgli out of the jungle."
+  },
+  {
+    "question": "In 'The Jungle Book', what kind of animal is Bagheera, Mowgli's wise protector?",
+    "option1": "A giant python",
+    "option2": "A black panther",
+    "option3": "A gray wolf",
+    "option4": "A spotted hyena",
+    "ans": 2,
+    "definition": "Bagheera the sleek black panther looks out for Mowgli alongside Baloo."
+  },
+  {
+    "question": "Who wrote 'The Jungle Book'?",
+    "option1": "Robert Louis Stevenson",
+    "option2": "Jules Verne",
+    "option3": "Rudyard Kipling",
+    "option4": "Jack London",
+    "ans": 3,
+    "definition": "Rudyard Kipling published 'The Jungle Book' in 1894, featuring Mowgli and Rikki-Tikki-Tavi."
+  },
+  {
+    "question": "In the 'Paddington Bear' books by Michael Bond, what fruit preserve does Paddington keep under his hat?",
+    "option1": "Marmalade",
+    "option2": "Strawberry jam",
+    "option3": "Apple butter",
+    "option4": "Grape jelly",
+    "ans": 1,
+    "definition": "Paddington Bear loves marmalade sandwiches so much he tucks one under his red bush hat for emergencies."
+  },
+  {
+    "question": "In the 'Paddington Bear' stories, where did Paddington travel from before arriving in London?",
+    "option1": "The North Pole",
+    "option2": "Darkest Peru",
+    "option3": "Sunny Spain",
+    "option4": "Deepest Australia",
+    "ans": 2,
+    "definition": "Aunt Lucy sent Paddington by ship from Darkest Peru with a label reading 'Please look after this bear.'"
+  },
+  {
+    "question": "At which London train station does the Brown family first find Paddington Bear?",
+    "option1": "Waterloo Station",
+    "option2": "Euston Station",
+    "option3": "Paddington Station",
+    "option4": "Victoria Station",
+    "ans": 3,
+    "definition": "Mr. and Mrs. Brown spot the little bear sitting on his suitcase at Paddington Station and name him after it."
+  },
+  {
+    "question": "In Dr. Seuss's 'Green Eggs and Ham', who keeps asking the narrator to try green eggs and ham?",
+    "option1": "Sam-I-Am",
+    "option2": "Horton",
+    "option3": "The Grinch",
+    "option4": "The Lorax",
+    "ans": 1,
+    "definition": "Persistent Sam-I-Am follows the grumpy narrator in a boat, on a train, and in the rain until he finally tries them!"
+  },
+  {
+    "question": "In Dr. Seuss's 'The Lorax', what does the Lorax say he speaks for?",
+    "option1": "The oceans",
+    "option2": "The mountains",
+    "option3": "The clouds",
+    "option4": "The trees",
+    "ans": 4,
+    "definition": "The furry orange Lorax famously declares, 'I am the Lorax. I speak for the trees!' to warn against cutting down Truffula Trees."
+  },
+  {
+    "question": "In Dr. Seuss's 'How the Grinch Stole Christmas!', what is the name of the town below Mount Crumpit?",
+    "option1": "Truffulatown",
+    "option2": "Whoville",
+    "option3": "Solla Sollew",
+    "option4": "Seussville",
+    "ans": 2,
+    "definition": "The cheerful Whos live in Whoville, where they sing together on Christmas morning even after their gifts are taken."
+  },
+  {
+    "question": "In Dr. Seuss's 'Horton Hears a Who!', what famous line does Horton the elephant repeat?",
+    "option1": "A person's a person, no matter how small",
+    "option2": "Today you are you, that is truer than true",
+    "option3": "Unless someone like you cares a whole awful lot",
+    "option4": "One fish, two fish, red fish, blue fish",
+    "ans": 1,
+    "definition": "Kind-hearted Horton protects a tiny speck of dust containing all of Whoville, saying every person matters."
+  },
+  {
+    "question": "What was Dr. Seuss's real name?",
+    "option1": "Theodore Roosevelt",
+    "option2": "Samuel Clemens",
+    "option3": "Theodor Seuss Geisel",
+    "option4": "Charles Dodgson",
+    "ans": 3,
+    "definition": "Author and cartoonist Theodor Seuss Geisel used the pen name Dr. Seuss for more than 60 children's books."
+  },
+  {
+    "question": "In 'The Lion, the Witch and the Wardrobe' by C.S. Lewis, how do the Pevensie children first enter Narnia?",
+    "option1": "Down an old stone well",
+    "option2": "Through an attic painting",
+    "option3": "Inside a grandfather clock",
+    "option4": "Through the back of a wooden wardrobe",
+    "ans": 4,
+    "definition": "Young Lucy hides inside an old wardrobe during hide-and-seek and steps out into snowy Narnia."
+  },
+  {
+    "question": "In 'The Lion, the Witch and the Wardrobe', what is the name of the great noble lion?",
+    "option1": "Aslan",
+    "option2": "Tumnus",
+    "option3": "Simba",
+    "option4": "Mufasa",
+    "ans": 1,
+    "definition": "Aslan is the wise and powerful lion who helps free Narnia from the White Witch's endless winter."
+  },
+  {
+    "question": "In 'The Lion, the Witch and the Wardrobe', what sweet treat does the White Witch use to tempt Edmund?",
+    "option1": "Lemon drops",
+    "option2": "Peppermint bark",
+    "option3": "Butterscotch toffee",
+    "option4": "Turkish Delight",
+    "ans": 4,
+    "definition": "The White Witch enchants Turkish Delight to trick Edmund into bringing his brother and sisters to her."
+  },
+  {
+    "question": "Who wrote 'The Chronicles of Narnia', starting with 'The Lion, the Witch and the Wardrobe'?",
+    "option1": "Philip Pullman",
+    "option2": "J.R.R. Tolkien",
+    "option3": "C.S. Lewis",
+    "option4": "Lloyd Alexander",
+    "ans": 3,
+    "definition": "C.S. Lewis created the magical land of Narnia in a beloved seven-book fantasy series."
+  },
+  {
+    "question": "In Eric Carle's 'The Very Hungry Caterpillar', what does the caterpillar turn into at the end of the book?",
+    "option1": "A bumblebee",
+    "option2": "A beautiful butterfly",
+    "option3": "A fuzzy moth",
+    "option4": "A green dragonfly",
+    "ans": 2,
+    "definition": "After eating through fruit and snacks and building a cocoon, the caterpillar emerges as a colorful butterfly."
+  },
+  {
+    "question": "In 'The Tale of Peter Rabbit' by Beatrix Potter, whose vegetable garden does Peter sneak into?",
+    "option1": "Old MacDonald's garden",
+    "option2": "Mr. Toad's garden",
+    "option3": "Farmer Brown's garden",
+    "option4": "Mr. McGregor's garden",
+    "ans": 4,
+    "definition": "Disobeying his mother, Peter Rabbit squeezes under the gate into Mr. McGregor's garden and loses his blue jacket."
+  },
+  {
+    "question": "Who wrote and illustrated 'The Tale of Peter Rabbit'?",
+    "option1": "Astrid Lindgren",
+    "option2": "Tove Jansson",
+    "option3": "Beatrix Potter",
+    "option4": "Margaret Wise Brown",
+    "ans": 3,
+    "definition": "English author and naturalist Beatrix Potter created Peter Rabbit, Jemima Puddle-Duck, and Mrs. Tiggy-Winkle."
+  },
+  {
+    "question": "In 'Where the Wild Things Are' by Maurice Sendak, what kind of suit does Max wear when he makes mischief?",
+    "option1": "A wolf suit",
+    "option2": "A pirate coat",
+    "option3": "A bear suit",
+    "option4": "A dragon costume",
+    "ans": 1,
+    "definition": "Sent to bed without supper in his wolf suit, Max imagines sailing away to become king of all the wild things."
+  },
+  {
+    "question": "In 'The Wonderful Wizard of Oz' by L. Frank Baum, what path must Dorothy follow to reach the Emerald City?",
+    "option1": "The Rainbow Bridge",
+    "option2": "The Yellow Brick Road",
+    "option3": "The Cobblestone Trail",
+    "option4": "The Silver Stone Path",
+    "ans": 2,
+    "definition": "Dorothy follows the Yellow Brick Road with her dog Toto, meeting the Scarecrow, Tin Woodman, and Cowardly Lion."
+  },
+  {
+    "question": "In 'The Wonderful Wizard of Oz', what does the Scarecrow wish the Wizard will give him?",
+    "option1": "A pair of boots",
+    "option2": "A brain",
+    "option3": "A heart",
+    "option4": "Courage",
+    "ans": 2,
+    "definition": "The Scarecrow believes he lacks a brain, even though he often comes up with the group's smartest ideas."
+  },
+  {
+    "question": "In 'The Wonderful Wizard of Oz', what does the Tin Woodman wish to receive from the Wizard?",
+    "option1": "A heart",
+    "option2": "A crown",
+    "option3": "A voice",
+    "option4": "A brain",
+    "ans": 1,
+    "definition": "The gentle Tin Woodman wants a heart so he can feel love, though he already shows great kindness."
+  },
+  {
+    "question": "In 'The Hobbit' by J.R.R. Tolkien, what is the name of the dragon guarding treasure inside the Lonely Mountain?",
+    "option1": "Fafnir",
+    "option2": "Gollum",
+    "option3": "Smaug",
+    "option4": "Gandalf",
+    "ans": 3,
+    "definition": "Bilbo Baggins joins thirteen dwarfs on a quest to reclaim treasure from the cunning dragon Smaug."
+  },
+  {
+    "question": "In 'Anne of Green Gables' by L.M. Montgomery, where is Green Gables located?",
+    "option1": "Cape Cod",
+    "option2": "Ireland",
+    "option3": "Vancouver Island",
+    "option4": "Prince Edward Island",
+    "ans": 4,
+    "definition": "Red-haired orphan Anne Shirley wins everyone's heart in the quiet village of Avonlea on Prince Edward Island, Canada."
+  },
+  {
+    "question": "In 'Treasure Island' by Robert Louis Stevenson, who is the famous one-legged pirate with a talking parrot?",
+    "option1": "Billy Bones",
+    "option2": "Blackbeard",
+    "option3": "Long John Silver",
+    "option4": "Captain Hook",
+    "ans": 3,
+    "definition": "Long John Silver pretends to be a friendly ship's cook before leading a mutiny to find Captain Flint's buried treasure."
+  },
+  {
+    "question": "In 'Pippi Longstocking' by Astrid Lindgren, what is Pippi's unusual pet monkey named?",
+    "option1": "Bobo",
+    "option2": "Curious George",
+    "option3": "Abu",
+    "option4": "Mr. Nilsson",
+    "ans": 4,
+    "definition": "Super-strong Pippi Longstocking lives at Villa Villekulla with her horse and her little monkey, Mr. Nilsson."
+  },
+  {
+    "question": "In 'The Little Prince' by Antoine de Saint-Exupery, which flower does the Little Prince care for on his tiny asteroid?",
+    "option1": "A rose",
+    "option2": "A daisy",
+    "option3": "A bluebell",
+    "option4": "A sunflower",
+    "ans": 1,
+    "definition": "On Asteroid B-612, the Little Prince tends a proud, delicate rose that teaches him about love and responsibility."
+  },
+  {
+    "question": "In 'Curious George' by H.A. and Margret Rey, what color hat does George's human friend wear?",
+    "option1": "Red",
+    "option2": "Yellow",
+    "option3": "Blue",
+    "option4": "Green",
+    "ans": 2,
+    "definition": "The Man with the Yellow Hat brings inquisitive little Curious George from Africa and watches over him."
+  },
+  {
+    "question": "In 'The Giving Tree' by Shel Silverstein, what kind of tree loves the little boy throughout his life?",
+    "option1": "An apple tree",
+    "option2": "A maple tree",
+    "option3": "An oak tree",
+    "option4": "A pine tree",
+    "ans": 1,
+    "definition": "The generous apple tree gives the boy her apples, branches, and trunk until only her stump remains for him to sit on."
+  },
+  {
+    "question": "In 'The Gruffalo' by Julia Donaldson, how does the little mouse keep bigger predators from eating him?",
+    "option1": "He hides inside a hollow pumpkin",
+    "option2": "He disguises himself as a hedgehog",
+    "option3": "He invents stories about a scary monster called a Gruffalo",
+    "option4": "He climbs to the top of a pine tree",
+    "ans": 3,
+    "definition": "The clever mouse scares off a fox, owl, and snake by claiming he's meeting a terrifying Gruffalo—then actually meets one!"
+  },
+  {
+    "question": "In 'Diary of a Wimpy Kid' by Jeff Kinney, who is the middle-school narrator writing the journals?",
+    "option1": "Charlie Bucket",
+    "option2": "Rowley Jefferson",
+    "option3": "Percy Jackson",
+    "option4": "Greg Heffley",
+    "ans": 4,
+    "definition": "Greg Heffley records his funny daily adventures at school and home alongside his best friend Rowley."
+  },
+  {
+    "question": "In 'Percy Jackson & The Olympians: The Lightning Thief' by Rick Riordan, who is Percy's Greek god father?",
+    "option1": "Zeus",
+    "option2": "Poseidon",
+    "option3": "Hades",
+    "option4": "Apollo",
+    "ans": 2,
+    "definition": "Percy discovers he is a demigod son of Poseidon, the Greek god of the sea, and attends Camp Half-Blood."
+  },
+  {
+    "question": "In Mary Pope Osborne's 'Magic Tree House' series, what are the names of the brother and sister who travel through time?",
+    "option1": "Jack and Annie",
+    "option2": "Max and Ruby",
+    "option3": "Tom and Becky",
+    "option4": "Sam and Lily",
+    "ans": 1,
+    "definition": "Jack and Annie discover a tree house filled with books that whisk them away to ancient Egypt, dinosaurs, and more."
+  },
+  {
+    "question": "In 'Mary Poppins' by P.L. Travers, how does Mary Poppins arrive at the Banks family's house?",
+    "option1": "Riding a flying carpet",
+    "option2": "Descending in a hot-air balloon",
+    "option3": "Carried by the east wind with her umbrella",
+    "option4": "Stepping out of a magic suitcase",
+    "ans": 3,
+    "definition": "When the wind changes to the east, Mary Poppins floats down holding her parrot-headed umbrella."
+  },
+  {
+    "question": "In 'Goodnight Moon' by Margaret Wise Brown, what color is the cozy room where the little bunny says goodnight?",
+    "option1": "Purple",
+    "option2": "Yellow",
+    "option3": "Blue",
+    "option4": "Green",
+    "ans": 4,
+    "definition": "The classic bedtime book begins, 'In the great green room, there was a telephone, and a red balloon...'"
+  },
+  {
+    "question": "In 'Clifford the Big Red Dog' by Norman Bridwell, what is the name of Clifford's young owner?",
+    "option1": "Madeline",
+    "option2": "Emily Elizabeth",
+    "option3": "Fern Arable",
+    "option4": "Lucy Pevensie",
+    "ans": 2,
+    "definition": "Emily Elizabeth's love helped tiny puppy Clifford grow to the size of a two-story house."
+  },
+  {
+    "question": "In 'Black Beauty' by Anna Sewell, who tells the story from the first-person point of view?",
+    "option1": "A horse",
+    "option2": "A collie dog",
+    "option3": "A stable boy",
+    "option4": "A carriage driver",
+    "ans": 1,
+    "definition": "Written in 1877 to encourage kindness to animals, 'Black Beauty' is narrated by the horse himself."
+  },
+  {
+    "question": "In 'The Secret Garden' by Frances Hodgson Burnett, what brings the forgotten locked garden back to life?",
+    "option1": "A sudden spring flood",
+    "option2": "The king's royal gardeners",
+    "option3": "Mary, Dickon, and Colin working together to tend the plants",
+    "option4": "A fairy sprinkling gold dust",
+    "ans": 3,
+    "definition": "Mary Lennox finds the hidden key and, with nature-loving Dickon and sickly Colin, restores the garden and their spirits."
+  },
+  {
+    "question": "In 'Heidi' by Johanna Spyri, where does young Heidi go to live with her grandfather?",
+    "option1": "The Italian coast",
+    "option2": "The Rocky Mountains",
+    "option3": "The Scottish Highlands",
+    "option4": "The Swiss Alps",
+    "ans": 4,
+    "definition": "Heidi thrives in the fresh mountain air of the Swiss Alps alongside her grandfather and her goat-herding friend Peter."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Cat in the Hat'?",
+    "option1": "Maurice Sendak",
+    "option2": "Dr. Seuss",
+    "option3": "Roald Dahl",
+    "option4": "Eric Carle",
+    "ans": 2,
+    "definition": "'The Cat in the Hat' was written by Dr. Seuss and tells the story of a tall cat in a red-and-white striped hat who visits two bored children on a rainy day."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Green Eggs and Ham'?",
+    "option1": "A.A. Milne",
+    "option2": "Dr. Seuss",
+    "option3": "Shel Silverstein",
+    "option4": "Jeff Kinney",
+    "ans": 2,
+    "definition": "'Green Eggs and Ham' was written by Dr. Seuss and tells the story of Sam-I-Am convincing a grumpy character to taste green eggs and ham."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Matilda'?",
+    "option1": "Beatrix Potter",
+    "option2": "J.K. Rowling",
+    "option3": "E.B. White",
+    "option4": "Roald Dahl",
+    "ans": 4,
+    "definition": "'Matilda' was written by Roald Dahl and tells the story of a brilliant girl who loves books and defeats cruel Miss Trunchbull."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Charlotte's Web'?",
+    "option1": "C.S. Lewis",
+    "option2": "L. Frank Baum",
+    "option3": "E.B. White",
+    "option4": "Roald Dahl",
+    "ans": 3,
+    "definition": "'Charlotte's Web' was written by E.B. White and tells the story of a spider named Charlotte saving a pig named Wilbur."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Hobbit'?",
+    "option1": "J.R.R. Tolkien",
+    "option2": "Rick Riordan",
+    "option3": "C.S. Lewis",
+    "option4": "J.M. Barrie",
+    "ans": 1,
+    "definition": "'The Hobbit' was written by J.R.R. Tolkien and tells the story of Bilbo Baggins going on an adventure with Gandalf and thirteen dwarfs."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Very Hungry Caterpillar'?",
+    "option1": "Marc Brown",
+    "option2": "Eric Carle",
+    "option3": "Norman Bridwell",
+    "option4": "Dr. Seuss",
+    "ans": 2,
+    "definition": "'The Very Hungry Caterpillar' was written by Eric Carle and tells the story of a tiny caterpillar eating through colorful fruit before becoming a butterfly."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Where the Wild Things Are'?",
+    "option1": "Shel Silverstein",
+    "option2": "Margaret Wise Brown",
+    "option3": "Eric Carle",
+    "option4": "Maurice Sendak",
+    "ans": 4,
+    "definition": "'Where the Wild Things Are' was written by Maurice Sendak and tells the story of a boy named Max sailing to an island of furry monsters."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Tale of Peter Rabbit'?",
+    "option1": "Beatrix Potter",
+    "option2": "Astrid Lindgren",
+    "option3": "P.L. Travers",
+    "option4": "Johanna Spyri",
+    "ans": 1,
+    "definition": "'The Tale of Peter Rabbit' was written by Beatrix Potter and tells the story of a mischievous little rabbit sneaking into Mr. McGregor's garden."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Wonderful Wizard of Oz'?",
+    "option1": "Robert Louis Stevenson",
+    "option2": "Lewis Carroll",
+    "option3": "L. Frank Baum",
+    "option4": "J.M. Barrie",
+    "ans": 3,
+    "definition": "'The Wonderful Wizard of Oz' was written by L. Frank Baum and tells the story of Dorothy and Toto swept by a cyclone to the magical Land of Oz."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Treasure Island'?",
+    "option1": "L. Frank Baum",
+    "option2": "Robert Louis Stevenson",
+    "option3": "Charles Dickens",
+    "option4": "Rudyard Kipling",
+    "ans": 2,
+    "definition": "'Treasure Island' was written by Robert Louis Stevenson and tells the story of young Jim Hawkins hunting for buried pirate treasure."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Anne of Green Gables'?",
+    "option1": "L.M. Montgomery",
+    "option2": "Frances Hodgson Burnett",
+    "option3": "Louisa May Alcott",
+    "option4": "Laura Ingalls Wilder",
+    "ans": 1,
+    "definition": "'Anne of Green Gables' was written by L.M. Montgomery and tells the story of imaginative orphan Anne Shirley finding a home on Prince Edward Island."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Pippi Longstocking'?",
+    "option1": "Beatrix Potter",
+    "option2": "Tove Jansson",
+    "option3": "Astrid Lindgren",
+    "option4": "Julia Donaldson",
+    "ans": 3,
+    "definition": "'Pippi Longstocking' was written by Astrid Lindgren and tells the story of a fearless, super-strong girl with bright red braids living with a monkey and horse."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Little Prince'?",
+    "option1": "Hans Christian Andersen",
+    "option2": "Carlo Collodi",
+    "option3": "Jules Verne",
+    "option4": "Antoine de Saint-Exupery",
+    "ans": 4,
+    "definition": "'The Little Prince' was written by Antoine de Saint-Exupery and tells the story of a young prince traveling from planet to planet learning about friendship."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Secret Garden'?",
+    "option1": "Johanna Spyri",
+    "option2": "Frances Hodgson Burnett",
+    "option3": "L.M. Montgomery",
+    "option4": "Anna Sewell",
+    "ans": 2,
+    "definition": "'The Secret Garden' was written by Frances Hodgson Burnett and tells the story of Mary Lennox uncovering a hidden walled garden at Misselthwaite Manor."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Paddington'?",
+    "option1": "A.A. Milne",
+    "option2": "E.B. White",
+    "option3": "Michael Bond",
+    "option4": "Kenneth Grahame",
+    "ans": 3,
+    "definition": "'Paddington' was written by Michael Bond and tells the story of a polite bear from Peru adopted by the Brown family in London."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Giving Tree'?",
+    "option1": "Shel Silverstein",
+    "option2": "Eric Carle",
+    "option3": "Dr. Seuss",
+    "option4": "Roald Dahl",
+    "ans": 1,
+    "definition": "'The Giving Tree' was written by Shel Silverstein and tells the story of an apple tree who gives everything she has to a growing boy."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Gruffalo'?",
+    "option1": "Beverly Cleary",
+    "option2": "Margaret Wise Brown",
+    "option3": "Beatrix Potter",
+    "option4": "Julia Donaldson",
+    "ans": 4,
+    "definition": "'The Gruffalo' was written by Julia Donaldson and tells the story of a smart mouse outwitting forest predators and a horned monster."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Black Beauty'?",
+    "option1": "Anna Sewell",
+    "option2": "Jack London",
+    "option3": "Rudyard Kipling",
+    "option4": "E.B. White",
+    "ans": 1,
+    "definition": "'Black Beauty' was written by Anna Sewell and tells the story of the life story of a gentle black horse in Victorian England."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Little Women'?",
+    "option1": "Laura Ingalls Wilder",
+    "option2": "Frances Hodgson Burnett",
+    "option3": "Louisa May Alcott",
+    "option4": "L.M. Montgomery",
+    "ans": 3,
+    "definition": "'Little Women' was written by Louisa May Alcott and tells the story of the four March sisters—Meg, Jo, Beth, and Amy—growing up together."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Little House in the Big Woods'?",
+    "option1": "Louisa May Alcott",
+    "option2": "Kate DiCamillo",
+    "option3": "Beverly Cleary",
+    "option4": "Laura Ingalls Wilder",
+    "ans": 4,
+    "definition": "'Little House in the Big Woods' was written by Laura Ingalls Wilder and tells the story of Laura and her pioneer family living in a log cabin in Wisconsin."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Because of Winn-Dixie'?",
+    "option1": "Judy Blume",
+    "option2": "Kate DiCamillo",
+    "option3": "Roald Dahl",
+    "option4": "Beverly Cleary",
+    "ans": 2,
+    "definition": "'Because of Winn-Dixie' was written by Kate DiCamillo and tells the story of a girl named Opal who adopts a scruffy stray dog she names after a grocery store."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Ramona Quimby, Age 8'?",
+    "option1": "Beverly Cleary",
+    "option2": "Kate DiCamillo",
+    "option3": "Judy Blume",
+    "option4": "Mary Pope Osborne",
+    "ans": 1,
+    "definition": "'Ramona Quimby, Age 8' was written by Beverly Cleary and tells the story of spirited third-grader Ramona Quimby and her life on Klickitat Street."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Wind in the Willows'?",
+    "option1": "Beatrix Potter",
+    "option2": "A.A. Milne",
+    "option3": "Kenneth Grahame",
+    "option4": "Michael Bond",
+    "ans": 3,
+    "definition": "'The Wind in the Willows' was written by Kenneth Grahame and tells the story of riverbank friends Mole, Ratty, Badger, and boastful Mr. Toad."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Phantom Tollbooth'?",
+    "option1": "L. Frank Baum",
+    "option2": "C.S. Lewis",
+    "option3": "Roald Dahl",
+    "option4": "Norton Juster",
+    "ans": 4,
+    "definition": "'The Phantom Tollbooth' was written by Norton Juster and tells the story of a bored boy named Milo driving through a magic tollbooth into the Kingdom of Wisdom."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'A Wrinkle in Time'?",
+    "option1": "J.K. Rowling",
+    "option2": "Madeleine L'Engle",
+    "option3": "C.S. Lewis",
+    "option4": "Rick Riordan",
+    "ans": 2,
+    "definition": "'A Wrinkle in Time' was written by Madeleine L'Engle and tells the story of Meg Murry traveling across space through a 'tesseract' to rescue her father."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Bridge to Terabithia'?",
+    "option1": "Beverly Cleary",
+    "option2": "Lois Lowry",
+    "option3": "Kate DiCamillo",
+    "option4": "Katherine Paterson",
+    "ans": 4,
+    "definition": "'Bridge to Terabithia' was written by Katherine Paterson and tells the story of friends Jess and Leslie creating an imaginary woodland kingdom."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Tale of Despereaux'?",
+    "option1": "Kate DiCamillo",
+    "option2": "Beatrix Potter",
+    "option3": "Brian Jacques",
+    "option4": "E.B. White",
+    "ans": 1,
+    "definition": "'The Tale of Despereaux' was written by Kate DiCamillo and tells the story of a tiny brave mouse with big ears who loves music, stories, and Princess Pea."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Madeline'?",
+    "option1": "Maurice Sendak",
+    "option2": "Margaret Wise Brown",
+    "option3": "Ludwig Bemelmans",
+    "option4": "H.A. Rey",
+    "ans": 3,
+    "definition": "'Madeline' was written by Ludwig Bemelmans and tells the story of twelve little girls in two straight lines at a boarding school in Paris."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'Make Way for Ducklings'?",
+    "option1": "Eric Carle",
+    "option2": "Robert McCloskey",
+    "option3": "Marc Brown",
+    "option4": "Ezra Jack Keats",
+    "ans": 2,
+    "definition": "'Make Way for Ducklings' was written by Robert McCloskey and tells the story of Mr. and Mrs. Mallard raising their ducklings in Boston Public Garden."
+  },
+  {
+    "question": "Who is the author of the beloved children's book 'The Snowy Day'?",
+    "option1": "Ludwig Bemelmans",
+    "option2": "Maurice Sendak",
+    "option3": "Ezra Jack Keats",
+    "option4": "Robert McCloskey",
+    "ans": 3,
+    "definition": "'The Snowy Day' was written by Ezra Jack Keats and tells the story of a boy named Peter exploring fresh city snow in his red snowsuit."
+  },
+  {
+    "question": "What do we call the person who writes the words of a book?",
+    "option1": "The librarian",
+    "option2": "The author",
+    "option3": "The editor",
+    "option4": "The illustrator",
+    "ans": 2,
+    "definition": "The author creates and writes the story or information in a book."
+  },
+  {
+    "question": "What do we call the artist who draws or paints the pictures in a book?",
+    "option1": "The illustrator",
+    "option2": "The author",
+    "option3": "The publisher",
+    "option4": "The narrator",
+    "ans": 1,
+    "definition": "An illustrator creates drawings, paintings, or photographs to bring a book's words to life."
+  },
+  {
+    "question": "In a story, what does the word 'setting' mean?",
+    "option1": "The main problem in the story",
+    "option2": "The list of chapters at the front",
+    "option3": "The lesson at the end of the story",
+    "option4": "Where and when the story takes place",
+    "ans": 4,
+    "definition": "The setting tells readers the time and place of a story, such as a snowy forest long ago or a school today."
+  },
+  {
+    "question": "In a story, what is the 'plot'?",
+    "option1": "The size of the font on each page",
+    "option2": "The name of the book's cover artist",
+    "option3": "The main sequence of events from beginning to end",
+    "option4": "A map printed inside the back cover",
+    "ans": 3,
+    "definition": "The plot is what happens in the story—the beginning, the problem, the turning point, and the ending."
+  },
+  {
+    "question": "Who are the 'characters' in a story?",
+    "option1": "The readers who borrow the book",
+    "option2": "The people, animals, or creatures who act in the story",
+    "option3": "The rhymes at the end of lines",
+    "option4": "Only the chapters with pictures",
+    "ans": 2,
+    "definition": "Characters are the beings—human, animal, or magical—who speak, feel, and act in a narrative."
+  },
+  {
+    "question": "What do we call the main good hero or central figure in a story?",
+    "option1": "The protagonist",
+    "option2": "The antagonist",
+    "option3": "The stanza",
+    "option4": "The glossary",
+    "ans": 1,
+    "definition": "The protagonist is the main character whose journey or problem the reader follows closely."
+  },
+  {
+    "question": "What do we call the character or force that works against the main hero?",
+    "option1": "The illustrator",
+    "option2": "The protagonist",
+    "option3": "The narrator",
+    "option4": "The antagonist",
+    "ans": 4,
+    "definition": "The antagonist creates obstacles or conflict for the protagonist, like Captain Hook opposing Peter Pan."
+  },
+  {
+    "question": "What is a 'fable'?",
+    "option1": "A true guide to repairing bicycles",
+    "option2": "A long book about real historical kings",
+    "option3": "A short story, often with talking animals, that teaches a moral lesson",
+    "option4": "A dictionary of rhyming words",
+    "ans": 3,
+    "definition": "Fables use memorable characters—usually talking animals—to share a clear lesson or moral at the end."
+  },
+  {
+    "question": "What is the 'moral' of a story?",
+    "option1": "The name of the hero's hometown",
+    "option2": "The important life lesson the story teaches",
+    "option3": "The price printed on the back cover",
+    "option4": "The page where chapter one starts",
+    "ans": 2,
+    "definition": "A moral is the message about right behavior or wisdom that readers take away from a story."
+  },
+  {
+    "question": "Which term describes stories that come from an author's imagination rather than real facts?",
+    "option1": "Fiction",
+    "option2": "Nonfiction",
+    "option3": "Encyclopedia",
+    "option4": "Biography",
+    "ans": 1,
+    "definition": "Fiction includes made-up stories such as fairy tales, mysteries, adventures, and fantasy novels."
+  },
+  {
+    "question": "Which term describes books based on real people, real events, and true facts?",
+    "option1": "Fiction",
+    "option2": "Fantasy",
+    "option3": "Mythology",
+    "option4": "Nonfiction",
+    "ans": 4,
+    "definition": "Nonfiction books teach true facts about history, science, animals, sports, or real people."
+  },
+  {
+    "question": "What do we call a true book about a real person's life written by someone else?",
+    "option1": "A fairy tale",
+    "option2": "An autobiography",
+    "option3": "A fable",
+    "option4": "A biography",
+    "ans": 4,
+    "definition": "A biography tells the true life story of a real person as researched and written by another author."
+  },
+  {
+    "question": "What do we call a true book about a person's life written by that person themselves?",
+    "option1": "An autobiography",
+    "option2": "A biography",
+    "option3": "A mystery",
+    "option4": "A tall tale",
+    "ans": 1,
+    "definition": "'Auto' means self, so an autobiography is someone's own true life story written in their own words."
+  },
+  {
+    "question": "Which part at the front of a book lists chapters and their starting page numbers?",
+    "option1": "The glossary",
+    "option2": "The table of contents",
+    "option3": "The blurb",
+    "option4": "The spine",
+    "ans": 2,
+    "definition": "The table of contents helps readers see the book's sections and jump straight to a chapter."
+  },
+  {
+    "question": "Which section at the back of an informational book defines tricky vocabulary words in alphabetical order?",
+    "option1": "The title page",
+    "option2": "The dedication",
+    "option3": "The glossary",
+    "option4": "The cover",
+    "ans": 3,
+    "definition": "A glossary works like a mini-dictionary tailored to important terms used inside that book."
+  },
+  {
+    "question": "Which alphabetical list at the very back of a book tells you the exact pages where specific topics appear?",
+    "option1": "The foreword",
+    "option2": "The dedication",
+    "option3": "The prologue",
+    "option4": "The index",
+    "ans": 4,
+    "definition": "An index lists names, places, and topics in A-to-Z order along with every page number where they are mentioned."
+  },
+  {
+    "question": "What is the outside edge of a book where the pages are bound together and the title is printed for bookshelves?",
+    "option1": "The bookmark",
+    "option2": "The spine",
+    "option3": "The gutter",
+    "option4": "The margin",
+    "ans": 2,
+    "definition": "When books stand upright on a library shelf, you read their titles along the spine."
+  },
+  {
+    "question": "What do we call the short exciting summary on the back cover that makes readers want to open the book?",
+    "option1": "The caption",
+    "option2": "The index",
+    "option3": "The blurb",
+    "option4": "The footnote",
+    "ans": 3,
+    "definition": "A blurb gives a quick taste of the story without spoiling the ending so readers know if they'll enjoy it."
+  },
+  {
+    "question": "What do we call the voice or person telling the story to the reader?",
+    "option1": "The narrator",
+    "option2": "The printer",
+    "option3": "The editor",
+    "option4": "The publisher",
+    "ans": 1,
+    "definition": "The narrator is the storyteller—either a character saying 'I' or an outside voice describing events."
+  },
+  {
+    "question": "When a story is told using 'I', 'me', and 'my' from inside a character's head, which point of view is it?",
+    "option1": "Third-person point of view",
+    "option2": "Second-person point of view",
+    "option3": "First-person point of view",
+    "option4": "Alphabetical point of view",
+    "ans": 3,
+    "definition": "First-person narration lets a character share their own thoughts and experiences directly using 'I'."
+  },
+  {
+    "question": "When an outside narrator tells a story using 'he', 'she', and 'they', which point of view is it?",
+    "option1": "Third-person point of view",
+    "option2": "Second-person point of view",
+    "option3": "Glossary point of view",
+    "option4": "First-person point of view",
+    "ans": 1,
+    "definition": "Third-person narration describes characters from the outside using names and pronouns like he, she, and they."
+  },
+  {
+    "question": "In a story, what is the 'conflict'?",
+    "option1": "The list of illustrations",
+    "option2": "The Dedication note to the author's family",
+    "option3": "The last sentence on the final page",
+    "option4": "The central problem or struggle the characters must face",
+    "ans": 4,
+    "definition": "Without conflict—a puzzle, journey, rival, or tough choice—a story wouldn't have much action or suspense."
+  },
+  {
+    "question": "What do we call the ending part of a plot where the main problem is solved?",
+    "option1": "The introduction",
+    "option2": "The resolution",
+    "option3": "The title",
+    "option4": "The setting",
+    "ans": 2,
+    "definition": "The resolution wraps up the story's loose ends after the big problem has been settled."
+  },
+  {
+    "question": "What do we call spoken conversation between characters, usually shown inside quotation marks?",
+    "option1": "Narration",
+    "option2": "Alliteration",
+    "option3": "Dialogue",
+    "option4": "Caption",
+    "ans": 3,
+    "definition": "Dialogue lets characters talk directly to one another, marked by quotation marks like \"Hello!\"."
+  },
+  {
+    "question": "Which story opening phrase is most famous for starting classic fairy tales?",
+    "option1": "Once upon a time",
+    "option2": "In recent breaking news",
+    "option3": "To whom it may concern",
+    "option4": "Dear diary today",
+    "ans": 1,
+    "definition": "'Once upon a time' signals that readers are entering a magical, timeless fairy-tale world."
+  },
+  {
+    "question": "Which phrase famously closes many traditional fairy tales?",
+    "option1": "The store closes at five",
+    "option2": "They lived happily ever after",
+    "option3": "Wait for tomorrow's newspaper",
+    "option4": "Please turn to page one",
+    "ans": 2,
+    "definition": "Classic fairy tales often finish with the joyful resolution, 'And they lived happily ever after.'"
+  },
+  {
+    "question": "Which genre features impossible magic, talking beasts, or imaginary kingdoms like Narnia or Hogwarts?",
+    "option1": "Dictionary",
+    "option2": "Biography",
+    "option3": "Almanac",
+    "option4": "Fantasy",
+    "ans": 4,
+    "definition": "Fantasy stories build imaginative worlds filled with magic, mythical creatures, and wonder."
+  },
+  {
+    "question": "Which genre centers on solving a puzzle, missing object, or secret clue?",
+    "option1": "Mystery",
+    "option2": "Atlas",
+    "option3": "Cookbook",
+    "option4": "Poetry",
+    "ans": 1,
+    "definition": "Mystery books invite readers to follow clues alongside detectives like Nancy Drew or Encyclopedia Brown."
+  },
+  {
+    "question": "What is a 'tall tale'?",
+    "option1": "A serious science textbook",
+    "option2": "A true newspaper report",
+    "option3": "An exaggerated, humorous folk story about larger-than-life heroes like Paul Bunyan",
+    "option4": "A tiny book printed on pocket cards",
+    "ans": 3,
+    "definition": "American tall tales playfully exaggerate feats, like giant lumberjack Paul Bunyan and his blue ox Babe."
+  },
+  {
+    "question": "In American tall tales, what color is Paul Bunyan's giant ox named Babe?",
+    "option1": "Spotted",
+    "option2": "Red",
+    "option3": "Golden",
+    "option4": "Blue",
+    "ans": 4,
+    "definition": "Legends say Paul Bunyan rescued Babe the Blue Ox during the Winter of the Blue Snow."
+  },
+  {
+    "question": "What is a 'myth'?",
+    "option1": "A math workbook",
+    "option2": "An ancient traditional story explaining gods, heroes, or how nature works",
+    "option3": "A modern shopping list",
+    "option4": "A weather forecast",
+    "ans": 2,
+    "definition": "Cultures around the world told myths—like Greek or Norse myths—to explain thunder, seasons, and heroic deeds."
+  },
+  {
+    "question": "In Greek mythology, who was the winged horse that could fly through the sky?",
+    "option1": "Pegasus",
+    "option2": "Cerberus",
+    "option3": "Cyclops",
+    "option4": "Minotaur",
+    "ans": 1,
+    "definition": "Pegasus was the legendary pure white horse with feathered wings in Greek myths."
+  },
+  {
+    "question": "In Greek mythology, what is the name of the three-headed dog guarding the Underworld?",
+    "option1": "Pegasus",
+    "option2": "Griffin",
+    "option3": "Medusa",
+    "option4": "Cerberus",
+    "ans": 4,
+    "definition": "Cerberus was the giant three-headed hound who kept watch at the gates of the Underworld."
+  },
+  {
+    "question": "In Greek mythology, who turned anyone who looked directly at her snake-haired face into stone?",
+    "option1": "Persephone",
+    "option2": "Medusa",
+    "option3": "Artemis",
+    "option4": "Athena",
+    "ans": 2,
+    "definition": "Hero Perseus had to use his polished shield as a mirror so he wouldn't look directly at Medusa."
+  },
+  {
+    "question": "In legends of King Arthur, what is the name of Arthur's famous sword?",
+    "option1": "Mjolnir",
+    "option2": "Riptide",
+    "option3": "Excalibur",
+    "option4": "Sting",
+    "ans": 3,
+    "definition": "King Arthur pulled the sword from the stone and carried the legendary blade Excalibur."
+  },
+  {
+    "question": "In legends of King Arthur, what shape was the table where Arthur's knights sat as equals?",
+    "option1": "Hexagonal",
+    "option2": "Round",
+    "option3": "Triangular",
+    "option4": "Square",
+    "ans": 2,
+    "definition": "The Round Table had no 'head' seat, showing that all of Arthur's knights shared equal honor."
+  },
+  {
+    "question": "In English folk tales, who steals from the rich to help the poor in Sherwood Forest?",
+    "option1": "Jack Frost",
+    "option2": "King Midas",
+    "option3": "Robin Hood",
+    "option4": "Gulliver",
+    "ans": 3,
+    "definition": "Robin Hood and his Merry Men, including Little John and Friar Tuck, camped in Sherwood Forest."
+  },
+  {
+    "question": "In the Greek myth of King Midas, what happens to everything King Midas touches after his wish is granted?",
+    "option1": "It shrinks to tiny size",
+    "option2": "It floats into the air",
+    "option3": "It turns into ice",
+    "option4": "It turns to solid gold",
+    "ans": 4,
+    "definition": "Midas learns that his 'golden touch' is a curse when even his food, drink, and loved ones turn into cold gold."
+  },
+  {
+    "question": "In 'The Arabian Nights', who tells a new cliffhanger story each night for 1,001 nights?",
+    "option1": "Scheherazade",
+    "option2": "Jasmine",
+    "option3": "Rapunzel",
+    "option4": "Cinderella",
+    "ans": 1,
+    "definition": "Clever storyteller Scheherazade captivates the king night after night with tales of Sinbad, Aladdin, and Ali Baba."
+  },
+  {
+    "question": "In 'The Voyages of Sinbad the Sailor', what giant mythical bird carries Sinbad across the sea?",
+    "option1": "A phoenix",
+    "option2": "The Roc",
+    "option3": "A griffin",
+    "option4": "A pelican",
+    "ans": 2,
+    "definition": "The Roc is a colossal legendary bird huge enough to lift elephants and carry Sinbad out of a hidden valley."
+  },
+  {
+    "question": "In 'Gulliver's Travels' by Jonathan Swift, what is special about the people of Lilliput?",
+    "option1": "They are made of porcelain",
+    "option2": "They live underwater in bubbles",
+    "option3": "They are tiny, only about six inches tall",
+    "option4": "They are twice as tall as oak trees",
+    "ans": 3,
+    "definition": "Shipwrecked Lemuel Gulliver wakes up tied down by hundreds of miniature citizens in Lilliput."
+  },
+  {
+    "question": "In 'The Sword in the Stone', who is the wise wizard who mentors young Arthur?",
+    "option1": "Aladdin",
+    "option2": "Dumbledore",
+    "option3": "Gandalf",
+    "option4": "Merlin",
+    "ans": 4,
+    "definition": "Merlin the magician guides young Arthur—nicknamed Wart—before Arthur draws the sword from the stone."
+  },
+  {
+    "question": "In 'The Boy Who Harnessed the Wind' (young readers' edition), what does William Kamkwamba build from scrap parts?",
+    "option1": "A windmill to bring electricity and water to his village",
+    "option2": "A wooden submarine",
+    "option3": "A solar airplane",
+    "option4": "A stone bridge",
+    "ans": 1,
+    "definition": "Inspired by science books in his Malawian village library, William built a working windmill out of bicycle parts and scrap."
+  },
+  {
+    "question": "What prestigious annual medal is awarded in the United States for the most distinguished children's picture book illustrations?",
+    "option1": "The Booker Prize",
+    "option2": "The Nobel Prize",
+    "option3": "The Olympic Medal",
+    "option4": "The Caldecott Medal",
+    "ans": 4,
+    "definition": "Named after illustrator Randolph Caldecott, the Caldecott Medal honors outstanding artwork in American picture books."
+  },
+  {
+    "question": "What famous annual medal is awarded in the United States for the most distinguished contribution to children's literature?",
+    "option1": "The Pulitzer Cartoon Prize",
+    "option2": "The Newbery Medal",
+    "option3": "The Grammy Award",
+    "option4": "The Tony Award",
+    "ans": 2,
+    "definition": "First awarded in 1922, the Newbery Medal honors great children's books like 'Charlotte's Web' (Honor) and 'A Wrinkle in Time'."
+  },
+  {
+    "question": "In 'The Polar Express' by Chris Van Allsburg, what small gift does Santa give the boy on Christmas Eve?",
+    "option1": "A golden compass",
+    "option2": "A wooden train whistle",
+    "option3": "A silver sleigh bell",
+    "option4": "A wool scarf",
+    "ans": 3,
+    "definition": "Only those who truly believe in the spirit of Christmas can still hear the sweet ring of the silver sleigh bell."
+  },
+  {
+    "question": "In 'Corduroy' by Don Freeman, what is Corduroy the teddy bear searching for in the department store at night?",
+    "option1": "A missing button from his overalls",
+    "option2": "A pair of glasses",
+    "option3": "His lost suitcase",
+    "option4": "His red bowtie",
+    "ans": 1,
+    "definition": "Toy bear Corduroy wanders the store looking for his lost green overall button before Lisa buys him and sews one on."
+  },
+  {
+    "question": "In 'The Velveteen Rabbit' by Margery Williams, how does a toy become 'Real'?",
+    "option1": "By drinking rainbow dew",
+    "option2": "By being truly loved by a child for a long time",
+    "option3": "By winning a toy contest",
+    "option4": "By flying around the moon",
+    "ans": 2,
+    "definition": "The wise Skin Horse explains that when a child loves a toy deeply, even if its fur wears off, it becomes Real."
+  },
+  {
+    "question": "In 'Stuart Little', what surprises Mr. and Mrs. Little about their second son Stuart?",
+    "option1": "He looks just like a tiny mouse",
+    "option2": "He has green wings",
+    "option3": "He sleeps upside down like a bat",
+    "option4": "He can breathe fire",
+    "ans": 1,
+    "definition": "Even though he is only two inches tall and looks like a mouse, Stuart paddles a canoe and drives a toy car in New York."
+  },
+  {
+    "question": "In 'Charlie and the Chocolate Factory', what happens to Violet Beauregarde when she chews an experimental gum?",
+    "option1": "She turns into chocolate",
+    "option2": "She floats up to the ceiling",
+    "option3": "She shrinks to the size of a pea",
+    "option4": "She turns purple and swells up like a giant blueberry",
+    "ans": 4,
+    "definition": "Against Willy Wonka's warning, Violet chews the three-course dinner gum and puffs up into a huge blueberry."
+  },
+  {
+    "question": "In 'Charlie and the Chocolate Factory', which child falls into the chocolate river after leaning over to drink from it?",
+    "option1": "Charlie Bucket",
+    "option2": "Veruca Salt",
+    "option3": "Augustus Gloop",
+    "option4": "Mike Teavee",
+    "ans": 3,
+    "definition": "Greedy Augustus Gloop leans too far over the chocolate river, tumbles in, and gets sucked up a glass pipe."
+  },
+  {
+    "question": "In 'Charlie and the Chocolate Factory', who wins Willy Wonka's entire chocolate factory at the end?",
+    "option1": "Augustus Gloop",
+    "option2": "Mike Teavee",
+    "option3": "Veruca Salt",
+    "option4": "Charlie Bucket",
+    "ans": 4,
+    "definition": "Kind, honest Charlie Bucket follows the rules and stays last, so Willy Wonka chooses him to inherit the factory."
+  },
+  {
+    "question": "In 'The Magic School Bus' books by Joanna Cole, who drives the bus and takes her class on wild science field trips?",
+    "option1": "Mrs. Piggle-Wiggle",
+    "option2": "Miss Honey",
+    "option3": "Ms. Frizzle",
+    "option4": "Miss Nelson",
+    "ans": 3,
+    "definition": "With her lizard Liz and wild patterned dresses, Ms. Frizzle shrinks or blasts off the school bus to teach science firsthand."
+  },
+  {
+    "question": "In 'Fantastic Mr. Fox' by Roald Dahl, what are the names of the three mean farmers chasing Mr. Fox?",
+    "option1": "Boggis, Bunce, and Bean",
+    "option2": "Snap, Crackle, and Pop",
+    "option3": "Huey, Dewey, and Louie",
+    "option4": "Tom, Dick, and Harry",
+    "ans": 1,
+    "definition": "Clever Mr. Fox tunnels underground to outsmart greedy farmers Boggis, Bunce, and Bean and feed his family."
+  },
+  {
+    "question": "In 'The Chronicles of Narnia', who is the gentle faun (half-man, half-goat) Lucy meets by the lamppost?",
+    "option1": "Reepicheep",
+    "option2": "Mr. Tumnus",
+    "option3": "Puddleglum",
+    "option4": "Mr. Beaver",
+    "ans": 2,
+    "definition": "Mr. Tumnus invites Lucy for tea and sardines on toast in his cozy cave shortly after she steps into Narnia."
+  },
+  {
+    "question": "In 'The Chronicles of Narnia', what glowing object marks the spot where children enter Narnia from the wardrobe?",
+    "option1": "A lamppost",
+    "option2": "A windmill",
+    "option3": "A fountain",
+    "option4": "A lighthouse",
+    "ans": 1,
+    "definition": "Standing in the snowy woods of Lantern Waste, the lonely iron lamppost guides Lucy back toward the wardrobe."
+  },
+  {
+    "question": "In 'The Wizard of Oz', what color shoes does Dorothy wear in L. Frank Baum's original 1900 book?",
+    "option1": "Golden boots",
+    "option2": "Silver shoes",
+    "option3": "Ruby slippers",
+    "option4": "Emerald sandals",
+    "ans": 2,
+    "definition": "While the famous 1939 movie made them ruby red, in Baum's original book Dorothy wears magical silver shoes!"
+  },
+  {
+    "question": "In 'The Wizard of Oz', what is the name of Dorothy's little black dog?",
+    "option1": "Max",
+    "option2": "Clifford",
+    "option3": "Toto",
+    "option4": "Spot",
+    "ans": 3,
+    "definition": "Toto stays faithfully by Dorothy's side from Kansas through Oz and back home again."
+  },
+  {
+    "question": "In 'The Wizard of Oz', what does the Cowardly Lion want most from the Wizard?",
+    "option1": "Bigger paws",
+    "option2": "A silver mane",
+    "option3": "A louder roar",
+    "option4": "Courage",
+    "ans": 4,
+    "definition": "The Cowardly Lion thinks he is afraid of everything, even though he bravely leaps across danger to save his friends."
+  },
+  {
+    "question": "In 'The Jungle Book', who is the fearless mongoose who protects a human family from cobras in a separate story?",
+    "option1": "Rikki-Tikki-Tavi",
+    "option2": "Hathi",
+    "option3": "Akela",
+    "option4": "Kaa",
+    "ans": 1,
+    "definition": "In one of Kipling's most thrilling stories in 'The Jungle Book', Rikki-Tikki-Tavi battles Nag and Nagaina to protect Teddy's family."
+  },
+  {
+    "question": "In 'Winnie-the-Pooh', what is the name of the tiny kangaroo who lives in Kanga's pouch?",
+    "option1": "Tigger",
+    "option2": "Piglet",
+    "option3": "Roo",
+    "option4": "Lumpy",
+    "ans": 3,
+    "definition": "Little Roo loves jumping and exploring the Hundred Acre Wood alongside his mother Kanga and his friend Tigger."
+  },
+  {
+    "question": "In 'Harry Potter', what are the names of Harry's two best friends at Hogwarts?",
+    "option1": "Luna Lovegood and Cedric Diggory",
+    "option2": "Draco Malfoy and Neville Longbottom",
+    "option3": "Fred and George Weasley",
+    "option4": "Ron Weasley and Hermione Granger",
+    "ans": 4,
+    "definition": "Harry meets Ron and Hermione on the Hogwarts Express, and together the trio faces mysteries and challenges."
+  },
+  {
+    "question": "In 'Harry Potter', which Hogwarts house is Harry sorted into by the Sorting Hat?",
+    "option1": "Slytherin",
+    "option2": "Gryffindor",
+    "option3": "Ravenclaw",
+    "option4": "Hufflepuff",
+    "ans": 2,
+    "definition": "The Sorting Hat places brave and daring Harry Potter into Gryffindor House alongside Ron and Hermione."
+  },
+  {
+    "question": "In 'Harry Potter', what tiny winged golden ball ends a game of Quidditch when caught?",
+    "option1": "The Quaffle",
+    "option2": "The Golden Snitch",
+    "option3": "The Bludger",
+    "option4": "The Broomstick",
+    "ans": 2,
+    "definition": "As Seeker for Gryffindor, Harry races to catch the fast-flying Golden Snitch for 150 points."
+  },
+  {
+    "question": "In 'Alice's Adventures in Wonderland', what game does the Queen of Hearts play using flamingos as mallets?",
+    "option1": "Tennis",
+    "option2": "Golf",
+    "option3": "Polo",
+    "option4": "Croquet",
+    "ans": 4,
+    "definition": "In Wonderland's chaotic royal garden, players use live flamingos as mallets and hedgehogs as croquet balls."
+  },
+  {
+    "question": "In 'Alice's Adventures in Wonderland', what does a bottle labeled 'DRINK ME' cause Alice to do?",
+    "option1": "Shrink very small",
+    "option2": "Turn upside down",
+    "option3": "Fall asleep for a year",
+    "option4": "Grow wings",
+    "ans": 1,
+    "definition": "After drinking from the 'DRINK ME' bottle, Alice shrinks down to ten inches tall so she can fit through the tiny door."
+  },
+  {
+    "question": "In 'Peter Pan', how do Peter Pan and the Darling children fly to Neverland?",
+    "option1": "Climbing a rainbow ladder",
+    "option2": "Sitting on floating pillows",
+    "option3": "With happy thoughts and a pinch of pixie dust",
+    "option4": "Riding a giant kite",
+    "ans": 3,
+    "definition": "Peter Pan teaches Wendy, John, and Michael to think lovely thoughts while Tinker Bell shakes fairy dust on them."
+  },
+  {
+    "question": "In 'Pinocchio', what kind of giant sea creature swallows Geppetto and Pinocchio in the original story?",
+    "option1": "An octopus",
+    "option2": "A swordfish",
+    "option3": "A sea serpent",
+    "option4": "A giant shark (dogfish)",
+    "ans": 4,
+    "definition": "In Carlo Collodi's original novel, a giant shark swallows Geppetto; in the Disney film, it became Monstro the whale."
+  },
+  {
+    "question": "In 'Cinderella', who helps Cinderella get ready for the royal ball when her stepsisters leave her behind?",
+    "option1": "Her Fairy Godmother",
+    "option2": "A talking owl",
+    "option3": "The royal baker",
+    "option4": "Seven dwarfs",
+    "ans": 1,
+    "definition": "Cinderella's Fairy Godmother turns a pumpkin, mice, and rags into a dazzling coach, horses, and ball gown."
+  },
+  {
+    "question": "In 'Beauty and the Beast', why does Belle love visiting the Beast's castle library?",
+    "option1": "It has a swimming pool inside",
+    "option2": "It plays loud rock music",
+    "option3": "It is filled from floor to ceiling with thousands of books",
+    "option4": "It grows candy on shelves",
+    "ans": 3,
+    "definition": "Book-loving Belle is thrilled when the Beast gifts her his grand library stacked high with stories."
+  },
+  {
+    "question": "In 'Aladdin', how many wishes does a classic genie usually grant a master in popular tales?",
+    "option1": "One wish",
+    "option2": "Three wishes",
+    "option3": "Seven wishes",
+    "option4": "Ten wishes",
+    "ans": 2,
+    "definition": "In many retellings of Aladdin and genie stories, the genie offers three wishes—though in the oldest tale the lamp had unlimited wishes!"
+  },
+  {
+    "question": "In Dr. Seuss's 'Oh, the Places You'll Go!', what is the book encouraging readers to do?",
+    "option1": "Face life's ups and downs with courage and curiosity",
+    "option2": "Stay indoors whenever it rains",
+    "option3": "Never travel outside your hometown",
+    "option4": "Only read cookbooks",
+    "ans": 1,
+    "definition": "Dr. Seuss's uplifting last book inspires readers of all ages to explore new adventures even when things get bumpy."
+  },
+  {
+    "question": "In Dr. Seuss's 'The Cat in the Hat', who warns the children that the Cat should NOT be in the house?",
+    "option1": "Their neighbor",
+    "option2": "Their puppy",
+    "option3": "Their pet fish",
+    "option4": "Their parrot",
+    "ans": 3,
+    "definition": "The worried goldfish in the bowl keeps trying to stop the Cat's messy balancing tricks before Mother gets home."
+  },
+  {
+    "question": "In Dr. Seuss's 'The Cat in the Hat', what are the names of the two mischievous blue-haired helpers inside the red box?",
+    "option1": "Flip and Flop",
+    "option2": "Zip and Zap",
+    "option3": "Ping and Pong",
+    "option4": "Thing One and Thing Two",
+    "ans": 4,
+    "definition": "Thing One and Thing Two fly kites inside the house until the children catch them in a net."
+  },
+  {
+    "question": "In 'The Little Red Riding Hood', what question does Little Red Riding Hood ask the wolf right before noticing his big teeth?",
+    "option1": "How many wolves live here?",
+    "option2": "What big eyes/ears you have!",
+    "option3": "What time is dinner?",
+    "option4": "Where did you buy your hat?",
+    "ans": 2,
+    "definition": "Noticing something strange about 'Grandmother', Little Red exclaims over his big ears, big eyes, and big teeth!"
+  },
+  {
+    "question": "In 'Snow White', how is Snow White awakened from her deep sleep after biting the poisoned apple?",
+    "option1": "A rooster crows at sunrise",
+    "option2": "Snow falls on her nose",
+    "option3": "The piece of poisoned apple dislodges from her throat (or a prince awakens her)",
+    "option4": "She drinks ten cups of coffee",
+    "ans": 3,
+    "definition": "In the Brothers Grimm tale, the piece of apple falls from Snow White's throat when her glass coffin is jolted; in films, true love's kiss wakes her."
+  },
+  {
+    "question": "In 'The Tortoise and the Hare', what mistake causes the confident Hare to lose the race?",
+    "option1": "He stops to eat carrots for three days",
+    "option2": "He stops partway to take a nap",
+    "option3": "He runs in the wrong direction",
+    "option4": "He trips over his own shoelaces",
+    "ans": 2,
+    "definition": "Sure that the Tortoise can never catch up, the Hare lies down for a nap and wakes up too late."
+  },
+  {
+    "question": "In 'The Boy Who Cried Wolf', what animal is the boy supposed to protect from danger?",
+    "option1": "Cows",
+    "option2": "Chickens",
+    "option3": "Goats",
+    "option4": "Sheep",
+    "ans": 4,
+    "definition": "The shepherd boy sits on the hillside watching the village's flock of sheep."
+  },
+  {
+    "question": "In 'The Lion and the Mouse', why does the Lion let the little Mouse go at first?",
+    "option1": "He is amused by the Mouse's promise to help him someday and decides to show mercy",
+    "option2": "The Mouse gives him a piece of cheese",
+    "option3": "A hunter scares the Lion away",
+    "option4": "The Mouse escapes through a hole",
+    "ans": 1,
+    "definition": "The mighty Lion laughs at the thought of a tiny mouse helping him, yet kindly lets him go free."
+  },
+  {
+    "question": "What is the name of the girl who visits Narnia with her brothers Peter and Edmund and sister Susan?",
+    "option1": "Dorothy",
+    "option2": "Wendy",
+    "option3": "Alice",
+    "option4": "Lucy",
+    "ans": 4,
+    "definition": "Youngest sister Lucy Pevensie is the first to discover the snowy land of Narnia inside the wardrobe."
+  },
+  {
+    "question": "In 'A Bear Called Paddington', what does Paddington wear besides his red bush hat?",
+    "option1": "A blue duffle coat",
+    "option2": "A striped sweater",
+    "option3": "A green cape",
+    "option4": "A yellow raincoat",
+    "ans": 1,
+    "definition": "Paddington Bear is famously pictured in his blue duffle coat, red hat, and Wellington boots."
+  },
+  {
+    "question": "In 'The Tale of Peter Rabbit', how do Peter's three well-behaved sisters spend their afternoon?",
+    "option1": "Swimming in the pond",
+    "option2": "Taking naps in Mr. McGregor's shed",
+    "option3": "Picking blackberries down the lane",
+    "option4": "Baking carrot pies",
+    "ans": 3,
+    "definition": "Flopsy, Mopsy, and Cotton-tail obey their mother and enjoy bread, milk, and blackberries for supper."
+  },
+  {
+    "question": "In 'The Tale of Peter Rabbit', what happens to Peter's blue jacket with brass buttons?",
+    "option1": "He gives it to a friendly robin",
+    "option2": "He leaves it behind tangled in a gooseberry net",
+    "option3": "He drops it in a watering can",
+    "option4": "He trades it for three carrots",
+    "ans": 2,
+    "definition": "Running from Mr. McGregor, Peter gets caught in a net and slips out of his jacket, which Mr. McGregor uses on a scarecrow."
+  },
+  {
+    "question": "In 'The Very Hungry Caterpillar', which day does the caterpillar eat one green leaf to feel better after a stomachache?",
+    "option1": "Wednesday",
+    "option2": "Monday",
+    "option3": "Sunday",
+    "option4": "Friday",
+    "ans": 3,
+    "definition": "After eating junk food on Saturday and getting a tummy ache, the caterpillar eats one nice green leaf on Sunday."
+  },
+  {
+    "question": "In 'The Gruffalo', what is the Gruffalo's favorite food according to the mouse?",
+    "option1": "Roasted chestnuts",
+    "option2": "Honeycomb and milk",
+    "option3": "Acorn soup and berry pie",
+    "option4": "Roasted fox, owl ice cream, and scrambled snake",
+    "ans": 4,
+    "definition": "The mouse invents hilarious Gruffalo snacks matching whichever animal is trying to eat him—until the mouse says his own favorite food is Gruffalo crumble!"
+  }
+]

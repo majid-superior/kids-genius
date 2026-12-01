@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What does CPU stand for—the 'brain' of a computer that carries out instructions?",
+    "option1": "Central Processing Unit",
+    "option2": "Computer Power Unit",
+    "option3": "Central Printing Unit",
+    "option4": "Control Program Utility",
+    "ans": 1,
+    "definition": "The CPU fetches, decodes, and runs millions or billions of instructions every second to make programs work."
+  },
+  {
+    "question": "What does RAM stand for—the computer's fast, temporary working memory?",
+    "option1": "Remote Access Monitor",
+    "option2": "Random Access Memory",
+    "option3": "Read Always Memory",
+    "option4": "Rapid Action Mouse",
+    "ans": 2,
+    "definition": "RAM holds apps and data you are using right now, and it clears out when the computer shuts off."
+  },
+  {
+    "question": "What is the difference between RAM and an SSD or hard drive?",
+    "option1": "SSD is only for mice; RAM is only for printers",
+    "option2": "RAM is temporary fast working memory; an SSD keeps files saved even when power is off",
+    "option3": "There is no difference",
+    "option4": "RAM holds photos forever; SSD deletes everything daily",
+    "ans": 2,
+    "definition": "Saving your homework writes it to permanent storage like an SSD so it stays safe after turning off the computer."
+  },
+  {
+    "question": "What does SSD stand for in modern computers and laptops?",
+    "option1": "Super Speed Disk",
+    "option2": "Solid State Drive",
+    "option3": "System Screen Display",
+    "option4": "Simple Software Data",
+    "ans": 2,
+    "definition": "An SSD stores files on fast memory chips with no spinning moving parts, making computers boot up quickly."
+  },
+  {
+    "question": "What is computer 'hardware'?",
+    "option1": "Songs played on speakers",
+    "option2": "The physical parts of a computer you can touch, like the screen, keyboard, and CPU",
+    "option3": "Websites on the internet",
+    "option4": "Only video games",
+    "ans": 2,
+    "definition": "Hardware includes every physical piece—monitor, mouse, circuit boards, speakers, and cables."
+  },
+  {
+    "question": "What is computer 'software'?",
+    "option1": "Soft foam mousepads",
+    "option2": "Metal computer cases",
+    "option3": "Plastic keys on a keyboard",
+    "option4": "The programs, apps, and coded instructions that tell hardware what to do",
+    "ans": 4,
+    "definition": "Web browsers, word processors, games, and operating systems are all examples of software."
+  },
+  {
+    "question": "What is the main circuit board inside a computer that connects the CPU, RAM, and storage together?",
+    "option1": "The mousepad",
+    "option2": "The keyboard",
+    "option3": "The monitor",
+    "option4": "The motherboard",
+    "ans": 4,
+    "definition": "The motherboard acts like the computer's nervous system, linking power and data pathways between every component."
+  },
+  {
+    "question": "What is an operating system (OS), such as Windows, macOS, Linux, iOS, or Android?",
+    "option1": "A type of monitor cable",
+    "option2": "A printer ink cartridge",
+    "option3": "Core system software that manages hardware and lets apps run smoothly",
+    "option4": "A website for shopping",
+    "ans": 3,
+    "definition": "The operating system manages memory, files, screens, and keyboards so all your other apps can run."
+  },
+  {
+    "question": "What is a computer 'input device'?",
+    "option1": "A printer making paper pages",
+    "option2": "A monitor showing video",
+    "option3": "A tool that sends information INTO a computer, like a keyboard, mouse, or microphone",
+    "option4": "A speaker playing music",
+    "ans": 3,
+    "definition": "Input devices let humans send typing, clicks, voice, or camera pictures into the computer."
+  },
+  {
+    "question": "What is a computer 'output device'?",
+    "option1": "A keyboard",
+    "option2": "A computer mouse",
+    "option3": "A microphone",
+    "option4": "A tool that sends information OUT from a computer to you, like a monitor, speakers, or printer",
+    "ans": 4,
+    "definition": "Output devices display pictures, print pages, or play sounds produced by the computer."
+  },
+  {
+    "question": "Why is a touchscreen on a tablet BOTH an input and an output device?",
+    "option1": "It stores files inside glass",
+    "option2": "It charges batteries with Wi-Fi",
+    "option3": "It shows pictures (output) AND senses your finger taps (input)",
+    "option4": "It prints paper and plays CDs",
+    "ans": 3,
+    "definition": "A touchscreen displays graphics while detecting your finger swipes and taps right on the glass."
+  },
+  {
+    "question": "What does GPU stand for—the specialized chip great at drawing 3D graphics, games, and animations?",
+    "option1": "Global Printing Unit",
+    "option2": "Graphics Processing Unit",
+    "option3": "General Power Utility",
+    "option4": "Game Play User",
+    "ans": 2,
+    "definition": "A GPU handles thousands of visual calculations at once to render smooth graphics, videos, and games."
+  },
+  {
+    "question": "What is an 'algorithm' in computer science?",
+    "option1": "A random password",
+    "option2": "A type of computer screen",
+    "option3": "A clear step-by-step set of instructions to solve a problem or complete a task",
+    "option4": "A broken wire inside a laptop",
+    "ans": 3,
+    "definition": "Just like a baking recipe, an algorithm lists exact steps in order so a computer can reach the right result."
+  },
+  {
+    "question": "In coding, what is a 'variable'?",
+    "option1": "A button on a monitor",
+    "option2": "A typo in a sentence",
+    "option3": "A wire connecting a mouse",
+    "option4": "A named container in memory that stores a value that can change, like a game score",
+    "ans": 4,
+    "definition": "Variables let programs remember things like playerName, livesLeft, or score and update them as you play."
+  },
+  {
+    "question": "In coding, what is a 'loop'?",
+    "option1": "A tangled charger cable",
+    "option2": "Deleting a whole program",
+    "option3": "A control structure that repeats a block of instructions multiple times",
+    "option4": "Turning off Wi-Fi",
+    "ans": 3,
+    "definition": "Instead of writing 'jump' ten times, coders use a loop like 'repeat 10 times' to keep code short and clean."
+  },
+  {
+    "question": "In coding, what is a 'conditional' statement (like IF / ELSE)?",
+    "option1": "Code that makes a decision based on whether a condition is true or false",
+    "option2": "A file that stores photos",
+    "option3": "A loop that never stops",
+    "option4": "A tool that cleans screens",
+    "ans": 1,
+    "definition": "For example: IF score > 100, show 'You Win!' ELSE keep playing!"
+  },
+  {
+    "question": "In coding, what is a 'bug'?",
+    "option1": "A battery icon",
+    "option2": "A mistake or error in a program that causes it to behave unexpectedly or crash",
+    "option3": "A fast Wi-Fi signal",
+    "option4": "A tiny insect living in keyboards",
+    "ans": 2,
+    "definition": "Fun history: engineers actually found a real moth stuck in an early relay computer in 1947 and taped it into their logbook as a 'bug'!"
+  },
+  {
+    "question": "What is 'debugging'?",
+    "option1": "Finding and fixing errors (bugs) in computer code",
+    "option2": "Spraying keyboards with cleaner",
+    "option3": "Adding more passwords",
+    "option4": "Turning brightness up",
+    "ans": 1,
+    "definition": "Every coder spends time debugging—testing step by step to track down why code isn't doing what was planned."
+  },
+  {
+    "question": "In coding, what is a 'function' (or procedure)?",
+    "option1": "A type of computer monitor",
+    "option2": "An internet cable",
+    "option3": "A broken keyboard key",
+    "option4": "A reusable named block of code that performs a specific task whenever you call it",
+    "ans": 4,
+    "definition": "Functions save time because you write a task once—like drawStar()—and reuse it anywhere in your program."
+  },
+  {
+    "question": "What two digits make up the 'binary' number system used by computers?",
+    "option1": "A and B",
+    "option2": "1 and 2",
+    "option3": "0 through 9",
+    "option4": "0 and 1",
+    "ans": 4,
+    "definition": "Inside computer chips, millions of tiny switches are either OFF (0) or ON (1)—making binary perfect for computers!"
+  },
+  {
+    "question": "What is a single 0 or 1 in computer binary data called?",
+    "option1": "A bit",
+    "option2": "A byte",
+    "option3": "A bug",
+    "option4": "A pixel",
+    "ans": 1,
+    "definition": "'Bit' is short for 'binary digit'—the smallest unit of information in computing."
+  },
+  {
+    "question": "How many bits make 1 byte?",
+    "option1": "2 bits",
+    "option2": "100 bits",
+    "option3": "8 bits",
+    "option4": "4 bits",
+    "ans": 3,
+    "definition": "Eight bits grouped together make 1 byte, which is enough to represent a single letter like 'A' or a number from 0 to 255!"
+  },
+  {
+    "question": "Which data storage unit is larger: 1 Kilobyte (KB), 1 Megabyte (MB), or 1 Gigabyte (GB)?",
+    "option1": "They are all equal",
+    "option2": "1 Kilobyte (KB)",
+    "option3": "1 Megabyte (MB)",
+    "option4": "1 Gigabyte (GB)",
+    "ans": 4,
+    "definition": "Storage grows by roughly a thousand each step: Byte -> Kilobyte -> Megabyte -> Gigabyte -> Terabyte."
+  },
+  {
+    "question": "What is a 'pixel' on a computer monitor or phone screen?",
+    "option1": "A spam email",
+    "option2": "One tiny colored dot that combines with millions of others to form an image",
+    "option3": "A coding loop",
+    "option4": "A cable inside a mouse",
+    "ans": 2,
+    "definition": "Short for 'picture element,' every screen image is built from a grid of tiny red-green-blue glowing pixels."
+  },
+  {
+    "question": "What does HTML stand for—the language used to create the structure of web pages?",
+    "option1": "High Tech Machine Learning",
+    "option2": "HyperText Markup Language",
+    "option3": "Home Tool Memory Link",
+    "option4": "Hyper Type Main Logic",
+    "ans": 2,
+    "definition": "HTML uses tags like <h1> for headings and <p> for paragraphs to organize content on websites."
+  },
+  {
+    "question": "What does CSS do when building a website?",
+    "option1": "Styles the webpage with colors, fonts, spacing, and layout",
+    "option2": "Cools down the CPU fan",
+    "option3": "Stores passwords on servers",
+    "option4": "Replaces keyboards",
+    "ans": 1,
+    "definition": "If HTML is the skeleton of a webpage, CSS (Cascading Style Sheets) is the paint, clothes, and design!"
+  },
+  {
+    "question": "Which programming language makes websites interactive—like games, animations, and clickable buttons?",
+    "option1": "HTML only",
+    "option2": "Binary paper",
+    "option3": "Microsoft Paint",
+    "option4": "JavaScript",
+    "ans": 4,
+    "definition": "JavaScript runs inside web browsers so buttons respond, quizzes score your answers, and animations move."
+  },
+  {
+    "question": "What is Scratch, developed by MIT for kids?",
+    "option1": "A hardware screwdriver",
+    "option2": "A web browser",
+    "option3": "An antivirus scanner",
+    "option4": "A visual block-based coding language where you snap colorful blocks together to build games and stories",
+    "ans": 4,
+    "definition": "In Scratch, kids snap motion, sound, loop, and event blocks together to animate characters called sprites without worrying about typing typos."
+  },
+  {
+    "question": "In Scratch, what is a 'sprite'?",
+    "option1": "A character or object on the stage that you can program to move, talk, and interact",
+    "option2": "A lemon-lime soda",
+    "option3": "A web address",
+    "option4": "A bug in the CPU",
+    "ans": 1,
+    "definition": "Scratch projects start with the Scratch Cat sprite, and you can add or draw any sprites you like!"
+  },
+  {
+    "question": "In Scratch, what is the 'Stage'?",
+    "option1": "A wooden theater box",
+    "option2": "A password lock",
+    "option3": "The background area where sprites move around and perform your project",
+    "option4": "A type of battery",
+    "ans": 3,
+    "definition": "You can switch backdrops on the Scratch Stage to change scenes from space to underwater!"
+  },
+  {
+    "question": "In coding, what data type stores text inside quotation marks, such as \"Hello, World!\"?",
+    "option1": "A loop",
+    "option2": "A string",
+    "option3": "An integer",
+    "option4": "A boolean",
+    "ans": 2,
+    "definition": "Strings hold words, sentences, or characters—like player names or quiz questions."
+  },
+  {
+    "question": "In coding, what data type can only ever have one of two values: true or false?",
+    "option1": "A boolean",
+    "option2": "A string",
+    "option3": "A float",
+    "option4": "A pixel",
+    "ans": 1,
+    "definition": "Named after mathematician George Boole, booleans answer yes/no questions like isGameOver = false."
+  },
+  {
+    "question": "In coding, what is an 'array' or 'list'?",
+    "option1": "A broken link",
+    "option2": "A monitor stand",
+    "option3": "An ordered collection that stores multiple items together under one variable name",
+    "option4": "A single number",
+    "ans": 3,
+    "definition": "A list lets you keep a whole inventory—like [\"apple\", \"map\", \"key\"]—in one organized place."
+  },
+  {
+    "question": "What is a 'comment' inside computer code (like // or # notes)?",
+    "option1": "A pop-up ad",
+    "option2": "An angry message online",
+    "option3": "A human-readable note explaining the code that the computer ignores when running",
+    "option4": "An error that stops the app",
+    "ans": 3,
+    "definition": "Good programmers write helpful comments so teammates—and their future selves—understand how tricky code works."
+  },
+  {
+    "question": "What is a 'web browser' (like Chrome, Firefox, Safari, or Edge)?",
+    "option1": "A search engine company only",
+    "option2": "A physical Wi-Fi router",
+    "option3": "Software that lets you visit and view websites on the internet",
+    "option4": "A USB flash drive",
+    "ans": 3,
+    "definition": "Your web browser requests webpages from servers around the world and draws them on your screen."
+  },
+  {
+    "question": "What does URL stand for—the web address you type into a browser bar?",
+    "option1": "Uniform Resource Locator",
+    "option2": "Universal Radio Link",
+    "option3": "United Robot Language",
+    "option4": "User Reading List",
+    "ans": 1,
+    "definition": "A URL like https://example.com tells your browser the exact address of the webpage you want to visit."
+  },
+  {
+    "question": "What is the difference between a web browser and a search engine (like Google or DuckDuckGo)?",
+    "option1": "A browser cannot open websites",
+    "option2": "A search engine is hardware",
+    "option3": "They are the exact same software",
+    "option4": "A browser is the app you open; a search engine is a website that helps you find other websites",
+    "ans": 4,
+    "definition": "You open a browser app first, then visit a search engine website when you want to look something up."
+  },
+  {
+    "question": "What is Wi-Fi?",
+    "option1": "A type of hard drive",
+    "option2": "A wired mouse cord",
+    "option3": "A coding language",
+    "option4": "Technology that connects devices to a network and the internet wirelessly using radio waves",
+    "ans": 4,
+    "definition": "Wi-Fi routers send and receive radio signals so laptops and tablets can go online without plugging in cables."
+  },
+  {
+    "question": "What is 'cloud storage' (like Google Drive or iCloud)?",
+    "option1": "Storing data inside rain clouds",
+    "option2": "Deleting old photos",
+    "option3": "Saving files on secure remote computers accessed over the internet instead of only on your device",
+    "option4": "Charging a phone wirelessly",
+    "ans": 3,
+    "definition": "Cloud storage lets you open your school project from another computer and protects files if a tablet breaks."
+  },
+  {
+    "question": "What does 'downloading' mean?",
+    "option1": "Sending your photo up to a server",
+    "option2": "Deleting an app",
+    "option3": "Copying a file or app FROM a remote internet server TO your own device",
+    "option4": "Unplugging your monitor",
+    "ans": 3,
+    "definition": "Download = bring down to your device; upload = send up to another computer or website."
+  },
+  {
+    "question": "What does 'uploading' mean?",
+    "option1": "Sending a file, photo, or video FROM your device TO a server or website on the internet",
+    "option2": "Printing on paper",
+    "option3": "Turning off Wi-Fi",
+    "option4": "Copying a game onto your laptop",
+    "ans": 1,
+    "definition": "When you turn in homework online, you upload your document from your computer to your teacher's site."
+  },
+  {
+    "question": "Which of these makes the STRONGEST password for an online account?",
+    "option1": "A long mix of unrelated words, numbers, and symbols like Tiger!Rocket49Moon",
+    "option2": "123456",
+    "option3": "your first name and birthday",
+    "option4": "password",
+    "ans": 1,
+    "definition": "Long, unique passwords (or passphrases) with uppercase, lowercase, numbers, and symbols are hardest for hackers to guess."
+  },
+  {
+    "question": "Why should you NEVER reuse the exact same password on every website?",
+    "option1": "Computers forget repeated words",
+    "option2": "If one website is hacked, attackers could try that password to break into all your other accounts",
+    "option3": "Passwords wear out after two uses",
+    "option4": "Websites charge extra money",
+    "ans": 2,
+    "definition": "Using a unique password for each important account keeps one leak from unlocking everything else."
+  },
+  {
+    "question": "What is 'two-factor authentication' (2FA)?",
+    "option1": "Using two keyboards",
+    "option2": "Typing your password twice",
+    "option3": "An extra security step requiring both your password AND a second check like a phone code",
+    "option4": "Sharing your password with two friends",
+    "ans": 3,
+    "definition": "Even if someone steals your password, 2FA stops them because they don't have your second verification code."
+  },
+  {
+    "question": "What is 'phishing' online?",
+    "option1": "Fixing bugs in Python",
+    "option2": "A relaxing video game about lakes",
+    "option3": "Fake emails or messages pretending to be trustworthy companies to trick people into giving away passwords",
+    "option4": "Downloading free wallpapers",
+    "ans": 3,
+    "definition": "Never click suspicious links asking urgently for passwords or credit cards—always verify with a parent or teacher."
+  },
+  {
+    "question": "Which personal information should kids NEVER post publicly online to strangers?",
+    "option1": "Favorite color",
+    "option2": "Favorite dinosaur",
+    "option3": "Favorite ice cream flavor",
+    "option4": "Home address, school name, phone number, and passwords",
+    "ans": 4,
+    "definition": "Keeping personal details private protects your real-world safety and prevents strangers from finding you."
+  },
+  {
+    "question": "What should you do right away if someone sends unkind, scary, or bullying messages online?",
+    "option1": "Do not reply; save a screenshot, block the person, and tell a trusted adult",
+    "option2": "Keep it a secret forever",
+    "option3": "Send mean messages back",
+    "option4": "Give them your password",
+    "ans": 1,
+    "definition": "Trusted adults—parents, guardians, or teachers—can help stop cyberbullying safely."
+  },
+  {
+    "question": "What is your 'digital footprint'?",
+    "option1": "The size of a computer mouse",
+    "option2": "The trail of posts, photos, comments, and searches you leave behind online",
+    "option3": "How fast you type",
+    "option4": "A shoe mark on a tablet",
+    "ans": 2,
+    "definition": "Because online posts can be copied and saved for years, always think before sharing kindly and safely."
+  },
+  {
+    "question": "What does 'https://' with a padlock icon in your browser bar show?",
+    "option1": "Your battery is full",
+    "option2": "The site has no pictures",
+    "option3": "The computer has a virus",
+    "option4": "Data sent between your browser and that website is encrypted (scrambled) for privacy",
+    "ans": 4,
+    "definition": "The 'S' in HTTPS stands for Secure—protecting passwords and messages from snoops on public Wi-Fi."
+  },
+  {
+    "question": "What is a 'computer virus' or 'malware'?",
+    "option1": "A scratched screen",
+    "option2": "A real germ that makes kids sneeze",
+    "option3": "Harmful software designed to sneak onto devices to steal data, show unwanted ads, or break files",
+    "option4": "A slow internet cable",
+    "ans": 3,
+    "definition": "Avoid downloading unknown files from shady pop-ups and keep updates and antivirus protection turned on."
+  },
+  {
+    "question": "What popular text-based coding language, named after the comedy group Monty Python, is famous for clear readable code?",
+    "option1": "HTML",
+    "option2": "Scratch",
+    "option3": "CSS",
+    "option4": "Python",
+    "ans": 4,
+    "definition": "Python uses clean, English-like commands such as print(\"Hello!\") and powers everything from school games to AI."
+  },
+  {
+    "question": "What does the 'Ctrl + C' (or Cmd + C on Mac) keyboard shortcut do?",
+    "option1": "Cuts and deletes forever",
+    "option2": "Changes font to red",
+    "option3": "Closes the computer",
+    "option4": "Copies the selected text or item",
+    "ans": 4,
+    "definition": "Ctrl/Cmd + C copies, Ctrl/Cmd + X cuts, and Ctrl/Cmd + V pastes!"
+  },
+  {
+    "question": "What does the 'Ctrl + Z' (or Cmd + Z on Mac) keyboard shortcut do?",
+    "option1": "Zips a folder",
+    "option2": "Undoes your last mistake or action",
+    "option3": "Shuts down Wi-Fi",
+    "option4": "Zooms out",
+    "ans": 2,
+    "definition": "Ctrl/Cmd + Z is a lifesaver whenever you accidentally delete something while typing or drawing!"
+  },
+  {
+    "question": "What does 'Ctrl + S' (or Cmd + S) usually do in editors and coding apps?",
+    "option1": "Saves your current work",
+    "option2": "Selects everything",
+    "option3": "Starts a video call",
+    "option4": "Searches the web",
+    "ans": 1,
+    "definition": "Pressing Ctrl/Cmd + S often keeps your hard work safe before an app closes or battery dies."
+  },
+  {
+    "question": "What is 'artificial intelligence' (AI) in simple terms?",
+    "option1": "Computer systems designed to perform tasks like recognizing speech, translating languages, or spotting patterns",
+    "option2": "A battery that never runs out",
+    "option3": "Robots made of human bones",
+    "option4": "A fast keyboard",
+    "ans": 1,
+    "definition": "AI programs learn patterns from large amounts of data rather than only following rigid hand-written rules."
+  },
+  {
+    "question": "What is a 'server' on the internet?",
+    "option1": "A keyboard key",
+    "option2": "A USB mouse",
+    "option3": "A powerful computer that stores websites, videos, or game worlds and sends data to other computers",
+    "option4": "A screen cleaner",
+    "ans": 3,
+    "definition": "When you open a game or webpage, your device (the client) asks a server across the internet to send the data."
+  },
+  {
+    "question": "What is a 'router' in a home internet setup?",
+    "option1": "A wooden saw",
+    "option2": "A device that directs internet traffic between your modem and all your phones, tablets, and laptops",
+    "option3": "A coding bug",
+    "option4": "A monitor cable",
+    "ans": 2,
+    "definition": "A Wi-Fi router acts like a traffic cop, making sure the right webpage reaches your laptop instead of someone else's phone."
+  },
+  {
+    "question": "What does 'open-source software' mean?",
+    "option1": "Software with no password",
+    "option2": "Software that only works outdoors",
+    "option3": "Software whose source code is shared publicly so anyone can inspect, learn from, and help improve it",
+    "option4": "A broken program",
+    "ans": 3,
+    "definition": "Linux, Python, and Firefox are famous open-source projects built collaboratively by programmers worldwide."
+  },
+  {
+    "question": "What is 'copying someone else's essay or artwork from the internet and claiming you made it' called?",
+    "option1": "Plagiarism (and often copyright violation)",
+    "option2": "Encryption",
+    "option3": "Debugging",
+    "option4": "Compiling",
+    "ans": 1,
+    "definition": "Always give credit to original creators and write your own ideas in your own words!"
+  },
+  {
+    "question": "What does 'compiling' or 'interpreting' do when you write text code like Python or C++?",
+    "option1": "Deletes comments permanently",
+    "option2": "Makes Wi-Fi faster",
+    "option3": "Paints screens blue",
+    "option4": "Translates human-readable code into 0s and 1s (machine code) the CPU understands",
+    "ans": 4,
+    "definition": "Computers only execute binary machine instructions, so translators turn our readable code into binary."
+  },
+  {
+    "question": "What is an 'infinite loop' bug in programming?",
+    "option1": "A neat keyboard shortcut",
+    "option2": "A loop whose stopping condition never becomes true, so it repeats forever and freezes the program",
+    "option3": "A very short program",
+    "option4": "A fast round circle on screen",
+    "ans": 2,
+    "definition": "Always make sure a loop changes something—like counting down—so it eventually finishes!"
+  },
+  {
+    "question": "Why do programmers start counting list/array positions at 0 (zero-indexing) in languages like JavaScript and Python?",
+    "option1": "Because computers hate the number 1",
+    "option2": "Because index 0 means 0 steps away from the start of the list in memory",
+    "option3": "To confuse beginners",
+    "option4": "Because keyboards lack a 1 key",
+    "ans": 2,
+    "definition": "In Python and JS, items[0] is the very first item, items[1] is the second, and so on!"
+  },
+  {
+    "question": "What is 'encryption'?",
+    "option1": "Scrambling readable data into secret code so only people with the right key can read it",
+    "option2": "Printing in giant letters",
+    "option3": "Speeding up mouse clicks",
+    "option4": "Deleting old files",
+    "ans": 1,
+    "definition": "Messaging apps and HTTPS websites use encryption to keep private messages safe while traveling online."
+  },
+  {
+    "question": "What is a 'USB flash drive' (thumb drive)?",
+    "option1": "A CPU cooling fan",
+    "option2": "A type of monitor",
+    "option3": "A small portable solid-state storage device you plug into a USB port to carry files",
+    "option4": "A Wi-Fi antenna",
+    "ans": 3,
+    "definition": "Flash drives use solid-state memory to fit gigabytes of school presentations or photos in your pocket."
+  },
+  {
+    "question": "What does 'PDF' stand for—a file format made to look the exact same on any computer or printer?",
+    "option1": "Printed Digital Font",
+    "option2": "Portable Document Format",
+    "option3": "Public Drawing Folder",
+    "option4": "Personal Data File",
+    "ans": 2,
+    "definition": "Saving a poster or worksheet as a PDF locks the layout and fonts so nothing shifts when opened elsewhere."
+  },
+  {
+    "question": "What is 'pixel art'?",
+    "option1": "Music made with keyboards",
+    "option2": "Digital art drawn block by block on a visible grid of square pixels, like classic retro video games",
+    "option3": "Photos taken from space",
+    "option4": "Painting on glass monitors",
+    "ans": 2,
+    "definition": "Classic games like early Mario and Minecraft textures use charming pixel art!"
+  },
+  {
+    "question": "What does 'refresh' (or reload) in a web browser do?",
+    "option1": "Turns off your laptop",
+    "option2": "Fetches the newest copy of the webpage again from the server",
+    "option3": "Installs a new keyboard",
+    "option4": "Clears all passwords",
+    "ans": 2,
+    "definition": "If a webpage freezes or you want updated scores, hitting the circular Refresh arrow loads it fresh."
+  },
+  {
+    "question": "What is a 'bookmark' in a web browser?",
+    "option1": "A virus scanner",
+    "option2": "A paper card inside a textbook",
+    "option3": "A saved shortcut link to a favorite website so you can return in one click",
+    "option4": "A coding loop",
+    "ans": 3,
+    "definition": "Bookmarking your favorite science or school websites saves you from typing long URLs every day."
+  },
+  {
+    "question": "What does 'spam' mean in email and messaging?",
+    "option1": "Hardware cables",
+    "option2": "Unwanted junk messages sent out in bulk to thousands of people",
+    "option3": "Video game high scores",
+    "option4": "Important teacher emails",
+    "ans": 2,
+    "definition": "Email filters catch most spam automatically, and you should never reply to strange junk messages."
+  },
+  {
+    "question": "What does 'backing up' your files mean?",
+    "option1": "Walking backward from your desk",
+    "option2": "Deleting half your photos",
+    "option3": "Making an extra copy on another drive or cloud storage in case your main device breaks or gets lost",
+    "option4": "Turning monitors around",
+    "ans": 3,
+    "definition": "Keeping a backup means a spilled juice box on a laptop won't erase months of hard work!"
+  },
+  {
+    "question": "What is an 'event' in Scratch or JavaScript coding (like 'when green flag clicked' or 'on key press')?",
+    "option1": "A CPU chip",
+    "option2": "A trigger action that tells your code when to start running",
+    "option3": "A broken wire",
+    "option4": "A birthday party",
+    "ans": 2,
+    "definition": "Event-driven code waits for mouse clicks, key presses, or collisions before running its matching script."
+  },
+  {
+    "question": "What does 'RGB' stand for when computers mix colors on a glowing screen?",
+    "option1": "Red, Gray, and Black",
+    "option2": "Rainbow, Gold, and Brown",
+    "option3": "Red, Green, and Blue",
+    "option4": "Right, Good, and Bright",
+    "ans": 3,
+    "definition": "Every glowing pixel mixes tiny red, green, and blue sub-lights in different strengths to show millions of colors!"
+  },
+  {
+    "question": "What happens when a computer screen shows RGB values of maximum Red + maximum Green + maximum Blue light together?",
+    "option1": "Black darkness",
+    "option2": "Muddy brown",
+    "option3": "White light",
+    "option4": "Bright purple",
+    "ans": 3,
+    "definition": "Unlike mixing paint (which gets darker), mixing red, green, and blue light adds up to bright white!"
+  },
+  {
+    "question": "What happens when all three RGB lights on a pixel are turned completely OFF (0, 0, 0)?",
+    "option1": "White",
+    "option2": "Bright cyan",
+    "option3": "Black",
+    "option4": "Yellow",
+    "ans": 3,
+    "definition": "Zero glowing light from red, green, and blue sub-pixels looks black on screen."
+  },
+  {
+    "question": "What is a 'touchpad' (trackpad) on a laptop?",
+    "option1": "A soft pillow for wrists",
+    "option2": "A battery pack",
+    "option3": "A speaker grille",
+    "option4": "A built-in flat touch-sensitive surface that moves the cursor like a mouse",
+    "ans": 4,
+    "definition": "Sliding one finger moves the pointer, and two fingers usually scroll webpages up and down."
+  },
+  {
+    "question": "What is 'bluetooth' used for on phones, tablets, and computers?",
+    "option1": "Short-range wireless connections to accessories like headphones, speakers, and keyboards",
+    "option2": "Printing paper photos",
+    "option3": "Cooling CPUs",
+    "option4": "Connecting across oceans",
+    "ans": 1,
+    "definition": "Bluetooth links nearby devices wirelessly within about 10 meters without needing cables."
+  },
+  {
+    "question": "What is a 'QR code'?",
+    "option1": "A type of computer fan",
+    "option2": "A square black-and-white grid pattern that stores a website link or text for cameras to scan fast",
+    "option3": "A secret password you type",
+    "option4": "A broken pixel",
+    "ans": 2,
+    "definition": "Pointing a tablet camera at a QR code instantly reads the encoded URL without typing."
+  },
+  {
+    "question": "Why is taking screen breaks—like looking 20 feet away for 20 seconds every 20 minutes (the 20-20-20 rule)—helpful?",
+    "option1": "It makes Wi-Fi faster",
+    "option2": "It rests your eye muscles and prevents tired, dry eyes from staring close up",
+    "option3": "It charges your laptop battery",
+    "option4": "It deletes bugs in code",
+    "ans": 2,
+    "definition": "Stepping away to stretch, blink, and look out a window keeps kids' eyes and bodies healthy!"
+  },
+  {
+    "question": "What is 'debugging with print statements' (or 'say' blocks in Scratch)?",
+    "option1": "Turning off the monitor",
+    "option2": "Printing your whole screen on paper",
+    "option3": "Making your program display variable values as it runs so you can spot exactly where things went wrong",
+    "option4": "Adding giant font sizes",
+    "ans": 3,
+    "definition": "Printing out values halfway through a loop quickly reveals whether a variable holds what you expected."
+  },
+  {
+    "question": "What is a 'syntax error' in text coding languages like Python or JavaScript?",
+    "option1": "Using a slow computer",
+    "option2": "Picking a boring color",
+    "option3": "Breaking the language's grammar rules—such as forgetting a closing parenthesis or quotation mark",
+    "option4": "Forgetting to charge a mouse",
+    "ans": 3,
+    "definition": "Even a tiny missing quote or misspelled command stops text code from running until fixed."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for typing letters, numbers, and shortcuts into a computer?",
+    "option1": "Keyboard",
+    "option2": "Mouse",
+    "option3": "Motherboard",
+    "option4": "Speakers",
+    "ans": 1,
+    "definition": "A Keyboard is a input device designed for typing letters, numbers, and shortcuts into a computer."
+  },
+  {
+    "question": "What is the main purpose of a Keyboard?",
+    "option1": "Holding active apps and data temporarily while power is on",
+    "option2": "Loading and displaying HTML, CSS, and JavaScript webpages",
+    "option3": "Saving apps, photos, and files permanently with no moving parts",
+    "option4": "Typing letters, numbers, and shortcuts into a computer",
+    "ans": 4,
+    "definition": "The Keyboard serves as a input device for typing letters, numbers, and shortcuts into a computer."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for pointing, clicking, dragging, and scrolling on screen?",
+    "option1": "RAM",
+    "option2": "Mouse",
+    "option3": "Microphone",
+    "option4": "Wi-Fi router",
+    "ans": 2,
+    "definition": "A Mouse is a input device designed for pointing, clicking, dragging, and scrolling on screen."
+  },
+  {
+    "question": "What is the main purpose of a Mouse?",
+    "option1": "Linking the CPU, RAM, storage, and ports on one main circuit board",
+    "option2": "Pointing, clicking, dragging, and scrolling on screen",
+    "option3": "Putting digital documents and photos onto paper",
+    "option4": "Converting wall electricity into safe voltage for computer parts",
+    "ans": 2,
+    "definition": "The Mouse serves as a input device for pointing, clicking, dragging, and scrolling on screen."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for displaying visual text, images, and videos to the user?",
+    "option1": "Wi-Fi router",
+    "option2": "CPU",
+    "option3": "Power supply",
+    "option4": "Monitor",
+    "ans": 4,
+    "definition": "A Monitor is a output device designed for displaying visual text, images, and videos to the user."
+  },
+  {
+    "question": "What is the main purpose of a Monitor?",
+    "option1": "Displaying visual text, images, and videos to the user",
+    "option2": "Moving heat away from the CPU and GPU so chips don't overheat",
+    "option3": "Sharing an internet connection wirelessly across nearby devices",
+    "option4": "Capturing your voice or sounds into digital audio",
+    "ans": 1,
+    "definition": "The Monitor serves as a output device for displaying visual text, images, and videos to the user."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for putting digital documents and photos onto paper?",
+    "option1": "Power supply",
+    "option2": "Wi-Fi router",
+    "option3": "Printer",
+    "option4": "Antivirus software",
+    "ans": 3,
+    "definition": "A Printer is a output device designed for putting digital documents and photos onto paper."
+  },
+  {
+    "question": "What is the main purpose of a Printer?",
+    "option1": "Executing calculations and program instructions like the computer's brain",
+    "option2": "Linking the CPU, RAM, storage, and ports on one main circuit board",
+    "option3": "Saving apps, photos, and files permanently with no moving parts",
+    "option4": "Putting digital documents and photos onto paper",
+    "ans": 4,
+    "definition": "The Printer serves as a output device for putting digital documents and photos onto paper."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for playing audio, music, and sound effects aloud?",
+    "option1": "Cooling fan",
+    "option2": "Antivirus software",
+    "option3": "CPU",
+    "option4": "Speakers",
+    "ans": 4,
+    "definition": "A Speakers is a output device designed for playing audio, music, and sound effects aloud."
+  },
+  {
+    "question": "What is the main purpose of a Speakers?",
+    "option1": "Sharing an internet connection wirelessly across nearby devices",
+    "option2": "Holding active apps and data temporarily while power is on",
+    "option3": "Playing audio, music, and sound effects aloud",
+    "option4": "Scanning for and blocking harmful malware before it harms files",
+    "ans": 3,
+    "definition": "The Speakers serves as a output device for playing audio, music, and sound effects aloud."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for capturing your voice or sounds into digital audio?",
+    "option1": "Web browser",
+    "option2": "Monitor",
+    "option3": "Antivirus software",
+    "option4": "Microphone",
+    "ans": 4,
+    "definition": "A Microphone is a input device designed for capturing your voice or sounds into digital audio."
+  },
+  {
+    "question": "What is the main purpose of a Microphone?",
+    "option1": "Converting wall electricity into safe voltage for computer parts",
+    "option2": "Saving apps, photos, and files permanently with no moving parts",
+    "option3": "Capturing your voice or sounds into digital audio",
+    "option4": "Pointing, clicking, dragging, and scrolling on screen",
+    "ans": 3,
+    "definition": "The Microphone serves as a input device for capturing your voice or sounds into digital audio."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for capturing live video for video calls and recordings?",
+    "option1": "RAM",
+    "option2": "Scanner",
+    "option3": "Webcam",
+    "option4": "Operating system",
+    "ans": 3,
+    "definition": "A Webcam is a input device designed for capturing live video for video calls and recordings."
+  },
+  {
+    "question": "What is the main purpose of a Webcam?",
+    "option1": "Displaying visual text, images, and videos to the user",
+    "option2": "Capturing your voice or sounds into digital audio",
+    "option3": "Capturing live video for video calls and recordings",
+    "option4": "Saving apps, photos, and files permanently with no moving parts",
+    "ans": 3,
+    "definition": "The Webcam serves as a input device for capturing live video for video calls and recordings."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for turning paper drawings or photos into digital image files?",
+    "option1": "Wi-Fi router",
+    "option2": "Scanner",
+    "option3": "Microphone",
+    "option4": "Monitor",
+    "ans": 2,
+    "definition": "A Scanner is a input device designed for turning paper drawings or photos into digital image files."
+  },
+  {
+    "question": "What is the main purpose of a Scanner?",
+    "option1": "Saving apps, photos, and files permanently with no moving parts",
+    "option2": "Moving heat away from the CPU and GPU so chips don't overheat",
+    "option3": "Turning paper drawings or photos into digital image files",
+    "option4": "Converting wall electricity into safe voltage for computer parts",
+    "ans": 3,
+    "definition": "The Scanner serves as a input device for turning paper drawings or photos into digital image files."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for executing calculations and program instructions like the computer's brain?",
+    "option1": "CPU",
+    "option2": "Webcam",
+    "option3": "Cooling fan",
+    "option4": "Microphone",
+    "ans": 1,
+    "definition": "A CPU is a internal processor designed for executing calculations and program instructions like the computer's brain."
+  },
+  {
+    "question": "What is the main purpose of a CPU?",
+    "option1": "Turning paper drawings or photos into digital image files",
+    "option2": "Typing letters, numbers, and shortcuts into a computer",
+    "option3": "Saving apps, photos, and files permanently with no moving parts",
+    "option4": "Executing calculations and program instructions like the computer's brain",
+    "ans": 4,
+    "definition": "The CPU serves as a internal processor for executing calculations and program instructions like the computer's brain."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for holding active apps and data temporarily while power is on?",
+    "option1": "Cooling fan",
+    "option2": "Keyboard",
+    "option3": "RAM",
+    "option4": "Speakers",
+    "ans": 3,
+    "definition": "A RAM is a temporary memory designed for holding active apps and data temporarily while power is on."
+  },
+  {
+    "question": "What is the main purpose of a RAM?",
+    "option1": "Displaying visual text, images, and videos to the user",
+    "option2": "Managing files, hardware devices, and running applications",
+    "option3": "Capturing live video for video calls and recordings",
+    "option4": "Holding active apps and data temporarily while power is on",
+    "ans": 4,
+    "definition": "The RAM serves as a temporary memory for holding active apps and data temporarily while power is on."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for saving apps, photos, and files permanently with no moving parts?",
+    "option1": "Webcam",
+    "option2": "SSD",
+    "option3": "Printer",
+    "option4": "Microphone",
+    "ans": 2,
+    "definition": "A SSD is a permanent storage designed for saving apps, photos, and files permanently with no moving parts."
+  },
+  {
+    "question": "What is the main purpose of a SSD?",
+    "option1": "Saving apps, photos, and files permanently with no moving parts",
+    "option2": "Putting digital documents and photos onto paper",
+    "option3": "Displaying visual text, images, and videos to the user",
+    "option4": "Capturing your voice or sounds into digital audio",
+    "ans": 1,
+    "definition": "The SSD serves as a permanent storage for saving apps, photos, and files permanently with no moving parts."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for linking the CPU, RAM, storage, and ports on one main circuit board?",
+    "option1": "Microphone",
+    "option2": "Motherboard",
+    "option3": "RAM",
+    "option4": "Monitor",
+    "ans": 2,
+    "definition": "A Motherboard is a main circuit board designed for linking the CPU, RAM, storage, and ports on one main circuit board."
+  },
+  {
+    "question": "What is the main purpose of a Motherboard?",
+    "option1": "Playing audio, music, and sound effects aloud",
+    "option2": "Pointing, clicking, dragging, and scrolling on screen",
+    "option3": "Linking the CPU, RAM, storage, and ports on one main circuit board",
+    "option4": "Turning paper drawings or photos into digital image files",
+    "ans": 3,
+    "definition": "The Motherboard serves as a main circuit board for linking the CPU, RAM, storage, and ports on one main circuit board."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for moving heat away from the CPU and GPU so chips don't overheat?",
+    "option1": "Speakers",
+    "option2": "Web browser",
+    "option3": "Motherboard",
+    "option4": "Cooling fan",
+    "ans": 4,
+    "definition": "A Cooling fan is a thermal hardware designed for moving heat away from the CPU and GPU so chips don't overheat."
+  },
+  {
+    "question": "What is the main purpose of a Cooling fan?",
+    "option1": "Executing calculations and program instructions like the computer's brain",
+    "option2": "Moving heat away from the CPU and GPU so chips don't overheat",
+    "option3": "Saving apps, photos, and files permanently with no moving parts",
+    "option4": "Managing files, hardware devices, and running applications",
+    "ans": 2,
+    "definition": "The Cooling fan serves as a thermal hardware for moving heat away from the CPU and GPU so chips don't overheat."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for converting wall electricity into safe voltage for computer parts?",
+    "option1": "Power supply",
+    "option2": "Motherboard",
+    "option3": "SSD",
+    "option4": "Microphone",
+    "ans": 1,
+    "definition": "A Power supply is a power hardware designed for converting wall electricity into safe voltage for computer parts."
+  },
+  {
+    "question": "What is the main purpose of a Power supply?",
+    "option1": "Scanning for and blocking harmful malware before it harms files",
+    "option2": "Converting wall electricity into safe voltage for computer parts",
+    "option3": "Managing files, hardware devices, and running applications",
+    "option4": "Loading and displaying HTML, CSS, and JavaScript webpages",
+    "ans": 2,
+    "definition": "The Power supply serves as a power hardware for converting wall electricity into safe voltage for computer parts."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for sharing an internet connection wirelessly across nearby devices?",
+    "option1": "Printer",
+    "option2": "Webcam",
+    "option3": "Wi-Fi router",
+    "option4": "Motherboard",
+    "ans": 3,
+    "definition": "A Wi-Fi router is a networking device designed for sharing an internet connection wirelessly across nearby devices."
+  },
+  {
+    "question": "What is the main purpose of a Wi-Fi router?",
+    "option1": "Pointing, clicking, dragging, and scrolling on screen",
+    "option2": "Displaying visual text, images, and videos to the user",
+    "option3": "Moving heat away from the CPU and GPU so chips don't overheat",
+    "option4": "Sharing an internet connection wirelessly across nearby devices",
+    "ans": 4,
+    "definition": "The Wi-Fi router serves as a networking device for sharing an internet connection wirelessly across nearby devices."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for loading and displaying HTML, CSS, and JavaScript webpages?",
+    "option1": "Monitor",
+    "option2": "Web browser",
+    "option3": "Wi-Fi router",
+    "option4": "Operating system",
+    "ans": 2,
+    "definition": "A Web browser is a application software designed for loading and displaying HTML, CSS, and JavaScript webpages."
+  },
+  {
+    "question": "What is the main purpose of a Web browser?",
+    "option1": "Moving heat away from the CPU and GPU so chips don't overheat",
+    "option2": "Scanning for and blocking harmful malware before it harms files",
+    "option3": "Loading and displaying HTML, CSS, and JavaScript webpages",
+    "option4": "Pointing, clicking, dragging, and scrolling on screen",
+    "ans": 3,
+    "definition": "The Web browser serves as a application software for loading and displaying HTML, CSS, and JavaScript webpages."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for managing files, hardware devices, and running applications?",
+    "option1": "SSD",
+    "option2": "Operating system",
+    "option3": "Motherboard",
+    "option4": "Webcam",
+    "ans": 2,
+    "definition": "A Operating system is a system software designed for managing files, hardware devices, and running applications."
+  },
+  {
+    "question": "What is the main purpose of a Operating system?",
+    "option1": "Loading and displaying HTML, CSS, and JavaScript webpages",
+    "option2": "Executing calculations and program instructions like the computer's brain",
+    "option3": "Managing files, hardware devices, and running applications",
+    "option4": "Scanning for and blocking harmful malware before it harms files",
+    "ans": 3,
+    "definition": "The Operating system serves as a system software for managing files, hardware devices, and running applications."
+  },
+  {
+    "question": "Which computer part or tool is primarily responsible for scanning for and blocking harmful malware before it harms files?",
+    "option1": "Motherboard",
+    "option2": "Wi-Fi router",
+    "option3": "Operating system",
+    "option4": "Antivirus software",
+    "ans": 4,
+    "definition": "A Antivirus software is a security software designed for scanning for and blocking harmful malware before it harms files."
+  },
+  {
+    "question": "What is the main purpose of a Antivirus software?",
+    "option1": "Typing letters, numbers, and shortcuts into a computer",
+    "option2": "Scanning for and blocking harmful malware before it harms files",
+    "option3": "Converting wall electricity into safe voltage for computer parts",
+    "option4": "Putting digital documents and photos onto paper",
+    "ans": 2,
+    "definition": "The Antivirus software serves as a security software for scanning for and blocking harmful malware before it harms files."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 0010 equal?",
+    "option1": "13",
+    "option2": "6",
+    "option3": "2",
+    "option4": "12",
+    "ans": 3,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 0010 equals 2 = 2!"
+  },
+  {
+    "question": "How is the decimal number 2 written as a 4-bit binary number?",
+    "option1": "0011",
+    "option2": "0111",
+    "option3": "0100",
+    "option4": "0010",
+    "ans": 4,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 2 equals 2, which writes as 0010 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 0011 equal?",
+    "option1": "10",
+    "option2": "3",
+    "option3": "11",
+    "option4": "7",
+    "ans": 2,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 0011 equals 2 + 1 = 3!"
+  },
+  {
+    "question": "How is the decimal number 3 written as a 4-bit binary number?",
+    "option1": "1000",
+    "option2": "0010",
+    "option3": "0100",
+    "option4": "0011",
+    "ans": 4,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 3 equals 2 + 1, which writes as 0011 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 0100 equal?",
+    "option1": "15",
+    "option2": "4",
+    "option3": "2",
+    "option4": "6",
+    "ans": 2,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 0100 equals 4 = 4!"
+  },
+  {
+    "question": "How is the decimal number 4 written as a 4-bit binary number?",
+    "option1": "0100",
+    "option2": "0101",
+    "option3": "1111",
+    "option4": "0011",
+    "ans": 1,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 4 equals 4, which writes as 0100 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 0101 equal?",
+    "option1": "6",
+    "option2": "3",
+    "option3": "12",
+    "option4": "5",
+    "ans": 4,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 0101 equals 4 + 1 = 5!"
+  },
+  {
+    "question": "How is the decimal number 5 written as a 4-bit binary number?",
+    "option1": "1001",
+    "option2": "0110",
+    "option3": "0101",
+    "option4": "1010",
+    "ans": 3,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 5 equals 4 + 1, which writes as 0101 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 0110 equal?",
+    "option1": "4",
+    "option2": "8",
+    "option3": "5",
+    "option4": "6",
+    "ans": 4,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 0110 equals 4 + 2 = 6!"
+  },
+  {
+    "question": "How is the decimal number 6 written as a 4-bit binary number?",
+    "option1": "0111",
+    "option2": "0101",
+    "option3": "1000",
+    "option4": "0110",
+    "ans": 4,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 6 equals 4 + 2, which writes as 0110 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 0111 equal?",
+    "option1": "5",
+    "option2": "10",
+    "option3": "7",
+    "option4": "15",
+    "ans": 3,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 0111 equals 4 + 2 + 1 = 7!"
+  },
+  {
+    "question": "How is the decimal number 7 written as a 4-bit binary number?",
+    "option1": "0111",
+    "option2": "1011",
+    "option3": "1111",
+    "option4": "0110",
+    "ans": 1,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 7 equals 4 + 2 + 1, which writes as 0111 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 1000 equal?",
+    "option1": "15",
+    "option2": "7",
+    "option3": "8",
+    "option4": "2",
+    "ans": 3,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 1000 equals 8 = 8!"
+  },
+  {
+    "question": "How is the decimal number 8 written as a 4-bit binary number?",
+    "option1": "1000",
+    "option2": "1111",
+    "option3": "1100",
+    "option4": "0101",
+    "ans": 1,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 8 equals 8, which writes as 1000 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 1001 equal?",
+    "option1": "7",
+    "option2": "9",
+    "option3": "3",
+    "option4": "12",
+    "ans": 2,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 1001 equals 8 + 1 = 9!"
+  },
+  {
+    "question": "How is the decimal number 9 written as a 4-bit binary number?",
+    "option1": "1100",
+    "option2": "1000",
+    "option3": "1001",
+    "option4": "0011",
+    "ans": 3,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 9 equals 8 + 1, which writes as 1001 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 1010 equal?",
+    "option1": "10",
+    "option2": "14",
+    "option3": "6",
+    "option4": "7",
+    "ans": 1,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 1010 equals 8 + 2 = 10!"
+  },
+  {
+    "question": "How is the decimal number 10 written as a 4-bit binary number?",
+    "option1": "1010",
+    "option2": "0010",
+    "option3": "0101",
+    "option4": "1000",
+    "ans": 1,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 10 equals 8 + 2, which writes as 1010 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 1011 equal?",
+    "option1": "15",
+    "option2": "13",
+    "option3": "11",
+    "option4": "2",
+    "ans": 3,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 1011 equals 8 + 2 + 1 = 11!"
+  },
+  {
+    "question": "How is the decimal number 11 written as a 4-bit binary number?",
+    "option1": "1011",
+    "option2": "0101",
+    "option3": "1101",
+    "option4": "1001",
+    "ans": 1,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 11 equals 8 + 2 + 1, which writes as 1011 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 1100 equal?",
+    "option1": "12",
+    "option2": "7",
+    "option3": "3",
+    "option4": "13",
+    "ans": 1,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 1100 equals 8 + 4 = 12!"
+  },
+  {
+    "question": "How is the decimal number 12 written as a 4-bit binary number?",
+    "option1": "1100",
+    "option2": "1000",
+    "option3": "1010",
+    "option4": "0110",
+    "ans": 1,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 12 equals 8 + 4, which writes as 1100 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 1101 equal?",
+    "option1": "4",
+    "option2": "15",
+    "option3": "13",
+    "option4": "12",
+    "ans": 3,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 1101 equals 8 + 4 + 1 = 13!"
+  },
+  {
+    "question": "How is the decimal number 13 written as a 4-bit binary number?",
+    "option1": "1110",
+    "option2": "1000",
+    "option3": "1101",
+    "option4": "0100",
+    "ans": 3,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 13 equals 8 + 4 + 1, which writes as 1101 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 1110 equal?",
+    "option1": "6",
+    "option2": "14",
+    "option3": "11",
+    "option4": "12",
+    "ans": 2,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 1110 equals 8 + 4 + 2 = 14!"
+  },
+  {
+    "question": "How is the decimal number 14 written as a 4-bit binary number?",
+    "option1": "1010",
+    "option2": "1000",
+    "option3": "1100",
+    "option4": "1110",
+    "ans": 4,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 14 equals 8 + 4 + 2, which writes as 1110 in binary."
+  },
+  {
+    "question": "In binary (base-2), what regular decimal number does 1111 equal?",
+    "option1": "4",
+    "option2": "15",
+    "option3": "8",
+    "option4": "10",
+    "ans": 2,
+    "definition": "Binary place values from left to right are 8, 4, 2, 1. So 1111 equals 8 + 4 + 2 + 1 = 15!"
+  },
+  {
+    "question": "How is the decimal number 15 written as a 4-bit binary number?",
+    "option1": "0101",
+    "option2": "1111",
+    "option3": "0110",
+    "option4": "0010",
+    "ans": 2,
+    "definition": "Using 4-bit place values (8, 4, 2, 1), 15 equals 8 + 4 + 2 + 1, which writes as 1111 in binary."
+  },
+  {
+    "question": "In a program, score starts at 2. A loop runs 3 times, adding 4 to score each time. What is score at the end?",
+    "option1": "18",
+    "option2": "14",
+    "option3": "6",
+    "option4": "10",
+    "ans": 2,
+    "definition": "Starting at 2 and adding 4 for 3 repetitions adds 12, giving 2 + 12 = 14."
+  },
+  {
+    "question": "In a program, score starts at 3. A loop runs 4 times, adding 2 to score each time. What is score at the end?",
+    "option1": "12",
+    "option2": "11",
+    "option3": "13",
+    "option4": "9",
+    "ans": 2,
+    "definition": "Starting at 3 and adding 2 for 4 repetitions adds 8, giving 3 + 8 = 11."
+  },
+  {
+    "question": "In a program, score starts at 4. A loop runs 3 times, adding 3 to score each time. What is score at the end?",
+    "option1": "13",
+    "option2": "10",
+    "option3": "12",
+    "option4": "16",
+    "ans": 1,
+    "definition": "Starting at 4 and adding 3 for 3 repetitions adds 9, giving 4 + 9 = 13."
+  },
+  {
+    "question": "In a program, score starts at 5. A loop runs 4 times, adding 4 to score each time. What is score at the end?",
+    "option1": "17",
+    "option2": "21",
+    "option3": "20",
+    "option4": "25",
+    "ans": 2,
+    "definition": "Starting at 5 and adding 4 for 4 repetitions adds 16, giving 5 + 16 = 21."
+  },
+  {
+    "question": "In a program, score starts at 6. A loop runs 3 times, adding 2 to score each time. What is score at the end?",
+    "option1": "14",
+    "option2": "18",
+    "option3": "12",
+    "option4": "10",
+    "ans": 3,
+    "definition": "Starting at 6 and adding 2 for 3 repetitions adds 6, giving 6 + 6 = 12."
+  },
+  {
+    "question": "In a program, score starts at 7. A loop runs 4 times, adding 3 to score each time. What is score at the end?",
+    "option1": "22",
+    "option2": "16",
+    "option3": "19",
+    "option4": "28",
+    "ans": 3,
+    "definition": "Starting at 7 and adding 3 for 4 repetitions adds 12, giving 7 + 12 = 19."
+  },
+  {
+    "question": "In a program, score starts at 8. A loop runs 3 times, adding 4 to score each time. What is score at the end?",
+    "option1": "20",
+    "option2": "24",
+    "option3": "12",
+    "option4": "16",
+    "ans": 1,
+    "definition": "Starting at 8 and adding 4 for 3 repetitions adds 12, giving 8 + 12 = 20."
+  },
+  {
+    "question": "In a program, score starts at 9. A loop runs 4 times, adding 2 to score each time. What is score at the end?",
+    "option1": "19",
+    "option2": "17",
+    "option3": "36",
+    "option4": "15",
+    "ans": 2,
+    "definition": "Starting at 9 and adding 2 for 4 repetitions adds 8, giving 9 + 8 = 17."
+  },
+  {
+    "question": "Since 1 byte equals 8 bits, how many bits are in 2 bytes?",
+    "option1": "16 bits",
+    "option2": "20 bits",
+    "option3": "8 bits",
+    "option4": "24 bits",
+    "ans": 1,
+    "definition": "Multiply the number of bytes by 8: 2 × 8 = 16 bits."
+  },
+  {
+    "question": "Since 1 byte equals 8 bits, how many bits are in 3 bytes?",
+    "option1": "32 bits",
+    "option2": "24 bits",
+    "option3": "30 bits",
+    "option4": "12 bits",
+    "ans": 2,
+    "definition": "Multiply the number of bytes by 8: 3 × 8 = 24 bits."
+  },
+  {
+    "question": "Since 1 byte equals 8 bits, how many bits are in 4 bytes?",
+    "option1": "40 bits",
+    "option2": "16 bits",
+    "option3": "32 bits",
+    "option4": "24 bits",
+    "ans": 3,
+    "definition": "Multiply the number of bytes by 8: 4 × 8 = 32 bits."
+  },
+  {
+    "question": "Since 1 byte equals 8 bits, how many bits are in 5 bytes?",
+    "option1": "48 bits",
+    "option2": "20 bits",
+    "option3": "40 bits",
+    "option4": "50 bits",
+    "ans": 3,
+    "definition": "Multiply the number of bytes by 8: 5 × 8 = 40 bits."
+  },
+  {
+    "question": "Since 1 byte equals 8 bits, how many bits are in 6 bytes?",
+    "option1": "48 bits",
+    "option2": "56 bits",
+    "option3": "60 bits",
+    "option4": "24 bits",
+    "ans": 1,
+    "definition": "Multiply the number of bytes by 8: 6 × 8 = 48 bits."
+  },
+  {
+    "question": "Since 1 byte equals 8 bits, how many bits are in 8 bytes?",
+    "option1": "32 bits",
+    "option2": "80 bits",
+    "option3": "64 bits",
+    "option4": "72 bits",
+    "ans": 3,
+    "definition": "Multiply the number of bytes by 8: 8 × 8 = 64 bits."
+  },
+  {
+    "question": "In a game, coins starts at 20. Inside a loop that runs 3 times, you subtract 4 from coins. What is coins afterward?",
+    "option1": "32",
+    "option2": "16",
+    "option3": "4",
+    "option4": "8",
+    "ans": 4,
+    "definition": "Subtracting 4 a total of 3 times removes 12, leaving 20 - 12 = 8."
+  },
+  {
+    "question": "In a game, coins starts at 25. Inside a loop that runs 3 times, you subtract 4 from coins. What is coins afterward?",
+    "option1": "37",
+    "option2": "21",
+    "option3": "13",
+    "option4": "9",
+    "ans": 3,
+    "definition": "Subtracting 4 a total of 3 times removes 12, leaving 25 - 12 = 13."
+  },
+  {
+    "question": "In a game, coins starts at 30. Inside a loop that runs 3 times, you subtract 4 from coins. What is coins afterward?",
+    "option1": "18",
+    "option2": "42",
+    "option3": "26",
+    "option4": "14",
+    "ans": 1,
+    "definition": "Subtracting 4 a total of 3 times removes 12, leaving 30 - 12 = 18."
+  },
+  {
+    "question": "In a game, coins starts at 40. Inside a loop that runs 3 times, you subtract 4 from coins. What is coins afterward?",
+    "option1": "52",
+    "option2": "24",
+    "option3": "28",
+    "option4": "36",
+    "ans": 3,
+    "definition": "Subtracting 4 a total of 3 times removes 12, leaving 40 - 12 = 28."
+  },
+  {
+    "question": "In a game, coins starts at 50. Inside a loop that runs 3 times, you subtract 4 from coins. What is coins afterward?",
+    "option1": "62",
+    "option2": "34",
+    "option3": "38",
+    "option4": "46",
+    "ans": 3,
+    "definition": "Subtracting 4 a total of 3 times removes 12, leaving 50 - 12 = 38."
+  },
+  {
+    "question": "In a game, coins starts at 60. Inside a loop that runs 3 times, you subtract 4 from coins. What is coins afterward?",
+    "option1": "56",
+    "option2": "72",
+    "option3": "48",
+    "option4": "44",
+    "ans": 3,
+    "definition": "Subtracting 4 a total of 3 times removes 12, leaving 60 - 12 = 48."
+  },
+  {
+    "question": "In JavaScript or Python (starting at index 0), if items = [\"cat\", \"dog\", \"fox\", \"owl\"], what is items[0]?",
+    "option1": "\"cat\"",
+    "option2": "\"dog\"",
+    "option3": "\"fox\"",
+    "option4": "\"owl\"",
+    "ans": 1,
+    "definition": "Because coding lists start counting at index 0, index 0 gives \"cat\"."
+  },
+  {
+    "question": "In JavaScript or Python (starting at index 0), if items = [\"cat\", \"dog\", \"fox\", \"owl\"], what is items[2]?",
+    "option1": "\"owl\"",
+    "option2": "\"fox\"",
+    "option3": "\"dog\"",
+    "option4": "\"cat\"",
+    "ans": 2,
+    "definition": "Because coding lists start counting at index 0, index 2 gives \"fox\"."
+  },
+  {
+    "question": "In JavaScript or Python (starting at index 0), if items = [\"red\", \"blue\", \"green\", \"gold\"], what is items[1]?",
+    "option1": "\"gold\"",
+    "option2": "\"green\"",
+    "option3": "\"blue\"",
+    "option4": "\"red\"",
+    "ans": 3,
+    "definition": "Because coding lists start counting at index 0, index 1 gives \"blue\"."
+  },
+  {
+    "question": "In JavaScript or Python (starting at index 0), if items = [\"red\", \"blue\", \"green\", \"gold\"], what is items[3]?",
+    "option1": "\"gold\"",
+    "option2": "\"blue\"",
+    "option3": "\"red\"",
+    "option4": "\"green\"",
+    "ans": 1,
+    "definition": "Because coding lists start counting at index 0, index 3 gives \"gold\"."
+  },
+  {
+    "question": "In JavaScript or Python (starting at index 0), if items = [10, 20, 30, 40], what is items[0]?",
+    "option1": "20",
+    "option2": "30",
+    "option3": "10",
+    "option4": "40",
+    "ans": 3,
+    "definition": "Because coding lists start counting at index 0, index 0 gives 10."
+  },
+  {
+    "question": "In JavaScript or Python (starting at index 0), if items = [10, 20, 30, 40], what is items[2]?",
+    "option1": "40",
+    "option2": "10",
+    "option3": "30",
+    "option4": "20",
+    "ans": 3,
+    "definition": "Because coding lists start counting at index 0, index 2 gives 30."
+  },
+  {
+    "question": "In JavaScript or Python (starting at index 0), if items = [\"Mars\", \"Earth\", \"Venus\", \"Jupiter\"], what is items[1]?",
+    "option1": "\"Jupiter\"",
+    "option2": "\"Earth\"",
+    "option3": "\"Mars\"",
+    "option4": "\"Venus\"",
+    "ans": 2,
+    "definition": "Because coding lists start counting at index 0, index 1 gives \"Earth\"."
+  },
+  {
+    "question": "In JavaScript or Python (starting at index 0), if items = [\"Mars\", \"Earth\", \"Venus\", \"Jupiter\"], what is items[3]?",
+    "option1": "\"Venus\"",
+    "option2": "\"Earth\"",
+    "option3": "\"Jupiter\"",
+    "option4": "\"Mars\"",
+    "ans": 3,
+    "definition": "Because coding lists start counting at index 0, index 3 gives \"Jupiter\"."
+  },
+  {
+    "question": "In Scratch, if a sprite points right (90 degrees) and runs 'move 10 steps' inside a 'repeat 5' block, how many steps forward does it move in total?",
+    "option1": "100 steps",
+    "option2": "15 steps",
+    "option3": "5 steps",
+    "option4": "50 steps",
+    "ans": 4,
+    "definition": "Repeating 'move 10 steps' 5 times moves the sprite 5 × 10 = 50 steps forward!"
+  },
+  {
+    "question": "In Scratch, which block color category controls movement like 'move 10 steps' and 'turn 15 degrees'?",
+    "option1": "Blue (Motion)",
+    "option2": "Purple (Looks)",
+    "option3": "Yellow (Events)",
+    "option4": "Green (Operators)",
+    "ans": 1,
+    "definition": "Motion blocks are medium blue and move or rotate sprites across the Stage."
+  },
+  {
+    "question": "In Scratch, which block color category lets sprites say speech bubbles, hide, show, or switch costumes?",
+    "option1": "Orange (Variables)",
+    "option2": "Blue (Motion)",
+    "option3": "Green (Operators)",
+    "option4": "Purple (Looks)",
+    "ans": 4,
+    "definition": "Purple Looks blocks change a sprite's appearance, size, costumes, and speech bubbles."
+  },
+  {
+    "question": "In Scratch, which block category contains 'repeat', 'forever', and 'if-then' control blocks?",
+    "option1": "Green (Operators)",
+    "option2": "Blue (Motion)",
+    "option3": "Pink (Sound)",
+    "option4": "Orange/Gold (Control)",
+    "ans": 4,
+    "definition": "Control blocks direct the flow of your program with loops, waits, and if-then decisions."
+  },
+  {
+    "question": "In Scratch, what does the 'if on edge, bounce' block do?",
+    "option1": "Deletes the background",
+    "option2": "Restarts the computer",
+    "option3": "Makes the sprite vanish forever",
+    "option4": "Turns a sprite around automatically whenever it touches the edge of the Stage",
+    "ans": 4,
+    "definition": "Adding 'if on edge, bounce' keeps flying balls or swimming fish from getting stuck off-screen!"
+  },
+  {
+    "question": "In HTML, which tag creates the largest main heading on a webpage?",
+    "option1": "<h6>",
+    "option2": "<img>",
+    "option3": "<h1>",
+    "option4": "<p>",
+    "ans": 3,
+    "definition": "<h1> defines the biggest top-level heading, while <h2> through <h6> make smaller subheadings."
+  },
+  {
+    "question": "In HTML, which tag is used to insert an image onto a webpage?",
+    "option1": "<a>",
+    "option2": "<div>",
+    "option3": "<img>",
+    "option4": "<p>",
+    "ans": 3,
+    "definition": "The <img> tag displays images using an src attribute pointing to the image file."
+  },
+  {
+    "question": "In HTML, which tag creates a clickable hyperlink to another webpage?",
+    "option1": "<ul>",
+    "option2": "<img>",
+    "option3": "<h1>",
+    "option4": "<a>",
+    "ans": 4,
+    "definition": "The anchor tag <a> links text or pictures to another URL using its href attribute."
+  },
+  {
+    "question": "In HTML, which tag creates a paragraph of regular text?",
+    "option1": "<p>",
+    "option2": "<b>",
+    "option3": "<br>",
+    "option4": "<h1>",
+    "ans": 1,
+    "definition": "Putting text inside <p>...</p> creates a clean paragraph block on a webpage."
+  },
+  {
+    "question": "In CSS, which property changes the text color of a heading or paragraph?",
+    "option1": "background-image",
+    "option2": "border-width",
+    "option3": "color",
+    "option4": "font-size",
+    "ans": 3,
+    "definition": "Writing color: blue; in CSS turns the text blue, while background-color colors behind it."
+  },
+  {
+    "question": "In CSS, which property changes how big or small letters appear on screen?",
+    "option1": "margin",
+    "option2": "text-align",
+    "option3": "font-size",
+    "option4": "color",
+    "ans": 3,
+    "definition": "Adjusting font-size (like 24px) makes titles big and captions neat."
+  },
+  {
+    "question": "In Python, which built-in function displays text or numbers on the screen?",
+    "option1": "draw()",
+    "option2": "loop()",
+    "option3": "input()",
+    "option4": "print()",
+    "ans": 4,
+    "definition": "Typing print(\"Hi!\") in Python displays Hi! in the output console."
+  },
+  {
+    "question": "In Python, which symbol starts a single-line comment note for humans?",
+    "option1": "#",
+    "option2": "//",
+    "option3": "$",
+    "option4": "<!--",
+    "ans": 1,
+    "definition": "Python ignores everything after a # on that line, letting coders leave helpful notes."
+  },
+  {
+    "question": "In JavaScript, which symbol starts a single-line comment?",
+    "option1": "<!--",
+    "option2": "//",
+    "option3": "**",
+    "option4": "#",
+    "ans": 2,
+    "definition": "In JavaScript, C++, and Java, two forward slashes // mark a single-line comment."
+  },
+  {
+    "question": "In coding, what does the modulo operator (%) usually calculate—for example, 10 % 3?",
+    "option1": "10 multiplied by 3",
+    "option2": "The remainder after division (1)",
+    "option3": "10 percent of 3",
+    "option4": "10 divided evenly (3)",
+    "ans": 2,
+    "definition": "Since 10 divided by 3 equals 3 with 1 left over, 10 % 3 equals 1—super handy for checking even or odd numbers!"
+  },
+  {
+    "question": "How can coders test if a whole number n is even using the remainder operator %?",
+    "option1": "Check if n + 2 equals 0",
+    "option2": "Check if n * 2 equals 1",
+    "option3": "Check if n % 2 equals 2",
+    "option4": "Check if n % 2 equals 0",
+    "ans": 4,
+    "definition": "Every even number divides by 2 with a remainder of 0!"
+  },
+  {
+    "question": "What is a 'pixelated' image?",
+    "option1": "A black-and-white text document",
+    "option2": "An image stretched too big so its tiny square pixels look blocky and blurry",
+    "option3": "An image printed on shiny paper",
+    "option4": "A super sharp vector logo",
+    "ans": 2,
+    "definition": "Enlarging a low-resolution photo stretches its square pixels big enough to notice."
+  },
+  {
+    "question": "What is a 'flowchart' used for before writing code?",
+    "option1": "Measuring Wi-Fi speed",
+    "option2": "Cleaning dust from keyboards",
+    "option3": "Drawing pixel art",
+    "option4": "Drawing boxes and arrows to plan out an algorithm's steps and decisions visually",
+    "ans": 4,
+    "definition": "Flowcharts use arrows, rectangles for actions, and diamonds for yes/no decisions to map out logic."
+  },
+  {
+    "question": "In a flowchart, what shape traditionally stands for a decision (an IF yes/no question)?",
+    "option1": "A star",
+    "option2": "A wavy line",
+    "option3": "A diamond",
+    "option4": "A triangle",
+    "ans": 3,
+    "definition": "Flowcharts use diamonds for true/false branch questions like 'Is score >= 10?'"
+  },
+  {
+    "question": "What does 'copy-paste' NOT automatically fix if you duplicate buggy code ten times?",
+    "option1": "It runs ten times faster",
+    "option2": "It saves memory",
+    "option3": "It deletes the bug",
+    "option4": "The bug gets copied ten times too instead of using one clean function or loop!",
+    "ans": 4,
+    "definition": "Using functions and loops avoids copy-paste bloat and makes fixing bugs much easier."
+  },
+  {
+    "question": "What is 'ASCII' or 'Unicode'?",
+    "option1": "Number codes that let computers represent letters, digits, and emojis in binary",
+    "option2": "A video game console",
+    "option3": "A brand of computer mouse",
+    "option4": "A coding loop",
+    "ans": 1,
+    "definition": "Unicode even assigns unique numbers to emojis like 🚀 and 🌍 so every phone shows the same symbol!"
+  },
+  {
+    "question": "Why do programmers use 'version control' tools like Git?",
+    "option1": "To boost Wi-Fi bars",
+    "option2": "To track changes to code over time and safely undo mistakes or collaborate with teammates",
+    "option3": "To cool down laptops",
+    "option4": "To design mousepads",
+    "ans": 2,
+    "definition": "Git saves snapshots of your code history like video game save points so teams don't overwrite each other's work."
+  },
+  {
+    "question": "What is a 'database'?",
+    "option1": "An organized digital system for storing, searching, and updating large amounts of data",
+    "option2": "A screen wallpaper",
+    "option3": "A physical desk for monitors",
+    "option4": "A type of battery",
+    "ans": 1,
+    "definition": "Libraries, schools, and video games use databases to look up book titles, student scores, or player inventories fast."
+  },
+  {
+    "question": "What does 'compression' (like creating a .zip file) do to computer files?",
+    "option1": "Turns text into pictures",
+    "option2": "Shrinks file size by packing repeated patterns efficiently so files take less space and send faster",
+    "option3": "Locks screens forever",
+    "option4": "Deletes half the sentences",
+    "ans": 2,
+    "definition": "Zipping a folder packs files smaller for emailing and unzips back to exact originals later."
+  },
+  {
+    "question": "Why should you log out of shared school or library computers when you finish using them?",
+    "option1": "So the next person cannot open your email, files, or accounts",
+    "option2": "To make the monitor brighter",
+    "option3": "To save electricity on the mouse",
+    "option4": "To erase the internet",
+    "ans": 1,
+    "definition": "Always sign out and close tabs on public or classroom computers to keep your accounts private."
+  },
+  {
+    "question": "What does 'autoplay' or 'recommendation algorithms' on video apps try to do?",
+    "option1": "Charge your tablet",
+    "option2": "Pick extra videos to keep you watching longer—which is why setting screen-time limits helps",
+    "option3": "Check your homework",
+    "option4": "Fix your Wi-Fi router",
+    "ans": 2,
+    "definition": "Noticing how apps try to keep your attention helps you choose when to stop and go play or read!"
+  },
+  {
+    "question": "Why should you double-check surprising facts you read on social media or random websites?",
+    "option1": "All websites are always 100% accurate",
+    "option2": "Checking slows down keyboards",
+    "option3": "Anyone can post mistakes or fake news online, so checking reliable sources keeps you informed",
+    "option4": "Only bright colored sites are true",
+    "ans": 3,
+    "definition": "Compare claims with trusted encyclopedias, museum sites, or ask a teacher or librarian!"
+  },
+  {
+    "question": "What is a 'sprite costume' in Scratch?",
+    "option1": "A different picture for the same sprite that you can switch between to create animation",
+    "option2": "A wallpaper for Windows",
+    "option3": "A Halloween outfit for programmers",
+    "option4": "A coding error",
+    "ans": 1,
+    "definition": "Switching between two walking costumes while moving makes a Scratch character look like it's actually walking!"
+  },
+  {
+    "question": "In Scratch, what are X and Y coordinates on the Stage used for?",
+    "option1": "Choosing pen thickness",
+    "option2": "Measuring sound volume",
+    "option3": "Counting passwords",
+    "option4": "Pinpointing a sprite's exact left-right (X) and up-down (Y) position",
+    "ans": 4,
+    "definition": "At the center of the Scratch Stage, X = 0 and Y = 0; positive X moves right and positive Y moves up!"
+  },
+  {
+    "question": "In Scratch, if X = 0 and Y = 0 is the center of the Stage, which way does 'change Y by 20' move your sprite?",
+    "option1": "Upward",
+    "option2": "To the left",
+    "option3": "Downward",
+    "option4": "To the right",
+    "ans": 1,
+    "definition": "Increasing Y moves upward on the Stage, while decreasing Y moves downward."
+  },
+  {
+    "question": "In Scratch, which way does 'change X by -20' move your sprite?",
+    "option1": "To the left",
+    "option2": "To the right",
+    "option3": "Upward",
+    "option4": "Downward",
+    "ans": 1,
+    "definition": "Negative X values move left across the Stage, and positive X values move right."
+  },
+  {
+    "question": "What is 'machine learning'—a big part of modern AI?",
+    "option1": "Cleaning monitors with soap",
+    "option2": "Memorizing binary tables by hand",
+    "option3": "Teaching computers to spot patterns by practicing on lots of examples rather than coding every single rule",
+    "option4": "Bolting keyboards onto robots",
+    "ans": 3,
+    "definition": "For example, showing an app thousands of cat and dog photos lets it learn to tell cats from dogs on its own."
+  },
+  {
+    "question": "What is a 'pixel' screen resolution like 1920 × 1080?",
+    "option1": "1,080 keyboards connected",
+    "option2": "1,920 colors only",
+    "option3": "1,920 pixels wide by 1,080 pixels tall across the screen",
+    "option4": "1920 bytes of RAM",
+    "ans": 3,
+    "definition": "Higher screen resolution packs more tiny pixels into the display, making text and artwork look super crisp."
+  },
+  {
+    "question": "What is a 'touchscreen stylus'?",
+    "option1": "A special pen-shaped input tool for drawing and writing accurately on touchscreens",
+    "option2": "A Wi-Fi booster",
+    "option3": "A speaker plug",
+    "option4": "A brush for cleaning keyboards",
+    "ans": 1,
+    "definition": "Artists and students use styluses to sketch, take notes, and select tiny details smoothly on tablets."
+  },
+  {
+    "question": "What is an 'emoji' behind the scenes in a computer?",
+    "option1": "A tiny movie clip",
+    "option2": "A hardware chip",
+    "option3": "A standardized text character code stored in binary just like letters!",
+    "option4": "A Wi-Fi antenna",
+    "ans": 3,
+    "definition": "Computers store emojis as Unicode numbers so texting a smile works between different brands of phones."
+  },
+  {
+    "question": "What does 'PDF' or 'PNG' at the end of a filename—called a file extension—tell your computer?",
+    "option1": "Who owns the laptop",
+    "option2": "The Wi-Fi password",
+    "option3": "How old the screen is",
+    "option4": "What type of file it is and which app should open it",
+    "ans": 4,
+    "definition": "Extensions like .txt, .png, .mp3, and .py tell the operating system whether a file is text, image, audio, or Python code."
+  },
+  {
+    "question": "Which file extension usually belongs to a Python programming file?",
+    "option1": ".png",
+    "option2": ".py",
+    "option3": ".html",
+    "option4": ".mp3",
+    "ans": 2,
+    "definition": "Python script files end with .py, while HTML webpages end with .html and PNG pictures end with .png."
+  },
+  {
+    "question": "Which file extension usually belongs to a webpage document?",
+    "option1": ".py",
+    "option2": ".zip",
+    "option3": ".html",
+    "option4": ".mp3",
+    "ans": 3,
+    "definition": "Web browsers read .html files to display headings, paragraphs, links, and images."
+  },
+  {
+    "question": "What is 'debugging' best compared to in everyday life?",
+    "option1": "Turning off lights",
+    "option2": "Guessing passwords",
+    "option3": "Being a detective following clues step by step to find why something didn't work",
+    "option4": "Throwing away a puzzle without trying",
+    "ans": 3,
+    "definition": "Good coders read error messages carefully, test small pieces, and celebrate finding each bug!"
+  },
+  {
+    "question": "What is a 'function parameter' (or argument) in coding?",
+    "option1": "A hardware cable",
+    "option2": "An angry argument between coders",
+    "option3": "Extra input info you pass into a function—like telling drawSquare(50) what size to draw",
+    "option4": "A deleted file",
+    "ans": 3,
+    "definition": "Parameters make functions flexible so drawSquare(50) draws a small square and drawSquare(200) draws a big one!"
+  },
+  {
+    "question": "What does 'boolean logic' AND mean—for example: hasKey AND doorUnlocked?",
+    "option1": "True ONLY when BOTH conditions are true",
+    "option2": "Always false",
+    "option3": "True when neither is true",
+    "option4": "True if only the first is true",
+    "ans": 1,
+    "definition": "With AND, both parts must be true; with OR, at least one part being true is enough!"
+  },
+  {
+    "question": "What does 'boolean logic' OR mean—for example: isWeekend OR isHoliday?",
+    "option1": "Always true",
+    "option2": "Never true",
+    "option3": "True if AT LEAST ONE of the conditions is true",
+    "option4": "True only when both are false",
+    "ans": 3,
+    "definition": "You get to skip school alarm if it is the weekend OR it is a holiday—either one makes it true!"
+  },
+  {
+    "question": "What does 'boolean logic' NOT do—for example: NOT isRaining?",
+    "option1": "Adds 10 to a number",
+    "option2": "Deletes the variable",
+    "option3": "Repeats twice",
+    "option4": "Flips true to false, and false to true",
+    "ans": 4,
+    "definition": "If isRaining is false, then NOT isRaining evaluates to true—perfect time to go outside!"
+  },
+  {
+    "question": "What is 'wireless charging' on modern phones and tablets?",
+    "option1": "Using cold water",
+    "option2": "Charging using sunlight only",
+    "option3": "Sending electricity over Wi-Fi from miles away",
+    "option4": "Transferring electrical energy short-range through magnetic coils in a charging pad without plugging in a cable",
+    "ans": 4,
+    "definition": "Placing a compatible phone flat on a charging pad uses electromagnetic induction to top up the battery."
+  },
+  {
+    "question": "Why do laptops and phones have batteries rated in milliamp-hours (mAh) or watt-hours (Wh)?",
+    "option1": "To measure CPU speed",
+    "option2": "To show screen brightness",
+    "option3": "To count pixels",
+    "option4": "To show how much electrical energy the battery can store between charges",
+    "ans": 4,
+    "definition": "Larger watt-hour batteries keep laptops running longer away from wall outlets."
+  },
+  {
+    "question": "What is 'e-waste' (electronic waste), and why should old tablets or batteries be recycled properly instead of tossed in regular trash?",
+    "option1": "Broken electronics contain reusable metals and harmful chemicals that shouldn't pollute soil or water",
+    "option2": "Trash trucks turn batteries into Wi-Fi",
+    "option3": "Plastic dissolves overnight",
+    "option4": "Old phones grow into trees",
+    "ans": 1,
+    "definition": "Recycling electronics recovers valuable gold, copper, and lithium safely and protects the environment."
+  },
+  {
+    "question": "What does 'pair programming' mean in coding classes and software teams?",
+    "option1": "Playing two-player games only",
+    "option2": "Buying two identical keyboards",
+    "option3": "Coding without screens",
+    "option4": "Two programmers share one computer—one types ('driver') while the other reviews and plans ('navigator')—then switch",
+    "ans": 4,
+    "definition": "Pair programming catches bugs early and helps teammates learn cool tricks from each other!"
+  },
+  {
+    "question": "What is 'pseudocode'?",
+    "option1": "Broken binary numbers",
+    "option2": "Writing out a program's logic in plain everyday English steps before translating it into real code",
+    "option3": "A secret password",
+    "option4": "A fake virus",
+    "ans": 2,
+    "definition": "Planning with pseudocode lets you focus on solving the problem first without worrying about exact semicolons or brackets."
+  },
+  {
+    "question": "Which computing term refers to a step-by-step recipe of instructions for solving a problem?",
+    "option1": "Binary",
+    "option2": "Debugging",
+    "option3": "Encryption",
+    "option4": "Algorithm",
+    "ans": 4,
+    "definition": "Algorithm means a step-by-step recipe of instructions for solving a problem."
+  },
+  {
+    "question": "In computing, what best defines the term \"Algorithm\"?",
+    "option1": "A step-by-step recipe of instructions for solving a problem",
+    "option2": "A named storage box holding a value that can change while code runs",
+    "option3": "A true-or-false data value used for making decisions",
+    "option4": "A security barrier checking network traffic to block unsafe connections",
+    "ans": 1,
+    "definition": "Algorithm is a step-by-step recipe of instructions for solving a problem."
+  },
+  {
+    "question": "Which computing term refers to a named storage box holding a value that can change while code runs?",
+    "option1": "Firewall",
+    "option2": "Phishing",
+    "option3": "Encryption",
+    "option4": "Variable",
+    "ans": 4,
+    "definition": "Variable means a named storage box holding a value that can change while code runs."
+  },
+  {
+    "question": "In computing, what best defines the term \"Variable\"?",
+    "option1": "A named storage box holding a value that can change while code runs",
+    "option2": "A step-by-step recipe of instructions for solving a problem",
+    "option3": "An ordered list storing multiple values under one variable name",
+    "option4": "The programming language making webpages interactive in browsers",
+    "ans": 1,
+    "definition": "Variable is a named storage box holding a value that can change while code runs."
+  },
+  {
+    "question": "Which computing term refers to a structure that repeats instructions multiple times without copying code?",
+    "option1": "Debugging",
+    "option2": "Bug",
+    "option3": "Loop",
+    "option4": "HTML",
+    "ans": 3,
+    "definition": "Loop means a structure that repeats instructions multiple times without copying code."
+  },
+  {
+    "question": "In computing, what best defines the term \"Loop\"?",
+    "option1": "A step-by-step recipe of instructions for solving a problem",
+    "option2": "A sequence of text characters enclosed in quotation marks",
+    "option3": "A structure that repeats instructions multiple times without copying code",
+    "option4": "A named storage box holding a value that can change while code runs",
+    "ans": 3,
+    "definition": "Loop is a structure that repeats instructions multiple times without copying code."
+  },
+  {
+    "question": "Which computing term refers to a named reusable block of code you can call whenever needed?",
+    "option1": "Pixel",
+    "option2": "Function",
+    "option3": "Debugging",
+    "option4": "String",
+    "ans": 2,
+    "definition": "Function means a named reusable block of code you can call whenever needed."
+  },
+  {
+    "question": "In computing, what best defines the term \"Function\"?",
+    "option1": "A central computer providing webpages, files, or game worlds across a network",
+    "option2": "A named reusable block of code you can call whenever needed",
+    "option3": "The programming language making webpages interactive in browsers",
+    "option4": "The styling language controlling webpage colors, fonts, and layout",
+    "ans": 2,
+    "definition": "Function is a named reusable block of code you can call whenever needed."
+  },
+  {
+    "question": "Which computing term refers to a true-or-false data value used for making decisions?",
+    "option1": "CSS",
+    "option2": "Phishing",
+    "option3": "Boolean",
+    "option4": "Bug",
+    "ans": 3,
+    "definition": "Boolean means a true-or-false data value used for making decisions."
+  },
+  {
+    "question": "In computing, what best defines the term \"Boolean\"?",
+    "option1": "An if-else rule that chooses which code runs based on a condition",
+    "option2": "The programming language making webpages interactive in browsers",
+    "option3": "A security barrier checking network traffic to block unsafe connections",
+    "option4": "A true-or-false data value used for making decisions",
+    "ans": 4,
+    "definition": "Boolean is a true-or-false data value used for making decisions."
+  },
+  {
+    "question": "Which computing term refers to a sequence of text characters enclosed in quotation marks?",
+    "option1": "Pixel",
+    "option2": "String",
+    "option3": "CSS",
+    "option4": "Firewall",
+    "ans": 2,
+    "definition": "String means a sequence of text characters enclosed in quotation marks."
+  },
+  {
+    "question": "In computing, what best defines the term \"String\"?",
+    "option1": "Scrambling messages with secret math so only authorized people can read them",
+    "option2": "A named storage box holding a value that can change while code runs",
+    "option3": "A sequence of text characters enclosed in quotation marks",
+    "option4": "A structure that repeats instructions multiple times without copying code",
+    "ans": 3,
+    "definition": "String is a sequence of text characters enclosed in quotation marks."
+  },
+  {
+    "question": "Which computing term refers to an ordered list storing multiple values under one variable name?",
+    "option1": "Array",
+    "option2": "CSS",
+    "option3": "Algorithm",
+    "option4": "Loop",
+    "ans": 1,
+    "definition": "Array means an ordered list storing multiple values under one variable name."
+  },
+  {
+    "question": "In computing, what best defines the term \"Array\"?",
+    "option1": "An error or flaw in code that causes unexpected behavior",
+    "option2": "An ordered list storing multiple values under one variable name",
+    "option3": "A true-or-false data value used for making decisions",
+    "option4": "A step-by-step recipe of instructions for solving a problem",
+    "ans": 2,
+    "definition": "Array is an ordered list storing multiple values under one variable name."
+  },
+  {
+    "question": "Which computing term refers to an error or flaw in code that causes unexpected behavior?",
+    "option1": "Bug",
+    "option2": "Conditional",
+    "option3": "HTML",
+    "option4": "Server",
+    "ans": 1,
+    "definition": "Bug means an error or flaw in code that causes unexpected behavior."
+  },
+  {
+    "question": "In computing, what best defines the term \"Bug\"?",
+    "option1": "A base-2 counting system made up only of 0s and 1s",
+    "option2": "An error or flaw in code that causes unexpected behavior",
+    "option3": "A sequence of text characters enclosed in quotation marks",
+    "option4": "The markup language defining headings, links, and content of webpages",
+    "ans": 2,
+    "definition": "Bug is an error or flaw in code that causes unexpected behavior."
+  },
+  {
+    "question": "Which computing term refers to the process of testing, finding, and fixing errors in code?",
+    "option1": "Phishing",
+    "option2": "Binary",
+    "option3": "Debugging",
+    "option4": "Array",
+    "ans": 3,
+    "definition": "Debugging means the process of testing, finding, and fixing errors in code."
+  },
+  {
+    "question": "In computing, what best defines the term \"Debugging\"?",
+    "option1": "The programming language making webpages interactive in browsers",
+    "option2": "A named reusable block of code you can call whenever needed",
+    "option3": "The process of testing, finding, and fixing errors in code",
+    "option4": "A named storage box holding a value that can change while code runs",
+    "ans": 3,
+    "definition": "Debugging is the process of testing, finding, and fixing errors in code."
+  },
+  {
+    "question": "Which computing term refers to an if-else rule that chooses which code runs based on a condition?",
+    "option1": "Algorithm",
+    "option2": "HTML",
+    "option3": "Pixel",
+    "option4": "Conditional",
+    "ans": 4,
+    "definition": "Conditional means an if-else rule that chooses which code runs based on a condition."
+  },
+  {
+    "question": "In computing, what best defines the term \"Conditional\"?",
+    "option1": "A named storage box holding a value that can change while code runs",
+    "option2": "A step-by-step recipe of instructions for solving a problem",
+    "option3": "An if-else rule that chooses which code runs based on a condition",
+    "option4": "A single tiny dot of light on a digital screen",
+    "ans": 3,
+    "definition": "Conditional is an if-else rule that chooses which code runs based on a condition."
+  },
+  {
+    "question": "Which computing term refers to a base-2 counting system made up only of 0s and 1s?",
+    "option1": "Compiler",
+    "option2": "Bug",
+    "option3": "Boolean",
+    "option4": "Binary",
+    "ans": 4,
+    "definition": "Binary means a base-2 counting system made up only of 0s and 1s."
+  },
+  {
+    "question": "In computing, what best defines the term \"Binary\"?",
+    "option1": "An error or flaw in code that causes unexpected behavior",
+    "option2": "A base-2 counting system made up only of 0s and 1s",
+    "option3": "A single tiny dot of light on a digital screen",
+    "option4": "A named reusable block of code you can call whenever needed",
+    "ans": 2,
+    "definition": "Binary is a base-2 counting system made up only of 0s and 1s."
+  },
+  {
+    "question": "Which computing term refers to a single tiny dot of light on a digital screen?",
+    "option1": "Algorithm",
+    "option2": "String",
+    "option3": "Server",
+    "option4": "Pixel",
+    "ans": 4,
+    "definition": "Pixel means a single tiny dot of light on a digital screen."
+  },
+  {
+    "question": "In computing, what best defines the term \"Pixel\"?",
+    "option1": "Scrambling messages with secret math so only authorized people can read them",
+    "option2": "The process of testing, finding, and fixing errors in code",
+    "option3": "A sequence of text characters enclosed in quotation marks",
+    "option4": "A single tiny dot of light on a digital screen",
+    "ans": 4,
+    "definition": "Pixel is a single tiny dot of light on a digital screen."
+  },
+  {
+    "question": "Which computing term refers to the markup language defining headings, links, and content of webpages?",
+    "option1": "HTML",
+    "option2": "Bug",
+    "option3": "Server",
+    "option4": "Debugging",
+    "ans": 1,
+    "definition": "HTML means the markup language defining headings, links, and content of webpages."
+  },
+  {
+    "question": "In computing, what best defines the term \"HTML\"?",
+    "option1": "An error or flaw in code that causes unexpected behavior",
+    "option2": "The markup language defining headings, links, and content of webpages",
+    "option3": "A security barrier checking network traffic to block unsafe connections",
+    "option4": "A structure that repeats instructions multiple times without copying code",
+    "ans": 2,
+    "definition": "HTML is the markup language defining headings, links, and content of webpages."
+  },
+  {
+    "question": "Which computing term refers to the styling language controlling webpage colors, fonts, and layout?",
+    "option1": "Pixel",
+    "option2": "CSS",
+    "option3": "Conditional",
+    "option4": "Function",
+    "ans": 2,
+    "definition": "CSS means the styling language controlling webpage colors, fonts, and layout."
+  },
+  {
+    "question": "In computing, what best defines the term \"CSS\"?",
+    "option1": "A base-2 counting system made up only of 0s and 1s",
+    "option2": "A deceptive fake message trying to steal passwords or private info",
+    "option3": "A security barrier checking network traffic to block unsafe connections",
+    "option4": "The styling language controlling webpage colors, fonts, and layout",
+    "ans": 4,
+    "definition": "CSS is the styling language controlling webpage colors, fonts, and layout."
+  },
+  {
+    "question": "Which computing term refers to the programming language making webpages interactive in browsers?",
+    "option1": "Algorithm",
+    "option2": "Array",
+    "option3": "Phishing",
+    "option4": "JavaScript",
+    "ans": 4,
+    "definition": "JavaScript means the programming language making webpages interactive in browsers."
+  },
+  {
+    "question": "In computing, what best defines the term \"JavaScript\"?",
+    "option1": "A deceptive fake message trying to steal passwords or private info",
+    "option2": "A step-by-step recipe of instructions for solving a problem",
+    "option3": "The programming language making webpages interactive in browsers",
+    "option4": "An if-else rule that chooses which code runs based on a condition",
+    "ans": 3,
+    "definition": "JavaScript is the programming language making webpages interactive in browsers."
+  },
+  {
+    "question": "Which computing term refers to a deceptive fake message trying to steal passwords or private info?",
+    "option1": "Pixel",
+    "option2": "HTML",
+    "option3": "Encryption",
+    "option4": "Phishing",
+    "ans": 4,
+    "definition": "Phishing means a deceptive fake message trying to steal passwords or private info."
+  },
+  {
+    "question": "In computing, what best defines the term \"Phishing\"?",
+    "option1": "The process of testing, finding, and fixing errors in code",
+    "option2": "Scrambling messages with secret math so only authorized people can read them",
+    "option3": "A structure that repeats instructions multiple times without copying code",
+    "option4": "A deceptive fake message trying to steal passwords or private info",
+    "ans": 4,
+    "definition": "Phishing is a deceptive fake message trying to steal passwords or private info."
+  },
+  {
+    "question": "Which computing term refers to scrambling messages with secret math so only authorized people can read them?",
+    "option1": "Function",
+    "option2": "Encryption",
+    "option3": "JavaScript",
+    "option4": "Phishing",
+    "ans": 2,
+    "definition": "Encryption means scrambling messages with secret math so only authorized people can read them."
+  },
+  {
+    "question": "In computing, what best defines the term \"Encryption\"?",
+    "option1": "A true-or-false data value used for making decisions",
+    "option2": "Scrambling messages with secret math so only authorized people can read them",
+    "option3": "A security barrier checking network traffic to block unsafe connections",
+    "option4": "An if-else rule that chooses which code runs based on a condition",
+    "ans": 2,
+    "definition": "Encryption is scrambling messages with secret math so only authorized people can read them."
+  },
+  {
+    "question": "Which computing term refers to a security barrier checking network traffic to block unsafe connections?",
+    "option1": "CSS",
+    "option2": "Loop",
+    "option3": "Phishing",
+    "option4": "Firewall",
+    "ans": 4,
+    "definition": "Firewall means a security barrier checking network traffic to block unsafe connections."
+  },
+  {
+    "question": "In computing, what best defines the term \"Firewall\"?",
+    "option1": "A security barrier checking network traffic to block unsafe connections",
+    "option2": "A named reusable block of code you can call whenever needed",
+    "option3": "The process of testing, finding, and fixing errors in code",
+    "option4": "A sequence of text characters enclosed in quotation marks",
+    "ans": 1,
+    "definition": "Firewall is a security barrier checking network traffic to block unsafe connections."
+  },
+  {
+    "question": "Which computing term refers to a central computer providing webpages, files, or game worlds across a network?",
+    "option1": "CSS",
+    "option2": "Function",
+    "option3": "Server",
+    "option4": "Firewall",
+    "ans": 3,
+    "definition": "Server means a central computer providing webpages, files, or game worlds across a network."
+  },
+  {
+    "question": "In computing, what best defines the term \"Server\"?",
+    "option1": "A central computer providing webpages, files, or game worlds across a network",
+    "option2": "The markup language defining headings, links, and content of webpages",
+    "option3": "A deceptive fake message trying to steal passwords or private info",
+    "option4": "A security barrier checking network traffic to block unsafe connections",
+    "ans": 1,
+    "definition": "Server is a central computer providing webpages, files, or game worlds across a network."
+  }
+]

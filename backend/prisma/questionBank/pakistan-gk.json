@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What is the national animal of Pakistan?",
+    "option1": "Lion",
+    "option2": "Markhor",
+    "option3": "Tiger",
+    "option4": "Elephant",
+    "ans": 2,
+    "definition": "The Markhor is Pakistan’s national animal, known for its spiral horns and found in the northern mountains of the country."
+  },
+  {
+    "question": "Which is the largest city of Pakistan?",
+    "option1": "Islamabad",
+    "option2": "Lahore",
+    "option3": "Karachi",
+    "option4": "Peshawar",
+    "ans": 3,
+    "definition": "Karachi is the largest city of Pakistan by population and is an important economic hub."
+  },
+  {
+    "question": "How many colors are there in Pakistan’s flag?",
+    "option1": "One",
+    "option2": "Two",
+    "option3": "Three",
+    "option4": "Four",
+    "ans": 2,
+    "definition": "Pakistan’s flag has two main colors: green and white, symbolizing Muslims and minorities."
+  },
+  {
+    "question": "Which is the national fruit of Pakistan?",
+    "option1": "Mango",
+    "option2": "Banana",
+    "option3": "Apple",
+    "option4": "Guava",
+    "ans": 1,
+    "definition": "Mango is called the 'king of fruits' and is the national fruit of Pakistan."
+  },
+  {
+    "question": "What is the capital city of Pakistan?",
+    "option1": "Karachi",
+    "option2": "Islamabad",
+    "option3": "Quetta",
+    "option4": "Lahore",
+    "ans": 2,
+    "definition": "Islamabad is the capital of Pakistan, known for its greenery and planned layout."
+  },
+  {
+    "question": "Which is the national flower of Pakistan?",
+    "option1": "Rose",
+    "option2": "Lily",
+    "option3": "Jasmine",
+    "option4": "Sunflower",
+    "ans": 3,
+    "definition": "Jasmine is the national flower of Pakistan, symbolizing purity and simplicity."
+  },
+  {
+    "question": "Which is the national game of Pakistan?",
+    "option1": "Hockey",
+    "option2": "Cricket",
+    "option3": "Football",
+    "option4": "Kabaddi",
+    "ans": 1,
+    "definition": "Field hockey is the national game of Pakistan, and the country has won many world cups in it."
+  },
+  {
+    "question": "Which bird is the national bird of Pakistan?",
+    "option1": "Chukar Partridge",
+    "option2": "Eagle",
+    "option3": "Pigeon",
+    "option4": "Peacock",
+    "ans": 1,
+    "definition": "The Chukar Partridge is the national bird of Pakistan, commonly found in the northern regions."
+  },
+  {
+    "question": "What is the national language of Pakistan?",
+    "option1": "English",
+    "option2": "Punjabi",
+    "option3": "Urdu",
+    "option4": "Sindhi",
+    "ans": 3,
+    "definition": "Urdu is the national language of Pakistan and is spoken across the country."
+  },
+  {
+    "question": "Who is known as the Father of the Nation of Pakistan?",
+    "option1": "Allama Iqbal",
+    "option2": "Liaquat Ali Khan",
+    "option3": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "option4": "Sir Syed Ahmed Khan",
+    "ans": 3,
+    "definition": "Quaid-e-Azam Muhammad Ali Jinnah is the founder and Father of the Nation of Pakistan."
+  },
+  {
+    "question": "How many provinces are there in Pakistan?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "5",
+    "option4": "6",
+    "ans": 2,
+    "definition": "Pakistan has 4 provinces: Punjab, Sindh, Khyber Pakhtunkhwa, and Balochistan."
+  },
+  {
+    "question": "Which is the tallest mountain in Pakistan?",
+    "option1": "Nanga Parbat",
+    "option2": "Mount Everest",
+    "option3": "K2",
+    "option4": "Rakaposhi",
+    "ans": 3,
+    "definition": "K2 is the tallest mountain in Pakistan and the second highest in the world."
+  },
+  {
+    "question": "Which is the national dress of Pakistan?",
+    "option1": "Kurta",
+    "option2": "Shalwar Kameez",
+    "option3": "Sherwani",
+    "option4": "Jeans and Shirt",
+    "ans": 2,
+    "definition": "Shalwar Kameez is the national dress of Pakistan, worn by both men and women."
+  },
+  {
+    "question": "Which is the national poet of Pakistan?",
+    "option1": "Faiz Ahmed Faiz",
+    "option2": "Mirza Ghalib",
+    "option3": "Allama Iqbal",
+    "option4": "Ahmad Faraz",
+    "ans": 3,
+    "definition": "Allama Iqbal is the national poet of Pakistan, known for inspiring the idea of Pakistan."
+  },
+  {
+    "question": "Which is the largest desert in Pakistan?",
+    "option1": "Thar Desert",
+    "option2": "Cholistan Desert",
+    "option3": "Kharan Desert",
+    "option4": "Thal Desert",
+    "ans": 1,
+    "definition": "The Thar Desert, located in Sindh, is the largest desert in Pakistan."
+  },
+  {
+    "question": "Which is the largest province of Pakistan by area?",
+    "option1": "Punjab",
+    "option2": "Sindh",
+    "option3": "Balochistan",
+    "option4": "Khyber Pakhtunkhwa",
+    "ans": 3,
+    "definition": "Balochistan is the largest province by area, though it has the smallest population."
+  },
+  {
+    "question": "Which is the smallest province of Pakistan by area?",
+    "option1": "Sindh",
+    "option2": "Punjab",
+    "option3": "Balochistan",
+    "option4": "Khyber Pakhtunkhwa",
+    "ans": 1,
+    "definition": "Sindh is the smallest province of Pakistan in terms of area."
+  },
+  {
+    "question": "What is the currency of Pakistan?",
+    "option1": "Rupee",
+    "option2": "Dollar",
+    "option3": "Yen",
+    "option4": "Dirham",
+    "ans": 1,
+    "definition": "The Pakistani Rupee (PKR) is the official currency of Pakistan."
+  },
+  {
+    "question": "Which is the largest river in Pakistan?",
+    "option1": "Ravi",
+    "option2": "Indus",
+    "option3": "Chenab",
+    "option4": "Jhelum",
+    "ans": 2,
+    "definition": "The Indus River is the largest river in Pakistan and is very important for farming."
+  },
+  {
+    "question": "Which is the capital city of Sindh province?",
+    "option1": "Karachi",
+    "option2": "Hyderabad",
+    "option3": "Sukkur",
+    "option4": "Larkana",
+    "ans": 1,
+    "definition": "Karachi is the capital city of Sindh and the largest city in Pakistan."
+  },
+  {
+    "question": "Which is the capital of Punjab province?",
+    "option1": "Multan",
+    "option2": "Lahore",
+    "option3": "Rawalpindi",
+    "option4": "Faisalabad",
+    "ans": 2,
+    "definition": "Lahore is the capital of Punjab and is called the 'Heart of Pakistan'."
+  },
+  {
+    "question": "Which is the national tree of Pakistan?",
+    "option1": "Neem",
+    "option2": "Deodar",
+    "option3": "Oak",
+    "option4": "Pine",
+    "ans": 2,
+    "definition": "Deodar (a type of cedar tree) is the national tree of Pakistan."
+  },
+  {
+    "question": "Which is the capital city of Balochistan?",
+    "option1": "Quetta",
+    "option2": "Gwadar",
+    "option3": "Khuzdar",
+    "option4": "Turbat",
+    "ans": 1,
+    "definition": "Quetta is the capital of Balochistan, famous for fruits like apples and pomegranates."
+  },
+  {
+    "question": "Which is the capital city of Khyber Pakhtunkhwa?",
+    "option1": "Mardan",
+    "option2": "Swat",
+    "option3": "Abbottabad",
+    "option4": "Peshawar",
+    "ans": 4,
+    "definition": "Peshawar is the capital city of Khyber Pakhtunkhwa and one of the oldest cities in South Asia."
+  },
+  {
+    "question": "Which is the largest mosque in Pakistan?",
+    "option1": "Data Darbar Mosque",
+    "option2": "Badshahi Mosque",
+    "option3": "Faisal Mosque",
+    "option4": "Shah Jahan Mosque",
+    "ans": 3,
+    "definition": "The Faisal Mosque in Islamabad is the largest mosque in Pakistan."
+  },
+  {
+    "question": "Which is the national monument of Pakistan?",
+    "option1": "Badshahi Mosque",
+    "option2": "Pakistan Monument",
+    "option3": "Minar-e-Pakistan",
+    "option4": "Mazar-e-Quaid",
+    "ans": 2,
+    "definition": "The Pakistan Monument in Islamabad represents national unity."
+  },
+  {
+    "question": "Which is the capital city of Gilgit-Baltistan?",
+    "option1": "Skardu",
+    "option2": "Hunza",
+    "option3": "Gilgit",
+    "option4": "Diamer",
+    "ans": 3,
+    "definition": "Gilgit is the capital of Gilgit-Baltistan, a beautiful mountainous region."
+  },
+  {
+    "question": "Which country shares the longest border with Pakistan?",
+    "option1": "China",
+    "option2": "India",
+    "option3": "Iran",
+    "option4": "Afghanistan",
+    "ans": 2,
+    "definition": "India shares the longest border with Pakistan."
+  },
+  {
+    "question": "Which is the largest railway station in Pakistan?",
+    "option1": "Rawalpindi",
+    "option2": "Karachi Cantt",
+    "option3": "Lahore Junction",
+    "option4": "Multan",
+    "ans": 3,
+    "definition": "Lahore Junction is the largest railway station in Pakistan."
+  },
+  {
+    "question": "Which is the highest dam in Pakistan?",
+    "option1": "Warsak Dam",
+    "option2": "Tarbela Dam",
+    "option3": "Mangla Dam",
+    "option4": "Hub Dam",
+    "ans": 2,
+    "definition": "Tarbela Dam is the highest earth-filled dam in Pakistan and the world."
+  },
+  {
+    "question": "Which is the capital city of Azad Jammu & Kashmir?",
+    "option1": "Gilgit",
+    "option2": "Skardu",
+    "option3": "Muzaffarabad",
+    "option4": "Mirpur",
+    "ans": 3,
+    "definition": "Muzaffarabad is the capital city of Azad Jammu & Kashmir."
+  },
+  {
+    "question": "Which is the national airline of Pakistan?",
+    "option1": "Airblue",
+    "option2": "Serene Air",
+    "option3": "PIA",
+    "option4": "Shaheen Air",
+    "ans": 3,
+    "definition": "PIA (Pakistan International Airlines) is the national airline of Pakistan."
+  },
+  {
+    "question": "Which is the hottest part of Pakistan?",
+    "option1": "Multan",
+    "option2": "Jacobabad",
+    "option3": "Lahore",
+    "option4": "Quetta",
+    "ans": 2,
+    "definition": "Jacobabad is one of the hottest places in Pakistan, often crossing 50°C."
+  },
+  {
+    "question": "Which is the national anthem of Pakistan?",
+    "option1": "Taranah-e-Pakistan",
+    "option2": "Qaumi Tarana",
+    "option3": "Pak Sarzameen",
+    "option4": "Watan Hamara",
+    "ans": 2,
+    "definition": "The Qaumi Tarana is the national anthem of Pakistan."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Gardens (and Heart of Pakistan)\"?",
+    "option1": "Gujranwala",
+    "option2": "Sialkot",
+    "option3": "Gwadar",
+    "option4": "Lahore",
+    "ans": 4,
+    "definition": "Lahore is famously known as the City of Gardens (and Heart of Pakistan)."
+  },
+  {
+    "question": "Where in Pakistan would you find badshahi mosque, minar-e-pakistan, and shalimar gardens?",
+    "option1": "Faisalabad",
+    "option2": "Skardu",
+    "option3": "Quetta",
+    "option4": "Lahore",
+    "ans": 4,
+    "definition": "Lahore is famous for badshahi mosque, minar-e-pakistan, and shalimar gardens."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Lights\"?",
+    "option1": "Skardu",
+    "option2": "Multan",
+    "option3": "Sargodha",
+    "option4": "Karachi",
+    "ans": 4,
+    "definition": "Karachi is famously known as the City of Lights."
+  },
+  {
+    "question": "Where in Pakistan would you find mazar-e-quaid, clifton beach, and pakistan's busiest seaport?",
+    "option1": "Gujranwala",
+    "option2": "Sialkot",
+    "option3": "Swat",
+    "option4": "Karachi",
+    "ans": 4,
+    "definition": "Karachi is famous for mazar-e-quaid, clifton beach, and pakistan's busiest seaport."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"Manchester of Pakistan\"?",
+    "option1": "Hyderabad",
+    "option2": "Swat",
+    "option3": "Peshawar",
+    "option4": "Faisalabad",
+    "ans": 4,
+    "definition": "Faisalabad is famously known as the Manchester of Pakistan."
+  },
+  {
+    "question": "Where in Pakistan would you find major textile factories and the historic clock tower with eight bazaars?",
+    "option1": "Multan",
+    "option2": "Sargodha",
+    "option3": "Islamabad",
+    "option4": "Faisalabad",
+    "ans": 4,
+    "definition": "Faisalabad is famous for major textile factories and the historic clock tower with eight bazaars."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Sports\"?",
+    "option1": "Bahawalpur",
+    "option2": "Quetta",
+    "option3": "Islamabad",
+    "option4": "Sialkot",
+    "ans": 4,
+    "definition": "Sialkot is famously known as the City of Sports."
+  },
+  {
+    "question": "Where in Pakistan would you find making world-class hand-stitched footballs, cricket gear, and surgical instruments?",
+    "option1": "Sialkot",
+    "option2": "Taxila",
+    "option3": "Peshawar",
+    "option4": "Hyderabad",
+    "ans": 1,
+    "definition": "Sialkot is famous for making world-class hand-stitched footballs, cricket gear, and surgical instruments."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Saints\"?",
+    "option1": "Gujranwala",
+    "option2": "Taxila",
+    "option3": "Gwadar",
+    "option4": "Multan",
+    "ans": 4,
+    "definition": "Multan is famously known as the City of Saints."
+  },
+  {
+    "question": "Where in Pakistan would you find ancient shrines, blue pottery, and delicious summer mangoes?",
+    "option1": "Lahore",
+    "option2": "Bahawalpur",
+    "option3": "Quetta",
+    "option4": "Multan",
+    "ans": 4,
+    "definition": "Multan is famous for ancient shrines, blue pottery, and delicious summer mangoes."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Flowers\"?",
+    "option1": "Peshawar",
+    "option2": "Sargodha",
+    "option3": "Lahore",
+    "option4": "Skardu",
+    "ans": 1,
+    "definition": "Peshawar is famously known as the City of Flowers."
+  },
+  {
+    "question": "Where in Pakistan would you find qissa khwani bazaar and historic gateway to the khyber pass?",
+    "option1": "Peshawar",
+    "option2": "Gujranwala",
+    "option3": "Gwadar",
+    "option4": "Karachi",
+    "ans": 1,
+    "definition": "Peshawar is famous for qissa khwani bazaar and historic gateway to the khyber pass."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"Fruit Garden of Pakistan\"?",
+    "option1": "Hyderabad",
+    "option2": "Swat",
+    "option3": "Karachi",
+    "option4": "Quetta",
+    "ans": 4,
+    "definition": "Quetta is famously known as the Fruit Garden of Pakistan."
+  },
+  {
+    "question": "Where in Pakistan would you find apples, grapes, pomegranates, and nearby hanna lake?",
+    "option1": "Quetta",
+    "option2": "Sargodha",
+    "option3": "Faisalabad",
+    "option4": "Skardu",
+    "ans": 1,
+    "definition": "Quetta is famous for apples, grapes, pomegranates, and nearby hanna lake."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Wrestlers\"?",
+    "option1": "Bahawalpur",
+    "option2": "Islamabad",
+    "option3": "Faisalabad",
+    "option4": "Gujranwala",
+    "ans": 4,
+    "definition": "Gujranwala is famously known as the City of Wrestlers."
+  },
+  {
+    "question": "Where in Pakistan would you find traditional pehlwani wrestling and savory grilled foods?",
+    "option1": "Gujranwala",
+    "option2": "Hyderabad",
+    "option3": "Sialkot",
+    "option4": "Swat",
+    "ans": 1,
+    "definition": "Gujranwala is famous for traditional pehlwani wrestling and savory grilled foods."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Eagles\"?",
+    "option1": "Gwadar",
+    "option2": "Sialkot",
+    "option3": "Taxila",
+    "option4": "Sargodha",
+    "ans": 4,
+    "definition": "Sargodha is famously known as the City of Eagles."
+  },
+  {
+    "question": "Where in Pakistan would you find lush citrus orchards famous for juicy kinnow mandarins?",
+    "option1": "Multan",
+    "option2": "Bahawalpur",
+    "option3": "Sargodha",
+    "option4": "Islamabad",
+    "ans": 3,
+    "definition": "Sargodha is famous for lush citrus orchards famous for juicy kinnow mandarins."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Winds\"?",
+    "option1": "Multan",
+    "option2": "Skardu",
+    "option3": "Lahore",
+    "option4": "Hyderabad",
+    "ans": 4,
+    "definition": "Hyderabad is famously known as the City of Winds."
+  },
+  {
+    "question": "Where in Pakistan would you find distinctive rooftop wind-catchers and sindh's historic pakka qila?",
+    "option1": "Gwadar",
+    "option2": "Hyderabad",
+    "option3": "Taxila",
+    "option4": "Peshawar",
+    "ans": 2,
+    "definition": "Hyderabad is famous for distinctive rooftop wind-catchers and sindh's historic pakka qila."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"City of Palaces\"?",
+    "option1": "Swat",
+    "option2": "Karachi",
+    "option3": "Bahawalpur",
+    "option4": "Peshawar",
+    "ans": 3,
+    "definition": "Bahawalpur is famously known as the City of Palaces."
+  },
+  {
+    "question": "Where in Pakistan would you find noor mahal, darbar mahal, and the nearby cholistan desert?",
+    "option1": "Bahawalpur",
+    "option2": "Lahore",
+    "option3": "Quetta",
+    "option4": "Skardu",
+    "ans": 1,
+    "definition": "Bahawalpur is famous for noor mahal, darbar mahal, and the nearby cholistan desert."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"Pakistan's western deep-sea port city\"?",
+    "option1": "Faisalabad",
+    "option2": "Gwadar",
+    "option3": "Islamabad",
+    "option4": "Quetta",
+    "ans": 2,
+    "definition": "Gwadar is famously known as the Pakistan's western deep-sea port city."
+  },
+  {
+    "question": "Where in Pakistan would you find a scenic hammerhead peninsula jutting into the arabian sea in balochistan?",
+    "option1": "Gwadar",
+    "option2": "Karachi",
+    "option3": "Swat",
+    "option4": "Gujranwala",
+    "ans": 1,
+    "definition": "Gwadar is famous for a scenic hammerhead peninsula jutting into the arabian sea in balochistan."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"Gateway to K2 and the Baltoro Glacier\"?",
+    "option1": "Gujranwala",
+    "option2": "Taxila",
+    "option3": "Skardu",
+    "option4": "Sialkot",
+    "ans": 3,
+    "definition": "Skardu is famously known as the Gateway to K2 and the Baltoro Glacier."
+  },
+  {
+    "question": "Where in Pakistan would you find high mountain valleys, shangrila lake, and deosai plains nearby?",
+    "option1": "Faisalabad",
+    "option2": "Sargodha",
+    "option3": "Islamabad",
+    "option4": "Skardu",
+    "ans": 4,
+    "definition": "Skardu is famous for high mountain valleys, shangrila lake, and deosai plains nearby."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"Switzerland of Pakistan\"?",
+    "option1": "Sargodha",
+    "option2": "Lahore",
+    "option3": "Multan",
+    "option4": "Swat",
+    "ans": 4,
+    "definition": "Swat is famously known as the Switzerland of Pakistan."
+  },
+  {
+    "question": "Where in Pakistan would you find emerald green river valleys, pine forests, and ancient buddhist stupas?",
+    "option1": "Taxila",
+    "option2": "Swat",
+    "option3": "Hyderabad",
+    "option4": "Sialkot",
+    "ans": 2,
+    "definition": "Swat is famous for emerald green river valleys, pine forests, and ancient buddhist stupas."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"The planned green capital at the foot of the Margalla Hills\"?",
+    "option1": "Islamabad",
+    "option2": "Karachi",
+    "option3": "Peshawar",
+    "option4": "Hyderabad",
+    "ans": 1,
+    "definition": "Islamabad is famously known as the The planned green capital at the foot of the Margalla Hills."
+  },
+  {
+    "question": "Where in Pakistan would you find faisal mosque, daman-e-koh, and pakistan monument?",
+    "option1": "Lahore",
+    "option2": "Multan",
+    "option3": "Islamabad",
+    "option4": "Bahawalpur",
+    "ans": 3,
+    "definition": "Islamabad is famous for faisal mosque, daman-e-koh, and pakistan monument."
+  },
+  {
+    "question": "Which Pakistani city or valley is popularly known as the \"Ancient center of Gandhara civilization and learning\"?",
+    "option1": "Taxila",
+    "option2": "Quetta",
+    "option3": "Bahawalpur",
+    "option4": "Faisalabad",
+    "ans": 1,
+    "definition": "Taxila is famously known as the Ancient center of Gandhara civilization and learning."
+  },
+  {
+    "question": "Where in Pakistan would you find unesco-listed ancient university ruins and buddhist monasteries near rawalpindi?",
+    "option1": "Gwadar",
+    "option2": "Taxila",
+    "option3": "Peshawar",
+    "option4": "Karachi",
+    "ans": 2,
+    "definition": "Taxila is famous for unesco-listed ancient university ruins and buddhist monasteries near rawalpindi."
+  },
+  {
+    "question": "In which mountain range does K2, Pakistan's highest peak, stand?",
+    "option1": "Salt Range",
+    "option2": "Sulaiman Range",
+    "option3": "Karakoram Range",
+    "option4": "Hindu Kush Range",
+    "ans": 3,
+    "definition": "K2 rises 8,611 meters high in the Karakoram Range of Gilgit-Baltistan."
+  },
+  {
+    "question": "What is the nickname of Nanga Parbat, the 9th highest mountain in the world located in Pakistan?",
+    "option1": "Silver Crown",
+    "option2": "Sleeping Giant",
+    "option3": "Snow Queen",
+    "option4": "Killer Mountain",
+    "ans": 4,
+    "definition": "Nanga Parbat sits at the western end of the Himalayas in Gilgit-Baltistan and is called Killer Mountain because of its steep, snowy faces."
+  },
+  {
+    "question": "Which is the highest peak of the Hindu Kush mountain range, located in Chitral?",
+    "option1": "Tirich Mir",
+    "option2": "Broad Peak",
+    "option3": "K2",
+    "option4": "Rakaposhi",
+    "ans": 1,
+    "definition": "Tirich Mir towers 7,708 meters above Chitral in Khyber Pakhtunkhwa."
+  },
+  {
+    "question": "Which majestic snow-covered peak overlooks the Hunza and Nagar valleys along the Karakoram Highway?",
+    "option1": "Sakesar",
+    "option2": "Takht-e-Sulaiman",
+    "option3": "Rakaposhi",
+    "option4": "Mount Everest",
+    "ans": 3,
+    "definition": "Rakaposhi means 'Snow-Covered' and rises dramatically right above the Nagar Valley."
+  },
+  {
+    "question": "Which high mountain pass connects Pakistan with China at nearly 4,700 meters above sea level?",
+    "option1": "Babusar Pass",
+    "option2": "Bolan Pass",
+    "option3": "Khyber Pass",
+    "option4": "Khunjerab Pass",
+    "ans": 4,
+    "definition": "Khunjerab Pass is the highest paved international border crossing in the world, connecting Gilgit-Baltistan with Xinjiang, China."
+  },
+  {
+    "question": "Which historic mountain pass connects Peshawar in Pakistan with Kabul in Afghanistan?",
+    "option1": "Khunjerab Pass",
+    "option2": "Khyber Pass",
+    "option3": "Tochi Pass",
+    "option4": "Shandur Pass",
+    "ans": 2,
+    "definition": "Caravans, travelers, and armies have crossed the strategic Khyber Pass for thousands of years."
+  },
+  {
+    "question": "Which famous pass in Balochistan links Quetta with the plains of Sindh?",
+    "option1": "Khyber Pass",
+    "option2": "Khunjerab Pass",
+    "option3": "Lawari Pass",
+    "option4": "Bolan Pass",
+    "ans": 4,
+    "definition": "The Bolan Pass cuts through the rugged mountains of Balochistan near Quetta."
+  },
+  {
+    "question": "Which mountain pass connects Kaghan Valley in Khyber Pakhtunkhwa to Chilas in Gilgit-Baltistan?",
+    "option1": "Bolan Pass",
+    "option2": "Khojak Pass",
+    "option3": "Babusar Pass",
+    "option4": "Gomal Pass",
+    "ans": 3,
+    "definition": "Babusar Top rises to 4,173 meters and opens during the summer travel season."
+  },
+  {
+    "question": "Which alpine pass hosts the famous annual high-altitude polo festival between Chitral and Gilgit?",
+    "option1": "Shandur Pass",
+    "option2": "Bolan Pass",
+    "option3": "Khyber Pass",
+    "option4": "Khunjerab Pass",
+    "ans": 1,
+    "definition": "Known as the 'Roof of the World' polo ground, Shandur Pass sits at 3,700 meters."
+  },
+  {
+    "question": "What does the Persian word 'Punjab' literally mean?",
+    "option1": "Land of Green Orchards",
+    "option2": "Land of Five Waters (Rivers)",
+    "option3": "Land of Sandy Dunes",
+    "option4": "Land of High Peaks",
+    "ans": 2,
+    "definition": "Punjab comes from 'Panj' (five) and 'Ab' (water), referring to its five major rivers."
+  },
+  {
+    "question": "At which town in southern Punjab do the five rivers join together into the Panjnad before meeting the Indus?",
+    "option1": "Attock",
+    "option2": "Jhelum",
+    "option3": "Sukkur",
+    "option4": "Mithankot (Panjnad)",
+    "ans": 4,
+    "definition": "At Panjnad near Mithankot, the rivers unite before flowing onward into the mighty Indus River."
+  },
+  {
+    "question": "On which river is the huge Tarbela Dam built?",
+    "option1": "Ravi River",
+    "option2": "Indus River",
+    "option3": "Chenab River",
+    "option4": "Jhelum River",
+    "ans": 2,
+    "definition": "Tarbela Dam spans the Indus River in Khyber Pakhtunkhwa and helps generate electricity and store irrigation water."
+  },
+  {
+    "question": "On which river is Pakistan's Mangla Dam built in Azad Kashmir?",
+    "option1": "Indus River",
+    "option2": "Sutlej River",
+    "option3": "Jhelum River",
+    "option4": "Kabul River",
+    "ans": 3,
+    "definition": "Mangla Dam was built across the Jhelum River near Mirpur and creates a vast scenic reservoir."
+  },
+  {
+    "question": "On which river near Peshawar is the Warsak Dam built?",
+    "option1": "Kabul River",
+    "option2": "Hingol River",
+    "option3": "Chenab River",
+    "option4": "Ravi River",
+    "ans": 1,
+    "definition": "Warsak Dam was built on the Kabul River to supply water and hydroelectricity to Peshawar and nearby districts."
+  },
+  {
+    "question": "Which dam supplies drinking water to Karachi and parts of Balochistan from the Hub River?",
+    "option1": "Rawal Dam",
+    "option2": "Hub Dam",
+    "option3": "Tarbela Dam",
+    "option4": "Mirani Dam",
+    "ans": 2,
+    "definition": "Hub Dam sits on the border of Sindh and Balochistan near Karachi."
+  },
+  {
+    "question": "Which famous alpine lake in Kaghan Valley is linked to a fairytale legend about a prince and a fairy?",
+    "option1": "Hanna Lake",
+    "option2": "Manchar Lake",
+    "option3": "Keenjhar Lake",
+    "option4": "Lake Saif-ul-Malook",
+    "ans": 4,
+    "definition": "Lake Saif-ul-Malook sits at 3,224 meters near Naran surrounded by snowy peaks like Malika Parbat."
+  },
+  {
+    "question": "Which stunning turquoise lake in Hunza formed naturally in 2010 after a huge landslide?",
+    "option1": "Rawal Lake",
+    "option2": "Hanna Lake",
+    "option3": "Attabad Lake",
+    "option4": "Satpara Lake",
+    "ans": 3,
+    "definition": "Attabad Lake stretches for over 20 kilometers in Gojal, Hunza, reflecting towering mountains."
+  },
+  {
+    "question": "Which is the largest natural freshwater lake in Pakistan, located in Jamshoro District, Sindh?",
+    "option1": "Manchar Lake",
+    "option2": "Hanna Lake",
+    "option3": "Saif-ul-Malook",
+    "option4": "Attabad Lake",
+    "ans": 1,
+    "definition": "Manchar Lake lies west of the Indus River in Sindh and supports unique houseboat fishing communities."
+  },
+  {
+    "question": "Which lake in Thatta District, Sindh, is one of the largest freshwater lakes supplying water to Karachi?",
+    "option1": "Satpara Lake",
+    "option2": "Keenjhar Lake (Kalri Lake)",
+    "option3": "Banjosa Lake",
+    "option4": "Kachura Lake",
+    "ans": 2,
+    "definition": "Keenjhar Lake is a popular picnic spot and an important wetland sanctuary for migratory birds."
+  },
+  {
+    "question": "Which desert stretches across Bahawalpur in southern Punjab and is home to Derawar Fort?",
+    "option1": "Kharan Desert",
+    "option2": "Thar Desert",
+    "option3": "Katpana Desert",
+    "option4": "Cholistan Desert (Rohi)",
+    "ans": 4,
+    "definition": "Known locally as Rohi, the Cholistan Desert hosts camel caravans and the annual desert jeep rally."
+  },
+  {
+    "question": "Which desert in western Balochistan is famous for rocky plains and sand dunes?",
+    "option1": "Thal Desert",
+    "option2": "Cholistan Desert",
+    "option3": "Kharan Desert",
+    "option4": "Thar Desert",
+    "ans": 3,
+    "definition": "The Kharan Desert sits in northwestern Balochistan."
+  },
+  {
+    "question": "Which desert in Punjab lies between the Jhelum and Indus rivers?",
+    "option1": "Thal Desert",
+    "option2": "Katpana Desert",
+    "option3": "Thar Desert",
+    "option4": "Kharan Desert",
+    "ans": 1,
+    "definition": "The Thal Desert spans districts like Bhakkar, Layyah, and Khushab between the Indus and Jhelum."
+  },
+  {
+    "question": "Where in Pakistan can you find the Katpana Desert—one of the highest cold deserts in the world?",
+    "option1": "Multan (Punjab)",
+    "option2": "Sibi (Balochistan)",
+    "option3": "Skardu (Gilgit-Baltistan)",
+    "option4": "Umerkot (Sindh)",
+    "ans": 3,
+    "definition": "Katpana Desert sits at high altitude near Skardu, where snow sometimes falls right onto sand dunes!"
+  },
+  {
+    "question": "What are the high, treeless wildflower plateaus near Skardu called—famous as 'The Land of Giants'?",
+    "option1": "Potohar Plateau",
+    "option2": "Deosai National Park (Deosai Plains)",
+    "option3": "Changa Manga",
+    "option4": "Margalla Hills",
+    "ans": 2,
+    "definition": "Deosai Plains sit over 4,100 meters high and protect the rare Himalayan brown bear."
+  },
+  {
+    "question": "Which huge, hand-planted forest in Punjab was started in the 1860s and is one of the largest artificial forests in the world?",
+    "option1": "Ziarat Juniper Forest",
+    "option2": "Ayubia Forest",
+    "option3": "Kirthar Park",
+    "option4": "Changa Manga",
+    "ans": 4,
+    "definition": "Changa Manga near Kasur provides timber, shade, and wildlife habitat across thousands of acres."
+  },
+  {
+    "question": "Which mountain town in Balochistan is famous for its ancient juniper forest—among the oldest in the world?",
+    "option1": "Ziarat",
+    "option2": "Gwadar",
+    "option3": "Chaman",
+    "option4": "Turbat",
+    "ans": 1,
+    "definition": "Ziarat's slow-growing juniper trees can live for thousands of years, and the town also holds Quaid-e-Azam's Residency."
+  },
+  {
+    "question": "Which famous highway connects Pakistan and China through towering northern mountains?",
+    "option1": "Makran Coastal Highway",
+    "option2": "Grand Trunk Road",
+    "option3": "Indus Highway",
+    "option4": "Karakoram Highway (KKH)",
+    "ans": 4,
+    "definition": "Often called the Eighth Wonder of the World, the Karakoram Highway winds alongside rivers and glaciers up to Khunjerab Pass."
+  },
+  {
+    "question": "Which scenic coastal road runs along the Arabian Sea from Karachi all the way to Gwadar?",
+    "option1": "Silk Road",
+    "option2": "Karakoram Highway",
+    "option3": "Makran Coastal Highway",
+    "option4": "Motorway M-2",
+    "ans": 3,
+    "definition": "The Makran Coastal Highway passes Hingol National Park, golden cliffs, and the Princess of Hope rock formation."
+  },
+  {
+    "question": "Which famous river flows through Swat Valley before joining the Kabul River?",
+    "option1": "Sutlej River",
+    "option2": "Swat River",
+    "option3": "Dasht River",
+    "option4": "Chenab River",
+    "ans": 2,
+    "definition": "The clear blue Swat River winds through Mingora, Bahrain, and Kalam."
+  },
+  {
+    "question": "Which is the second-largest salt mine in the world, famous for glowing pink rock salt in Punjab?",
+    "option1": "Khewra Salt Mine",
+    "option2": "Reko Diq",
+    "option3": "Saindak Mine",
+    "option4": "Thar Coalfield",
+    "ans": 1,
+    "definition": "Located in Jhelum District, Khewra Salt Mine has underground salt mosques, bridges, and illuminated chambers."
+  },
+  {
+    "question": "Which mountain pass connects Quetta and Chaman toward Kandahar?",
+    "option1": "Khunjerab Pass",
+    "option2": "Khojak Pass",
+    "option3": "Babusar Pass",
+    "option4": "Malakand Pass",
+    "ans": 2,
+    "definition": "The historic Khojak Tunnel runs beneath the Khojak Pass on the railway line toward Chaman."
+  },
+  {
+    "question": "Which river enters Pakistan from India and passes right beside Lahore?",
+    "option1": "Indus River",
+    "option2": "Jhelum River",
+    "option3": "Ravi River",
+    "option4": "Kabul River",
+    "ans": 3,
+    "definition": "The Ravi River flows along the northern edge of Lahore near Shahdara and Kamran's Baradari."
+  },
+  {
+    "question": "Which major barrage on the Indus River in northern Sindh has 66 arches and irrigates vast farmlands?",
+    "option1": "Sukkur Barrage",
+    "option2": "Guddu Barrage",
+    "option3": "Taunsa Barrage",
+    "option4": "Kotri Barrage",
+    "ans": 1,
+    "definition": "Completed in 1932, the Sukkur Barrage feeds seven major irrigation canals across Sindh."
+  },
+  {
+    "question": "What is the name of the famous plateau in northern Punjab that includes Islamabad, Rawalpindi, and Chakwal?",
+    "option1": "Kalat Plateau",
+    "option2": "Tibetan Plateau",
+    "option3": "Deccan Plateau",
+    "option4": "Potohar Plateau",
+    "ans": 4,
+    "definition": "The Potohar Plateau sits between the Indus and Jhelum rivers and holds ancient fossils and Soan Valley sites."
+  },
+  {
+    "question": "Which national park in Balochistan is Pakistan's largest national park, featuring mud volcanoes and coastal cliffs?",
+    "option1": "Hazarganji Chiltan",
+    "option2": "Hingol National Park",
+    "option3": "Ayubia National Park",
+    "option4": "Lal Suhanra",
+    "ans": 2,
+    "definition": "Hingol National Park stretches along the Makran coast and protects Sindh ibex and chinkara gazelles."
+  },
+  {
+    "question": "Which ocean or sea lies directly to the south of Pakistan?",
+    "option1": "Red Sea",
+    "option2": "Bay of Bengal",
+    "option3": "Arabian Sea",
+    "option4": "Caspian Sea",
+    "ans": 3,
+    "definition": "Pakistan's 1,000-kilometer coastline meets the Arabian Sea along Sindh and Balochistan."
+  },
+  {
+    "question": "On what exact date did Pakistan gain independence?",
+    "option1": "23 March 1940",
+    "option2": "11 September 1948",
+    "option3": "6 September 1965",
+    "option4": "14 August 1947",
+    "ans": 4,
+    "definition": "Pakistan became an independent nation on 14 August 1947, which also fell on the 27th of Ramadan."
+  },
+  {
+    "question": "What important event happened in Lahore on 23 March 1940?",
+    "option1": "The Pakistan Resolution (Lahore Resolution) was passed",
+    "option2": "Quaid-e-Azam was born",
+    "option3": "Pakistan's first constitution was signed",
+    "option4": "Faisal Mosque opened",
+    "ans": 1,
+    "definition": "Every year on 23 March, Pakistan celebrates Pakistan Day to mark the 1940 Lahore Resolution."
+  },
+  {
+    "question": "Who became the first Prime Minister of Pakistan?",
+    "option1": "Iskander Mirza",
+    "option2": "Muhammad Ali Jinnah",
+    "option3": "Khawaja Nazimuddin",
+    "option4": "Liaquat Ali Khan",
+    "ans": 4,
+    "definition": "Shaheed-e-Millat Liaquat Ali Khan served as Pakistan's first Prime Minister from 1947 to 1951."
+  },
+  {
+    "question": "Who was Pakistan's first Governor-General?",
+    "option1": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "option2": "Allama Iqbal",
+    "option3": "Liaquat Ali Khan",
+    "option4": "Ayub Khan",
+    "ans": 1,
+    "definition": "Quaid-e-Azam served as Pakistan's first Governor-General upon independence in 1947."
+  },
+  {
+    "question": "Who became the first President of Pakistan in 1956?",
+    "option1": "Liaquat Ali Khan",
+    "option2": "Zulfikar Ali Bhutto",
+    "option3": "Iskander Mirza",
+    "option4": "Ayub Khan",
+    "ans": 3,
+    "definition": "When Pakistan became a republic under its 1956 constitution, Iskander Mirza became its first President."
+  },
+  {
+    "question": "Who is honored with the title Madar-e-Millat ('Mother of the Nation') in Pakistan?",
+    "option1": "Begum Rana Liaquat Ali Khan",
+    "option2": "Mohtarma Fatima Jinnah",
+    "option3": "Arfa Karim",
+    "option4": "Benazir Bhutto",
+    "ans": 2,
+    "definition": "Fatima Jinnah stood tirelessly beside her brother Quaid-e-Azam during the Pakistan Movement."
+  },
+  {
+    "question": "On what date was Quaid-e-Azam Muhammad Ali Jinnah born?",
+    "option1": "14 August 1947",
+    "option2": "23 March 1940",
+    "option3": "9 November 1877",
+    "option4": "25 December 1876",
+    "ans": 4,
+    "definition": "Quaid-e-Azam was born on 25 December 1876 in Wazir Mansion, Karachi."
+  },
+  {
+    "question": "On what date is Allama Iqbal Day celebrated in honor of Pakistan's national poet's birthday?",
+    "option1": "6 September",
+    "option2": "9 November",
+    "option3": "14 August",
+    "option4": "25 December",
+    "ans": 2,
+    "definition": "Allama Muhammad Iqbal was born on 9 November 1877 in Sialkot."
+  },
+  {
+    "question": "Who proposed the name 'Pakistan' in his famous 1933 pamphlet 'Now or Never'?",
+    "option1": "Chaudhry Rehmat Ali",
+    "option2": "Hafeez Jullundhri",
+    "option3": "Maulana Muhammad Ali Jauhar",
+    "option4": "Sir Syed Ahmed Khan",
+    "ans": 1,
+    "definition": "Chaudhry Rehmat Ali coined the name Pakistan while studying at Cambridge in 1933."
+  },
+  {
+    "question": "Who wrote the Urdu lyrics of Pakistan's national anthem, the Qaumi Tarana?",
+    "option1": "Josh Malihabadi",
+    "option2": "Faiz Ahmed Faiz",
+    "option3": "Hafeez Jullundhri",
+    "option4": "Allama Iqbal",
+    "ans": 3,
+    "definition": "Poet Abul Asar Hafeez Jullundhri wrote the lyrics of Pakistan's national anthem."
+  },
+  {
+    "question": "Who composed the music tune for Pakistan's national anthem?",
+    "option1": "Nusrat Fateh Ali Khan",
+    "option2": "Mehdi Hassan",
+    "option3": "Sohail Rana",
+    "option4": "Ahmed Ghulamali Chagla",
+    "ans": 4,
+    "definition": "Ahmed Ghulamali Chagla composed the stirring music for the Qaumi Tarana in 1949."
+  },
+  {
+    "question": "Who designed the national flag of Pakistan?",
+    "option1": "Syed Amiruddin Kidwai",
+    "option2": "Abdur Rahman Chughtai",
+    "option3": "Nasreddin Murat-Khan",
+    "option4": "Sadequain",
+    "ans": 1,
+    "definition": "Syed Amiruddin Kidwai designed Pakistan's green-and-white flag with the crescent and star."
+  },
+  {
+    "question": "What do the crescent and five-pointed star on Pakistan's flag represent?",
+    "option1": "Two rivers and five dams",
+    "option2": "Rain and sunshine",
+    "option3": "Progress (crescent) and light and knowledge (star)",
+    "option4": "Mountains and deserts",
+    "ans": 3,
+    "definition": "On Pakistan's flag, the crescent symbolizes progress while the five-rayed star represents light and knowledge."
+  },
+  {
+    "question": "What does the white vertical stripe on Pakistan's flag represent?",
+    "option1": "Peace treaties",
+    "option2": "Religious minorities living in Pakistan",
+    "option3": "Cotton crops",
+    "option4": "Snowy northern peaks",
+    "ans": 2,
+    "definition": "The white strip honors the rights and contributions of religious minorities alongside the green majority."
+  },
+  {
+    "question": "Which is the highest military award of Pakistan for extraordinary bravery?",
+    "option1": "Sitara-e-Imtiaz",
+    "option2": "Hilal-e-Pakistan",
+    "option3": "Nishan-e-Haider",
+    "option4": "Tamgha-e-Shujaat",
+    "ans": 3,
+    "definition": "Nishan-e-Haider means 'Emblem of the Lion' and is awarded for the highest acts of valor in defense of Pakistan."
+  },
+  {
+    "question": "Who was the youngest person—only 20 years old—to receive the Nishan-e-Haider?",
+    "option1": "Major Tufail Muhammad",
+    "option2": "Pilot Officer Rashid Minhas",
+    "option3": "Captain Muhammad Sarwar",
+    "option4": "Major Aziz Bhatti",
+    "ans": 2,
+    "definition": "Pilot Officer Rashid Minhas sacrificed his life in 1971 to prevent a hijacked training jet from crossing the border."
+  },
+  {
+    "question": "Who was the very first recipient of the Nishan-e-Haider in 1948?",
+    "option1": "Havildar Lalak Jan",
+    "option2": "Lance Naik Muhammad Mahfuz",
+    "option3": "Major Shabbir Sharif",
+    "option4": "Captain Raja Muhammad Sarwar",
+    "ans": 4,
+    "definition": "Captain Muhammad Sarwar received Pakistan's first Nishan-e-Haider for bravery in Kashmir in 1948."
+  },
+  {
+    "question": "Which brave officer received the Nishan-e-Haider for defending Lahore near the BRB Canal in September 1965?",
+    "option1": "Major Raja Aziz Bhatti",
+    "option2": "Pilot Officer Rashid Minhas",
+    "option3": "Major Muhammad Akram",
+    "option4": "Captain Karnal Sher Khan",
+    "ans": 1,
+    "definition": "Major Aziz Bhatti defended the Burki sector near Lahore for five days without rest in 1965."
+  },
+  {
+    "question": "Which soldier received the Nishan-e-Haider for heroic defense during the 1999 Kargil conflict?",
+    "option1": "Captain Karnal Sher Khan",
+    "option2": "Major Tufail Muhammad",
+    "option3": "Major Aziz Bhatti",
+    "option4": "Captain Muhammad Sarwar",
+    "ans": 1,
+    "definition": "Captain Karnal Sher Khan (alongside Havildar Lalak Jan) earned the Nishan-e-Haider in 1999."
+  },
+  {
+    "question": "What is the highest civilian award conferred by the Government of Pakistan?",
+    "option1": "Tamgha-e-Khidmat",
+    "option2": "Nishan-e-Haider",
+    "option3": "Nishan-e-Pakistan",
+    "option4": "Sitara-e-Jurat",
+    "ans": 3,
+    "definition": "Nishan-e-Pakistan is the highest civilian honor given to Pakistani and international figures for exceptional service."
+  },
+  {
+    "question": "Which day is observed on 6 September every year in Pakistan?",
+    "option1": "Iqbal Day",
+    "option2": "Kashmir Day",
+    "option3": "Independence Day",
+    "option4": "Defence Day (Youm-e-Difa)",
+    "ans": 4,
+    "definition": "Defence Day commemorates the courage and unity shown by Pakistan's armed forces and citizens in September 1965."
+  },
+  {
+    "question": "Which day is observed on 28 May every year in Pakistan?",
+    "option1": "Quaid-e-Azam Day",
+    "option2": "Youm-e-Takbeer",
+    "option3": "Pakistan Day",
+    "option4": "Labour Day",
+    "ans": 2,
+    "definition": "Youm-e-Takbeer marks 28 May 1998, when Pakistan became a declared nuclear power at Chagai."
+  },
+  {
+    "question": "Which day is observed on 5 February every year in Pakistan?",
+    "option1": "Republic Day",
+    "option2": "Defence Day",
+    "option3": "Kashmir Solidarity Day",
+    "option4": "Air Force Day",
+    "ans": 3,
+    "definition": "Pakistan observes 5 February each year to show support for the people of Kashmir."
+  },
+  {
+    "question": "Where did Quaid-e-Azam Muhammad Ali Jinnah spend his final days in Balochistan?",
+    "option1": "Ziarat Residency",
+    "option2": "Gwadar Rest House",
+    "option3": "Quetta Fort",
+    "option4": "Sibi Palace",
+    "ans": 1,
+    "definition": "Quaid-e-Azam rested in the wooden heritage bungalow at Ziarat Residency in 1948."
+  },
+  {
+    "question": "Who became the first female Prime Minister of Pakistan (and of any Muslim-majority nation)?",
+    "option1": "Asma Jahangir",
+    "option2": "Fatima Jinnah",
+    "option3": "Hina Rabbani Khar",
+    "option4": "Benazir Bhutto",
+    "ans": 4,
+    "definition": "Benazir Bhutto was elected Prime Minister of Pakistan in December 1988."
+  },
+  {
+    "question": "Which Pakistani physicist won the Nobel Prize in Physics in 1979?",
+    "option1": "Dr. Atta-ur-Rahman",
+    "option2": "Dr. Abdus Salam",
+    "option3": "Dr. Salimuzzaman Siddiqui",
+    "option4": "Dr. Abdul Qadeer Khan",
+    "ans": 2,
+    "definition": "Professor Abdus Salam shared the 1979 Nobel Prize in Physics for uniting electromagnetic and weak forces."
+  },
+  {
+    "question": "Which young Pakistani education activist won the Nobel Peace Prize in 2014?",
+    "option1": "Muniba Mazari",
+    "option2": "Malala Yousafzai",
+    "option3": "Samina Baig",
+    "option4": "Arfa Karim",
+    "ans": 2,
+    "definition": "At age 17, Malala Yousafzai from Swat became the youngest Nobel Prize laureate ever."
+  },
+  {
+    "question": "Who was the nine-year-old Pakistani girl who became the world's youngest Microsoft Certified Professional in 2004?",
+    "option1": "Malala Yousafzai",
+    "option2": "Ayesha Farooq",
+    "option3": "Benazir Bhutto",
+    "option4": "Arfa Karim",
+    "ans": 4,
+    "definition": "Arfa Karim Randhawa from Faisalabad amazed the world with her computer talent at age nine."
+  },
+  {
+    "question": "Which Pakistani humanitarian founded the Edhi Foundation, running one of the world's largest ambulance networks?",
+    "option1": "Abdul Sattar Edhi",
+    "option2": "Dr. Ruth Pfau",
+    "option3": "Hakim Muhammad Said",
+    "option4": "Imran Khan",
+    "ans": 1,
+    "definition": "Abdul Sattar Edhi dedicated his whole life to helping orphans, the sick, and people in need across Pakistan."
+  },
+  {
+    "question": "Which German-born doctor dedicated her life to fighting leprosy in Pakistan and is known as Pakistan's 'Mother Teresa'?",
+    "option1": "Fatima Jinnah",
+    "option2": "Florence Nightingale",
+    "option3": "Dr. Ruth Pfau",
+    "option4": "Marie Curie",
+    "ans": 3,
+    "definition": "Dr. Ruth Pfau worked tirelessly in Karachi and across Pakistan until leprosy was brought under control."
+  },
+  {
+    "question": "Which revered scholar, physician, and former Governor of Sindh founded Hamdard Pakistan and Madinat al-Hikmah?",
+    "option1": "Sir Syed Ahmed Khan",
+    "option2": "Hakim Muhammad Said",
+    "option3": "Dr. Abdus Salam",
+    "option4": "Maulana Zafar Ali Khan",
+    "ans": 2,
+    "definition": "Hakim Muhammad Said founded Hamdard and wrote inspiring books for children like Naunehal."
+  },
+  {
+    "question": "Which 19th-century educator founded the Aligarh Movement to promote modern science and education among Muslims of South Asia?",
+    "option1": "Allama Iqbal",
+    "option2": "Chaudhry Rehmat Ali",
+    "option3": "Liaquat Ali Khan",
+    "option4": "Sir Syed Ahmed Khan",
+    "ans": 4,
+    "definition": "Sir Syed Ahmed Khan founded Muhammadan Anglo-Oriental College in 1875, later Aligarh Muslim University."
+  },
+  {
+    "question": "In which year was Pakistan's current permanent Constitution adopted?",
+    "option1": "1973",
+    "option2": "1956",
+    "option3": "1947",
+    "option4": "1962",
+    "ans": 1,
+    "definition": "The 1973 Constitution was passed unanimously by Parliament and came into effect on 14 August 1973."
+  },
+  {
+    "question": "What is the three-word motto given to the nation by Quaid-e-Azam Muhammad Ali Jinnah?",
+    "option1": "Truth, Justice, Wealth",
+    "option2": "Hope, Courage, Speed",
+    "option3": "Unity, Faith, Discipline",
+    "option4": "Peace, Trade, Power",
+    "ans": 3,
+    "definition": "Quaid-e-Azam reminded citizens that Unity, Faith, and Discipline build a strong country."
+  },
+  {
+    "question": "What is the national aquatic mammal of Pakistan?",
+    "option1": "Sea Otter",
+    "option2": "Indus River Dolphin (Bhulan)",
+    "option3": "Blue Whale",
+    "option4": "Dugong",
+    "ans": 2,
+    "definition": "The endangered Indus River Dolphin lives only in the Indus River system in Pakistan."
+  },
+  {
+    "question": "What is Pakistan's national predator (state heritage animal)?",
+    "option1": "Bengal Tiger",
+    "option2": "African Lion",
+    "option3": "Cheetah",
+    "option4": "Snow Leopard",
+    "ans": 4,
+    "definition": "Snow leopards prowl the rocky peaks of Gilgit-Baltistan, Chitral, and AJK."
+  },
+  {
+    "question": "What is the official national drink of Pakistan?",
+    "option1": "Green tea",
+    "option2": "Mango lassi",
+    "option3": "Sugarcane juice (Ganne ka ras)",
+    "option4": "Lemonade",
+    "ans": 3,
+    "definition": "Freshly pressed sugarcane juice is officially recognized as Pakistan's national drink."
+  },
+  {
+    "question": "What is recognized as the national vegetable of Pakistan?",
+    "option1": "Okra (Ladyfinger / Bhindi)",
+    "option2": "Potato",
+    "option3": "Carrot",
+    "option4": "Spinach",
+    "ans": 1,
+    "definition": "Okra, called bhindi in Urdu, is recognized as Pakistan's national vegetable."
+  },
+  {
+    "question": "What is Pakistan's national reptile?",
+    "option1": "Komodo Dragon",
+    "option2": "Mugger Crocodile (Marsh Crocodile)",
+    "option3": "King Cobra",
+    "option4": "Green Iguana",
+    "ans": 2,
+    "definition": "The Mugger crocodile lives in freshwater lakes and rivers in Sindh and Balochistan."
+  },
+  {
+    "question": "Which bird of prey is featured in Allama Iqbal's poetry as a symbol of courage and high ambition?",
+    "option1": "Peacock",
+    "option2": "Sparrow",
+    "option3": "Shaheen (Falcon)",
+    "option4": "Crow",
+    "ans": 3,
+    "definition": "Allama Iqbal used the fearless soaring Shaheen falcon to inspire young people to aim high."
+  },
+  {
+    "question": "Which city served as the very first capital of Pakistan from 1947 until the 1960s?",
+    "option1": "Rawalpindi",
+    "option2": "Lahore",
+    "option3": "Peshawar",
+    "option4": "Karachi",
+    "ans": 4,
+    "definition": "Karachi was Pakistan's first capital before Islamabad was built in the 1960s."
+  },
+  {
+    "question": "Which city served as Pakistan's interim capital while Islamabad was being constructed?",
+    "option1": "Rawalpindi",
+    "option2": "Multan",
+    "option3": "Quetta",
+    "option4": "Hyderabad",
+    "ans": 1,
+    "definition": "Rawalpindi served as the temporary capital during the 1960s while Islamabad took shape nearby."
+  },
+  {
+    "question": "Who was Pakistan's first woman fighter pilot to become war-ready in the Pakistan Air Force?",
+    "option1": "Marium Mukhtiar",
+    "option2": "Shukriya Khanum",
+    "option3": "Samina Baig",
+    "option4": "Ayesha Farooq",
+    "ans": 4,
+    "definition": "Squadron Leader Ayesha Farooq from Bahawalpur became the PAF's first combat-qualified female fighter pilot."
+  },
+  {
+    "question": "Who was the first Pakistani woman to climb Mount Everest?",
+    "option1": "Arfa Karim",
+    "option2": "Samina Baig",
+    "option3": "Naila Kiani",
+    "option4": "Hina Rabbani Khar",
+    "ans": 2,
+    "definition": "Samina Baig from Shimshal, Hunza, reached the summit of Mount Everest in 2013."
+  },
+  {
+    "question": "Which legendary Pakistani mountaineer became the first Pakistani to climb all 14 peaks above 8,000 meters?",
+    "option1": "Ashraf Aman",
+    "option2": "Hassan Sadpara",
+    "option3": "Sirbaz Khan",
+    "option4": "Nazir Sabir",
+    "ans": 3,
+    "definition": "Sirbaz Khan from Hunza completed all 14 of the world's highest 8,000-meter mountains."
+  },
+  {
+    "question": "Who was the first Pakistani climber to reach the summit of K2 in 1977?",
+    "option1": "Ashraf Aman",
+    "option2": "Ali Sadpara",
+    "option3": "Nazir Sabir",
+    "option4": "Samina Baig",
+    "ans": 1,
+    "definition": "Ashraf Aman climbed K2 in 1977, opening the way for generations of Pakistani high-altitude mountaineers."
+  },
+  {
+    "question": "Which two houses make up Pakistan's Parliament (Majlis-e-Shoora)?",
+    "option1": "The National Assembly and the Senate",
+    "option2": "The High Court and Supreme Court",
+    "option3": "The Cabinet and Army",
+    "option4": "The Governor House and Town Hall",
+    "ans": 1,
+    "definition": "Pakistan's Parliament consists of the lower house (National Assembly) and upper house (Senate)."
+  },
+  {
+    "question": "How many petals form the main flower-like structure of the Pakistan Monument in Islamabad?",
+    "option1": "Two petals",
+    "option2": "One tall needle",
+    "option3": "Ten equal petals",
+    "option4": "Four large petals and three smaller petals",
+    "ans": 4,
+    "definition": "The four big petals represent Pakistan's four provinces, while the three smaller petals represent Gilgit-Baltistan, AJK, and the territories."
+  },
+  {
+    "question": "Which famous Turkish architect designed Islamabad's iconic tent-shaped Faisal Mosque?",
+    "option1": "Mimar Sinan",
+    "option2": "Vedat Dalokay",
+    "option3": "Nayyar Ali Dada",
+    "option4": "Nasreddin Murat-Khan",
+    "ans": 2,
+    "definition": "Vedat Dalokay designed Faisal Mosque to look like a traditional desert Bedouin tent framed by four tall minarets."
+  },
+  {
+    "question": "Which historic fort in Lahore sits right opposite the Badshahi Mosque and houses the Sheesh Mahal (Palace of Mirrors)?",
+    "option1": "Attock Fort",
+    "option2": "Derawar Fort",
+    "option3": "Lahore Fort (Shahi Qila)",
+    "option4": "Rohtas Fort",
+    "ans": 3,
+    "definition": "Lahore Fort is a UNESCO World Heritage Site famous for Alamgiri Gate and the glittering Sheesh Mahal."
+  },
+  {
+    "question": "Which Mughal Emperor built the grand red-sandstone Badshahi Mosque in Lahore in 1673?",
+    "option1": "Humayun",
+    "option2": "Aurangzeb Alamgir",
+    "option3": "Babur",
+    "option4": "Akbar",
+    "ans": 2,
+    "definition": "Emperor Aurangzeb commissioned Badshahi Mosque, which remained one of the largest mosques in the world for centuries."
+  },
+  {
+    "question": "Which Mughal Emperor built the terraced Shalimar Gardens in Lahore?",
+    "option1": "Shah Jahan",
+    "option2": "Babur",
+    "option3": "Jahangir",
+    "option4": "Aurangzeb",
+    "ans": 1,
+    "definition": "Shah Jahan built the three-tiered Shalimar Gardens with 410 marble fountains in 1641-1642."
+  },
+  {
+    "question": "Who built the massive 16th-century Rohtas Fort near Jhelum?",
+    "option1": "Alexander the Great",
+    "option2": "Mahmud of Ghazni",
+    "option3": "Sher Shah Suri",
+    "option4": "Akbar",
+    "ans": 3,
+    "definition": "Sher Shah Suri built Rohtas Fort's mighty stone walls and 12 gates in the 1540s."
+  },
+  {
+    "question": "Which ancient Bronze Age city of the Indus Valley Civilization is located near Larkana in Sindh?",
+    "option1": "Mehrgarh",
+    "option2": "Harappa",
+    "option3": "Taxila",
+    "option4": "Mohenjo-daro",
+    "ans": 4,
+    "definition": "Mohenjo-daro ('Mound of the Dead') had brick grid streets, covered drains, and the famous Great Bath around 2500 BCE."
+  },
+  {
+    "question": "Which major Indus Valley Civilization archaeological site is located near Sahiwal in Punjab?",
+    "option1": "Harappa",
+    "option2": "Ranikot",
+    "option3": "Mohenjo-daro",
+    "option4": "Bhanbhore",
+    "ans": 1,
+    "definition": "Harappa gave its name to the Harappan (Indus Valley) Civilization alongside Mohenjo-daro."
+  },
+  {
+    "question": "Which massive fortress in Jamshoro District, Sindh, is known as 'The Great Wall of Sindh'?",
+    "option1": "Rohtas Fort",
+    "option2": "Derawar Fort",
+    "option3": "Ranikot Fort",
+    "option4": "Baltit Fort",
+    "ans": 3,
+    "definition": "Ranikot Fort's stone walls wind for roughly 32 kilometers across rugged hills, making it one of the largest forts in the world."
+  },
+  {
+    "question": "Which historic fort with 40 towering round bastions stands deep in the Cholistan Desert?",
+    "option1": "Attock Fort",
+    "option2": "Derawar Fort",
+    "option3": "Altit Fort",
+    "option4": "Baltit Fort",
+    "ans": 2,
+    "definition": "Derawar Fort's massive mud-brick bastions rise dramatically from the sands near Bahawalpur."
+  },
+  {
+    "question": "Which centuries-old white wooden fort sits perched above Karimabad in the Hunza Valley?",
+    "option1": "Rohtas Fort",
+    "option2": "Ranikot Fort",
+    "option3": "Lahore Fort",
+    "option4": "Baltit Fort",
+    "ans": 4,
+    "definition": "Baltit Fort overlooks the terraced fields of Hunza and snowy Rakaposhi peak."
+  },
+  {
+    "question": "Where is the tomb of Allama Muhammad Iqbal located?",
+    "option1": "In Islamabad near Faisal Mosque",
+    "option2": "Right outside Badshahi Mosque at Hazuri Bagh in Lahore",
+    "option3": "In Sialkot",
+    "option4": "In Karachi beside Mazar-e-Quaid",
+    "ans": 2,
+    "definition": "Allama Iqbal's red-sandstone mausoleum stands beside the entrance to Badshahi Mosque."
+  },
+  {
+    "question": "Where is Mazar-e-Quaid, the white marble tomb of Quaid-e-Azam Muhammad Ali Jinnah, located?",
+    "option1": "Karachi",
+    "option2": "Lahore",
+    "option3": "Islamabad",
+    "option4": "Ziarat",
+    "ans": 1,
+    "definition": "Mazar-e-Quaid stands in the heart of Karachi as an enduring symbol of Pakistan."
+  },
+  {
+    "question": "Which iconic white tower in Lahore marks the spot where the 1940 Pakistan Resolution was passed?",
+    "option1": "Pakistan Monument",
+    "option2": "Islamabad Tower",
+    "option3": "Clock Tower Faisalabad",
+    "option4": "Minar-e-Pakistan",
+    "ans": 4,
+    "definition": "Standing inside Greater Iqbal Park, Minar-e-Pakistan blends Mughal and modern design."
+  },
+  {
+    "question": "Which famous 17th-century mosque in Thatta, Sindh, is famous for its 93 domes and blue-and-white tilework without minarets?",
+    "option1": "Tooba Mosque",
+    "option2": "Badshahi Mosque",
+    "option3": "Shah Jahan Mosque",
+    "option4": "Wazir Khan Mosque",
+    "ans": 3,
+    "definition": "Built by Emperor Shah Jahan, the mosque in Thatta has amazing acoustics so a quiet voice echoes clearly inside."
+  },
+  {
+    "question": "Which historic mosque inside Lahore's Walled City is famous for its colorful glazed kashi-kari tile art?",
+    "option1": "Moti Masjid",
+    "option2": "Faisal Mosque",
+    "option3": "Bhong Mosque",
+    "option4": "Wazir Khan Mosque",
+    "ans": 4,
+    "definition": "Built in 1634, Wazir Khan Mosque is admired as a jewel of Mughal mosaic tilework."
+  },
+  {
+    "question": "What is the name of the famous museum in Islamabad showcasing Pakistan's regional crafts, music, and heritage?",
+    "option1": "Lahore Museum",
+    "option2": "Lok Virsa Museum",
+    "option3": "Taxila Museum",
+    "option4": "Mohatta Palace",
+    "ans": 2,
+    "definition": "Lok Virsa sits in Shakarparian, Islamabad, celebrating folk traditions from every province and region."
+  },
+  {
+    "question": "What is the name of the ancient Stone Age settlement in Balochistan showing early farming around 7000 BCE?",
+    "option1": "Taxila",
+    "option2": "Chaukhandi",
+    "option3": "Mehrgarh",
+    "option4": "Harappa",
+    "ans": 3,
+    "definition": "Mehrgarh near Bolan Pass is one of the oldest known farming and pottery sites in South Asia."
+  },
+  {
+    "question": "Which famous ancient cemetery near Thatta, Sindh, is one of the largest necropolises in the world with carved sandstone tombs?",
+    "option1": "Makli Necropolis",
+    "option2": "Derawar Tombs",
+    "option3": "Shahdara Gardens",
+    "option4": "Chaukhandi Tombs",
+    "ans": 1,
+    "definition": "Makli Hill holds thousands of intricately carved tombs spanning centuries of Sindh's history."
+  },
+  {
+    "question": "What is the name of Pakistan's central bank that issues Pakistani Rupee banknotes?",
+    "option1": "Habib Bank",
+    "option2": "State Bank of Pakistan",
+    "option3": "Bank of Punjab",
+    "option4": "National Bank of Pakistan",
+    "ans": 2,
+    "definition": "Headquartered in Karachi, the State Bank of Pakistan manages the country's currency and banking rules."
+  },
+  {
+    "question": "Which city is home to the historic Islamia College and Khyber Medical College?",
+    "option1": "Sukkur",
+    "option2": "Multan",
+    "option3": "Quetta",
+    "option4": "Peshawar",
+    "ans": 4,
+    "definition": "Islamia College Peshawar's grand brick arches even appear on the back of Pakistani 100-rupee banknotes!"
+  },
+  {
+    "question": "Which landmark appears on the back of Pakistan's 5,000-rupee banknote?",
+    "option1": "Faisal Mosque",
+    "option2": "Badshahi Mosque",
+    "option3": "Mohenjo-daro",
+    "option4": "Khyber Pass",
+    "ans": 1,
+    "definition": "Faisal Mosque in Islamabad is featured on the 5,000-rupee banknote."
+  },
+  {
+    "question": "Which heritage site appears on the back of Pakistan's 20-rupee banknote?",
+    "option1": "Minar-e-Pakistan",
+    "option2": "Ziarat Residency",
+    "option3": "Mohenjo-daro",
+    "option4": "Lahore Fort",
+    "ans": 3,
+    "definition": "Ancient Mohenjo-daro appears on Pakistan's 20-rupee note, celebrating 4,500 years of civilization."
+  },
+  {
+    "question": "Which landmark appears on the back of Pakistan's 100-rupee banknote?",
+    "option1": "Quaid-e-Azam Residency, Ziarat",
+    "option2": "Faisal Mosque",
+    "option3": "Badshahi Mosque",
+    "option4": "K2",
+    "ans": 1,
+    "definition": "Ziarat Residency in Balochistan is shown on the 100-rupee banknote."
+  },
+  {
+    "question": "Which famous historic gate appears on the back of Pakistan's 10-rupee banknote?",
+    "option1": "Alamgiri Gate",
+    "option2": "Bab-e-Khyber (Khyber Pass)",
+    "option3": "Pakistan Monument",
+    "option4": "Khewra Salt Mine",
+    "ans": 2,
+    "definition": "Bab-e-Khyber, the gateway to the Khyber Pass, is pictured on the 10-rupee note."
+  },
+  {
+    "question": "Who captained the Pakistan cricket team to victory in the 1992 Cricket World Cup?",
+    "option1": "Wasim Akram",
+    "option2": "Javed Miandad",
+    "option3": "Inzamam-ul-Haq",
+    "option4": "Imran Khan",
+    "ans": 4,
+    "definition": "Imran Khan led Pakistan's 'cornered tigers' to beat England in the 1992 World Cup final in Melbourne."
+  },
+  {
+    "question": "How many times has Pakistan won the Men's Field Hockey World Cup—a world record?",
+    "option1": "Once",
+    "option2": "Two times",
+    "option3": "Four times",
+    "option4": "Six times",
+    "ans": 3,
+    "definition": "Pakistan won the Hockey World Cup in 1971, 1978, 1982, and 1994—more than any other nation."
+  },
+  {
+    "question": "Which legendary Pakistani squash player won 555 consecutive matches and 10 British Open titles?",
+    "option1": "Jahangir Khan",
+    "option2": "Qamar Zaman",
+    "option3": "Jansher Khan",
+    "option4": "Hashim Khan",
+    "ans": 1,
+    "definition": "Jahangir Khan went undefeated for more than five years in the 1980s, a famous sporting record."
+  },
+  {
+    "question": "Which Pakistani squash champion won the World Open title a record eight times?",
+    "option1": "Roshan Khan",
+    "option2": "Aamir Atlas",
+    "option3": "Jahangir Khan",
+    "option4": "Jansher Khan",
+    "ans": 4,
+    "definition": "Jansher Khan dominated world squash in the late 1980s and 1990s with eight World Open crowns."
+  },
+  {
+    "question": "In which Olympic sport did Arshad Nadeem win Pakistan's historic individual Gold Medal at Paris 2024?",
+    "option1": "Wrestling",
+    "option2": "Javelin throw",
+    "option3": "Boxing",
+    "option4": "Shooting",
+    "ans": 2,
+    "definition": "Arshad Nadeem threw 92.97 meters—an Olympic record—to win gold at the 2024 Paris Olympics."
+  },
+  {
+    "question": "Which Pakistani cricketer is nicknamed 'The Sultan of Swing' for his fast, curving left-arm bowling?",
+    "option1": "Shoaib Akhtar",
+    "option2": "Shahid Afridi",
+    "option3": "Wasim Akram",
+    "option4": "Waqar Younis",
+    "ans": 3,
+    "definition": "Wasim Akram took over 900 international wickets and helped Pakistan win the 1992 World Cup."
+  },
+  {
+    "question": "Which Pakistani fast bowler is nicknamed the 'Rawalpindi Express' and bowled the fastest recorded delivery at 161.3 km/h?",
+    "option1": "Shaheen Afridi",
+    "option2": "Shoaib Akhtar",
+    "option3": "Wasim Akram",
+    "option4": "Waqar Younis",
+    "ans": 2,
+    "definition": "Shoaib Akhtar clocked 161.3 km/h against England in 2003, the fastest ball ever measured in cricket."
+  },
+  {
+    "question": "What is the name of Pakistan's annual T20 franchise cricket tournament launched in 2016?",
+    "option1": "National Cup",
+    "option2": "Quaid-e-Azam Trophy",
+    "option3": "Asia T20",
+    "option4": "Pakistan Super League (PSL)",
+    "ans": 4,
+    "definition": "The Pakistan Super League features city teams like Lahore Qalandars, Karachi Kings, and Peshawar Zalmi."
+  },
+  {
+    "question": "Which traditional wrestling sport played in mud rings (akharas) is popular in Punjab?",
+    "option1": "Kushti (Pehlwani)",
+    "option2": "Buzkashi",
+    "option3": "Polo",
+    "option4": "Archery",
+    "ans": 1,
+    "definition": "Traditional wrestlers called pehlwans train for kushti in clay arenas across Gujranwala and Lahore."
+  },
+  {
+    "question": "Which horseback team sport is hugely popular in Gilgit-Baltistan and Chitral in its wild freestyle form?",
+    "option1": "Rugby",
+    "option2": "Ice hockey",
+    "option3": "Freestyle Polo",
+    "option4": "Cricket",
+    "ans": 3,
+    "definition": "Northern Pakistan has played polo on mountain grounds for centuries with very few rules—just pure skill!"
+  },
+  {
+    "question": "What is the name of Pakistan's national space agency, established in 1961?",
+    "option1": "ISRO",
+    "option2": "NASA",
+    "option3": "JAXA",
+    "option4": "SUPARCO",
+    "ans": 4,
+    "definition": "SUPARCO (Space & Upper Atmosphere Research Commission) launched Pakistan's first satellite, Badr-1, in 1990."
+  },
+  {
+    "question": "What was the name of Pakistan's very first satellite launched into orbit in 1990?",
+    "option1": "Badr-1",
+    "option2": "Chakor-1",
+    "option3": "Shaheen-1",
+    "option4": "PakSat-1R",
+    "ans": 1,
+    "definition": "Badr-1 was built by Pakistani engineers at SUPARCO and launched in July 1990."
+  },
+  {
+    "question": "What is the international dialing telephone code for Pakistan?",
+    "option1": "+91",
+    "option2": "+93",
+    "option3": "+92",
+    "option4": "+971",
+    "ans": 3,
+    "definition": "Phone numbers dialed to Pakistan from abroad always begin with country code +92."
+  },
+  {
+    "question": "What is the official internet top-level domain for websites in Pakistan?",
+    "option1": ".pn",
+    "option2": ".pk",
+    "option3": ".pt",
+    "option4": ".pa",
+    "ans": 2,
+    "definition": "Websites registered under Pakistan's country code end in .pk, such as .gov.pk or .edu.pk."
+  },
+  {
+    "question": "What traditional block-printed textile with indigo blue and crimson geometric patterns is a pride of Sindh?",
+    "option1": "Ajrak",
+    "option2": "Pashmina",
+    "option3": "Phulkari",
+    "option4": "Kente",
+    "ans": 1,
+    "definition": "Sindhi Ajrak shawls are hand-printed using natural dyes and wooden stamps in rich symmetrical patterns."
+  },
+  {
+    "question": "Which colorful hand-embroidered shawl using bright silk threads on cotton is a traditional craft of Punjab and Hazara?",
+    "option1": "Ralli",
+    "option2": "Phulkari",
+    "option3": "Ajrak",
+    "option4": "Khes",
+    "ans": 2,
+    "definition": "Phulkari means 'flower work'—women stitch vibrant floral patterns across shawls and dupattas."
+  },
+  {
+    "question": "What colorful patchwork quilts stitched from patterned cloth scraps are traditional in Sindh and southern Punjab?",
+    "option1": "Swati woodcarving",
+    "option2": "Balochi mirror caps",
+    "option3": "Kilim rugs",
+    "option4": "Ralli quilts",
+    "ans": 4,
+    "definition": "Artisans sew colorful geometric cloth pieces together by hand to make warm, vibrant Ralli quilts."
+  },
+  {
+    "question": "Which traditional Balochistan cuisine features whole seasoned lamb roasted slowly around a glowing campfire?",
+    "option1": "Paye",
+    "option2": "Haleem",
+    "option3": "Sajji",
+    "option4": "Nihari",
+    "ans": 3,
+    "definition": "Balochi Sajji is marinated simply with salt and cooked over open embers until tender."
+  },
+  {
+    "question": "Which spicy minced-meat patty flattened and fried on a tawa is a signature specialty of Peshawar and Khyber Pakhtunkhwa?",
+    "option1": "Chapli Kabab",
+    "option2": "Kheer",
+    "option3": "Sohan Halwa",
+    "option4": "Biryani",
+    "ans": 1,
+    "definition": "Chapli Kabab blends minced beef or mutton with pomegranate seeds, coriander, and spices."
+  },
+  {
+    "question": "Which rich, slow-cooked stew simmered overnight and eaten with hot naan is a beloved breakfast dish in Karachi and Lahore?",
+    "option1": "Sajji",
+    "option2": "Nihari",
+    "option3": "Raita",
+    "option4": "Saag",
+    "ans": 2,
+    "definition": "Nihari is cooked slowly for hours with marrow and warming spices and topped with ginger and lemon."
+  },
+  {
+    "question": "Which sticky, nutty sweet packed with pistachios and almonds is Multan's most famous mithai?",
+    "option1": "Barfi",
+    "option2": "Gulab Jamun",
+    "option3": "Sohan Halwa",
+    "option4": "Jalebi",
+    "ans": 3,
+    "definition": "Multani Sohan Halwa is made from sprouted wheat, milk, ghee, sugar, and roasted nuts."
+  },
+  {
+    "question": "Which classic winter dish in Punjab combines slow-cooked mustard greens with golden cornbread?",
+    "option1": "Haleem and Naan",
+    "option2": "Biryani and Raita",
+    "option3": "Chana Chaat",
+    "option4": "Sarson ka Saag and Makki ki Roti",
+    "ans": 4,
+    "definition": "Families love eating warm Sarson ka Saag topped with white butter alongside Makki ki Roti in winter."
+  },
+  {
+    "question": "What vibrant folk art covers buses, Bedford trucks, and rickshaws across Pakistan with flowers, peacocks, and poetry?",
+    "option1": "Origami",
+    "option2": "Truck Art",
+    "option3": "Mosaic tiling",
+    "option4": "Stained glass",
+    "ans": 2,
+    "definition": "Pakistani Truck Art turns everyday highway vehicles into rolling galleries of bright hand-painted designs."
+  },
+  {
+    "question": "Which traditional wooden stringed instrument is widely played in Pashtun and Balochi folk music?",
+    "option1": "Rubab",
+    "option2": "Violin",
+    "option3": "Flute",
+    "option4": "Piano",
+    "ans": 1,
+    "definition": "The plucked Rubab has a warm, resonant sound deeply rooted in Khyber Pakhtunkhwa and Balochistan."
+  },
+  {
+    "question": "Which stringed folk instrument did renowned Punjabi Sufi singer Alam Lohar play?",
+    "option1": "Sitar",
+    "option2": "Tabla",
+    "option3": "Chimta (iron tongs)",
+    "option4": "Bansuri",
+    "ans": 3,
+    "definition": "Alam Lohar turned metal fire-tongs fitted with jingles into a rhythmic folk instrument."
+  },
+  {
+    "question": "Which Pakistani artist was world-famous for monumental calligraphy paintings and ceiling murals like 'Treasures of Time' at Lahore Museum?",
+    "option1": "Gulgee",
+    "option2": "Ustad Allah Bakhsh",
+    "option3": "Abdur Rahman Chughtai",
+    "option4": "Sadequain",
+    "ans": 4,
+    "definition": "Sadequain painted massive murals in Frere Hall Karachi, Lahore Museum, and Mangla Dam."
+  },
+  {
+    "question": "Which classical watercolor painter from Lahore created dreamy illustrations for Allama Iqbal's poetry?",
+    "option1": "Shakil Saigol",
+    "option2": "Zubeida Agha",
+    "option3": "Abdur Rahman Chughtai",
+    "option4": "Sadequain",
+    "ans": 3,
+    "definition": "Abdur Rahman Chughtai blended Mughal miniature heritage with graceful modern lines."
+  },
+  {
+    "question": "Which renowned Pakistani Qawwali singer became world-famous as 'Shahenshah-e-Qawwali'?",
+    "option1": "Attaullah Khan Esakhelvi",
+    "option2": "Reshma",
+    "option3": "Mehdi Hassan",
+    "option4": "Ustad Nusrat Fateh Ali Khan",
+    "ans": 4,
+    "definition": "Nusrat Fateh Ali Khan carried traditional Qawwali devotional music to concert halls across the globe."
+  },
+  {
+    "question": "Which festive cultural fair is held every February in Balochistan featuring livestock shows, horse dancing, and folk music?",
+    "option1": "Sibi Mela",
+    "option2": "Basant",
+    "option3": "Lok Mela",
+    "option4": "Shandur Festival",
+    "ans": 1,
+    "definition": "Sibi Mela has brought tribes and traders together for centuries in warm winter weather."
+  },
+  {
+    "question": "Which spring kite-flying and harvest celebration in Punjab welcomes yellow mustard blooms?",
+    "option1": "Nowruz",
+    "option2": "Basant",
+    "option3": "Chaumos",
+    "option4": "Sibi Mela",
+    "ans": 2,
+    "definition": "Basant celebrates the arrival of spring with yellow outfits and bright kites."
+  },
+  {
+    "question": "Which ancient festival in the Kalash Valleys of Chitral welcomes winter in December with bonfires, songs, and dances?",
+    "option1": "Jashn-e-Baharan",
+    "option2": "Chaumos",
+    "option3": "Sibi Mela",
+    "option4": "Shandur Polo",
+    "ans": 2,
+    "definition": "The Kalash people of Bumburet, Rumbur, and Birir celebrate Chaumos as their biggest winter festival."
+  },
+  {
+    "question": "Which famous grand highway—originally built by Sher Shah Suri and expanded later—runs from Peshawar through Lahore toward India?",
+    "option1": "Grand Trunk (GT) Road",
+    "option2": "Indus Motorway",
+    "option3": "Makran Highway",
+    "option4": "Karakoram Highway",
+    "ans": 1,
+    "definition": "The historic GT Road has connected South Asian cities for centuries."
+  },
+  {
+    "question": "Which city is home to Pakistan's largest container seaport and main naval headquarters?",
+    "option1": "Ormara",
+    "option2": "Pasni",
+    "option3": "Gwadar",
+    "option4": "Karachi",
+    "ans": 4,
+    "definition": "Karachi Port and Port Qasim handle most of Pakistan's international sea trade."
+  },
+  {
+    "question": "Which Pakistani mountain city is nicknamed 'Queen of the Hills' and sits in the Pir Panjal foothills near Islamabad?",
+    "option1": "Swat",
+    "option2": "Skardu",
+    "option3": "Murree",
+    "option4": "Naran",
+    "ans": 3,
+    "definition": "Murree sits among cool pine forests about an hour's drive northeast of Islamabad."
+  },
+  {
+    "question": "Which lush valley in Mansehra District is famous for Lake Saif-ul-Malook, Lulusar Lake, and the Kunhar River?",
+    "option1": "Neelum Valley",
+    "option2": "Hunza Valley",
+    "option3": "Ziarat Valley",
+    "option4": "Kaghan Valley",
+    "ans": 4,
+    "definition": "Travelers pass Balakot and Naran while exploring Kaghan Valley along the Kunhar River."
+  },
+  {
+    "question": "Which gorgeous green river valley stretches northeast of Muzaffarabad in Azad Jammu & Kashmir?",
+    "option1": "Neelum Valley",
+    "option2": "Swat Valley",
+    "option3": "Chitral Valley",
+    "option4": "Chagai Valley",
+    "ans": 1,
+    "definition": "Neelum Valley features roaring turquoise rivers, Sharda ruins, and scenic villages like Kel and Arang Kel."
+  },
+  {
+    "question": "Which famous valley in Gilgit-Baltistan is known for apricot orchards, longevity, and views of Ultar Sar and Rakaposhi?",
+    "option1": "Bolan Valley",
+    "option2": "Kurram Valley",
+    "option3": "Hunza Valley",
+    "option4": "Kaghan Valley",
+    "ans": 3,
+    "definition": "Hunza Valley's terraced farms bloom white and pink with apricot blossoms every spring."
+  },
+  {
+    "question": "Which famous mosque in Karachi is shaped like a giant single concrete dome with no supporting pillars inside?",
+    "option1": "Faisal Mosque",
+    "option2": "Masjid-e-Tooba",
+    "option3": "Badshahi Mosque",
+    "option4": "Wazir Khan Mosque",
+    "ans": 2,
+    "definition": "Built in 1969 in Defence Karachi, Masjid-e-Tooba has one of the largest single-span domes in the world."
+  },
+  {
+    "question": "Which famous colonial-era clock tower stands at the center of eight radiating bazaars in Faisalabad?",
+    "option1": "Victoria Clock Tower",
+    "option2": "Minar-e-Pakistan",
+    "option3": "Merewether Tower",
+    "option4": "Ghanta Ghar (Faisalabad Clock Tower)",
+    "ans": 4,
+    "definition": "Eight markets branch out from Faisalabad's Ghanta Ghar like the spokes of a wheel."
+  },
+  {
+    "question": "Which historic stone tower in Karachi marks the site where British General Charles Napier landed and honors a colonial commissioner?",
+    "option1": "Merewether Clock Tower",
+    "option2": "Frere Hall",
+    "option3": "Ghanta Ghar",
+    "option4": "Empress Market",
+    "ans": 1,
+    "definition": "Merewether Tower stands on I.I. Chundrigar Road near Karachi's bustling business district."
+  },
+  {
+    "question": "Which beautiful 19th-century Victorian hall in Karachi houses a library and Sadequain's ceiling mural?",
+    "option1": "Rohtas Fort",
+    "option2": "Mohatta Palace",
+    "option3": "Frere Hall",
+    "option4": "Lahore Museum",
+    "ans": 3,
+    "definition": "Surrounded by Bagh-e-Jinnah gardens, Frere Hall is one of Karachi's best-known heritage buildings."
+  },
+  {
+    "question": "Which pink-stone palace in Clifton, Karachi, now serves as a museum of Pakistani art and history?",
+    "option1": "Wazir Mansion",
+    "option2": "Mohatta Palace",
+    "option3": "Baltit Fort",
+    "option4": "Noor Mahal",
+    "ans": 2,
+    "definition": "Built in 1927 from yellow Gizri stone and pink Jodhpur stone, Mohatta Palace hosts art exhibitions."
+  },
+  {
+    "question": "Which grand Italian-style palace in Bahawalpur was built in 1872 and shines under evening lights?",
+    "option1": "Sheesh Mahal",
+    "option2": "Governor House",
+    "option3": "Mohatta Palace",
+    "option4": "Noor Mahal",
+    "ans": 4,
+    "definition": "Noor Mahal was built by Nawab Sadiq Muhammad Khan IV and is now open to visitors."
+  },
+  {
+    "question": "Which major bridge or motorway connects Lahore and Islamabad across the Salt Range?",
+    "option1": "Lyari Expressway",
+    "option2": "M-2 Motorway",
+    "option3": "M-9 Motorway",
+    "option4": "Karakoram Highway",
+    "ans": 2,
+    "definition": "The M-2 Motorway spans about 375 kilometers and crosses scenic Kallar Kahar in the Salt Range."
+  },
+  {
+    "question": "Which Pakistani province produces the largest share of wheat, cotton, and rice in the country?",
+    "option1": "Punjab",
+    "option2": "Balochistan",
+    "option3": "Sindh",
+    "option4": "Khyber Pakhtunkhwa",
+    "ans": 1,
+    "definition": "Punjab's fertile river plains make it Pakistan's agricultural breadbasket."
+  },
+  {
+    "question": "Which Pakistani province is the largest producer of natural gas (such as the Sui gas field) and minerals?",
+    "option1": "Punjab",
+    "option2": "Sindh",
+    "option3": "Balochistan",
+    "option4": "Khyber Pakhtunkhwa",
+    "ans": 3,
+    "definition": "Sui in Balochistan has supplied natural gas across Pakistan since the 1950s."
+  },
+  {
+    "question": "Which region of Pakistan produces most of the country's citrus fruit—especially Kinnow oranges?",
+    "option1": "Chitral (KP)",
+    "option2": "Tharparkar (Sindh)",
+    "option3": "Sargodha (Punjab)",
+    "option4": "Gwadar (Balochistan)",
+    "ans": 3,
+    "definition": "Sargodha's orchards export sweet Kinnow mandarins to many countries every winter."
+  },
+  {
+    "question": "Which region in southern Sindh is famous for colorful embroidery, peacocks in the wild, and coal deposits?",
+    "option1": "Tharparkar",
+    "option2": "Hunza",
+    "option3": "Swat",
+    "option4": "Chitral",
+    "ans": 1,
+    "definition": "When monsoon rains bless Tharparkar, the desert turns lush green and wild peacocks dance on sand dunes."
+  },
+  {
+    "question": "Which small, fast traditional boat race or camel-cart tradition is popular at coastal beaches in Karachi?",
+    "option1": "Gondola rowing",
+    "option2": "Ice skating",
+    "option3": "Dog sledding",
+    "option4": "Camel rides at Clifton Beach",
+    "ans": 4,
+    "definition": "Decorated camels walk along Karachi's Clifton and Sea View beaches for families to ride."
+  },
+  {
+    "question": "What is the currency subdivision of 1 Pakistani Rupee (historically 1/100th of a rupee)?",
+    "option1": "Cent",
+    "option2": "Paisa",
+    "option3": "Dirham",
+    "option4": "Fils",
+    "ans": 2,
+    "definition": "100 paisas equal 1 Pakistani Rupee, though modern prices are usually rounded to whole rupees."
+  },
+  {
+    "question": "Which traditional clay pitcher kept in homes and streets cools drinking water naturally through evaporation?",
+    "option1": "Thermos",
+    "option2": "Matka (or Ghara)",
+    "option3": "Samovar",
+    "option4": "Kettle",
+    "ans": 2,
+    "definition": "Porous clay matkas let tiny drops seep and evaporate, cooling the water inside even without electricity."
+  },
+  {
+    "question": "What traditional warm tea spiced with cardamom and green tea leaves, topped with crushed pistachios, comes from Kashmir?",
+    "option1": "Kashmiri Chai (Pink Tea)",
+    "option2": "Masala Coffee",
+    "option3": "Lassi",
+    "option4": "Falooda",
+    "ans": 1,
+    "definition": "Kashmiri pink tea is brewed gently with baking soda and milk until it turns a soft rose-pink color."
+  },
+  {
+    "question": "Which cold yogurt-based drink—sweet or salty—is a favorite summer refresher in Punjab?",
+    "option1": "Chai",
+    "option2": "Rooh Afza only",
+    "option3": "Lassi",
+    "option4": "Kahwa",
+    "ans": 3,
+    "definition": "Lassi is churned from fresh yogurt, cold water, and ice to beat the summer heat."
+  },
+  {
+    "question": "Which green herbal tea flavored with cardamom and saffron is traditionally served in Peshawar and northern Pakistan?",
+    "option1": "Thandai",
+    "option2": "Sattu",
+    "option3": "Kashmiri Pink Tea",
+    "option4": "Peshawari Kahwa",
+    "ans": 4,
+    "definition": "Hosts welcome guests in Khyber Pakhtunkhwa with steaming cups of fragrant green kahwa."
+  },
+  {
+    "question": "Which roasted-barley summer drink mixed with cold water and jaggery is a traditional rural cooler in Pakistan?",
+    "option1": "Paye",
+    "option2": "Sattu",
+    "option3": "Halwa",
+    "option4": "Nihari",
+    "ans": 2,
+    "definition": "Sattu provides natural energy and cooling relief during hot harvesting months."
+  },
+  {
+    "question": "What traditional footwear made of stitched leather with curled or flat toes is famous in Peshawar and Charsadda?",
+    "option1": "Moccasins",
+    "option2": "Wooden clogs",
+    "option3": "Peshawari Chappal",
+    "option4": "Khussa",
+    "ans": 3,
+    "definition": "Peshawari chappals are comfortable, sturdy handcrafted leather sandals worn nationwide."
+  },
+  {
+    "question": "What traditional hand-embroidered leather shoe with a curved tip is famous in Multan and Bahawalpur?",
+    "option1": "Flip-flop",
+    "option2": "Boot",
+    "option3": "Peshawari Chappal",
+    "option4": "Khussa",
+    "ans": 4,
+    "definition": "Colorful gold-threaded khussas are worn with shalwar kameez on Eid and weddings."
+  },
+  {
+    "question": "What is the name of the traditional conical wool hat with a rolled brim worn in Chitral, Gilgit, and Swat?",
+    "option1": "Pakol",
+    "option2": "Sindhi Topi",
+    "option3": "Pagri",
+    "option4": "Jinnah Cap",
+    "ans": 1,
+    "definition": "The warm woolen pakol keeps heads cozy in chilly northern mountain valleys."
+  },
+  {
+    "question": "What is the name of the traditional Karakul lambskin cap famously worn by Quaid-e-Azam?",
+    "option1": "Sindhi Topi",
+    "option2": "Fez",
+    "option3": "Pakol",
+    "option4": "Jinnah Cap",
+    "ans": 4,
+    "definition": "Quaid-e-Azam popularized the distinctive black Karakul hat, widely called the Jinnah Cap."
+  },
+  {
+    "question": "What mirrored, round embroidered cap is a proud cultural symbol of Sindh?",
+    "option1": "Jinnah Cap",
+    "option2": "Pakol",
+    "option3": "Sindhi Topi",
+    "option4": "Beret",
+    "ans": 3,
+    "definition": "People across Sindh celebrate Sindhi Cultural Day wearing vibrant mirrored Sindhi Topis and Ajrak."
+  },
+  {
+    "question": "Which Pakistani province has the highest population—more than half of all people in Pakistan?",
+    "option1": "Balochistan",
+    "option2": "Punjab",
+    "option3": "Sindh",
+    "option4": "Khyber Pakhtunkhwa",
+    "ans": 2,
+    "definition": "Punjab is Pakistan's most populous province, with over 120 million residents."
+  },
+  {
+    "question": "Which ancient Buddhist statues and stupas once stood in Swat Valley and are preserved in the Swat Museum?",
+    "option1": "Gandhara art and sculptures",
+    "option2": "Egyptian mummies",
+    "option3": "Roman mosaics",
+    "option4": "Mayan pyramids",
+    "ans": 1,
+    "definition": "Swat and Taxila were thriving centers of the Gandhara civilization two thousand years ago."
+  },
+  {
+    "question": "Which university in Lahore, founded in 1882, is one of the oldest and most famous universities in Pakistan?",
+    "option1": "GIKI",
+    "option2": "NUST",
+    "option3": "University of the Punjab",
+    "option4": "LUMs",
+    "ans": 3,
+    "definition": "The University of the Punjab in Lahore is Pakistan's oldest modern university."
+  },
+  {
+    "question": "Which historic railway line climbs through tunnels in Balochistan from Sibi up to Quetta?",
+    "option1": "Thar Express",
+    "option2": "Bolan Pass Railway",
+    "option3": "Karachi Circular",
+    "option4": "Khyber Safari Train",
+    "ans": 2,
+    "definition": "Engineers built dramatic tunnels and bridges through the Bolan Pass in the 1880s."
+  },
+  {
+    "question": "Which mountain in Pakistan is the 12th highest peak in the world and lies near K2 in the Karakoram?",
+    "option1": "Malika Parbat",
+    "option2": "Tirich Mir",
+    "option3": "Sakesar",
+    "option4": "Broad Peak",
+    "ans": 4,
+    "definition": "Broad Peak rises 8,051 meters right across the glacier from K2."
+  },
+  {
+    "question": "Which famous national library sits near the Parliament and Supreme Court in Islamabad?",
+    "option1": "National Library of Pakistan",
+    "option2": "Dyal Singh Library",
+    "option3": "Liaquat Memorial Library",
+    "option4": "Punjab Public Library",
+    "ans": 1,
+    "definition": "The National Library of Pakistan sits along Constitution Avenue in Islamabad."
+  },
+  {
+    "question": "What is the official time zone of Pakistan relative to Greenwich Mean Time (UTC)?",
+    "option1": "UTC+8",
+    "option2": "UTC+5 (Pakistan Standard Time)",
+    "option3": "UTC+0",
+    "option4": "UTC+3",
+    "ans": 2,
+    "definition": "Pakistan Standard Time (PKT) is five hours ahead of Coordinated Universal Time."
+  },
+  {
+    "question": "Which major international airport serves Pakistan's capital city?",
+    "option1": "Islamabad International Airport",
+    "option2": "Bacha Khan International Airport",
+    "option3": "Allama Iqbal International Airport",
+    "option4": "Jinnah International Airport",
+    "ans": 1,
+    "definition": "Islamabad International Airport opened in 2018 near Fateh Jang."
+  },
+  {
+    "question": "Which airport in Karachi is named after the founder of Pakistan?",
+    "option1": "Skardu Airport",
+    "option2": "Bacha Khan International Airport",
+    "option3": "Allama Iqbal International Airport",
+    "option4": "Jinnah International Airport",
+    "ans": 4,
+    "definition": "Jinnah International Airport is Pakistan's busiest aviation gateway in Karachi."
+  },
+  {
+    "question": "Which airport in Lahore is named after Pakistan's national poet?",
+    "option1": "Jinnah International Airport",
+    "option2": "Islamabad Airport",
+    "option3": "Allama Iqbal International Airport",
+    "option4": "Multan Airport",
+    "ans": 3,
+    "definition": "Allama Iqbal International Airport welcomes domestic and international travelers to Lahore."
+  },
+  {
+    "question": "Which major festival marks the end of the fasting month of Ramadan across Pakistan?",
+    "option1": "Shab-e-Barat",
+    "option2": "Eid-ul-Fitr",
+    "option3": "Basant",
+    "option4": "Eid-ul-Adha",
+    "ans": 2,
+    "definition": "Families celebrate Eid-ul-Fitr with morning prayers, sweet vermicelli (sheer khurma), new clothes, and Eidi."
+  },
+  {
+    "question": "Which festival commemorates Prophet Ibrahim's devotion and includes sharing meat with family and the needy?",
+    "option1": "Eid-ul-Fitr",
+    "option2": "Nowruz",
+    "option3": "Basant",
+    "option4": "Eid-ul-Adha",
+    "ans": 4,
+    "definition": "During Eid-ul-Adha (Bakra Eid), families share sacrificial meat with relatives, neighbors, and people in need."
+  },
+  {
+    "question": "What sweet dessert made with roasted vermicelli, milk, dates, and nuts is traditionally served on Eid-ul-Fitr morning?",
+    "option1": "Sajji",
+    "option2": "Nihari",
+    "option3": "Sheer Khurma",
+    "option4": "Haleem",
+    "ans": 3,
+    "definition": "Sheer Khurma means 'milk with dates' and is a beloved Eid morning treat across Pakistan."
+  },
+  {
+    "question": "Which city in Sindh is famous for making colorful glass bangles worn by women and girls on Eid?",
+    "option1": "Hyderabad",
+    "option2": "Jacobabad",
+    "option3": "Sukkur",
+    "option4": "Larkana",
+    "ans": 1,
+    "definition": "Hyderabad's historic Choori Bazaar crafts millions of glittering glass bangles every year."
+  },
+  {
+    "question": "Which city in Punjab is world-famous for blue-and-white hand-painted ceramics and camel-skin lamps?",
+    "option1": "Sargodha",
+    "option2": "Multan",
+    "option3": "Rawalpindi",
+    "option4": "Sialkot",
+    "ans": 2,
+    "definition": "Multan's blue kashi pottery and glowing camel-skin table lamps are prized handicrafts."
+  },
+  {
+    "question": "Which town in Gujrat District is famous across Pakistan for making electric fans and pottery?",
+    "option1": "Gujrat",
+    "option2": "Kasur",
+    "option3": "Chiniot",
+    "option4": "Wazirabad",
+    "ans": 1,
+    "definition": "Gujrat is a major center for electric fans, ceramics, and furniture."
+  },
+  {
+    "question": "Which historic town near Jhang in Punjab is famous for intricate hand-carved wooden furniture?",
+    "option1": "Kasur",
+    "option2": "Muridke",
+    "option3": "Chiniot",
+    "option4": "Sialkot",
+    "ans": 3,
+    "definition": "Chiniot's master woodcarvers craft ornate doors, swings, and furniture inlaid with brass."
+  },
+  {
+    "question": "Which town in Punjab is famous for manufacturing fine cutlery, knives, and stainless steel kitchenware?",
+    "option1": "Chiniot",
+    "option2": "Okara",
+    "option3": "Gujrat",
+    "option4": "Wazirabad",
+    "ans": 4,
+    "definition": "Wazirabad has been known as the 'City of Cutlery' since Mughal times."
+  },
+  {
+    "question": "Which bird sanctuary lake near Islamabad sits at the edge of the Margalla Hills and is popular for boating?",
+    "option1": "Rawal Lake",
+    "option2": "Attabad Lake",
+    "option3": "Hanna Lake",
+    "option4": "Keenjhar Lake",
+    "ans": 1,
+    "definition": "Rawal Lake supplies water to Rawalpindi and features Lake View Park along its shores."
+  },
+  {
+    "question": "Which hilltop viewpoint in the Margalla Hills offers a panoramic view over all of Islamabad?",
+    "option1": "Clifton",
+    "option2": "Minar-e-Pakistan",
+    "option3": "Daman-e-Koh",
+    "option4": "Gorakh Hill",
+    "ans": 3,
+    "definition": "From Daman-e-Koh, visitors can look down at Faisal Mosque, Rawal Lake, and Islamabad's green avenues."
+  },
+  {
+    "question": "Which cool high-altitude plateau in Dadu District is known as the 'Murree of Sindh'?",
+    "option1": "Tharparkar",
+    "option2": "Keenjhar",
+    "option3": "Makli Hill",
+    "option4": "Gorakh Hill Station",
+    "ans": 4,
+    "definition": "Gorakh Hill sits at nearly 1,734 meters in the Kirthar Mountains and even sees rare winter snow!"
+  },
+  {
+    "question": "Which coastal rock formation in Hingol National Park looks like a tall carved statue facing the sea?",
+    "option1": "Bolan Arch",
+    "option2": "Princess of Hope",
+    "option3": "K2 Spire",
+    "option4": "Sphinx of Giza",
+    "ans": 2,
+    "definition": "Wind and rain naturally sculpted the Princess of Hope out of coastal mudstone cliffs."
+  },
+  {
+    "question": "What is the traditional Pakistani truck and bus greeting painted on the back reminding drivers to keep a safe distance?",
+    "option1": "No Entry",
+    "option2": "One Way Only",
+    "option3": "Drive Fast",
+    "option4": "Horn Please / Watch Behind (Dekh Magar Pyaar Se)",
+    "ans": 4,
+    "definition": "Colorful Urdu couplets and friendly sayings brighten the backs of Pakistani trucks."
+  },
+  {
+    "question": "Which fruit orchard valley in Balochistan and northern KP is famous for sweet seedless cherries in early summer?",
+    "option1": "Jacobabad",
+    "option2": "Kalat / Quetta and Hunza",
+    "option3": "Bahawalpur",
+    "option4": "Tharparkar",
+    "ans": 2,
+    "definition": "Cool mountain valleys in Balochistan and Gilgit-Baltistan grow delicious cherries, apricots, and apples."
+  }
+]

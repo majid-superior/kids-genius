@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What process do green plants use to make their own food from sunlight, water, and carbon dioxide?",
+    "option1": "Germination",
+    "option2": "Respiration",
+    "option3": "Photosynthesis",
+    "option4": "Pollination",
+    "ans": 3,
+    "definition": "During photosynthesis, plants use sunlight energy to turn water and carbon dioxide into glucose sugar and oxygen."
+  },
+  {
+    "question": "What green pigment inside plant leaves captures energy from sunlight?",
+    "option1": "Chlorophyll",
+    "option2": "Melanin",
+    "option3": "Hemoglobin",
+    "option4": "Keratin",
+    "ans": 1,
+    "definition": "Chlorophyll absorbs red and blue sunlight and reflects green light, making most leaves look green."
+  },
+  {
+    "question": "What are the tiny microscopic pores on the underside of leaves that let gases enter and leave?",
+    "option1": "Thorns",
+    "option2": "Petals",
+    "option3": "Roots",
+    "option4": "Stomata",
+    "ans": 4,
+    "definition": "Stomata open to let carbon dioxide in for photosynthesis and release oxygen and water vapor."
+  },
+  {
+    "question": "Which three ingredients does a plant need to perform photosynthesis?",
+    "option1": "Sugar, wind, and rocks",
+    "option2": "Soil, sand, and nitrogen only",
+    "option3": "Moonlight, salt, and oxygen",
+    "option4": "Sunlight, water, and carbon dioxide",
+    "ans": 4,
+    "definition": "Leaves absorb sunlight and carbon dioxide from air while roots pull up water from the soil."
+  },
+  {
+    "question": "What kind of sugar do plants create as food during photosynthesis?",
+    "option1": "Chalk",
+    "option2": "Starch plastic",
+    "option3": "Table salt",
+    "option4": "Glucose",
+    "ans": 4,
+    "definition": "Photosynthesis creates glucose sugar, which plants use for energy or store as starch in roots, stems, and seeds."
+  },
+  {
+    "question": "Which part of a plant supports the leaves and flowers and carries water and food up and down?",
+    "option1": "The pollen grain",
+    "option2": "The root hair",
+    "option3": "The stem",
+    "option4": "The sepal",
+    "ans": 3,
+    "definition": "The stem holds the plant upright toward sunlight and acts like a highway of tubes moving water and sugars."
+  },
+  {
+    "question": "Which tubes inside a plant stem carry water and minerals UP from the roots to the leaves?",
+    "option1": "Pistil",
+    "option2": "Stomata",
+    "option3": "Phloem",
+    "option4": "Xylem",
+    "ans": 4,
+    "definition": "Xylem vessels act like tiny drinking straws pulling water upward from roots to the tallest leaves."
+  },
+  {
+    "question": "Which tubes inside a plant carry sugary food made in the leaves to the rest of the plant?",
+    "option1": "Sepals",
+    "option2": "Phloem",
+    "option3": "Xylem",
+    "option4": "Anthers",
+    "ans": 2,
+    "definition": "Phloem tubes transport glucose sugar from the leaves down to growing roots, fruits, and stems."
+  },
+  {
+    "question": "What is the colorful part of a flower that attracts bees, butterflies, and birds?",
+    "option1": "Petals",
+    "option2": "Bark",
+    "option3": "Roots",
+    "option4": "Xylem",
+    "ans": 1,
+    "definition": "Brightly colored and scented petals advertise sweet nectar so pollinators visit the flower."
+  },
+  {
+    "question": "What are the small green leaf-like parts that protect a flower bud before it opens?",
+    "option1": "Cones",
+    "option2": "Stigmas",
+    "option3": "Anthers",
+    "option4": "Sepals",
+    "ans": 4,
+    "definition": "Sepals wrap around the closed flower bud like a protective jacket until the petals are ready to bloom."
+  },
+  {
+    "question": "What is the powdery yellow dust made by flowers that is needed to make seeds?",
+    "option1": "Nectar",
+    "option2": "Chlorophyll",
+    "option3": "Sap",
+    "option4": "Pollen",
+    "ans": 4,
+    "definition": "Pollen grains carry male reproductive cells; moving pollen from flower to flower allows plants to form seeds."
+  },
+  {
+    "question": "What sweet liquid inside many flowers rewards bees and hummingbirds for visiting?",
+    "option1": "Latex",
+    "option2": "Vinegar",
+    "option3": "Resin",
+    "option4": "Nectar",
+    "ans": 4,
+    "definition": "Flowers offer sugary nectar so pollinators brush against pollen while drinking and carry it to the next bloom."
+  },
+  {
+    "question": "What do we call the transfer of pollen from one flower's anther to a flower's stigma?",
+    "option1": "Photosynthesis",
+    "option2": "Pollination",
+    "option3": "Evaporation",
+    "option4": "Composting",
+    "ans": 2,
+    "definition": "Pollination happens when wind, bees, butterflies, bats, or birds move pollen so a flower can produce seeds."
+  },
+  {
+    "question": "What is the male part of a flower that produces pollen called?",
+    "option1": "The sepal",
+    "option2": "The stamen",
+    "option3": "The root cap",
+    "option4": "The pistil",
+    "ans": 2,
+    "definition": "Each stamen has a stalk (filament) topped by an anther coated in pollen grains."
+  },
+  {
+    "question": "What is the female center part of a flower where seeds eventually develop?",
+    "option1": "The petal",
+    "option2": "The stamen",
+    "option3": "The pistil (carpel)",
+    "option4": "The stem",
+    "ans": 3,
+    "definition": "Pollen lands on the sticky tip (stigma) of the pistil and travels down to fertilize ovules inside the ovary."
+  },
+  {
+    "question": "After a flower is pollinated and fertilized, which part swells into a fruit around the seeds?",
+    "option1": "The ovary",
+    "option2": "The leaf",
+    "option3": "The bark",
+    "option4": "The petal",
+    "ans": 1,
+    "definition": "Botanically, a fruit is the ripened ovary of a flower that protects and helps spread the seeds inside."
+  },
+  {
+    "question": "What do we call the process when a sleeping seed starts to sprout into a baby plant?",
+    "option1": "Germination",
+    "option2": "Transpiration",
+    "option3": "Hibernation",
+    "option4": "Erosion",
+    "ans": 1,
+    "definition": "When a seed gets water, warmth, and oxygen, it wakes up and sends out its first tiny root and shoot."
+  },
+  {
+    "question": "What three main conditions do most seeds need in order to germinate?",
+    "option1": "Darkness, frost, and salt",
+    "option2": "Snow, oil, and plastic",
+    "option3": "Water, warmth, and oxygen",
+    "option4": "Loud sounds, wind, and clay",
+    "ans": 3,
+    "definition": "Most seeds don't even need sunlight yet to sprout—they rely on water, oxygen, and a warm temperature."
+  },
+  {
+    "question": "Inside a seed, what feeds the tiny baby plant (embryo) before it grows green leaves?",
+    "option1": "Tree bark",
+    "option2": "Stored food inside the seed (cotyledon)",
+    "option3": "Rainbows",
+    "option4": "Sunlight through soil",
+    "ans": 2,
+    "definition": "Every seed packs a built-in lunchbox of stored starch and nutrients to feed the sprout until its leaves reach light."
+  },
+  {
+    "question": "What do we call trees that drop all their leaves every autumn and grow new ones in spring?",
+    "option1": "Deciduous trees",
+    "option2": "Coniferous cacti",
+    "option3": "Carnivorous trees",
+    "option4": "Evergreen trees",
+    "ans": 1,
+    "definition": "Oaks, maples, and birches are deciduous trees that shed leaves in fall to save water and energy during cold winters."
+  },
+  {
+    "question": "What do we call trees that stay green all year round, such as pines, spruces, and firs?",
+    "option1": "Evergreen trees",
+    "option2": "Annual herbs",
+    "option3": "Root vegetables",
+    "option4": "Deciduous trees",
+    "ans": 1,
+    "definition": "Evergreen trees keep their waxy needles or leaves through winter, replacing old ones gradually rather than all at once."
+  },
+  {
+    "question": "What does 'coniferous' mean for trees like pine, cedar, and spruce?",
+    "option1": "They catch insects in pitchers",
+    "option2": "They grow seeds inside woody cones instead of flowers",
+    "option3": "They grow only underwater",
+    "option4": "They lose all needles every week",
+    "ans": 2,
+    "definition": "Conifers bear cones—male cones make pollen and female cones hold seeds tucked safely under woody scales."
+  },
+  {
+    "question": "Why do many pine and spruce trees have thin waxy needles instead of wide flat leaves?",
+    "option1": "Waxy needles lose very little water and shed heavy snow easily",
+    "option2": "Needles scare away clouds",
+    "option3": "Needles absorb moonlight",
+    "option4": "Needles turn into rocks",
+    "ans": 1,
+    "definition": "Thin needles have a small surface area and a waxy coating so conifers survive dry winters and freezing winds."
+  },
+  {
+    "question": "Why do deciduous tree leaves change from green to yellow, orange, and red in autumn?",
+    "option1": "Green chlorophyll fades away, revealing yellow and orange pigments underneath",
+    "option2": "Cold wind paints the leaves",
+    "option3": "Insects color the leaves",
+    "option4": "Roots pump orange juice up",
+    "ans": 1,
+    "definition": "As days get shorter, trees stop making green chlorophyll, unmasking hidden yellow and orange colors (and making red pigments)."
+  },
+  {
+    "question": "How can scientists tell how old a cut tree trunk is?",
+    "option1": "By counting the growth rings in the wood",
+    "option2": "By counting the leaves on one twig",
+    "option3": "By measuring the height of the grass",
+    "option4": "By weighing a single pinecone",
+    "ans": 1,
+    "definition": "In seasonal climates, a tree adds one new light-and-dark growth ring each year, recording both age and wet or dry years."
+  },
+  {
+    "question": "What does a very wide growth ring inside a tree trunk usually show about that year?",
+    "option1": "The tree stopped growing",
+    "option2": "There was a severe drought",
+    "option3": "Snow covered the tree all summer",
+    "option4": "The tree had plenty of water and sunlight for fast growth",
+    "ans": 4,
+    "definition": "Wide rings mark good growing years with lots of rain and sun, while narrow rings show tough dry years."
+  },
+  {
+    "question": "What tough outer layer protects a tree trunk from insects, disease, cold, and drying out?",
+    "option1": "Petals",
+    "option2": "Pollen",
+    "option3": "Bark",
+    "option4": "Nectar",
+    "ans": 3,
+    "definition": "Tree bark acts like a shield protecting the delicate living food-carrying layer (phloem) just underneath."
+  },
+  {
+    "question": "What are the tallest living trees on Earth, growing over 110 meters tall in California?",
+    "option1": "Coast Redwoods",
+    "option2": "Bonsai maples",
+    "option3": "Apple trees",
+    "option4": "Weeping willows",
+    "ans": 1,
+    "definition": "Coast Redwoods (Sequoia sempervirens) tower higher than the Statue of Liberty along California's foggy coast."
+  },
+  {
+    "question": "What are the largest trees on Earth by total wood volume?",
+    "option1": "Lemon trees",
+    "option2": "Giant Sequoias",
+    "option3": "Dwarf birches",
+    "option4": "Bamboo shoots",
+    "ans": 2,
+    "definition": "Giant Sequoias have massive trunks so wide that tunnels have even been carved through fallen or standing trunks."
+  },
+  {
+    "question": "What are among the oldest known individual living trees on Earth, living nearly 5,000 years?",
+    "option1": "Banana plants",
+    "option2": "Bristlecone pines",
+    "option3": "Sunflowers",
+    "option4": "Dandelions",
+    "ans": 2,
+    "definition": "High in dry western mountains, gnarled Great Basin bristlecone pines can survive for almost 5,000 years!"
+  },
+  {
+    "question": "How does a Venus flytrap catch flies and other small insects?",
+    "option1": "It chases flies with roots",
+    "option2": "Two hinged leaves snap shut quickly when tiny trigger hairs are touched twice",
+    "option3": "It whistles to lure bees",
+    "option4": "It shoots sticky webs from flowers",
+    "ans": 2,
+    "definition": "Inside each trap lobe are sensitive trigger hairs; touching them twice in seconds snaps the trap shut!"
+  },
+  {
+    "question": "Why do carnivorous plants like Venus flytraps and pitcher plants catch insects?",
+    "option1": "Because they cannot do photosynthesis",
+    "option2": "Because they dislike sunlight",
+    "option3": "To protect birds",
+    "option4": "To get nitrogen and nutrients missing from their boggy soil",
+    "ans": 4,
+    "definition": "Carnivorous plants still make sugar with sunlight, but insects give them extra minerals—especially nitrogen—missing in wet acidic soil."
+  },
+  {
+    "question": "How does a pitcher plant trap insects?",
+    "option1": "It slaps insects with branches",
+    "option2": "It ties them with roots",
+    "option3": "It freezes them with frost",
+    "option4": "Insects slip down its slick rim and drown in digestive liquid at the bottom",
+    "ans": 4,
+    "definition": "Pitcher plants have deep vase-shaped leaves filled with sweet smells near the top and slippery sides inside."
+  },
+  {
+    "question": "How does a sundew plant catch small bugs?",
+    "option1": "Glistening sticky droplets on tentacle hairs glue insects in place",
+    "option2": "It snaps wooden jaws",
+    "option3": "It drops coconuts",
+    "option4": "It wraps roots around beetles",
+    "ans": 1,
+    "definition": "Sundews look covered in morning dew, but each droplet is sticky plant glue that traps tiny insects."
+  },
+  {
+    "question": "Why are tomatoes, cucumbers, and pumpkins botanically classified as FRUITS?",
+    "option1": "They grow from flowers and contain seeds inside",
+    "option2": "They grow underground like carrots",
+    "option3": "They are green when ripe",
+    "option4": "They are always sweet in desserts",
+    "ans": 1,
+    "definition": "In plant science, any seed-holding structure that develops from a flower's ovary is a fruit—even savory ones!"
+  },
+  {
+    "question": "Which part of the plant are we eating when we crunch on a carrot or radish?",
+    "option1": "The leaf",
+    "option2": "The root",
+    "option3": "The seed",
+    "option4": "The flower bud",
+    "ans": 2,
+    "definition": "Carrots, radishes, beets, and turnips are thick taproots where the plant stores sugary food underground."
+  },
+  {
+    "question": "Which part of the plant are we eating when we eat spinach, lettuce, or cabbage?",
+    "option1": "The roots",
+    "option2": "The bark",
+    "option3": "The seeds",
+    "option4": "The leaves",
+    "ans": 4,
+    "definition": "Leafy greens are edible plant leaves packed with vitamins and minerals."
+  },
+  {
+    "question": "Which part of the plant are we eating when we crunch celery stalks or asparagus spears?",
+    "option1": "The flowers",
+    "option2": "The fruits",
+    "option3": "The roots",
+    "option4": "The stems",
+    "ans": 4,
+    "definition": "Celery ribs and asparagus spears are tender plant stems that carry water upward."
+  },
+  {
+    "question": "Which part of the plant are broccoli and cauliflower florets before they bloom?",
+    "option1": "Tree bark",
+    "option2": "Tight clusters of flower buds",
+    "option3": "Underground roots",
+    "option4": "Pinecones",
+    "ans": 2,
+    "definition": "Broccoli and cauliflower are actually unopened flower heads picked right before yellow blooms appear."
+  },
+  {
+    "question": "What part of a potato plant is a potato that grows underground?",
+    "option1": "A tree seed",
+    "option2": "An enlarged underground stem called a tuber",
+    "option3": "A fallen leaf",
+    "option4": "A flower petal",
+    "ans": 2,
+    "definition": "Even though potatoes grow underground, those little 'eyes' are stem buds—making potatoes modified stems called tubers!"
+  },
+  {
+    "question": "How does a dandelion spread its seeds far away from the parent plant?",
+    "option1": "Birds spit them out",
+    "option2": "Silky white parachutes carry seeds on the wind",
+    "option3": "Rain dissolves them",
+    "option4": "Squirrels bury them only",
+    "ans": 2,
+    "definition": "Each dandelion seed hangs below a fluffy pappus parachute that catches the slightest breeze."
+  },
+  {
+    "question": "How do maple tree 'helicopter' seeds (samaras) travel?",
+    "option1": "Spinning wing shapes catch the wind and glide away from the tree",
+    "option2": "Sticking to dog fur with hooks",
+    "option3": "Swimming upstream",
+    "option4": "Exploding like popcorn",
+    "ans": 1,
+    "definition": "Maple seeds have winged blades that spin like tiny helicopter rotors so breezes carry them to sunny open ground."
+  },
+  {
+    "question": "How does a coconut palm often spread its big seeds to distant islands?",
+    "option1": "Ants drag them across oceans",
+    "option2": "Wind blows coconuts miles high",
+    "option3": "Hollow fibrous coconuts float across ocean water",
+    "option4": "Bees carry them on legs",
+    "ans": 3,
+    "definition": "A coconut's thick husk traps air so it can bob across ocean waves for weeks and sprout on a new beach."
+  },
+  {
+    "question": "How do prickly burrs from burdock plants spread their seeds?",
+    "option1": "They spin like helicopters",
+    "option2": "They shoot underwater",
+    "option3": "They float in ocean currents",
+    "option4": "Tiny hooks cling onto animal fur or hikers' socks",
+    "ans": 4,
+    "definition": "Fun fact: looking at sticky burdock burrs under a microscope inspired the invention of Velcro!"
+  },
+  {
+    "question": "What happens when a touch-me-not (jewelweed) or squirting cucumber seed pod is ripe?",
+    "option1": "It turns into ice",
+    "option2": "It sinks underground",
+    "option3": "It glows in the dark",
+    "option4": "The pod pops open suddenly, flinging seeds outward",
+    "ans": 4,
+    "definition": "Some plants build up tension in drying pods and launch their seeds several feet away with a sudden pop!"
+  },
+  {
+    "question": "How do juicy berries like strawberries and blueberries get their seeds spread?",
+    "option1": "Lightning splits them",
+    "option2": "Animals eat the sweet fruit and drop the tough seeds elsewhere",
+    "option3": "Wind blows whole berries away",
+    "option4": "Roots push them uphill",
+    "ans": 2,
+    "definition": "Bright berry colors invite birds and mammals to snack—and the indigestible seeds get carried to new places."
+  },
+  {
+    "question": "Why does a sunflower turn or grow toward sunlight (especially young buds)?",
+    "option1": "To watch clouds",
+    "option2": "To hide from bees",
+    "option3": "Phototropism—growing toward light to capture more energy",
+    "option4": "Because wind spins it",
+    "ans": 3,
+    "definition": "Phototropism is a plant's growth response toward light; 'photo' means light and 'tropism' means turning."
+  },
+  {
+    "question": "In which direction do plant roots naturally grow because of gravitropism, even if a seed is planted sideways?",
+    "option1": "In circles",
+    "option2": "Downward toward gravity",
+    "option3": "Upward toward clouds",
+    "option4": "Always eastward",
+    "ans": 2,
+    "definition": "Roots sense Earth's gravity and curve downward to find soil and water while shoots grow upward toward light."
+  },
+  {
+    "question": "How do desert cacti survive with very little rain?",
+    "option1": "They never need water",
+    "option2": "Roots reach the ocean",
+    "option3": "They drink fog through petals",
+    "option4": "Thick fleshy stems store water, and sharp spines replace broad leaves",
+    "ans": 4,
+    "definition": "Cacti have waxy thick stems for water storage and spines instead of leaves to cut water loss and ward off thirsty animals."
+  },
+  {
+    "question": "Why do water lilies have wide flat leaves with stomata on the TOP surface?",
+    "option1": "So they float on water and breathe air from above instead of underwater",
+    "option2": "To block frogs",
+    "option3": "To catch fish",
+    "option4": "To store snow",
+    "ans": 1,
+    "definition": "Unlike land plants with stomata underneath leaves, floating lily pads put air pores on top facing the sunlight and air."
+  },
+  {
+    "question": "What are mangrove trees famous for doing along tropical ocean coasts?",
+    "option1": "Living completely underground",
+    "option2": "Growing in snowy tundras",
+    "option3": "Growing right in salty water on tall stilt-like roots",
+    "option4": "Dropping pinecones in deserts",
+    "ans": 3,
+    "definition": "Mangroves have special salt-filtering stilt roots that steady them in muddy tides and shelter baby fish."
+  },
+  {
+    "question": "What is the fastest-growing woody grass in the world, famous as giant pandas' favorite food?",
+    "option1": "Bamboo",
+    "option2": "Oak",
+    "option3": "Moss",
+    "option4": "Cactus",
+    "ans": 1,
+    "definition": "Some species of bamboo—actually a giant grass—can shoot up nearly a meter in a single day!"
+  },
+  {
+    "question": "What are tiny non-flowering green plants like moss that lack true roots and grow in damp shady spots?",
+    "option1": "Palms",
+    "option2": "Cacti",
+    "option3": "Bryophytes (mosses)",
+    "option4": "Conifers",
+    "ans": 3,
+    "definition": "Mosses soak up water directly through their tiny leaf-like structures like sponges and reproduce with spores instead of seeds."
+  },
+  {
+    "question": "How do ferns reproduce without ever making flowers or seeds?",
+    "option1": "With giant apples",
+    "option2": "With colorful petals",
+    "option3": "By releasing tiny powdery spores from under their fronds",
+    "option4": "With pinecones",
+    "ans": 3,
+    "definition": "Look underneath a fern frond and you may spot rows of little brown dots—cases filled with spores!"
+  },
+  {
+    "question": "What is the process of plants releasing invisible water vapor through their leaf stomata called?",
+    "option1": "Pollination",
+    "option2": "Germination",
+    "option3": "Fermentation",
+    "option4": "Transpiration",
+    "ans": 4,
+    "definition": "As plants pull water up from roots, extra water evaporates from leaves through transpiration, helping cool the plant and move minerals."
+  },
+  {
+    "question": "What tiny soil partners help many plants absorb extra water and nutrients through their roots?",
+    "option1": "Helpful fungi (mycorrhizae)",
+    "option2": "Plastic beads",
+    "option3": "Dry leaves only",
+    "option4": "Gravel stones",
+    "ans": 1,
+    "definition": "Beneficial underground fungi connect with tree roots like an extended web, trading soil minerals for plant sugars."
+  },
+  {
+    "question": "What helpful soil bacteria living on pea and bean roots turn nitrogen from air into plant fertilizer?",
+    "option1": "Photosynthetic spiders",
+    "option2": "Nitrogen-fixing bacteria",
+    "option3": "Earthworms only",
+    "option4": "Leaf-cutter ants",
+    "ans": 2,
+    "definition": "Legumes like peas, beans, and clover host friendly bacteria in root nodules that make natural nitrogen fertilizer."
+  },
+  {
+    "question": "What is a plant that completes its whole life cycle—seed, flower, new seeds, and death—in one year called?",
+    "option1": "An annual",
+    "option2": "A conifer",
+    "option3": "An evergreen",
+    "option4": "A perennial",
+    "ans": 1,
+    "definition": "Marigolds, zinnias, and corn are annuals that sprout, bloom, make seeds, and finish growing in a single season."
+  },
+  {
+    "question": "What is a plant that lives for more than two years and blooms again year after year called?",
+    "option1": "A seedling",
+    "option2": "A spore",
+    "option3": "A perennial",
+    "option4": "An annual",
+    "ans": 3,
+    "definition": "Apple trees, rose bushes, and peonies are perennials that come back year after year."
+  },
+  {
+    "question": "Why do desert wildflowers often sprout and bloom rapidly right after a rare desert rain?",
+    "option1": "Rain turns rocks into petals",
+    "option2": "Snow warms them up",
+    "option3": "Animals plant them daily",
+    "option4": "Their seeds wait patiently until enough rain triggers fast germination",
+    "ans": 4,
+    "definition": "Desert wildflower seeds can sleep in dry sand for years until a soaking rain lets them bloom quickly and make fresh seeds."
+  },
+  {
+    "question": "What sticky sweet liquid inside pine and maple trees is often tapped in early spring to make syrup?",
+    "option1": "Pollen juice",
+    "option2": "Tree resin glue only",
+    "option3": "Tree sap (specifically sugar maple sap)",
+    "option4": "Pond water",
+    "ans": 3,
+    "definition": "Maple sap flows through sugar maple trees in late winter and early spring and is boiled down into pure maple syrup!"
+  },
+  {
+    "question": "What thick protective sticky substance oozing from wounded pine trees seals cuts against bugs and fungi?",
+    "option1": "Chlorophyll",
+    "option2": "Nectar",
+    "option3": "Resin (pitch)",
+    "option4": "Starch",
+    "ans": 3,
+    "definition": "Pine resin seals bark injuries like a natural bandage—and ancient fossilized tree resin is called amber!"
+  },
+  {
+    "question": "What do we call ancient fossilized tree resin that sometimes preserves prehistoric insects inside?",
+    "option1": "Bark",
+    "option2": "Coal",
+    "option3": "Amber",
+    "option4": "Pollen",
+    "ans": 3,
+    "definition": "Millions of years ago, sticky tree resin trapped tiny insects and hardened underground into golden amber."
+  },
+  {
+    "question": "Which huge tropical flower—the Rafflesia—is famous as the largest single flower on Earth and smells like rotting meat?",
+    "option1": "Corpse flower (Rafflesia)",
+    "option2": "Tulip",
+    "option3": "Daisy",
+    "option4": "Dandelion",
+    "ans": 1,
+    "definition": "Rafflesia can grow a meter wide and uses its foul odor to attract carrion flies as pollinators instead of bees!"
+  },
+  {
+    "question": "Why do many night-blooming flowers have pale white petals and strong sweet scents?",
+    "option1": "White shows up in moonlight and strong perfume guides night moths and bats",
+    "option2": "Sunburn turns them white",
+    "option3": "Bees sleep in white petals",
+    "option4": "Bats only eat white leaves",
+    "ans": 1,
+    "definition": "Without bright daylight, night flowers rely on glowing pale colors and rich fragrance to guide nocturnal pollinators."
+  },
+  {
+    "question": "What is the tip of a root protected by as it pushes through rough soil?",
+    "option1": "A root cap",
+    "option2": "A sepal",
+    "option3": "A petal",
+    "option4": "A thorn",
+    "ans": 1,
+    "definition": "A tough little thimble of cells called the root cap shields the delicate growing tip as it burrows through dirt."
+  },
+  {
+    "question": "What tiny fuzzy extensions near root tips soak up most of a plant's water and minerals?",
+    "option1": "Root hairs",
+    "option2": "Tendrils",
+    "option3": "Petals",
+    "option4": "Thorns",
+    "ans": 1,
+    "definition": "Thousands of microscopic root hairs dramatically increase a root's surface area for drinking water from soil."
+  },
+  {
+    "question": "What curling thread-like parts help climbing plants like pea vines and grapevines grab onto fences or trellises?",
+    "option1": "Tendrils",
+    "option2": "Roots",
+    "option3": "Cones",
+    "option4": "Spores",
+    "ans": 1,
+    "definition": "When a tendril touches a stick or wire, it coils tightly around it to pull the climbing plant upward toward sunlight."
+  },
+  {
+    "question": "Why do roses and hawthorns grow sharp thorns or prickles?",
+    "option1": "To catch raindrops",
+    "option2": "To attract bees",
+    "option3": "To absorb sunlight",
+    "option4": "To keep hungry plant-eating animals from nibbling them",
+    "ans": 4,
+    "definition": "Sharp thorns and spines act as natural defense armor against deer, goats, and other herbivores."
+  },
+  {
+    "question": "Which tropical trees produce chocolate from large pods growing right on their trunks?",
+    "option1": "Pine trees",
+    "option2": "Cacao trees",
+    "option3": "Oak trees",
+    "option4": "Maple trees",
+    "ans": 2,
+    "definition": "Cacao pods are packed with cocoa beans—when fermented, roasted, and ground, they become chocolate!"
+  },
+  {
+    "question": "What plant fiber grown in fluffy white seed bolls is spun into T-shirts, towels, and jeans?",
+    "option1": "Cotton",
+    "option2": "Pine needles",
+    "option3": "Oak bark",
+    "option4": "Dandelion fluff",
+    "ans": 1,
+    "definition": "Cotton plants grow puffy balls of soft cellulose fibers around their seeds that humans weave into fabric."
+  },
+  {
+    "question": "What tree provides natural rubber from its milky white sap (latex)?",
+    "option1": "The cactus",
+    "option2": "The banana plant",
+    "option3": "The redwood",
+    "option4": "The rubber tree",
+    "ans": 4,
+    "definition": "Workers make shallow grooves in rubber tree bark to collect white latex sap used for tires, erasers, and rubber bands."
+  },
+  {
+    "question": "Why is planting trees so helpful for fighting excess carbon dioxide in Earth's air?",
+    "option1": "Trees eat clouds",
+    "option2": "Trees turn plastic into air",
+    "option3": "Trees freeze carbon dioxide into snow",
+    "option4": "Trees absorb carbon dioxide during photosynthesis and store carbon in their wood",
+    "ans": 4,
+    "definition": "Forests act as huge carbon sinks, pulling carbon dioxide from the air and releasing fresh oxygen."
+  },
+  {
+    "question": "What do we call a large forest area near the equator that gets heavy rain year-round and holds huge plant variety?",
+    "option1": "A prairie",
+    "option2": "A desert",
+    "option3": "A tundra",
+    "option4": "A tropical rainforest",
+    "ans": 4,
+    "definition": "Tropical rainforests like the Amazon stay warm and wet all year, supporting towering canopies of vines, orchids, and broadleaf trees."
+  },
+  {
+    "question": "Why do many rainforest leaves end in narrow pointed 'drip tips'?",
+    "option1": "To poke birds",
+    "option2": "To dig in soil",
+    "option3": "To shed heavy rain quickly so mold and moss don't weigh down the leaf",
+    "option4": "To catch snow",
+    "ans": 3,
+    "definition": "Pointed drip tips let tropical downpours slide right off leaves so sunlight isn't blocked by rot or algae."
+  },
+  {
+    "question": "Why are deciduous trees leafless during snowy winters?",
+    "option1": "Because winter sun is too bright",
+    "option2": "Because roots freeze solid forever",
+    "option3": "Because caterpillars eat every tree",
+    "option4": "So they don't lose scarce water or snap branches under heavy snow on broad leaves",
+    "ans": 4,
+    "definition": "Dropping thin broad leaves protects trees from winter drought and snow damage while buds wait safely for spring."
+  },
+  {
+    "question": "What do we call a sweet fruit that grows inside a hard shell—like an acorn, hazelnut, or chestnut?",
+    "option1": "A root",
+    "option2": "A moss",
+    "option3": "A spore",
+    "option4": "A botanical nut",
+    "ans": 4,
+    "definition": "True botanical nuts have a hard woody shell surrounding a single seed that doesn't split open on its own."
+  },
+  {
+    "question": "What makes strawberries unusual compared to most other fruits like apples and oranges?",
+    "option1": "They have no flowers",
+    "option2": "They come from pinecones",
+    "option3": "Their tiny seed-like achenes sit on the OUTSIDE of the juicy red berry",
+    "option4": "They grow underground",
+    "ans": 3,
+    "definition": "Most fruits hide seeds inside, while a strawberry wears hundreds of tiny seed-bearing achenes dotted across its outer skin."
+  },
+  {
+    "question": "What famous tree in autumn drops winged 'helicopter' seeds and gives sweet syrup from its sap?",
+    "option1": "The cactus",
+    "option2": "The palm tree",
+    "option3": "The maple tree",
+    "option4": "The banana tree",
+    "ans": 3,
+    "definition": "Maple leaves even appear on Canada's flag, and sugar maples are famous for golden-red fall foliage and maple syrup."
+  },
+  {
+    "question": "What is the scientific study of plants called?",
+    "option1": "Astronomy",
+    "option2": "Botany",
+    "option3": "Geology",
+    "option4": "Zoology",
+    "ans": 2,
+    "definition": "Scientists who study plants, trees, algae, and fungi are called botanists."
+  },
+  {
+    "question": "What gas do plants actually take IN and use—just like animals—during cellular respiration to release energy from their glucose?",
+    "option1": "Neon",
+    "option2": "Oxygen",
+    "option3": "Argon",
+    "option4": "Helium",
+    "ans": 2,
+    "definition": "While plants make oxygen in daylight photosynthesis, they also use oxygen day and night to burn glucose for living energy!"
+  },
+  {
+    "question": "How does a young seedling know which way is UP even underground in the dark?",
+    "option1": "It senses gravity and grows opposite to gravity until it hits sunlight",
+    "option2": "Moonlight shines through rocks",
+    "option3": "Earthworms push it up",
+    "option4": "Rain pulls it up",
+    "ans": 1,
+    "definition": "Plant shoots show negative gravitropism—growing upward away from gravity's pull to break through the soil."
+  },
+  {
+    "question": "Which tall yellow flower gets its name from its bright sun-like flower head?",
+    "option1": "Bluebell",
+    "option2": "Sunflower",
+    "option3": "Snowdrop",
+    "option4": "Snapdragon",
+    "ans": 2,
+    "definition": "Sunflowers have large composite heads made of hundreds of tiny central florets that turn into striped sunflower seeds."
+  },
+  {
+    "question": "What helps hold hillside soil in place so heavy rain does not wash mud away?",
+    "option1": "Fallen flower petals",
+    "option2": "Loose pebbles",
+    "option3": "Dry dust",
+    "option4": "Tangled plant and tree roots",
+    "ans": 4,
+    "definition": "Plant roots weave through topsoil like a net, preventing erosion and keeping rivers cleaner."
+  },
+  {
+    "question": "Which plant or tree is famous for acorns and deeply lobed leaves?",
+    "option1": "Oak tree",
+    "option2": "Apple tree",
+    "option3": "Pine tree",
+    "option4": "Weeping willow",
+    "ans": 1,
+    "definition": "The oak tree is well known for acorns and deeply lobed leaves."
+  },
+  {
+    "question": "What kind of plant best describes a oak tree?",
+    "option1": "A deciduous broadleaf tree",
+    "option2": "A seedless vascular plant",
+    "option3": "A desert succulent",
+    "option4": "A carnivorous bog plant",
+    "ans": 1,
+    "definition": "Botanists classify the oak tree as a deciduous broadleaf tree."
+  },
+  {
+    "question": "Where does a oak tree naturally thrive best?",
+    "option1": "Warm humid forests in Asia",
+    "option2": "Tropical coastal shorelines",
+    "option3": "Temperate forests",
+    "option4": "Temperate orchards",
+    "ans": 3,
+    "definition": "Oak tree plants are naturally adapted to live in temperate forests."
+  },
+  {
+    "question": "Which plant or tree is famous for bundled needles and woody pinecones?",
+    "option1": "Moss",
+    "option2": "Pine tree",
+    "option3": "Mangrove",
+    "option4": "Weeping willow",
+    "ans": 2,
+    "definition": "The pine tree is well known for bundled needles and woody pinecones."
+  },
+  {
+    "question": "What kind of plant best describes a pine tree?",
+    "option1": "A tiny non-flowering bryophyte",
+    "option2": "A evergreen conifer",
+    "option3": "A biennial root vegetable",
+    "option4": "A fiber-producing shrub",
+    "ans": 2,
+    "definition": "Botanists classify the pine tree as a evergreen conifer."
+  },
+  {
+    "question": "Where does a pine tree naturally thrive best?",
+    "option1": "Nutrient-poor sunny bogs",
+    "option2": "Warm tropical regions of Asia",
+    "option3": "Shaded tropical rainforests",
+    "option4": "Cool mountain and northern forests",
+    "ans": 4,
+    "definition": "Pine tree plants are naturally adapted to live in cool mountain and northern forests."
+  },
+  {
+    "question": "Which plant or tree is famous for water-storing fleshy stems and protective spines?",
+    "option1": "Cacao tree",
+    "option2": "Pine tree",
+    "option3": "Coconut palm",
+    "option4": "Cactus",
+    "ans": 4,
+    "definition": "The cactus is well known for water-storing fleshy stems and protective spines."
+  },
+  {
+    "question": "What kind of plant best describes a cactus?",
+    "option1": "A tall annual flowering plant",
+    "option2": "A deciduous waterside tree",
+    "option3": "A desert succulent",
+    "option4": "A tropical understory tree",
+    "ans": 3,
+    "definition": "Botanists classify the cactus as a desert succulent."
+  },
+  {
+    "question": "Where does a cactus naturally thrive best?",
+    "option1": "Dry deserts",
+    "option2": "Moist rocks and shady tree trunks",
+    "option3": "Dry African savannas",
+    "option4": "Shady damp forest floors",
+    "ans": 1,
+    "definition": "Cactus plants are naturally adapted to live in dry deserts."
+  },
+  {
+    "question": "Which plant or tree is famous for hinged jaw-like leaves that snap shut on insects?",
+    "option1": "Venus flytrap",
+    "option2": "Maple tree",
+    "option3": "Pine tree",
+    "option4": "Dandelion",
+    "ans": 1,
+    "definition": "The venus flytrap is well known for hinged jaw-like leaves that snap shut on insects."
+  },
+  {
+    "question": "What kind of plant best describes a venus flytrap?",
+    "option1": "A carnivorous bog plant",
+    "option2": "A carnivorous plant",
+    "option3": "A tropical understory tree",
+    "option4": "A hardy wildflower",
+    "ans": 1,
+    "definition": "Botanists classify the venus flytrap as a carnivorous bog plant."
+  },
+  {
+    "question": "Where does a venus flytrap naturally thrive best?",
+    "option1": "Shaded tropical rainforests",
+    "option2": "Cool mountain and northern forests",
+    "option3": "Nutrient-poor sunny bogs",
+    "option4": "Rocky high mountain slopes",
+    "ans": 3,
+    "definition": "Venus flytrap plants are naturally adapted to live in nutrient-poor sunny bogs."
+  },
+  {
+    "question": "Which plant or tree is famous for wide round pads with breathing pores on top?",
+    "option1": "Pitcher plant",
+    "option2": "Baobab",
+    "option3": "Bamboo",
+    "option4": "Water lily",
+    "ans": 4,
+    "definition": "The water lily is well known for wide round pads with breathing pores on top."
+  },
+  {
+    "question": "What kind of plant best describes a water lily?",
+    "option1": "A deciduous fruit tree",
+    "option2": "A towering evergreen conifer",
+    "option3": "A desert succulent",
+    "option4": "A aquatic floating plant",
+    "ans": 4,
+    "definition": "Botanists classify the water lily as a aquatic floating plant."
+  },
+  {
+    "question": "Where does a water lily naturally thrive best?",
+    "option1": "Tropical coastal shorelines",
+    "option2": "Calm freshwater ponds and lakes",
+    "option3": "Wet acidic bogs and tropical forests",
+    "option4": "Riverbanks and moist soil",
+    "ans": 2,
+    "definition": "Water lily plants are naturally adapted to live in calm freshwater ponds and lakes."
+  },
+  {
+    "question": "Which plant or tree is famous for tall tangled stilt roots rising out of muddy tides?",
+    "option1": "Mangrove",
+    "option2": "Venus flytrap",
+    "option3": "Carrot",
+    "option4": "Sunflower",
+    "ans": 1,
+    "definition": "The mangrove is well known for tall tangled stilt roots rising out of muddy tides."
+  },
+  {
+    "question": "What kind of plant best describes a mangrove?",
+    "option1": "An evergreen conifer",
+    "option2": "A coastal salt-tolerant tree",
+    "option3": "A giant African savanna tree",
+    "option4": "A tiny non-flowering bryophyte",
+    "ans": 2,
+    "definition": "Botanists classify the mangrove as a coastal salt-tolerant tree."
+  },
+  {
+    "question": "Where does a mangrove naturally thrive best?",
+    "option1": "Riverbanks and moist soil",
+    "option2": "Tropical coastal shorelines",
+    "option3": "Moist rocks and shady tree trunks",
+    "option4": "Temperate forests",
+    "ans": 2,
+    "definition": "Mangrove plants are naturally adapted to live in tropical coastal shorelines."
+  },
+  {
+    "question": "Which plant or tree is famous for feathery fronds and hollow ocean-floating seeds?",
+    "option1": "Coconut palm",
+    "option2": "Fern",
+    "option3": "Apple tree",
+    "option4": "Cactus",
+    "ans": 1,
+    "definition": "The coconut palm is well known for feathery fronds and hollow ocean-floating seeds."
+  },
+  {
+    "question": "What kind of plant best describes a coconut palm?",
+    "option1": "A tropical palm tree",
+    "option2": "A deciduous broadleaf tree",
+    "option3": "A coastal salt-tolerant tree",
+    "option4": "A desert succulent",
+    "ans": 1,
+    "definition": "Botanists classify the coconut palm as a tropical palm tree."
+  },
+  {
+    "question": "Where does a coconut palm naturally thrive best?",
+    "option1": "Calm freshwater ponds and lakes",
+    "option2": "Sandy tropical beaches",
+    "option3": "Loose garden soils",
+    "option4": "Temperate forests",
+    "ans": 2,
+    "definition": "Coconut palm plants are naturally adapted to live in sandy tropical beaches."
+  },
+  {
+    "question": "Which plant or tree is famous for sweet spring sap and spinning helicopter seeds?",
+    "option1": "Maple tree",
+    "option2": "Pine tree",
+    "option3": "Weeping willow",
+    "option4": "Fern",
+    "ans": 1,
+    "definition": "The maple tree is well known for sweet spring sap and spinning helicopter seeds."
+  },
+  {
+    "question": "What kind of plant best describes a maple tree?",
+    "option1": "A fiber-producing shrub",
+    "option2": "A hardy wildflower",
+    "option3": "A carnivorous bog plant",
+    "option4": "A deciduous broadleaf tree",
+    "ans": 4,
+    "definition": "Botanists classify the maple tree as a deciduous broadleaf tree."
+  },
+  {
+    "question": "Where does a maple tree naturally thrive best?",
+    "option1": "Temperate woodlands",
+    "option2": "Dry deserts",
+    "option3": "Nutrient-poor sunny bogs",
+    "option4": "Lawns, fields, and roadsides",
+    "ans": 1,
+    "definition": "Maple tree plants are naturally adapted to live in temperate woodlands."
+  },
+  {
+    "question": "Which plant or tree is famous for hollow jointed stems that can grow amazingly fast?",
+    "option1": "Potato",
+    "option2": "Water lily",
+    "option3": "Bamboo",
+    "option4": "Sunflower",
+    "ans": 3,
+    "definition": "The bamboo is well known for hollow jointed stems that can grow amazingly fast."
+  },
+  {
+    "question": "What kind of plant best describes a bamboo?",
+    "option1": "A deciduous broadleaf tree",
+    "option2": "A hardy wildflower",
+    "option3": "A giant woody grass",
+    "option4": "An evergreen conifer",
+    "ans": 3,
+    "definition": "Botanists classify the bamboo as a giant woody grass."
+  },
+  {
+    "question": "Where does a bamboo naturally thrive best?",
+    "option1": "Loose garden soils",
+    "option2": "Warm humid forests in Asia",
+    "option3": "Riverbanks and moist soil",
+    "option4": "Shady damp forest floors",
+    "ans": 2,
+    "definition": "Bamboo plants are naturally adapted to live in warm humid forests in Asia."
+  },
+  {
+    "question": "Which plant or tree is famous for unrolling fiddlehead fronds and spores underneath?",
+    "option1": "Oak tree",
+    "option2": "Mangrove",
+    "option3": "Fern",
+    "option4": "Maple tree",
+    "ans": 3,
+    "definition": "The fern is well known for unrolling fiddlehead fronds and spores underneath."
+  },
+  {
+    "question": "What kind of plant best describes a fern?",
+    "option1": "A giant woody grass",
+    "option2": "A deciduous waterside tree",
+    "option3": "A tropical palm tree",
+    "option4": "A seedless vascular plant",
+    "ans": 4,
+    "definition": "Botanists classify the fern as a seedless vascular plant."
+  },
+  {
+    "question": "Where does a fern naturally thrive best?",
+    "option1": "Nutrient-poor sunny bogs",
+    "option2": "Shady damp forest floors",
+    "option3": "Calm freshwater ponds and lakes",
+    "option4": "Temperate forests",
+    "ans": 2,
+    "definition": "Fern plants are naturally adapted to live in shady damp forest floors."
+  },
+  {
+    "question": "Which plant or tree is famous for soft green cushions soaking up water like a sponge?",
+    "option1": "Cactus",
+    "option2": "Fern",
+    "option3": "Moss",
+    "option4": "Apple tree",
+    "ans": 3,
+    "definition": "The moss is well known for soft green cushions soaking up water like a sponge."
+  },
+  {
+    "question": "What kind of plant best describes a moss?",
+    "option1": "A desert succulent",
+    "option2": "A tiny non-flowering bryophyte",
+    "option3": "A giant woody grass",
+    "option4": "A tall annual flowering plant",
+    "ans": 2,
+    "definition": "Botanists classify the moss as a tiny non-flowering bryophyte."
+  },
+  {
+    "question": "Where does a moss naturally thrive best?",
+    "option1": "Moist rocks and shady tree trunks",
+    "option2": "Sandy tropical beaches",
+    "option3": "Lawns, fields, and roadsides",
+    "option4": "Dry African savannas",
+    "ans": 1,
+    "definition": "Moss plants are naturally adapted to live in moist rocks and shady tree trunks."
+  },
+  {
+    "question": "Which plant or tree is famous for giant yellow flower heads packed with edible seeds?",
+    "option1": "Sunflower",
+    "option2": "Fern",
+    "option3": "Coconut palm",
+    "option4": "Cactus",
+    "ans": 1,
+    "definition": "The sunflower is well known for giant yellow flower heads packed with edible seeds."
+  },
+  {
+    "question": "What kind of plant best describes a sunflower?",
+    "option1": "A giant African savanna tree",
+    "option2": "A deciduous broadleaf tree",
+    "option3": "A deciduous waterside tree",
+    "option4": "A tall annual flowering plant",
+    "ans": 4,
+    "definition": "Botanists classify the sunflower as a tall annual flowering plant."
+  },
+  {
+    "question": "Where does a sunflower naturally thrive best?",
+    "option1": "Tropical coastal shorelines",
+    "option2": "Sunny meadows and gardens",
+    "option3": "Nutrient-poor sunny bogs",
+    "option4": "Dry African savannas",
+    "ans": 2,
+    "definition": "Sunflower plants are naturally adapted to live in sunny meadows and gardens."
+  },
+  {
+    "question": "Which plant or tree is famous for fluffy white seed parachutes that float on wind?",
+    "option1": "Bristlecone pine",
+    "option2": "Dandelion",
+    "option3": "Coast Redwood",
+    "option4": "Oak tree",
+    "ans": 2,
+    "definition": "The dandelion is well known for fluffy white seed parachutes that float on wind."
+  },
+  {
+    "question": "What kind of plant best describes a dandelion?",
+    "option1": "A tiny non-flowering bryophyte",
+    "option2": "A tropical palm tree",
+    "option3": "An ancient high-altitude conifer",
+    "option4": "A hardy wildflower",
+    "ans": 4,
+    "definition": "Botanists classify the dandelion as a hardy wildflower."
+  },
+  {
+    "question": "Where does a dandelion naturally thrive best?",
+    "option1": "Temperate forests",
+    "option2": "Calm freshwater ponds and lakes",
+    "option3": "Lawns, fields, and roadsides",
+    "option4": "Dry African savannas",
+    "ans": 3,
+    "definition": "Dandelion plants are naturally adapted to live in lawns, fields, and roadsides."
+  },
+  {
+    "question": "Which plant or tree is famous for an enormous barrel-shaped trunk that stores water?",
+    "option1": "Baobab",
+    "option2": "Bristlecone pine",
+    "option3": "Fern",
+    "option4": "Potato",
+    "ans": 1,
+    "definition": "The baobab is well known for an enormous barrel-shaped trunk that stores water."
+  },
+  {
+    "question": "What kind of plant best describes a baobab?",
+    "option1": "A towering evergreen conifer",
+    "option2": "A giant African savanna tree",
+    "option3": "A tall annual flowering plant",
+    "option4": "A giant woody grass",
+    "ans": 2,
+    "definition": "Botanists classify the baobab as a giant African savanna tree."
+  },
+  {
+    "question": "Where does a baobab naturally thrive best?",
+    "option1": "Wet acidic bogs and tropical forests",
+    "option2": "Shady damp forest floors",
+    "option3": "Dry African savannas",
+    "option4": "Dry deserts",
+    "ans": 3,
+    "definition": "Baobab plants are naturally adapted to live in dry African savannas."
+  },
+  {
+    "question": "Which plant or tree is famous for growing over 100 meters tall as Earth's tallest trees?",
+    "option1": "Coast Redwood",
+    "option2": "Apple tree",
+    "option3": "Dandelion",
+    "option4": "Carrot",
+    "ans": 1,
+    "definition": "The coast redwood is well known for growing over 100 meters tall as Earth's tallest trees."
+  },
+  {
+    "question": "What kind of plant best describes a coast redwood?",
+    "option1": "A towering evergreen conifer",
+    "option2": "A fiber-producing shrub",
+    "option3": "An evergreen conifer",
+    "option4": "A spreading tropical fig tree",
+    "ans": 1,
+    "definition": "Botanists classify the coast redwood as a towering evergreen conifer."
+  },
+  {
+    "question": "Where does a coast redwood naturally thrive best?",
+    "option1": "Foggy coastal California",
+    "option2": "Calm freshwater ponds and lakes",
+    "option3": "Riverbanks and moist soil",
+    "option4": "Moist rocks and shady tree trunks",
+    "ans": 1,
+    "definition": "Coast Redwood plants are naturally adapted to live in foggy coastal California."
+  },
+  {
+    "question": "Which plant or tree is famous for spring blossoms pollinated by bees to grow crisp apples?",
+    "option1": "Mangrove",
+    "option2": "Coconut palm",
+    "option3": "Apple tree",
+    "option4": "Cotton plant",
+    "ans": 3,
+    "definition": "The apple tree is well known for spring blossoms pollinated by bees to grow crisp apples."
+  },
+  {
+    "question": "What kind of plant best describes a apple tree?",
+    "option1": "A deciduous fruit tree",
+    "option2": "An aquatic floating plant",
+    "option3": "A towering evergreen conifer",
+    "option4": "A hardy wildflower",
+    "ans": 1,
+    "definition": "Botanists classify the apple tree as a deciduous fruit tree."
+  },
+  {
+    "question": "Where does a apple tree naturally thrive best?",
+    "option1": "Tropical coastal shorelines",
+    "option2": "Rocky high mountain slopes",
+    "option3": "Temperate orchards",
+    "option4": "Calm freshwater ponds and lakes",
+    "ans": 3,
+    "definition": "Apple tree plants are naturally adapted to live in temperate orchards."
+  },
+  {
+    "question": "Which plant or tree is famous for vase-shaped leaves that trap and digest insects?",
+    "option1": "Apple tree",
+    "option2": "Coconut palm",
+    "option3": "Pitcher plant",
+    "option4": "Cotton plant",
+    "ans": 3,
+    "definition": "The pitcher plant is well known for vase-shaped leaves that trap and digest insects."
+  },
+  {
+    "question": "What kind of plant best describes a pitcher plant?",
+    "option1": "A carnivorous plant",
+    "option2": "A coastal salt-tolerant tree",
+    "option3": "A deciduous waterside tree",
+    "option4": "A tall annual flowering plant",
+    "ans": 1,
+    "definition": "Botanists classify the pitcher plant as a carnivorous plant."
+  },
+  {
+    "question": "Where does a pitcher plant naturally thrive best?",
+    "option1": "Shady damp forest floors",
+    "option2": "Warm humid forests in Asia",
+    "option3": "Tropical coastal shorelines",
+    "option4": "Wet acidic bogs and tropical forests",
+    "ans": 4,
+    "definition": "Pitcher plant plants are naturally adapted to live in wet acidic bogs and tropical forests."
+  },
+  {
+    "question": "Which plant or tree is famous for long drooping branches draping toward streams?",
+    "option1": "Dandelion",
+    "option2": "Cacao tree",
+    "option3": "Bristlecone pine",
+    "option4": "Weeping willow",
+    "ans": 4,
+    "definition": "The weeping willow is well known for long drooping branches draping toward streams."
+  },
+  {
+    "question": "What kind of plant best describes a weeping willow?",
+    "option1": "A carnivorous plant",
+    "option2": "An aquatic floating plant",
+    "option3": "A deciduous waterside tree",
+    "option4": "A hardy wildflower",
+    "ans": 3,
+    "definition": "Botanists classify the weeping willow as a deciduous waterside tree."
+  },
+  {
+    "question": "Where does a weeping willow naturally thrive best?",
+    "option1": "Riverbanks and moist soil",
+    "option2": "Warm sunny farmlands",
+    "option3": "Calm freshwater ponds and lakes",
+    "option4": "Shaded tropical rainforests",
+    "ans": 1,
+    "definition": "Weeping willow plants are naturally adapted to live in riverbanks and moist soil."
+  },
+  {
+    "question": "Which plant or tree is famous for seed pods growing directly on its trunk to make chocolate?",
+    "option1": "Bamboo",
+    "option2": "Weeping willow",
+    "option3": "Cacao tree",
+    "option4": "Cotton plant",
+    "ans": 3,
+    "definition": "The cacao tree is well known for seed pods growing directly on its trunk to make chocolate."
+  },
+  {
+    "question": "What kind of plant best describes a cacao tree?",
+    "option1": "A tropical understory tree",
+    "option2": "A carnivorous bog plant",
+    "option3": "A tiny non-flowering bryophyte",
+    "option4": "A deciduous broadleaf tree",
+    "ans": 1,
+    "definition": "Botanists classify the cacao tree as a tropical understory tree."
+  },
+  {
+    "question": "Where does a cacao tree naturally thrive best?",
+    "option1": "Lawns, fields, and roadsides",
+    "option2": "Temperate forests",
+    "option3": "Dry deserts",
+    "option4": "Shaded tropical rainforests",
+    "ans": 4,
+    "definition": "Cacao tree plants are naturally adapted to live in shaded tropical rainforests."
+  },
+  {
+    "question": "Which plant or tree is famous for fluffy white cellulose fibers wrapping its seeds?",
+    "option1": "Cotton plant",
+    "option2": "Coconut palm",
+    "option3": "Coast Redwood",
+    "option4": "Dandelion",
+    "ans": 1,
+    "definition": "The cotton plant is well known for fluffy white cellulose fibers wrapping its seeds."
+  },
+  {
+    "question": "What kind of plant best describes a cotton plant?",
+    "option1": "A deciduous broadleaf tree",
+    "option2": "A fiber-producing shrub",
+    "option3": "An ancient high-altitude conifer",
+    "option4": "A biennial root vegetable",
+    "ans": 2,
+    "definition": "Botanists classify the cotton plant as a fiber-producing shrub."
+  },
+  {
+    "question": "Where does a cotton plant naturally thrive best?",
+    "option1": "Calm freshwater ponds and lakes",
+    "option2": "Moist rocks and shady tree trunks",
+    "option3": "Warm sunny farmlands",
+    "option4": "Cool mountain and northern forests",
+    "ans": 3,
+    "definition": "Cotton plant plants are naturally adapted to live in warm sunny farmlands."
+  },
+  {
+    "question": "Which plant or tree is famous for an orange crunchy taproot packed with Vitamin A?",
+    "option1": "Pine tree",
+    "option2": "Dandelion",
+    "option3": "Carrot",
+    "option4": "Mangrove",
+    "ans": 3,
+    "definition": "The carrot is well known for an orange crunchy taproot packed with Vitamin A."
+  },
+  {
+    "question": "What kind of plant best describes a carrot?",
+    "option1": "A biennial root vegetable",
+    "option2": "A deciduous fruit tree",
+    "option3": "A tiny non-flowering bryophyte",
+    "option4": "A deciduous waterside tree",
+    "ans": 1,
+    "definition": "Botanists classify the carrot as a biennial root vegetable."
+  },
+  {
+    "question": "Where does a carrot naturally thrive best?",
+    "option1": "Shady damp forest floors",
+    "option2": "Lawns, fields, and roadsides",
+    "option3": "Loose garden soils",
+    "option4": "Dry deserts",
+    "ans": 3,
+    "definition": "Carrot plants are naturally adapted to live in loose garden soils."
+  },
+  {
+    "question": "Which plant or tree is famous for starchy underground stem tubers with sprouting eyes?",
+    "option1": "Oak tree",
+    "option2": "Potato",
+    "option3": "Cotton plant",
+    "option4": "Dandelion",
+    "ans": 2,
+    "definition": "The potato is well known for starchy underground stem tubers with sprouting eyes."
+  },
+  {
+    "question": "What kind of plant best describes a potato?",
+    "option1": "A deciduous waterside tree",
+    "option2": "A desert succulent",
+    "option3": "An aquatic floating plant",
+    "option4": "A tuber-producing plant",
+    "ans": 4,
+    "definition": "Botanists classify the potato as a tuber-producing plant."
+  },
+  {
+    "question": "Where does a potato naturally thrive best?",
+    "option1": "Calm freshwater ponds and lakes",
+    "option2": "Cool sunny fields",
+    "option3": "Dry deserts",
+    "option4": "Wet acidic bogs and tropical forests",
+    "ans": 2,
+    "definition": "Potato plants are naturally adapted to live in cool sunny fields."
+  },
+  {
+    "question": "Which plant or tree is famous for twisted wood surviving for nearly 5,000 years?",
+    "option1": "Cotton plant",
+    "option2": "Sunflower",
+    "option3": "Potato",
+    "option4": "Bristlecone pine",
+    "ans": 4,
+    "definition": "The bristlecone pine is well known for twisted wood surviving for nearly 5,000 years."
+  },
+  {
+    "question": "What kind of plant best describes a bristlecone pine?",
+    "option1": "A ancient high-altitude conifer",
+    "option2": "A deciduous waterside tree",
+    "option3": "A deciduous broadleaf tree",
+    "option4": "A tiny non-flowering bryophyte",
+    "ans": 1,
+    "definition": "Botanists classify the bristlecone pine as a ancient high-altitude conifer."
+  },
+  {
+    "question": "Where does a bristlecone pine naturally thrive best?",
+    "option1": "Cool mountain and northern forests",
+    "option2": "Riverbanks and moist soil",
+    "option3": "Sunny meadows and gardens",
+    "option4": "Rocky high mountain slopes",
+    "ans": 4,
+    "definition": "Bristlecone pine plants are naturally adapted to live in rocky high mountain slopes."
+  },
+  {
+    "question": "Which plant or tree is famous for hanging aerial roots that grow down into extra trunks?",
+    "option1": "Coast Redwood",
+    "option2": "Dandelion",
+    "option3": "Potato",
+    "option4": "Banyan tree",
+    "ans": 4,
+    "definition": "The banyan tree is well known for hanging aerial roots that grow down into extra trunks."
+  },
+  {
+    "question": "What kind of plant best describes a banyan tree?",
+    "option1": "A carnivorous bog plant",
+    "option2": "A towering evergreen conifer",
+    "option3": "A spreading tropical fig tree",
+    "option4": "A deciduous broadleaf tree",
+    "ans": 3,
+    "definition": "Botanists classify the banyan tree as a spreading tropical fig tree."
+  },
+  {
+    "question": "Where does a banyan tree naturally thrive best?",
+    "option1": "Riverbanks and moist soil",
+    "option2": "Dry deserts",
+    "option3": "Warm tropical regions of Asia",
+    "option4": "Sunny meadows and gardens",
+    "ans": 3,
+    "definition": "Banyan tree plants are naturally adapted to live in warm tropical regions of Asia."
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat carrot?",
+    "option1": "Stem",
+    "option2": "Fruit (holds seeds)",
+    "option3": "Stem (underground tuber)",
+    "option4": "Root",
+    "ans": 4,
+    "definition": "Carrot is botanically the root part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat radish?",
+    "option1": "Root",
+    "option2": "Seeds",
+    "option3": "Stem",
+    "option4": "Stem (underground tuber)",
+    "ans": 1,
+    "definition": "Radish is botanically the root part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat beet?",
+    "option1": "Leaf",
+    "option2": "Stem",
+    "option3": "Seeds",
+    "option4": "Root",
+    "ans": 4,
+    "definition": "Beet is botanically the root part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat sweet potato?",
+    "option1": "Leaf",
+    "option2": "Stem",
+    "option3": "Fruit (holds seeds)",
+    "option4": "Root",
+    "ans": 4,
+    "definition": "Sweet potato is botanically the root part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat celery?",
+    "option1": "Seeds",
+    "option2": "Stem",
+    "option3": "Fruit (holds seeds)",
+    "option4": "Stem (underground tuber)",
+    "ans": 2,
+    "definition": "Celery is botanically the stem part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat asparagus?",
+    "option1": "Root",
+    "option2": "Flower bud",
+    "option3": "Stem",
+    "option4": "Fruit (holds seeds)",
+    "ans": 3,
+    "definition": "Asparagus is botanically the stem part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat potato?",
+    "option1": "Flower bud",
+    "option2": "Seeds",
+    "option3": "Stem (underground tuber)",
+    "option4": "Root",
+    "ans": 3,
+    "definition": "Potato is botanically the stem (underground tuber) part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat spinach?",
+    "option1": "Root",
+    "option2": "Leaf",
+    "option3": "Seeds",
+    "option4": "Stem",
+    "ans": 2,
+    "definition": "Spinach is botanically the leaf part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat lettuce?",
+    "option1": "Flower bud",
+    "option2": "Root",
+    "option3": "Leaf",
+    "option4": "Seeds",
+    "ans": 3,
+    "definition": "Lettuce is botanically the leaf part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat cabbage?",
+    "option1": "Leaf",
+    "option2": "Seeds",
+    "option3": "Root",
+    "option4": "Fruit (holds seeds)",
+    "ans": 1,
+    "definition": "Cabbage is botanically the leaf part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat broccoli?",
+    "option1": "Fruit (holds seeds)",
+    "option2": "Flower bud",
+    "option3": "Stem",
+    "option4": "Seeds",
+    "ans": 2,
+    "definition": "Broccoli is botanically the flower bud part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat cauliflower?",
+    "option1": "Stem (underground tuber)",
+    "option2": "Flower bud",
+    "option3": "Root",
+    "option4": "Seeds",
+    "ans": 2,
+    "definition": "Cauliflower is botanically the flower bud part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat tomato?",
+    "option1": "Root",
+    "option2": "Leaf",
+    "option3": "Stem",
+    "option4": "Fruit (holds seeds)",
+    "ans": 4,
+    "definition": "Tomato is botanically the fruit (holds seeds) part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat cucumber?",
+    "option1": "Stem",
+    "option2": "Seeds",
+    "option3": "Flower bud",
+    "option4": "Fruit (holds seeds)",
+    "ans": 4,
+    "definition": "Cucumber is botanically the fruit (holds seeds) part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat pumpkin?",
+    "option1": "Fruit (holds seeds)",
+    "option2": "Stem",
+    "option3": "Leaf",
+    "option4": "Seeds",
+    "ans": 1,
+    "definition": "Pumpkin is botanically the fruit (holds seeds) part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat bell pepper?",
+    "option1": "Leaf",
+    "option2": "Flower bud",
+    "option3": "Fruit (holds seeds)",
+    "option4": "Seeds",
+    "ans": 3,
+    "definition": "Bell pepper is botanically the fruit (holds seeds) part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat peas?",
+    "option1": "Seeds",
+    "option2": "Leaf",
+    "option3": "Stem",
+    "option4": "Fruit (holds seeds)",
+    "ans": 1,
+    "definition": "Peas is botanically the seeds part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat corn kernels?",
+    "option1": "Flower bud",
+    "option2": "Seeds",
+    "option3": "Leaf",
+    "option4": "Root",
+    "ans": 2,
+    "definition": "Corn kernels is botanically the seeds part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat almonds?",
+    "option1": "Seeds",
+    "option2": "Fruit (holds seeds)",
+    "option3": "Stem",
+    "option4": "Leaf",
+    "ans": 1,
+    "definition": "Almonds is botanically the seeds part of the plant!"
+  },
+  {
+    "question": "Which part of the plant are you mainly eating when you eat sunflower seeds?",
+    "option1": "Stem (underground tuber)",
+    "option2": "Flower bud",
+    "option3": "Fruit (holds seeds)",
+    "option4": "Seeds",
+    "ans": 4,
+    "definition": "Sunflower seeds is botanically the seeds part of the plant!"
+  },
+  {
+    "question": "What are the two main jobs of plant roots besides absorbing water?",
+    "option1": "Anchoring the plant in soil and storing extra food",
+    "option2": "Growing pinecones",
+    "option3": "Making pollen and attracting bees",
+    "option4": "Turning oxygen into carbon dioxide",
+    "ans": 1,
+    "definition": "Roots hold plants steady in wind and rain and often store starch for next season."
+  },
+  {
+    "question": "What do we call the flat wide green part of a leaf that catches sunlight?",
+    "option1": "The sepal",
+    "option2": "The leaf blade",
+    "option3": "The root cap",
+    "option4": "The anther",
+    "ans": 2,
+    "definition": "A flat broad leaf blade gives chlorophyll plenty of surface area to soak up sunshine."
+  },
+  {
+    "question": "What are the tiny lines running across a leaf like roads?",
+    "option1": "Leaf veins (made of xylem and phloem)",
+    "option2": "Tree rings",
+    "option3": "Leaf hairs",
+    "option4": "Seed coats",
+    "ans": 1,
+    "definition": "Leaf veins bring water into the leaf and carry fresh glucose sugar back out to the plant."
+  },
+  {
+    "question": "What hard outer covering protects a seed until it is ready to sprout?",
+    "option1": "The seed coat",
+    "option2": "The bark",
+    "option3": "The petal",
+    "option4": "The stigma",
+    "ans": 1,
+    "definition": "A tough seed coat shields the tiny baby plant inside from drying out, cold, and bumps."
+  },
+  {
+    "question": "What happens to plants if they are kept in a completely dark closet for weeks?",
+    "option1": "They turn pale yellow and weaken because they cannot photosynthesize",
+    "option2": "They turn into cacti",
+    "option3": "They grow bigger green leaves",
+    "option4": "They bloom brighter flowers",
+    "ans": 1,
+    "definition": "Without light, chlorophyll breaks down and plants cannot make the glucose food they need to survive."
+  },
+  {
+    "question": "Why do many forest wildflowers bloom early in spring before big trees grow all their leaves?",
+    "option1": "Because snow makes them blue",
+    "option2": "Because bees hate summer",
+    "option3": "To soak up bright sunlight reaching the forest floor before the canopy closes",
+    "option4": "Because soil has no water in summer",
+    "ans": 3,
+    "definition": "Spring ephemerals bloom early while sunlight still streams right through bare deciduous branches."
+  },
+  {
+    "question": "What is a tree canopy?",
+    "option1": "The ring inside a stump",
+    "option2": "A wooden birdhouse",
+    "option3": "The roots under a tree",
+    "option4": "The high leafy roof formed by the tops of tall trees in a forest",
+    "ans": 4,
+    "definition": "In forests and rainforests, the upper canopy catches most sunlight and shelters birds, monkeys, and tree frogs."
+  },
+  {
+    "question": "Which fruit has its hard seed (pit) inside a fleshy layer—like peaches, plums, and cherries?",
+    "option1": "A conifer",
+    "option2": "A stone fruit (drupe)",
+    "option3": "A tuber",
+    "option4": "A spore",
+    "ans": 2,
+    "definition": "Peaches, cherries, plums, and mangoes are called stone fruits because a single hard stone protects their seed."
+  },
+  {
+    "question": "What helpful garden insects are famous pollinators besides honeybees?",
+    "option1": "Bumblebees, butterflies, and hoverflies",
+    "option2": "Mosquitoes and fleas only",
+    "option3": "Termites and silverfish",
+    "option4": "Ticks and lice",
+    "ans": 1,
+    "definition": "Many flying insects—including solitary bees, bumblebees, butterflies, moths, and beetles—pollinate flowers."
+  },
+  {
+    "question": "What birds with super-fast flapping wings pollinate long red tubular flowers while drinking nectar?",
+    "option1": "Hummingbirds",
+    "option2": "Eagles",
+    "option3": "Owls",
+    "option4": "Penguins",
+    "ans": 1,
+    "definition": "Hummingbirds hover in midair and poke their long bills into tubular flowers, dusting their heads with pollen."
+  },
+  {
+    "question": "Which flying mammals pollinate night-blooming cactus and agave flowers?",
+    "option1": "Eagles",
+    "option2": "Ostriches",
+    "option3": "Bats",
+    "option4": "Pigeons",
+    "ans": 3,
+    "definition": "Nectar-feeding bats visit pale night-blooming desert and tropical flowers, spreading pollen from plant to plant."
+  },
+  {
+    "question": "What is compost made from?",
+    "option1": "Salt water and sand",
+    "option2": "Melted aluminum cans",
+    "option3": "Crushed glass and plastic",
+    "option4": "Decomposed kitchen scraps, dry leaves, and plant matter turned into rich soil",
+    "ans": 4,
+    "definition": "Worms, bacteria, and fungi break down dead leaves and fruit peels into dark nutrient-rich compost for gardens."
+  },
+  {
+    "question": "Why do gardeners put mulch (wood chips or straw) around young trees?",
+    "option1": "To stop rain from entering soil",
+    "option2": "To turn grass blue",
+    "option3": "To feed rocks",
+    "option4": "To keep soil moist, block weeds, and protect roots from extreme heat or cold",
+    "ans": 4,
+    "definition": "A layer of mulch acts like a blanket that slows evaporation and slowly enriches the soil as it breaks down."
+  },
+  {
+    "question": "Which tiny plants growing on pond surfaces are actually microscopic algae and NOT true vascular plants?",
+    "option1": "Pinecones",
+    "option2": "Oak saplings",
+    "option3": "Phytoplankton / pond algae",
+    "option4": "Fern fronds",
+    "ans": 3,
+    "definition": "Algae lack true roots, stems, and leaves, yet ocean phytoplankton produce roughly half of Earth's oxygen!"
+  },
+  {
+    "question": "What does 'deciduous' literally mean?",
+    "option1": "Living underwater",
+    "option2": "Always green",
+    "option3": "Growing in sand",
+    "option4": "Falling off (referring to leaves shedding each year)",
+    "ans": 4,
+    "definition": "Deciduous comes from a Latin word meaning 'to fall down,' describing trees that shed leaves every autumn."
+  },
+  {
+    "question": "Which plant or tree grows from an underground bulb each spring into cup-shaped colorful blooms?",
+    "option1": "Poison ivy",
+    "option2": "Strawberry plant",
+    "option3": "Daffodil",
+    "option4": "Tulip",
+    "ans": 4,
+    "definition": "The tulip is well known because it grows from an underground bulb each spring into cup-shaped colorful blooms."
+  },
+  {
+    "question": "Which description accurately matches a tulip?",
+    "option1": "It usually grows three-part leaves and teams up with bacteria to enrich soil with nitrogen",
+    "option2": "It grows from an underground bulb each spring into cup-shaped colorful blooms",
+    "option3": "It is an evergreen conifer with stiff single needles and hanging cones",
+    "option4": "It is a giant ribbed desert cactus that can live over 150 years and sprout tall arms",
+    "ans": 2,
+    "definition": "A tulip grows from an underground bulb each spring into cup-shaped colorful blooms."
+  },
+  {
+    "question": "Which plant or tree includes thousands of tropical species that often cling to tree branches in rainforests?",
+    "option1": "Spruce tree",
+    "option2": "Rose",
+    "option3": "Orchid",
+    "option4": "Olive tree",
+    "ans": 3,
+    "definition": "The orchid is well known because it includes thousands of tropical species that often cling to tree branches in rainforests."
+  },
+  {
+    "question": "Which description accurately matches a orchid?",
+    "option1": "It is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward",
+    "option2": "It is a tall Australian tree whose fragrant oil-rich leaves are the main food of koalas",
+    "option3": "It includes thousands of tropical species that often cling to tree branches in rainforests",
+    "option4": "It produces spikes of fragrant purple flowers loved by honeybees and bumblebees",
+    "ans": 3,
+    "definition": "A orchid includes thousands of tropical species that often cling to tree branches in rainforests."
+  },
+  {
+    "question": "Which plant or tree grows in muddy ponds while its waxy leaves shed water droplets clean as pearls?",
+    "option1": "Poison ivy",
+    "option2": "Lotus",
+    "option3": "Daffodil",
+    "option4": "Orchid",
+    "ans": 2,
+    "definition": "The lotus is well known because it grows in muddy ponds while its waxy leaves shed water droplets clean as pearls."
+  },
+  {
+    "question": "Which description accurately matches a lotus?",
+    "option1": "It carpets shady spring woodland floors with nodding bell-shaped blue-violet blooms",
+    "option2": "It grows from an underground bulb each spring into cup-shaped colorful blooms",
+    "option3": "It is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward",
+    "option4": "It grows in muddy ponds while its waxy leaves shed water droplets clean as pearls",
+    "ans": 4,
+    "definition": "A lotus grows in muddy ponds while its waxy leaves shed water droplets clean as pearls."
+  },
+  {
+    "question": "Which plant or tree has fragrant layered petals and sharp prickles along its woody stems?",
+    "option1": "Cherry blossom tree",
+    "option2": "Joshua tree",
+    "option3": "Rose",
+    "option4": "Cedar tree",
+    "ans": 3,
+    "definition": "The rose is well known because it has fragrant layered petals and sharp prickles along its woody stems."
+  },
+  {
+    "question": "Which description accurately matches a rose?",
+    "option1": "It sprouts from a bulb in early spring with bright yellow trumpet-shaped flowers",
+    "option2": "It is a giant ribbed desert cactus that can live over 150 years and sprout tall arms",
+    "option3": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "option4": "It has fragrant layered petals and sharp prickles along its woody stems",
+    "ans": 4,
+    "definition": "A rose has fragrant layered petals and sharp prickles along its woody stems."
+  },
+  {
+    "question": "Which plant or tree produces spikes of fragrant purple flowers loved by honeybees and bumblebees?",
+    "option1": "Cherry blossom tree",
+    "option2": "Saguaro cactus",
+    "option3": "Pumpkin vine",
+    "option4": "Lavender",
+    "ans": 4,
+    "definition": "The lavender is well known because it produces spikes of fragrant purple flowers loved by honeybees and bumblebees."
+  },
+  {
+    "question": "Which description accurately matches a lavender?",
+    "option1": "It has clusters of three shiny leaves and oils that cause an itchy rash on skin",
+    "option2": "It is a tall cereal grass whose silky tassels catch wind-blown pollen to grow kernels on a cob",
+    "option3": "It produces spikes of fragrant purple flowers loved by honeybees and bumblebees",
+    "option4": "It bursts into clouds of pink or white spring flowers before its green leaves appear",
+    "ans": 3,
+    "definition": "A lavender produces spikes of fragrant purple flowers loved by honeybees and bumblebees."
+  },
+  {
+    "question": "Which plant or tree sprouts from a bulb in early spring with bright yellow trumpet-shaped flowers?",
+    "option1": "Rose",
+    "option2": "Cedar tree",
+    "option3": "Daffodil",
+    "option4": "Saguaro cactus",
+    "ans": 3,
+    "definition": "The daffodil is well known because it sprouts from a bulb in early spring with bright yellow trumpet-shaped flowers."
+  },
+  {
+    "question": "Which description accurately matches a daffodil?",
+    "option1": "It includes thousands of tropical species that often cling to tree branches in rainforests",
+    "option2": "It has fragrant layered petals and sharp prickles along its woody stems",
+    "option3": "It sprouts from a bulb in early spring with bright yellow trumpet-shaped flowers",
+    "option4": "It is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward",
+    "ans": 3,
+    "definition": "A daffodil sprouts from a bulb in early spring with bright yellow trumpet-shaped flowers."
+  },
+  {
+    "question": "Which plant or tree creeps along the ground with curling tendrils and grows giant orange fruits?",
+    "option1": "Bluebell",
+    "option2": "Rose",
+    "option3": "Saguaro cactus",
+    "option4": "Pumpkin vine",
+    "ans": 4,
+    "definition": "The pumpkin vine is well known because it creeps along the ground with curling tendrils and grows giant orange fruits."
+  },
+  {
+    "question": "Which description accurately matches a pumpkin vine?",
+    "option1": "It is an evergreen conifer with stiff single needles and hanging cones",
+    "option2": "It carpets shady spring woodland floors with nodding bell-shaped blue-violet blooms",
+    "option3": "It creeps along the ground with curling tendrils and grows giant orange fruits",
+    "option4": "It bursts into clouds of pink or white spring flowers before its green leaves appear",
+    "ans": 3,
+    "definition": "A pumpkin vine creeps along the ground with curling tendrils and grows giant orange fruits."
+  },
+  {
+    "question": "Which plant or tree spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside?",
+    "option1": "Strawberry plant",
+    "option2": "Clover",
+    "option3": "Birch tree",
+    "option4": "Cherry blossom tree",
+    "ans": 1,
+    "definition": "The strawberry plant is well known because it spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside."
+  },
+  {
+    "question": "Which description accurately matches a strawberry plant?",
+    "option1": "It carpets shady spring woodland floors with nodding bell-shaped blue-violet blooms",
+    "option2": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "option3": "It is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward",
+    "option4": "It has fragrant layered petals and sharp prickles along its woody stems",
+    "ans": 2,
+    "definition": "A strawberry plant spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside."
+  },
+  {
+    "question": "Which plant or tree is a tall cereal grass whose silky tassels catch wind-blown pollen to grow kernels on a cob?",
+    "option1": "Corn (maize)",
+    "option2": "Clover",
+    "option3": "Wheat",
+    "option4": "Birch tree",
+    "ans": 1,
+    "definition": "The corn (maize) is well known because it is a tall cereal grass whose silky tassels catch wind-blown pollen to grow kernels on a cob."
+  },
+  {
+    "question": "Which description accurately matches a corn (maize)?",
+    "option1": "It is a tall cereal grass whose silky tassels catch wind-blown pollen to grow kernels on a cob",
+    "option2": "It bursts into clouds of pink or white spring flowers before its green leaves appear",
+    "option3": "It grows flat-topped canopies on African savannas where giraffes nibble around its thorns",
+    "option4": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "ans": 1,
+    "definition": "A corn (maize) is a tall cereal grass whose silky tassels catch wind-blown pollen to grow kernels on a cob."
+  },
+  {
+    "question": "Which plant or tree is a golden cereal grass whose seeds are ground into flour for bread and pasta?",
+    "option1": "Orchid",
+    "option2": "Saguaro cactus",
+    "option3": "Wheat",
+    "option4": "Poison ivy",
+    "ans": 3,
+    "definition": "The wheat is well known because it is a golden cereal grass whose seeds are ground into flour for bread and pasta."
+  },
+  {
+    "question": "Which description accurately matches a wheat?",
+    "option1": "It bursts into clouds of pink or white spring flowers before its green leaves appear",
+    "option2": "It is a golden cereal grass whose seeds are ground into flour for bread and pasta",
+    "option3": "It usually grows three-part leaves and teams up with bacteria to enrich soil with nitrogen",
+    "option4": "It is a spiky succulent whose thick leaves store cooling clear gel",
+    "ans": 2,
+    "definition": "A wheat is a golden cereal grass whose seeds are ground into flour for bread and pasta."
+  },
+  {
+    "question": "Which plant or tree is a cereal grass commonly grown in flooded paddies to feed billions of people?",
+    "option1": "Eucalyptus tree",
+    "option2": "Wheat",
+    "option3": "Orchid",
+    "option4": "Rice",
+    "ans": 4,
+    "definition": "The rice is well known because it is a cereal grass commonly grown in flooded paddies to feed billions of people."
+  },
+  {
+    "question": "Which description accurately matches a rice?",
+    "option1": "It is a spiky succulent whose thick leaves store cooling clear gel",
+    "option2": "It is a tall cereal grass whose silky tassels catch wind-blown pollen to grow kernels on a cob",
+    "option3": "It is a cereal grass commonly grown in flooded paddies to feed billions of people",
+    "option4": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "ans": 3,
+    "definition": "A rice is a cereal grass commonly grown in flooded paddies to feed billions of people."
+  },
+  {
+    "question": "Which plant or tree is a hardy Mediterranean evergreen tree with silvery-green leaves that can live over 1,000 years?",
+    "option1": "Olive tree",
+    "option2": "Aloe vera",
+    "option3": "Tulip",
+    "option4": "Acacia tree",
+    "ans": 1,
+    "definition": "The olive tree is well known because it is a hardy Mediterranean evergreen tree with silvery-green leaves that can live over 1,000 years."
+  },
+  {
+    "question": "Which description accurately matches a olive tree?",
+    "option1": "It grows in muddy ponds while its waxy leaves shed water droplets clean as pearls",
+    "option2": "It has clusters of three shiny leaves and oils that cause an itchy rash on skin",
+    "option3": "It is a hardy Mediterranean evergreen tree with silvery-green leaves that can live over 1,000 years",
+    "option4": "It is an evergreen conifer with stiff single needles and hanging cones",
+    "ans": 3,
+    "definition": "A olive tree is a hardy Mediterranean evergreen tree with silvery-green leaves that can live over 1,000 years."
+  },
+  {
+    "question": "Which plant or tree is easily recognized by its thin white papery bark marked with dark horizontal lines?",
+    "option1": "Rose",
+    "option2": "Strawberry plant",
+    "option3": "Birch tree",
+    "option4": "Poison ivy",
+    "ans": 3,
+    "definition": "The birch tree is well known because it is easily recognized by its thin white papery bark marked with dark horizontal lines."
+  },
+  {
+    "question": "Which description accurately matches a birch tree?",
+    "option1": "It is a tall Australian tree whose fragrant oil-rich leaves are the main food of koalas",
+    "option2": "It is a hardy Mediterranean evergreen tree with silvery-green leaves that can live over 1,000 years",
+    "option3": "It is easily recognized by its thin white papery bark marked with dark horizontal lines",
+    "option4": "It is a golden cereal grass whose seeds are ground into flour for bread and pasta",
+    "ans": 3,
+    "definition": "A birch tree is easily recognized by its thin white papery bark marked with dark horizontal lines."
+  },
+  {
+    "question": "Which plant or tree is an evergreen conifer with stiff single needles and hanging cones?",
+    "option1": "Rice",
+    "option2": "Strawberry plant",
+    "option3": "Pumpkin vine",
+    "option4": "Spruce tree",
+    "ans": 4,
+    "definition": "The spruce tree is well known because it is an evergreen conifer with stiff single needles and hanging cones."
+  },
+  {
+    "question": "Which description accurately matches a spruce tree?",
+    "option1": "It produces spikes of fragrant purple flowers loved by honeybees and bumblebees",
+    "option2": "It is a golden cereal grass whose seeds are ground into flour for bread and pasta",
+    "option3": "It is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward",
+    "option4": "It is an evergreen conifer with stiff single needles and hanging cones",
+    "ans": 4,
+    "definition": "A spruce tree is an evergreen conifer with stiff single needles and hanging cones."
+  },
+  {
+    "question": "Which plant or tree is an aromatic evergreen conifer whose fragrant wood naturally repels moths?",
+    "option1": "Poison ivy",
+    "option2": "Lotus",
+    "option3": "Orchid",
+    "option4": "Cedar tree",
+    "ans": 4,
+    "definition": "The cedar tree is well known because it is an aromatic evergreen conifer whose fragrant wood naturally repels moths."
+  },
+  {
+    "question": "Which description accurately matches a cedar tree?",
+    "option1": "It creeps along the ground with curling tendrils and grows giant orange fruits",
+    "option2": "It is an aromatic evergreen conifer whose fragrant wood naturally repels moths",
+    "option3": "It grows from an underground bulb each spring into cup-shaped colorful blooms",
+    "option4": "It is easily recognized by its thin white papery bark marked with dark horizontal lines",
+    "ans": 2,
+    "definition": "A cedar tree is an aromatic evergreen conifer whose fragrant wood naturally repels moths."
+  },
+  {
+    "question": "Which plant or tree bursts into clouds of pink or white spring flowers before its green leaves appear?",
+    "option1": "Clover",
+    "option2": "Eucalyptus tree",
+    "option3": "Cherry blossom tree",
+    "option4": "Cedar tree",
+    "ans": 3,
+    "definition": "The cherry blossom tree is well known because it bursts into clouds of pink or white spring flowers before its green leaves appear."
+  },
+  {
+    "question": "Which description accurately matches a cherry blossom tree?",
+    "option1": "It grows from an underground bulb each spring into cup-shaped colorful blooms",
+    "option2": "It is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward",
+    "option3": "It bursts into clouds of pink or white spring flowers before its green leaves appear",
+    "option4": "It grows flat-topped canopies on African savannas where giraffes nibble around its thorns",
+    "ans": 3,
+    "definition": "A cherry blossom tree bursts into clouds of pink or white spring flowers before its green leaves appear."
+  },
+  {
+    "question": "Which plant or tree is a tall Australian tree whose fragrant oil-rich leaves are the main food of koalas?",
+    "option1": "Pumpkin vine",
+    "option2": "Eucalyptus tree",
+    "option3": "Corn (maize)",
+    "option4": "Rice",
+    "ans": 2,
+    "definition": "The eucalyptus tree is well known because it is a tall Australian tree whose fragrant oil-rich leaves are the main food of koalas."
+  },
+  {
+    "question": "Which description accurately matches a eucalyptus tree?",
+    "option1": "It is a spiky succulent whose thick leaves store cooling clear gel",
+    "option2": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "option3": "It is a tall Australian tree whose fragrant oil-rich leaves are the main food of koalas",
+    "option4": "It grows from an underground bulb each spring into cup-shaped colorful blooms",
+    "ans": 3,
+    "definition": "A eucalyptus tree is a tall Australian tree whose fragrant oil-rich leaves are the main food of koalas."
+  },
+  {
+    "question": "Which plant or tree grows flat-topped canopies on African savannas where giraffes nibble around its thorns?",
+    "option1": "Strawberry plant",
+    "option2": "Olive tree",
+    "option3": "Acacia tree",
+    "option4": "Lotus",
+    "ans": 3,
+    "definition": "The acacia tree is well known because it grows flat-topped canopies on African savannas where giraffes nibble around its thorns."
+  },
+  {
+    "question": "Which description accurately matches a acacia tree?",
+    "option1": "It has fragrant layered petals and sharp prickles along its woody stems",
+    "option2": "It produces spikes of fragrant purple flowers loved by honeybees and bumblebees",
+    "option3": "It has clusters of three shiny leaves and oils that cause an itchy rash on skin",
+    "option4": "It grows flat-topped canopies on African savannas where giraffes nibble around its thorns",
+    "ans": 4,
+    "definition": "A acacia tree grows flat-topped canopies on African savannas where giraffes nibble around its thorns."
+  },
+  {
+    "question": "Which plant or tree is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward?",
+    "option1": "Daffodil",
+    "option2": "Joshua tree",
+    "option3": "Corn (maize)",
+    "option4": "Clover",
+    "ans": 2,
+    "definition": "The joshua tree is well known because it is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward."
+  },
+  {
+    "question": "Which description accurately matches a joshua tree?",
+    "option1": "It has clusters of three shiny leaves and oils that cause an itchy rash on skin",
+    "option2": "It is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward",
+    "option3": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "option4": "It carpets shady spring woodland floors with nodding bell-shaped blue-violet blooms",
+    "ans": 2,
+    "definition": "A joshua tree is a spiky yucca plant of the Mojave Desert with twisted arms pointing skyward."
+  },
+  {
+    "question": "Which plant or tree is a giant ribbed desert cactus that can live over 150 years and sprout tall arms?",
+    "option1": "Saguaro cactus",
+    "option2": "Pumpkin vine",
+    "option3": "Clover",
+    "option4": "Rose",
+    "ans": 1,
+    "definition": "The saguaro cactus is well known because it is a giant ribbed desert cactus that can live over 150 years and sprout tall arms."
+  },
+  {
+    "question": "Which description accurately matches a saguaro cactus?",
+    "option1": "It grows flat-topped canopies on African savannas where giraffes nibble around its thorns",
+    "option2": "It has fragrant layered petals and sharp prickles along its woody stems",
+    "option3": "It is a giant ribbed desert cactus that can live over 150 years and sprout tall arms",
+    "option4": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "ans": 3,
+    "definition": "A saguaro cactus is a giant ribbed desert cactus that can live over 150 years and sprout tall arms."
+  },
+  {
+    "question": "Which plant or tree is a spiky succulent whose thick leaves store cooling clear gel?",
+    "option1": "Strawberry plant",
+    "option2": "Poison ivy",
+    "option3": "Aloe vera",
+    "option4": "Cherry blossom tree",
+    "ans": 3,
+    "definition": "The aloe vera is well known because it is a spiky succulent whose thick leaves store cooling clear gel."
+  },
+  {
+    "question": "Which description accurately matches a aloe vera?",
+    "option1": "It is an aromatic evergreen conifer whose fragrant wood naturally repels moths",
+    "option2": "It bursts into clouds of pink or white spring flowers before its green leaves appear",
+    "option3": "It has clusters of three shiny leaves and oils that cause an itchy rash on skin",
+    "option4": "It is a spiky succulent whose thick leaves store cooling clear gel",
+    "ans": 4,
+    "definition": "A aloe vera is a spiky succulent whose thick leaves store cooling clear gel."
+  },
+  {
+    "question": "Which plant or tree has clusters of three shiny leaves and oils that cause an itchy rash on skin?",
+    "option1": "Spruce tree",
+    "option2": "Poison ivy",
+    "option3": "Rice",
+    "option4": "Saguaro cactus",
+    "ans": 2,
+    "definition": "The poison ivy is well known because it has clusters of three shiny leaves and oils that cause an itchy rash on skin."
+  },
+  {
+    "question": "Which description accurately matches a poison ivy?",
+    "option1": "It is a hardy Mediterranean evergreen tree with silvery-green leaves that can live over 1,000 years",
+    "option2": "It has clusters of three shiny leaves and oils that cause an itchy rash on skin",
+    "option3": "It sprouts from a bulb in early spring with bright yellow trumpet-shaped flowers",
+    "option4": "It is a spiky succulent whose thick leaves store cooling clear gel",
+    "ans": 2,
+    "definition": "A poison ivy has clusters of three shiny leaves and oils that cause an itchy rash on skin."
+  },
+  {
+    "question": "Which plant or tree usually grows three-part leaves and teams up with bacteria to enrich soil with nitrogen?",
+    "option1": "Lotus",
+    "option2": "Clover",
+    "option3": "Tulip",
+    "option4": "Rice",
+    "ans": 2,
+    "definition": "The clover is well known because it usually grows three-part leaves and teams up with bacteria to enrich soil with nitrogen."
+  },
+  {
+    "question": "Which description accurately matches a clover?",
+    "option1": "It produces spikes of fragrant purple flowers loved by honeybees and bumblebees",
+    "option2": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "option3": "It usually grows three-part leaves and teams up with bacteria to enrich soil with nitrogen",
+    "option4": "It creeps along the ground with curling tendrils and grows giant orange fruits",
+    "ans": 3,
+    "definition": "A clover usually grows three-part leaves and teams up with bacteria to enrich soil with nitrogen."
+  },
+  {
+    "question": "Which plant or tree carpets shady spring woodland floors with nodding bell-shaped blue-violet blooms?",
+    "option1": "Bluebell",
+    "option2": "Lotus",
+    "option3": "Saguaro cactus",
+    "option4": "Cherry blossom tree",
+    "ans": 1,
+    "definition": "The bluebell is well known because it carpets shady spring woodland floors with nodding bell-shaped blue-violet blooms."
+  },
+  {
+    "question": "Which description accurately matches a bluebell?",
+    "option1": "It has fragrant layered petals and sharp prickles along its woody stems",
+    "option2": "It carpets shady spring woodland floors with nodding bell-shaped blue-violet blooms",
+    "option3": "It spreads by horizontal runner stems and bears red fruits dotted with tiny achenes outside",
+    "option4": "It has clusters of three shiny leaves and oils that cause an itchy rash on skin",
+    "ans": 2,
+    "definition": "A bluebell carpets shady spring woodland floors with nodding bell-shaped blue-violet blooms."
+  },
+  {
+    "question": "What is a plant 'bulb' like an onion, tulip, or daffodil?",
+    "option1": "A wooden pinecone",
+    "option2": "An underground bud of layered fleshy leaves storing food for next season",
+    "option3": "A lightbulb for greenhouses",
+    "option4": "A dry seed pod",
+    "ans": 2,
+    "definition": "A bulb keeps food tucked inside overlapping underground leaves so the plant blooms fast in spring."
+  },
+  {
+    "question": "What is a 'runner' (stolon) on a strawberry or spider plant?",
+    "option1": "A deep carrot root",
+    "option2": "A flying seed",
+    "option3": "A flower petal",
+    "option4": "A stem growing sideways across the ground that sprouts new baby plants",
+    "ans": 4,
+    "definition": "Runners let plants quickly clone new baby plants nearby without waiting for seeds."
+  },
+  {
+    "question": "What are the 'eyes' on a potato?",
+    "option1": "Holes dug by worms",
+    "option2": "Tiny seeds from flowers",
+    "option3": "Small buds where new green shoots can sprout",
+    "option4": "Water drops",
+    "ans": 3,
+    "definition": "If you leave a potato in a warm pantry—or plant a piece with an eye—a new potato plant sprouts from that bud!"
+  },
+  {
+    "question": "What do we call plants that lose their leaves in dry seasons or cold winters to rest?",
+    "option1": "Dormant plants",
+    "option2": "Extinct plants",
+    "option3": "Floating plants",
+    "option4": "Carnivorous plants",
+    "ans": 1,
+    "definition": "During dormancy, trees and bulbs pause active growth to survive freezing cold or drought safely."
+  },
+  {
+    "question": "Which part of a flower catches sticky pollen grains during pollination?",
+    "option1": "The sepal",
+    "option2": "The stem",
+    "option3": "The root hair",
+    "option4": "The stigma",
+    "ans": 4,
+    "definition": "The stigma sits at the top of the pistil and often has a sticky surface to hold onto landing pollen."
+  },
+  {
+    "question": "Which part of the stamen holds the pollen grains at the tip of its thin stalk?",
+    "option1": "The xylem",
+    "option2": "The ovary",
+    "option3": "The anther",
+    "option4": "The petal",
+    "ans": 3,
+    "definition": "Pollinators brush against the dusty anther and pick up golden pollen grains on their fuzzy bodies."
+  },
+  {
+    "question": "Why are bees' fuzzy bodies so great for pollinating flowers?",
+    "option1": "Bees glue pollen with mud",
+    "option2": "Bees carry pollen in backpacks",
+    "option3": "Bees paint petals yellow",
+    "option4": "Static electricity and branched hairs trap thousands of pollen grains as bees buzz from flower to flower",
+    "ans": 4,
+    "definition": "As a bee flies, its fuzzy hairs collect static charge that pulls powdery pollen right onto its body."
+  },
+  {
+    "question": "How do wind-pollinated plants like oak trees, ragweed, and grasses differ from bee-pollinated flowers?",
+    "option1": "They make huge clouds of lightweight pollen and don't need showy petals or sweet nectar",
+    "option2": "They only bloom underwater",
+    "option3": "They have giant neon red petals",
+    "option4": "They never release pollen",
+    "ans": 1,
+    "definition": "Because wind doesn't look for bright colors or smell perfume, grasses and many trees skip showy petals and release millions of light pollen grains."
+  },
+  {
+    "question": "What is the hard inner stone inside a peach or cherry protecting?",
+    "option1": "Extra sap",
+    "option2": "A rock swallowed by roots",
+    "option3": "Frozen water",
+    "option4": "The seed inside",
+    "ans": 4,
+    "definition": "The woody pit inside stone fruits protects the single almond-like seed tucked safely at the center."
+  },
+  {
+    "question": "What do we call a fruit like a pea pod, peanut, or green bean that splits open along seams?",
+    "option1": "A legume",
+    "option2": "A conifer",
+    "option3": "A fern",
+    "option4": "A moss",
+    "ans": 1,
+    "definition": "Legumes grow seeds inside pods and often partner with nitrogen-fixing bacteria on their roots."
+  },
+  {
+    "question": "Are peanuts actually nuts botanically, or do they grow underground as legumes?",
+    "option1": "They grow on tall oak branches",
+    "option2": "They are legumes related to peas and beans that push pods underground to ripen",
+    "option3": "They are pinecones",
+    "option4": "They are tree bark",
+    "ans": 2,
+    "definition": "After yellow peanut flowers are pollinated, the stem bends downward and pushes the developing pod into the soil!"
+  },
+  {
+    "question": "Which spice comes from the dried inner bark of a tropical evergreen tree?",
+    "option1": "Cinnamon",
+    "option2": "Black pepper",
+    "option3": "Ginger",
+    "option4": "Vanilla",
+    "ans": 1,
+    "definition": "Cinnamon sticks are rolled strips of fragrant inner bark harvested from Cinnamomum trees."
+  },
+  {
+    "question": "Which sweet-smelling spice flavoring ice cream and cookies comes from the seed pod of a climbing tropical orchid?",
+    "option1": "Clove",
+    "option2": "Nutmeg",
+    "option3": "Cinnamon",
+    "option4": "Vanilla",
+    "ans": 4,
+    "definition": "Vanilla beans are cured seed pods from the vanilla orchid, originally native to Mexico."
+  },
+  {
+    "question": "What part of a ginger plant is the bumpy tan spice we grate into food?",
+    "option1": "A seed pod",
+    "option2": "An underground stem called a rhizome",
+    "option3": "A tree cone",
+    "option4": "A flower petal",
+    "ans": 2,
+    "definition": "Ginger and turmeric are horizontal underground stems called rhizomes."
+  },
+  {
+    "question": "Why do evergreens in snowy mountains often grow in a tall narrow cone shape?",
+    "option1": "To hide from birds",
+    "option2": "To attract lightning",
+    "option3": "To look like rockets",
+    "option4": "Slanted flexible branches shed heavy snow without snapping",
+    "ans": 4,
+    "definition": "Pine, fir, and spruce trees slope downward so snow slides off easily instead of breaking branches."
+  },
+  {
+    "question": "What is a forest made mostly of evergreen cone-bearing trees in cold northern regions called?",
+    "option1": "Taiga (boreal forest)",
+    "option2": "Mangrove swamp",
+    "option3": "Coral reef",
+    "option4": "Desert oasis",
+    "ans": 1,
+    "definition": "Stretching across Canada, Scandinavia, and Siberia, the boreal forest (taiga) is the world's largest land biome."
+  },
+  {
+    "question": "Why do many desert plants have a thick waxy coating on their stems or leaves?",
+    "option1": "To seal moisture inside and slow down evaporation",
+    "option2": "To reflect snow",
+    "option3": "To attract frogs",
+    "option4": "To grow taller than redwoods",
+    "ans": 1,
+    "definition": "A waxy cuticle acts like plastic wrap, locking precious water inside desert plants under blazing sun."
+  },
+  {
+    "question": "What is the wood at the very center of an older tree trunk—often darker and no longer carrying water—called?",
+    "option1": "Heartwood",
+    "option2": "Sapwood",
+    "option3": "Phloem",
+    "option4": "Bark",
+    "ans": 1,
+    "definition": "Heartwood gives a tall tree tremendous strength to stand against fierce winds, while lighter outer sapwood carries water."
+  },
+  {
+    "question": "Which outer living ring of wood carries water up a tree trunk before turning into heartwood years later?",
+    "option1": "Seed coat",
+    "option2": "Sapwood",
+    "option3": "Heartwood",
+    "option4": "Root cap",
+    "ans": 2,
+    "definition": "Sapwood is made of active xylem tubes moving water and minerals from roots up to the crown."
+  }
+]

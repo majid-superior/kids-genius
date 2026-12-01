@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "Which category best describes a cassowary?",
+    "option1": "Flightless bird",
+    "option2": "Social insect",
+    "option3": "Wading bird",
+    "option4": "Corvid songbird",
+    "ans": 1,
+    "definition": "A cassowary is a flightless bird. Tall helmet-like casque on its head and bright blue neck skin."
+  },
+  {
+    "question": "Where would you most likely spot a wild honeybee?",
+    "option1": "Hives near meadows, orchards, and gardens",
+    "option2": "Domesticated worldwide (originally China)",
+    "option3": "Cooler meadows, gardens, and mountain slopes",
+    "option4": "Lakes, rivers, and coasts of North America",
+    "ans": 1,
+    "definition": "You can typically find a wild honeybee in hives near meadows, orchards, and gardens."
+  },
+  {
+    "question": "What is the primary diet of the arctic tern?",
+    "option1": "Milkweed leaves (larva) and nectar (adult)",
+    "option2": "Earthworms and soil insects",
+    "option3": "Plant xylem sap",
+    "option4": "Small fish and marine crustaceans",
+    "ans": 4,
+    "definition": "The arctic tern mainly feeds on small fish and marine crustaceans."
+  },
+  {
+    "question": "Which category best describes a monarch butterfly?",
+    "option1": "Coastal diving bird",
+    "option2": "Arachnid (NOT an insect)",
+    "option3": "Wading bird",
+    "option4": "Complete-metamorphosis insect",
+    "ans": 4,
+    "definition": "A monarch butterfly is a complete-metamorphosis insect. Migrates thousands of kilometers south each fall as an adult butterfly."
+  },
+  {
+    "question": "What is the primary diet of the ladybug?",
+    "option1": "Caterpillars (for larvae) and nectar (adults)",
+    "option2": "Aphids and scale insects",
+    "option3": "Tropical fruit, insects, and small lizards",
+    "option4": "Seeds, plants, and insects",
+    "ans": 2,
+    "definition": "The ladybug mainly feeds on aphids and scale insects."
+  },
+  {
+    "question": "Where do wild penguins naturally live?",
+    "option1": "In the Southern Hemisphere (not at the North Pole)",
+    "option2": "High in European pine trees",
+    "option3": "Only at the North Pole with polar bears",
+    "option4": "In desert sand dunes",
+    "ans": 1,
+    "definition": "From icy Antarctica to warm Galapagos islands, wild penguins live south of the equator and never meet wild polar bears!"
+  },
+  {
+    "question": "What do paper wasps chew up to build their gray papery umbrella nests?",
+    "option1": "Dried butterfly wings",
+    "option2": "Weathered wood fibers mixed with saliva",
+    "option3": "Recycled newspaper only",
+    "option4": "River mud and pebbles",
+    "ans": 2,
+    "definition": "Wasps scrape tiny bits of dead wood off fences or logs and mash it into thin waterproof paper!"
+  },
+  {
+    "question": "What is an 'owl pellet'?",
+    "option1": "A baby owl's egg",
+    "option2": "A feather pillow",
+    "option3": "A shiny acorn",
+    "option4": "A tidy ball of fur and bones that an owl coughs up after digesting a meal",
+    "ans": 4,
+    "definition": "Because owls swallow mice whole and cannot digest fur or bones, their gizzard packs leftovers into a pellet they cough up."
+  },
+  {
+    "question": "What is the protective case a butterfly caterpillar forms while turning into a butterfly called?",
+    "option1": "Chrysalis",
+    "option2": "Hive",
+    "option3": "Nest",
+    "option4": "Web",
+    "ans": 1,
+    "definition": "A butterfly larva forms a smooth chrysalis (pupa), whereas many moth caterpillars spin a fuzzy silk cocoon around their pupa."
+  },
+  {
+    "question": "Which insect is nicknamed 'antlion' because its funnel-shaped sand pit traps unsuspecting ants?",
+    "option1": "Honeybee",
+    "option2": "Ladybug",
+    "option3": "Doodlebug (antlion larva)",
+    "option4": "Firefly",
+    "ans": 3,
+    "definition": "Waiting buried at the bottom of a cone-shaped sand trap, the antlion larva flicks sand grains so slipping ants tumble right into its jaws!"
+  },
+  {
+    "question": "What does the male bowerbird build and decorate with blue bottle caps, berries, and shells?",
+    "option1": "A bridge over rivers",
+    "option2": "A beehive",
+    "option3": "A trap for lions",
+    "option4": "A fancy display stage (bower) to impress female bowerbirds—not a nest",
+    "ans": 4,
+    "definition": "After admiring a neatly decorated bower, the female builds a separate plain cup nest up in a tree for her eggs!"
+  },
+  {
+    "question": "Why do many caterpillars have fake giant 'eyespots' on their backs or look like bird droppings?",
+    "option1": "To see behind them in the dark",
+    "option2": "To attract honeybees",
+    "option3": "To absorb more rain",
+    "option4": "To scare or fool hungry birds into skipping them",
+    "ans": 4,
+    "definition": "Spicebush swallowtail caterpillars look like tiny green snakes with big cartoon eyespots when startled!"
+  },
+  {
+    "question": "What makes a 'peacock butterfly' flash big eyespots when a hungry bird approaches while resting?",
+    "option1": "It shoots honey from wings",
+    "option2": "Sudden flashing eyespots startle birds into thinking a much larger owl or animal is staring back",
+    "option3": "It blinds birds with sunlight",
+    "option4": "It turns wings into mirrors",
+    "ans": 2,
+    "definition": "Mimicking owl eyes gives the butterfly precious seconds to escape!"
+  },
+  {
+    "question": "What is the primary diet of the dung beetle?",
+    "option1": "Rotting wood (larva) and sweet fruit (adult)",
+    "option2": "Snails and slugs (larva); nectar or other fireflies (some adults)",
+    "option3": "Plant xylem sap",
+    "option4": "Animal dung",
+    "ans": 4,
+    "definition": "The dung beetle mainly feeds on animal dung."
+  },
+  {
+    "question": "What happens to birds' feathers at least once a year when worn tips get ragged?",
+    "option1": "They paint them with berry juice",
+    "option2": "They lose all feathers overnight forever",
+    "option3": "They molt—shedding old feathers gradually and growing fresh new ones",
+    "option4": "They iron them flat with stones",
+    "ans": 3,
+    "definition": "Most flying birds molt symmetrical pairs of wing feathers a few at a time so they can still fly safely!"
+  },
+  {
+    "question": "What are the hard shiny front wing shields that protect a ladybug's or beetle's flying wings called?",
+    "option1": "Spiracles",
+    "option2": "Elytra",
+    "option3": "Proboscis",
+    "option4": "Talons",
+    "ans": 2,
+    "definition": "When a ladybug lands, it tucks its transparent flying wings safely under its spotted red elytra shells."
+  },
+  {
+    "question": "Why do birds oil and zip their feathers together with their beaks during 'preening'?",
+    "option1": "To keep feathers clean, waterproof, and smooth for flight",
+    "option2": "To paint stripes on wings",
+    "option3": "To pull out all their feathers",
+    "option4": "To sharpen feathers into claws",
+    "ans": 1,
+    "definition": "Birds squeeze waterproofing oil from a gland near their tail and hook tiny feather barbules together like Velcro."
+  },
+  {
+    "question": "What is the primary diet of the emu?",
+    "option1": "Mice, voles, and shrews",
+    "option2": "Small fish and marine crustaceans",
+    "option3": "Fish, krill, and squid",
+    "option4": "Plants, seeds, and insects",
+    "ans": 4,
+    "definition": "The emu mainly feeds on plants, seeds, and insects."
+  },
+  {
+    "question": "What is the difference between 'precocial' chicks (like ducklings) and 'altricial' chicks (like baby robins)?",
+    "option1": "They lay square eggs",
+    "option2": "Robins hatch with full adult flight feathers",
+    "option3": "Ducklings hatch fuzzy with eyes open ready to walk and swim; baby robins hatch blind, naked, and helpless in nests",
+    "option4": "Ducklings hatch underwater",
+    "ans": 3,
+    "definition": "Ground-nesting birds like ducks and chickens need chicks able to follow mom quickly away from predators!"
+  },
+  {
+    "question": "Which long-legged wading bird folds its neck into an S-shape in flight and spears fish like a statue?",
+    "option1": "Great blue heron",
+    "option2": "Ostrich",
+    "option3": "Penguin",
+    "option4": "Hummingbird",
+    "ans": 1,
+    "definition": "Herons stand perfectly still in shallow water before jabbing their dagger-like beaks lightning-fast at passing fish."
+  },
+  {
+    "question": "Why do pigeons bob their heads forward and backward as they walk along sidewalks?",
+    "option1": "To keep their eyes steady on one spot while their body catches up, giving clear vision",
+    "option2": "Because they are dancing to music",
+    "option3": "To listen for earthworms",
+    "option4": "To balance heavy beaks",
+    "ans": 1,
+    "definition": "A pigeon's head actually holds completely still between quick forward snaps so the world doesn't blur!"
+  },
+  {
+    "question": "Which plant MUST monarch butterfly caterpillars eat so they grow and taste bad to birds?",
+    "option1": "Oak acorns",
+    "option2": "Pine needles",
+    "option3": "Cactus",
+    "option4": "Milkweed",
+    "ans": 4,
+    "definition": "Milkweed leaves contain natural bitter chemicals that stay in the monarch's body, warning birds not to eat them."
+  },
+  {
+    "question": "Which huge raptor builds enormous stick nests called eyries that can weigh more than a car after years of repairs?",
+    "option1": "Robin",
+    "option2": "Bald eagle",
+    "option3": "Wren",
+    "option4": "Hummingbird",
+    "ans": 2,
+    "definition": "Eagles return to the same treetop eyrie year after year, adding fresh branches each season."
+  },
+  {
+    "question": "What is 'brood parasitism' practiced by cuckoos and brown-headed cowbirds?",
+    "option1": "Sharing food between friendly flocks",
+    "option2": "Migrating on airplanes",
+    "option3": "Laying an egg in another bird's nest so the other bird raises the chick",
+    "option4": "Stealing twigs to build bigger nests",
+    "ans": 3,
+    "definition": "Cowbird chicks hatch fast and beg loudly, tricking host warblers or sparrows into feeding them!"
+  },
+  {
+    "question": "What is the primary diet of the periodical cicada?",
+    "option1": "Medium-sized birds caught mid-air",
+    "option2": "Plant xylem sap",
+    "option3": "Plants, seeds, and insects",
+    "option4": "Fish, krill, and squid",
+    "ans": 2,
+    "definition": "The periodical cicada mainly feeds on plant xylem sap."
+  },
+  {
+    "question": "What is the primary diet of the bumblebee?",
+    "option1": "Earthworms and soil insects",
+    "option2": "Mulberry leaves (caterpillar)",
+    "option3": "Flower nectar and pollen",
+    "option4": "Fallen rainforest fruits",
+    "ans": 3,
+    "definition": "The bumblebee mainly feeds on flower nectar and pollen."
+  },
+  {
+    "question": "How do flamingos get their bright pink or orange feather color?",
+    "option1": "From natural pigments in the shrimp and algae they eat",
+    "option2": "They are born bright pink",
+    "option3": "From sunbathing in red clay",
+    "option4": "From drinking strawberry juice",
+    "ans": 1,
+    "definition": "Flamingo chicks hatch gray or white and gradually turn pink from carotenoid pigments in their aquatic diet!"
+  },
+  {
+    "question": "Which insect hides in plain sight by looking almost identical to a brown twig or green leaf?",
+    "option1": "Bumblebee",
+    "option2": "Firefly",
+    "option3": "Housefly",
+    "option4": "Stick insect (walking stick)",
+    "ans": 4,
+    "definition": "Camouflage lets stick insects sway gently in the breeze like real twigs so hungry birds overlook them."
+  },
+  {
+    "question": "Which graceful white waterbird raises its wings into an arch over its back while swimming—and was featured in 'The Ugly Duckling'?",
+    "option1": "Ostrich",
+    "option2": "Flamingo",
+    "option3": "Pelican",
+    "option4": "Mute swan",
+    "ans": 4,
+    "definition": "Swans stay devoted to their nests and hiss fiercely if predators come near their fluffy gray cygnets!"
+  },
+  {
+    "question": "Which insect undergoes complete metamorphosis inside a silk cocoon spun around its pupa?",
+    "option1": "Grasshopper",
+    "option2": "Praying mantis",
+    "option3": "Silkworm moth (Bombyx mori)",
+    "option4": "Dragonfly",
+    "ans": 3,
+    "definition": "Humans have raised silkworm moths for thousands of years to unwind their fine, shimmering cocoon threads into silk fabric!"
+  },
+  {
+    "question": "How do migrating birds find their way across continents and oceans?",
+    "option1": "By following highways",
+    "option2": "By asking squirrels",
+    "option3": "By smelling flowers 1,000 km away",
+    "option4": "By using the Sun, stars, landmarks, and Earth's magnetic field",
+    "ans": 4,
+    "definition": "Birds combine star compasses, coastlines, and tiny magnetic sensors in their eyes or beaks to navigate."
+  },
+  {
+    "question": "Where would you most likely spot a wild arctic tern?",
+    "option1": "Arctic summer to Antarctic summer",
+    "option2": "New Zealand forests",
+    "option3": "Hives near meadows, orchards, and gardens",
+    "option4": "Tree trunks and orchards",
+    "ans": 1,
+    "definition": "You can typically find a wild arctic tern in arctic summer to antarctic summer."
+  },
+  {
+    "question": "Why do male birds like cardinals and peacocks often have brighter colors than females?",
+    "option1": "Females fly only at night",
+    "option2": "Males wash in paint",
+    "option3": "Females don't eat colorful food",
+    "option4": "Bright colors attract mates, while duller brown females stay camouflaged on the nest",
+    "ans": 4,
+    "definition": "Camouflaged females stay hidden while sitting on eggs, whereas bright males advertise health and strength."
+  },
+  {
+    "question": "Which clever urban bird in Japan learned to drop hard walnuts onto busy crosswalks so passing cars crack them open?",
+    "option1": "Hummingbird",
+    "option2": "Flamingo",
+    "option3": "Penguin",
+    "option4": "Crow (carrion crow)",
+    "ans": 4,
+    "definition": "Crows even wait patiently for the red pedestrian walk signal to collect the cracked nuts safely!"
+  },
+  {
+    "question": "Why does a flamingo often stand balanced comfortably on just ONE leg while sleeping?",
+    "option1": "So fish won't bite both feet",
+    "option2": "To listen for whales",
+    "option3": "Because the other leg fell off",
+    "option4": "Tucking one leg into warm feathers saves body heat and takes zero muscular effort thanks to locking leg joints",
+    "ans": 4,
+    "definition": "Flamingos actually sway less when balanced on one leg than on two!"
+  },
+  {
+    "question": "Since birds have no teeth, which muscular organ inside them grinds up hard seeds and nuts?",
+    "option1": "Tongue",
+    "option2": "Stomach acid only",
+    "option3": "Gizzard",
+    "option4": "Lung",
+    "ans": 3,
+    "definition": "Many seed-eating birds swallow tiny grit pebbles that help their thick muscular gizzard mash food like a millstone."
+  },
+  {
+    "question": "What tiny hard bump on a hatching chick's beak helps it crack open its eggshell from the inside?",
+    "option1": "A stinger",
+    "option2": "An egg tooth",
+    "option3": "A talon",
+    "option4": "A tusk",
+    "ans": 2,
+    "definition": "Shortly after the chick hatches safely out of its shell, the temporary egg tooth drops off!"
+  },
+  {
+    "question": "Which bird runs straight up AND headfirst DOWN tree trunks looking for hidden bark insects?",
+    "option1": "Pelican",
+    "option2": "White-breasted nuthatch",
+    "option3": "Ostrich",
+    "option4": "Woodpecker",
+    "ans": 2,
+    "definition": "Unlike woodpeckers that brace with stiff tails going upward only, nuthatches walk effortlessly headfirst down bark!"
+  },
+  {
+    "question": "What is the primary diet of the stick insect?",
+    "option1": "Fallen rainforest fruits",
+    "option2": "Tree and shrub leaves",
+    "option3": "Earthworms and soil insects",
+    "option4": "Caterpillars (for larvae) and nectar (adults)",
+    "ans": 2,
+    "definition": "The stick insect mainly feeds on tree and shrub leaves."
+  },
+  {
+    "question": "Where would you most likely spot a wild ostrich?",
+    "option1": "Central and South American rainforests",
+    "option2": "African savanna",
+    "option3": "Tree trunks and orchards",
+    "option4": "Hives near meadows, orchards, and gardens",
+    "ans": 2,
+    "definition": "You can typically find a wild ostrich in african savanna."
+  },
+  {
+    "question": "Why do baby ducklings follow the very first moving bird—or even person—they see right after hatching?",
+    "option1": "To learn how to count",
+    "option2": "Because ducklings have bad eyesight",
+    "option3": "Because grass tastes salty",
+    "option4": "Imprinting—an automatic survival instinct keeping chicks safely near their mother",
+    "ans": 4,
+    "definition": "Scientist Konrad Lorenz famously had graylag goslings imprint on him and follow him everywhere in boots!"
+  },
+  {
+    "question": "What is 'swarming' when half a honeybee colony flies off together in spring with the old queen?",
+    "option1": "Bees turning into wasps",
+    "option2": "A healthy hive splitting in two to start a brand-new colony elsewhere",
+    "option3": "Bees attacking every flower",
+    "option4": "Bees migrating south like birds",
+    "ans": 2,
+    "definition": "Swarming bees resting in a temporary tree cluster are actually usually calm while scouts search for a cozy hollow tree!"
+  },
+  {
+    "question": "Why does a mosquito make that annoying high-pitched whine near your ear?",
+    "option1": "It is the fast buzzing sound of its wings flapping hundreds of times per second",
+    "option2": "It blows through a tiny whistle",
+    "option3": "It rubs two pebbles together",
+    "option4": "It sings out of its mouth",
+    "ans": 1,
+    "definition": "A female mosquito flaps her two wings around 400 to 600 times every single second!"
+  },
+  {
+    "question": "Which insect is famous for carrying pollen on fuzzy leg baskets called 'pollen baskets' (corbiculae)?",
+    "option1": "Dragonfly",
+    "option2": "Mosquito",
+    "option3": "Honeybee (and bumblebee)",
+    "option4": "Cockroach",
+    "ans": 3,
+    "definition": "Look closely at a busy honeybee's hind legs and you'll often spot bright yellow or orange balls of packed pollen!"
+  },
+  {
+    "question": "Where would you most likely spot a wild firefly?",
+    "option1": "Fields, meadows, and yards",
+    "option2": "Damp meadows and forest edges at dusk",
+    "option3": "Hives near meadows, orchards, and gardens",
+    "option4": "Arctic summer to Antarctic summer",
+    "ans": 2,
+    "definition": "You can typically find a wild firefly in damp meadows and forest edges at dusk."
+  },
+  {
+    "question": "What is the primary diet of the firefly?",
+    "option1": "Snails and slugs (larva); nectar or other fireflies (some adults)",
+    "option2": "Caterpillars (for larvae) and nectar (adults)",
+    "option3": "Fish and waterfowl",
+    "option4": "Brine shrimp and blue-green algae",
+    "ans": 1,
+    "definition": "The firefly mainly feeds on snails and slugs (larva); nectar or other fireflies (some adults)."
+  },
+  {
+    "question": "Which colorful Australian flightless bird wears a tall helmet-like crest called a casque on its head?",
+    "option1": "Cassowary",
+    "option2": "Peacock",
+    "option3": "Flamingo",
+    "option4": "Penguin",
+    "ans": 1,
+    "definition": "The rainforest cassowary uses its tough casque to push through thick brush and has a sharp dagger-like inner claw."
+  },
+  {
+    "question": "Which desert bird runs rapidly along roads on long legs, eats rattlesnakes and lizards, and rarely flies?",
+    "option1": "Albatross",
+    "option2": "Arctic tern",
+    "option3": "Greater roadrunner",
+    "option4": "Penguin",
+    "ans": 3,
+    "definition": "Famous from cartoons, real roadrunners sprint up to 32 km/h and kill venomous snakes by whacking them on rocks!"
+  },
+  {
+    "question": "How do hummingbirds survive freezing chilly nights without starving despite their racing heartbeats?",
+    "option1": "They enter a mini-hibernation state called torpor, slowing their heartbeat and cooling down",
+    "option2": "They knit spiderweb blankets",
+    "option3": "They burrow underground like worms",
+    "option4": "They fly to Mars nightly",
+    "ans": 1,
+    "definition": "Torpor lets tiny hummingbirds save massive energy until warm morning sun wakes them back up!"
+  },
+  {
+    "question": "Why are dead standing tree trunks ('snags') in forests actually super important for birds and insects?",
+    "option1": "Dead trees block rain forever",
+    "option2": "They turn into volcanoes",
+    "option3": "They keep owls away",
+    "option4": "Woodpeckers carve nest holes in soft dead wood, and beetles feeding there feed whole forest bird families",
+    "ans": 4,
+    "definition": "Later, chickadees, bluebirds, owls, and flying squirrels move into abandoned woodpecker cavities!"
+  },
+  {
+    "question": "Why do ostriches have only two toes on each foot instead of three or four like most birds?",
+    "option1": "They climb tree branches",
+    "option2": "They swim across rivers",
+    "option3": "They lost toes in ice",
+    "option4": "Two sturdy toes act like built-in running spikes for high speed",
+    "ans": 4,
+    "definition": "Ostriches can sprint up to 70 km/h across African savannas on powerful two-toed legs."
+  },
+  {
+    "question": "About how far around can an owl rotate its head without turning its body?",
+    "option1": "90 degrees maximum",
+    "option2": "Only 20 degrees",
+    "option3": "About 270 degrees (three-quarters of a full circle)",
+    "option4": "360 degrees endlessly",
+    "ans": 3,
+    "definition": "Because owls have huge tube-shaped eyes fixed in place, extra neck bones let them swivel their heads 270 degrees either way!"
+  },
+  {
+    "question": "What is the primary diet of the common raven?",
+    "option1": "Fallen rainforest fruits",
+    "option2": "Omnivore (carrion, insects, berries, eggs)",
+    "option3": "Snails and slugs (larva); nectar or other fireflies (some adults)",
+    "option4": "Small fish and marine crustaceans",
+    "ans": 2,
+    "definition": "The common raven mainly feeds on omnivore (carrion, insects, berries, eggs)."
+  },
+  {
+    "question": "Where would you most likely spot a wild cassowary?",
+    "option1": "Mature forests in North America",
+    "option2": "Ponds, streams, and marshes",
+    "option3": "New Guinea and Australian rainforests",
+    "option4": "Damp meadows and forest edges at dusk",
+    "ans": 3,
+    "definition": "You can typically find a wild cassowary in new guinea and australian rainforests."
+  },
+  {
+    "question": "Are centipedes and millipedes insects?",
+    "option1": "Yes, they are wingless beetles",
+    "option2": "No, they are myriapods with many legs and body segments",
+    "option3": "No, they are reptiles",
+    "option4": "Yes, they are baby butterflies",
+    "ans": 2,
+    "definition": "Centipedes and millipedes have dozens or hundreds of legs—way more than an insect's six!"
+  },
+  {
+    "question": "What is the primary diet of the flamingo?",
+    "option1": "Leaves as caterpillar (adults do not eat)",
+    "option2": "Flies, crickets, moths, and beetles",
+    "option3": "Brine shrimp and blue-green algae",
+    "option4": "Carpenter ants and wood-boring beetles",
+    "ans": 3,
+    "definition": "The flamingo mainly feeds on brine shrimp and blue-green algae."
+  },
+  {
+    "question": "What kind of bird is a raptor (bird of prey)?",
+    "option1": "A swimming penguin",
+    "option2": "A flightless grazing bird",
+    "option3": "A tiny nectar sipper",
+    "option4": "A sharp-taloned, hook-beaked hunting bird like an eagle, hawk, owl, or falcon",
+    "ans": 4,
+    "definition": "Raptors have keen eyesight, strong grasping feet with curved talons, and hooked beaks for tearing meat."
+  },
+  {
+    "question": "Why do moths often spiral endlessly around bright porch lights at night?",
+    "option1": "Moths freeze in darkness",
+    "option2": "Artificial lights confuse their ancient navigation habit of tilting their backs toward the bright sky or Moon",
+    "option3": "Lights taste like nectar",
+    "option4": "Moths eat electric lightbulbs",
+    "ans": 2,
+    "definition": "Turning off unneeded outdoor lights helps nocturnal moths pollinate night-blooming flowers safely!"
+  },
+  {
+    "question": "How can you easily tell a butterfly apart from most moths by looking at their antennae?",
+    "option1": "Butterflies have thin antennae with little knobs at the tips; moths often have feathery antennae",
+    "option2": "Butterflies have square antennae",
+    "option3": "Butterflies have 4 antennae",
+    "option4": "Moths have no antennae",
+    "ans": 1,
+    "definition": "Clubbed tips on thin antennae are a classic butterfly clue, while many moths sport comb-like or feathery antennae for smelling mates at night."
+  },
+  {
+    "question": "How do honeybees turn watery flower nectar into thick, long-lasting honey?",
+    "option1": "They freeze it in snow",
+    "option2": "They bake it in sunlight",
+    "option3": "They mix it with tree dirt",
+    "option4": "They pass it mouth-to-mouth adding enzymes and fan their wings to evaporate extra water",
+    "ans": 4,
+    "definition": "Bees seal ripened honey inside hexagonal beeswax cells, where it can stay fresh for years!"
+  },
+  {
+    "question": "How do hoverflies avoid getting eaten by birds even though hoverflies have NO stinger?",
+    "option1": "They fly underground",
+    "option2": "They mimic the yellow-and-black stripes of stinging wasps (Batesian mimicry)",
+    "option3": "They breathe fire",
+    "option4": "They turn invisible",
+    "ans": 2,
+    "definition": "Harmless hoverflies copy wasp outfits—and only have two wings instead of four like bees and wasps!"
+  },
+  {
+    "question": "What is the primary diet of the bald eagle?",
+    "option1": "Insects that fall onto the water surface",
+    "option2": "Fish and waterfowl",
+    "option3": "Small fish and marine crustaceans",
+    "option4": "Milkweed leaves (larva) and nectar (adult)",
+    "ans": 2,
+    "definition": "The bald eagle mainly feeds on fish and waterfowl."
+  },
+  {
+    "question": "What is the primary diet of the barn owl?",
+    "option1": "Mosquitoes, flies, and smaller insects",
+    "option2": "Seeds, plants, and insects",
+    "option3": "Mice, voles, and shrews",
+    "option4": "Fish and waterfowl",
+    "ans": 3,
+    "definition": "The barn owl mainly feeds on mice, voles, and shrews."
+  },
+  {
+    "question": "Which category best describes a ruby-throated hummingbird?",
+    "option1": "True bug (insect)",
+    "option2": "Coastal diving bird",
+    "option3": "Flightless bird",
+    "option4": "Nectar-feeding songbird/hoverer",
+    "ans": 4,
+    "definition": "A ruby-throated hummingbird is a nectar-feeding songbird/hoverer. Beats wings around 50 times a second and flies nonstop across the Gulf of Mexico."
+  },
+  {
+    "question": "Which part of an insect's body are all six legs and its wings attached to?",
+    "option1": "Abdomen",
+    "option2": "Antennae",
+    "option3": "Thorax",
+    "option4": "Head",
+    "ans": 3,
+    "definition": "The thorax is the strong middle muscle hub of an insect, holding all legs and any wings."
+  },
+  {
+    "question": "What are the three main body parts of every insect?",
+    "option1": "Roots, stem, and leaves",
+    "option2": "Head, thorax, and abdomen",
+    "option3": "Shell, tail, and flippers",
+    "option4": "Beak, wings, and claws",
+    "ans": 2,
+    "definition": "An insect's body is divided into three sections: the head (eyes and antennae), thorax (legs and wings), and abdomen (digestion and breathing)."
+  },
+  {
+    "question": "Which category best describes a praying mantis?",
+    "option1": "Forest climbing bird",
+    "option2": "Incomplete-metamorphosis insect",
+    "option3": "Nectar-feeding songbird/hoverer",
+    "option4": "Nocturnal raptor",
+    "ans": 2,
+    "definition": "A praying mantis is a incomplete-metamorphosis insect. Spined raptorial front legs and a triangular head that swivels 180 degrees."
+  },
+  {
+    "question": "Which category best describes a emperor penguin?",
+    "option1": "True bug / planthopper (insect)",
+    "option2": "Nectar-feeding songbird/hoverer",
+    "option3": "Forest climbing bird",
+    "option4": "Flightless swimming bird",
+    "ans": 4,
+    "definition": "A emperor penguin is a flightless swimming bird. Balances a single egg on its feet through freezing winter darkness."
+  },
+  {
+    "question": "Where does a dung beetle get its name from?",
+    "option1": "It eats only tree bark",
+    "option2": "It rolls and buries animal dung balls to feed itself and its larvae",
+    "option3": "It builds nests out of feathers",
+    "option4": "It lives inside coral shells",
+    "ans": 2,
+    "definition": "Dung beetles are vital nature recyclers—and some even navigate straight lines at night by looking at the Milky Way!"
+  },
+  {
+    "question": "Which African bird leads honey-loving mammals—and humans—straight to wild beehives by chattering and flying tree to tree?",
+    "option1": "Flamingo",
+    "option2": "Greater honeyguide",
+    "option3": "Penguin",
+    "option4": "Ostrich",
+    "ans": 2,
+    "definition": "After people or honey badgers open the hive for honey, the honeyguide feasts safely on leftover beeswax and grubs!"
+  },
+  {
+    "question": "Where would you most likely spot a wild orb-weaver spider?",
+    "option1": "Eastern North American deciduous forests",
+    "option2": "Lakes, rivers, and coasts of North America",
+    "option3": "Forests and shrubs",
+    "option4": "Gardens, woods, and bushes",
+    "ans": 4,
+    "definition": "You can typically find a wild orb-weaver spider in gardens, woods, and bushes."
+  },
+  {
+    "question": "Where are a cricket's 'ears' located?",
+    "option1": "On its front legs just below the knees",
+    "option2": "Under its wings",
+    "option3": "Behind its eyes",
+    "option4": "At the tip of its tail",
+    "ans": 1,
+    "definition": "Crickets listen for mates and bats through tiny eardrum membranes (tympana) right on their front legs!"
+  },
+  {
+    "question": "What are the two main types of feathers on a flying bird's body?",
+    "option1": "Silk ribbons and tree bark",
+    "option2": "Metal scales and wool hair",
+    "option3": "Plastic quills and sponge",
+    "option4": "Stiff outer flight/contour feathers and soft fluffy down feathers underneath",
+    "ans": 4,
+    "definition": "Soft down feathers trap warm air next to the bird's skin, while stiff interlocking contour feathers give sleek lift for flight!"
+  },
+  {
+    "question": "What are the three stages of INCOMPLETE metamorphosis in a grasshopper or dragonfly?",
+    "option1": "Egg, caterpillar, cocoon",
+    "option2": "Larva, pupa, adult",
+    "option3": "Seed, root, adult",
+    "option4": "Egg, nymph, adult",
+    "ans": 4,
+    "definition": "In incomplete metamorphosis, a young nymph looks like a smaller wingless version of the adult and grows wings after molting several times."
+  },
+  {
+    "question": "What is the primary diet of the spotted lanternfly?",
+    "option1": "Fish, frogs, and crayfish",
+    "option2": "Plant xylem sap",
+    "option3": "Caterpillars (for larvae) and nectar (adults)",
+    "option4": "Tree sap",
+    "ans": 4,
+    "definition": "The spotted lanternfly mainly feeds on tree sap."
+  },
+  {
+    "question": "How do swans, ducks, and geese paddle smoothly through cold lakes without getting frostbite?",
+    "option1": "They wear waterproof socks",
+    "option2": "They never touch water",
+    "option3": "Webbed feet push water like oars, and special blood vessels warm returning blood",
+    "option4": "They boil the pond first",
+    "ans": 3,
+    "definition": "Countercurrent heat exchange in duck legs warms cold blood coming up from webbed feet before it reaches their body."
+  },
+  {
+    "question": "Which category best describes a kiwi?",
+    "option1": "Migratory seabird",
+    "option2": "Flightless bird",
+    "option3": "Complete-metamorphosis insect",
+    "option4": "Forest climbing bird",
+    "ans": 2,
+    "definition": "A kiwi is a flightless bird. Nocturnal bird with nostrils at the tip of its long bill."
+  },
+  {
+    "question": "Where would you most likely spot a wild bald eagle?",
+    "option1": "Meadows across North America to Mexican fir forests",
+    "option2": "Fields, meadows, and yards",
+    "option3": "Lakes, rivers, and coasts of North America",
+    "option4": "African savanna",
+    "ans": 3,
+    "definition": "You can typically find a wild bald eagle in lakes, rivers, and coasts of north america."
+  },
+  {
+    "question": "Which category best describes a barn owl?",
+    "option1": "True bug / planthopper (insect)",
+    "option2": "Nocturnal raptor",
+    "option3": "True bug (insect)",
+    "option4": "Flightless bird",
+    "ans": 2,
+    "definition": "A barn owl is a nocturnal raptor. Heart-shaped white facial disk that funnels faint mouse rustles to its ears."
+  },
+  {
+    "question": "Which category best describes a ladybug?",
+    "option1": "Beetle (insect)",
+    "option2": "Wading bird",
+    "option3": "True bug / planthopper (insect)",
+    "option4": "Migratory seabird",
+    "ans": 1,
+    "definition": "A ladybug is a beetle (insect). Bright spotted dome-shaped wing covers and huge appetite for garden pests."
+  },
+  {
+    "question": "Which bird is the ONLY bird known to fly backward as well as hover upside-down briefly?",
+    "option1": "Hummingbird",
+    "option2": "Pelican",
+    "option3": "Eagle",
+    "option4": "Ostrich",
+    "ans": 1,
+    "definition": "Hummingbirds beat their wings in a fast figure-eight pattern dozens of times per second, allowing incredible flight control."
+  },
+  {
+    "question": "Which category best describes a common raven?",
+    "option1": "Corvid songbird",
+    "option2": "Arachnid (NOT an insect)",
+    "option3": "Nectar-feeding songbird/hoverer",
+    "option4": "Coastal diving bird",
+    "ans": 1,
+    "definition": "A common raven is a corvid songbird. Smart all-black bird known for problem-solving and deep croaking calls."
+  },
+  {
+    "question": "Which group of animals has feathers, hollow lightweight bones, beaks without teeth, and lays hard-shelled eggs?",
+    "option1": "Frogs",
+    "option2": "Insects",
+    "option3": "Bats",
+    "option4": "Birds",
+    "ans": 4,
+    "definition": "Feathers are unique to birds! No other living animal on Earth grows feathers."
+  },
+  {
+    "question": "What is the primary diet of the pileated woodpecker?",
+    "option1": "Insects that fall onto the water surface",
+    "option2": "Earthworms and soil insects",
+    "option3": "Carpenter ants and wood-boring beetles",
+    "option4": "Snails and slugs (larva); nectar or other fireflies (some adults)",
+    "ans": 3,
+    "definition": "The pileated woodpecker mainly feeds on carpenter ants and wood-boring beetles."
+  },
+  {
+    "question": "How does a baby chick inside a hard eggshell breathe air before hatching?",
+    "option1": "Oxygen passes through thousands of microscopic pores in the shell",
+    "option2": "The mother feeds it with a straw",
+    "option3": "It grows fish gills inside the egg",
+    "option4": "It holds its breath for weeks",
+    "ans": 1,
+    "definition": "Tiny pores let fresh oxygen seep in and carbon dioxide escape while keeping bacteria out!"
+  },
+  {
+    "question": "What is a bird's voice box—located deep in its chest where the windpipe splits to the lungs—called?",
+    "option1": "Larynx",
+    "option2": "Syrinx",
+    "option3": "Gizzard",
+    "option4": "Proboscis",
+    "ans": 2,
+    "definition": "Because the syrinx has two branching sides, some songbirds like thrushes can actually sing two different musical notes at the exact same time!"
+  },
+  {
+    "question": "Which jumping insect can leap dozens of times its own body length using spring-loaded back legs?",
+    "option1": "Snail",
+    "option2": "Butterfly",
+    "option3": "Grasshopper (or flea)",
+    "option4": "Earthworm",
+    "ans": 3,
+    "definition": "A special stretchy protein called resilin acts like a super-rubber band in grasshopper and flea legs!"
+  },
+  {
+    "question": "Which nocturnal bird hunts insects on the wing with a giant wide mouth and sleeps flattened lengthwise on tree branches?",
+    "option1": "Penguin",
+    "option2": "Nightjar (or potoo)",
+    "option3": "Swan",
+    "option4": "Flamingo",
+    "ans": 2,
+    "definition": "Nightjars have bark-colored feathers so perfect that predators walk right past them during the day!"
+  },
+  {
+    "question": "How do marching ants leave invisible trails for other ants to follow straight to food?",
+    "option1": "By shouting directions",
+    "option2": "With glowing footprints",
+    "option3": "With tiny pebbles",
+    "option4": "With scent chemicals called pheromones",
+    "ans": 4,
+    "definition": "Forager ants dab tiny drops of pheromone scents along the ground that guide nestmates right to the crumb!"
+  },
+  {
+    "question": "Which nocturnal owl species is tiny—barely as tall as a soda can—and nests inside giant desert saguaro cactus holes?",
+    "option1": "Great horned owl",
+    "option2": "Elf owl",
+    "option3": "Barn owl",
+    "option4": "Snowy owl",
+    "ans": 2,
+    "definition": "The elf owl hides inside abandoned woodpecker holes in tall desert cactuses during hot days and hunts moths and scorpions at night!"
+  },
+  {
+    "question": "Where would you most likely spot a wild field cricket?",
+    "option1": "Gardens, meadows, and farms",
+    "option2": "Fields, meadows, and yards",
+    "option3": "Grasslands, pastures, and savannas",
+    "option4": "Farms, grasslands, and old barns",
+    "ans": 2,
+    "definition": "You can typically find a wild field cricket in fields, meadows, and yards."
+  },
+  {
+    "question": "Which tiny insect lives on clean dogs or cats, has NO wings, and can jump over 100 times its own height?",
+    "option1": "Butterfly",
+    "option2": "Dragonfly",
+    "option3": "Flea",
+    "option4": "Stick insect",
+    "ans": 3,
+    "definition": "Flattened sideways like a coin, fleas slip easily between hairs and launch with springy resilin pads in their hind legs!"
+  },
+  {
+    "question": "Which category best describes a emu?",
+    "option1": "Wading bird",
+    "option2": "True bug (insect)",
+    "option3": "Flightless bird",
+    "option4": "Migratory seabird",
+    "ans": 3,
+    "definition": "A emu is a flightless bird. Second-tallest bird with shaggy brown feathers and three toes."
+  },
+  {
+    "question": "Why are swallows and purple martins welcomed by farmers and campgrounds?",
+    "option1": "They swoop acrobatically through the sky catching hundreds of mosquitoes and flying bugs daily",
+    "option2": "They scare away clouds",
+    "option3": "They plant corn seeds",
+    "option4": "They plow farm fields",
+    "ans": 1,
+    "definition": "Insect-eating birds act as natural pest control from dawn to dusk!"
+  },
+  {
+    "question": "Which category best describes a firefly?",
+    "option1": "Forest climbing bird",
+    "option2": "Wading bird",
+    "option3": "True bug / planthopper (insect)",
+    "option4": "Beetle (insect)",
+    "ans": 4,
+    "definition": "A firefly is a beetle (insect). Flashes bioluminescent signals from its abdomen to find mates."
+  },
+  {
+    "question": "Which large dark flying insect looks a bit like a giant black bumblebee with a shiny hairless belly and drills round holes in porch wood?",
+    "option1": "Ladybug",
+    "option2": "Dragonfly",
+    "option3": "Carpenter bee",
+    "option4": "Monarch butterfly",
+    "ans": 3,
+    "definition": "Only female carpenter bees have stingers (and rarely use them); hovering males guard territories harmlessly!"
+  },
+  {
+    "question": "Where would you most likely spot a wild dragonfly?",
+    "option1": "Ponds, streams, and marshes",
+    "option2": "Central and South American rainforests",
+    "option3": "Marshes, ponds, and shorelines",
+    "option4": "Cooler meadows, gardens, and mountain slopes",
+    "ans": 1,
+    "definition": "You can typically find a wild dragonfly in ponds, streams, and marshes."
+  },
+  {
+    "question": "Which large dark forest woodpecker has a striking bright red crest and chisels rectangular holes looking for carpenter ants?",
+    "option1": "Kingfisher",
+    "option2": "Pileated woodpecker",
+    "option3": "Puffin",
+    "option4": "Kiwi",
+    "ans": 2,
+    "definition": "Pileated woodpeckers leave big oval or rectangular cavities in dead trees that owls and squirrels later reuse as homes!"
+  },
+  {
+    "question": "Where would you most likely spot a wild barn owl?",
+    "option1": "Antarctic sea ice and ocean",
+    "option2": "Eaves, shrubs, and woodland edges",
+    "option3": "New Guinea and Australian rainforests",
+    "option4": "Farms, grasslands, and old barns",
+    "ans": 4,
+    "definition": "You can typically find a wild barn owl in farms, grasslands, and old barns."
+  },
+  {
+    "question": "What is the hard outer shell that protects an insect's body called?",
+    "option1": "Backbone",
+    "option2": "Feather coat",
+    "option3": "Endoskeleton",
+    "option4": "Exoskeleton",
+    "ans": 4,
+    "definition": "Instead of internal bones like us, insects wear a tough outer skeleton made of chitin called an exoskeleton."
+  },
+  {
+    "question": "How do insects breathe air without lungs like ours?",
+    "option1": "Through gills on their wings",
+    "option2": "Through tiny breathing holes along their sides called spiracles",
+    "option3": "Through their beaks",
+    "option4": "Through their eyes",
+    "ans": 2,
+    "definition": "Air enters tiny openings called spiracles along an insect's abdomen and thorax and travels through branching air tubes."
+  },
+  {
+    "question": "Why shouldn't you touch a bright fuzzy 'saddleback' or 'puss' caterpillar even though it looks soft?",
+    "option1": "They weigh 50 kilograms",
+    "option2": "They turn into rocks if touched",
+    "option3": "They vanish into smoke",
+    "option4": "Hollow spines hidden inside the fuzz carry irritating stinging venom",
+    "ans": 4,
+    "definition": "Fuzzy stinging caterpillars warn birds and curious fingers with bright colors—look with your eyes, not your hands!"
+  },
+  {
+    "question": "Where would you most likely spot a wild toucan?",
+    "option1": "Eastern North American deciduous forests",
+    "option2": "Southeast Asian tropical forests",
+    "option3": "Central and South American rainforests",
+    "option4": "New Guinea and Australian rainforests",
+    "ans": 3,
+    "definition": "You can typically find a wild toucan in central and south american rainforests."
+  },
+  {
+    "question": "Which bright orange-and-black butterfly migrates thousands of kilometers from Canada and the USA to Mexico every autumn?",
+    "option1": "Luna moth",
+    "option2": "Atlas moth",
+    "option3": "Monarch butterfly",
+    "option4": "Painted lady",
+    "ans": 3,
+    "definition": "Monarch butterflies travel up to 4,800 kilometers south to overwinter together in warm mountain forests in Mexico!"
+  },
+  {
+    "question": "Which flightless bird from New Zealand has tiny hair-like feathers, nostrils at the tip of its long beak, and lays huge eggs?",
+    "option1": "Penguin",
+    "option2": "Toucan",
+    "option3": "Kiwi",
+    "option4": "Flamingo",
+    "ans": 3,
+    "definition": "The nocturnal kiwi sniffs out earthworms underground using nostrils right at the tip of its long bill."
+  },
+  {
+    "question": "Where would you most likely spot a wild paper wasp?",
+    "option1": "Gardens, shrubs, and grasslands",
+    "option2": "New Guinea and Australian rainforests",
+    "option3": "Eaves, shrubs, and woodland edges",
+    "option4": "Tree trunks and orchards",
+    "ans": 3,
+    "definition": "You can typically find a wild paper wasp in eaves, shrubs, and woodland edges."
+  },
+  {
+    "question": "Which giant moth from North America has pale lime-green wings with long swallowtail streamers—and adults have NO mouths?",
+    "option1": "Silkworm moth",
+    "option2": "Monarch butterfly",
+    "option3": "Luna moth",
+    "option4": "Honeybee",
+    "ans": 3,
+    "definition": "Adult luna moths live only about a week on fat stored as caterpillars, focusing purely on finding mates and laying eggs!"
+  },
+  {
+    "question": "Which category best describes a arctic tern?",
+    "option1": "Tropical forest bird",
+    "option2": "Complete-metamorphosis insect",
+    "option3": "Migratory seabird",
+    "option4": "Wading bird",
+    "ans": 3,
+    "definition": "A arctic tern is a migratory seabird. Completes the longest annual migration of any animal on Earth."
+  },
+  {
+    "question": "Which colorful African and Asian songbird does the weaverbird get its name from?",
+    "option1": "Carving caves in sandstone",
+    "option2": "Spinning spider silk webs",
+    "option3": "Weaving intricate hanging ball-shaped nests out of grass blades",
+    "option4": "Knitting wool sweaters",
+    "ans": 3,
+    "definition": "Male weaverbirds tie knots and weave tight grass baskets hanging from thorny branches to keep snakes away."
+  },
+  {
+    "question": "Where would you most likely spot a wild leafcutter ant?",
+    "option1": "Arctic summer to Antarctic summer",
+    "option2": "Cooler meadows, gardens, and mountain slopes",
+    "option3": "Damp meadows and forest edges at dusk",
+    "option4": "Central and South American tropical forests",
+    "ans": 4,
+    "definition": "You can typically find a wild leafcutter ant in central and south american tropical forests."
+  },
+  {
+    "question": "Which colorful songbird—a smart member of the crow family—sometimes imitates hawk calls to scare other birds away from feeders?",
+    "option1": "Blue jay",
+    "option2": "Barn owl",
+    "option3": "Kiwi",
+    "option4": "Pelican",
+    "ans": 1,
+    "definition": "Blue jays also bury thousands of acorns each autumn, helping plant new oak forests when forgotten acorns sprout!"
+  },
+  {
+    "question": "What is the coiled, straw-like mouthpart a butterfly uses to sip sweet flower nectar?",
+    "option1": "Spiracle",
+    "option2": "Proboscis",
+    "option3": "Mandible",
+    "option4": "Ovipositor",
+    "ans": 2,
+    "definition": "When not sipping nectar, a butterfly curls its flexible proboscis neatly underneath its head like a rolled party horn."
+  },
+  {
+    "question": "What helpful role do decomposers like carrion beetles and fly maggots play in forests?",
+    "option1": "They break down dead plants and animals and return nutrients to the soil",
+    "option2": "They freeze lakes in summer",
+    "option3": "They build tall mountains",
+    "option4": "They eat living oak trees down",
+    "ans": 1,
+    "definition": "Without insect decomposers recycling leaves and dead wood, forests would be buried under piles of debris!"
+  },
+  {
+    "question": "Which bird is the fastest animal on Earth when plunging in a high-speed hunting dive?",
+    "option1": "Ostrich",
+    "option2": "Peregrine falcon",
+    "option3": "Albatross",
+    "option4": "Cheetah",
+    "ans": 2,
+    "definition": "Diving after prey from high altitude, a peregrine falcon can top 320 km/h—faster than a Formula 1 race car!"
+  },
+  {
+    "question": "Why do geese and cranes often fly in a V-formation during long migrations?",
+    "option1": "Because only one goose knows how to steer",
+    "option2": "To block out sunlight",
+    "option3": "Each bird rides the rising swirl of air off the wingtip ahead, saving energy",
+    "option4": "So they can spell their names",
+    "ans": 3,
+    "definition": "Flying in a V cuts wind resistance for everyone behind the leader, and birds take turns at the tiring front spot!"
+  },
+  {
+    "question": "What is the primary diet of the kiwi?",
+    "option1": "Flower nectar and tiny insects",
+    "option2": "Fish and waterfowl",
+    "option3": "Earthworms and soil insects",
+    "option4": "Mulberry leaves (caterpillar)",
+    "ans": 3,
+    "definition": "The kiwi mainly feeds on earthworms and soil insects."
+  },
+  {
+    "question": "What is the primary diet of the orb-weaver spider?",
+    "option1": "Plants, seeds, and insects",
+    "option2": "Insects that fall onto the water surface",
+    "option3": "Flies, moths, and other trapped insects",
+    "option4": "Plant xylem sap",
+    "ans": 3,
+    "definition": "The orb-weaver spider mainly feeds on flies, moths, and other trapped insects."
+  },
+  {
+    "question": "Where would you most likely spot a wild kiwi?",
+    "option1": "Gardens, shrubs, and grasslands",
+    "option2": "Farms, grasslands, and old barns",
+    "option3": "Lakes, rivers, and coasts of North America",
+    "option4": "New Zealand forests",
+    "ans": 4,
+    "definition": "You can typically find a wild kiwi in new zealand forests."
+  },
+  {
+    "question": "Which tiny parasitic wasp is harmless to humans and helps organic farmers by laying eggs inside plant-eating caterpillars?",
+    "option1": "Braconid wasp (parasitoid wasp)",
+    "option2": "Hornet",
+    "option3": "Yellowjacket",
+    "option4": "Carpenter bee",
+    "ans": 1,
+    "definition": "Thousands of tiny stingless parasitoid wasps protect gardens naturally by keeping hornworms and aphids in check!"
+  },
+  {
+    "question": "How do honeybees tell their hive-mates the exact direction and distance to a patch of flowers?",
+    "option1": "By singing loudly",
+    "option2": "By doing a special 'waggle dance'",
+    "option3": "By painting maps with pollen",
+    "option4": "By clapping their legs",
+    "ans": 2,
+    "definition": "Scout honeybees perform a figure-eight waggle dance inside the hive that points toward the flowers relative to the Sun!"
+  },
+  {
+    "question": "Which category best describes a orb-weaver spider?",
+    "option1": "True bug / planthopper (insect)",
+    "option2": "Arachnid (NOT an insect)",
+    "option3": "Coastal diving bird",
+    "option4": "Forest climbing bird",
+    "ans": 2,
+    "definition": "A orb-weaver spider is a arachnid (not an insect). Eight-legged silk artist that spins classic wheel-shaped spiral webs."
+  },
+  {
+    "question": "What is the glowing chemical reaction inside a firefly's abdomen used for?",
+    "option1": "Cooking flower nectar",
+    "option2": "Seeing inside deep ocean caves",
+    "option3": "Attracting mates and warning predators they taste bad",
+    "option4": "Melting tree bark",
+    "ans": 3,
+    "definition": "Fireflies flash specific light patterns at dusk using luciferin to signal potential mates of the same species."
+  },
+  {
+    "question": "How many pairs of wings do true flies (like houseflies and mosquitoes) have?",
+    "option1": "Three pairs (6 wings)",
+    "option2": "Two pairs (4 wings)",
+    "option3": "One pair (2 wings)",
+    "option4": "Zero wings",
+    "ans": 3,
+    "definition": "True flies have just one pair of wings plus tiny spinning knobs called halteres behind them that act like gyroscopes for balance."
+  },
+  {
+    "question": "Where would you most likely spot a wild emu?",
+    "option1": "Australian bushland and plains",
+    "option2": "New Guinea and Australian rainforests",
+    "option3": "Tree trunks and orchards",
+    "option4": "Fields, meadows, and yards",
+    "ans": 1,
+    "definition": "You can typically find a wild emu in australian bushland and plains."
+  },
+  {
+    "question": "Where would you most likely spot a wild peregrine falcon?",
+    "option1": "Cliffs and city skyscrapers worldwide",
+    "option2": "Mature forests in North America",
+    "option3": "Central and South American rainforests",
+    "option4": "Warm ocean coasts",
+    "ans": 1,
+    "definition": "You can typically find a wild peregrine falcon in cliffs and city skyscrapers worldwide."
+  },
+  {
+    "question": "Which bird hovers briefly like a helicopter over meadows scanning for mice before diving?",
+    "option1": "Flamingo",
+    "option2": "Penguin",
+    "option3": "American kestrel (or hovering kite)",
+    "option4": "Kiwi",
+    "ans": 3,
+    "definition": "The American kestrel is North America's smallest falcon and can see ultraviolet mouse trails in grass!"
+  },
+  {
+    "question": "Which insect pest can form massive migrating swarms across dry regions that devour whole fields of green crops?",
+    "option1": "Firefly",
+    "option2": "Ladybug",
+    "option3": "Monarch butterfly",
+    "option4": "Locust (swarming grasshopper)",
+    "ans": 4,
+    "definition": "Normally solitary grasshoppers transform color and behavior into traveling locust swarms when crowded after rains!"
+  },
+  {
+    "question": "Which order of insects is the largest animal group on Earth—making up about a quarter of all known animal species?",
+    "option1": "Beetles (Coleoptera)",
+    "option2": "Butterflies",
+    "option3": "Dragonflies",
+    "option4": "Fleas",
+    "ans": 1,
+    "definition": "With over 350,000 known species, beetles have hard front wing covers called elytra that protect delicate flying wings underneath."
+  },
+  {
+    "question": "Who are the three types of bees living inside a honeybee colony?",
+    "option1": "Ten kings and two queens",
+    "option2": "Worker ants and spiders",
+    "option3": "Only flying caterpillars",
+    "option4": "One queen, thousands of female workers, and male drones",
+    "ans": 4,
+    "definition": "The queen lays eggs, female worker bees gather nectar, clean, guard, and nurse babies, and drones mate with new queens."
+  },
+  {
+    "question": "Which small insect can lift massive loads of leaves, farm fungus, and live in organized colonies with a queen?",
+    "option1": "Butterfly",
+    "option2": "Dragonfly",
+    "option3": "Ant",
+    "option4": "Cricket",
+    "ans": 3,
+    "definition": "Ants are social insects living in cooperative colonies with specialized roles for queens, workers, and soldiers."
+  },
+  {
+    "question": "Which category best describes a dung beetle?",
+    "option1": "Arachnid (NOT an insect)",
+    "option2": "Flightless bird",
+    "option3": "Beetle (insect)",
+    "option4": "Migratory seabird",
+    "ans": 3,
+    "definition": "A dung beetle is a beetle (insect). Rolls nutrient-rich dung balls into burrows and can steer by the Milky Way."
+  },
+  {
+    "question": "Which category best describes a paper wasp?",
+    "option1": "Social insect",
+    "option2": "Complete-metamorphosis insect",
+    "option3": "Corvid songbird",
+    "option4": "Incomplete-metamorphosis insect",
+    "ans": 1,
+    "definition": "A paper wasp is a social insect. Chews weathered wood into papery hexagonal-celled nests."
+  },
+  {
+    "question": "Where would you most likely spot a wild ruby-throated hummingbird?",
+    "option1": "Salty lagoons and shallow lakes",
+    "option2": "Eastern North American gardens and woods",
+    "option3": "African savanna",
+    "option4": "Marshes, ponds, and shorelines",
+    "ans": 2,
+    "definition": "You can typically find a wild ruby-throated hummingbird in eastern north american gardens and woods."
+  },
+  {
+    "question": "Which butterfly gets the name 'Glasswing butterfly' from its amazing wings?",
+    "option1": "Its wings are mostly clear and see-through like glass, letting forest backgrounds shine right through",
+    "option2": "Its wings shatter like windows",
+    "option3": "It eats window putty",
+    "option4": "It lives inside greenhouses only",
+    "ans": 1,
+    "definition": "Anti-reflective microscopic bumps on Glasswing wings keep sunlight from glinting, making them nearly invisible!"
+  },
+  {
+    "question": "How can you tell a termite apart from a winged flying ant?",
+    "option1": "Termites have straight beaded antennae, thick waists, and four equal-sized wings",
+    "option2": "Termites have 8 legs and no wings",
+    "option3": "Ants have bright red feathers",
+    "option4": "Termites are 10 times bigger than crows",
+    "ans": 1,
+    "definition": "Flying ants have elbowed antennae, pinched thin waists, and front wings larger than hind wings!"
+  },
+  {
+    "question": "Which bright red North American songbird does NOT migrate south for winter, brightening snowy yards year-round?",
+    "option1": "Monarch butterfly",
+    "option2": "Arctic tern",
+    "option3": "Ruby-throated hummingbird",
+    "option4": "Northern cardinal",
+    "ans": 4,
+    "definition": "Thick cone-shaped beaks let cardinals crack sunflower seeds and winter berries all year long."
+  },
+  {
+    "question": "Which common backyard bird has a bright red belly and tugs earthworms from damp lawns?",
+    "option1": "American robin",
+    "option2": "Barn owl",
+    "option3": "Ostrich",
+    "option4": "Pelican",
+    "ans": 1,
+    "definition": "Robins tilt their heads to spot subtle wiggles of earthworms near the soil surface."
+  },
+  {
+    "question": "Which category best describes a atlas moth?",
+    "option1": "Coastal diving bird",
+    "option2": "Incomplete-metamorphosis insect",
+    "option3": "Complete-metamorphosis insect",
+    "option4": "Nocturnal raptor",
+    "ans": 3,
+    "definition": "A atlas moth is a complete-metamorphosis insect. Among the largest moths on Earth with wingtips resembling snake heads."
+  },
+  {
+    "question": "What is the primary diet of the water strider?",
+    "option1": "Flower nectar and pollen",
+    "option2": "Caterpillars (for larvae) and nectar (adults)",
+    "option3": "Insects that fall onto the water surface",
+    "option4": "Rotting wood (larva) and sweet fruit (adult)",
+    "ans": 3,
+    "definition": "The water strider mainly feeds on insects that fall onto the water surface."
+  },
+  {
+    "question": "Where would you most likely spot a wild stick insect?",
+    "option1": "Australian bushland and plains",
+    "option2": "Arctic summer to Antarctic summer",
+    "option3": "Forests and shrubs",
+    "option4": "African savanna",
+    "ans": 3,
+    "definition": "You can typically find a wild stick insect in forests and shrubs."
+  },
+  {
+    "question": "Which category best describes a honeybee?",
+    "option1": "Complete-metamorphosis insect",
+    "option2": "Bird of prey (raptor)",
+    "option3": "Social insect",
+    "option4": "Tropical forest bird",
+    "ans": 3,
+    "definition": "A honeybee is a social insect. Communicates flower locations with a waggle dance and stores honey in wax hexagons."
+  },
+  {
+    "question": "What is the primary diet of the monarch butterfly?",
+    "option1": "Milkweed leaves (larva) and nectar (adult)",
+    "option2": "Aphids and scale insects",
+    "option3": "Rotting wood (larva) and sweet fruit (adult)",
+    "option4": "Tree and shrub leaves",
+    "ans": 1,
+    "definition": "The monarch butterfly mainly feeds on milkweed leaves (larva) and nectar (adult)."
+  },
+  {
+    "question": "Why do owls fly almost completely silently compared to pigeons or ducks?",
+    "option1": "They coat feathers in water",
+    "option2": "Special combed edges and velvety fuzz on their wing feathers break up noisy air currents",
+    "option3": "They glide without wings",
+    "option4": "They fly only in outer space",
+    "ans": 2,
+    "definition": "Silent feathers let owls hear tiny mice scurrying under grass or snow without their own wings drowning out the sound."
+  },
+  {
+    "question": "How do 'weaver' ants build leafy nests high up in tropical trees without silk glands of their own?",
+    "option1": "They use spiderwebs stolen at night",
+    "option2": "Adult worker ants hold baby larvae like glue guns, squeezing silk threads to stitch leaves together",
+    "option3": "They melt mud with sunlight",
+    "option4": "They staple leaves with pine needles",
+    "ans": 2,
+    "definition": "Weaver ants form living bridges of linked bodies to pull neighboring tree leaves tight before stitching them!"
+  },
+  {
+    "question": "Where would you most likely spot a wild brown pelican?",
+    "option1": "Warm ocean coasts",
+    "option2": "Antarctic sea ice and ocean",
+    "option3": "Eastern North American deciduous forests",
+    "option4": "Gardens, shrubs, and grasslands",
+    "ans": 1,
+    "definition": "You can typically find a wild brown pelican in warm ocean coasts."
+  },
+  {
+    "question": "Which category best describes a brown pelican?",
+    "option1": "Flightless bird",
+    "option2": "Migratory seabird",
+    "option3": "Coastal diving bird",
+    "option4": "Complete-metamorphosis insect",
+    "ans": 3,
+    "definition": "A brown pelican is a coastal diving bird. Plunges from the sky to scoop fish into a giant stretchy throat pouch."
+  },
+  {
+    "question": "Where would you most likely spot a wild emperor penguin?",
+    "option1": "Central and South American rainforests",
+    "option2": "Antarctic sea ice and ocean",
+    "option3": "Marshes, ponds, and shorelines",
+    "option4": "Farms, grasslands, and old barns",
+    "ans": 2,
+    "definition": "You can typically find a wild emperor penguin in antarctic sea ice and ocean."
+  },
+  {
+    "question": "What is the primary diet of the great blue heron?",
+    "option1": "Fish, frogs, and crayfish",
+    "option2": "Tree sap",
+    "option3": "Fish and waterfowl",
+    "option4": "Tree and shrub leaves",
+    "ans": 1,
+    "definition": "The great blue heron mainly feeds on fish, frogs, and crayfish."
+  },
+  {
+    "question": "Why do birds sing most loudly around sunrise in spring—called the 'dawn chorus'?",
+    "option1": "To chase away rainclouds",
+    "option2": "Morning air is calm so songs carry far to defend territories and attract mates",
+    "option3": "Because night owls tell them to",
+    "option4": "To wake up sleeping trees",
+    "ans": 2,
+    "definition": "Cool still morning air carries crisp bird songs up to 20 times farther than windy afternoon air!"
+  },
+  {
+    "question": "What is the primary diet of the honeybee?",
+    "option1": "Schooling ocean fish",
+    "option2": "Carpenter ants and wood-boring beetles",
+    "option3": "Omnivore (carrion, insects, berries, eggs)",
+    "option4": "Flower nectar and pollen",
+    "ans": 4,
+    "definition": "The honeybee mainly feeds on flower nectar and pollen."
+  },
+  {
+    "question": "What are the four stages of COMPLETE metamorphosis in a butterfly, beetle, or bee?",
+    "option1": "Egg, tadpole, frog, bird",
+    "option2": "Egg, chick, teenager, adult",
+    "option3": "Egg, larva, pupa, adult",
+    "option4": "Seed, sprout, flower, fruit",
+    "ans": 3,
+    "definition": "In complete metamorphosis, a worm-like larva (such as a caterpillar) transforms completely inside a pupa into an adult."
+  },
+  {
+    "question": "Which bright black-and-yellow bee mimics a fluffy teddy bear and can fly in chilly mountain air where honeybees stay home?",
+    "option1": "Bumblebee",
+    "option2": "Fire ant",
+    "option3": "Yellowjacket",
+    "option4": "Paper wasp",
+    "ans": 1,
+    "definition": "Bumblebees shiver their flight muscles to warm up to takeoff temperature even on cool spring mornings!"
+  },
+  {
+    "question": "Where would you most likely spot a wild water strider?",
+    "option1": "Marshes, ponds, and shorelines",
+    "option2": "Eastern North American gardens and woods",
+    "option3": "Cooler meadows, gardens, and mountain slopes",
+    "option4": "Calm ponds and slow streams",
+    "ans": 4,
+    "definition": "You can typically find a wild water strider in calm ponds and slow streams."
+  },
+  {
+    "question": "Which tiny colorful songbird builds a neat hanging nest inside thorny bushes and is famous for hopping with its tail cocked straight up?",
+    "option1": "Penguin",
+    "option2": "Heron",
+    "option3": "Wren",
+    "option4": "Pelican",
+    "ans": 3,
+    "definition": "Despite being smaller than a tennis ball, wrens sing remarkably loud, bubbly songs!"
+  },
+  {
+    "question": "Which colorful rainforest bird has a huge, super-lightweight hollow beak filled with spongy bone?",
+    "option1": "Barn owl",
+    "option2": "Toucan",
+    "option3": "Woodpecker",
+    "option4": "Sparrow",
+    "ans": 2,
+    "definition": "A toucan's oversized beak helps it reach fruit on thin branches and also cools the bird down by releasing extra heat."
+  },
+  {
+    "question": "Which category best describes a hercules beetle?",
+    "option1": "Coastal diving bird",
+    "option2": "True bug (insect)",
+    "option3": "Incomplete-metamorphosis insect",
+    "option4": "Beetle (insect)",
+    "ans": 4,
+    "definition": "A hercules beetle is a beetle (insect). Long pincer-like horns on males that can lift huge weights relative to body size."
+  },
+  {
+    "question": "What is the primary diet of the toucan?",
+    "option1": "Plant xylem sap",
+    "option2": "Tropical fruit, insects, and small lizards",
+    "option3": "Schooling ocean fish",
+    "option4": "Fish, krill, and squid",
+    "ans": 2,
+    "definition": "The toucan mainly feeds on tropical fruit, insects, and small lizards."
+  },
+  {
+    "question": "Which category best describes a water strider?",
+    "option1": "True bug / planthopper (insect)",
+    "option2": "True bug (insect)",
+    "option3": "Flightless bird",
+    "option4": "Nocturnal raptor",
+    "ans": 2,
+    "definition": "A water strider is a true bug (insect). Water-repellent hairy legs let it skate atop surface tension."
+  },
+  {
+    "question": "Which bird builds tiny cup nests glued together with spider silk and soft plant fuzz?",
+    "option1": "Hummingbird",
+    "option2": "Pelican",
+    "option3": "Bald eagle",
+    "option4": "Ostrich",
+    "ans": 1,
+    "definition": "Spider silk lets a tiny hummingbird nest stretch as the two jellybean-sized chicks grow bigger!"
+  },
+  {
+    "question": "Where would you most likely spot a wild spotted lanternfly?",
+    "option1": "Tree trunks and orchards",
+    "option2": "Hives near meadows, orchards, and gardens",
+    "option3": "Southeast Asian tropical forests",
+    "option4": "Central and South American rainforests",
+    "ans": 1,
+    "definition": "You can typically find a wild spotted lanternfly in tree trunks and orchards."
+  },
+  {
+    "question": "What are the two feelers on top of an insect's head used for?",
+    "option1": "Flapping to fly",
+    "option2": "Chewing leaves",
+    "option3": "Smelling, tasting, and feeling vibrations",
+    "option4": "Shooting venom",
+    "ans": 3,
+    "definition": "Insect antennae act like super-sensitive noses and fingertips that detect scents, air currents, and touch."
+  },
+  {
+    "question": "What simple thing can kids put in a window to keep flying birds from accidentally crashing into shiny glass reflections?",
+    "option1": "Window decals, tape strips, or screens spaced close together on the outside",
+    "option2": "Loud sirens",
+    "option3": "Empty plastic bags",
+    "option4": "Extra shiny mirrors",
+    "ans": 1,
+    "definition": "Window decals break up confusing sky reflections so migrating songbirds steer safely around glass!"
+  },
+  {
+    "question": "Which category best describes a periodical cicada?",
+    "option1": "Incomplete-metamorphosis insect",
+    "option2": "Bird of prey (raptor)",
+    "option3": "Flightless swimming bird",
+    "option4": "Complete-metamorphosis insect",
+    "ans": 1,
+    "definition": "A periodical cicada is a incomplete-metamorphosis insect. Lives underground for 13 or 17 years before emerging to chorus loudly in trees."
+  },
+  {
+    "question": "Why do bumblebees vibrate their flight muscles rapidly inside tomato or blueberry flowers?",
+    "option1": "To dig underground nests",
+    "option2": "To shake loose stubborn pollen—called buzz pollination",
+    "option3": "To scare away earthworms",
+    "option4": "To warm up frozen rocks",
+    "ans": 2,
+    "definition": "Some flowers lock pollen inside tiny tubes until a bumblebee's buzz shakes it out in a cloud!"
+  },
+  {
+    "question": "Which huge beetle has massive horns used by males to wrestle rivals off tree branches?",
+    "option1": "Firefly",
+    "option2": "Ladybug",
+    "option3": "Hercules beetle (or rhinoceros beetle)",
+    "option4": "Flea",
+    "ans": 3,
+    "definition": "Rhinoceros and Hercules beetles are among the strongest animals on Earth for their size, lifting hundreds of times their weight."
+  },
+  {
+    "question": "Where would you most likely spot a wild monarch butterfly?",
+    "option1": "Eastern North American deciduous forests",
+    "option2": "Meadows across North America to Mexican fir forests",
+    "option3": "Marshes, ponds, and shorelines",
+    "option4": "Lakes, rivers, and coasts of North America",
+    "ans": 2,
+    "definition": "You can typically find a wild monarch butterfly in meadows across north america to mexican fir forests."
+  },
+  {
+    "question": "How do male peacocks attract mates?",
+    "option1": "By swimming underwater",
+    "option2": "By building mud castles",
+    "option3": "By singing like owls",
+    "option4": "By fanning out huge iridescent tail-covert feathers patterned with eyespots",
+    "ans": 4,
+    "definition": "Those gorgeous 'eyespots' shimmer because microscopic crystal structures reflect light—called structural color!"
+  },
+  {
+    "question": "Which insect is responsible for spreading deadly diseases like malaria by biting animals to nourish its eggs?",
+    "option1": "Ladybug",
+    "option2": "Monarch butterfly",
+    "option3": "Male honeybee",
+    "option4": "Female mosquito",
+    "ans": 4,
+    "definition": "Only female mosquitoes drink blood to get protein for eggs; male mosquitoes peacefully sip plant nectar."
+  },
+  {
+    "question": "How does a woodpecker drum rapidly on tree trunks without getting a headache?",
+    "option1": "It wears a helmet of mud",
+    "option2": "It has a rubber beak",
+    "option3": "A spongy skull, strong neck muscles, and a long tongue wrapping behind its brain cushion impacts",
+    "option4": "It only taps soft marshmallows",
+    "ans": 3,
+    "definition": "A woodpecker's extra-long hyoid tongue bone wraps all the way around the back of its skull like a natural seat belt!"
+  },
+  {
+    "question": "How many legs does every true adult insect have?",
+    "option1": "6 legs",
+    "option2": "4 legs",
+    "option3": "8 legs",
+    "option4": "10 legs",
+    "ans": 1,
+    "definition": "All adult insects have exactly 6 legs attached to their middle body section (the thorax)."
+  },
+  {
+    "question": "Which category best describes a spotted lanternfly?",
+    "option1": "Wading bird",
+    "option2": "Arachnid (NOT an insect)",
+    "option3": "True bug / planthopper (insect)",
+    "option4": "Migratory seabird",
+    "ans": 3,
+    "definition": "A spotted lanternfly is a true bug / planthopper (insect). Flashes bright red underwings when startled (invasive pest in some areas)."
+  },
+  {
+    "question": "What amazing thing do leafcutter ants actually do with the leaf pieces they carry underground?",
+    "option1": "They grow underground fungus gardens for food",
+    "option2": "They sew cozy blankets",
+    "option3": "They build paper airplanes",
+    "option4": "They burn them for heat",
+    "ans": 1,
+    "definition": "Leafcutter ants chew fresh leaves into pulp and farm special nutritious fungus inside their giant underground nests."
+  },
+  {
+    "question": "What is the primary diet of the praying mantis?",
+    "option1": "Flies, moths, and other trapped insects",
+    "option2": "Fish and waterfowl",
+    "option3": "Flies, crickets, moths, and beetles",
+    "option4": "Aphids and scale insects",
+    "ans": 3,
+    "definition": "The praying mantis mainly feeds on flies, crickets, moths, and beetles."
+  },
+  {
+    "question": "Which category best describes a field cricket?",
+    "option1": "Forest climbing bird",
+    "option2": "Wading bird",
+    "option3": "Arachnid (NOT an insect)",
+    "option4": "Incomplete-metamorphosis insect",
+    "ans": 4,
+    "definition": "A field cricket is a incomplete-metamorphosis insect. Rubs front wings together to chirp and hears through eardrums on its front legs."
+  },
+  {
+    "question": "Which flying insect has four wings that move independently, letting it hover and even fly backward?",
+    "option1": "Ant",
+    "option2": "Ladybug",
+    "option3": "Housefly",
+    "option4": "Dragonfly",
+    "ans": 4,
+    "definition": "Dragonflies are aerial acrobats that catch mosquitoes mid-air—even spending their young nymph stage underwater!"
+  },
+  {
+    "question": "What makes the 'goliath birdeater' tarantula NOT an insect even though it's as big as a dinner plate?",
+    "option1": "It is a tiny mammal",
+    "option2": "It is a spider (arachnid) with 8 legs and 2 body segments",
+    "option3": "It is a type of beetle",
+    "option4": "It is a flying bird",
+    "ans": 2,
+    "definition": "Tarantulas are large hairy spiders—arachnids with 8 legs, fangs, and spinnerets, not insects."
+  },
+  {
+    "question": "Which insect spends up to 13 or 17 years underground sucking tree sap before climbing up to sing loudly in summer?",
+    "option1": "Monarch butterfly",
+    "option2": "Honeybee",
+    "option3": "Periodical cicada",
+    "option4": "Ladybug",
+    "ans": 3,
+    "definition": "Periodical cicada nymphs wait silently underground for 13 or 17 years, then emerge by the millions and shed their shells on trees."
+  },
+  {
+    "question": "Which category best describes a peregrine falcon?",
+    "option1": "Wading bird",
+    "option2": "Complete-metamorphosis insect",
+    "option3": "Bird of prey (raptor)",
+    "option4": "Beetle (insect)",
+    "ans": 3,
+    "definition": "A peregrine falcon is a bird of prey (raptor). Fastest diving animal on Earth at over 320 km/h."
+  },
+  {
+    "question": "What is the primary diet of the silkworm moth?",
+    "option1": "Mulberry leaves (caterpillar)",
+    "option2": "Mice, voles, and shrews",
+    "option3": "Mosquitoes, flies, and smaller insects",
+    "option4": "Fallen rainforest fruits",
+    "ans": 1,
+    "definition": "The silkworm moth mainly feeds on mulberry leaves (caterpillar)."
+  },
+  {
+    "question": "Which insect walks right across the surface of ponds without sinking thanks to water-repellent hairs and surface tension?",
+    "option1": "Cicada",
+    "option2": "Honeybee",
+    "option3": "Water strider",
+    "option4": "Monarch caterpillar",
+    "ans": 3,
+    "definition": "Tiny waxy hairs on a water strider's long legs spread its weight so lightly it barely dents the water's skin!"
+  },
+  {
+    "question": "How do male crickets and grasshoppers make their familiar nighttime chirping sounds?",
+    "option1": "By tapping rocks with antennae",
+    "option2": "By rubbing their wings or legs together",
+    "option3": "By whistling through beaks",
+    "option4": "By blowing through a whistle",
+    "ans": 2,
+    "definition": "Crickets rub a ridged vein on one wing against a scraper on the other (stridulation) to sing!"
+  },
+  {
+    "question": "Why do turkey vultures have bald, featherless heads?",
+    "option1": "To stay clean when reaching inside messy carrion meals",
+    "option2": "Because feathers melt in sunlight",
+    "option3": "To swim faster",
+    "option4": "To hear worms underground",
+    "ans": 1,
+    "definition": "No head feathers means bacteria and scraps don't stick; sunlight also helps sterilize their clean skin!"
+  },
+  {
+    "question": "Which category best describes a ostrich?",
+    "option1": "Wading bird",
+    "option2": "Migratory seabird",
+    "option3": "Nocturnal raptor",
+    "option4": "Flightless bird",
+    "ans": 4,
+    "definition": "A ostrich is a flightless bird. Largest living bird, sprints up to 70 km/h on two-toed feet."
+  },
+  {
+    "question": "Which bird has the brightest blue feet—and dances lifting them high to show off to mates in the Galapagos Islands?",
+    "option1": "Blue-footed booby",
+    "option2": "Kiwi",
+    "option3": "Emperor penguin",
+    "option4": "Bald eagle",
+    "ans": 1,
+    "definition": "Healthy fish diets packed with carotenoids turn a blue-footed booby's webbed feet bright turquoise blue!"
+  },
+  {
+    "question": "Where would you most likely spot a wild ladybug?",
+    "option1": "Gardens, woods, and bushes",
+    "option2": "Southeast Asian tropical forests",
+    "option3": "Gardens, meadows, and farms",
+    "option4": "Grasslands, pastures, and savannas",
+    "ans": 3,
+    "definition": "You can typically find a wild ladybug in gardens, meadows, and farms."
+  },
+  {
+    "question": "How does a belted kingfisher catch small fish in clear streams?",
+    "option1": "It builds fishing nets",
+    "option2": "It uses poison talons",
+    "option3": "It hovers or perches, then plunges headfirst with eyes protected to snatch fish in its dagger bill",
+    "option4": "It sings fish ashore",
+    "ans": 3,
+    "definition": "Kingfishers close clear third eyelids (nictitating membranes) just before hitting the water!"
+  },
+  {
+    "question": "Why do many flying birds have hollow bones reinforced with criss-cross struts?",
+    "option1": "To sink underwater easily",
+    "option2": "To stay lightweight for flight while remaining strong",
+    "option3": "To play flute music",
+    "option4": "To store rainwater",
+    "ans": 2,
+    "definition": "Pneumatic hollow bones reduce body weight so birds need less energy to lift off and fly."
+  },
+  {
+    "question": "Which smart African parrot is famous for learning hundreds of English words and even answering questions about colors and shapes?",
+    "option1": "African grey parrot",
+    "option2": "Flamingo",
+    "option3": "Pelican",
+    "option4": "Ostrich",
+    "ans": 1,
+    "definition": "Famous African grey parrot Alex could count objects, name materials, and tell differences between colors and sizes!"
+  },
+  {
+    "question": "What is the primary diet of the hercules beetle?",
+    "option1": "Rotting wood (larva) and sweet fruit (adult)",
+    "option2": "Plant xylem sap",
+    "option3": "Seeds, plants, and insects",
+    "option4": "Carpenter ants and wood-boring beetles",
+    "ans": 1,
+    "definition": "The hercules beetle mainly feeds on rotting wood (larva) and sweet fruit (adult)."
+  },
+  {
+    "question": "What does a bird's beak shape tell us right away?",
+    "option1": "Which continent it hatched on",
+    "option2": "What color its eggs are",
+    "option3": "How old the bird is",
+    "option4": "What kind of food it is adapted to eat",
+    "ans": 4,
+    "definition": "Cone beaks crack seeds, hooked beaks tear meat, flat strainer bills scoop pond weeds, and needle bills sip nectar!"
+  },
+  {
+    "question": "Where would you most likely spot a wild hercules beetle?",
+    "option1": "Eastern North American gardens and woods",
+    "option2": "Central and South American rainforests",
+    "option3": "Tree trunks and orchards",
+    "option4": "Gardens, woods, and bushes",
+    "ans": 2,
+    "definition": "You can typically find a wild hercules beetle in central and south american rainforests."
+  },
+  {
+    "question": "Which large white owl hunts during Arctic summer daylight across snowy tundra?",
+    "option1": "Screech owl",
+    "option2": "Barn owl",
+    "option3": "Snowy owl",
+    "option4": "Elf owl",
+    "ans": 3,
+    "definition": "Thick feathers even cover a snowy owl's toes like warm white snowboots!"
+  },
+  {
+    "question": "Which category best describes a great blue heron?",
+    "option1": "Incomplete-metamorphosis insect",
+    "option2": "Flightless swimming bird",
+    "option3": "True bug (insect)",
+    "option4": "Wading bird",
+    "ans": 4,
+    "definition": "A great blue heron is a wading bird. Stands motionless in shallows before spearing fish with its long bill."
+  },
+  {
+    "question": "Which small bird dives straight into icy rushing mountain streams and walks underwater on the riverbed?",
+    "option1": "American dipper (water ouzel)",
+    "option2": "Peacock",
+    "option3": "Toucan",
+    "option4": "Flamingo",
+    "ans": 1,
+    "definition": "The plump dipper has waterproof plumage and flaps underwater to pluck aquatic insect larvae off river rocks!"
+  },
+  {
+    "question": "What is the primary diet of the ostrich?",
+    "option1": "Seeds, plants, and insects",
+    "option2": "Mosquitoes, flies, and smaller insects",
+    "option3": "Fish and waterfowl",
+    "option4": "Flies, crickets, moths, and beetles",
+    "ans": 1,
+    "definition": "The ostrich mainly feeds on seeds, plants, and insects."
+  },
+  {
+    "question": "What material are bird feathers, beaks, and claws made of?",
+    "option1": "Keratin (the same protein as human hair and fingernails)",
+    "option2": "Wood fiber",
+    "option3": "Calcium stone",
+    "option4": "Chitin",
+    "ans": 1,
+    "definition": "Light yet tough keratin makes up bird feathers, outer beaks, and talons."
+  },
+  {
+    "question": "Where would you most likely spot a wild bumblebee?",
+    "option1": "New Guinea and Australian rainforests",
+    "option2": "Southeast Asian tropical forests",
+    "option3": "Gardens, shrubs, and grasslands",
+    "option4": "Cooler meadows, gardens, and mountain slopes",
+    "ans": 4,
+    "definition": "You can typically find a wild bumblebee in cooler meadows, gardens, and mountain slopes."
+  },
+  {
+    "question": "Why are vultures super helpful to ecosystems even though they eat dead animals?",
+    "option1": "They weave spider webs",
+    "option2": "They clean up carcasses quickly and stop diseases from spreading",
+    "option3": "They pollinate roses",
+    "option4": "They plant oak forests",
+    "ans": 2,
+    "definition": "Nature's cleanup crew, vultures have ultra-strong stomach acid that destroys dangerous germs."
+  },
+  {
+    "question": "What is the primary diet of the brown pelican?",
+    "option1": "Milkweed leaves (larva) and nectar (adult)",
+    "option2": "Fish and waterfowl",
+    "option3": "Flies, moths, and other trapped insects",
+    "option4": "Schooling ocean fish",
+    "ans": 4,
+    "definition": "The brown pelican mainly feeds on schooling ocean fish."
+  },
+  {
+    "question": "Why do bees dance inside a dark beehive where other bees CANNOT see them?",
+    "option1": "Bees glow like fireflies",
+    "option2": "Beehives have glass roofs",
+    "option3": "Bees carry tiny flashlights",
+    "option4": "Follower bees touch the dancer with their antennae and feel wing vibrations and floral scents",
+    "ans": 4,
+    "definition": "The waggle dance works through touch, sound buzzes, and flower perfume in total darkness!"
+  },
+  {
+    "question": "Which shiny black-and-orange beetle buries dead mice underground to feed its babies—acting as nature's tiny undertaker?",
+    "option1": "Ladybug",
+    "option2": "Burying beetle (sexton beetle)",
+    "option3": "Silkworm",
+    "option4": "Water strider",
+    "ans": 2,
+    "definition": "Burying beetles care for their hatched larvae inside underground chambers—rare parenting among beetles!"
+  },
+  {
+    "question": "What is the primary diet of the ruby-throated hummingbird?",
+    "option1": "Flower nectar and tiny insects",
+    "option2": "Omnivore (carrion, insects, berries, eggs)",
+    "option3": "Rotting wood (larva) and sweet fruit (adult)",
+    "option4": "Tropical fruit, insects, and small lizards",
+    "ans": 1,
+    "definition": "The ruby-throated hummingbird mainly feeds on flower nectar and tiny insects."
+  },
+  {
+    "question": "What is 'mimicry' in butterflies like the harmless Viceroy compared to the toxic Monarch?",
+    "option1": "Hiding under rocks",
+    "option2": "Looking nearly identical to a bad-tasting butterfly so predators leave both alone",
+    "option3": "Singing like frogs",
+    "option4": "Spinning webs",
+    "ans": 2,
+    "definition": "If a bird tries eating one bitter butterfly and gets sick, it avoids both Monarchs and look-alikes!"
+  },
+  {
+    "question": "Why do birds migrate thousands of miles south in autumn and back north in spring?",
+    "option1": "To escape thunderstorms forever",
+    "option2": "To visit ocean beaches for fun",
+    "option3": "To find abundant food and safe nesting spots as seasons change",
+    "option4": "Because Earth stops spinning",
+    "ans": 3,
+    "definition": "As northern winters freeze insects and plants, birds fly to warmer regions with plentiful food, then return north for long summer days."
+  },
+  {
+    "question": "What is a 'birdwatcher' or scientist who studies birds called?",
+    "option1": "Entomologist",
+    "option2": "Volcanologist",
+    "option3": "Paleontologist",
+    "option4": "Ornithologist",
+    "ans": 4,
+    "definition": "An ornithologist studies birds, while an entomologist is a scientist who studies insects!"
+  },
+  {
+    "question": "What makes a praying mantis different from almost every other insect when looking around?",
+    "option1": "It can turn its triangular head about 180 degrees to look over its shoulder",
+    "option2": "It spins silk webs like a spider",
+    "option3": "It swims across oceans",
+    "option4": "It has eyes on its knees",
+    "ans": 1,
+    "definition": "With two big compound eyes and a flexible neck, a praying mantis scans carefully before snatching prey with spiked front legs."
+  },
+  {
+    "question": "Which group of giant flightless birds includes the ostrich, emu, kiwi, cassowary, and rhea?",
+    "option1": "Waterfowl",
+    "option2": "Songbirds",
+    "option3": "Corvids",
+    "option4": "Ratites",
+    "ans": 4,
+    "definition": "Ratites have flat breastbones without the keel muscle anchor needed for flying, evolving instead into sturdy runners."
+  },
+  {
+    "question": "What is the primary diet of the field cricket?",
+    "option1": "Plants, seeds, and tiny dead insects",
+    "option2": "Flies, crickets, moths, and beetles",
+    "option3": "Flower nectar and tiny insects",
+    "option4": "Medium-sized birds caught mid-air",
+    "ans": 1,
+    "definition": "The field cricket mainly feeds on plants, seeds, and tiny dead insects."
+  },
+  {
+    "question": "Which category best describes a flamingo?",
+    "option1": "Beetle (insect)",
+    "option2": "Wading bird",
+    "option3": "Incomplete-metamorphosis insect",
+    "option4": "Nocturnal raptor",
+    "ans": 2,
+    "definition": "A flamingo is a wading bird. Filters mud upside down with its bent bill and gets pink color from food."
+  },
+  {
+    "question": "Why is a spider NOT classified as an insect?",
+    "option1": "Spiders lay chicken eggs",
+    "option2": "Spiders have backbones",
+    "option3": "Spiders breathe underwater",
+    "option4": "A spider has 8 legs and 2 main body parts instead of 6 legs and 3 body parts",
+    "ans": 4,
+    "definition": "Spiders are arachnids—they have 8 legs, 2 body sections (cephalothorax and abdomen), and zero antennae or wings."
+  },
+  {
+    "question": "Which bird builds mud nests shaped like little igloos or ovens stuck neatly onto cliffs, barns, or bridges?",
+    "option1": "Bald eagle",
+    "option2": "Ostrich",
+    "option3": "Pelican",
+    "option4": "Cliff swallow (or ovenbird)",
+    "ans": 4,
+    "definition": "Swallows scoop up hundreds of tiny beakfuls of sticky mud along puddles to cement cozy domed nests!"
+  },
+  {
+    "question": "Which category best describes a stick insect?",
+    "option1": "Incomplete-metamorphosis insect",
+    "option2": "Bird of prey (raptor)",
+    "option3": "True bug / planthopper (insect)",
+    "option4": "Nocturnal raptor",
+    "ans": 1,
+    "definition": "A stick insect is a incomplete-metamorphosis insect. Twig-shaped body provides master camouflage among branches."
+  },
+  {
+    "question": "Where would you most likely spot a wild great blue heron?",
+    "option1": "Gardens, meadows, and farms",
+    "option2": "Marshes, ponds, and shorelines",
+    "option3": "Grasslands, pastures, and savannas",
+    "option4": "Eastern North American deciduous forests",
+    "ans": 2,
+    "definition": "You can typically find a wild great blue heron in marshes, ponds, and shorelines."
+  },
+  {
+    "question": "Which shiny green-and-gold insect feeds as a grub underground and flies clumsily into summer porch screens?",
+    "option1": "Dragonfly",
+    "option2": "June bug (June beetle)",
+    "option3": "Monarch butterfly",
+    "option4": "Water strider",
+    "ans": 2,
+    "definition": "June beetles belong to the scarab family alongside dung beetles and ancient Egyptian sacred scarabs!"
+  },
+  {
+    "question": "What is 'bird banding' (or ringing) used for by ornithologists?",
+    "option1": "Putting a tiny lightweight numbered ankle band on wild birds to track migration routes and lifespans",
+    "option2": "Tying birds to tree branches",
+    "option3": "Teaching birds to play music",
+    "option4": "Decorating birds for parades",
+    "ans": 1,
+    "definition": "Safe leg bands revealed that some tiny songbirds return to the exact same backyard bush year after year!"
+  },
+  {
+    "question": "Which category best describes a silkworm moth?",
+    "option1": "Flightless bird",
+    "option2": "Nectar-feeding songbird/hoverer",
+    "option3": "Nocturnal raptor",
+    "option4": "Complete-metamorphosis insect",
+    "ans": 4,
+    "definition": "A silkworm moth is a complete-metamorphosis insect. Caterpillar spins a single continuous cocoon thread prized for silk cloth."
+  },
+  {
+    "question": "Which gentle, fuzzy native bee drills neat round tunnels in dead wood instead of living in giant hives?",
+    "option1": "Army ant",
+    "option2": "Carpenter bee (or mason bee)",
+    "option3": "Hornet",
+    "option4": "Honeybee",
+    "ans": 2,
+    "definition": "Solitary bees like mason bees and leafcutter bees are super-efficient orchard pollinators and rarely sting!"
+  },
+  {
+    "question": "Which insect can jump off a table and turn right-side-up in mid-air with a loud 'CLICK' sound when placed on its back?",
+    "option1": "Click beetle",
+    "option2": "Walking stick",
+    "option3": "Ladybug",
+    "option4": "Dung beetle",
+    "ans": 1,
+    "definition": "A spring-loaded latch between a click beetle's thorax and abdomen snaps it upward to escape predators!"
+  },
+  {
+    "question": "Where would you most likely spot a wild flamingo?",
+    "option1": "Mature forests in North America",
+    "option2": "Forests and shrubs",
+    "option3": "Damp meadows and forest edges at dusk",
+    "option4": "Salty lagoons and shallow lakes",
+    "ans": 4,
+    "definition": "You can typically find a wild flamingo in salty lagoons and shallow lakes."
+  },
+  {
+    "question": "Which tiny sea-crossing bird makes the longest annual migration on Earth—flying from the Arctic to the Antarctic and back?",
+    "option1": "Bald eagle",
+    "option2": "Kiwi",
+    "option3": "Ostrich",
+    "option4": "Arctic tern",
+    "ans": 4,
+    "definition": "Chasing endless summer sunlight, an Arctic tern flies roughly 70,000 kilometers or more every single year!"
+  },
+  {
+    "question": "What is a scientist who specializes in studying insects called?",
+    "option1": "Entomologist",
+    "option2": "Geologist",
+    "option3": "Ichthyologist",
+    "option4": "Ornithologist",
+    "ans": 1,
+    "definition": "Entomologists discover new beetle, bee, and butterfly species and help protect crops and pollinators."
+  },
+  {
+    "question": "What is the difference between a 'cocoon' and a 'chrysalis'?",
+    "option1": "Butterflies spin cotton wool cocoons",
+    "option2": "Cocoons grow on rocks; chrysalises swim",
+    "option3": "They are two names for bird nests",
+    "option4": "A cocoon is a fuzzy silk wrapping spun mostly by moths; a chrysalis is the hardened bare pupa skin of a butterfly",
+    "ans": 4,
+    "definition": "Remember: 'Moth' spins silk around its pupa (cocoon), while a butterfly caterpillar sheds its skin to reveal a smooth chrysalis!"
+  },
+  {
+    "question": "Which Australian songbird can mimic almost any sound it hears—from other birds to camera shutters and chainsaws?",
+    "option1": "Ostrich",
+    "option2": "Lyrebird",
+    "option3": "Barn owl",
+    "option4": "Penguin",
+    "ans": 2,
+    "definition": "Male superb lyrebirds show off complex songs copying dozens of forest birds plus human-made noises!"
+  },
+  {
+    "question": "What is 'aposematism' when we see bright yellow-and-black stripes on wasps or red spots on ladybugs?",
+    "option1": "Warning coloration telling predators 'Stay away—I sting or taste awful!'",
+    "option2": "Camouflage in green grass",
+    "option3": "Building nests out of mud",
+    "option4": "Sleeping during winter",
+    "ans": 1,
+    "definition": "Bright contrasting colors help birds remember quickly after one bad bite not to mess with stinging or toxic insects."
+  },
+  {
+    "question": "Which insect lives in huge wood-eating colonies with queens, workers, and soldiers—yet is more closely related to cockroaches than ants?",
+    "option1": "Ladybug",
+    "option2": "Honeybee",
+    "option3": "Dragonfly",
+    "option4": "Termite",
+    "ans": 4,
+    "definition": "Termites rely on helpful microbes inside their guts to digest tough dead wood, recycling fallen forest logs into soil!"
+  },
+  {
+    "question": "What is the primary diet of the paper wasp?",
+    "option1": "Seeds, plants, and insects",
+    "option2": "Caterpillars (for larvae) and nectar (adults)",
+    "option3": "Flies, crickets, moths, and beetles",
+    "option4": "Earthworms and soil insects",
+    "ans": 2,
+    "definition": "The paper wasp mainly feeds on caterpillars (for larvae) and nectar (adults)."
+  },
+  {
+    "question": "How much weight can a tiny ant carry compared to its own body?",
+    "option1": "Only half a feather",
+    "option2": "Nothing at all",
+    "option3": "Many times its own body weight (10 to 50 times)",
+    "option4": "Only water drops",
+    "ans": 3,
+    "definition": "Because ants are so small, their muscles are super strong relative to their tiny mass, letting them haul big food scraps."
+  },
+  {
+    "question": "What is the primary diet of the cassowary?",
+    "option1": "Carpenter ants and wood-boring beetles",
+    "option2": "Fallen rainforest fruits",
+    "option3": "Fish and waterfowl",
+    "option4": "Mulberry leaves (caterpillar)",
+    "ans": 2,
+    "definition": "The cassowary mainly feeds on fallen rainforest fruits."
+  },
+  {
+    "question": "Which category best describes a bumblebee?",
+    "option1": "True bug / planthopper (insect)",
+    "option2": "Social insect",
+    "option3": "Arachnid (NOT an insect)",
+    "option4": "Nectar-feeding songbird/hoverer",
+    "ans": 2,
+    "definition": "A bumblebee is a social insect. Fuzzy body stays warm in cool weather and vibrates flowers for buzz pollination."
+  },
+  {
+    "question": "What is the special pouch inside a pigeon's or dove's throat where it produces nutritious 'crop milk' for chicks?",
+    "option1": "The crop",
+    "option2": "The syrinx",
+    "option3": "The gizzard",
+    "option4": "The beak",
+    "ans": 1,
+    "definition": "Both pigeon moms and dads feed newly hatched squabs rich crop milk—one of the rare birds to make milk-like food!"
+  },
+  {
+    "question": "Which category best describes a leafcutter ant?",
+    "option1": "Wading bird",
+    "option2": "Social insect",
+    "option3": "Tropical forest bird",
+    "option4": "Complete-metamorphosis insect",
+    "ans": 2,
+    "definition": "A leafcutter ant is a social insect. Slices leaf pieces to cultivate underground fungus farms."
+  },
+  {
+    "question": "Which category best describes a bald eagle?",
+    "option1": "Bird of prey (raptor)",
+    "option2": "Complete-metamorphosis insect",
+    "option3": "Social insect",
+    "option4": "True bug (insect)",
+    "ans": 1,
+    "definition": "A bald eagle is a bird of prey (raptor). White head and tail feathers with huge stick nests called eyries."
+  },
+  {
+    "question": "Where would you most likely spot a wild praying mantis?",
+    "option1": "African savanna",
+    "option2": "Meadows across North America to Mexican fir forests",
+    "option3": "Eaves, shrubs, and woodland edges",
+    "option4": "Gardens, shrubs, and grasslands",
+    "ans": 4,
+    "definition": "You can typically find a wild praying mantis in gardens, shrubs, and grasslands."
+  },
+  {
+    "question": "Why do metallic jewel beetles shimmer like green and gold rainbows in sunlight?",
+    "option1": "They swallow crushed diamonds",
+    "option2": "Microscopic layers in their hard wing covers bend light (iridescence), not painted ink",
+    "option3": "They polish wings with soap",
+    "option4": "They glow with firefly chemicals",
+    "ans": 2,
+    "definition": "Iridescent structural color never fades—even in museum cases over a hundred years old!"
+  },
+  {
+    "question": "What is 'pollination syndrome'—how can you guess whether a bee, hummingbird, or moth pollinates a flower?",
+    "option1": "Moths only visit underwater moss",
+    "option2": "All flowers look identical",
+    "option3": "Bees love blue/yellow landing-pad flowers; hummingbirds love bright red tubes; night moths love pale fragrant blooms",
+    "option4": "Hummingbirds eat pinecones",
+    "ans": 3,
+    "definition": "Flowers and their bird or insect partners evolved matching colors, shapes, and scents over millions of years!"
+  },
+  {
+    "question": "What important job do bees, butterflies, and hummingbirds do for flowering plants and crops?",
+    "option1": "Erosion",
+    "option2": "Hibernation",
+    "option3": "Pollination",
+    "option4": "Evaporation",
+    "ans": 3,
+    "definition": "As pollinators sip nectar, powdery pollen sticks to their bodies and gets carried to other flowers so plants can make fruits and seeds."
+  },
+  {
+    "question": "Where would you most likely spot a wild periodical cicada?",
+    "option1": "Lakes, rivers, and coasts of North America",
+    "option2": "Gardens, meadows, and farms",
+    "option3": "Eastern North American deciduous forests",
+    "option4": "Cooler meadows, gardens, and mountain slopes",
+    "ans": 3,
+    "definition": "You can typically find a wild periodical cicada in eastern north american deciduous forests."
+  },
+  {
+    "question": "Which tall, graceful black-and-white marsh bird performs leaping, bowing courtship dances in snowy meadows?",
+    "option1": "Pelican",
+    "option2": "Whooping crane (or red-crowned crane)",
+    "option3": "Kiwi",
+    "option4": "Ostrich",
+    "ans": 2,
+    "definition": "Cranes toss sticks, leap high in the air, and trumpet loudly across wetlands to strengthen lifelong pair bonds."
+  },
+  {
+    "question": "Where would you most likely spot a wild common raven?",
+    "option1": "Forests and shrubs",
+    "option2": "Antarctic sea ice and ocean",
+    "option3": "Forests, mountains, and Arctic tundra",
+    "option4": "Eaves, shrubs, and woodland edges",
+    "ans": 3,
+    "definition": "You can typically find a wild common raven in forests, mountains, and arctic tundra."
+  },
+  {
+    "question": "Why do dragonflies have huge wraparound compound eyes made of up to 30,000 tiny lenses (ommatidia)?",
+    "option1": "To see through solid oak trees",
+    "option2": "To read tiny letters on leaves",
+    "option3": "To spot tiny darting mosquitoes in nearly every direction at once",
+    "option4": "To bounce moonlight",
+    "ans": 3,
+    "definition": "Compound eyes excel at detecting the tiniest twitch of movement in mid-air!"
+  },
+  {
+    "question": "What does a bird use to keep its eggs warm and safe until they hatch?",
+    "option1": "Burying them in ocean waves",
+    "option2": "Freezing them in snow",
+    "option3": "Tossing them up trees",
+    "option4": "Sitting on them (incubation) in a nest",
+    "ans": 4,
+    "definition": "Most birds develop a warm, featherless patch of skin on their belly called a brood patch to transfer body heat to eggs."
+  },
+  {
+    "question": "Which group of eight-legged creatures includes spiders, scorpions, ticks, and mites?",
+    "option1": "Arachnids",
+    "option2": "Crustaceans",
+    "option3": "Amphibians",
+    "option4": "Reptiles",
+    "ans": 1,
+    "definition": "Arachnids have 8 legs and 2 body segments, setting them apart from 6-legged insects."
+  },
+  {
+    "question": "What is the primary diet of the dragonfly?",
+    "option1": "Rotting wood (larva) and sweet fruit (adult)",
+    "option2": "Flies, moths, and other trapped insects",
+    "option3": "Plant xylem sap",
+    "option4": "Mosquitoes, flies, and smaller insects",
+    "ans": 4,
+    "definition": "The dragonfly mainly feeds on mosquitoes, flies, and smaller insects."
+  },
+  {
+    "question": "Which clever group of birds—including crows, ravens, and jays—can use sticks as tools and remember human faces?",
+    "option1": "Raptors",
+    "option2": "Poultry",
+    "option3": "Corvids",
+    "option4": "Ratites",
+    "ans": 3,
+    "definition": "Corvids have huge brains for their size; New Caledonian crows even bend wires and carve hooked twigs to fish out grubs!"
+  },
+  {
+    "question": "How does a 'bombardier beetle' escape hungry frogs and ants?",
+    "option1": "It plays dead for three days",
+    "option2": "It flies to the Moon",
+    "option3": "It mixes two chemicals in its belly to blast a boiling-hot smelly spray at attackers",
+    "option4": "It digs deep granite tunnels",
+    "ans": 3,
+    "definition": "Rapid bursts of hot defensive spray make predators spit the bombardier beetle right back out!"
+  },
+  {
+    "question": "What must an insect do as it grows bigger inside its stiff exoskeleton?",
+    "option1": "Molt (shed its old skin)",
+    "option2": "Turn into a worm",
+    "option3": "Melt its legs",
+    "option4": "Shrink its organs",
+    "ans": 1,
+    "definition": "Because an exoskeleton cannot stretch much, young insects molt—crawling out of their tight old covering so a larger one can harden."
+  },
+  {
+    "question": "Which sneaky bug camouflages itself as a pink orchid flower petal to ambush hungry pollinators?",
+    "option1": "Cicada",
+    "option2": "Water strider",
+    "option3": "Orchid mantis",
+    "option4": "Housefly",
+    "ans": 3,
+    "definition": "Bees and butterflies fly straight toward what looks like a blooming orchid—right into the orchid mantis's waiting arms!"
+  },
+  {
+    "question": "Which bird carries scooped-up fish and drains out the water using a stretchy throat pouch?",
+    "option1": "Woodpecker",
+    "option2": "Pelican",
+    "option3": "Falcon",
+    "option4": "Kiwi",
+    "ans": 2,
+    "definition": "A brown pelican's throat pouch can hold up to three gallons of water and fish before the bird tips water out and swallows!"
+  },
+  {
+    "question": "What is the primary diet of the peregrine falcon?",
+    "option1": "Fish, frogs, and crayfish",
+    "option2": "Milkweed leaves (larva) and nectar (adult)",
+    "option3": "Aphids and scale insects",
+    "option4": "Medium-sized birds caught mid-air",
+    "ans": 4,
+    "definition": "The peregrine falcon mainly feeds on medium-sized birds caught mid-air."
+  },
+  {
+    "question": "Where would you most likely spot a wild silkworm moth?",
+    "option1": "Arctic summer to Antarctic summer",
+    "option2": "Domesticated worldwide (originally China)",
+    "option3": "Salty lagoons and shallow lakes",
+    "option4": "Antarctic sea ice and ocean",
+    "ans": 2,
+    "definition": "You can typically find a wild silkworm moth in domesticated worldwide (originally china)."
+  },
+  {
+    "question": "How many eyes does a honeybee actually have?",
+    "option1": "Five eyes (two big compound eyes and three tiny simple eyes)",
+    "option2": "Zero eyes",
+    "option3": "Two eyes",
+    "option4": "Eight eyes",
+    "ans": 1,
+    "definition": "Honeybees have two large compound eyes for seeing shapes and colors plus three tiny ocelli on top of their heads to sense light!"
+  },
+  {
+    "question": "What does a 'caddisfly' larva build underwater in streams using tiny pebbles, sand grains, and silk?",
+    "option1": "A mud volcano",
+    "option2": "A spider web across rivers",
+    "option3": "A floating leaf raft",
+    "option4": "A custom armored tube house it wears like a sleeping bag",
+    "ans": 4,
+    "definition": "Artists have even placed tiny gold flakes and gems in tanks so caddisfly larvae built sparkling jeweled cases!"
+  },
+  {
+    "question": "What is the primary diet of the emperor penguin?",
+    "option1": "Fish, krill, and squid",
+    "option2": "Tropical fruit, insects, and small lizards",
+    "option3": "Fish and waterfowl",
+    "option4": "Schooling ocean fish",
+    "ans": 1,
+    "definition": "The emperor penguin mainly feeds on fish, krill, and squid."
+  },
+  {
+    "question": "What is a large swirling flock of thousands of starlings dancing together in the evening sky called?",
+    "option1": "A hibernation",
+    "option2": "A murmuration",
+    "option3": "A metamorphosis",
+    "option4": "A pollination",
+    "ans": 2,
+    "definition": "Starlings track their closest neighbors in split seconds, creating breathtaking shifting clouds that confuse falcons."
+  },
+  {
+    "question": "What is 'honeydew' that ants love to drink by 'milking' tiny green aphids on plant stems?",
+    "option1": "Nectar from cactus flowers",
+    "option2": "Honey made inside beehives",
+    "option3": "Morning dew drops on roses",
+    "option4": "Sugary liquid waste squeezed out by sap-sucking aphids",
+    "ans": 4,
+    "definition": "In return for sweet honeydew, ants guard aphids like tiny dairy cows against hungry ladybugs!"
+  },
+  {
+    "question": "Which category best describes a dragonfly?",
+    "option1": "Migratory seabird",
+    "option2": "Forest climbing bird",
+    "option3": "Incomplete-metamorphosis insect",
+    "option4": "Bird of prey (raptor)",
+    "ans": 3,
+    "definition": "A dragonfly is a incomplete-metamorphosis insect. Four independent wings capable of hovering and catching mosquitoes mid-flight."
+  },
+  {
+    "question": "Where would you most likely spot a wild dung beetle?",
+    "option1": "Grasslands, pastures, and savannas",
+    "option2": "New Zealand forests",
+    "option3": "Calm ponds and slow streams",
+    "option4": "Fields, meadows, and yards",
+    "ans": 1,
+    "definition": "You can typically find a wild dung beetle in grasslands, pastures, and savannas."
+  },
+  {
+    "question": "Why do honeybees build honeycomb cells in 6-sided hexagons?",
+    "option1": "Hexagons fit tightly with zero wasted gaps and use the least wax for maximum storage",
+    "option2": "Squares fall apart in rain",
+    "option3": "Bees can only count to six",
+    "option4": "Circles roll away",
+    "ans": 1,
+    "definition": "Mathematicians call the hexagon nature's most efficient tiling shape—strong, light, and gap-free!"
+  }
+]

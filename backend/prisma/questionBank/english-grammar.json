@@ -1,0 +1,2342 @@
+[
+  {
+    "question": "Choose the correct past tense verb: \"Yesterday, Maya ___ a colorful butterfly in the garden.\"",
+    "option1": "seeing",
+    "option2": "seed",
+    "option3": "seen",
+    "option4": "saw",
+    "ans": 4,
+    "definition": "\"saw\" is the irregular past tense of the verb \"see\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Last week, our class ___ to the science museum.\"",
+    "option1": "gone",
+    "option2": "went",
+    "option3": "goed",
+    "option4": "going",
+    "ans": 2,
+    "definition": "\"went\" is the irregular past tense of the verb \"go\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Sam ___ all the fresh strawberries before lunch.\"",
+    "option1": "ate",
+    "option2": "eating",
+    "option3": "eaten",
+    "option4": "eated",
+    "ans": 1,
+    "definition": "\"ate\" is the irregular past tense of the verb \"eat\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The puppy ___ quickly across the green lawn.\"",
+    "option1": "ran",
+    "option2": "runs",
+    "option3": "runned",
+    "option4": "running",
+    "ans": 1,
+    "definition": "\"ran\" is the irregular past tense of the verb \"run\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Leo ___ a thank-you note to his grandmother.\"",
+    "option1": "wrote",
+    "option2": "writed",
+    "option3": "written",
+    "option4": "writing",
+    "ans": 1,
+    "definition": "\"wrote\" is the irregular past tense of the verb \"write\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The children ___ a cheerful birthday song together.\"",
+    "option1": "sang",
+    "option2": "singing",
+    "option3": "sung",
+    "option4": "singed",
+    "ans": 1,
+    "definition": "\"sang\" is the irregular past tense of the verb \"sing\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"We ___ across the cool swimming pool yesterday.\"",
+    "option1": "swam",
+    "option2": "swum",
+    "option3": "swimming",
+    "option4": "swimmed",
+    "ans": 1,
+    "definition": "\"swam\" is the irregular past tense of the verb \"swim\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Dad ___ fresh apples and pears at the market.\"",
+    "option1": "buyed",
+    "option2": "bought",
+    "option3": "buying",
+    "option4": "buys",
+    "ans": 2,
+    "definition": "\"bought\" is the irregular past tense of the verb \"buy\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Mia ___ the red ball with both hands.\"",
+    "option1": "caught",
+    "option2": "catching",
+    "option3": "catches",
+    "option4": "catched",
+    "ans": 1,
+    "definition": "\"caught\" is the irregular past tense of the verb \"catch\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Mrs. Green ___ us how to multiply fractions.\"",
+    "option1": "taught",
+    "option2": "teaches",
+    "option3": "teaching",
+    "option4": "teached",
+    "ans": 1,
+    "definition": "\"taught\" is the irregular past tense of the verb \"teach\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Noah ___ his favorite storybook to school today.\"",
+    "option1": "brought",
+    "option2": "brings",
+    "option3": "bringed",
+    "option4": "bringing",
+    "ans": 1,
+    "definition": "\"brought\" is the irregular past tense of the verb \"bring\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"I ___ about the riddle for five whole minutes.\"",
+    "option1": "thinked",
+    "option2": "thought",
+    "option3": "thinking",
+    "option4": "thinks",
+    "ans": 2,
+    "definition": "\"thought\" is the irregular past tense of the verb \"think\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The baby kitten ___ peacefully on the soft blanket.\"",
+    "option1": "sleeped",
+    "option2": "sleeps",
+    "option3": "slept",
+    "option4": "sleeping",
+    "ans": 3,
+    "definition": "\"slept\" is the irregular past tense of the verb \"sleep\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The eagle ___ high above the snowy mountains.\"",
+    "option1": "flew",
+    "option2": "flying",
+    "option3": "flown",
+    "option4": "flied",
+    "ans": 1,
+    "definition": "\"flew\" is the irregular past tense of the verb \"fly\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The sunflower ___ taller every sunny morning.\"",
+    "option1": "growed",
+    "option2": "grew",
+    "option3": "growing",
+    "option4": "grown",
+    "ans": 2,
+    "definition": "\"grew\" is the irregular past tense of the verb \"grow\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Lily ___ the right answer right away.\"",
+    "option1": "knowing",
+    "option2": "known",
+    "option3": "knowed",
+    "option4": "knew",
+    "ans": 4,
+    "definition": "\"knew\" is the irregular past tense of the verb \"know\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Omar ___ a detailed map of our neighborhood.\"",
+    "option1": "drew",
+    "option2": "drawed",
+    "option3": "drawn",
+    "option4": "drawing",
+    "ans": 1,
+    "definition": "\"drew\" is the irregular past tense of the verb \"draw\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Ben ___ the paper airplane across the room.\"",
+    "option1": "thrown",
+    "option2": "throwed",
+    "option3": "threw",
+    "option4": "throwing",
+    "ans": 3,
+    "definition": "\"threw\" is the irregular past tense of the verb \"throw\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Oh no! The wind ___ a branch off the old oak tree.\"",
+    "option1": "broken",
+    "option2": "breaked",
+    "option3": "breaking",
+    "option4": "broke",
+    "ans": 4,
+    "definition": "\"broke\" is the irregular past tense of the verb \"break\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The friendly guide ___ clearly to the visitors.\"",
+    "option1": "spoken",
+    "option2": "spoke",
+    "option3": "speaked",
+    "option4": "speaking",
+    "ans": 2,
+    "definition": "\"spoke\" is the irregular past tense of the verb \"speak\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"She ___ the blue backpack instead of the red one.\"",
+    "option1": "chose",
+    "option2": "chosen",
+    "option3": "choosing",
+    "option4": "choosed",
+    "ans": 1,
+    "definition": "\"chose\" is the irregular past tense of the verb \"choose\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Yesterday, Ali ___ his bicycle down the park path.\"",
+    "option1": "ridden",
+    "option2": "rided",
+    "option3": "rode",
+    "option4": "riding",
+    "ans": 3,
+    "definition": "\"rode\" is the irregular past tense of the verb \"ride\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The squirrel ___ three acorns under the porch.\"",
+    "option1": "hid",
+    "option2": "hiding",
+    "option3": "hides",
+    "option4": "hided",
+    "ans": 1,
+    "definition": "\"hid\" is the irregular past tense of the verb \"hide\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"A ripe apple ___ softly onto the grass.\"",
+    "option1": "falling",
+    "option2": "fallen",
+    "option3": "falled",
+    "option4": "fell",
+    "ans": 4,
+    "definition": "\"fell\" is the irregular past tense of the verb \"fall\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Zara ___ two extra pencils in her pencil case.\"",
+    "option1": "taken",
+    "option2": "taking",
+    "option3": "took",
+    "option4": "taked",
+    "ans": 3,
+    "definition": "\"took\" is the irregular past tense of the verb \"take\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Grandpa ___ me a shiny silver coin.\"",
+    "option1": "gave",
+    "option2": "gived",
+    "option3": "given",
+    "option4": "giving",
+    "ans": 1,
+    "definition": "\"gave\" is the irregular past tense of the verb \"give\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"We ___ a sandcastle with four tall towers.\"",
+    "option1": "made",
+    "option2": "maked",
+    "option3": "making",
+    "option4": "makes",
+    "ans": 1,
+    "definition": "\"made\" is the irregular past tense of the verb \"make\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Tariq ___ his lost key under the couch cushion.\"",
+    "option1": "finds",
+    "option2": "finded",
+    "option3": "finding",
+    "option4": "found",
+    "ans": 4,
+    "definition": "\"found\" is the irregular past tense of the verb \"find\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The beavers ___ a sturdy dam across the stream.\"",
+    "option1": "builds",
+    "option2": "built",
+    "option3": "building",
+    "option4": "builded",
+    "ans": 2,
+    "definition": "\"built\" is the irregular past tense of the verb \"build\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Mom ___ a postcard from her trip to Lahore.\"",
+    "option1": "sent",
+    "option2": "sending",
+    "option3": "sended",
+    "option4": "sends",
+    "ans": 1,
+    "definition": "\"sent\" is the irregular past tense of the verb \"send\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"I ___ my umbrella on the bus this morning.\"",
+    "option1": "losing",
+    "option2": "loses",
+    "option3": "losed",
+    "option4": "lost",
+    "ans": 4,
+    "definition": "\"lost\" is the irregular past tense of the verb \"lose\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The campers ___ next to a crackling campfire.\"",
+    "option1": "sitting",
+    "option2": "sitted",
+    "option3": "sat",
+    "option4": "sits",
+    "ans": 3,
+    "definition": "\"sat\" is the irregular past tense of the verb \"sit\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"Our team ___ the friendly soccer match 3 to 1.\"",
+    "option1": "won",
+    "option2": "winning",
+    "option3": "winned",
+    "option4": "wins",
+    "ans": 1,
+    "definition": "\"won\" is the irregular past tense of the verb \"win\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"She ___ a silver bell to start the school race.\"",
+    "option1": "rung",
+    "option2": "rang",
+    "option3": "ringing",
+    "option4": "ringed",
+    "ans": 2,
+    "definition": "\"rang\" is the irregular past tense of the verb \"ring\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"The thirsty hiker ___ a whole bottle of water.\"",
+    "option1": "drinking",
+    "option2": "drank",
+    "option3": "drunk",
+    "option4": "drinked",
+    "ans": 2,
+    "definition": "\"drank\" is the irregular past tense of the verb \"drink\"."
+  },
+  {
+    "question": "Choose the correct past tense verb: \"He ___ his promise and returned the library book on time.\"",
+    "option1": "keeped",
+    "option2": "keeping",
+    "option3": "keeps",
+    "option4": "kept",
+    "ans": 4,
+    "definition": "\"kept\" is the irregular past tense of the verb \"keep\"."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"child\"?",
+    "option1": "childs",
+    "option2": "children",
+    "option3": "childrens",
+    "option4": "childes",
+    "ans": 2,
+    "definition": "Irregular noun 'child' becomes 'children' when there is more than one."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"mouse\"?",
+    "option1": "mice",
+    "option2": "mices",
+    "option3": "mouses",
+    "option4": "mousies",
+    "ans": 1,
+    "definition": "Irregular noun 'mouse' changes its vowel to become 'mice'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"tooth\"?",
+    "option1": "toothes",
+    "option2": "teeth",
+    "option3": "tooths",
+    "option4": "teeths",
+    "ans": 2,
+    "definition": "'Tooth' is an irregular noun whose plural form is 'teeth'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"foot\"?",
+    "option1": "foots",
+    "option2": "feet",
+    "option3": "feets",
+    "option4": "footes",
+    "ans": 2,
+    "definition": "'Foot' changes its vowel sound in the plural to become 'feet'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"goose\"?",
+    "option1": "geeses",
+    "option2": "gooses",
+    "option3": "goose",
+    "option4": "geese",
+    "ans": 4,
+    "definition": "More than one 'goose' is called 'geese'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"woman\"?",
+    "option1": "womens",
+    "option2": "women",
+    "option3": "womanes",
+    "option4": "womans",
+    "ans": 2,
+    "definition": "The plural of 'woman' is 'women'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"man\"?",
+    "option1": "mans",
+    "option2": "manes",
+    "option3": "men",
+    "option4": "mens",
+    "ans": 3,
+    "definition": "The plural of 'man' is 'men'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"person\"?",
+    "option1": "peoples",
+    "option2": "persons",
+    "option3": "persones",
+    "option4": "people",
+    "ans": 4,
+    "definition": "In everyday English, the common irregular plural of 'person' is 'people'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"ox\"?",
+    "option1": "oxen",
+    "option2": "oxes",
+    "option3": "oxens",
+    "option4": "oxs",
+    "ans": 1,
+    "definition": "The traditional irregular plural of 'ox' is 'oxen'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"sheep\"?",
+    "option1": "sheeps",
+    "option2": "sheepes",
+    "option3": "sheepies",
+    "option4": "sheep",
+    "ans": 4,
+    "definition": "'Sheep' stays the same in both singular and plural forms!"
+  },
+  {
+    "question": "What is the correct plural form of the noun \"deer\"?",
+    "option1": "deerz",
+    "option2": "deeres",
+    "option3": "deer",
+    "option4": "deers",
+    "ans": 3,
+    "definition": "'Deer' is an unchanged plural—one deer, five deer."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"leaf\"?",
+    "option1": "leaves",
+    "option2": "leavs",
+    "option3": "leafes",
+    "option4": "leafs",
+    "ans": 1,
+    "definition": "Nouns ending in -f often change to -ves: 'leaf' becomes 'leaves'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"wolf\"?",
+    "option1": "wolfs",
+    "option2": "wolvs",
+    "option3": "wolfes",
+    "option4": "wolves",
+    "ans": 4,
+    "definition": "'Wolf' changes -f to -ves in the plural: 'wolves'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"knife\"?",
+    "option1": "knifes",
+    "option2": "knifs",
+    "option3": "kniveses",
+    "option4": "knives",
+    "ans": 4,
+    "definition": "'Knife' drops -fe and adds -ves to become 'knives'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"shelf\"?",
+    "option1": "shelfes",
+    "option2": "shelvs",
+    "option3": "shelves",
+    "option4": "shelfs",
+    "ans": 3,
+    "definition": "'Shelf' changes -f to -ves to make 'shelves'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"loaf\"?",
+    "option1": "loavs",
+    "option2": "loafes",
+    "option3": "loaves",
+    "option4": "loafs",
+    "ans": 3,
+    "definition": "More than one 'loaf' of bread is 'loaves'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"scarf\"?",
+    "option1": "scarves",
+    "option2": "scarfes",
+    "option3": "scarfs",
+    "option4": "scarvs",
+    "ans": 1,
+    "definition": "'Scarf' commonly changes -f to -ves to become 'scarves'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"thief\"?",
+    "option1": "theives",
+    "option2": "thieves",
+    "option3": "thiefs",
+    "option4": "thiefes",
+    "ans": 2,
+    "definition": "'Thief' changes -f to -ves to form 'thieves'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"box\"?",
+    "option1": "boxes",
+    "option2": "boxs",
+    "option3": "boxen",
+    "option4": "boxies",
+    "ans": 1,
+    "definition": "Words ending in -x add -es to form the plural: 'boxes'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"bus\"?",
+    "option1": "busies",
+    "option2": "buss",
+    "option3": "busen",
+    "option4": "buses",
+    "ans": 4,
+    "definition": "Nouns ending in -s add -es: 'bus' becomes 'buses'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"watch\"?",
+    "option1": "watches",
+    "option2": "watchies",
+    "option3": "watchen",
+    "option4": "watchs",
+    "ans": 1,
+    "definition": "Nouns ending in -ch add -es: 'watch' becomes 'watches'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"brush\"?",
+    "option1": "brushies",
+    "option2": "brushs",
+    "option3": "brushen",
+    "option4": "brushes",
+    "ans": 4,
+    "definition": "Nouns ending in -sh add -es: 'brush' becomes 'brushes'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"fox\"?",
+    "option1": "foxs",
+    "option2": "foxes",
+    "option3": "foxen",
+    "option4": "foxies",
+    "ans": 2,
+    "definition": "Words ending in -x add -es, so 'fox' becomes 'foxes'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"strawberry\"?",
+    "option1": "strawberres",
+    "option2": "strawberrie",
+    "option3": "strawberrys",
+    "option4": "strawberries",
+    "ans": 4,
+    "definition": "When a noun ends in a consonant + y, change y to -ies: 'strawberries'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"puppy\"?",
+    "option1": "puppes",
+    "option2": "puppys'",
+    "option3": "puppies",
+    "option4": "puppys",
+    "ans": 3,
+    "definition": "Change the final y after a consonant to -ies: 'puppies'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"city\"?",
+    "option1": "citys",
+    "option2": "cites",
+    "option3": "cities",
+    "option4": "cityes",
+    "ans": 3,
+    "definition": "'City' ends in consonant + y, so its plural is 'cities'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"story\"?",
+    "option1": "stores",
+    "option2": "stories",
+    "option3": "storyes",
+    "option4": "storys",
+    "ans": 2,
+    "definition": "'Story' becomes 'stories' by changing y to -ies."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"butterfly\"?",
+    "option1": "butterflies",
+    "option2": "butterflie",
+    "option3": "butterflis",
+    "option4": "butterflys",
+    "ans": 1,
+    "definition": "Change y to -ies to get 'butterflies'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"monkey\"?",
+    "option1": "monkeys",
+    "option2": "monkies",
+    "option3": "monkeyes",
+    "option4": "monkeies",
+    "ans": 1,
+    "definition": "Because 'monkey' ends in a vowel + y (-ey), just add -s: 'monkeys'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"toy\"?",
+    "option1": "toys'",
+    "option2": "toyes",
+    "option3": "toys",
+    "option4": "toies",
+    "ans": 3,
+    "definition": "'Toy' ends in vowel + y, so simply add -s to make 'toys'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"tomato\"?",
+    "option1": "tomatos",
+    "option2": "tomato's",
+    "option3": "tomatoe",
+    "option4": "tomatoes",
+    "ans": 4,
+    "definition": "Many nouns ending in -o, like 'tomato', add -es: 'tomatoes'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"potato\"?",
+    "option1": "potato's",
+    "option2": "potatoes",
+    "option3": "potatos",
+    "option4": "potatoe",
+    "ans": 2,
+    "definition": "'Potato' adds -es in the plural to become 'potatoes'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"hero\"?",
+    "option1": "heroes",
+    "option2": "heros",
+    "option3": "heroe",
+    "option4": "hero's",
+    "ans": 1,
+    "definition": "'Hero' adds -es in the plural to form 'heroes'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"cactus\"?",
+    "option1": "cactuseses",
+    "option2": "cacti",
+    "option3": "cacties",
+    "option4": "cactuss",
+    "ans": 2,
+    "definition": "One classic plural of the Latin-root word 'cactus' is 'cacti'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"cherry\"?",
+    "option1": "cherrys'",
+    "option2": "cherries",
+    "option3": "cherres",
+    "option4": "cherrys",
+    "ans": 2,
+    "definition": "'Cherry' ends in consonant + y, so its plural is 'cherries'."
+  },
+  {
+    "question": "What is the correct plural form of the noun \"glass\"?",
+    "option1": "glasses",
+    "option2": "glasss",
+    "option3": "glas",
+    "option4": "glassies",
+    "ans": 1,
+    "definition": "Words ending in -ss add -es: 'glass' becomes 'glasses'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"The little puppy ___ happily when we come home.\"",
+    "option1": "barks",
+    "option2": "bark",
+    "option3": "are barking",
+    "option4": "barking",
+    "ans": 1,
+    "definition": "A singular subject ('puppy') takes the singular verb 'barks'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Three colorful parrots ___ perched on the branch.\"",
+    "option1": "am",
+    "option2": "are",
+    "option3": "is",
+    "option4": "was",
+    "ans": 2,
+    "definition": "A plural subject ('Three colorful parrots') takes the plural verb 'are'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Every student in our class ___ a library card.\"",
+    "option1": "were having",
+    "option2": "have",
+    "option3": "are having",
+    "option4": "has",
+    "ans": 4,
+    "definition": "'Every student' is singular, so it uses the singular verb 'has'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Ali and Sara ___ riding their bikes to the park.\"",
+    "option1": "am",
+    "option2": "was",
+    "option3": "are",
+    "option4": "is",
+    "ans": 3,
+    "definition": "Two subjects joined by 'and' form a plural subject, taking 'are'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"The bright sun ___ early in the summer.\"",
+    "option1": "are rising",
+    "option2": "rise",
+    "option3": "rises",
+    "option4": "rising",
+    "ans": 3,
+    "definition": "A singular subject ('The bright sun') pairs with 'rises'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"My boots ___ muddy after jumping in puddles.\"",
+    "option1": "was",
+    "option2": "is",
+    "option3": "were",
+    "option4": "has",
+    "ans": 3,
+    "definition": "Plural subject 'My boots' needs the plural past verb 'were'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Neither Omar nor his sister ___ late for school.\"",
+    "option1": "be",
+    "option2": "were",
+    "option3": "are",
+    "option4": "is",
+    "ans": 4,
+    "definition": "With 'neither...nor', the verb matches the closer singular subject 'sister': 'is'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Everyone at the picnic ___ enjoying the watermelon.\"",
+    "option1": "are",
+    "option2": "be",
+    "option3": "was",
+    "option4": "were",
+    "ans": 3,
+    "definition": "Indefinite pronouns like 'everyone' are singular and take 'was'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Birds ___ south before the cold winter arrives.\"",
+    "option1": "is flying",
+    "option2": "flies",
+    "option3": "flying",
+    "option4": "fly",
+    "ans": 4,
+    "definition": "A plural subject ('Birds') takes the base plural verb 'fly'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"___ your brother like chocolate ice cream?\"",
+    "option1": "Do",
+    "option2": "Are",
+    "option3": "Does",
+    "option4": "Were",
+    "ans": 3,
+    "definition": "Singular subject 'your brother' takes the helping verb 'Does'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"___ you know how to solve this puzzle?\"",
+    "option1": "Does",
+    "option2": "Is",
+    "option3": "Do",
+    "option4": "Has",
+    "ans": 3,
+    "definition": "The pronoun 'you' always pairs with 'Do' rather than 'Does'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"There ___ five crayons inside the blue box.\"",
+    "option1": "is",
+    "option2": "are",
+    "option3": "has",
+    "option4": "was",
+    "ans": 2,
+    "definition": "'Five crayons' is plural, so we use 'There are'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"There ___ a tiny spider on the windowsill.\"",
+    "option1": "were",
+    "option2": "is",
+    "option3": "are",
+    "option4": "have",
+    "ans": 2,
+    "definition": "'A tiny spider' is singular, so we use 'There is'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"The pack of wolves ___ through the snowy forest.\"",
+    "option1": "runs",
+    "option2": "were running",
+    "option3": "running",
+    "option4": "run",
+    "ans": 1,
+    "definition": "The head noun 'pack' is singular, so it takes 'runs'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"A basket of juicy mangoes ___ on the kitchen table.\"",
+    "option1": "sit",
+    "option2": "were sitting",
+    "option3": "sits",
+    "option4": "are sitting",
+    "ans": 3,
+    "definition": "The singular subject 'A basket' takes the singular verb 'sits'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Both of the kittens ___ soft white paws.\"",
+    "option1": "have",
+    "option2": "has",
+    "option3": "is having",
+    "option4": "was",
+    "ans": 1,
+    "definition": "'Both' is always plural, so it takes 'have'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Somebody ___ forgotten a red scarf in the hallway.\"",
+    "option1": "has",
+    "option2": "are",
+    "option3": "were",
+    "option4": "have",
+    "ans": 1,
+    "definition": "'Somebody' is a singular pronoun, so it takes 'has'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"She ___ her teeth every morning and night.\"",
+    "option1": "brush",
+    "option2": "brushing",
+    "option3": "brushes",
+    "option4": "are brushing",
+    "ans": 3,
+    "definition": "With 'she', present tense verbs ending in -sh add -es: 'brushes'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"The stars ___ brightly in the clear night sky.\"",
+    "option1": "shines",
+    "option2": "shine",
+    "option3": "shining",
+    "option4": "is shining",
+    "ans": 2,
+    "definition": "Plural subject 'The stars' takes the plural verb 'shine'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Each of the paintings ___ a gold frame.\"",
+    "option1": "are",
+    "option2": "have",
+    "option3": "has",
+    "option4": "were",
+    "ans": 3,
+    "definition": "'Each' is singular, so it takes the singular verb 'has'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"My favorite pair of scissors ___ on the desk.\"",
+    "option1": "have",
+    "option2": "is",
+    "option3": "were",
+    "option4": "are",
+    "ans": 2,
+    "definition": "'A pair' is singular, so 'My favorite pair of scissors is' is correct."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"We ___ excited to visit the planetarium tomorrow.\"",
+    "option1": "is",
+    "option2": "was",
+    "option3": "am",
+    "option4": "are",
+    "ans": 4,
+    "definition": "The plural pronoun 'We' uses 'are'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"I ___ learning how to play the acoustic guitar.\"",
+    "option1": "are",
+    "option2": "is",
+    "option3": "am",
+    "option4": "were",
+    "ans": 3,
+    "definition": "The pronoun 'I' always pairs with 'am' in the present tense."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"The baby ___ whenever she hears a funny rattle.\"",
+    "option1": "laughing",
+    "option2": "laugh",
+    "option3": "are laughing",
+    "option4": "laughs",
+    "ans": 4,
+    "definition": "Singular subject 'The baby' takes 'laughs'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Many children ___ playing tag on the playground.\"",
+    "option1": "were",
+    "option2": "was",
+    "option3": "is",
+    "option4": "has",
+    "ans": 1,
+    "definition": "Plural subject 'Many children' takes 'were'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Nobody ___ the secret code to the treehouse.\"",
+    "option1": "knows",
+    "option2": "knowing",
+    "option3": "are knowing",
+    "option4": "know",
+    "ans": 1,
+    "definition": "'Nobody' is a singular indefinite pronoun, so use 'knows'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"The cookies in the jar ___ fresh and warm.\"",
+    "option1": "smelling",
+    "option2": "smells",
+    "option3": "smell",
+    "option4": "is smelling",
+    "ans": 3,
+    "definition": "Plural subject 'The cookies' takes the verb 'smell'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"A flock of geese ___ flying in a V-shape.\"",
+    "option1": "are",
+    "option2": "were",
+    "option3": "have",
+    "option4": "is",
+    "ans": 4,
+    "definition": "The collective noun 'A flock' acts as one group, so it takes 'is'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"The teacher and the students ___ reading silently.\"",
+    "option1": "is",
+    "option2": "has",
+    "option3": "are",
+    "option4": "was",
+    "ans": 3,
+    "definition": "'The teacher and the students' is plural, so it uses 'are'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"That tall giraffe ___ leaves from the treetops.\"",
+    "option1": "eats",
+    "option2": "eating",
+    "option3": "eat",
+    "option4": "are eating",
+    "ans": 1,
+    "definition": "Singular subject 'That tall giraffe' takes 'eats'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Ten minutes ___ not enough time to finish the art project.\"",
+    "option1": "have",
+    "option2": "were",
+    "option3": "is",
+    "option4": "are",
+    "ans": 3,
+    "definition": "A single block of time ('Ten minutes') takes the singular verb 'is'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"The dogs ___ loudly whenever the mail carrier arrives.\"",
+    "option1": "bark",
+    "option2": "is barking",
+    "option3": "barking",
+    "option4": "barks",
+    "ans": 1,
+    "definition": "Plural subject 'The dogs' uses 'bark'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"He ___ his homework right after having a snack.\"",
+    "option1": "doing",
+    "option2": "does",
+    "option3": "are doing",
+    "option4": "do",
+    "ans": 2,
+    "definition": "The singular pronoun 'He' takes 'does'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"All the apples in this bowl ___ crisp and sweet.\"",
+    "option1": "is tasting",
+    "option2": "tastes",
+    "option3": "taste",
+    "option4": "tasting",
+    "ans": 3,
+    "definition": "Plural subject 'All the apples' takes 'taste'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"Either Zain or his twin brother ___ bringing the soccer ball.\"",
+    "option1": "is",
+    "option2": "are",
+    "option3": "have",
+    "option4": "were",
+    "ans": 1,
+    "definition": "With 'either...or' and two singular nouns, use singular 'is'."
+  },
+  {
+    "question": "Choose the verb that agrees with the subject: \"My grandmother ___ the coziest sweaters for winter.\"",
+    "option1": "are knitting",
+    "option2": "knit",
+    "option3": "knitting",
+    "option4": "knits",
+    "ans": 4,
+    "definition": "Singular subject 'My grandmother' takes 'knits'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"I packed ___ orange in my lunchbox today.\"",
+    "option1": "a",
+    "option2": "those",
+    "option3": "many",
+    "option4": "an",
+    "ans": 4,
+    "definition": "Use 'an' before words that start with a vowel sound, like 'orange'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"We saw ___ elephant spraying water with its trunk.\"",
+    "option1": "two",
+    "option2": "a",
+    "option3": "these",
+    "option4": "an",
+    "ans": 4,
+    "definition": "'Elephant' begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Please hand me ___ umbrella before we walk outside.\"",
+    "option1": "a",
+    "option2": "few",
+    "option3": "an",
+    "option4": "some",
+    "ans": 3,
+    "definition": "'Umbrella' begins with a short 'u' vowel sound, so use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"It took ___ hour to bake the banana bread.\"",
+    "option1": "a",
+    "option2": "many",
+    "option3": "these",
+    "option4": "an",
+    "ans": 4,
+    "definition": "The 'h' in 'hour' is silent, so it starts with a vowel sound and takes 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"She drew ___ unicorn with a sparkling silver horn.\"",
+    "option1": "both",
+    "option2": "a",
+    "option3": "several",
+    "option4": "an",
+    "ans": 2,
+    "definition": "'Unicorn' starts with a 'yoo' consonant sound, so it takes 'a'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"He is ___ honest boy who always tells the truth.\"",
+    "option1": "two",
+    "option2": "an",
+    "option3": "few",
+    "option4": "a",
+    "ans": 2,
+    "definition": "The 'h' in 'honest' is silent, giving a vowel sound, so use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Look up! ___ moon is glowing brightly tonight.\"",
+    "option1": "The",
+    "option2": "An",
+    "option3": "Many",
+    "option4": "A",
+    "ans": 1,
+    "definition": "Use 'The' for something unique that everyone knows, like the Earth's moon."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Maya wants to ride ___ bicycle with a wicker basket.\"",
+    "option1": "a",
+    "option2": "both",
+    "option3": "these",
+    "option4": "an",
+    "ans": 1,
+    "definition": "'Bicycle' starts with a 'b' consonant sound, so use 'a'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"An astronaut wears ___ helmet in outer space.\"",
+    "option1": "few",
+    "option2": "an",
+    "option3": "several",
+    "option4": "a",
+    "ans": 4,
+    "definition": "'Helmet' begins with a sounded 'h' consonant, so use 'a'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"We built ___ igloo out of packed snowblocks.\"",
+    "option1": "both",
+    "option2": "these",
+    "option3": "a",
+    "option4": "an",
+    "ans": 4,
+    "definition": "'Igloo' begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Have you ever seen ___ octopus in an aquarium?\"",
+    "option1": "many",
+    "option2": "an",
+    "option3": "a",
+    "option4": "several",
+    "ans": 2,
+    "definition": "'Octopus' starts with an 'o' vowel sound, so use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"My uncle teaches science at ___ university.\"",
+    "option1": "few",
+    "option2": "an",
+    "option3": "a",
+    "option4": "both",
+    "ans": 3,
+    "definition": "'University' starts with a 'yoo' consonant sound, so it uses 'a'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"I found ___ shiny acorn under the oak tree.\"",
+    "option1": "many",
+    "option2": "an",
+    "option3": "a",
+    "option4": "these",
+    "ans": 3,
+    "definition": "'Shiny' starts with a consonant sound, so we say 'a shiny acorn'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Dad gave me ___ extra slice of watermelon.\"",
+    "option1": "two",
+    "option2": "a",
+    "option3": "these",
+    "option4": "an",
+    "ans": 4,
+    "definition": "'Extra' begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"___ sun gives light and warmth to our planet.\"",
+    "option1": "The",
+    "option2": "Several",
+    "option3": "A",
+    "option4": "An",
+    "ans": 1,
+    "definition": "There is one sun in our sky, so we say 'The sun'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"They sailed across the sea to ___ tropical island.\"",
+    "option1": "both",
+    "option2": "an",
+    "option3": "many",
+    "option4": "a",
+    "ans": 4,
+    "definition": "'Tropical' begins with a consonant sound 't', so use 'a tropical island'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"We spotted ___ eagle soaring high over the canyon.\"",
+    "option1": "few",
+    "option2": "an",
+    "option3": "a",
+    "option4": "those",
+    "ans": 2,
+    "definition": "'Eagle' starts with a vowel sound, so use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Please turn down ___ one-way street on the left.\"",
+    "option1": "many",
+    "option2": "a",
+    "option3": "both",
+    "option4": "an",
+    "ans": 2,
+    "definition": "'One-way' begins with a 'w' consonant sound, so it takes 'a'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Dr. Khan took ___ X-ray of my sprained wrist.\"",
+    "option1": "a",
+    "option2": "few",
+    "option3": "an",
+    "option4": "these",
+    "ans": 3,
+    "definition": "'X-ray' begins with the vowel sound 'ex', so it takes 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"I read ___ exciting adventure chapter before bed.\"",
+    "option1": "both",
+    "option2": "an",
+    "option3": "many",
+    "option4": "a",
+    "ans": 2,
+    "definition": "'Exciting' starts with a vowel sound, so use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Grandma knitted ___ yellow scarf for winter.\"",
+    "option1": "those",
+    "option2": "several",
+    "option3": "a",
+    "option4": "an",
+    "ans": 3,
+    "definition": "'Yellow' begins with a 'y' consonant sound, so use 'a'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"The museum has ___ ancient fossil on display.\"",
+    "option1": "an",
+    "option2": "a",
+    "option3": "two",
+    "option4": "these",
+    "ans": 1,
+    "definition": "'Ancient' begins with a vowel sound, so use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Pass me ___ salt shaker on the dining table, please.\"",
+    "option1": "the",
+    "option2": "few",
+    "option3": "an",
+    "option4": "both",
+    "ans": 1,
+    "definition": "'The' points to a specific object both people can see."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"She adopted ___ adorable brown hamster.\"",
+    "option1": "two",
+    "option2": "a",
+    "option3": "an",
+    "option4": "those",
+    "ans": 3,
+    "definition": "'Adorable' begins with a vowel sound, so use 'an'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"A firefighter wears ___ uniform made to resist heat.\"",
+    "option1": "both",
+    "option2": "many",
+    "option3": "a",
+    "option4": "an",
+    "ans": 3,
+    "definition": "'Uniform' begins with a 'yoo' consonant sound, so use 'a'."
+  },
+  {
+    "question": "Choose the best article to complete the sentence: \"Wait ___ minute while I tie my shoelaces!\"",
+    "option1": "a",
+    "option2": "both",
+    "option3": "an",
+    "option4": "several",
+    "ans": 1,
+    "definition": "'Minute' starts with an 'm' consonant sound, so use 'a'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Maya and ___ are going to the library after school.\"",
+    "option1": "my",
+    "option2": "mine",
+    "option3": "me",
+    "option4": "I",
+    "ans": 4,
+    "definition": "Use the subject pronoun 'I' when it is part of the sentence's subject."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Grandpa baked warm cookies for Sam and ___.\"",
+    "option1": "me",
+    "option2": "I",
+    "option3": "we",
+    "option4": "my",
+    "ans": 1,
+    "definition": "After a preposition like 'for', use the object pronoun 'me'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"That blue backpack belongs to Zara. It is ___.\"",
+    "option1": "she",
+    "option2": "her",
+    "option3": "hers",
+    "option4": "hers'",
+    "ans": 3,
+    "definition": "'Hers' is a possessive pronoun that stands alone without a noun after it."
+  },
+  {
+    "question": "Pick the correct pronoun: \"The stray kitten licked ___ soft white paws.\"",
+    "option1": "its",
+    "option2": "his",
+    "option3": "their",
+    "option4": "it's",
+    "ans": 1,
+    "definition": "'Its' (no apostrophe) shows possession; 'it's' means 'it is'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Leo and Noah finished ___ science poster early.\"",
+    "option1": "their",
+    "option2": "they're",
+    "option3": "theirs",
+    "option4": "there",
+    "ans": 1,
+    "definition": "'Their' is a possessive adjective showing something belongs to them."
+  },
+  {
+    "question": "Pick the correct pronoun: \"I fixed the loose bicycle chain all by ___.\"",
+    "option1": "me",
+    "option2": "mine",
+    "option3": "meself",
+    "option4": "myself",
+    "ans": 4,
+    "definition": "'Myself' is the correct reflexive pronoun matching 'I'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"The children made the paper lanterns by ___.\"",
+    "option1": "them",
+    "option2": "themself",
+    "option3": "themselves",
+    "option4": "theirselves",
+    "ans": 3,
+    "definition": "'Themselves' is the standard plural reflexive pronoun."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Please give the permission slip to ___ before Friday.\"",
+    "option1": "him",
+    "option2": "himself",
+    "option3": "he",
+    "option4": "his",
+    "ans": 1,
+    "definition": "After the preposition 'to', use the object pronoun 'him'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"___ won first place in the spelling bee!\"",
+    "option1": "Hers",
+    "option2": "Herself",
+    "option3": "Her",
+    "option4": "She",
+    "ans": 4,
+    "definition": "'She' is the subject pronoun doing the action of winning."
+  },
+  {
+    "question": "Pick the correct pronoun: \"This red umbrella is not mine; is it ___?\"",
+    "option1": "your",
+    "option2": "you're",
+    "option3": "yours",
+    "option4": "you",
+    "ans": 3,
+    "definition": "'Yours' is a possessive pronoun that does not need a noun after it."
+  },
+  {
+    "question": "Pick the correct pronoun: \"___ forgot to close the gate before leaving?\"",
+    "option1": "Which",
+    "option2": "Whose",
+    "option3": "Who",
+    "option4": "Whom",
+    "ans": 3,
+    "definition": "'Who' is used as the subject performing the action 'forgot'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"___ pencil is lying under the front desk?\"",
+    "option1": "Whom",
+    "option2": "Who",
+    "option3": "Who's",
+    "option4": "Whose",
+    "ans": 4,
+    "definition": "'Whose' asks about ownership, whereas 'who's' means 'who is'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"The coach cheered for ___ during the final lap.\"",
+    "option1": "ours",
+    "option2": "we",
+    "option3": "our",
+    "option4": "us",
+    "ans": 4,
+    "definition": "After the preposition 'for', use the object pronoun 'us'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"___ cheered loudly when the home run flew over the fence.\"",
+    "option1": "We",
+    "option2": "Ours",
+    "option3": "Our",
+    "option4": "Us",
+    "ans": 1,
+    "definition": "'We' is the subject pronoun performing the action 'cheered'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"My dog wags ___ tail whenever it hears the treat jar.\"",
+    "option1": "it's",
+    "option2": "its'",
+    "option3": "its",
+    "option4": "it",
+    "ans": 3,
+    "definition": "'Its' shows ownership without an apostrophe."
+  },
+  {
+    "question": "Pick the correct pronoun: \"You should be proud of ___ for practicing every day!\"",
+    "option1": "yours",
+    "option2": "youself",
+    "option3": "your",
+    "option4": "yourself",
+    "ans": 4,
+    "definition": "'Yourself' is the singular reflexive pronoun matching 'you'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"If anyone calls, tell ___ I will be back soon.\"",
+    "option1": "them",
+    "option2": "they",
+    "option3": "their",
+    "option4": "theirs",
+    "ans": 1,
+    "definition": "After the verb 'tell', use the object pronoun 'them'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Our classroom is big, and ___ has a cozy reading corner.\"",
+    "option1": "it's",
+    "option2": "they",
+    "option3": "its",
+    "option4": "it",
+    "ans": 4,
+    "definition": "'It' replaces the singular noun 'Our classroom'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"That soccer trophy on the shelf is ___.\"",
+    "option1": "us",
+    "option2": "our",
+    "option3": "ours",
+    "option4": "we",
+    "ans": 3,
+    "definition": "'Ours' is a possessive pronoun standing alone at the end of the sentence."
+  },
+  {
+    "question": "Pick the correct pronoun: \"___ are the best friends anyone could ask for.\"",
+    "option1": "They",
+    "option2": "Them",
+    "option3": "Theirs",
+    "option4": "Their",
+    "ans": 1,
+    "definition": "'They' is the subject pronoun before the verb 'are'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Sara invited both Ava and ___ to her birthday party.\"",
+    "option1": "herself",
+    "option2": "hers",
+    "option3": "her",
+    "option4": "she",
+    "ans": 3,
+    "definition": "Use the object pronoun 'her' as the object of the verb 'invited'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Look at ___ tall oak trees across the street!\"",
+    "option1": "this",
+    "option2": "those",
+    "option3": "that",
+    "option4": "them",
+    "ans": 2,
+    "definition": "'Those' points to plural things that are far away."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Hold ___ shiny seashell right here in my hand.\"",
+    "option1": "those",
+    "option2": "these",
+    "option3": "this",
+    "option4": "them",
+    "ans": 3,
+    "definition": "'This' points to a single object that is close by."
+  },
+  {
+    "question": "Pick the correct pronoun: \"He built the wooden birdhouse all by ___.\"",
+    "option1": "himself",
+    "option2": "him",
+    "option3": "hisself",
+    "option4": "his",
+    "ans": 1,
+    "definition": "'Himself' is the correct reflexive pronoun for 'he'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"The twin sisters shared ___ box of colored markers.\"",
+    "option1": "their",
+    "option2": "there",
+    "option3": "theirs",
+    "option4": "they're",
+    "ans": 1,
+    "definition": "'Their' shows that the box belongs to the twin sisters."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Which pronoun best replaces 'the books' in 'Put the books on the shelf'?\"",
+    "option1": "their",
+    "option2": "it",
+    "option3": "they",
+    "option4": "them",
+    "ans": 4,
+    "definition": "'The books' is plural and receives the action, so replace it with 'them'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Which pronoun best replaces 'Mr. Patel' in 'Mr. Patel teaches music'?\"",
+    "option1": "His",
+    "option2": "They",
+    "option3": "Him",
+    "option4": "He",
+    "ans": 4,
+    "definition": "'Mr. Patel' is the singular male subject, so 'He' replaces it."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Please pass ___ crayons on the table near me.\"",
+    "option1": "this",
+    "option2": "them",
+    "option3": "that",
+    "option4": "these",
+    "ans": 4,
+    "definition": "'These' points to plural items that are nearby."
+  },
+  {
+    "question": "Pick the correct pronoun: \"Did you see the rainbow? ___ stretched across the whole sky!\"",
+    "option1": "It",
+    "option2": "They",
+    "option3": "He",
+    "option4": "Its",
+    "ans": 1,
+    "definition": "The singular pronoun 'It' refers back to 'the rainbow'."
+  },
+  {
+    "question": "Pick the correct pronoun: \"The cat groomed ___ after eating its dinner.\"",
+    "option1": "its",
+    "option2": "themselves",
+    "option3": "itself",
+    "option4": "it",
+    "ans": 3,
+    "definition": "'Itself' is the reflexive pronoun matching 'the cat'."
+  },
+  {
+    "question": "What is the correct contraction for 'do not'?",
+    "option1": "don't",
+    "option2": "dont'",
+    "option3": "donot",
+    "option4": "do'nt",
+    "ans": 1,
+    "definition": "'Don't' combines 'do' and 'not', with the apostrophe replacing the 'o'."
+  },
+  {
+    "question": "What is the correct contraction for 'will not'?",
+    "option1": "willn't",
+    "option2": "won't",
+    "option3": "wo'nt",
+    "option4": "wont",
+    "ans": 2,
+    "definition": "'Won't' is an irregular contraction for 'will not'."
+  },
+  {
+    "question": "What is the correct contraction for 'cannot'?",
+    "option1": "ca'nt",
+    "option2": "cann't",
+    "option3": "cant'",
+    "option4": "can't",
+    "ans": 4,
+    "definition": "'Can't' shortens 'cannot', replacing 'no' with an apostrophe."
+  },
+  {
+    "question": "What is the correct contraction for 'she is'?",
+    "option1": "she's",
+    "option2": "she'is",
+    "option3": "shes'",
+    "option4": "shes",
+    "ans": 1,
+    "definition": "'She's' combines 'she' and 'is', replacing the 'i' with an apostrophe."
+  },
+  {
+    "question": "What is the correct contraction for 'they are'?",
+    "option1": "there",
+    "option2": "they're",
+    "option3": "theyre'",
+    "option4": "their",
+    "ans": 2,
+    "definition": "'They're' is the contraction of 'they are'."
+  },
+  {
+    "question": "What is the correct contraction for 'you are'?",
+    "option1": "you're",
+    "option2": "you'r",
+    "option3": "your",
+    "option4": "youre'",
+    "ans": 1,
+    "definition": "'You're' shortens 'you are', while 'your' shows possession."
+  },
+  {
+    "question": "What is the correct contraction for 'we will'?",
+    "option1": "we'll",
+    "option2": "well'",
+    "option3": "we'l",
+    "option4": "wew'll",
+    "ans": 1,
+    "definition": "'We'll' combines 'we' and 'will', replacing 'wi' with an apostrophe."
+  },
+  {
+    "question": "What is the correct contraction for 'I have'?",
+    "option1": "Ive'",
+    "option2": "I'hv",
+    "option3": "I'v",
+    "option4": "I've",
+    "ans": 4,
+    "definition": "'I've' combines 'I' and 'have', replacing 'ha' with an apostrophe."
+  },
+  {
+    "question": "What is the correct contraction for 'it is'?",
+    "option1": "its",
+    "option2": "its'",
+    "option3": "it's",
+    "option4": "i'ts",
+    "ans": 3,
+    "definition": "'It's' with an apostrophe always means 'it is' or 'it has'."
+  },
+  {
+    "question": "What is the correct contraction for 'let us'?",
+    "option1": "let's",
+    "option2": "le'ts",
+    "option3": "lets'",
+    "option4": "lets",
+    "ans": 1,
+    "definition": "'Let's' combines 'let' and 'us', as in 'Let's play a game!'"
+  },
+  {
+    "question": "What is the correct contraction for 'did not'?",
+    "option1": "din't",
+    "option2": "did'nt",
+    "option3": "didn't",
+    "option4": "didnt'",
+    "ans": 3,
+    "definition": "'Didn't' combines 'did' and 'not', replacing the 'o' with an apostrophe."
+  },
+  {
+    "question": "What is the correct contraction for 'could not'?",
+    "option1": "couldnt'",
+    "option2": "could'nt",
+    "option3": "couldn't",
+    "option4": "coudn't",
+    "ans": 3,
+    "definition": "'Couldn't' joins 'could' and 'not' with an apostrophe replacing 'o'."
+  },
+  {
+    "question": "What is the correct contraction for 'should not'?",
+    "option1": "should'nt",
+    "option2": "shouldnt'",
+    "option3": "shoudn't",
+    "option4": "shouldn't",
+    "ans": 4,
+    "definition": "'Shouldn't' stands for 'should not'."
+  },
+  {
+    "question": "What is the correct contraction for 'does not'?",
+    "option1": "doesnt'",
+    "option2": "dosn't",
+    "option3": "doesn't",
+    "option4": "does'nt",
+    "ans": 3,
+    "definition": "'Doesn't' combines 'does' and 'not', replacing the 'o' with an apostrophe."
+  },
+  {
+    "question": "What is the correct contraction for 'would not'?",
+    "option1": "woudn't",
+    "option2": "wouldnt'",
+    "option3": "wouldn't",
+    "option4": "would'nt",
+    "ans": 3,
+    "definition": "'Wouldn't' combines 'would' and 'not'."
+  },
+  {
+    "question": "What is the correct contraction for 'I am'?",
+    "option1": "Im",
+    "option2": "I'am",
+    "option3": "Im'",
+    "option4": "I'm",
+    "ans": 4,
+    "definition": "'I'm' combines 'I' and 'am', and 'I' is always capitalized."
+  },
+  {
+    "question": "What is the correct contraction for 'were not'?",
+    "option1": "were'nt",
+    "option2": "we'rent",
+    "option3": "weren't",
+    "option4": "werent'",
+    "ans": 3,
+    "definition": "'Weren't' joins 'were' and 'not' with an apostrophe."
+  },
+  {
+    "question": "What is the correct contraction for 'has not'?",
+    "option1": "ha'snt",
+    "option2": "has'nt",
+    "option3": "hasnt'",
+    "option4": "hasn't",
+    "ans": 4,
+    "definition": "'Hasn't' combines 'has' and 'not'."
+  },
+  {
+    "question": "What is the correct contraction for 'they have'?",
+    "option1": "the'yve",
+    "option2": "they'v",
+    "option3": "theyve'",
+    "option4": "they've",
+    "ans": 4,
+    "definition": "'They've' shortens 'they have', replacing 'ha' with an apostrophe."
+  },
+  {
+    "question": "What is the correct contraction for 'who is'?",
+    "option1": "who's",
+    "option2": "whos'",
+    "option3": "who'is",
+    "option4": "whose",
+    "ans": 1,
+    "definition": "'Who's' means 'who is', while 'whose' asks about ownership."
+  },
+  {
+    "question": "Which phrase correctly shows that ONE girl owns a notebook?",
+    "option1": "the girls' notebook",
+    "option2": "the girls notebook",
+    "option3": "the girl notebook's",
+    "option4": "the girl's notebook",
+    "ans": 4,
+    "definition": "For one singular owner, add an apostrophe and 's': 'girl's'."
+  },
+  {
+    "question": "Which phrase correctly shows that TWO boys share the bikes?",
+    "option1": "the boys bikes'",
+    "option2": "the boy bikes",
+    "option3": "the boys' bikes",
+    "option4": "the boy's bikes",
+    "ans": 3,
+    "definition": "For a plural noun ending in 's', put the apostrophe after the 's': 'boys''."
+  },
+  {
+    "question": "Which phrase correctly shows that the toys belong to the children?",
+    "option1": "the childrens' toys",
+    "option2": "the childrens toys",
+    "option3": "the child's toys",
+    "option4": "the children's toys",
+    "ans": 4,
+    "definition": "'Children' is a plural noun not ending in 's', so add apostrophe + 's': 'children's'."
+  },
+  {
+    "question": "Which phrase correctly shows that the dog owns its bone?",
+    "option1": "the dog's bone",
+    "option2": "the dogs bone",
+    "option3": "the dog bone's",
+    "option4": "the dogs' bone",
+    "ans": 1,
+    "definition": "One dog owns the bone, so write 'the dog's bone'."
+  },
+  {
+    "question": "Which sentence uses an apostrophe correctly?",
+    "option1": "Its' time for recess!",
+    "option2": "It's' time for recess!",
+    "option3": "Its time for recess!",
+    "option4": "It's time for recess!",
+    "ans": 4,
+    "definition": "'It's' is the contraction for 'It is', so 'It's time for recess!' is correct."
+  },
+  {
+    "question": "Which sentence uses 'you're' correctly?",
+    "option1": "That is you're paintbrush.",
+    "option2": "I like you're painting.",
+    "option3": "You're backpack is heavy.",
+    "option4": "You're a wonderful artist.",
+    "ans": 4,
+    "definition": "'You're' means 'you are'—'You are a wonderful artist.'"
+  },
+  {
+    "question": "Which sentence uses 'they're' correctly?",
+    "option1": "Put the shovel over they're.",
+    "option2": "They're is a bee on the flower.",
+    "option3": "That is they're garden.",
+    "option4": "They're planting tulips in the yard.",
+    "ans": 4,
+    "definition": "'They're' means 'they are'—'They are planting tulips in the yard.'"
+  },
+  {
+    "question": "What two words make the contraction 'wasn't'?",
+    "option1": "was it",
+    "option2": "were not",
+    "option3": "is not",
+    "option4": "was not",
+    "ans": 4,
+    "definition": "'Wasn't' is the shortened form of 'was not'."
+  },
+  {
+    "question": "What two words make the contraction 'he'll'?",
+    "option1": "he has",
+    "option2": "he would",
+    "option3": "he will",
+    "option4": "he is",
+    "ans": 3,
+    "definition": "'He'll' combines 'he' and 'will'."
+  },
+  {
+    "question": "What two words make the contraction 'we've'?",
+    "option1": "we are",
+    "option2": "we will",
+    "option3": "we were",
+    "option4": "we have",
+    "ans": 4,
+    "definition": "'We've' combines 'we' and 'have'."
+  },
+  {
+    "question": "Choose the right comparison word: \"A cheetah is ___ than a house cat.\"",
+    "option1": "most fast",
+    "option2": "faster",
+    "option3": "fastest",
+    "option4": "more fast",
+    "ans": 2,
+    "definition": "When comparing two things, add -er to short adjectives: 'faster'."
+  },
+  {
+    "question": "Choose the right comparison word: \"Mount Everest is the ___ mountain on Earth.\"",
+    "option1": "more tall",
+    "option2": "tallest",
+    "option3": "most tall",
+    "option4": "taller",
+    "ans": 2,
+    "definition": "When comparing three or more things, use the superlative -est: 'tallest'."
+  },
+  {
+    "question": "Choose the right comparison word: \"Today's math puzzle was ___ than yesterday's.\"",
+    "option1": "more easy",
+    "option2": "easiest",
+    "option3": "easier",
+    "option4": "easyer",
+    "ans": 3,
+    "definition": "For adjectives ending in -y, change y to i and add -er: 'easier'."
+  },
+  {
+    "question": "Choose the right comparison word: \"This is the ___ book I have ever read!\"",
+    "option1": "goodest",
+    "option2": "more good",
+    "option3": "gooder",
+    "option4": "best",
+    "ans": 4,
+    "definition": "'Good' is irregular: its comparative is 'better' and its superlative is 'best'."
+  },
+  {
+    "question": "Choose the right comparison word: \"An elephant is ___ than a mouse.\"",
+    "option1": "more heavy",
+    "option2": "heavyer",
+    "option3": "heavier",
+    "option4": "heaviest",
+    "ans": 3,
+    "definition": "Change 'y' to 'i' and add -er when comparing two things: 'heavier'."
+  },
+  {
+    "question": "Choose the right comparison word: \"That was the ___ joke in the whole comedy show.\"",
+    "option1": "funnyest",
+    "option2": "funniest",
+    "option3": "more funny",
+    "option4": "funnier",
+    "ans": 2,
+    "definition": "Change 'y' to 'i' and add -est for the superlative: 'funniest'."
+  },
+  {
+    "question": "Choose the right comparison word: \"A peacock is ___ than a pigeon.\"",
+    "option1": "most colorful",
+    "option2": "colorfulest",
+    "option3": "colorfuler",
+    "option4": "more colorful",
+    "ans": 4,
+    "definition": "Long adjectives (3+ syllables) use 'more' for comparisons: 'more colorful'."
+  },
+  {
+    "question": "Choose the right comparison word: \"This blue whale is the ___ animal in the ocean.\"",
+    "option1": "more large",
+    "option2": "largest",
+    "option3": "larger",
+    "option4": "most large",
+    "ans": 2,
+    "definition": "Use 'largest' when comparing one animal to all others."
+  },
+  {
+    "question": "Choose the right comparison word: \"My new shoes feel ___ than my old sneakers.\"",
+    "option1": "comfortabler",
+    "option2": "more comfortable",
+    "option3": "most comfortable",
+    "option4": "comfortablest",
+    "ans": 2,
+    "definition": "Use 'more' before long adjectives like 'comfortable' when comparing two items."
+  },
+  {
+    "question": "Choose the right comparison word: \"Monday's rainstorm was ___ than Tuesday's drizzle.\"",
+    "option1": "badder",
+    "option2": "baddest",
+    "option3": "worse",
+    "option4": "more bad",
+    "ans": 3,
+    "definition": "'Bad' is irregular: comparative is 'worse' and superlative is 'worst'."
+  },
+  {
+    "question": "Choose the right comparison word: \"That muddy puddle was the ___ mess of the week.\"",
+    "option1": "more bad",
+    "option2": "baddest",
+    "option3": "worst",
+    "option4": "worse",
+    "ans": 3,
+    "definition": "The superlative form of 'bad' is 'worst'."
+  },
+  {
+    "question": "Choose the right comparison word: \"Your homemade lemonade tastes ___ than store-bought juice.\"",
+    "option1": "best",
+    "option2": "more good",
+    "option3": "gooder",
+    "option4": "better",
+    "ans": 4,
+    "definition": "When comparing two things, the comparative of 'good' is 'better'."
+  },
+  {
+    "question": "Choose the right comparison word: \"Which planet is the ___ to the Sun?\"",
+    "option1": "closest",
+    "option2": "closer",
+    "option3": "most close",
+    "option4": "more close",
+    "ans": 1,
+    "definition": "Mercury is compared against all planets, so use the superlative 'closest'."
+  },
+  {
+    "question": "Choose the right comparison word: \"Summer days are ___ than winter days.\"",
+    "option1": "most long",
+    "option2": "longer",
+    "option3": "longest",
+    "option4": "more long",
+    "ans": 2,
+    "definition": "Comparing summer and winter days uses the comparative 'longer'."
+  },
+  {
+    "question": "Choose the right comparison word: \"She picked the ___ pumpkin in the whole patch.\"",
+    "option1": "more big",
+    "option2": "bigger",
+    "option3": "biggest",
+    "option4": "biger",
+    "ans": 3,
+    "definition": "Double the final consonant 'g' in 'big' before adding -est: 'biggest'."
+  },
+  {
+    "question": "Choose the right comparison word: \"A feather is ___ than a brick.\"",
+    "option1": "lighter",
+    "option2": "lightest",
+    "option3": "more light",
+    "option4": "most light",
+    "ans": 1,
+    "definition": "Comparing two objects takes -er: 'lighter'."
+  },
+  {
+    "question": "Choose the right comparison word: \"This is the ___ roller coaster in the entire amusement park!\"",
+    "option1": "excitinger",
+    "option2": "most exciting",
+    "option3": "more exciting",
+    "option4": "excitingest",
+    "ans": 2,
+    "definition": "Long adjectives use 'most' for the superlative: 'most exciting'."
+  },
+  {
+    "question": "Choose the right comparison word: \"My sister is two years ___ than I am.\"",
+    "option1": "most old",
+    "option2": "oldest",
+    "option3": "more old",
+    "option4": "older",
+    "ans": 4,
+    "definition": "Comparing two ages uses 'older'."
+  },
+  {
+    "question": "Choose the right comparison word: \"January is often the ___ month of the year where we live.\"",
+    "option1": "colder",
+    "option2": "coldest",
+    "option3": "most cold",
+    "option4": "more cold",
+    "ans": 2,
+    "definition": "Comparing January to all other months uses 'coldest'."
+  },
+  {
+    "question": "Choose the right comparison word: \"The tortoise moved ___ than the hare.\"",
+    "option1": "slowliest",
+    "option2": "more slowly",
+    "option3": "most slowly",
+    "option4": "slowlier",
+    "ans": 2,
+    "definition": "Adverbs ending in -ly usually use 'more' when comparing: 'more slowly'."
+  },
+  {
+    "question": "Choose the right comparison word: \"Who ran the ___ in the 100-meter dash?\"",
+    "option1": "more fast",
+    "option2": "most fast",
+    "option3": "fastest",
+    "option4": "faster",
+    "ans": 3,
+    "definition": "Finding the #1 runner in the race uses the superlative 'fastest'."
+  },
+  {
+    "question": "Choose the right comparison word: \"A diamond is ___ than chalk.\"",
+    "option1": "most hard",
+    "option2": "more hard",
+    "option3": "hardest",
+    "option4": "harder",
+    "ans": 4,
+    "definition": "Comparing two materials uses 'harder'."
+  },
+  {
+    "question": "Choose the right comparison word: \"This velvet pillow feels ___ than the wooden chair.\"",
+    "option1": "softest",
+    "option2": "more soft",
+    "option3": "softer",
+    "option4": "most soft",
+    "ans": 3,
+    "definition": "Comparing two things uses 'softer'."
+  },
+  {
+    "question": "Choose the right comparison word: \"Which bird has the ___ wingspan of all?\"",
+    "option1": "more wide",
+    "option2": "wider",
+    "option3": "widest",
+    "option4": "most wide",
+    "ans": 3,
+    "definition": "Comparing one bird against all birds uses 'widest'."
+  },
+  {
+    "question": "Choose the right comparison word: \"I have ___ stickers than my brother, so I'll share some.\"",
+    "option1": "manyest",
+    "option2": "more",
+    "option3": "manyer",
+    "option4": "most",
+    "ans": 2,
+    "definition": "The comparative of 'many' is 'more'."
+  },
+  {
+    "question": "Choose the right comparison word: \"Out of everyone, Mia ate the ___ sugar today.\"",
+    "option1": "less",
+    "option2": "littler",
+    "option3": "least",
+    "option4": "littlest",
+    "ans": 3,
+    "definition": "The superlative of 'little' (amount) is 'least'."
+  },
+  {
+    "question": "Which punctuation mark belongs at the end of a question, like 'Where is my backpack'?",
+    "option1": "Comma (,)",
+    "option2": "Apostrophe (')",
+    "option3": "Period (.)",
+    "option4": "Question mark (?)",
+    "ans": 4,
+    "definition": "Asking sentences always end with a question mark (?)."
+  },
+  {
+    "question": "Which punctuation mark shows strong excitement, like 'Watch out for that puddle'?",
+    "option1": "Period (.)",
+    "option2": "Question mark (?)",
+    "option3": "Exclamation mark (!)",
+    "option4": "Comma (,)",
+    "ans": 3,
+    "definition": "Exclamation marks (!) express strong feelings, surprise, or urgency."
+  },
+  {
+    "question": "Which punctuation mark ends a regular telling sentence, like 'The cat is sleeping'?",
+    "option1": "Exclamation mark (!)",
+    "option2": "Question mark (?)",
+    "option3": "Period (.)",
+    "option4": "Colon (:)",
+    "ans": 3,
+    "definition": "Declarative sentences that state a fact end with a period (.)."
+  },
+  {
+    "question": "Which sentence uses commas correctly in a list?",
+    "option1": "I packed apples grapes and, crackers.",
+    "option2": "I packed apples, grapes, and crackers.",
+    "option3": "I, packed apples, grapes and crackers.",
+    "option4": "I packed, apples grapes, and crackers.",
+    "ans": 2,
+    "definition": "Use commas to separate three or more items in a list."
+  },
+  {
+    "question": "Which date is punctuated correctly?",
+    "option1": "July 4, 2026",
+    "option2": "July, 4 2026",
+    "option3": "July, 4, 2026",
+    "option4": "July 4 2026,",
+    "ans": 1,
+    "definition": "Place a comma between the day number and the year."
+  },
+  {
+    "question": "Which letter greeting is punctuated correctly?",
+    "option1": "Dear Grandma,",
+    "option2": "Dear Grandma?",
+    "option3": "Dear, Grandma",
+    "option4": "Dear Grandma.",
+    "ans": 1,
+    "definition": "A friendly letter greeting ends with a comma."
+  },
+  {
+    "question": "Which sentence uses quotation marks correctly?",
+    "option1": "Maya said, I love reading \"mystery books!\"",
+    "option2": "Maya said \"I love reading mystery books\"!",
+    "option3": "Maya said, \"I love reading mystery books!\"",
+    "option4": "\"Maya said,\" I love reading mystery books!",
+    "ans": 3,
+    "definition": "Quotation marks go around the exact words a person speaks."
+  },
+  {
+    "question": "Which word should ALWAYS be capitalized, even in the middle of a sentence?",
+    "option1": "me",
+    "option2": "I",
+    "option3": "you",
+    "option4": "we",
+    "ans": 2,
+    "definition": "The pronoun 'I' is always written as a capital letter."
+  },
+  {
+    "question": "Which word in 'we went to the park on wednesday' needs a capital letter besides 'we'?",
+    "option1": "went",
+    "option2": "wednesday",
+    "option3": "park",
+    "option4": "the",
+    "ans": 2,
+    "definition": "Days of the week like 'Wednesday' are proper nouns and always start with a capital letter."
+  },
+  {
+    "question": "Which word in 'my birthday is in october every year' must be capitalized besides 'my'?",
+    "option1": "october",
+    "option2": "year",
+    "option3": "every",
+    "option4": "birthday",
+    "ans": 1,
+    "definition": "Names of months like 'October' are proper nouns and always begin with a capital letter."
+  },
+  {
+    "question": "Which sentence needs NO extra capital letters because it uses common nouns only?",
+    "option1": "Uncle ali flew to lahore yesterday.",
+    "option2": "Last friday, we visited clifton beach.",
+    "option3": "My little sister likes eating sweet strawberries.",
+    "option4": "Our teacher mrs. patel loves april.",
+    "ans": 3,
+    "definition": "Common nouns like 'sister' and 'strawberries' stay lowercase unless starting a sentence."
+  },
+  {
+    "question": "Which word in the book title 'charlotte's web' should be capitalized?",
+    "option1": "Neither word",
+    "option2": "Only 'Charlotte's'",
+    "option3": "Only 'Web'",
+    "option4": "Both 'Charlotte's' and 'Web'",
+    "ans": 4,
+    "definition": "Capitalize the first word and all major words in a book title: 'Charlotte's Web'."
+  },
+  {
+    "question": "Which sentence needs a question mark at the end?",
+    "option1": "The library opens at nine",
+    "option2": "What a giant rainbow",
+    "option3": "Did you remember your lunchbox",
+    "option4": "Please close the window",
+    "ans": 3,
+    "definition": "'Did you remember your lunchbox?' asks a question, so it needs a '?'."
+  },
+  {
+    "question": "Which sentence should end with a period?",
+    "option1": "My favorite planet is Saturn",
+    "option2": "Can you see the comet",
+    "option3": "How far away is Mars",
+    "option4": "Hooray, we won the game",
+    "ans": 1,
+    "definition": "'My favorite planet is Saturn.' is a statement that tells a fact."
+  },
+  {
+    "question": "Where does the comma go in this sentence: 'Yes I would like some juice.'?",
+    "option1": "After 'like'",
+    "option2": "After 'I'",
+    "option3": "After 'Yes'",
+    "option4": "After 'some'",
+    "ans": 3,
+    "definition": "Put a comma after introductory words like 'Yes' or 'No' at the start of a sentence."
+  },
+  {
+    "question": "Which city and country are punctuated correctly?",
+    "option1": "Lahore Pakistan,",
+    "option2": "Lahore. Pakistan",
+    "option3": "Lahore, Pakistan",
+    "option4": "Lahore; Pakistan",
+    "ans": 3,
+    "definition": "Use a comma to separate a city name from its country."
+  },
+  {
+    "question": "Which type of word should ALWAYS begin with a capital letter?",
+    "option1": "A common animal like rabbit",
+    "option2": "A regular season like winter",
+    "option3": "A favorite food like mango",
+    "option4": "A holiday name like Eid ul-Fitr",
+    "ans": 4,
+    "definition": "Special holidays and celebrations are proper nouns and start with capital letters."
+  },
+  {
+    "question": "Which sentence uses commas correctly when speaking directly to someone?",
+    "option1": "Thank you Mom for, packing my snack.",
+    "option2": "Thank you, Mom, for packing my snack.",
+    "option3": "Thank you Mom, for packing, my snack.",
+    "option4": "Thank, you Mom for packing my snack.",
+    "ans": 2,
+    "definition": "Use commas to set off the name of the person you are talking to."
+  },
+  {
+    "question": "Which punctuation mark joins two independent clauses with 'and' or 'but'?",
+    "option1": "Period (.)",
+    "option2": "Question mark (?)",
+    "option3": "Exclamation mark (!)",
+    "option4": "Comma (,)",
+    "ans": 4,
+    "definition": "Place a comma before conjunctions like 'and' or 'but' when joining two complete sentences."
+  },
+  {
+    "question": "Which word in 'my friend speaks urdu and spanish' needs a capital letter besides 'my'?",
+    "option1": "Only 'and'",
+    "option2": "Only 'speaks'",
+    "option3": "Only 'friend'",
+    "option4": "Both 'urdu' and 'spanish'",
+    "ans": 4,
+    "definition": "Names of languages like 'Urdu' and 'Spanish' are proper nouns and always capitalized."
+  },
+  {
+    "question": "Which punctuation mark shows where letters were left out in a contraction?",
+    "option1": "Quotation mark (\")",
+    "option2": "Comma (,)",
+    "option3": "Apostrophe (')",
+    "option4": "Period (.)",
+    "ans": 3,
+    "definition": "An apostrophe replaces missing letters in contractions like 'can't' or 'don't'."
+  },
+  {
+    "question": "Which sentence ends with the correct punctuation?",
+    "option1": "How tall is that giraffe'",
+    "option2": "How tall is that giraffe.",
+    "option3": "How tall is that giraffe?",
+    "option4": "How tall is that giraffe,",
+    "ans": 3,
+    "definition": "'How tall is that giraffe?' asks for information, so it ends with a question mark."
+  },
+  {
+    "question": "In 'the indus river is very long', which words are proper nouns that need capitals?",
+    "option1": "Only long",
+    "option2": "very and long",
+    "option3": "the and is",
+    "option4": "Indus and River",
+    "ans": 4,
+    "definition": "Both words in a specific river's name ('Indus River') are proper nouns and should be capitalized."
+  },
+  {
+    "question": "Which closing of a friendly letter is punctuated correctly?",
+    "option1": "Your friend?",
+    "option2": "Your friend!",
+    "option3": "Your, friend",
+    "option4": "Your friend,",
+    "ans": 4,
+    "definition": "A letter closing such as 'Sincerely,' or 'Your friend,' ends with a comma."
+  },
+  {
+    "question": "Which word in 'we saw the pacific ocean' needs capitalizing besides 'we'?",
+    "option1": "None of them",
+    "option2": "the",
+    "option3": "Pacific Ocean",
+    "option4": "saw",
+    "ans": 3,
+    "definition": "'Pacific Ocean' is the specific name of an ocean, so both words are capitalized."
+  },
+  {
+    "question": "Which sentence correctly joins two complete thoughts?",
+    "option1": "I wanted to go outside. but it started raining.",
+    "option2": "I wanted to go outside, but it started raining.",
+    "option3": "I wanted, to go outside but it started raining.",
+    "option4": "I wanted to go outside but, it started raining.",
+    "ans": 2,
+    "definition": "Use a comma before 'but' when joining two complete sentences."
+  },
+  {
+    "question": "Which sentence shows an exclamation properly?",
+    "option1": "What an amazing magic trick,",
+    "option2": "What an amazing magic trick?",
+    "option3": "What an amazing magic trick!",
+    "option4": "What an amazing magic trick.",
+    "ans": 3,
+    "definition": "Exclamatory sentences starting with 'What a...' or 'How...' end with an exclamation mark."
+  },
+  {
+    "question": "Which word in 'dr. ahmad works at city hospital' is a title that needs a capital letter?",
+    "option1": "at",
+    "option2": "hospital alone",
+    "option3": "Dr.",
+    "option4": "works",
+    "ans": 3,
+    "definition": "Titles before a name, like 'Dr.', 'Mr.', or 'Ms.', always begin with a capital letter."
+  },
+  {
+    "question": "Which punctuation mark separates items in a series of three or more?",
+    "option1": "Comma (,)",
+    "option2": "Question mark (?)",
+    "option3": "Apostrophe (')",
+    "option4": "Hyphen (-)",
+    "ans": 1,
+    "definition": "Commas keep lists clear, such as 'red, yellow, and blue'."
+  },
+  {
+    "question": "Which word in 'we visited karachi during summer' is a proper noun?",
+    "option1": "during",
+    "option2": "Karachi",
+    "option3": "summer",
+    "option4": "visited",
+    "ans": 2,
+    "definition": "City names like 'Karachi' are proper nouns and are capitalized, while general seasons like 'summer' are lowercase."
+  },
+  {
+    "question": "Which sentence is written in the FUTURE tense?",
+    "option1": "We will plant sunflowers tomorrow.",
+    "option2": "We plant sunflowers every spring.",
+    "option3": "We planted sunflowers yesterday.",
+    "option4": "We are planting sunflowers now.",
+    "ans": 1,
+    "definition": "Using 'will' + verb shows an action that has not happened yet (future tense)."
+  },
+  {
+    "question": "Which sentence is written in the PRESENT tense?",
+    "option1": "The baker will make fresh bread tomorrow.",
+    "option2": "The baker made fresh bread yesterday.",
+    "option3": "The baker makes fresh bread every morning.",
+    "option4": "The baker had made fresh bread.",
+    "ans": 3,
+    "definition": "'Makes' shows an action that happens regularly right now (present tense)."
+  },
+  {
+    "question": "Which sentence is written in the PAST tense?",
+    "option1": "The rain stops every afternoon.",
+    "option2": "The rain is stopping now.",
+    "option3": "The rain will stop soon.",
+    "option4": "The rain stopped before recess began.",
+    "ans": 4,
+    "definition": "'Stopped' and 'began' describe actions that already finished (past tense)."
+  },
+  {
+    "question": "Choose the future tense verb: 'Next summer, we ___ our cousins in Multan.'",
+    "option1": "visit",
+    "option2": "are visiting yesterday",
+    "option3": "visited",
+    "option4": "will visit",
+    "ans": 4,
+    "definition": "Add 'will' before 'visit' to show a future action."
+  },
+  {
+    "question": "Choose the present continuous verb: 'Right now, Omar ___ a dinosaur picture.'",
+    "option1": "is drawing",
+    "option2": "drawn",
+    "option3": "drew",
+    "option4": "will draw",
+    "ans": 1,
+    "definition": "'Is drawing' shows an action happening right at this moment."
+  },
+  {
+    "question": "Choose the past continuous verb: 'At 4 o'clock yesterday, we ___ soccer.'",
+    "option1": "will play",
+    "option2": "are playing",
+    "option3": "plays",
+    "option4": "were playing",
+    "ans": 4,
+    "definition": "'Were playing' describes an ongoing action in the past."
+  },
+  {
+    "question": "Which group of words is a COMPLETE sentence?",
+    "option1": "The brown squirrel climbed the pine tree.",
+    "option2": "Climbed the pine tree quickly.",
+    "option3": "The brown squirrel on the branch.",
+    "option4": "Running through the sunny park.",
+    "ans": 1,
+    "definition": "A complete sentence needs both a subject ('The brown squirrel') and a predicate ('climbed the pine tree')."
+  },
+  {
+    "question": "Which group of words is a sentence FRAGMENT (incomplete)?",
+    "option1": "The puppy slept soundly.",
+    "option2": "My cat chased a feather.",
+    "option3": "We read three stories.",
+    "option4": "Under the cozy blanket.",
+    "ans": 4,
+    "definition": "'Under the cozy blanket.' lacks both a subject doing something and a verb."
+  },
+  {
+    "question": "Identify the simple subject in: 'The cheerful robin sang a sweet song.'",
+    "option1": "robin",
+    "option2": "cheerful",
+    "option3": "sweet",
+    "option4": "sang",
+    "ans": 1,
+    "definition": "The simple subject is the main noun that the sentence is about: 'robin'."
+  },
+  {
+    "question": "Identify the simple predicate (verb) in: 'Ten tiny ants marched across the log.'",
+    "option1": "ants",
+    "option2": "tiny",
+    "option3": "across",
+    "option4": "marched",
+    "ans": 4,
+    "definition": "The simple predicate is the main verb telling what the ants did: 'marched'."
+  }
+]

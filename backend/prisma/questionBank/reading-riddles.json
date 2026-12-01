@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What has hands and a face, but cannot clap or smile?",
+    "option1": "A puppet",
+    "option2": "A statue",
+    "option3": "A clock",
+    "option4": "A robot",
+    "ans": 3,
+    "definition": "A clock has a round face and hour and minute hands, yet it cannot clap!"
+  },
+  {
+    "question": "What gets wetter and wetter the more it dries?",
+    "option1": "A raincoat",
+    "option2": "A towel",
+    "option3": "A cloud",
+    "option4": "A puddle",
+    "ans": 2,
+    "definition": "Each time a towel dries your wet hands or body, the towel itself soaks up more water!"
+  },
+  {
+    "question": "What has keys that open no locks, space without a room, and lets you enter without going inside?",
+    "option1": "A piano",
+    "option2": "A treasure chest",
+    "option3": "A suitcase",
+    "option4": "A keyboard",
+    "ans": 4,
+    "definition": "A computer keyboard has keys, a Space bar, and an Enter key—none of which open doors!"
+  },
+  {
+    "question": "What has 88 black and white keys, yet cannot open a single door?",
+    "option1": "A piano",
+    "option2": "A typewriter",
+    "option3": "A padlock",
+    "option4": "A xylophone",
+    "ans": 1,
+    "definition": "A standard piano has 88 musical keys that play notes instead of unlocking doors."
+  },
+  {
+    "question": "What is full of holes, yet still holds water?",
+    "option1": "A strainer",
+    "option2": "A sponge",
+    "option3": "A bucket",
+    "option4": "A fishing net",
+    "ans": 2,
+    "definition": "A sponge has tiny hollow spaces (pores) that trap and hold water inside it!"
+  },
+  {
+    "question": "What is tall when it is young and short when it is old?",
+    "option1": "A candle",
+    "option2": "A mountain",
+    "option3": "A giraffe",
+    "option4": "A skyscraper",
+    "ans": 1,
+    "definition": "As a candle burns, its wax melts down so it gets shorter the older it gets!"
+  },
+  {
+    "question": "What can you catch, yet never throw?",
+    "option1": "A balloon",
+    "option2": "A baseball",
+    "option3": "A cold",
+    "option4": "A frisbee",
+    "ans": 3,
+    "definition": "You can 'catch a cold' when you get the sniffles, even though you can't toss it with your hands!"
+  },
+  {
+    "question": "What has to be broken before you can use it?",
+    "option1": "A pencil",
+    "option2": "A bicycle",
+    "option3": "A window",
+    "option4": "An egg",
+    "ans": 4,
+    "definition": "Before you can scramble, fry, or bake with an egg, you have to crack open its shell."
+  },
+  {
+    "question": "What has one eye, yet cannot see?",
+    "option1": "A cyclops",
+    "option2": "A needle",
+    "option3": "A telescope",
+    "option4": "A pirate",
+    "ans": 2,
+    "definition": "A sewing needle has a small hole at one end called an 'eye' for thread, not for seeing!"
+  },
+  {
+    "question": "What has teeth, yet cannot bite?",
+    "option1": "A comb",
+    "option2": "A shark",
+    "option3": "A pillow",
+    "option4": "A lion",
+    "ans": 1,
+    "definition": "A hair comb (or saw) has a row of pointed parts called teeth, even though it never takes a bite!"
+  },
+  {
+    "question": "What travels all around the world while staying stuck in one corner?",
+    "option1": "A compass",
+    "option2": "An airplane",
+    "option3": "A suitcase",
+    "option4": "A postage stamp",
+    "ans": 4,
+    "definition": "A postage stamp stays glued in the corner of an envelope as mail travels across the globe!"
+  },
+  {
+    "question": "What belongs to you, yet everyone else uses it far more than you do?",
+    "option1": "Your shoes",
+    "option2": "Your toothbrush",
+    "option3": "Your name",
+    "option4": "Your backpack",
+    "ans": 3,
+    "definition": "Other people call your name all day long when talking to you, far more often than you say it yourself!"
+  },
+  {
+    "question": "What goes up, yet never comes back down?",
+    "option1": "A kite",
+    "option2": "Your age",
+    "option3": "A yo-yo",
+    "option4": "A bouncing ball",
+    "ans": 2,
+    "definition": "Every birthday your age goes up by one year, and it never goes backward!"
+  },
+  {
+    "question": "What has legs, yet cannot walk?",
+    "option1": "A frog",
+    "option2": "A flamingo",
+    "option3": "A centipede",
+    "option4": "A table",
+    "ans": 4,
+    "definition": "Tables and chairs stand on four sturdy legs, even though they stay right where you put them."
+  },
+  {
+    "question": "What has a neck, yet no head?",
+    "option1": "A swan",
+    "option2": "A giraffe",
+    "option3": "A bottle",
+    "option4": "A turtle",
+    "ans": 3,
+    "definition": "A bottle narrows near the top at its neck, and wears a cap instead of a head!"
+  },
+  {
+    "question": "What has a head and a tail, yet no body?",
+    "option1": "A coin",
+    "option2": "A tadpole",
+    "option3": "A comet",
+    "option4": "A snake",
+    "ans": 1,
+    "definition": "When you flip a coin, you call 'heads' or 'tails'—the two sides of the coin!"
+  },
+  {
+    "question": "What can run all day without ever getting tired, and has a bed without ever sleeping?",
+    "option1": "A cheetah",
+    "option2": "A puppy",
+    "option3": "A marathon runner",
+    "option4": "A river",
+    "ans": 4,
+    "definition": "Water 'runs' continuously along a riverbed without ever needing a nap!"
+  },
+  {
+    "question": "What speaks without a mouth and hears without ears, yet answers whenever you call in a canyon?",
+    "option1": "A parrot",
+    "option2": "An echo",
+    "option3": "A radio",
+    "option4": "A megaphone",
+    "ans": 2,
+    "definition": "An echo is sound bouncing off cliff walls or empty halls—repeating back whatever you shout!"
+  },
+  {
+    "question": "What follows you everywhere in bright sunlight, yet disappears completely in pitch darkness?",
+    "option1": "Your reflection",
+    "option2": "Your puppy",
+    "option3": "Your shadow",
+    "option4": "Your backpack",
+    "ans": 3,
+    "definition": "Light blocked by your body creates a shadow, which vanishes when there is no light source."
+  },
+  {
+    "question": "What breaks the moment you say its name?",
+    "option1": "Silence",
+    "option2": "Glass",
+    "option3": "Ice",
+    "option4": "A promise",
+    "ans": 1,
+    "definition": "As soon as you speak aloud—even just whispering 'silence'—the quiet silence is broken!"
+  },
+  {
+    "question": "What has cities without houses, mountains without trees, and water without fish?",
+    "option1": "A library",
+    "option2": "A snowy island",
+    "option3": "A desert",
+    "option4": "A map",
+    "ans": 4,
+    "definition": "Maps show drawn symbols for cities, mountain ranges, and oceans—without the real buildings or fish!"
+  },
+  {
+    "question": "What can fill an entire room without taking up any space?",
+    "option1": "Water",
+    "option2": "Light",
+    "option3": "Sand",
+    "option4": "Furniture",
+    "ans": 2,
+    "definition": "Switch on a lamp and light fills every corner of the room without crowding a single toy!"
+  },
+  {
+    "question": "What goes up when the rain comes down?",
+    "option1": "An umbrella",
+    "option2": "A snowball",
+    "option3": "A kite",
+    "option4": "A submarine",
+    "ans": 1,
+    "definition": "People open and raise their umbrellas up overhead as soon as raindrops start falling!"
+  },
+  {
+    "question": "What has four fingers and a thumb, yet is not alive?",
+    "option1": "A tree branch",
+    "option2": "A crab",
+    "option3": "A glove",
+    "option4": "A starfish",
+    "ans": 3,
+    "definition": "A glove is shaped with four finger slots and a thumb slot to keep your hand warm."
+  },
+  {
+    "question": "What has many rings, yet no fingers?",
+    "option1": "A crown",
+    "option2": "A jewelry box",
+    "option3": "A tree trunk (or telephone)",
+    "option4": "A magic wand",
+    "ans": 3,
+    "definition": "Count the growth rings inside a cut tree trunk to tell its age—no fingers required!"
+  },
+  {
+    "question": "What kind of room has no doors, no windows, and no roof—yet grows in the woods?",
+    "option1": "A mushroom",
+    "option2": "A log cabin",
+    "option3": "A treehouse",
+    "option4": "A tent",
+    "ans": 1,
+    "definition": "A mush-ROOM sounds like a room, even though it is a fungus growing on the forest floor!"
+  },
+  {
+    "question": "What kind of coat is always put on wet?",
+    "option1": "A wool sweater",
+    "option2": "A coat of paint",
+    "option3": "A winter raincoat",
+    "option4": "A fur coat",
+    "ans": 2,
+    "definition": "Painters brush a wet 'coat' of paint onto a wall and wait for it to dry!"
+  },
+  {
+    "question": "What has words, yet never speaks?",
+    "option1": "A megaphone",
+    "option2": "A teacher",
+    "option3": "A parrot",
+    "option4": "A book",
+    "ans": 4,
+    "definition": "Books are packed with thousands of words across their pages, waiting silently for you to read them."
+  },
+  {
+    "question": "What building has the most stories in town, even if it is only one floor tall?",
+    "option1": "A library",
+    "option2": "A windmill",
+    "option3": "A treehouse",
+    "option4": "A lighthouse",
+    "ans": 1,
+    "definition": "'Stories' can mean both floors of a skyscraper AND tales in books—so a library holds thousands of stories!"
+  },
+  {
+    "question": "What has ears, yet cannot hear a single sound?",
+    "option1": "A rabbit",
+    "option2": "An elephant",
+    "option3": "A bat",
+    "option4": "Corn",
+    "ans": 4,
+    "definition": "Farmers harvest 'ears' of corn—the leafy husks full of sweet yellow kernels!"
+  },
+  {
+    "question": "What has eyes, yet cannot see?",
+    "option1": "A telescope",
+    "option2": "A potato",
+    "option3": "A flashlight",
+    "option4": "An owl",
+    "ans": 2,
+    "definition": "The little dimples where new sprouts grow on a potato are called 'eyes'!"
+  },
+  {
+    "question": "What wears a crown, yet is not a king or queen, and grows prickly skin on a farm?",
+    "option1": "A strawberry",
+    "option2": "A watermelon",
+    "option3": "A pineapple",
+    "option4": "A coconut",
+    "ans": 3,
+    "definition": "The spiky green leaves on top of a pineapple are called its crown!"
+  },
+  {
+    "question": "What has a tongue, cannot talk, and travels miles along sidewalks?",
+    "option1": "A doorbell",
+    "option2": "A shoe",
+    "option3": "A trumpet",
+    "option4": "A snail",
+    "ans": 2,
+    "definition": "The soft flap under a shoe's laces is called the tongue!"
+  },
+  {
+    "question": "What loses its head in the morning and gets it back at night?",
+    "option1": "A sunflower",
+    "option2": "A snowman",
+    "option3": "A pillow",
+    "option4": "A rooster",
+    "ans": 3,
+    "definition": "When you wake up and lift your head off your pillow, it loses your head until bedtime!"
+  },
+  {
+    "question": "What is always coming, yet never actually arrives?",
+    "option1": "Summer vacation",
+    "option2": "A birthday",
+    "option3": "The school bus",
+    "option4": "Tomorrow",
+    "ans": 4,
+    "definition": "As soon as tomorrow arrives, we call it 'today'—so tomorrow is always one day ahead!"
+  },
+  {
+    "question": "What can you hold in your right hand, yet NEVER in your left hand?",
+    "option1": "Your left elbow",
+    "option2": "A pencil",
+    "option3": "A coffee mug",
+    "option4": "A baseball bat",
+    "ans": 1,
+    "definition": "Try it! Your right hand can easily reach your left elbow, while your left hand cannot touch itself there!"
+  },
+  {
+    "question": "What is lighter than a feather, yet even the strongest person in the world cannot hold it for more than a few minutes?",
+    "option1": "A dandelion seed",
+    "option2": "A snowflake",
+    "option3": "A bubble",
+    "option4": "Your breath",
+    "ans": 4,
+    "definition": "Hold your breath and see—nobody can hold it for very long before needing to breathe again!"
+  },
+  {
+    "question": "The more you take away from me, the bigger I get. What am I?",
+    "option1": "A piggy bank",
+    "option2": "A hole",
+    "option3": "A pile of snow",
+    "option4": "A birthday cake",
+    "ans": 2,
+    "definition": "Every shovelful of dirt you dig out makes a hole wider and deeper!"
+  },
+  {
+    "question": "Feed me wood or paper and I grow tall; give me a drink of water and I vanish. What am I?",
+    "option1": "A tree",
+    "option2": "A sponge",
+    "option3": "Fire",
+    "option4": "A caterpillar",
+    "ans": 3,
+    "definition": "Fire burns brightly on dry fuel like wood, yet splashes of water put it out."
+  },
+  {
+    "question": "What flies without wings, cries without eyes, and pushes tall ships across the sea?",
+    "option1": "The wind (and clouds)",
+    "option2": "A dragonfly",
+    "option3": "A jet plane",
+    "option4": "An eagle",
+    "ans": 1,
+    "definition": "Wind races across the sky without wings, while storm clouds carry rain without eyes!"
+  },
+  {
+    "question": "You see me once in June, twice in November, and not at all in May. What am I?",
+    "option1": "A full moon",
+    "option2": "Snowflakes",
+    "option3": "The letter E",
+    "option4": "A rainbow",
+    "ans": 3,
+    "definition": "Look at the spelling: JunE has one E, NovEmbEr has two E's, and May has zero E's!"
+  },
+  {
+    "question": "What appears once in a minute, twice in a moment, yet never in a thousand years?",
+    "option1": "Midnight",
+    "option2": "The letter M",
+    "option3": "A leap day",
+    "option4": "A shooting star",
+    "ans": 2,
+    "definition": "'Minute' has one M, 'moMent' has two M's, and 'thousand years' has no M at all!"
+  },
+  {
+    "question": "Which word is spelled INCORRECTLY in every single dictionary?",
+    "option1": "Incorrectly",
+    "option2": "Alphabet",
+    "option3": "Mississippi",
+    "option4": "Dictionary",
+    "ans": 1,
+    "definition": "That's a classic trick riddle: the word 'incorrectly' is always spelled i-n-c-o-r-r-e-c-t-l-y!"
+  },
+  {
+    "question": "What becomes shorter the moment you add two letters to it?",
+    "option1": "Long",
+    "option2": "Tall",
+    "option3": "Wide",
+    "option4": "Short",
+    "ans": 4,
+    "definition": "Add '-er' to 'short' and it literally becomes 'shorter'!"
+  },
+  {
+    "question": "What 5-letter word is pronounced the exact same way even if you remove its last 4 letters?",
+    "option1": "Apple",
+    "option2": "Bread",
+    "option3": "Chair",
+    "option4": "Queue",
+    "ans": 4,
+    "definition": "Take away 'ueue' from 'queue' and you are left with 'Q'—pronounced the exact same way!"
+  },
+  {
+    "question": "What begins with T, ends with T, and has T inside it?",
+    "option1": "A ticket",
+    "option2": "A tent",
+    "option3": "A teapot",
+    "option4": "A trumpet",
+    "ans": 3,
+    "definition": "'Teapot' starts with T, ends with T, and holds hot tea (sounds like T) inside!"
+  },
+  {
+    "question": "I am tall, white, and wear a carrot nose. When the sun shines brightly, I disappear. What am I?",
+    "option1": "A snowman",
+    "option2": "A polar bear",
+    "option3": "A rabbit",
+    "option4": "A cloud",
+    "ans": 1,
+    "definition": "Snowmen stand happily in winter snow until warm sunshine melts them away."
+  },
+  {
+    "question": "I have 13 hearts, yet no lungs, stomach, or brain. What am I?",
+    "option1": "A giant whale",
+    "option2": "A deck of playing cards",
+    "option3": "An octopus",
+    "option4": "A beehive",
+    "ans": 2,
+    "definition": "A standard deck of 52 cards includes 13 cards in the suit of Hearts (Ace through King)!"
+  },
+  {
+    "question": "What has a bark, yet never bites or wags a tail?",
+    "option1": "A puppy",
+    "option2": "A wolf",
+    "option3": "A tree",
+    "option4": "A seal",
+    "ans": 3,
+    "definition": "Tree trunks are wrapped in protective outer bark, completely different from a dog's bark!"
+  },
+  {
+    "question": "What kind of band never plays a single note of music?",
+    "option1": "A jazz band",
+    "option2": "A rock band",
+    "option3": "A marching band",
+    "option4": "A rubber band",
+    "ans": 4,
+    "definition": "A stretchy rubber band holds papers or hair together instead of playing songs!"
+  },
+  {
+    "question": "What kind of bow can never be tied in a knot?",
+    "option1": "A ribbon bow",
+    "option2": "A rainbow",
+    "option3": "A bow tie",
+    "option4": "A shoelace bow",
+    "ans": 2,
+    "definition": "A colorful rainbow arches across the rainy sky, unlike a ribbon bow you tie."
+  },
+  {
+    "question": "What kind of nut has a hole right in the middle and tastes sweet for breakfast?",
+    "option1": "A doughnut",
+    "option2": "A peanut",
+    "option3": "A walnut",
+    "option4": "A hazelnut",
+    "ans": 1,
+    "definition": "Doughnuts are rings of sweet pastry—a yummy play on the word 'nut'!"
+  },
+  {
+    "question": "What kind of cup can you never drink water out of?",
+    "option1": "A paper cup",
+    "option2": "A measuring cup",
+    "option3": "A cupcake",
+    "option4": "A teacup",
+    "ans": 3,
+    "definition": "A cupcake is baked inside a little wrapper to look like a cup, and you eat it instead of drinking!"
+  },
+  {
+    "question": "What kind of dog has no legs, no fur, and loves ketchup and mustard?",
+    "option1": "A beagle",
+    "option2": "A hot dog",
+    "option3": "A sheepdog",
+    "option4": "A poodle",
+    "ans": 2,
+    "definition": "A hot dog is a warm sausage tucked into a bun—no barking or tail-wagging!"
+  },
+  {
+    "question": "What kind of star wears sunglasses in movies rather than shining in outer space?",
+    "option1": "A starfish",
+    "option2": "A shooting star",
+    "option3": "The North Star",
+    "option4": "A movie star",
+    "ans": 4,
+    "definition": "Famous actors and singers are called 'stars', shining on stage instead of in the night sky."
+  },
+  {
+    "question": "What kind of lion never roars, lives in green grass, and turns into puffy white wishes?",
+    "option1": "A dandelion",
+    "option2": "A lion cub",
+    "option3": "A sea lion",
+    "option4": "A mountain lion",
+    "ans": 1,
+    "definition": "Its yellow petals resemble a lion's mane (from French 'dent de lion', lion's tooth) before turning fluffy white!"
+  },
+  {
+    "question": "What has wings and flies through the air, yet is made of paper, sticks, and string?",
+    "option1": "A hummingbird",
+    "option2": "A kite",
+    "option3": "A butterfly",
+    "option4": "An owl",
+    "ans": 2,
+    "definition": "On breezy afternoons, a kite soars high while you hold its string on the ground."
+  },
+  {
+    "question": "I have no voice, yet I tell you the exact temperature when you are sick or checking the weather. What am I?",
+    "option1": "A thermometer",
+    "option2": "A calendar",
+    "option3": "A stethoscope",
+    "option4": "A compass",
+    "ans": 1,
+    "definition": "Thermometers use numbers and scales to show how hot or cold something is."
+  },
+  {
+    "question": "You throw away my outside, cook my inside, eat my outside, and throw away my inside. What am I?",
+    "option1": "An apple",
+    "option2": "A coconut",
+    "option3": "An ear of corn",
+    "option4": "A banana",
+    "ans": 3,
+    "definition": "Think about it: you peel off the husk (outside), boil the cob (inside), eat the kernels (outside), and toss the cob (inside)!"
+  },
+  {
+    "question": "Take off my skin and I will not cry—but YOU probably will! What am I?",
+    "option1": "A banana",
+    "option2": "An orange",
+    "option3": "A grape",
+    "option4": "An onion",
+    "ans": 4,
+    "definition": "Peeling and chopping raw onions releases tiny gases that make people's eyes water!"
+  },
+  {
+    "question": "I am yellow on the outside, white on the inside, and curve like a smiling moon. Monkeys love me. What am I?",
+    "option1": "A pineapple",
+    "option2": "A pear",
+    "option3": "A lemon",
+    "option4": "A banana",
+    "ans": 4,
+    "definition": "Peel back a banana's curved yellow skin to enjoy the soft sweet fruit inside."
+  },
+  {
+    "question": "I wear a green striped jacket outside, hide juicy red fruit inside, and hold tiny black seeds. What am I?",
+    "option1": "A lime",
+    "option2": "A watermelon",
+    "option3": "A kiwi",
+    "option4": "A cucumber",
+    "ans": 2,
+    "definition": "Slice open a green watermelon in summer and you'll find sweet red flesh and black seeds."
+  },
+  {
+    "question": "I stand on one leg with my heart in my head—a crunchy green vegetable! What am I?",
+    "option1": "A radish",
+    "option2": "A potato",
+    "option3": "Artichoke (or lettuce/cabbage)",
+    "option4": "A carrot",
+    "ans": 3,
+    "definition": "Cabbage, lettuce, and artichokes grow on a short stem with their tender 'heart' right inside the leafy head!"
+  },
+  {
+    "question": "What has many needles, yet cannot sew a single button?",
+    "option1": "A pine tree",
+    "option2": "A cushion",
+    "option3": "A sewing machine",
+    "option4": "A tailor",
+    "ans": 1,
+    "definition": "Evergreen trees like pines and firs grow thin green leaves called needles instead of broad flat leaves."
+  },
+  {
+    "question": "What wears a shiny silver cape, lives in a drawer, and cuts paper in half with two blades?",
+    "option1": "A stapler",
+    "option2": "Scissors",
+    "option3": "A ruler",
+    "option4": "A spoon",
+    "ans": 2,
+    "definition": "Scissors have two sharp metal blades joined at a pivot that snip cleanly through paper."
+  },
+  {
+    "question": "I shrink every time you make a mistake and rub me across your paper. What am I?",
+    "option1": "A paperclip",
+    "option2": "A ruler",
+    "option3": "A crayon",
+    "option4": "An eraser",
+    "ans": 4,
+    "definition": "Pencil erasers wear down bit by bit as they lift pencil marks off the page."
+  },
+  {
+    "question": "I am slim and yellow, wear a pink hat on my head, and leave dark gray tracks across notebook paper. What am I?",
+    "option1": "A wooden pencil",
+    "option2": "A piece of chalk",
+    "option3": "A marker",
+    "option4": "A paintbrush",
+    "ans": 1,
+    "definition": "A classic #2 pencil has yellow paint, a pink eraser 'hat', and a graphite core that writes in gray."
+  },
+  {
+    "question": "What stays in one place on the ocean floor, yet keeps a giant ship from drifting away?",
+    "option1": "A compass",
+    "option2": "A lifeboat",
+    "option3": "An anchor",
+    "option4": "A lighthouse",
+    "ans": 3,
+    "definition": "Sailors drop a heavy metal anchor down to the seabed to hold a ship steady."
+  },
+  {
+    "question": "I stand tall by rocky coasts and flash bright beams at night so ships stay safe. What am I?",
+    "option1": "A lighthouse",
+    "option2": "A skyscraper",
+    "option3": "A sailboat",
+    "option4": "A windmill",
+    "ans": 1,
+    "definition": "Lighthouses shine strong rotating beams across dark water to warn sailors away from sharp rocks."
+  },
+  {
+    "question": "I have no engine and no wings, yet two wheels carry you as fast as your legs can pedal. What am I?",
+    "option1": "A scooter",
+    "option2": "A sailboat",
+    "option3": "A bicycle",
+    "option4": "A skateboard",
+    "ans": 3,
+    "definition": "Push the pedals of a bicycle to spin its chain and turn both wheels forward!"
+  },
+  {
+    "question": "What has two hands, numbers 1 through 12, and ticks even though it isn't a bug?",
+    "option1": "A beetle",
+    "option2": "A calculator",
+    "option3": "A compass",
+    "option4": "A wristwatch",
+    "ans": 4,
+    "definition": "An analog wristwatch ticks off seconds and moves its two hands around numbers 1 to 12."
+  },
+  {
+    "question": "What has 365 pages—or 12 colorful months—telling you every day of the year?",
+    "option1": "A cookbook",
+    "option2": "A calendar",
+    "option3": "A dictionary",
+    "option4": "An atlas",
+    "ans": 2,
+    "definition": "Calendars organize the 12 months, 52 weeks, and 365 (or 366 in a leap year) days."
+  },
+  {
+    "question": "What has thousands of words arranged from A to Z and tells you what every word means?",
+    "option1": "A phonebook",
+    "option2": "A dictionary",
+    "option3": "A calendar",
+    "option4": "A storybook",
+    "ans": 2,
+    "definition": "Look up unfamiliar words in alphabetical order inside a dictionary to learn their spelling and meaning."
+  },
+  {
+    "question": "What grows taller inside a shell in the ocean, yet walks sideways along sandy beaches?",
+    "option1": "A dolphin",
+    "option2": "A jellyfish",
+    "option3": "A crab",
+    "option4": "A starfish",
+    "ans": 3,
+    "definition": "Because of how their leg joints bend, most crabs scuttle sideways across the sand!"
+  },
+  {
+    "question": "I sleep hanging upside down in caves by day and fly through the night using echoes to 'see'. What am I?",
+    "option1": "An owl",
+    "option2": "A moth",
+    "option3": "A squirrel",
+    "option4": "A bat",
+    "ans": 4,
+    "definition": "Bats are the only mammals capable of true powered flight, navigating the dark using echolocation!"
+  },
+  {
+    "question": "I carry my cozy house everywhere I go on my back, and I never rush down the garden path. What am I?",
+    "option1": "A snail",
+    "option2": "An earthworm",
+    "option3": "A grasshopper",
+    "option4": "A caterpillar",
+    "ans": 1,
+    "definition": "A snail slides slowly on a muscular foot and pulls inside its spiral shell whenever danger approaches."
+  },
+  {
+    "question": "I spin silky traps between tree branches to catch flies—yet I am not an insect because I have 8 legs! What am I?",
+    "option1": "A bee",
+    "option2": "A spider",
+    "option3": "A beetle",
+    "option4": "A dragonfly",
+    "ans": 2,
+    "definition": "Spiders are arachnids with eight legs and spinnerets that weave intricate silk webs."
+  },
+  {
+    "question": "I am black and white all over, look like a fancy tuxedo bird, and swim like a torpedo instead of flying. What am I?",
+    "option1": "A penguin",
+    "option2": "A seagull",
+    "option3": "A puffin",
+    "option4": "An ostrich",
+    "ans": 1,
+    "definition": "Penguins use their stiff flipper-like wings to 'fly' swiftly underwater chasing fish."
+  },
+  {
+    "question": "What wears black and white stripes like a crosswalk and gallops across African grasslands?",
+    "option1": "A cheetah",
+    "option2": "A giraffe",
+    "option3": "A zebra",
+    "option4": "A hippo",
+    "ans": 3,
+    "definition": "Every zebra has its own unique pattern of black and white stripes—just like human fingerprints!"
+  },
+  {
+    "question": "I am the tallest animal on land, with a spotted coat and a tongue long enough to pluck leaves from treetops. What am I?",
+    "option1": "An elephant",
+    "option2": "A kangaroo",
+    "option3": "A camel",
+    "option4": "A giraffe",
+    "ans": 4,
+    "definition": "A giraffe's long neck and dark 18-inch tongue help it snack on thorny acacia leaves high above the ground."
+  },
+  {
+    "question": "Which single letter of the alphabet sounds like a buzzing insect that makes honey?",
+    "option1": "T (tea)",
+    "option2": "C (sea)",
+    "option3": "P (pea)",
+    "option4": "B (bee)",
+    "ans": 4,
+    "definition": "The letter B is pronounced just like 'bee'!"
+  },
+  {
+    "question": "Which single letter of the alphabet sounds like a huge body of salty water?",
+    "option1": "R (are)",
+    "option2": "B (bee)",
+    "option3": "C (sea)",
+    "option4": "O (oh)",
+    "ans": 3,
+    "definition": "The letter C sounds identical to 'sea'!"
+  },
+  {
+    "question": "Which single letter of the alphabet sounds like a tiny green round vegetable in a pod?",
+    "option1": "P (pea)",
+    "option2": "G (gee)",
+    "option3": "V (vee)",
+    "option4": "K (kay)",
+    "ans": 1,
+    "definition": "The letter P sounds just like 'pea'!"
+  },
+  {
+    "question": "Which single letter of the alphabet sounds like a warm drink brewed from leaves?",
+    "option1": "J (jay)",
+    "option2": "T (tea)",
+    "option3": "D (dee)",
+    "option4": "M (em)",
+    "ans": 2,
+    "definition": "The letter T is pronounced just like 'tea'!"
+  },
+  {
+    "question": "Which single letter of the alphabet sounds like a big question word?",
+    "option1": "X (ex)",
+    "option2": "A (ay)",
+    "option3": "Y (why)",
+    "option4": "Z (zee)",
+    "ans": 3,
+    "definition": "The letter Y sounds identical to the question word 'why'!"
+  },
+  {
+    "question": "Which single letter of the alphabet sounds like a woolly farm animal (a female sheep)?",
+    "option1": "U (ewe)",
+    "option2": "Q (cue)",
+    "option3": "W (double-u)",
+    "option4": "I (eye)",
+    "ans": 1,
+    "definition": "The letter U sounds just like 'you' and also like 'ewe', the word for a female sheep!"
+  },
+  {
+    "question": "Which single letter of the alphabet sounds like the organ on your face that lets you see?",
+    "option1": "E (ee)",
+    "option2": "O (oh)",
+    "option3": "A (ay)",
+    "option4": "I (eye)",
+    "ans": 4,
+    "definition": "The letter I is pronounced the same as 'eye'!"
+  },
+  {
+    "question": "Which single letter of the alphabet sounds just like the name of a blue-feathered bird?",
+    "option1": "N (en)",
+    "option2": "J (jay)",
+    "option3": "K (kay)",
+    "option4": "L (el)",
+    "ans": 2,
+    "definition": "The letter J sounds just like 'jay', as in a bright blue jay!"
+  },
+  {
+    "question": "What word in English is always pronounced 'wrong'—even by the smartest professors?",
+    "option1": "Wrong",
+    "option2": "Difficult",
+    "option3": "Silent",
+    "option4": "Right",
+    "ans": 1,
+    "definition": "Everyone pronounces the word 'wrong' as 'wrong'—that's the wordplay joke!"
+  },
+  {
+    "question": "What sits right in the middle of 'water' and twice in 'butter'?",
+    "option1": "Ice cubes",
+    "option2": "The letter T",
+    "option3": "The letter W",
+    "option4": "The letter A",
+    "ans": 2,
+    "definition": "Look at the spelling: waTer has T right in the middle, and buTTer has two T's!"
+  },
+  {
+    "question": "What can you hold without ever touching it with your hands?",
+    "option1": "A glass of milk",
+    "option2": "A basketball",
+    "option3": "A heavy suitcase",
+    "option4": "A conversation (or your breath)",
+    "ans": 4,
+    "definition": "People 'hold a conversation' or 'hold a thought' using words and minds instead of hands!"
+  },
+  {
+    "question": "If you drop a yellow hat into the Red Sea, what does it become?",
+    "option1": "Invisible",
+    "option2": "Frozen",
+    "option3": "Wet",
+    "option4": "Bright orange",
+    "ans": 3,
+    "definition": "No matter what color the sea is named, anything dropped into water simply gets wet!"
+  },
+  {
+    "question": "If a rooster sits on the very peak of a pointed barn roof and lays an egg, which side will the egg roll down?",
+    "option1": "The east side",
+    "option2": "Neither side—roosters do not lay eggs!",
+    "option3": "The west side",
+    "option4": "Straight down the chimney",
+    "ans": 2,
+    "definition": "Trick question! Only hens lay eggs—roosters are male chickens!"
+  },
+  {
+    "question": "What is at the very end of a rainbow?",
+    "option1": "A pot of silver",
+    "option2": "A puddle",
+    "option3": "A cloud",
+    "option4": "The letter W",
+    "ans": 4,
+    "definition": "Look at the spelling of R-A-I-N-B-O-W: the letter W is at the very end!"
+  },
+  {
+    "question": "What starts with 'P', ends with 'E', and has thousands of letters inside it?",
+    "option1": "A post office",
+    "option2": "A pickle",
+    "option3": "A pine tree",
+    "option4": "A pie",
+    "ans": 1,
+    "definition": "Post offices sort thousands of mailed letters every single day—and 'Post office' starts with P and ends with E!"
+  },
+  {
+    "question": "How many months of the year have 28 days?",
+    "option1": "4 months",
+    "option2": "Only 1 month (February)",
+    "option3": "All 12 months",
+    "option4": "6 months",
+    "ans": 3,
+    "definition": "Every single month has at least 28 days—February has 28 (or 29), and all other months have 30 or 31!"
+  },
+  {
+    "question": "If you are running in a race and you overtake the person in 2nd place, what place are you in now?",
+    "option1": "1st place",
+    "option2": "4th place",
+    "option3": "2nd place",
+    "option4": "3rd place",
+    "ans": 3,
+    "definition": "If you pass the runner in 2nd place, you take their spot in 2nd place—the runner in 1st is still ahead of you!"
+  },
+  {
+    "question": "What happens if you pass the person in LAST place during a single-lap running race?",
+    "option1": "You win a silver medal",
+    "option2": "You move into 2nd place",
+    "option3": "You move into 1st place",
+    "option4": "It is impossible—you cannot be behind the person in last place!",
+    "ans": 4,
+    "definition": "Nobody can run behind the person who is in last place, unless you're lapping them—a classic race brain teaser!"
+  },
+  {
+    "question": "What weighs more: a kilogram of bricks or a kilogram of feathers?",
+    "option1": "A kilogram of bricks",
+    "option2": "They weigh the exact same—both are 1 kilogram!",
+    "option3": "It depends on the color",
+    "option4": "A kilogram of feathers",
+    "ans": 2,
+    "definition": "A kilogram is always 1,000 grams, whether it is heavy bricks or a giant fluffy pile of feathers!"
+  },
+  {
+    "question": "A boy falls off a 20-foot ladder onto hard ground and doesn't get hurt at all. How is that possible?",
+    "option1": "He fell from the bottom rung!",
+    "option2": "He landed on a cloud",
+    "option3": "The ladder was underwater",
+    "option4": "He had invisible wings",
+    "ans": 1,
+    "definition": "Even if the ladder is 20 feet tall, stepping off the very bottom rung is only inches from the ground!"
+  },
+  {
+    "question": "What kind of room can a ghost—or any hungry kid—NOT walk inside, even though you can eat it on pizza?",
+    "option1": "A mushroom",
+    "option2": "A bedroom",
+    "option3": "A living room",
+    "option4": "A classroom",
+    "ans": 1,
+    "definition": "A mushroom isn't a real room at all—it's a tasty fungus!"
+  },
+  {
+    "question": "What has four wheels and flies, yet never leaves the ground?",
+    "option1": "A helicopter",
+    "option2": "A garbage truck",
+    "option3": "An airplane",
+    "option4": "A hot-air balloon",
+    "ans": 2,
+    "definition": "Wordplay! 'Flies' here means buzzing little insects following the garbage truck, not flying in the sky!"
+  },
+  {
+    "question": "What starts with 'E', ends with 'E', and usually contains just one letter?",
+    "option1": "An engine",
+    "option2": "An eagle",
+    "option3": "An elephant",
+    "option4": "An envelope",
+    "ans": 4,
+    "definition": "An envelope starts and ends with 'E' and usually holds one mailed letter inside!"
+  },
+  {
+    "question": "Add the single letter 'S' to the front of 'cream' and what loud word do you get?",
+    "option1": "Dream",
+    "option2": "Stream",
+    "option3": "Scream",
+    "option4": "Gleam",
+    "ans": 3,
+    "definition": "Putting 'S' in front of 'cream' turns a yummy dairy food into the loud word 'scream'!"
+  },
+  {
+    "question": "Drop the first letter from 'CHAIR' and what furry word is left?",
+    "option1": "Fair",
+    "option2": "Hair",
+    "option3": "Pair",
+    "option4": "Stair",
+    "ans": 2,
+    "definition": "Take away 'C' from 'chair' and you get 'hair'!"
+  },
+  {
+    "question": "Drop the first letter from 'SMILE' and what long distance word is left?",
+    "option1": "Tile",
+    "option2": "Pile",
+    "option3": "File",
+    "option4": "Mile",
+    "ans": 4,
+    "definition": "Remove 'S' from 'smile' and 'mile' remains!"
+  },
+  {
+    "question": "Drop the first letter from 'BREAD' and what verb do you do with a book?",
+    "option1": "Read",
+    "option2": "Bead",
+    "option3": "Head",
+    "option4": "Lead",
+    "ans": 1,
+    "definition": "Take away 'B' from 'bread' and you get 'read'!"
+  },
+  {
+    "question": "Drop the first letter from 'CLOCK' and what shuts a door tight?",
+    "option1": "Sock",
+    "option2": "Block",
+    "option3": "Lock",
+    "option4": "Rock",
+    "ans": 3,
+    "definition": "Remove 'C' from 'clock' and 'lock' remains!"
+  },
+  {
+    "question": "Drop the first letter from 'TRAIN' and what falls from gray clouds?",
+    "option1": "Pain",
+    "option2": "Chain",
+    "option3": "Rain",
+    "option4": "Brain",
+    "ans": 3,
+    "definition": "Remove 'T' from 'train' and you are left with 'rain'!"
+  },
+  {
+    "question": "Drop the first letter from 'STONE' and what musical sound is left?",
+    "option1": "Zone",
+    "option2": "Cone",
+    "option3": "Bone",
+    "option4": "Tone",
+    "ans": 4,
+    "definition": "Remove 'S' from 'stone' and 'tone' remains!"
+  },
+  {
+    "question": "Drop the first letter from 'FLIGHT' and what shines brightly from a lamp?",
+    "option1": "Night",
+    "option2": "Light",
+    "option3": "Tight",
+    "option4": "Sight",
+    "ans": 2,
+    "definition": "Take away 'F' from 'flight' and you get 'light'!"
+  },
+  {
+    "question": "Drop the first letter from 'SPARK' and what green playground place is left?",
+    "option1": "Park",
+    "option2": "Mark",
+    "option3": "Bark",
+    "option4": "Dark",
+    "ans": 1,
+    "definition": "Remove 'S' from 'spark' and 'park' remains!"
+  },
+  {
+    "question": "Drop the first letter from 'PEACH' and what word means 'every single one'?",
+    "option1": "Reach",
+    "option2": "Beach",
+    "option3": "Teach",
+    "option4": "Each",
+    "ans": 4,
+    "definition": "Take away 'P' from 'peach' and you get 'each'!"
+  },
+  {
+    "question": "Drop the first letter from 'GLOVE' and what warm feeling is left?",
+    "option1": "Shove",
+    "option2": "Love",
+    "option3": "Above",
+    "option4": "Dove",
+    "ans": 2,
+    "definition": "Remove 'G' from 'glove' and 'love' remains!"
+  },
+  {
+    "question": "What do we call a word, number, or phrase that reads the EXACT SAME forwards and backwards, like 'mom' or 'racecar'?",
+    "option1": "A palindrome",
+    "option2": "A synonym",
+    "option3": "A syllable",
+    "option4": "An anagram",
+    "ans": 1,
+    "definition": "Palindromes spell the exact same sequence of letters from left to right and from right to left!"
+  },
+  {
+    "question": "Which of these words is a PALINDROME (spelled the exact same forwards and backwards)?",
+    "option1": "wagon",
+    "option2": "bicycle",
+    "option3": "racecar",
+    "option4": "scooter",
+    "ans": 3,
+    "definition": "Spell 'racecar' backwards: r-a-c-e-c-a-r—the exact same word!"
+  },
+  {
+    "question": "Which famous palindrome names a small narrow boat paddled with a double-bladed oar?",
+    "option1": "Ferry",
+    "option2": "Kayak",
+    "option3": "Sailboat",
+    "option4": "Canoe",
+    "ans": 2,
+    "definition": "'Kayak' reads k-a-y-a-k in both directions!"
+  },
+  {
+    "question": "Which word is NOT a palindrome?",
+    "option1": "sister",
+    "option2": "level",
+    "option3": "radar",
+    "option4": "madam",
+    "ans": 1,
+    "definition": "'Madam', 'level', and 'radar' spell the same forwards and backwards, while 'sister' backwards is 'retsis'."
+  },
+  {
+    "question": "Which 7-letter palindrome names a speedy vehicle built for racing on a track?",
+    "option1": "Minivan",
+    "option2": "Dragster",
+    "option3": "Racecar",
+    "option4": "Tractor",
+    "ans": 3,
+    "definition": "'Racecar' spelled backwards is still 'r-a-c-e-c-a-r'!"
+  },
+  {
+    "question": "If you reverse the letters of 'LIVE', what opposite-meaning word do you get?",
+    "option1": "Vile",
+    "option2": "Love",
+    "option3": "Life",
+    "option4": "Evil",
+    "ans": 4,
+    "definition": "Read 'LIVE' backwards: E-V-I-L! Words that make a different real word backwards are called semordnilaps!"
+  },
+  {
+    "question": "Read 'STAR' backwards and what animal family do you spell?",
+    "option1": "Rats",
+    "option2": "Arts",
+    "option3": "Cats",
+    "option4": "Bats",
+    "ans": 1,
+    "definition": "Reverse S-T-A-R and you get R-A-T-S!"
+  },
+  {
+    "question": "Read 'DRAW' backwards and what piece of hospital or school furniture do you spell?",
+    "option1": "Hard",
+    "option2": "Yard",
+    "option3": "Ward",
+    "option4": "Card",
+    "ans": 3,
+    "definition": "Reverse D-R-A-W and you spell W-A-R-D!"
+  },
+  {
+    "question": "Read 'STOP' backwards and what kitchen items do you spell?",
+    "option1": "Tops",
+    "option2": "Pots",
+    "option3": "Opts",
+    "option4": "Spot",
+    "ans": 2,
+    "definition": "Reverse S-T-O-P and you spell P-O-T-S!"
+  },
+  {
+    "question": "Read the word 'PETS' backwards to spell a word meaning one foot movement when walking:",
+    "option1": "Spot",
+    "option2": "Paws",
+    "option3": "Stop",
+    "option4": "Step",
+    "ans": 4,
+    "definition": "Reverse P-E-T-S and you spell S-T-E-P!"
+  },
+  {
+    "question": "Read 'STRAW' backwards to spell small bumps on a toad's skin:",
+    "option1": "Parts",
+    "option2": "Starts",
+    "option3": "Tarts",
+    "option4": "Warts",
+    "ans": 4,
+    "definition": "Reverse S-T-R-A-W and you get W-A-R-T-S!"
+  },
+  {
+    "question": "Read the word 'LOOP' backwards to spell a place where people swim:",
+    "option1": "Lake",
+    "option2": "Swim",
+    "option3": "Pool",
+    "option4": "Pond",
+    "ans": 3,
+    "definition": "Reverse L-O-O-P and you spell P-O-O-L!"
+  },
+  {
+    "question": "Read 'DESSERTS' backwards to spell what you feel right before a big test:",
+    "option1": "Relaxed",
+    "option2": "Stressed",
+    "option3": "Excited",
+    "option4": "Sleepy",
+    "ans": 2,
+    "definition": "Spell 'DESSERTS' backwards: S-T-R-E-S-S-E-D!"
+  },
+  {
+    "question": "Read 'PARTS' backwards to spell what holds shoes or backpacks shut:",
+    "option1": "Strap",
+    "option2": "Buttons",
+    "option3": "Snaps",
+    "option4": "Laces",
+    "ans": 1,
+    "definition": "Reverse P-A-R-T-S and you spell S-T-R-A-P!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'LISTEN' to make a word meaning completely quiet:",
+    "option1": "Silent",
+    "option2": "Sound",
+    "option3": "Noise",
+    "option4": "Quiet",
+    "ans": 1,
+    "definition": "Every letter in 'LISTEN' can be rearranged into 'Silent'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'EARTH' to make a word an organ that pumps blood:",
+    "option1": "Lungs",
+    "option2": "Liver",
+    "option3": "Heart",
+    "option4": "Brain",
+    "ans": 3,
+    "definition": "Every letter in 'EARTH' can be rearranged into 'Heart'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'CAT' to make a word meaning to perform in a play:",
+    "option1": "Bat",
+    "option2": "Rat",
+    "option3": "Hat",
+    "option4": "Act",
+    "ans": 4,
+    "definition": "Every letter in 'CAT' can be rearranged into 'Act'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'TEA' to make a word meaning to chew and swallow food:",
+    "option1": "Sip",
+    "option2": "Eat",
+    "option3": "Cup",
+    "option4": "Mug",
+    "ans": 2,
+    "definition": "Every letter in 'TEA' can be rearranged into 'Eat'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'STOP' to make a word meaning mail or a wooden pole:",
+    "option1": "Post",
+    "option2": "Road",
+    "option3": "Park",
+    "option4": "Sign",
+    "ans": 1,
+    "definition": "Every letter in 'STOP' can be rearranged into 'Post'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'CARE' to make a word meaning a fast running contest:",
+    "option1": "Jump",
+    "option2": "Step",
+    "option3": "Walk",
+    "option4": "Race",
+    "ans": 4,
+    "definition": "Every letter in 'CARE' can be rearranged into 'Race'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'STAR' to make a word meaning painting, drawing, and music:",
+    "option1": "Moon",
+    "option2": "Mars",
+    "option3": "Arts",
+    "option4": "Suns",
+    "ans": 3,
+    "definition": "Every letter in 'STAR' can be rearranged into 'Arts'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'TEAM' to make a word a protein food like beef or chicken:",
+    "option1": "Corn",
+    "option2": "Meat",
+    "option3": "Peas",
+    "option4": "Bread",
+    "ans": 2,
+    "definition": "Every letter in 'TEAM' can be rearranged into 'Meat'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'LEAF' to make a word a tiny jumping insect:",
+    "option1": "Twig",
+    "option2": "Bark",
+    "option3": "Tree",
+    "option4": "Flea",
+    "ans": 4,
+    "definition": "Every letter in 'LEAF' can be rearranged into 'Flea'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'BREAD' to make a word hair growing on a chin:",
+    "option1": "Flour",
+    "option2": "Beard",
+    "option3": "Toast",
+    "option4": "Crust",
+    "ans": 2,
+    "definition": "Every letter in 'BREAD' can be rearranged into 'Beard'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'SMILE' to make a word a gooey, squishy toy:",
+    "option1": "Laugh",
+    "option2": "Grin",
+    "option3": "Slime",
+    "option4": "Happy",
+    "ans": 3,
+    "definition": "Every letter in 'SMILE' can be rearranged into 'Slime'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'NIGHT' to make a word an object or item:",
+    "option1": "Thing",
+    "option2": "Sleep",
+    "option3": "Stars",
+    "option4": "Light",
+    "ans": 1,
+    "definition": "Every letter in 'NIGHT' can be rearranged into 'Thing'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'STONE' to make a word musical sounds:",
+    "option1": "Brick",
+    "option2": "Pearl",
+    "option3": "Rocks",
+    "option4": "Tones",
+    "ans": 4,
+    "definition": "Every letter in 'STONE' can be rearranged into 'Tones'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'PEACH' to make a word meaning costing very little money:",
+    "option1": "Sweet",
+    "option2": "Juicy",
+    "option3": "Cheap",
+    "option4": "Plums",
+    "ans": 3,
+    "definition": "Every letter in 'PEACH' can be rearranged into 'Cheap'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'FLOW' to make a word a wild canine animal:",
+    "option1": "Wolf",
+    "option2": "Stream",
+    "option3": "Bear",
+    "option4": "River",
+    "ans": 1,
+    "definition": "Every letter in 'FLOW' can be rearranged into 'Wolf'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'LATE' to make a word meaning a story:",
+    "option1": "Early",
+    "option2": "Tale",
+    "option3": "Clock",
+    "option4": "Hours",
+    "ans": 2,
+    "definition": "Every letter in 'LATE' can be rearranged into 'Tale'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'ANGEL' to make a word where two lines meet in geometry:",
+    "option1": "Stars",
+    "option2": "Angle",
+    "option3": "Wings",
+    "option4": "Cloud",
+    "ans": 2,
+    "definition": "Every letter in 'ANGEL' can be rearranged into 'Angle'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'BELOW' to make a word the bending joint in your arm:",
+    "option1": "Elbow",
+    "option2": "Above",
+    "option3": "Under",
+    "option4": "Wrist",
+    "ans": 1,
+    "definition": "Every letter in 'BELOW' can be rearranged into 'Elbow'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'STUDY' to make a word covered in fine dirt or powder:",
+    "option1": "Learn",
+    "option2": "Books",
+    "option3": "Dusty",
+    "option4": "Clean",
+    "ans": 3,
+    "definition": "Every letter in 'STUDY' can be rearranged into 'Dusty'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'BRAG' to make a word meaning to snatch quickly:",
+    "option1": "Proud",
+    "option2": "Boast",
+    "option3": "Hold",
+    "option4": "Grab",
+    "ans": 4,
+    "definition": "Every letter in 'BRAG' can be rearranged into 'Grab'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'CHIN' to make a word a small unit of length:",
+    "option1": "Inch",
+    "option2": "Mile",
+    "option3": "Foot",
+    "option4": "Nose",
+    "ans": 1,
+    "definition": "Every letter in 'CHIN' can be rearranged into 'Inch'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'LAMP' to make a word the inside of your hand or a tropical tree:",
+    "option1": "Bulb",
+    "option2": "Palm",
+    "option3": "Glow",
+    "option4": "Desk",
+    "ans": 2,
+    "definition": "Every letter in 'LAMP' can be rearranged into 'Palm'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'SKIN' to make a word a kitchen basin or to go underwater:",
+    "option1": "Bone",
+    "option2": "Wash",
+    "option3": "Sink",
+    "option4": "Hand",
+    "ans": 3,
+    "definition": "Every letter in 'SKIN' can be rearranged into 'Sink'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'SNAP' to make a word metal pots used for frying:",
+    "option1": "Fork",
+    "option2": "Clap",
+    "option3": "Bowl",
+    "option4": "Pans",
+    "ans": 4,
+    "definition": "Every letter in 'SNAP' can be rearranged into 'Pans'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'SPARE' to make a word sweet green or yellow fruits:",
+    "option1": "Apples",
+    "option2": "Plums",
+    "option3": "Limes",
+    "option4": "Pears",
+    "ans": 4,
+    "definition": "Every letter in 'SPARE' can be rearranged into 'Pears'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'STATE' to make a word one of the five senses on your tongue:",
+    "option1": "Taste",
+    "option2": "Sight",
+    "option3": "Smell",
+    "option4": "Touch",
+    "ans": 1,
+    "definition": "Every letter in 'STATE' can be rearranged into 'Taste'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'HORSE' to make a word sandy land along the ocean:",
+    "option1": "Beach",
+    "option2": "Shell",
+    "option3": "Shore",
+    "option4": "Waves",
+    "ans": 3,
+    "definition": "Every letter in 'HORSE' can be rearranged into 'Shore'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'TEACH' to make a word meaning to break game rules unfairly:",
+    "option1": "Guide",
+    "option2": "Cheat",
+    "option3": "Learn",
+    "option4": "Study",
+    "ans": 2,
+    "definition": "Every letter in 'TEACH' can be rearranged into 'Cheat'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'MELON' to make a word a sour yellow citrus fruit:",
+    "option1": "Grape",
+    "option2": "Lime",
+    "option3": "Mango",
+    "option4": "Lemon",
+    "ans": 4,
+    "definition": "Every letter in 'MELON' can be rearranged into 'Lemon'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'TRACE' to make a word a large wooden shipping box:",
+    "option1": "Crate",
+    "option2": "Carton",
+    "option3": "Trunk",
+    "option4": "Chest",
+    "ans": 1,
+    "definition": "Every letter in 'TRACE' can be rearranged into 'Crate'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'NORTH' to make a word a sharp point on a rose stem:",
+    "option1": "South",
+    "option2": "Thorn",
+    "option3": "Leaves",
+    "option4": "Petal",
+    "ans": 2,
+    "definition": "Every letter in 'NORTH' can be rearranged into 'Thorn'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'MARCH' to make a word a tiny bracelet trinket or lucky spell:",
+    "option1": "Spells",
+    "option2": "April",
+    "option3": "Charm",
+    "option4": "Magic",
+    "ans": 3,
+    "definition": "Every letter in 'MARCH' can be rearranged into 'Charm'!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'CLOUD' to make a word a helping verb meaning 'was able to':",
+    "option1": "Would",
+    "option2": "Might",
+    "option3": "Shall",
+    "option4": "Could",
+    "ans": 4,
+    "definition": "Every letter in 'CLOUD' can be rearranged into 'Could'!"
+  },
+  {
+    "question": "What is an 'anagram'?",
+    "option1": "A word or phrase made by rearranging all the exact letters of another word",
+    "option2": "A word that sounds like an animal noise",
+    "option3": "A word spelled the same forwards and backwards",
+    "option4": "Two words with completely opposite meanings",
+    "ans": 1,
+    "definition": "For example, 'LISTEN' and 'SILENT' are anagrams because they use the exact same six letters in a different order!"
+  },
+  {
+    "question": "Put 'SUN' and 'FLOWER' together to name a tall yellow plant that turns toward the sky:",
+    "option1": "Marigold",
+    "option2": "Sunflower",
+    "option3": "Moonbeam",
+    "option4": "Dandelion",
+    "ans": 2,
+    "definition": "Combining the two smaller words creates the compound word 'Sunflower'."
+  },
+  {
+    "question": "Put 'RAIN' and 'BOW' together to name a colorful arc after a storm:",
+    "option1": "Sunbeam",
+    "option2": "Waterfall",
+    "option3": "Rainbow",
+    "option4": "Cloudburst",
+    "ans": 3,
+    "definition": "Combining the two smaller words creates the compound word 'Rainbow'."
+  },
+  {
+    "question": "Put 'BUTTER' and 'FLY' together to name a colorful winged insect:",
+    "option1": "Ladybug",
+    "option2": "Dragonfly",
+    "option3": "Honeybee",
+    "option4": "Butterfly",
+    "ans": 4,
+    "definition": "Combining the two smaller words creates the compound word 'Butterfly'."
+  },
+  {
+    "question": "Put 'SNOW' and 'MAN' together to name a frosty winter figure with a carrot nose:",
+    "option1": "Snowman",
+    "option2": "Gingerbread",
+    "option3": "Iceberg",
+    "option4": "Snowflake",
+    "ans": 1,
+    "definition": "Combining the two smaller words creates the compound word 'Snowman'."
+  },
+  {
+    "question": "Put 'CUP' and 'CAKE' together to name a small frosted treat baked in a paper wrapper:",
+    "option1": "Shortbread",
+    "option2": "Cupcake",
+    "option3": "Muffin",
+    "option4": "Pancake",
+    "ans": 2,
+    "definition": "Combining the two smaller words creates the compound word 'Cupcake'."
+  },
+  {
+    "question": "Put 'PAN' and 'CAKE' together to name a flat breakfast treat flipped in a skillet:",
+    "option1": "Cupcake",
+    "option2": "Waffle",
+    "option3": "Pancake",
+    "option4": "Cornbread",
+    "ans": 3,
+    "definition": "Combining the two smaller words creates the compound word 'Pancake'."
+  },
+  {
+    "question": "Put 'STAR' and 'FISH' together to name a five-armed ocean creature:",
+    "option1": "Starfish",
+    "option2": "Jellyfish",
+    "option3": "Seahorse",
+    "option4": "Swordfish",
+    "ans": 1,
+    "definition": "Combining the two smaller words creates the compound word 'Starfish'."
+  },
+  {
+    "question": "Put 'JELLY' and 'FISH' together to name a squishy see-through sea animal:",
+    "option1": "Starfish",
+    "option2": "Clownfish",
+    "option3": "Jellyfish",
+    "option4": "Octopus",
+    "ans": 3,
+    "definition": "Combining the two smaller words creates the compound word 'Jellyfish'."
+  },
+  {
+    "question": "Put 'SEA' and 'HORSE' together to name a tiny upright ocean fish with a curled tail:",
+    "option1": "Narwhal",
+    "option2": "Swordfish",
+    "option3": "Starfish",
+    "option4": "Seahorse",
+    "ans": 4,
+    "definition": "Combining the two smaller words creates the compound word 'Seahorse'."
+  },
+  {
+    "question": "Put 'TREE' and 'HOUSE' together to name a secret wooden fort built high in branches:",
+    "option1": "Doghouse",
+    "option2": "Treehouse",
+    "option3": "Greenhouse",
+    "option4": "Lighthouse",
+    "ans": 2,
+    "definition": "Combining the two smaller words creates the compound word 'Treehouse'."
+  },
+  {
+    "question": "Put 'LIGHT' and 'HOUSE' together to name a coastal tower that guides ships at night:",
+    "option1": "Treehouse",
+    "option2": "Farmhouse",
+    "option3": "Lighthouse",
+    "option4": "Schoolhouse",
+    "ans": 3,
+    "definition": "Combining the two smaller words creates the compound word 'Lighthouse'."
+  },
+  {
+    "question": "Put 'TOOTH' and 'BRUSH' together to name the tool that scrubs your teeth clean:",
+    "option1": "Paintbrush",
+    "option2": "Hairbrush",
+    "option3": "Toothpaste",
+    "option4": "Toothbrush",
+    "ans": 4,
+    "definition": "Combining the two smaller words creates the compound word 'Toothbrush'."
+  },
+  {
+    "question": "Put 'BOOK' and 'WORM' together to describe someone who absolutely loves reading:",
+    "option1": "Bookworm",
+    "option2": "Bookmark",
+    "option3": "Bookshelf",
+    "option4": "Notebook",
+    "ans": 1,
+    "definition": "Combining the two smaller words creates the compound word 'Bookworm'."
+  },
+  {
+    "question": "Put 'WATER' and 'MELON' together to name a big green summer fruit with red juice:",
+    "option1": "Honeydew",
+    "option2": "Watermelon",
+    "option3": "Grapefruit",
+    "option4": "Pineapple",
+    "ans": 2,
+    "definition": "Combining the two smaller words creates the compound word 'Watermelon'."
+  },
+  {
+    "question": "Put 'FIRE' and 'FLY' together to name a summer beetle that blinks with glowing light:",
+    "option1": "Firefly",
+    "option2": "Butterfly",
+    "option3": "Dragonfly",
+    "option4": "Bumblebee",
+    "ans": 1,
+    "definition": "Combining the two smaller words creates the compound word 'Firefly'."
+  },
+  {
+    "question": "Put 'LADY' and 'BUG' together to name a tiny red beetle covered in black spots:",
+    "option1": "Firefly",
+    "option2": "Ladybug",
+    "option3": "Grasshopper",
+    "option4": "Caterpillar",
+    "ans": 2,
+    "definition": "Combining the two smaller words creates the compound word 'Ladybug'."
+  },
+  {
+    "question": "Put 'POP' and 'CORN' together to name the crunchy white movie snack:",
+    "option1": "Peanut",
+    "option2": "Pretzel",
+    "option3": "Cornbread",
+    "option4": "Popcorn",
+    "ans": 4,
+    "definition": "Combining the two smaller words creates the compound word 'Popcorn'."
+  },
+  {
+    "question": "Put 'FOOT' and 'PRINT' together to name a mark left behind in wet sand or mud:",
+    "option1": "Handprint",
+    "option2": "Fingerprint",
+    "option3": "Footprint",
+    "option4": "Bookmark",
+    "ans": 3,
+    "definition": "Combining the two smaller words creates the compound word 'Footprint'."
+  },
+  {
+    "question": "Put 'BACK' and 'PACK' together to name the bag you carry on your shoulders to school:",
+    "option1": "Briefcase",
+    "option2": "Lunchbox",
+    "option3": "Backpack",
+    "option4": "Suitcase",
+    "ans": 3,
+    "definition": "Combining the two smaller words creates the compound word 'Backpack'."
+  },
+  {
+    "question": "Put 'EAR' and 'RING' together to name shiny jewelry worn on an earlobe:",
+    "option1": "Bracelet",
+    "option2": "Earring",
+    "option3": "Necklace",
+    "option4": "Keyring",
+    "ans": 2,
+    "definition": "Combining the two smaller words creates the compound word 'Earring'."
+  },
+  {
+    "question": "I am full of keys, live in a concert hall, and make music when fingers dance on me. What am I?",
+    "option1": "A grand piano",
+    "option2": "A locked vault",
+    "option3": "A trumpet",
+    "option4": "A bicycle",
+    "ans": 1,
+    "definition": "A piano's white and black keys strike strings inside to play melodies."
+  },
+  {
+    "question": "What has a bottom at the very top?",
+    "option1": "A mountain",
+    "option2": "A flower pot",
+    "option3": "A soup bowl",
+    "option4": "Your legs",
+    "ans": 4,
+    "definition": "Think about your body: your 'bottom' (hips/seat) is right at the top of your legs!"
+  },
+  {
+    "question": "What kind of table can you slice, boil, and eat for dinner?",
+    "option1": "A multiplication table",
+    "option2": "A dining table",
+    "option3": "A picnic table",
+    "option4": "A vegetable",
+    "ans": 4,
+    "definition": "Vege-TABLE ends with 'table', and tastes delicious steamed or roasted!"
+  },
+  {
+    "question": "What kind of ant is really, really big?",
+    "option1": "A giant",
+    "option2": "A carpenter ant",
+    "option3": "A fire ant",
+    "option4": "A sugar ant",
+    "ans": 1,
+    "definition": "Gi-ANT ends in 'ant' and means enormous!"
+  },
+  {
+    "question": "What kind of key opens a banana?",
+    "option1": "A piano key",
+    "option2": "A golden key",
+    "option3": "A monkey",
+    "option4": "A brass key",
+    "ans": 3,
+    "definition": "Mon-KEY sounds like 'key', and monkeys love peeling bananas!"
+  },
+  {
+    "question": "What kind of lion has yellow petals instead of teeth?",
+    "option1": "A lioness",
+    "option2": "A dandelion",
+    "option3": "A mountain lion",
+    "option4": "A sea lion",
+    "ans": 2,
+    "definition": "Dande-LION is a bright yellow meadow flower!"
+  },
+  {
+    "question": "What kind of bow is made of sunlight and raindrops and cannot be tied?",
+    "option1": "A rainbow",
+    "option2": "A hair bow",
+    "option3": "A violin bow",
+    "option4": "A bow tie",
+    "ans": 1,
+    "definition": "A rainbow shines in the sky made of sunlight refracting through raindrops!"
+  },
+  {
+    "question": "What falls down from the sky in winter, never gets hurt, and melts in warm hands?",
+    "option1": "Raindrops",
+    "option2": "Snowflakes",
+    "option3": "Meteors",
+    "option4": "Hailstones",
+    "ans": 2,
+    "definition": "Snowflakes drift gently to Earth and melt when warmed by your mittens or hands."
+  },
+  {
+    "question": "I am white like milk, hard as rock when cold, and melt into a puddle when warm. What am I?",
+    "option1": "Sugar",
+    "option2": "Chalk",
+    "option3": "Ice",
+    "option4": "Cotton",
+    "ans": 3,
+    "definition": "Water freezes into solid ice below 0°C (32°F) and melts back into liquid when heated."
+  },
+  {
+    "question": "What has a thousand needles on its back to stay safe from foxes, yet isn't a sewing kit?",
+    "option1": "A lizard",
+    "option2": "An armadillo",
+    "option3": "A turtle",
+    "option4": "A hedgehog (or porcupine)",
+    "ans": 4,
+    "definition": "Porcupines and hedgehogs wear spiky quills or spines to protect themselves from predators."
+  },
+  {
+    "question": "What has an emerald coat, loves to copy human words, and perches on a pirate's shoulder?",
+    "option1": "A parrot",
+    "option2": "A penguin",
+    "option3": "A robin",
+    "option4": "A pigeon",
+    "ans": 1,
+    "definition": "Parrots are clever tropical birds famous for mimicking human speech."
+  },
+  {
+    "question": "What is black when you buy it, red when you use it, and gray when you throw it away?",
+    "option1": "A crayon",
+    "option2": "A tomato",
+    "option3": "An apple",
+    "option4": "Charcoal",
+    "ans": 4,
+    "definition": "Black charcoal glows bright red while grilling food and cools into gray ash!"
+  },
+  {
+    "question": "What can jump higher than a tall house?",
+    "option1": "Only a kangaroo",
+    "option2": "Only a grasshopper",
+    "option3": "Almost anything—houses cannot jump!",
+    "option4": "Only a frog",
+    "ans": 3,
+    "definition": "Since houses stay planted on their foundations, even a tiny hop jumps higher than a house!"
+  },
+  {
+    "question": "How can a man go eight straight days without sleeping?",
+    "option1": "By walking underwater",
+    "option2": "By sleeping at night instead of during the day!",
+    "option3": "By wearing sunglasses",
+    "option4": "By drinking magic tea",
+    "ans": 2,
+    "definition": "Going eight 'days' without sleep is easy if you get your rest every night!"
+  },
+  {
+    "question": "A cowboy rides into town on Friday, stays three days, and rides out on Friday. How?",
+    "option1": "His horse is named Friday!",
+    "option2": "He rode a time machine",
+    "option3": "He stayed a whole week",
+    "option4": "The calendar was broken",
+    "ans": 1,
+    "definition": "Calling his horse 'Friday' lets him ride in and out on Friday after any stay!"
+  },
+  {
+    "question": "Before Mount Everest was discovered, what was the tallest mountain on Earth?",
+    "option1": "Mount Fuji",
+    "option2": "Mount Everest—it was already there before people named it!",
+    "option3": "K2",
+    "option4": "Mount Kilimanjaro",
+    "ans": 2,
+    "definition": "Even before humans measured or named it, Mount Everest was still the highest peak!"
+  },
+  {
+    "question": "What word begins with 'F' and ends with 'K', and means something you eat spaghetti with?",
+    "option1": "Frank",
+    "option2": "Food",
+    "option3": "Fork",
+    "option4": "Freak",
+    "ans": 3,
+    "definition": "A fork starts with F, ends with K, and twirls noodles neatly!"
+  },
+  {
+    "question": "What can you serve at a tennis match, yet never eat for lunch?",
+    "option1": "A sandwich",
+    "option2": "A bowl of soup",
+    "option3": "A slice of pie",
+    "option4": "A tennis ball",
+    "ans": 4,
+    "definition": "Players 'serve' a tennis ball over the net to start each point."
+  },
+  {
+    "question": "What gets sharper the more you use it—especially your brain?",
+    "option1": "A marshmallow",
+    "option2": "Your mind (or wits)",
+    "option3": "A pillow",
+    "option4": "A butter knife",
+    "ans": 2,
+    "definition": "Solving puzzles and reading books keeps your mind sharp!"
+  },
+  {
+    "question": "I have 12 numbers, no mouth, and I help you know when recess starts. What am I?",
+    "option1": "A calculator",
+    "option2": "A calendar",
+    "option3": "A classroom clock",
+    "option4": "A ruler",
+    "ans": 3,
+    "definition": "Classroom clocks show 1 through 12 so teachers and students know the time."
+  },
+  {
+    "question": "What has a spine and covers, yet no bones and no blanket?",
+    "option1": "A book",
+    "option2": "A giraffe",
+    "option3": "A turtle",
+    "option4": "A pillow",
+    "ans": 1,
+    "definition": "The bound edge of a book is its spine, and the front and back protect its pages as covers!"
+  },
+  {
+    "question": "What kind of tree can you easily carry right in the palm of your hand?",
+    "option1": "A maple tree",
+    "option2": "A pine tree",
+    "option3": "An oak tree",
+    "option4": "A palm tree",
+    "ans": 4,
+    "definition": "A 'palm' is both the center of your hand and a tropical tree!"
+  },
+  {
+    "question": "What kind of house has glass walls to grow warm plants inside year-round?",
+    "option1": "A dollhouse",
+    "option2": "A doghouse",
+    "option3": "A greenhouse",
+    "option4": "A treehouse",
+    "ans": 3,
+    "definition": "A greenhouse uses glass panels to trap warmth so flowers and vegetables grow year-round."
+  },
+  {
+    "question": "I shine brightly in the day sky, hide behind clouds sometimes, and help green plants grow. What am I?",
+    "option1": "The Sun",
+    "option2": "A lantern",
+    "option3": "A firefly",
+    "option4": "The Moon",
+    "ans": 1,
+    "definition": "Sunlight warms our planet and powers photosynthesis in green leaves."
+  },
+  {
+    "question": "I change shape from crescent to full every month without ever really shrinking. What am I?",
+    "option1": "A balloon",
+    "option2": "A starfish",
+    "option3": "A cloud",
+    "option4": "The Moon",
+    "ans": 4,
+    "definition": "Different amounts of sunlight hit the Moon as it orbits Earth, creating Moon phases!"
+  },
+  {
+    "question": "What goes round and round every day without ever getting dizzy, carrying billions of people?",
+    "option1": "A merry-go-round",
+    "option2": "Planet Earth",
+    "option3": "A bicycle wheel",
+    "option4": "A spinning top",
+    "ans": 2,
+    "definition": "Earth spins smoothly on its axis once every 24 hours, giving us day and night."
+  },
+  {
+    "question": "I am invisible, you breathe me every second, and when I move fast I bend tall trees. What am I?",
+    "option1": "Dust",
+    "option2": "Smoke",
+    "option3": "Water",
+    "option4": "Air (and wind)",
+    "ans": 4,
+    "definition": "Moving air creates wind—you feel it on your cheeks even though you cannot see it!"
+  },
+  {
+    "question": "I have a thousand tiny drops inside me, float high above rooftops, and turn dark gray before a storm. What am I?",
+    "option1": "A waterfall",
+    "option2": "A pond",
+    "option3": "A rain cloud",
+    "option4": "A rainbow",
+    "ans": 3,
+    "definition": "Clouds form from millions of tiny water droplets or ice crystals floating in the sky."
+  },
+  {
+    "question": "What starts with 'S', ends with 'P', and carries cargo across wide oceans?",
+    "option1": "A submarine",
+    "option2": "A ship",
+    "option3": "A sailboat",
+    "option4": "A seaplane",
+    "ans": 2,
+    "definition": "A ship starts with S, ends with P, and sails across oceans!"
+  },
+  {
+    "question": "What can you catch with a net in the sky, yet never bake in a pan?",
+    "option1": "A butterfly",
+    "option2": "A shadow",
+    "option3": "A raindrop",
+    "option4": "A pancake",
+    "ans": 1,
+    "definition": "Gentle butterfly nets catch insects temporarily for nature study before releasing them."
+  },
+  {
+    "question": "I am sweet and sticky, made by buzzing bees, and Pooh Bear's favorite snack. What am I?",
+    "option1": "Maple syrup",
+    "option2": "Molasses",
+    "option3": "Honey",
+    "option4": "Caramel",
+    "ans": 3,
+    "definition": "Honeybees turn flower nectar into golden honey inside their hive."
+  },
+  {
+    "question": "What has a red cap with white dots in storybooks, grows near damp logs, and is not a hat?",
+    "option1": "A cherry",
+    "option2": "A ladybug",
+    "option3": "A strawberry",
+    "option4": "A toadstool (mushroom)",
+    "ans": 4,
+    "definition": "Classic storybook mushrooms look like tiny red-and-white polka-dot umbrellas!"
+  },
+  {
+    "question": "Which 3-letter word sounds like the number 8 and means you finished your lunch?",
+    "option1": "One",
+    "option2": "Ate",
+    "option3": "Ten",
+    "option4": "Two",
+    "ans": 2,
+    "definition": "The past-tense verb 'ate' (3 letters) and the number 'eight' are homophones!"
+  },
+  {
+    "question": "Which 3-letter word sounds like the number 2 and means 'also'?",
+    "option1": "Too",
+    "option2": "Two",
+    "option3": "Tea",
+    "option4": "Toe",
+    "ans": 1,
+    "definition": "'Too' (meaning also or very) sounds identical to the number 'two'!"
+  },
+  {
+    "question": "Which 4-letter word sounds like the number 4 and is shouted by golfers as a warning?",
+    "option1": "More",
+    "option2": "Four",
+    "option3": "Door",
+    "option4": "Fore",
+    "ans": 4,
+    "definition": "In golf, 'fore' (4 letters) sounds just like 'four' and 'for'!"
+  },
+  {
+    "question": "Which word sounds like 'knight' in shining armor, yet means the dark hours when stars shine?",
+    "option1": "Right",
+    "option2": "Night",
+    "option3": "Sight",
+    "option4": "Light",
+    "ans": 2,
+    "definition": "'Knight' (with a silent k) and 'night' are homophones!"
+  },
+  {
+    "question": "Which word sounds like 'flower' growing in a garden, yet is white powder used to bake bread?",
+    "option1": "Flour",
+    "option2": "Sugar",
+    "option3": "Petal",
+    "option4": "Butter",
+    "ans": 1,
+    "definition": "'Flower' and 'flour' sound identical, even though one blooms and one bakes!"
+  },
+  {
+    "question": "Which word sounds like 'son' (a boy child), yet shines warmly 93 million miles away?",
+    "option1": "Star",
+    "option2": "Moon",
+    "option3": "Sun",
+    "option4": "Sky",
+    "ans": 3,
+    "definition": "'Sun' and 'son' are classic English homophones."
+  },
+  {
+    "question": "Which word sounds like 'pair' (two matching socks), yet is a juicy green or golden fruit?",
+    "option1": "Apple",
+    "option2": "Plum",
+    "option3": "Peach",
+    "option4": "Pear",
+    "ans": 4,
+    "definition": "'Pair' and 'pear' (and 'pare') sound the exact same!"
+  },
+  {
+    "question": "Which word sounds like 'tail' on a puppy, yet means an exciting story?",
+    "option1": "Toad",
+    "option2": "Talk",
+    "option3": "Tale",
+    "option4": "Tune",
+    "ans": 3,
+    "definition": "'Tail' and 'tale' are homophones—one wags and one is read!"
+  },
+  {
+    "question": "Which word sounds like 'sail' on a boat, yet means a store is offering lower prices?",
+    "option1": "Sale",
+    "option2": "Seal",
+    "option3": "Soul",
+    "option4": "Snail",
+    "ans": 1,
+    "definition": "'Sail' and 'sale' sound identical!"
+  },
+  {
+    "question": "Which word sounds like 'blue' the sky color, yet means what the wind did to fallen leaves?",
+    "option1": "Blow",
+    "option2": "Blew",
+    "option3": "Glow",
+    "option4": "Flew",
+    "ans": 2,
+    "definition": "'Blue' and 'blew' are homophones!"
+  },
+  {
+    "question": "Which word sounds like 'knew' (already understood), yet means brand-fresh and unused?",
+    "option1": "Noon",
+    "option2": "Know",
+    "option3": "New",
+    "option4": "Now",
+    "ans": 3,
+    "definition": "'Knew' (with silent k) and 'new' sound the exact same!"
+  },
+  {
+    "question": "Which word sounds like 'write' with a pen, yet means the opposite of wrong or left?",
+    "option1": "White",
+    "option2": "Light",
+    "option3": "Bright",
+    "option4": "Right",
+    "ans": 4,
+    "definition": "'Write' and 'right' are homophones!"
+  },
+  {
+    "question": "What has a big mouth, swallows dirty clothes, and spins them clean with soap?",
+    "option1": "A refrigerator",
+    "option2": "A washing machine",
+    "option3": "A dishwasher",
+    "option4": "A vacuum cleaner",
+    "ans": 2,
+    "definition": "A washing machine tumbles clothes in soapy water until they sparkle clean!"
+  },
+  {
+    "question": "What eats dusty crumbs off the carpet all day with a loud roar, yet has no teeth?",
+    "option1": "A vacuum cleaner",
+    "option2": "A blender",
+    "option3": "A broom",
+    "option4": "A lawnmower",
+    "ans": 1,
+    "definition": "Vacuum cleaners use suction to pull dirt and dust right off floors and rugs."
+  },
+  {
+    "question": "I stay ice-cold inside even in a hot summer kitchen so milk and fruit stay fresh. What am I?",
+    "option1": "A microwave",
+    "option2": "An oven",
+    "option3": "A refrigerator",
+    "option4": "A toaster",
+    "ans": 3,
+    "definition": "A refrigerator pumps heat out of its insulated box to keep food chilly and safe."
+  },
+  {
+    "question": "I pop up golden crispy slices of bread when breakfast is ready. What am I?",
+    "option1": "A kettle",
+    "option2": "A toaster",
+    "option3": "A mixer",
+    "option4": "A blender",
+    "ans": 2,
+    "definition": "Drop bread slices into a toaster's slots and push the lever down to toast them warm!"
+  },
+  {
+    "question": "What whistles loudly on the stove the moment its water starts to boil?",
+    "option1": "A tea kettle",
+    "option2": "A soup ladle",
+    "option3": "A rolling pin",
+    "option4": "A frying pan",
+    "ans": 1,
+    "definition": "Steam rushing through the spout makes a whistling kettle sing!"
+  },
+  {
+    "question": "I am round, bouncy, and filled with air, yet if a sharp pin touches me I go POP! What am I?",
+    "option1": "A marble",
+    "option2": "A sponge",
+    "option3": "A bowling ball",
+    "option4": "A balloon",
+    "ans": 4,
+    "definition": "Thin stretchy rubber traps air inside a balloon—until a tiny poke bursts it!"
+  },
+  {
+    "question": "What has 6 faces, 21 dots, and rolls across board game tables?",
+    "option1": "A spinner",
+    "option2": "A standard six-sided die",
+    "option3": "A domino",
+    "option4": "A checkerboard",
+    "ans": 2,
+    "definition": "Add the dots on a standard die: 1 + 2 + 3 + 4 + 5 + 6 = 21 spots across its 6 faces!"
+  },
+  {
+    "question": "What board game has 64 black and white squares and two kings that can never be captured?",
+    "option1": "Scrabble",
+    "option2": "Monopoly",
+    "option3": "Chess",
+    "option4": "Checkers",
+    "ans": 3,
+    "definition": "In chess, each player moves armies across an 8x8 (64-square) board trying to checkmate the opponent's king."
+  },
+  {
+    "question": "I carry a tiny magnet inside me and always point north to help hikers find their way. What am I?",
+    "option1": "A thermometer",
+    "option2": "A stopwatch",
+    "option3": "A telescope",
+    "option4": "A compass",
+    "ans": 4,
+    "definition": "A compass needle lines up with Earth's magnetic field so travelers know North, South, East, and West."
+  },
+  {
+    "question": "I have two lenses in a tube that make faraway moons and stars look huge and close. What am I?",
+    "option1": "A telescope",
+    "option2": "A microscope",
+    "option3": "A periscope",
+    "option4": "A magnifying glass",
+    "ans": 1,
+    "definition": "Astronomers aim telescopes at the night sky to gather more light from distant planets and stars."
+  },
+  {
+    "question": "I have tiny lenses that make invisible pond microbes and butterfly wings look giant. What am I?",
+    "option1": "A microscope",
+    "option2": "A kaleidoscope",
+    "option3": "A telescope",
+    "option4": "Binoculars",
+    "ans": 1,
+    "definition": "Scientists use microscopes to zoom in on tiny cells, crystals, and microorganisms."
+  },
+  {
+    "question": "Turn my tube and colorful beads inside mirrors dance into endless symmetrical patterns. What am I?",
+    "option1": "A telescope",
+    "option2": "A kaleidoscope",
+    "option3": "A periscope",
+    "option4": "A prism",
+    "ans": 2,
+    "definition": "Mirrors angled inside a kaleidoscope reflect tumbling colored beads into symmetrical stars."
+  },
+  {
+    "question": "I let submarine captains peek above the ocean waves while staying safely underwater. What am I?",
+    "option1": "A stethoscope",
+    "option2": "A microscope",
+    "option3": "A kaleidoscope",
+    "option4": "A periscope",
+    "ans": 4,
+    "definition": "Periscopes use angled mirrors inside a long tube to bounce light around corners or above water."
+  },
+  {
+    "question": "Doctors place my chilly disk on your chest to listen to your heartbeat and breathing. What am I?",
+    "option1": "A microscope",
+    "option2": "A thermometer",
+    "option3": "A stethoscope",
+    "option4": "A stopwatch",
+    "ans": 3,
+    "definition": "A stethoscope carries faint sounds from your heart and lungs straight to the doctor's ears."
+  },
+  {
+    "question": "How can you tell in a silly joke if an elephant has been inside your refrigerator? Look for ___ in the butter!",
+    "option1": "Wings",
+    "option2": "Feathers",
+    "option3": "Footprints",
+    "option4": "Bicycle tracks",
+    "ans": 3,
+    "definition": "That classic silly kid joke says: check the butter for giant elephant footprints!"
+  },
+  {
+    "question": "What stays dark and clean before class starts, then gets white dust on it when dirty?",
+    "option1": "A polar bear",
+    "option2": "A sheet of paper",
+    "option3": "A snowy hill",
+    "option4": "A chalkboard (blackboard)",
+    "ans": 4,
+    "definition": "A clean blackboard is dark, and gets covered in white chalk marks as you write!"
+  },
+  {
+    "question": "What has four legs and flies, yet lives in a barn and eats hay?",
+    "option1": "A spider",
+    "option2": "A horse (in summer!)",
+    "option3": "A dragonfly",
+    "option4": "A helicopter",
+    "ans": 2,
+    "definition": "A horse stands on four legs—and pesky barn flies buzz around it in summer!"
+  },
+  {
+    "question": "What is always in front of you, yet can never be seen?",
+    "option1": "The future",
+    "option2": "Your nose",
+    "option3": "The television",
+    "option4": "Your shadow",
+    "ans": 1,
+    "definition": "You can look ahead to tomorrow, yet nobody can actually see the future before it happens!"
+  },
+  {
+    "question": "What kind of cheese is made completely backwards?",
+    "option1": "Cheddar",
+    "option2": "Edam",
+    "option3": "Swiss",
+    "option4": "Brie",
+    "ans": 2,
+    "definition": "Spell 'MADE' backwards and you get E-D-A-M, a famous round Dutch cheese!"
+  },
+  {
+    "question": "Why was 6 afraid of 7 in the famous math joke?",
+    "option1": "Because 9 ran away",
+    "option2": "Because 7 was taller",
+    "option3": "Because 7 8 (ate) 9!",
+    "option4": "Because 6 lost its shoes",
+    "ans": 3,
+    "definition": "Say 'Seven, eight, nine' out loud and it sounds just like 'Seven ate nine!'"
+  },
+  {
+    "question": "Why did the math book look so sad?",
+    "option1": "Because it had too many problems!",
+    "option2": "Because it lost its cover",
+    "option3": "Because its pages were blank",
+    "option4": "Because it hated pencils",
+    "ans": 1,
+    "definition": "In math, exercises are called 'problems'—giving the book a funny double meaning!"
+  },
+  {
+    "question": "Why did the student eat his homework?",
+    "option1": "Because it smelled like cheese",
+    "option2": "Because his dog wouldn't share",
+    "option3": "Because he forgot his lunchbox",
+    "option4": "Because the teacher told him it was a piece of cake!",
+    "ans": 4,
+    "definition": "'A piece of cake' is an idiom meaning very easy—taken literally for a silly joke!"
+  },
+  {
+    "question": "What 4-letter word is an anagram of 'TEAR' and means how fast something happens?",
+    "option1": "Late",
+    "option2": "Rate",
+    "option3": "Tear",
+    "option4": "Date",
+    "ans": 2,
+    "definition": "Rearrange T-E-A-R to spell R-A-T-E!"
+  },
+  {
+    "question": "What 4-letter word is an anagram of 'OWLS' and means moving without rushing?",
+    "option1": "Slow",
+    "option2": "High",
+    "option3": "Fast",
+    "option4": "Warm",
+    "ans": 1,
+    "definition": "Rearrange O-W-L-S to spell S-L-O-W!"
+  },
+  {
+    "question": "I have a golden eye, travel across the daytime sky, and warm every puddle into clouds. What am I?",
+    "option1": "The Moon",
+    "option2": "A rainbow",
+    "option3": "The Sun",
+    "option4": "A kite",
+    "ans": 3,
+    "definition": "The bright Sun warms Earth's surface, evaporating water into invisible vapor that forms clouds."
+  },
+  {
+    "question": "What has two banks, plenty of water, yet zero money inside?",
+    "option1": "A swimming pool",
+    "option2": "A piggy bank",
+    "option3": "A fountain",
+    "option4": "A river",
+    "ans": 4,
+    "definition": "The sides of a river are called riverbanks—no coins or dollar bills stored there!"
+  },
+  {
+    "question": "What has a big tongue, never tells a lie, and stays laced up on your feet?",
+    "option1": "A trumpet",
+    "option2": "A pillow",
+    "option3": "A sneaker",
+    "option4": "A backpack",
+    "ans": 3,
+    "definition": "Sneakers and boots have a tongue tucked beneath the laces to cushion your foot."
+  },
+  {
+    "question": "What kind of ship never touches ocean water and has two friends aboard?",
+    "option1": "A cruise ship",
+    "option2": "A spaceship",
+    "option3": "A pirate ship",
+    "option4": "Friendship",
+    "ans": 4,
+    "definition": "Friend-SHIP ends with 'ship', even though it means caring about each other!"
+  },
+  {
+    "question": "What kind of witch lives on sandy sunny beaches and goes great with chips?",
+    "option1": "A sandwich",
+    "option2": "A broomstick",
+    "option3": "A jellyfish",
+    "option4": "A starfish",
+    "ans": 1,
+    "definition": "Sand-WICH sounds like 'witch' on the sand—and tastes delicious at lunch!"
+  },
+  {
+    "question": "Rearrange ALL the letters of 'POTS' to make a word meaning spinning toys or shirt garments:",
+    "option1": "Cups",
+    "option2": "Tops",
+    "option3": "Lids",
+    "option4": "Bowl",
+    "ans": 2,
+    "definition": "The letters of 'POTS' rearrange cleanly to spell 'Tops'."
+  },
+  {
+    "question": "Rearrange ALL the letters of 'TEAM' to make a word meaning gentle and not wild:",
+    "option1": "Fast",
+    "option2": "Wild",
+    "option3": "Tame",
+    "option4": "Loud",
+    "ans": 3,
+    "definition": "The letters of 'TEAM' rearrange cleanly to spell 'Tame'."
+  },
+  {
+    "question": "Rearrange ALL the letters of 'MEAN' to make a word meaning what people call you every day:",
+    "option1": "Word",
+    "option2": "Name",
+    "option3": "Sign",
+    "option4": "Card",
+    "ans": 2,
+    "definition": "The letters of 'MEAN' rearrange cleanly to spell 'Name'."
+  }
+]

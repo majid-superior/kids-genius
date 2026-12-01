@@ -1,0 +1,2324 @@
+[
+  {
+    "question": "What number comes next in this pattern: 2, 5, 8, 11, 14, ___?",
+    "option1": "20",
+    "option2": "19",
+    "option3": "17",
+    "option4": "14",
+    "ans": 3,
+    "definition": "Add 3 each time: 14 + 3 = 17."
+  },
+  {
+    "question": "What number comes next in this pattern: 5, 9, 13, 17, 21, ___?",
+    "option1": "25",
+    "option2": "29",
+    "option3": "27",
+    "option4": "21",
+    "ans": 1,
+    "definition": "Add 4 each time: 21 + 4 = 25."
+  },
+  {
+    "question": "What number comes next in this pattern: 1, 6, 11, 16, 21, ___?",
+    "option1": "31",
+    "option2": "21",
+    "option3": "28",
+    "option4": "26",
+    "ans": 4,
+    "definition": "Add 5 each time: 21 + 5 = 26."
+  },
+  {
+    "question": "What number comes next in this pattern: 3, 9, 15, 21, 27, ___?",
+    "option1": "35",
+    "option2": "33",
+    "option3": "27",
+    "option4": "39",
+    "ans": 2,
+    "definition": "Add 6 each time: 27 + 6 = 33."
+  },
+  {
+    "question": "What number comes next in this pattern: 4, 11, 18, 25, 32, ___?",
+    "option1": "46",
+    "option2": "41",
+    "option3": "39",
+    "option4": "32",
+    "ans": 3,
+    "definition": "Add 7 each time: 32 + 7 = 39."
+  },
+  {
+    "question": "What number comes next in this pattern: 2, 10, 18, 26, 34, ___?",
+    "option1": "42",
+    "option2": "44",
+    "option3": "34",
+    "option4": "50",
+    "ans": 1,
+    "definition": "Add 8 each time: 34 + 8 = 42."
+  },
+  {
+    "question": "What number comes next in this pattern: 6, 15, 24, 33, 42, ___?",
+    "option1": "42",
+    "option2": "51",
+    "option3": "60",
+    "option4": "53",
+    "ans": 2,
+    "definition": "Add 9 each time: 42 + 9 = 51."
+  },
+  {
+    "question": "What number comes next in this pattern: 15, 25, 35, 45, 55, ___?",
+    "option1": "55",
+    "option2": "75",
+    "option3": "67",
+    "option4": "65",
+    "ans": 4,
+    "definition": "Add 10 each time: 55 + 10 = 65."
+  },
+  {
+    "question": "What number comes next in this pattern: 7, 18, 29, 40, 51, ___?",
+    "option1": "73",
+    "option2": "64",
+    "option3": "51",
+    "option4": "62",
+    "ans": 4,
+    "definition": "Add 11 each time: 51 + 11 = 62."
+  },
+  {
+    "question": "What number comes next in this pattern: 10, 22, 34, 46, 58, ___?",
+    "option1": "58",
+    "option2": "82",
+    "option3": "70",
+    "option4": "72",
+    "ans": 3,
+    "definition": "Add 12 each time: 58 + 12 = 70."
+  },
+  {
+    "question": "What number comes next in this pattern: 25, 40, 55, 70, 85, ___?",
+    "option1": "115",
+    "option2": "100",
+    "option3": "102",
+    "option4": "85",
+    "ans": 2,
+    "definition": "Add 15 each time: 85 + 15 = 100."
+  },
+  {
+    "question": "What number comes next in this pattern: 10, 35, 60, 85, 110, ___?",
+    "option1": "135",
+    "option2": "160",
+    "option3": "110",
+    "option4": "137",
+    "ans": 1,
+    "definition": "Add 25 each time: 110 + 25 = 135."
+  },
+  {
+    "question": "What number comes next in this pattern: 50, 45, 40, 35, 30, ___?",
+    "option1": "30",
+    "option2": "20",
+    "option3": "25",
+    "option4": "23",
+    "ans": 3,
+    "definition": "Subtract 5 each time: 30 - 5 = 25."
+  },
+  {
+    "question": "What number comes next in this pattern: 60, 54, 48, 42, 36, ___?",
+    "option1": "24",
+    "option2": "36",
+    "option3": "28",
+    "option4": "30",
+    "ans": 4,
+    "definition": "Subtract 6 each time: 36 - 6 = 30."
+  },
+  {
+    "question": "What number comes next in this pattern: 72, 64, 56, 48, 40, ___?",
+    "option1": "32",
+    "option2": "40",
+    "option3": "30",
+    "option4": "24",
+    "ans": 1,
+    "definition": "Subtract 8 each time: 40 - 8 = 32."
+  },
+  {
+    "question": "What number comes next in this pattern: 95, 86, 77, 68, 59, ___?",
+    "option1": "48",
+    "option2": "50",
+    "option3": "41",
+    "option4": "59",
+    "ans": 2,
+    "definition": "Subtract 9 each time: 59 - 9 = 50."
+  },
+  {
+    "question": "What number comes next in this pattern: 100, 88, 76, 64, 52, ___?",
+    "option1": "52",
+    "option2": "38",
+    "option3": "40",
+    "option4": "28",
+    "ans": 3,
+    "definition": "Subtract 12 each time: 52 - 12 = 40."
+  },
+  {
+    "question": "What number comes next in this pattern: 84, 77, 70, 63, 56, ___?",
+    "option1": "42",
+    "option2": "49",
+    "option3": "47",
+    "option4": "56",
+    "ans": 2,
+    "definition": "Subtract 7 each time: 56 - 7 = 49."
+  },
+  {
+    "question": "Find the missing number in this sequence: 4, 9, ___, 19, 24",
+    "option1": "19",
+    "option2": "13",
+    "option3": "15",
+    "option4": "14",
+    "ans": 4,
+    "definition": "The pattern changes by +5 each step, so 9 + 5 = 14."
+  },
+  {
+    "question": "Find the missing number in this sequence: 12, 18, ___, 30, 36",
+    "option1": "24",
+    "option2": "25",
+    "option3": "23",
+    "option4": "30",
+    "ans": 1,
+    "definition": "The pattern changes by +6 each step, so 18 + 6 = 24."
+  },
+  {
+    "question": "Find the missing number in this sequence: 9, 16, ___, 30, 37",
+    "option1": "23",
+    "option2": "24",
+    "option3": "30",
+    "option4": "22",
+    "ans": 1,
+    "definition": "The pattern changes by +7 each step, so 16 + 7 = 23."
+  },
+  {
+    "question": "Find the missing number in this sequence: 16, 24, ___, 40, 48",
+    "option1": "40",
+    "option2": "33",
+    "option3": "31",
+    "option4": "32",
+    "ans": 4,
+    "definition": "The pattern changes by +8 each step, so 24 + 8 = 32."
+  },
+  {
+    "question": "Find the missing number in this sequence: 11, 20, ___, 38, 47",
+    "option1": "30",
+    "option2": "28",
+    "option3": "29",
+    "option4": "38",
+    "ans": 3,
+    "definition": "The pattern changes by +9 each step, so 20 + 9 = 29."
+  },
+  {
+    "question": "Find the missing number in this sequence: 20, 35, ___, 65, 80",
+    "option1": "49",
+    "option2": "50",
+    "option3": "51",
+    "option4": "65",
+    "ans": 2,
+    "definition": "The pattern changes by +15 each step, so 35 + 15 = 50."
+  },
+  {
+    "question": "Find the missing number in this sequence: 90, 80, ___, 60, 50",
+    "option1": "80",
+    "option2": "70",
+    "option3": "69",
+    "option4": "71",
+    "ans": 2,
+    "definition": "The pattern changes by -10 each step, so 80 - 10 = 70."
+  },
+  {
+    "question": "Find the missing number in this sequence: 63, 56, ___, 42, 35",
+    "option1": "49",
+    "option2": "56",
+    "option3": "48",
+    "option4": "50",
+    "ans": 1,
+    "definition": "The pattern changes by -7 each step, so 56 - 7 = 49."
+  },
+  {
+    "question": "Find the missing number in this sequence: 48, 44, ___, 36, 32",
+    "option1": "44",
+    "option2": "39",
+    "option3": "40",
+    "option4": "41",
+    "ans": 3,
+    "definition": "The pattern changes by -4 each step, so 44 - 4 = 40."
+  },
+  {
+    "question": "Find the missing number in this sequence: 35, 47, ___, 71, 83",
+    "option1": "60",
+    "option2": "71",
+    "option3": "58",
+    "option4": "59",
+    "ans": 4,
+    "definition": "The pattern changes by +12 each step, so 47 + 12 = 59."
+  },
+  {
+    "question": "What number comes next in the pattern: 1, 2, 4, 8, ___?",
+    "option1": "24",
+    "option2": "16",
+    "option3": "32",
+    "option4": "9",
+    "ans": 2,
+    "definition": "Multiply by 2 (double) each time: 8 x 2 = 16."
+  },
+  {
+    "question": "What number comes next in the pattern: 3, 6, 12, 24, ___?",
+    "option1": "96",
+    "option2": "25",
+    "option3": "72",
+    "option4": "48",
+    "ans": 4,
+    "definition": "Multiply by 2 (double) each time: 24 x 2 = 48."
+  },
+  {
+    "question": "What number comes next in the pattern: 5, 10, 20, 40, ___?",
+    "option1": "80",
+    "option2": "160",
+    "option3": "41",
+    "option4": "120",
+    "ans": 1,
+    "definition": "Multiply by 2 (double) each time: 40 x 2 = 80."
+  },
+  {
+    "question": "What number comes next in the pattern: 7, 14, 28, 56, ___?",
+    "option1": "57",
+    "option2": "168",
+    "option3": "112",
+    "option4": "224",
+    "ans": 3,
+    "definition": "Multiply by 2 (double) each time: 56 x 2 = 112."
+  },
+  {
+    "question": "What number comes next in the pattern: 1, 3, 9, 27, ___?",
+    "option1": "108",
+    "option2": "81",
+    "option3": "41",
+    "option4": "243",
+    "ans": 2,
+    "definition": "Multiply by 3 each time: 27 x 3 = 81."
+  },
+  {
+    "question": "What number comes next in the pattern: 2, 6, 18, 54, ___?",
+    "option1": "486",
+    "option2": "216",
+    "option3": "162",
+    "option4": "82",
+    "ans": 3,
+    "definition": "Multiply by 3 each time: 54 x 3 = 162."
+  },
+  {
+    "question": "What number comes next in the pattern: 1, 4, 16, 64, ___?",
+    "option1": "256",
+    "option2": "1024",
+    "option3": "129",
+    "option4": "320",
+    "ans": 1,
+    "definition": "Multiply by 4 each time: 64 x 4 = 256."
+  },
+  {
+    "question": "What number comes next in the pattern: 1, 10, 100, 1000, ___?",
+    "option1": "5001",
+    "option2": "11000",
+    "option3": "100000",
+    "option4": "10000",
+    "ans": 4,
+    "definition": "Multiply by 10 each time: 1000 x 10 = 10000."
+  },
+  {
+    "question": "What number comes next in the shrinking pattern: 160, 80, 40, 20, ___?",
+    "option1": "20",
+    "option2": "10",
+    "option3": "12",
+    "option4": "15",
+    "ans": 2,
+    "definition": "Divide by 2 each step: 20 ÷ 2 = 10."
+  },
+  {
+    "question": "What number comes next in the shrinking pattern: 320, 160, 80, 40, ___?",
+    "option1": "20",
+    "option2": "25",
+    "option3": "40",
+    "option4": "22",
+    "ans": 1,
+    "definition": "Divide by 2 each step: 40 ÷ 2 = 20."
+  },
+  {
+    "question": "What number comes next in the shrinking pattern: 480, 240, 120, 60, ___?",
+    "option1": "35",
+    "option2": "32",
+    "option3": "60",
+    "option4": "30",
+    "ans": 4,
+    "definition": "Divide by 2 each step: 60 ÷ 2 = 30."
+  },
+  {
+    "question": "What number comes next in the shrinking pattern: 243, 81, 27, 9, ___?",
+    "option1": "8",
+    "option2": "5",
+    "option3": "3",
+    "option4": "9",
+    "ans": 3,
+    "definition": "Divide by 3 each step: 9 ÷ 3 = 3."
+  },
+  {
+    "question": "Look closely at how the jumps grow: 1, 2, 4, 7, 11, ___?",
+    "option1": "18",
+    "option2": "16",
+    "option3": "17",
+    "option4": "15",
+    "ans": 2,
+    "definition": "Add 1, then 2, then 3, then 4, then 5: 11 + 5 = 16."
+  },
+  {
+    "question": "Look closely at how the jumps grow: 2, 4, 8, 14, 22, ___?",
+    "option1": "36",
+    "option2": "30",
+    "option3": "32",
+    "option4": "34",
+    "ans": 3,
+    "definition": "Add 2, then 4, then 6, then 8, then 10: 22 + 10 = 32."
+  },
+  {
+    "question": "Look closely at how the jumps grow: 5, 6, 8, 11, 15, ___?",
+    "option1": "19",
+    "option2": "21",
+    "option3": "22",
+    "option4": "20",
+    "ans": 4,
+    "definition": "Increase the amount added by 1 each time (+1, +2, +3, +4, +5): 15 + 5 = 20."
+  },
+  {
+    "question": "Look closely at how the jumps grow: 10, 12, 16, 22, 30, ___?",
+    "option1": "40",
+    "option2": "42",
+    "option3": "44",
+    "option4": "38",
+    "ans": 1,
+    "definition": "Add 2, then 4, then 6, then 8, then 10: 30 + 10 = 40."
+  },
+  {
+    "question": "What number comes next in the square-number pattern: 1, 4, 9, 16, 25, ___?",
+    "option1": "32",
+    "option2": "49",
+    "option3": "30",
+    "option4": "36",
+    "ans": 4,
+    "definition": "These are square numbers (1x1, 2x2, 3x3, 4x4, 5x5), so the next is 6 x 6 = 36."
+  },
+  {
+    "question": "What number comes next in the Fibonacci pattern: 1, 1, 2, 3, 5, 8, 13, ___?",
+    "option1": "18",
+    "option2": "20",
+    "option3": "21",
+    "option4": "24",
+    "ans": 3,
+    "definition": "Each number is the sum of the two numbers before it: 8 + 13 = 21!"
+  },
+  {
+    "question": "What number comes next in this alternating pattern: 2, 10, 4, 12, 6, 14, ___?",
+    "option1": "8",
+    "option2": "16",
+    "option3": "10",
+    "option4": "7",
+    "ans": 1,
+    "definition": "Look at every other number: 2, 4, 6, 8 (and 10, 12, 14), or add 8 then subtract 6!"
+  },
+  {
+    "question": "What number comes next in this alternating pattern: 5, 20, 10, 40, 20, 80, ___?",
+    "option1": "160",
+    "option2": "40",
+    "option3": "60",
+    "option4": "30",
+    "ans": 2,
+    "definition": "The pattern multiplies by 4, then divides by 2: 80 ÷ 2 = 40!"
+  },
+  {
+    "question": "What letter comes next in this alphabet pattern: A, C, E, G, I, ___?",
+    "option1": "L",
+    "option2": "M",
+    "option3": "J",
+    "option4": "K",
+    "ans": 4,
+    "definition": "The pattern skips one letter each time (A, [B], C, [D], E, [F], G, [H], I, [J], K)."
+  },
+  {
+    "question": "What letter comes next in this alphabet pattern: Z, X, V, T, R, ___?",
+    "option1": "O",
+    "option2": "P",
+    "option3": "Q",
+    "option4": "S",
+    "ans": 2,
+    "definition": "Going backwards in the alphabet while skipping one letter each step lands on P!"
+  },
+  {
+    "question": "What comes next in the pattern: A1, B2, C3, D4, ___?",
+    "option1": "E5",
+    "option2": "E4",
+    "option3": "F6",
+    "option4": "D5",
+    "ans": 1,
+    "definition": "The letter moves forward by 1 (A, B, C, D, E) and the number increases by 1 (1, 2, 3, 4, 5)."
+  },
+  {
+    "question": "What comes next in the shape-number pattern: Triangle-3, Square-4, Pentagon-5, Hexagon-6, ___?",
+    "option1": "Pentagon-7",
+    "option2": "Octagon-8",
+    "option3": "Heptagon-7",
+    "option4": "Circle-1",
+    "ans": 3,
+    "definition": "Each polygon gains 1 more side: 3, 4, 5, 6, and a 7-sided shape is a heptagon!"
+  },
+  {
+    "question": "In an ABBABB pattern starting with Circle, Star, Star, Circle, Star, Star—what is the 8th shape?",
+    "option1": "Square",
+    "option2": "Star",
+    "option3": "Circle",
+    "option4": "Triangle",
+    "ans": 2,
+    "definition": "The 3-item group (Circle, Star, Star) repeats: positions 1, 4, 7 are Circle, so position 8 is Star!"
+  },
+  {
+    "question": "In a 4-color light pattern (Red, Blue, Green, Yellow, Red, Blue, Green, Yellow...), what color is the 15th light?",
+    "option1": "Red",
+    "option2": "Yellow",
+    "option3": "Green",
+    "option4": "Blue",
+    "ans": 3,
+    "definition": "The pattern repeats every 4 lights: 12th is Yellow, 13th is Red, 14th is Blue, and 15th is Green!"
+  },
+  {
+    "question": "Which one does NOT belong with the others: Apple, Banana, Carrot, Grape?",
+    "option1": "Grape",
+    "option2": "Banana",
+    "option3": "Apple",
+    "option4": "Carrot",
+    "ans": 4,
+    "definition": "Carrot is a root vegetable, while apple, banana, and grape are fruits."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Dog, Cat, Goldfish, Elephant?",
+    "option1": "Goldfish",
+    "option2": "Elephant",
+    "option3": "Dog",
+    "option4": "Cat",
+    "ans": 1,
+    "definition": "A goldfish is a fish that lives underwater, while dog, cat, and elephant are mammals."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Square, Triangle, Circle, Cube?",
+    "option1": "Circle",
+    "option2": "Cube",
+    "option3": "Triangle",
+    "option4": "Square",
+    "ans": 2,
+    "definition": "A cube is a 3D solid shape, whereas square, triangle, and circle are flat 2D shapes."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Car, Bicycle, Train, Airplane?",
+    "option1": "Car",
+    "option2": "Train",
+    "option3": "Bicycle",
+    "option4": "Airplane",
+    "ans": 4,
+    "definition": "An airplane flies in the sky, while car, bicycle, and train travel on land."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Piano, Guitar, Violin, Paintbrush?",
+    "option1": "Paintbrush",
+    "option2": "Piano",
+    "option3": "Guitar",
+    "option4": "Violin",
+    "ans": 1,
+    "definition": "A paintbrush is an art tool, whereas piano, guitar, and violin are musical instruments."
+  },
+  {
+    "question": "Which one does NOT belong with the others: January, Monday, March, July?",
+    "option1": "March",
+    "option2": "July",
+    "option3": "Monday",
+    "option4": "January",
+    "ans": 3,
+    "definition": "Monday is a day of the week, while January, March, and July are months of the year."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Red, Blue, Yellow, Triangle?",
+    "option1": "Triangle",
+    "option2": "Red",
+    "option3": "Blue",
+    "option4": "Yellow",
+    "ans": 1,
+    "definition": "Triangle is a shape, while red, blue, and yellow are primary colors."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Mercury, Mars, Moon, Jupiter?",
+    "option1": "Mercury",
+    "option2": "Moon",
+    "option3": "Mars",
+    "option4": "Jupiter",
+    "ans": 2,
+    "definition": "The Moon orbits Earth as a natural satellite, while Mercury, Mars, and Jupiter are planets orbiting the Sun."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Eagle, Penguin, Sparrow, Robin?",
+    "option1": "Robin",
+    "option2": "Sparrow",
+    "option3": "Penguin",
+    "option4": "Eagle",
+    "ans": 3,
+    "definition": "A penguin cannot fly, while eagles, sparrows, and robins are flying birds."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Fork, Spoon, Knife, Plate?",
+    "option1": "Knife",
+    "option2": "Fork",
+    "option3": "Spoon",
+    "option4": "Plate",
+    "ans": 4,
+    "definition": "Fork, spoon, and knife are eating utensils you hold, while a plate holds your food."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Shirt, Socks, Jacket, Backpack?",
+    "option1": "Jacket",
+    "option2": "Socks",
+    "option3": "Shirt",
+    "option4": "Backpack",
+    "ans": 4,
+    "definition": "A backpack is a bag you carry, while shirt, socks, and jacket are clothing you wear."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Oak, Maple, Pine, Rose?",
+    "option1": "Maple",
+    "option2": "Pine",
+    "option3": "Rose",
+    "option4": "Oak",
+    "ans": 3,
+    "definition": "A rose is a flowering shrub, whereas oak, maple, and pine are tall trees."
+  },
+  {
+    "question": "Which one does NOT belong with the others: 2, 4, 7, 8?",
+    "option1": "7",
+    "option2": "2",
+    "option3": "4",
+    "option4": "8",
+    "ans": 1,
+    "definition": "7 is an odd number, whereas 2, 4, and 8 are all even numbers."
+  },
+  {
+    "question": "Which one does NOT belong with the others: 5, 10, 15, 22?",
+    "option1": "5",
+    "option2": "22",
+    "option3": "15",
+    "option4": "10",
+    "ans": 2,
+    "definition": "5, 10, and 15 are multiples of 5, while 22 is not."
+  },
+  {
+    "question": "Which one does NOT belong with the others: 9, 16, 25, 30?",
+    "option1": "9",
+    "option2": "30",
+    "option3": "25",
+    "option4": "16",
+    "ans": 2,
+    "definition": "9 (3x3), 16 (4x4), and 25 (5x5) are square numbers, while 30 is not."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Hammer, Screwdriver, Saw, Sandwich?",
+    "option1": "Screwdriver",
+    "option2": "Saw",
+    "option3": "Hammer",
+    "option4": "Sandwich",
+    "ans": 4,
+    "definition": "A sandwich is food, while hammer, screwdriver, and saw are building tools."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Swimming, Running, Reading, Cycling?",
+    "option1": "Reading",
+    "option2": "Cycling",
+    "option3": "Swimming",
+    "option4": "Running",
+    "ans": 1,
+    "definition": "Swimming, running, and cycling are physical sports, while reading is a quiet mental activity."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Pacific, Atlantic, Sahara, Indian?",
+    "option1": "Atlantic",
+    "option2": "Indian",
+    "option3": "Sahara",
+    "option4": "Pacific",
+    "ans": 3,
+    "definition": "The Sahara is a desert, whereas Pacific, Atlantic, and Indian are oceans."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Asia, Africa, Europe, Brazil?",
+    "option1": "Asia",
+    "option2": "Europe",
+    "option3": "Africa",
+    "option4": "Brazil",
+    "ans": 4,
+    "definition": "Brazil is a country in South America, while Asia, Africa, and Europe are continents."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Ruler, Thermometer, Scale, Calculator?",
+    "option1": "Ruler",
+    "option2": "Calculator",
+    "option3": "Thermometer",
+    "option4": "Scale",
+    "ans": 2,
+    "definition": "Ruler, thermometer, and scale measure physical amounts, while a calculator computes numbers."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Eye, Ear, Nose, Elbow?",
+    "option1": "Nose",
+    "option2": "Ear",
+    "option3": "Elbow",
+    "option4": "Eye",
+    "ans": 3,
+    "definition": "Eye, ear, and nose are sense organs on your face, while an elbow is an arm joint."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Milk, Juice, Water, Bread?",
+    "option1": "Bread",
+    "option2": "Water",
+    "option3": "Juice",
+    "option4": "Milk",
+    "ans": 1,
+    "definition": "Bread is a solid food, whereas milk, juice, and water are liquids."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Bee, Ant, Butterfly, Spider?",
+    "option1": "Bee",
+    "option2": "Butterfly",
+    "option3": "Spider",
+    "option4": "Ant",
+    "ans": 3,
+    "definition": "A spider is an 8-legged arachnid, while bee, ant, and butterfly are 6-legged insects."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Spring, Summer, Autumn, Sunny?",
+    "option1": "Autumn",
+    "option2": "Sunny",
+    "option3": "Summer",
+    "option4": "Spring",
+    "ans": 2,
+    "definition": "Sunny describes daily weather, whereas spring, summer, and autumn are seasons."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Whisper, Shout, Sing, Listen?",
+    "option1": "Shout",
+    "option2": "Whisper",
+    "option3": "Sing",
+    "option4": "Listen",
+    "ans": 4,
+    "definition": "Whisper, shout, and sing produce sound with your voice, while listen uses your ears."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Book, Magazine, Newspaper, Television?",
+    "option1": "Television",
+    "option2": "Magazine",
+    "option3": "Newspaper",
+    "option4": "Book",
+    "ans": 1,
+    "definition": "Book, magazine, and newspaper are printed paper publications, while television is an electronic screen."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Gloves, Mittens, Scarf, Sandals?",
+    "option1": "Gloves",
+    "option2": "Sandals",
+    "option3": "Mittens",
+    "option4": "Scarf",
+    "ans": 2,
+    "definition": "Gloves, mittens, and scarf are worn in cold winter weather, while sandals are warm-weather shoes."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Nickel, Dime, Quarter, Dollar Bill?",
+    "option1": "Dime",
+    "option2": "Quarter",
+    "option3": "Nickel",
+    "option4": "Dollar Bill",
+    "ans": 4,
+    "definition": "Nickel, dime, and quarter are metal coins, while a dollar bill is paper currency."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Whale, Dolphin, Seal, Shark?",
+    "option1": "Seal",
+    "option2": "Whale",
+    "option3": "Shark",
+    "option4": "Dolphin",
+    "ans": 3,
+    "definition": "A shark is a fish with gills, whereas whale, dolphin, and seal are air-breathing marine mammals."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Guitar, Flute, Trumpet, Clarinet?",
+    "option1": "Guitar",
+    "option2": "Trumpet",
+    "option3": "Clarinet",
+    "option4": "Flute",
+    "ans": 1,
+    "definition": "A guitar is a string instrument, while flute, trumpet, and clarinet are wind instruments you blow into."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Breakfast, Lunch, Dinner, Recess?",
+    "option1": "Breakfast",
+    "option2": "Recess",
+    "option3": "Lunch",
+    "option4": "Dinner",
+    "ans": 2,
+    "definition": "Breakfast, lunch, and dinner are daily meals, whereas recess is school playtime."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Circle, Oval, Sphere, Ellipse?",
+    "option1": "Oval",
+    "option2": "Ellipse",
+    "option3": "Circle",
+    "option4": "Sphere",
+    "ans": 4,
+    "definition": "A sphere is a 3D ball shape, whereas circle, oval, and ellipse are flat 2D shapes."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Pencil, Marker, Crayon, Scissors?",
+    "option1": "Marker",
+    "option2": "Pencil",
+    "option3": "Scissors",
+    "option4": "Crayon",
+    "ans": 3,
+    "definition": "Pencil, marker, and crayon are used for writing or drawing, while scissors are used for cutting."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Cottage, Castle, Igloo, Bicycle?",
+    "option1": "Bicycle",
+    "option2": "Igloo",
+    "option3": "Cottage",
+    "option4": "Castle",
+    "ans": 1,
+    "definition": "Cottage, castle, and igloo are shelters/homes, while a bicycle is a vehicle."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Happy, Joyful, Cheerful, Grumpy?",
+    "option1": "Grumpy",
+    "option2": "Happy",
+    "option3": "Joyful",
+    "option4": "Cheerful",
+    "ans": 1,
+    "definition": "Happy, joyful, and cheerful are synonyms, while grumpy means the opposite."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Fast, Quick, Speedy, Slow?",
+    "option1": "Speedy",
+    "option2": "Slow",
+    "option3": "Fast",
+    "option4": "Quick",
+    "ans": 2,
+    "definition": "Fast, quick, and speedy mean high speed, while slow is the opposite."
+  },
+  {
+    "question": "Which one does NOT belong with the others: 12, 18, 24, 29?",
+    "option1": "12",
+    "option2": "24",
+    "option3": "29",
+    "option4": "18",
+    "ans": 3,
+    "definition": "12, 18, and 24 are all divisible by 6 (and even), whereas 29 is an odd prime number."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Noun, Verb, Adjective, Period?",
+    "option1": "Verb",
+    "option2": "Adjective",
+    "option3": "Noun",
+    "option4": "Period",
+    "ans": 4,
+    "definition": "Noun, verb, and adjective are parts of speech, while a period is a punctuation mark."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Oxygen, Nitrogen, Helium, Granite?",
+    "option1": "Oxygen",
+    "option2": "Nitrogen",
+    "option3": "Helium",
+    "option4": "Granite",
+    "ans": 4,
+    "definition": "Oxygen, nitrogen, and helium are gases, whereas granite is a solid rock."
+  },
+  {
+    "question": "Which one does NOT belong with the others: Cheetah, Lion, Tiger, Zebra?",
+    "option1": "Zebra",
+    "option2": "Cheetah",
+    "option3": "Tiger",
+    "option4": "Lion",
+    "ans": 1,
+    "definition": "Cheetah, lion, and tiger are meat-eating wild cats, while a zebra is a plant-eating horse relative."
+  },
+  {
+    "question": "Complete the analogy: Puppy is to dog as kitten is to ___.",
+    "option1": "mouse",
+    "option2": "rabbit",
+    "option3": "cat",
+    "option4": "bird",
+    "ans": 3,
+    "definition": "A puppy is a young dog, just as a kitten is a young cat."
+  },
+  {
+    "question": "Complete the analogy: Cub is to bear as calf is to ___.",
+    "option1": "sheep",
+    "option2": "cow",
+    "option3": "goat",
+    "option4": "pig",
+    "ans": 2,
+    "definition": "A cub is a baby bear, just as a calf is a baby cow."
+  },
+  {
+    "question": "Complete the analogy: Duckling is to duck as gosling is to ___.",
+    "option1": "turkey",
+    "option2": "owl",
+    "option3": "swan",
+    "option4": "goose",
+    "ans": 4,
+    "definition": "A duckling is a young duck, just as a gosling is a young goose."
+  },
+  {
+    "question": "Complete the analogy: Tadpole is to frog as caterpillar is to ___.",
+    "option1": "butterfly",
+    "option2": "bee",
+    "option3": "ant",
+    "option4": "spider",
+    "ans": 1,
+    "definition": "A tadpole grows into a frog, just as a caterpillar transforms into a butterfly."
+  },
+  {
+    "question": "Complete the analogy: Glove is to hand as sock is to ___.",
+    "option1": "head",
+    "option2": "elbow",
+    "option3": "foot",
+    "option4": "knee",
+    "ans": 3,
+    "definition": "You wear a glove on your hand, and you wear a sock on your foot."
+  },
+  {
+    "question": "Complete the analogy: Hat is to head as shoe is to ___.",
+    "option1": "hand",
+    "option2": "foot",
+    "option3": "ear",
+    "option4": "neck",
+    "ans": 2,
+    "definition": "A hat goes on your head, just as a shoe goes on your foot."
+  },
+  {
+    "question": "Complete the analogy: Bird is to fly as fish is to ___.",
+    "option1": "hop",
+    "option2": "run",
+    "option3": "climb",
+    "option4": "swim",
+    "ans": 4,
+    "definition": "A bird moves by flying, while a fish moves by swimming."
+  },
+  {
+    "question": "Complete the analogy: Feather is to bird as scale is to ___.",
+    "option1": "cat",
+    "option2": "bear",
+    "option3": "fish",
+    "option4": "dog",
+    "ans": 3,
+    "definition": "Feathers cover a bird's body, while scales cover a fish's body."
+  },
+  {
+    "question": "Complete the analogy: Hot is to cold as day is to ___.",
+    "option1": "noon",
+    "option2": "night",
+    "option3": "sun",
+    "option4": "light",
+    "ans": 2,
+    "definition": "Hot and cold are opposites, just as day and night are opposites."
+  },
+  {
+    "question": "Complete the analogy: Up is to down as left is to ___.",
+    "option1": "right",
+    "option2": "near",
+    "option3": "top",
+    "option4": "back",
+    "ans": 1,
+    "definition": "Up is opposite to down, just as left is opposite to right."
+  },
+  {
+    "question": "Complete the analogy: Big is to small as fast is to ___.",
+    "option1": "loud",
+    "option2": "slow",
+    "option3": "tall",
+    "option4": "quick",
+    "ans": 2,
+    "definition": "Big and small are antonyms, just as fast and slow are antonyms."
+  },
+  {
+    "question": "Complete the analogy: Open is to close as push is to ___.",
+    "option1": "hold",
+    "option2": "lift",
+    "option3": "drop",
+    "option4": "pull",
+    "ans": 4,
+    "definition": "Open and close are opposite actions, just as push and pull are opposite actions."
+  },
+  {
+    "question": "Complete the analogy: Smile is to happy as frown is to ___.",
+    "option1": "sad",
+    "option2": "laugh",
+    "option3": "brave",
+    "option4": "excited",
+    "ans": 1,
+    "definition": "People smile when happy and frown when sad."
+  },
+  {
+    "question": "Complete the analogy: Eye is to see as ear is to ___.",
+    "option1": "touch",
+    "option2": "smell",
+    "option3": "hear",
+    "option4": "taste",
+    "ans": 3,
+    "definition": "Your eyes are for seeing, and your ears are for hearing."
+  },
+  {
+    "question": "Complete the analogy: Nose is to smell as tongue is to ___.",
+    "option1": "taste",
+    "option2": "see",
+    "option3": "hear",
+    "option4": "blink",
+    "ans": 1,
+    "definition": "Your nose senses smells, and your tongue senses taste."
+  },
+  {
+    "question": "Complete the analogy: Doctor is to hospital as teacher is to ___.",
+    "option1": "bakery",
+    "option2": "school",
+    "option3": "kitchen",
+    "option4": "airport",
+    "ans": 2,
+    "definition": "A doctor works in a hospital, and a teacher works in a school."
+  },
+  {
+    "question": "Complete the analogy: Chef is to kitchen as pilot is to ___.",
+    "option1": "farm",
+    "option2": "subway",
+    "option3": "train",
+    "option4": "airplane",
+    "ans": 4,
+    "definition": "A chef works in a kitchen, and a pilot operates an airplane."
+  },
+  {
+    "question": "Complete the analogy: Baker is to bread as author is to ___.",
+    "option1": "bridge",
+    "option2": "ladder",
+    "option3": "book",
+    "option4": "hammer",
+    "ans": 3,
+    "definition": "A baker creates bread, just as an author creates a book."
+  },
+  {
+    "question": "Complete the analogy: Painter is to brush as writer is to ___.",
+    "option1": "saw",
+    "option2": "needle",
+    "option3": "shovel",
+    "option4": "pen",
+    "ans": 4,
+    "definition": "A painter uses a brush, and a writer uses a pen."
+  },
+  {
+    "question": "Complete the analogy: Scissors is to cut as glue is to ___.",
+    "option1": "erase",
+    "option2": "measure",
+    "option3": "stick",
+    "option4": "draw",
+    "ans": 3,
+    "definition": "Scissors are used to cut, while glue is used to stick things together."
+  },
+  {
+    "question": "Complete the analogy: Ruler is to length as clock is to ___.",
+    "option1": "time",
+    "option2": "color",
+    "option3": "weight",
+    "option4": "temperature",
+    "ans": 1,
+    "definition": "A ruler measures length, and a clock measures time."
+  },
+  {
+    "question": "Complete the analogy: Thermometer is to temperature as scale is to ___.",
+    "option1": "sound",
+    "option2": "weight",
+    "option3": "height",
+    "option4": "speed",
+    "ans": 2,
+    "definition": "A thermometer measures temperature, while a scale measures weight."
+  },
+  {
+    "question": "Complete the analogy: Wheel is to bicycle as wing is to ___.",
+    "option1": "airplane",
+    "option2": "train",
+    "option3": "car",
+    "option4": "boat",
+    "ans": 1,
+    "definition": "A wheel is an essential part of a bicycle, just as a wing is part of an airplane."
+  },
+  {
+    "question": "Complete the analogy: Page is to book as leaf is to ___.",
+    "option1": "river",
+    "option2": "tree",
+    "option3": "cloud",
+    "option4": "rock",
+    "ans": 2,
+    "definition": "A page is part of a book, just as a leaf is part of a tree."
+  },
+  {
+    "question": "Complete the analogy: Finger is to hand as toe is to ___.",
+    "option1": "arm",
+    "option2": "leg",
+    "option3": "shoulder",
+    "option4": "foot",
+    "ans": 4,
+    "definition": "A finger is part of a hand, just as a toe is part of a foot."
+  },
+  {
+    "question": "Complete the analogy: Brick is to wall as word is to ___.",
+    "option1": "cover",
+    "option2": "sound",
+    "option3": "sentence",
+    "option4": "letter",
+    "ans": 3,
+    "definition": "Bricks join to build a wall, just as words join to build a sentence."
+  },
+  {
+    "question": "Complete the analogy: Bee is to hive as bird is to ___.",
+    "option1": "burrow",
+    "option2": "nest",
+    "option3": "pond",
+    "option4": "cave",
+    "ans": 2,
+    "definition": "A bee lives in a hive, and a bird builds a nest."
+  },
+  {
+    "question": "Complete the analogy: Spider is to web as beaver is to ___.",
+    "option1": "cocoon",
+    "option2": "shell",
+    "option3": "hive",
+    "option4": "dam",
+    "ans": 4,
+    "definition": "A spider builds a web, and a beaver builds a dam."
+  },
+  {
+    "question": "Complete the analogy: Dog is to bark as cat is to ___.",
+    "option1": "meow",
+    "option2": "moo",
+    "option3": "chirp",
+    "option4": "roar",
+    "ans": 1,
+    "definition": "A dog's sound is a bark, and a cat's sound is a meow."
+  },
+  {
+    "question": "Complete the analogy: Lion is to roar as owl is to ___.",
+    "option1": "moo",
+    "option2": "neigh",
+    "option3": "hoot",
+    "option4": "quack",
+    "ans": 3,
+    "definition": "A lion roars, while an owl hoots."
+  },
+  {
+    "question": "Complete the analogy: Sun is to day as stars is to ___.",
+    "option1": "night",
+    "option2": "noon",
+    "option3": "sunrise",
+    "option4": "morning",
+    "ans": 1,
+    "definition": "The Sun shines during the day, while stars shine at night."
+  },
+  {
+    "question": "Complete the analogy: Winter is to snow as summer is to ___.",
+    "option1": "blizzard",
+    "option2": "icicle",
+    "option3": "sunshine",
+    "option4": "frost",
+    "ans": 3,
+    "definition": "Winter brings snow, while summer brings warm sunshine."
+  },
+  {
+    "question": "Complete the analogy: Breakfast is to morning as dinner is to ___.",
+    "option1": "dawn",
+    "option2": "evening",
+    "option3": "midnight",
+    "option4": "noon",
+    "ans": 2,
+    "definition": "Breakfast is eaten in the morning, and dinner is eaten in the evening."
+  },
+  {
+    "question": "Complete the analogy: Car is to road as train is to ___.",
+    "option1": "forest",
+    "option2": "river",
+    "option3": "sky",
+    "option4": "track",
+    "ans": 4,
+    "definition": "A car travels on a road, and a train travels on a track."
+  },
+  {
+    "question": "Complete the analogy: Boat is to water as sled is to ___.",
+    "option1": "mud",
+    "option2": "sand",
+    "option3": "sky",
+    "option4": "snow",
+    "ans": 4,
+    "definition": "A boat glides across water, and a sled glides across snow."
+  },
+  {
+    "question": "Complete the analogy: Red + Yellow is to orange as Blue + Yellow is to ___.",
+    "option1": "pink",
+    "option2": "brown",
+    "option3": "green",
+    "option4": "purple",
+    "ans": 3,
+    "definition": "Mixing red and yellow makes orange, and mixing blue and yellow makes green."
+  },
+  {
+    "question": "Complete the analogy: Triangle is to 3 sides as pentagon is to ___.",
+    "option1": "6 sides",
+    "option2": "5 sides",
+    "option3": "4 sides",
+    "option4": "8 sides",
+    "ans": 2,
+    "definition": "A triangle has 3 sides, and a pentagon has 5 sides."
+  },
+  {
+    "question": "Complete the analogy: Century is to 100 years as decade is to ___.",
+    "option1": "10 years",
+    "option2": "50 years",
+    "option3": "5 years",
+    "option4": "1,000 years",
+    "ans": 1,
+    "definition": "A century equals 100 years, and a decade equals 10 years."
+  },
+  {
+    "question": "Complete the analogy: Minute is to 60 seconds as hour is to ___.",
+    "option1": "24 minutes",
+    "option2": "30 minutes",
+    "option3": "60 minutes",
+    "option4": "100 minutes",
+    "ans": 3,
+    "definition": "There are 60 seconds in a minute, and 60 minutes in an hour."
+  },
+  {
+    "question": "Complete the analogy: Key is to lock as password is to ___.",
+    "option1": "envelope",
+    "option2": "notebook",
+    "option3": "door",
+    "option4": "computer",
+    "ans": 4,
+    "definition": "A key unlocks a lock, just as a password unlocks a computer."
+  },
+  {
+    "question": "Complete the analogy: Thirst is to water as hunger is to ___.",
+    "option1": "light",
+    "option2": "food",
+    "option3": "sleep",
+    "option4": "music",
+    "ans": 2,
+    "definition": "Water satisfies thirst, just as food satisfies hunger."
+  },
+  {
+    "question": "Complete the analogy: Tired is to sleep as dirty is to ___.",
+    "option1": "wash",
+    "option2": "run",
+    "option3": "jump",
+    "option4": "sing",
+    "ans": 1,
+    "definition": "When you are tired you sleep, and when something is dirty you wash it."
+  },
+  {
+    "question": "Complete the analogy: Seed is to plant as egg is to ___.",
+    "option1": "cloud",
+    "option2": "leaf",
+    "option3": "bird",
+    "option4": "rock",
+    "ans": 3,
+    "definition": "A plant grows from a seed, just as a bird hatches from an egg."
+  },
+  {
+    "question": "Complete the analogy: Flour is to bread as milk is to ___.",
+    "option1": "water",
+    "option2": "cheese",
+    "option3": "rice",
+    "option4": "juice",
+    "ans": 2,
+    "definition": "Flour is the main ingredient used to make bread, just as milk is used to make cheese."
+  },
+  {
+    "question": "Complete the analogy: Library is to books as bakery is to ___.",
+    "option1": "bread",
+    "option2": "toys",
+    "option3": "cars",
+    "option4": "shoes",
+    "ans": 1,
+    "definition": "You borrow books at a library and buy bread at a bakery."
+  },
+  {
+    "question": "Complete the analogy: Compass is to direction as calendar is to ___.",
+    "option1": "weight",
+    "option2": "heat",
+    "option3": "sound",
+    "option4": "date",
+    "ans": 4,
+    "definition": "A compass tells direction, while a calendar tells the date."
+  },
+  {
+    "question": "Complete the analogy: Umbrella is to rain as sunglasses is to ___.",
+    "option1": "wind",
+    "option2": "sun",
+    "option3": "snow",
+    "option4": "fog",
+    "ans": 2,
+    "definition": "An umbrella protects you from rain, and sunglasses protect your eyes from bright sun."
+  },
+  {
+    "question": "Complete the analogy: Map is to traveler as recipe is to ___.",
+    "option1": "cook",
+    "option2": "painter",
+    "option3": "singer",
+    "option4": "swimmer",
+    "ans": 1,
+    "definition": "A map guides a traveler, and a recipe guides a cook."
+  },
+  {
+    "question": "Complete the analogy: Whisper is to quiet as shout is to ___.",
+    "option1": "calm",
+    "option2": "soft",
+    "option3": "loud",
+    "option4": "gentle",
+    "ans": 3,
+    "definition": "A whisper is quiet, while a shout is loud."
+  },
+  {
+    "question": "Complete the analogy: Scissors is to paper as saw is to ___.",
+    "option1": "clay",
+    "option2": "water",
+    "option3": "cloth",
+    "option4": "wood",
+    "ans": 4,
+    "definition": "Scissors cut paper, and a saw cuts wood."
+  },
+  {
+    "question": "Complete the analogy: Pencil is to erase as chalk is to ___.",
+    "option1": "glue",
+    "option2": "fold",
+    "option3": "wipe",
+    "option4": "sharpen",
+    "ans": 3,
+    "definition": "You erase pencil marks, and wipe chalk off a chalkboard."
+  },
+  {
+    "question": "Ali is taller than Sara. Sara is taller than Omar. Which one is the shortest?",
+    "option1": "Both Ali and Sara",
+    "option2": "Omar",
+    "option3": "Sara",
+    "option4": "Ali",
+    "ans": 2,
+    "definition": "Putting them in order from the clues shows clearly that Omar fits the question."
+  },
+  {
+    "question": "Maya is taller than Liam, and Zara is taller than Maya. Which one is the tallest?",
+    "option1": "Maya",
+    "option2": "Liam",
+    "option3": "Cannot tell",
+    "option4": "Zara",
+    "ans": 4,
+    "definition": "Putting them in order from the clues shows clearly that Zara fits the question."
+  },
+  {
+    "question": "In a race, Hana finished before Ben, and Noah finished before Hana. Which one is the fastest?",
+    "option1": "Noah",
+    "option2": "Ben",
+    "option3": "They tied",
+    "option4": "Hana",
+    "ans": 1,
+    "definition": "Putting them in order from the clues shows clearly that Noah fits the question."
+  },
+  {
+    "question": "Toby is older than Ella. Sam is younger than Ella. Which one is the youngest?",
+    "option1": "Toby and Ella",
+    "option2": "Ella",
+    "option3": "Toby",
+    "option4": "Sam",
+    "ans": 4,
+    "definition": "Putting them in order from the clues shows clearly that Sam fits the question."
+  },
+  {
+    "question": "Nadia's backpack is heavier than Bilal's, and Kiran's backpack is heavier than Nadia's. Which one is the heaviest?",
+    "option1": "Kiran",
+    "option2": "Nadia",
+    "option3": "Bilal",
+    "option4": "Bilal and Nadia",
+    "ans": 1,
+    "definition": "Putting them in order from the clues shows clearly that Kiran fits the question."
+  },
+  {
+    "question": "Ava's kite flew higher than Leo's, and Leo's kite flew higher than Mia's. Which one is in the middle?",
+    "option1": "Mia",
+    "option2": "Leo",
+    "option3": "Both Ava and Mia",
+    "option4": "Ava",
+    "ans": 2,
+    "definition": "Putting them in order from the clues shows clearly that Leo fits the question."
+  },
+  {
+    "question": "Zain jumped farther than Hiba. Raza jumped farther than Zain. Which one is the farthest?",
+    "option1": "Hiba",
+    "option2": "Zain",
+    "option3": "Raza",
+    "option4": "None of them",
+    "ans": 3,
+    "definition": "Putting them in order from the clues shows clearly that Raza fits the question."
+  },
+  {
+    "question": "Jack arrived at school after Emma. Ruby arrived before Emma. Who arrived first?",
+    "option1": "Emma and Jack",
+    "option2": "Ruby",
+    "option3": "Emma",
+    "option4": "Jack",
+    "ans": 2,
+    "definition": "Putting them in order from the clues shows clearly that Ruby fits the question."
+  },
+  {
+    "question": "Sana scored more points than Tariq, and Ayan scored fewer points than Tariq. Which one is in the middle?",
+    "option1": "Sana",
+    "option2": "Ayan",
+    "option3": "Tariq",
+    "option4": "Cannot be known",
+    "ans": 3,
+    "definition": "Putting them in order from the clues shows clearly that Tariq fits the question."
+  },
+  {
+    "question": "The Beagle is bigger than the Pug, and the Collie is bigger than the Beagle. Which one is the smallest?",
+    "option1": "The Pug and Beagle",
+    "option2": "The Collie",
+    "option3": "The Beagle",
+    "option4": "The Pug",
+    "ans": 4,
+    "definition": "Putting them in order from the clues shows clearly that The Pug fits the question."
+  },
+  {
+    "question": "Four books sit on a shelf from left to right. The Red book is to the left of the Blue book. The Green book is to the right of the Blue book. The Yellow book is to the left of the Red book. Which book is farthest to the LEFT?",
+    "option1": "Yellow book",
+    "option2": "Green book",
+    "option3": "Blue book",
+    "option4": "Red book",
+    "ans": 1,
+    "definition": "From left to right, the order is Yellow, Red, Blue, Green—so Yellow is farthest left!"
+  },
+  {
+    "question": "Four friends line up for lunch. Amir is right in front of Bella. Carlos is right behind Bella. Dina is right in front of Amir. Who is first in line?",
+    "option1": "Bella",
+    "option2": "Dina",
+    "option3": "Carlos",
+    "option4": "Amir",
+    "ans": 2,
+    "definition": "From front to back, the line order is Dina, Amir, Bella, Carlos—so Dina is first!"
+  },
+  {
+    "question": "Four friends line up for lunch: Dina, Amir, Bella, Carlos (from front to back). Who is third in line?",
+    "option1": "Dina",
+    "option2": "Carlos",
+    "option3": "Bella",
+    "option4": "Amir",
+    "ans": 3,
+    "definition": "Counting from the front: 1st is Dina, 2nd is Amir, 3rd is Bella, and 4th is Carlos."
+  },
+  {
+    "question": "In a race with 4 runners: Maya finished behind Leo, Tara finished ahead of Leo, and Sam finished behind Maya. Who won 1st place?",
+    "option1": "Tara",
+    "option2": "Sam",
+    "option3": "Leo",
+    "option4": "Maya",
+    "ans": 1,
+    "definition": "The finishing order from 1st to 4th is Tara, Leo, Maya, Sam—so Tara won 1st place!"
+  },
+  {
+    "question": "Four houses stand in a row: Oak, Pine, Maple, and Birch. Maple is between Oak and Pine. Birch is next to Pine on the far right, and Oak is on the far left. Which house is 2nd from the left?",
+    "option1": "Pine",
+    "option2": "Birch",
+    "option3": "Oak",
+    "option4": "Maple",
+    "ans": 4,
+    "definition": "Left to right: Oak (1st), Maple (2nd), Pine (3rd), Birch (4th)."
+  },
+  {
+    "question": "Four pets are weighed. The cat is heavier than the rabbit. The dog is heavier than the cat. The hamster is lighter than the rabbit. Which pet is the lightest?",
+    "option1": "The dog",
+    "option2": "The cat",
+    "option3": "The hamster",
+    "option4": "The rabbit",
+    "ans": 3,
+    "definition": "From heaviest to lightest: Dog > Cat > Rabbit > Hamster, so the hamster is the lightest."
+  },
+  {
+    "question": "Four towers are built with blocks. Tower B is taller than Tower A. Tower C is shorter than Tower A. Tower D is taller than Tower B. Which tower is the tallest?",
+    "option1": "Tower C",
+    "option2": "Tower D",
+    "option3": "Tower A",
+    "option4": "Tower B",
+    "ans": 2,
+    "definition": "From tallest to shortest: Tower D > Tower B > Tower A > Tower C."
+  },
+  {
+    "question": "Four kids live on different floors of a building: 1st, 2nd, 3rd, and 4th. Ali lives above Nadia. Nadia lives above Zoya. Omar lives above Ali. Which floor does Ali live on?",
+    "option1": "3rd floor",
+    "option2": "2nd floor",
+    "option3": "1st floor",
+    "option4": "4th floor",
+    "ans": 1,
+    "definition": "From bottom to top: Zoya (1st), Nadia (2nd), Ali (3rd), Omar (4th)!"
+  },
+  {
+    "question": "Five toy cars are parked in a row: Red, Blue, Green, Yellow, Black. Green is dead center (3rd). Red is 1st. Blue is next to Red. Yellow is between Green and Black. Where is the Black car?",
+    "option1": "3rd",
+    "option2": "2nd",
+    "option3": "4th",
+    "option4": "5th (far right)",
+    "ans": 4,
+    "definition": "The order is 1st Red, 2nd Blue, 3rd Green, 4th Yellow, 5th Black!"
+  },
+  {
+    "question": "A snail climbs a 5-meter wall. Every day it climbs up 2 meters, and every night it slips down 1 meter. On which day does it finally reach the top (5 meters)?",
+    "option1": "Day 5",
+    "option2": "Day 4",
+    "option3": "Day 6",
+    "option4": "Day 3",
+    "ans": 2,
+    "definition": "End of Day 1: 1m. End of Day 2: 2m. End of Day 3: 3m. On Day 4 it climbs 2m from 3m to reach 5m and doesn't slip back!"
+  },
+  {
+    "question": "There are 5 children standing in a single-file line. Zara has 2 children in front of her. How many children are standing behind Zara?",
+    "option1": "3",
+    "option2": "1",
+    "option3": "2",
+    "option4": "4",
+    "ans": 3,
+    "definition": "With 2 children in front + Zara (1) = 3 children, leaving 5 - 3 = 2 children behind her!"
+  },
+  {
+    "question": "In a line of students, Omar is 4th from the front and 4th from the back. How many students are in the line altogether?",
+    "option1": "8",
+    "option2": "9",
+    "option3": "6",
+    "option4": "7",
+    "ans": 4,
+    "definition": "There are 3 students ahead of Omar, Omar himself (1), and 3 students behind him: 3 + 1 + 3 = 7!"
+  },
+  {
+    "question": "In a row of trees, the apple tree is 5th from the left and 3rd from the right. How many trees are in the row?",
+    "option1": "7",
+    "option2": "8",
+    "option3": "6",
+    "option4": "9",
+    "ans": 1,
+    "definition": "4 trees to its left + the apple tree (1) + 2 trees to its right = 7 trees total!"
+  },
+  {
+    "question": "Three boxes are labeled 'Apples', 'Oranges', and 'Mixed', and ALL THREE labels are wrong! You pick 1 fruit from the 'Mixed' box and get an Apple. What is actually inside the 'Mixed' box?",
+    "option1": "Only Apples",
+    "option2": "Both Apples and Oranges",
+    "option3": "Empty",
+    "option4": "Only Oranges",
+    "ans": 1,
+    "definition": "Because the 'Mixed' label is wrong, that box cannot contain a mix—so if you pulled out an Apple, it holds ONLY Apples!"
+  },
+  {
+    "question": "If today is Monday, what day will it be in 3 days?",
+    "option1": "Friday",
+    "option2": "Thursday",
+    "option3": "Saturday",
+    "option4": "Tuesday",
+    "ans": 2,
+    "definition": "Counting 3 days forward from Monday lands on Thursday."
+  },
+  {
+    "question": "If today is Wednesday, what day will it be in 4 days?",
+    "option1": "Tuesday",
+    "option2": "Friday",
+    "option3": "Sunday",
+    "option4": "Monday",
+    "ans": 3,
+    "definition": "Counting 4 days forward from Wednesday lands on Sunday."
+  },
+  {
+    "question": "If today is Saturday, what day will it be in 5 days?",
+    "option1": "Friday",
+    "option2": "Tuesday",
+    "option3": "Saturday",
+    "option4": "Thursday",
+    "ans": 4,
+    "definition": "Counting 5 days forward from Saturday lands on Thursday."
+  },
+  {
+    "question": "If today is Tuesday, what day will it be exactly 7 days from now?",
+    "option1": "Tuesday",
+    "option2": "Wednesday",
+    "option3": "Thursday",
+    "option4": "Sunday",
+    "ans": 1,
+    "definition": "Counting 7 days forward from Tuesday lands on Tuesday."
+  },
+  {
+    "question": "If today is Thursday, what day will it be in 10 days?",
+    "option1": "Monday",
+    "option2": "Sunday",
+    "option3": "Tuesday",
+    "option4": "Friday",
+    "ans": 2,
+    "definition": "Counting 10 days forward from Thursday lands on Sunday."
+  },
+  {
+    "question": "If today is Sunday, what day will it be in 14 days?",
+    "option1": "Friday",
+    "option2": "Monday",
+    "option3": "Sunday",
+    "option4": "Tuesday",
+    "ans": 3,
+    "definition": "Counting 14 days forward from Sunday lands on Sunday."
+  },
+  {
+    "question": "If today is Monday, what day will it be in 15 days?",
+    "option1": "Thursday",
+    "option2": "Wednesday",
+    "option3": "Sunday",
+    "option4": "Tuesday",
+    "ans": 4,
+    "definition": "Counting 15 days forward from Monday lands on Tuesday."
+  },
+  {
+    "question": "If today is Friday, what day was it 2 days ago?",
+    "option1": "Thursday",
+    "option2": "Friday",
+    "option3": "Monday",
+    "option4": "Wednesday",
+    "ans": 4,
+    "definition": "Counting 2 days backward from Friday lands on Wednesday."
+  },
+  {
+    "question": "If today is Monday, what day was it 3 days ago?",
+    "option1": "Friday",
+    "option2": "Saturday",
+    "option3": "Sunday",
+    "option4": "Wednesday",
+    "ans": 1,
+    "definition": "Counting 3 days backward from Monday lands on Friday."
+  },
+  {
+    "question": "If today is Wednesday, what day was it 5 days ago?",
+    "option1": "Saturday",
+    "option2": "Sunday",
+    "option3": "Friday",
+    "option4": "Wednesday",
+    "ans": 3,
+    "definition": "Counting 5 days backward from Wednesday lands on Friday."
+  },
+  {
+    "question": "If yesterday was Sunday, what day is TOMORROW?",
+    "option1": "Wednesday",
+    "option2": "Tuesday",
+    "option3": "Saturday",
+    "option4": "Monday",
+    "ans": 2,
+    "definition": "If yesterday was Sunday, then today is Monday, so tomorrow is Tuesday!"
+  },
+  {
+    "question": "If tomorrow is Thursday, what day was YESTERDAY?",
+    "option1": "Wednesday",
+    "option2": "Monday",
+    "option3": "Tuesday",
+    "option4": "Friday",
+    "ans": 3,
+    "definition": "If tomorrow is Thursday, today is Wednesday, which makes yesterday Tuesday!"
+  },
+  {
+    "question": "If the day after tomorrow is Saturday, what day is TODAY?",
+    "option1": "Wednesday",
+    "option2": "Sunday",
+    "option3": "Friday",
+    "option4": "Thursday",
+    "ans": 4,
+    "definition": "Two days before Saturday is Thursday!"
+  },
+  {
+    "question": "If the day before yesterday was Friday, what day is TODAY?",
+    "option1": "Sunday",
+    "option2": "Thursday",
+    "option3": "Saturday",
+    "option4": "Monday",
+    "ans": 1,
+    "definition": "Friday -> Saturday (yesterday) -> Sunday (today)!"
+  },
+  {
+    "question": "Maya is 8 years old, and her brother Sam is 5 years older than her. How old will Sam be in 3 years?",
+    "option1": "11 years old",
+    "option2": "16 years old",
+    "option3": "15 years old",
+    "option4": "13 years old",
+    "ans": 2,
+    "definition": "Sam is 8 + 5 = 13 years old now, so in 3 years he will be 13 + 3 = 16!"
+  },
+  {
+    "question": "Leo is 10 years old today, and his sister Mia is half his age. When Leo is 20 years old, how old will Mia be?",
+    "option1": "10 years old",
+    "option2": "12 years old",
+    "option3": "15 years old",
+    "option4": "18 years old",
+    "ans": 3,
+    "definition": "Mia is 5 years old now (5 years younger than Leo). In 10 years, when Leo is 20, Mia will be 5 + 10 = 15!"
+  },
+  {
+    "question": "When Sara was 6 years old, her little brother was half her age (3). Now Sara is 14. How old is her brother now?",
+    "option1": "10 years old",
+    "option2": "11 years old",
+    "option3": "12 years old",
+    "option4": "7 years old",
+    "ans": 2,
+    "definition": "Her brother is always 3 years younger than Sara, so 14 - 3 = 11 years old!"
+  },
+  {
+    "question": "Two years ago, Ali was 7 years old. How old will Ali be 4 years from TODAY?",
+    "option1": "13 years old",
+    "option2": "11 years old",
+    "option3": "9 years old",
+    "option4": "15 years old",
+    "ans": 1,
+    "definition": "If Ali was 7 two years ago, he is 7 + 2 = 9 today, so in 4 years he will be 9 + 4 = 13!"
+  },
+  {
+    "question": "Twins Ben and Zoe have ages that add up to 18. How old is each twin?",
+    "option1": "8 years old",
+    "option2": "10 years old",
+    "option3": "6 years old",
+    "option4": "9 years old",
+    "ans": 4,
+    "definition": "Since twins are the same age, 18 ÷ 2 = 9 years old each!"
+  },
+  {
+    "question": "Three months after April is which month?",
+    "option1": "June",
+    "option2": "May",
+    "option3": "July",
+    "option4": "August",
+    "ans": 3,
+    "definition": "Counting 3 months after April: May (1), June (2), July (3)."
+  },
+  {
+    "question": "Two months before January is which month?",
+    "option1": "February",
+    "option2": "November",
+    "option3": "December",
+    "option4": "October",
+    "ans": 2,
+    "definition": "Stepping back 2 months from January: December (1), November (2)."
+  },
+  {
+    "question": "If May 1st is a Monday, what day of the week is May 8th?",
+    "option1": "Monday",
+    "option2": "Tuesday",
+    "option3": "Friday",
+    "option4": "Sunday",
+    "ans": 1,
+    "definition": "Seven days later (1 + 7 = 8) is always the exact same day of the week: Monday!"
+  },
+  {
+    "question": "If June 3rd is a Saturday, what day of the week is June 12th?",
+    "option1": "Tuesday",
+    "option2": "Wednesday",
+    "option3": "Sunday",
+    "option4": "Monday",
+    "ans": 4,
+    "definition": "June 10th is also Saturday (+7 days), so June 11th is Sunday and June 12th is Monday!"
+  },
+  {
+    "question": "You are facing North. You make one 90-degree turn to your RIGHT. Which direction are you facing now?",
+    "option1": "South",
+    "option2": "West",
+    "option3": "East",
+    "option4": "North",
+    "ans": 3,
+    "definition": "On a compass (Never Eat Soggy Waffles clockwise), turning right from North points you East!"
+  },
+  {
+    "question": "You are facing East. You turn around completely (180 degrees) to face the opposite way. Which direction are you facing now?",
+    "option1": "West",
+    "option2": "East",
+    "option3": "North",
+    "option4": "South",
+    "ans": 1,
+    "definition": "West is directly opposite East on a compass."
+  },
+  {
+    "question": "You are facing South. You make one 90-degree turn to your LEFT. Which direction are you facing now?",
+    "option1": "South",
+    "option2": "East",
+    "option3": "West",
+    "option4": "North",
+    "ans": 2,
+    "definition": "When facing South, turning to your left rotates you counterclockwise toward East!"
+  },
+  {
+    "question": "You walk 5 steps forward, turn right, walk 5 steps, turn right, walk 5 steps, turn right, and walk 5 steps. What shape did you walk?",
+    "option1": "A triangle",
+    "option2": "A circle",
+    "option3": "A pentagon",
+    "option4": "A square",
+    "ans": 4,
+    "definition": "Four equal sides and four 90-degree right turns trace a square and bring you right back to your starting spot!"
+  },
+  {
+    "question": "A farmer has 12 sheep in a field. All but 4 run away through an open gate. How many sheep are left in the field?",
+    "option1": "0",
+    "option2": "4",
+    "option3": "8",
+    "option4": "12",
+    "ans": 2,
+    "definition": "Read carefully: 'all BUT 4' means 4 sheep stayed behind!"
+  },
+  {
+    "question": "A doctor gives you 3 pills and tells you to take one every 30 minutes. How many minutes from the first pill until you take the last pill?",
+    "option1": "60 minutes",
+    "option2": "120 minutes",
+    "option3": "30 minutes",
+    "option4": "90 minutes",
+    "ans": 1,
+    "definition": "Take Pill 1 at 0 minutes, Pill 2 at 30 minutes, and Pill 3 at 60 minutes—only 60 minutes total!"
+  },
+  {
+    "question": "If it takes 3 minutes to boil 1 egg in a pot, how long does it take to boil 4 eggs together in the same pot?",
+    "option1": "4 minutes",
+    "option2": "6 minutes",
+    "option3": "12 minutes",
+    "option4": "3 minutes",
+    "ans": 4,
+    "definition": "All 4 eggs cook at the exact same time in the boiling water, so it still takes just 3 minutes!"
+  },
+  {
+    "question": "A 12-hour digital clock shows 12:21 (a palindrome time). What is the VERY NEXT time on the clock that reads the same digits forwards and backwards?",
+    "option1": "12:34",
+    "option2": "1:12",
+    "option3": "1:01",
+    "option4": "2:20",
+    "ans": 3,
+    "definition": "Right after 12:21 comes 1:01 (40 minutes later), which reads 1-0-1 forwards and backwards!"
+  },
+  {
+    "question": "Every square is a rectangle. Every rectangle has 4 right-angle corners. Therefore, how many right-angle corners MUST every square have?",
+    "option1": "3",
+    "option2": "2",
+    "option3": "4",
+    "option4": "6",
+    "ans": 3,
+    "definition": "By logical deduction, if squares are rectangles and all rectangles have 4 right angles, every square has 4 right angles!"
+  },
+  {
+    "question": "All mammals breathe air. A dolphin is a mammal. Which statement MUST be true?",
+    "option1": "A dolphin lives on dry land",
+    "option2": "A dolphin breathes air",
+    "option3": "A dolphin has fur like a bear",
+    "option4": "A dolphin lays eggs",
+    "ans": 2,
+    "definition": "Since all mammals breathe air and dolphins are mammals, dolphins must surface to breathe air!"
+  },
+  {
+    "question": "No reptiles have feathers. A snake is a reptile. Which statement MUST be true?",
+    "option1": "A snake does not have feathers",
+    "option2": "A snake lives in snow",
+    "option3": "A snake has four legs",
+    "option4": "All snakes are green",
+    "ans": 1,
+    "definition": "Because snakes belong to the reptile group and no reptiles have feathers, snakes cannot have feathers."
+  },
+  {
+    "question": "There are 3 cats in a room. Each cat sits in one corner, and each cat sees 2 other cats. How many cats are in the room?",
+    "option1": "9 cats",
+    "option2": "4 cats",
+    "option3": "6 cats",
+    "option4": "3 cats",
+    "ans": 4,
+    "definition": "Each of the 3 cats looks out from its corner and sees the other 2 cats—so there are still only 3 cats!"
+  },
+  {
+    "question": "On a standard 6-sided die, opposite faces ALWAYS add up to 7. If 2 is on the top face, what number is on the bottom face?",
+    "option1": "6",
+    "option2": "4",
+    "option3": "3",
+    "option4": "5",
+    "ans": 4,
+    "definition": "Since opposite faces add up to 7, 7 - 2 = 5!"
+  },
+  {
+    "question": "On a standard 6-sided die where opposite faces add up to 7, what number is opposite the 1?",
+    "option1": "4",
+    "option2": "2",
+    "option3": "6",
+    "option4": "5",
+    "ans": 3,
+    "definition": "Opposite faces sum to 7: 7 - 1 = 6!"
+  },
+  {
+    "question": "If you cut a rope in 3 places with scissors, how many pieces of rope do you end up with?",
+    "option1": "4 pieces",
+    "option2": "3 pieces",
+    "option3": "2 pieces",
+    "option4": "6 pieces",
+    "ans": 1,
+    "definition": "Every single cut adds 1 more piece: 1 cut = 2 pieces, 2 cuts = 3 pieces, 3 cuts = 4 pieces!"
+  },
+  {
+    "question": "A carpenter saws a wooden board into 6 shorter pieces. How many cuts did she make?",
+    "option1": "6 cuts",
+    "option2": "5 cuts",
+    "option3": "4 cuts",
+    "option4": "7 cuts",
+    "ans": 2,
+    "definition": "To get N pieces from one whole board, you always make N - 1 cuts: 6 - 1 = 5 cuts!"
+  },
+  {
+    "question": "If you make 3 straight cuts all the way through the exact center of a round pizza, how many slices do you get?",
+    "option1": "3 slices",
+    "option2": "5 slices",
+    "option3": "8 slices",
+    "option4": "6 slices",
+    "ans": 4,
+    "definition": "Each straight cut through the center divides the circle into 2 new wedges, so 3 cuts through the center make 3 x 2 = 6 slices!"
+  },
+  {
+    "question": "How many total triangles of ANY size are in a large triangle split once down the middle from top corner to bottom edge?",
+    "option1": "4 triangles",
+    "option2": "3 triangles",
+    "option3": "2 triangles",
+    "option4": "1 triangle",
+    "ans": 2,
+    "definition": "There are 2 small half-triangles PLUS 1 big whole outer triangle = 3 triangles!"
+  },
+  {
+    "question": "Look at a 2x2 grid made of 4 small squares. Counting BOTH the 4 small squares AND the 1 big outer square, how many squares are there in total?",
+    "option1": "5 squares",
+    "option2": "4 squares",
+    "option3": "6 squares",
+    "option4": "8 squares",
+    "ans": 1,
+    "definition": "4 small 1x1 squares + 1 large 2x2 square = 5 squares altogether!"
+  },
+  {
+    "question": "Two mothers and two daughters go out for ice cream together, yet they only buy 3 cones—one for each person! How is that possible?",
+    "option1": "One person was invisible",
+    "option2": "One cone fell on the floor",
+    "option3": "They are a grandmother, her daughter, and her granddaughter (3 people total)",
+    "option4": "They shared one giant bowl",
+    "ans": 3,
+    "definition": "The middle person is BOTH a daughter (to the grandmother) and a mother (to the granddaughter)—so there are only 3 people!"
+  },
+  {
+    "question": "If you have 3 red socks and 3 blue socks mixed in a dark drawer, what is the SMALLEST number of socks you must pull out in the dark to guarantee a matching pair?",
+    "option1": "4 socks",
+    "option2": "2 socks",
+    "option3": "3 socks",
+    "option4": "6 socks",
+    "ans": 3,
+    "definition": "In the worst case, your first 2 socks are 1 red and 1 blue—so the 3rd sock MUST match one of them!"
+  },
+  {
+    "question": "A bat and a ball cost $1.10 together. The bat costs $1.00 MORE than the ball. How much does the ball cost?",
+    "option1": "$0.10 (10 cents)",
+    "option2": "$0.15 (15 cents)",
+    "option3": "$0.50 (50 cents)",
+    "option4": "$0.05 (5 cents)",
+    "ans": 4,
+    "definition": "If the ball costs $0.05 and the bat costs $1.05 ($1.00 more), together $0.05 + $1.05 = $1.10!"
+  },
+  {
+    "question": "In a secret code, A = 1, B = 2, C = 3, D = 4, E = 5. What word does the code 2 - 5 - 4 spell?",
+    "option1": "BED",
+    "option2": "DAD",
+    "option3": "CAB",
+    "option4": "BAD",
+    "ans": 1,
+    "definition": "2 = B, 5 = E, and 4 = D, spelling B-E-D!"
+  },
+  {
+    "question": "In a secret code where A = 1, B = 2, C = 3, ..., Z = 26, what is the coded number for CAT?",
+    "option1": "2 - 1 - 19",
+    "option2": "3 - 1 - 20",
+    "option3": "4 - 1 - 21",
+    "option4": "3 - 2 - 20",
+    "ans": 2,
+    "definition": "C is the 3rd letter, A is the 1st letter, and T is the 20th letter: 3 - 1 - 20!"
+  },
+  {
+    "question": "A book's pages are numbered 1, 2, 3... If you read from the start of Page 10 through the end of Page 15, how many pages did you read?",
+    "option1": "6 pages",
+    "option2": "7 pages",
+    "option3": "4 pages",
+    "option4": "5 pages",
+    "ans": 1,
+    "definition": "Count them: Pages 10, 11, 12, 13, 14, and 15—that is 6 pages (15 - 10 + 1)!"
+  },
+  {
+    "question": "A clock chimes once at 1 o'clock, twice at 2 o'clock, three times at 3 o'clock, and so on up to 6 o'clock. How many total chimes is that from 1:00 to 6:00?",
+    "option1": "12 chimes",
+    "option2": "15 chimes",
+    "option3": "21 chimes",
+    "option4": "18 chimes",
+    "ans": 3,
+    "definition": "Add 1 + 2 + 3 + 4 + 5 + 6 = 21 chimes!"
+  },
+  {
+    "question": "Every time Maya puts 1 coin in her jar, Leo puts 2 coins in his jar. When Maya has 7 coins, how many coins does Leo have?",
+    "option1": "9 coins",
+    "option2": "14 coins",
+    "option3": "12 coins",
+    "option4": "21 coins",
+    "ans": 2,
+    "definition": "Leo always has twice as many coins as Maya: 7 x 2 = 14 coins!"
+  },
+  {
+    "question": "A magic lily pad doubles in size every day. If it covers the entire pond on Day 10, on which day did it cover HALF the pond?",
+    "option1": "Day 8",
+    "option2": "Day 5",
+    "option3": "Day 2",
+    "option4": "Day 9",
+    "ans": 4,
+    "definition": "Because it doubles every day, one day before covering the whole pond (Day 10), it covered half the pond on Day 9!"
+  },
+  {
+    "question": "Complete the analogy: Author is to words as composer is to ___.",
+    "option1": "clay",
+    "option2": "paint",
+    "option3": "bricks",
+    "option4": "music",
+    "ans": 4,
+    "definition": "An author writes words, while a composer writes music."
+  },
+  {
+    "question": "Complete the analogy: Leaf is to green as snow is to ___.",
+    "option1": "blue",
+    "option2": "yellow",
+    "option3": "white",
+    "option4": "brown",
+    "ans": 3,
+    "definition": "A healthy leaf is typically green, while snow is white."
+  },
+  {
+    "question": "Complete the analogy: Acorn is to oak tree as seed is to ___.",
+    "option1": "pond",
+    "option2": "sunflower",
+    "option3": "rock",
+    "option4": "cloud",
+    "ans": 2,
+    "definition": "An oak tree grows from an acorn, just as a sunflower grows from a seed."
+  },
+  {
+    "question": "Complete the analogy: Ice is to solid as steam is to ___.",
+    "option1": "gas",
+    "option2": "liquid",
+    "option3": "rock",
+    "option4": "metal",
+    "ans": 1,
+    "definition": "Ice is water in solid form, and steam is water vapor in gas form."
+  },
+  {
+    "question": "Complete the analogy: North is to South as East is to ___.",
+    "option1": "Up",
+    "option2": "Center",
+    "option3": "West",
+    "option4": "Left",
+    "ans": 3,
+    "definition": "North and South are opposite compass points, just as East and West are opposite."
+  },
+  {
+    "question": "Complete the analogy: Triangle is to pyramid as square is to ___.",
+    "option1": "cube",
+    "option2": "circle",
+    "option3": "oval",
+    "option4": "cone",
+    "ans": 1,
+    "definition": "A 3D pyramid has triangular faces, just as a 3D cube has square faces."
+  },
+  {
+    "question": "Complete the analogy: Circle is to sphere as square is to ___.",
+    "option1": "cylinder",
+    "option2": "cube",
+    "option3": "cone",
+    "option4": "triangle",
+    "ans": 2,
+    "definition": "A circle is the 2D flat cousin of a 3D sphere, just as a square is the 2D cousin of a 3D cube."
+  },
+  {
+    "question": "Complete the analogy: Book is to chapter as year is to ___.",
+    "option1": "clock",
+    "option2": "second",
+    "option3": "hour",
+    "option4": "month",
+    "ans": 4,
+    "definition": "A book is divided into chapters, and a year is divided into months."
+  },
+  {
+    "question": "Complete the analogy: Week is to 7 days as year is to ___.",
+    "option1": "7 months",
+    "option2": "30 months",
+    "option3": "12 months",
+    "option4": "10 months",
+    "ans": 3,
+    "definition": "A week consists of 7 days, and a year consists of 12 months."
+  },
+  {
+    "question": "Complete the analogy: Dozen is to 12 as pair is to ___.",
+    "option1": "4",
+    "option2": "3",
+    "option3": "6",
+    "option4": "2",
+    "ans": 4,
+    "definition": "A dozen means 12 items, and a pair means 2 matching items."
+  },
+  {
+    "question": "Complete the analogy: Shoe is to lace as shirt is to ___.",
+    "option1": "button",
+    "option2": "buckle",
+    "option3": "helmet",
+    "option4": "glove",
+    "ans": 1,
+    "definition": "Laces fasten a shoe, just as buttons fasten a shirt."
+  },
+  {
+    "question": "Complete the analogy: Lock is to door as lid is to ___.",
+    "option1": "carpet",
+    "option2": "jar",
+    "option3": "window",
+    "option4": "wall",
+    "ans": 2,
+    "definition": "A lock secures a door, and a lid closes a jar."
+  },
+  {
+    "question": "Complete the analogy: Fish is to gills as human is to ___.",
+    "option1": "lungs",
+    "option2": "wings",
+    "option3": "scales",
+    "option4": "fins",
+    "ans": 1,
+    "definition": "Fish breathe underwater using gills, while humans breathe air using lungs."
+  },
+  {
+    "question": "Complete the analogy: Camel is to desert as polar bear is to ___.",
+    "option1": "ocean floor",
+    "option2": "Arctic",
+    "option3": "jungle",
+    "option4": "swamp",
+    "ans": 2,
+    "definition": "Camels are adapted to hot deserts, while polar bears are adapted to the icy Arctic."
+  },
+  {
+    "question": "Complete the analogy: Chef is to restaurant as librarian is to ___.",
+    "option1": "bakery",
+    "option2": "garage",
+    "option3": "hospital",
+    "option4": "library",
+    "ans": 4,
+    "definition": "A chef works in a restaurant, and a librarian works in a library."
+  },
+  {
+    "question": "Complete the analogy: Astronaut is to spacesuit as diver is to ___.",
+    "option1": "pajamas",
+    "option2": "apron",
+    "option3": "wetsuit",
+    "option4": "scarf",
+    "ans": 3,
+    "definition": "An astronaut wears a spacesuit in space, while a diver wears a wetsuit underwater."
+  },
+  {
+    "question": "If 1 Apple weighs the same as 3 Strawberries, how many Strawberries balance 4 Apples?",
+    "option1": "12 Strawberries",
+    "option2": "9 Strawberries",
+    "option3": "15 Strawberries",
+    "option4": "7 Strawberries",
+    "ans": 1,
+    "definition": "Multiply 4 Apples x 3 Strawberries each = 12 Strawberries!"
+  },
+  {
+    "question": "If 2 Bananas balance 6 Plums, how many Plums balance 1 Banana?",
+    "option1": "6 Plums",
+    "option2": "3 Plums",
+    "option3": "4 Plums",
+    "option4": "2 Plums",
+    "ans": 2,
+    "definition": "Half of 6 Plums is 3 Plums per Banana!"
+  },
+  {
+    "question": "If Triangle + Triangle = 14, and Triangle + Square = 12, what number does Square stand for?",
+    "option1": "4",
+    "option2": "7",
+    "option3": "5",
+    "option4": "6",
+    "ans": 3,
+    "definition": "Triangle = 14 ÷ 2 = 7. Then 7 + Square = 12, so Square = 5!"
+  },
+  {
+    "question": "If Star + Star + Star = 15, and Star + Circle = 13, what is Circle?",
+    "option1": "7",
+    "option2": "5",
+    "option3": "9",
+    "option4": "8",
+    "ans": 4,
+    "definition": "Star = 15 ÷ 3 = 5. Then 5 + Circle = 13, so Circle = 8!"
+  },
+  {
+    "question": "If Heart x Heart = 36, and Heart + Diamond = 10, what is Diamond?",
+    "option1": "6",
+    "option2": "8",
+    "option3": "4",
+    "option4": "5",
+    "ans": 3,
+    "definition": "6 x 6 = 36, so Heart = 6. Then 6 + Diamond = 10, so Diamond = 4!"
+  },
+  {
+    "question": "If Moon + Sun = 20, and Moon = 12, what is Sun + Sun?",
+    "option1": "10",
+    "option2": "8",
+    "option3": "12",
+    "option4": "16",
+    "ans": 4,
+    "definition": "Sun = 20 - 12 = 8, so Sun + Sun = 8 + 8 = 16!"
+  },
+  {
+    "question": "If 1 Toy Car = 2 Toy Trains, and 1 Toy Train = 3 Marbles, how many Marbles equal 1 Toy Car?",
+    "option1": "6 Marbles",
+    "option2": "5 Marbles",
+    "option3": "9 Marbles",
+    "option4": "3 Marbles",
+    "ans": 1,
+    "definition": "1 Toy Car = 2 Trains x 3 Marbles each = 6 Marbles!"
+  },
+  {
+    "question": "If A = 4, B = A + 3, and C = B x 2, what is C?",
+    "option1": "11",
+    "option2": "14",
+    "option3": "7",
+    "option4": "16",
+    "ans": 2,
+    "definition": "B = 4 + 3 = 7, and C = 7 x 2 = 14!"
+  },
+  {
+    "question": "Think of a number. Double it, then add 4, and you get 18. What was the starting number?",
+    "option1": "7",
+    "option2": "5",
+    "option3": "11",
+    "option4": "9",
+    "ans": 1,
+    "definition": "Work backwards: 18 - 4 = 14, then half of 14 is 7!"
+  },
+  {
+    "question": "Think of a number. Add 6, then divide by 2, and you get 8. What was the starting number?",
+    "option1": "16",
+    "option2": "12",
+    "option3": "4",
+    "option4": "10",
+    "ans": 4,
+    "definition": "Work backwards: 8 x 2 = 16, then 16 - 6 = 10!"
+  },
+  {
+    "question": "Think of a number. Triple it and subtract 3 to get 24. What was the starting number?",
+    "option1": "12",
+    "option2": "9",
+    "option3": "7",
+    "option4": "8",
+    "ans": 2,
+    "definition": "Work backwards: 24 + 3 = 27, then 27 ÷ 3 = 9!"
+  },
+  {
+    "question": "A mystery 2-digit number is between 30 and 40. Both of its digits are equal. What is the number?",
+    "option1": "30",
+    "option2": "36",
+    "option3": "33",
+    "option4": "44",
+    "ans": 3,
+    "definition": "Between 30 and 40, the tens digit is 3, so making both digits equal gives 33!"
+  },
+  {
+    "question": "A mystery 2-digit number has 5 in the tens place, and its ones digit is 3 MORE than its tens digit. What is the number?",
+    "option1": "53",
+    "option2": "52",
+    "option3": "35",
+    "option4": "58",
+    "ans": 4,
+    "definition": "Tens digit = 5, ones digit = 5 + 3 = 8, making 58!"
+  },
+  {
+    "question": "A mystery 2-digit number is an odd number between 10 and 20 whose digits add up to 8. What is the number?",
+    "option1": "17",
+    "option2": "15",
+    "option3": "16",
+    "option4": "19",
+    "ans": 1,
+    "definition": "1 + 7 = 8, and 17 is odd and between 10 and 20!"
+  },
+  {
+    "question": "Two whole numbers add up to 11 and multiply to 24. What are the two numbers?",
+    "option1": "2 and 12",
+    "option2": "5 and 6",
+    "option3": "3 and 8",
+    "option4": "4 and 7",
+    "ans": 3,
+    "definition": "Check: 3 + 8 = 11 and 3 x 8 = 24!"
+  },
+  {
+    "question": "Two whole numbers add up to 13 and multiply to 40. What are the two numbers?",
+    "option1": "4 and 10",
+    "option2": "5 and 8",
+    "option3": "2 and 20",
+    "option4": "6 and 7",
+    "ans": 2,
+    "definition": "Check: 5 + 8 = 13 and 5 x 8 = 40!"
+  },
+  {
+    "question": "Two whole numbers have a difference of 3 and add up to 15. What are the two numbers?",
+    "option1": "6 and 9",
+    "option2": "5 and 10",
+    "option3": "7 and 8",
+    "option4": "4 and 11",
+    "ans": 1,
+    "definition": "Check: 9 - 6 = 3 and 9 + 6 = 15!"
+  },
+  {
+    "question": "In a class of 20 kids, 12 like soccer, 10 like basketball, and 5 like BOTH. How many kids like ONLY soccer?",
+    "option1": "12 kids",
+    "option2": "10 kids",
+    "option3": "5 kids",
+    "option4": "7 kids",
+    "ans": 4,
+    "definition": "Take the 12 who like soccer and subtract the 5 who like both: 12 - 5 = 7!"
+  },
+  {
+    "question": "Out of 15 pets at a vet, 9 are dogs and the rest are cats. How many cats are there?",
+    "option1": "5 cats",
+    "option2": "7 cats",
+    "option3": "6 cats",
+    "option4": "9 cats",
+    "ans": 3,
+    "definition": "15 total pets - 9 dogs = 6 cats!"
+  },
+  {
+    "question": "A frog sits on rock #3 and hops forward 4 rocks, then back 2 rocks, then forward 5 rocks. Which rock does it land on?",
+    "option1": "Rock #9",
+    "option2": "Rock #10",
+    "option3": "Rock #8",
+    "option4": "Rock #12",
+    "ans": 2,
+    "definition": "Follow the hops: 3 + 4 = 7, 7 - 2 = 5, 5 + 5 = 10!"
+  },
+  {
+    "question": "An elevator starts on Floor 2, goes up 6 floors, down 3 floors, and up 4 floors. Which floor does it stop on?",
+    "option1": "Floor 9",
+    "option2": "Floor 8",
+    "option3": "Floor 10",
+    "option4": "Floor 7",
+    "ans": 1,
+    "definition": "2 + 6 = 8, 8 - 3 = 5, 5 + 4 = Floor 9!"
+  },
+  {
+    "question": "If 3 cats catch 3 mice in 3 minutes, how many minutes does it take 1 cat to catch 1 mouse at the same pace?",
+    "option1": "9 minutes",
+    "option2": "6 minutes",
+    "option3": "3 minutes",
+    "option4": "1 minute",
+    "ans": 3,
+    "definition": "Each cat works on its own mouse at the same time—so 1 cat takes 3 minutes for 1 mouse!"
+  }
+]

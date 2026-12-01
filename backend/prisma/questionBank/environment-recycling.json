@@ -1,0 +1,2306 @@
+[
+  {
+    "question": "Why do compost piles need occasional turning with a pitchfork or shovel?",
+    "option1": "To keep earthworms dizzy",
+    "option2": "To freeze the middle of the pile",
+    "option3": "To hide plastic wrappers",
+    "option4": "To mix in oxygen so helpful aerobic microbes can breathe and work fast without stinking",
+    "ans": 4,
+    "definition": "Oxygen-breathing bacteria break down scraps cleanly into earthy-smelling humus!"
+  },
+  {
+    "question": "How is 'Drip irrigation hose' best classified in environmental science?",
+    "option1": "Smart garden watering method",
+    "option2": "Magnetic recyclable metal",
+    "option3": "Backyard compost exclusion",
+    "option4": "Vital coastal ecosystem",
+    "ans": 1,
+    "definition": "'Drip irrigation hose' is a smart garden watering method: cuts water lost to wind and evaporation compared to sprinklers."
+  },
+  {
+    "question": "Why is 'composting food scraps' a double win for home gardens?",
+    "option1": "It turns veggies into plastic pots",
+    "option2": "It kills all helpful earthworms",
+    "option3": "It shrinks smelly kitchen trash bags AND gives flower beds free, chemical-free plant food",
+    "option4": "It stops rain from falling",
+    "ans": 3,
+    "definition": "Closed-loop composting brings nutrients from your kitchen right back to next season's tomatoes and flowers!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Natural gas'?",
+    "option1": "Block blazing summer sun from hitting windows and roofs",
+    "option2": "Mix air with steady spray to cut water volume",
+    "option3": "Burn underground fossil methane gas for heat or electricity",
+    "option4": "Soak up heavy storm floods like a sponge and trap pollutants",
+    "ans": 3,
+    "definition": "Key role or handling for 'Natural gas': burn underground fossil methane gas for heat or electricity."
+  },
+  {
+    "question": "Why is planting shade trees on the sunny side of a house a smart energy-saving trick?",
+    "option1": "Trees freeze roofs in July",
+    "option2": "Leafy trees block hot summer sun, keeping homes cooler so air conditioners work less",
+    "option3": "Trees plug directly into wall outlets",
+    "option4": "Trees absorb electricity from wires",
+    "ans": 2,
+    "definition": "And in winter when deciduous trees drop their leaves, warming sunlight shines right back through windows!"
+  },
+  {
+    "question": "How does 'carpooling' with neighbors to soccer practice or school help Earth?",
+    "option1": "Cars drive twice as fast",
+    "option2": "Combining multiple riders into one car cuts fuel burned, traffic jams, and exhaust pollution per kid",
+    "option3": "Roads turn green",
+    "option4": "Tires never wear down",
+    "ans": 2,
+    "definition": "Sharing rides also turns commutes into fun social time!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Geothermal power plant'?",
+    "option1": "Tap underground volcanic steam and hot water",
+    "option2": "Channel flowing river water through spinning turbines",
+    "option3": "Keep out of backyard compost bins (place in municipal organics or trash)",
+    "option4": "Capture steady ocean breezes with spinning rotor blades",
+    "ans": 1,
+    "definition": "Key role or handling for 'Geothermal power plant': tap underground volcanic steam and hot water."
+  },
+  {
+    "question": "Why does 'Hydroelectric dam' matter for protecting the planet?",
+    "option1": "Uses ~75-85% less electricity and lasts years longer",
+    "option2": "Provides free garden water and cuts muddy stormwater runoff",
+    "option3": "Generates reliable renewable power without smoke",
+    "option4": "Produces zero-emission electricity for coastal cities",
+    "ans": 3,
+    "definition": "Key environmental impact of 'Hydroelectric dam': generates reliable renewable power without smoke."
+  },
+  {
+    "question": "Which type of packaging usually has the LEAST waste when buying juice or snacks?",
+    "option1": "Double-boxed single cookies",
+    "option2": "Ten tiny foil drink pouches in a plastic sleeve",
+    "option3": "Buying a larger family-size container or fresh whole fruit instead of tiny individually wrapped pouches",
+    "option4": "Foam trays wrapped in plastic",
+    "ans": 3,
+    "definition": "Whole foods like bananas and apples even come in their own natural biodegradable peel!"
+  },
+  {
+    "question": "What is 'composting'?",
+    "option1": "Piling rocks on grass",
+    "option2": "Compressing plastic bottles into bricks",
+    "option3": "Freezing leftover soup forever",
+    "option4": "Letting microbes, fungi, and worms break down food scraps and yard waste into rich soil",
+    "ans": 4,
+    "definition": "Composting keeps banana peels and leaves out of landfills—where they'd rot without air and release methane—and turns them into plant food!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Coal power plant'?",
+    "option1": "Guide deer, bears, and small animals safely above busy highways",
+    "option2": "Place in a compost bin or yard-waste organics cart",
+    "option3": "Grow local nectar blooms without chemical bug sprays",
+    "option4": "Burn ancient fossilized plant rock to boil steam",
+    "ans": 4,
+    "definition": "Key role or handling for 'Coal power plant': burn ancient fossilized plant rock to boil steam."
+  },
+  {
+    "question": "What is 'citizen science' (community science) that kids can join to help the environment?",
+    "option1": "Everyday people counting backyard birds, testing local stream water, or tagging monarch butterflies to share real data with scientists",
+    "option2": "Building nuclear power plants at home",
+    "option3": "Digging up national parks",
+    "option4": "Voting for mayor at age 6",
+    "ans": 1,
+    "definition": "Programs like the Great Backyard Bird Count or EarthEcho water monitoring let kids contribute directly to protecting nature!"
+  },
+  {
+    "question": "Why does 'Clean cardboard box' matter for protecting the planet?",
+    "option1": "Saves trees, water, and landfill space while turning into new boxes",
+    "option2": "Provides steady 24/7 renewable heat and electricity",
+    "option3": "Breaks down into rich humus instead of making landfill methane",
+    "option4": "Easily pulled out by magnets and remelted with 60-75% energy savings",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Clean cardboard box': saves trees, water, and landfill space while turning into new boxes."
+  },
+  {
+    "question": "Why shouldn't plastic grocery bags go into most curbside recycling bins?",
+    "option1": "Plastic bags evaporate instantly",
+    "option2": "Thin stretchy bags tangle and jam spinning sorting machines at recycling centers",
+    "option3": "They are made of pure glass",
+    "option4": "They turn into metal cans",
+    "ans": 2,
+    "definition": "Return clean plastic bags to special drop-off bins at grocery stores—or even better, bring reusable cloth bags!"
+  },
+  {
+    "question": "What is 'e-waste' (electronic waste)?",
+    "option1": "Extra email spam messages",
+    "option2": "Broken or outdated phones, computers, TVs, and batteries",
+    "option3": "Empty cardboard egg cartons",
+    "option4": "Wet garden leaves",
+    "ans": 2,
+    "definition": "E-waste contains toxic heavy metals like lead and mercury plus valuable gold and copper, so it must go to special e-waste recyclers!"
+  },
+  {
+    "question": "How do 'native trees' planted in schoolyards help BOTH the local environment and global climate?",
+    "option1": "They produce plastic bottles",
+    "option2": "They replace all ocean plankton",
+    "option3": "They stop volcanoes from erupting",
+    "option4": "Locally they feed native insects and birds and give shade; globally they absorb carbon dioxide and clean the air",
+    "ans": 4,
+    "definition": "One mature tree can absorb tens of pounds of CO2 every year while sheltering squirrels and songbirds!"
+  },
+  {
+    "question": "Why are 'zero-waste lunches' packed in reusable containers with cloth napkins great for schools?",
+    "option1": "They weigh zero grams",
+    "option2": "They turn apples into cans",
+    "option3": "They keep dozens of plastic baggies, foil sheets, and juice pouches out of school trash cans every week",
+    "option4": "They have no food inside",
+    "ans": 3,
+    "definition": "One reusable bento-style lunchbox can save hundreds of disposable bags over a single school year!"
+  },
+  {
+    "question": "How is 'Mangrove coastal forest' best classified in environmental science?",
+    "option1": "Natural home cooling aid",
+    "option2": "Contaminated paper (keep grease out of recycling)",
+    "option3": "Vital coastal ecosystem",
+    "option4": "Renewable water technology",
+    "ans": 3,
+    "definition": "'Mangrove coastal forest' is a vital coastal ecosystem: shelters baby reef fish and locks away 'blue carbon'."
+  },
+  {
+    "question": "What does 'single-use plastic' mean?",
+    "option1": "A reusable lunchbox used all school year",
+    "option2": "Plastic items designed to be used once for minutes and thrown away—like disposable forks, straws, and wrappers",
+    "option3": "A sturdy plastic sled used every winter",
+    "option4": "A car dashboard",
+    "ans": 2,
+    "definition": "Choosing reusable spoons, lunchboxes, and water bottles replaces mountains of single-use plastic!"
+  },
+  {
+    "question": "What are the classic 'Three Rs' of helping the environment?",
+    "option1": "Reduce, Reuse, Recycle",
+    "option2": "Run, Rest, Read",
+    "option3": "Rock, Roll, Rain",
+    "option4": "Raise, Reach, React",
+    "ans": 1,
+    "definition": "Reducing what we use, reusing items again, and recycling materials keep trash out of landfills and save natural resources!"
+  },
+  {
+    "question": "What does 'Recycle' mean?",
+    "option1": "Throwing everything into one black trash bag",
+    "option2": "Washing dishes with cold water",
+    "option3": "Leaving litter in parks",
+    "option4": "Processing used materials like paper, cans, or bottles into new products",
+    "ans": 4,
+    "definition": "Recycling turns old aluminum cans into new cans, old paper into cardboard, and old plastic bottles into fleece jackets!"
+  },
+  {
+    "question": "What is 'ecological footprint'?",
+    "option1": "A muddy shoe on carpet",
+    "option2": "A giant bear pawprint in mud",
+    "option3": "A fossil trackway in Utah",
+    "option4": "A measure of how much productive land and water it takes to supply everything a person uses and absorb their waste",
+    "ans": 4,
+    "definition": "Learning about our ecological footprint inspires creative ways to live lightly and happily on one shared planet!"
+  },
+  {
+    "question": "What happens to 'PET (#1)' clear plastic water bottles when properly recycled?",
+    "option1": "They are shredded into clean flakes, melted, and spun into polyester fiber for fleece jackets, backpacks, carpets, or new bottles",
+    "option2": "They grow into cotton plants",
+    "option3": "They become aluminum cans",
+    "option4": "They turn back into glass jars",
+    "ans": 1,
+    "definition": "Many cozy fleece sweaters and athletic shirts are actually made from recycled plastic bottles!"
+  },
+  {
+    "question": "Why does 'LED light bulb' matter for protecting the planet?",
+    "option1": "Adds essential carbon 'browns' to balance moist kitchen scraps",
+    "option2": "Cuts classroom and office paper consumption roughly in half",
+    "option3": "Uses ~75-85% less electricity and lasts years longer",
+    "option4": "Eliminates sneaky 'vampire' standby electricity waste",
+    "ans": 3,
+    "definition": "Key environmental impact of 'LED light bulb': uses ~75-85% less electricity and lasts years longer."
+  },
+  {
+    "question": "What does the '5th R'—REFUSE—mean when shopping or eating out?",
+    "option1": "Politely saying 'no thank you' to single-use plastic straws, extra napkins, or cheap freebies you don't need",
+    "option2": "Refusing to ever recycle",
+    "option3": "Refusing to drink water",
+    "option4": "Refusing to eat vegetables",
+    "ans": 1,
+    "definition": "If we refuse unnecessary free plastic forks or bags, fewer disposable items ever get made or littered!"
+  },
+  {
+    "question": "How is 'Leftover meat & dairy bones' best classified in environmental science?",
+    "option1": "Magnetic recyclable metal",
+    "option2": "Backyard compost exclusion",
+    "option3": "Non-renewable fossil fuel",
+    "option4": "Vital coastal ecosystem",
+    "ans": 2,
+    "definition": "'Leftover meat & dairy bones' is a backyard compost exclusion: prevents bad odors and stops rats or raccoons digging in yard piles."
+  },
+  {
+    "question": "Why does keeping a home's windows and doors sealed against drafts (weatherstripping) save energy?",
+    "option1": "It makes walls heavier",
+    "option2": "It keeps spiders from reading books",
+    "option3": "It stops heated air from escaping in winter and cool air-conditioned air from leaking out in summer",
+    "option4": "It blocks sunlight forever",
+    "ans": 3,
+    "definition": "Good attic insulation and tight window seals are among the fastest ways to cut home heating energy!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Double-sided printing'?",
+    "option1": "Print or write on both front and back of every page",
+    "option2": "Soak up heavy storm floods like a sponge and trap pollutants",
+    "option3": "Mix air with steady spray to cut water volume",
+    "option4": "Bring along on grocery and library trips",
+    "ans": 1,
+    "definition": "Key role or handling for 'Double-sided printing': print or write on both front and back of every page."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Earthworm (red wiggler)'?",
+    "option1": "Soak up heavy storm floods like a sponge and trap pollutants",
+    "option2": "Cut power completely to idle TVs, speakers, and chargers",
+    "option3": "Digest damp veggie scraps inside a worm compost bin",
+    "option4": "Wash everyday clothes in cold water instead of hot",
+    "ans": 3,
+    "definition": "Key role or handling for 'Earthworm (red wiggler)': digest damp veggie scraps inside a worm compost bin."
+  },
+  {
+    "question": "What does it mean when an animal or plant species is 'endangered'?",
+    "option1": "It sleeps all winter long",
+    "option2": "It lives inside a dangerous volcano",
+    "option3": "It has sharp teeth and claws",
+    "option4": "So few individuals remain in the wild that it faces a serious risk of becoming extinct forever",
+    "ans": 4,
+    "definition": "Protecting habitats, stopping poaching, and curbing pollution help endangered species like sea turtles, snow leopards, and pandas recover."
+  },
+  {
+    "question": "What is a 'wildlife corridor' (like a grassy bridge built over a busy highway)?",
+    "option1": "A zoo hallway with cages",
+    "option2": "A safe strip of natural habitat connecting separated wild areas so animals can travel without crossing dangerous roads",
+    "option3": "A wooden fence keeping deer out",
+    "option4": "A hiking trail for motorcycles",
+    "ans": 2,
+    "definition": "Wildlife bridges and tunnels let bears, deer, turtles, and frogs move safely to find food and mates!"
+  },
+  {
+    "question": "What invisible greenhouse gas forms when food and yard waste rot trapped under piles of landfill trash without air?",
+    "option1": "Oxygen",
+    "option2": "Neon",
+    "option3": "Methane",
+    "option4": "Helium",
+    "ans": 3,
+    "definition": "Methane traps far more heat than carbon dioxide over short spans—another great reason to compost food scraps instead of trashing them!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Mangrove coastal forest'?",
+    "option1": "Take to an certified e-waste drop-off or trade-in program",
+    "option2": "Drop at a dedicated battery recycling collection box",
+    "option3": "Digest damp veggie scraps inside a worm compost bin",
+    "option4": "Filter salty shoreline mud and buffer storm waves",
+    "ans": 4,
+    "definition": "Key role or handling for 'Mangrove coastal forest': filter salty shoreline mud and buffer storm waves."
+  },
+  {
+    "question": "How is 'Earthworm (red wiggler)' best classified in environmental science?",
+    "option1": "Waste-reducing reusable item",
+    "option2": "Helpful soil decomposer",
+    "option3": "Magnetic recyclable metal",
+    "option4": "Energy-saving home device",
+    "ans": 2,
+    "definition": "'Earthworm (red wiggler)' is a helpful soil decomposer: produces dark, nutrient-packed castings that help gardens thrive."
+  },
+  {
+    "question": "Why does 'Coal power plant' matter for protecting the planet?",
+    "option1": "Releases high levels of carbon dioxide and air pollutants (non-renewable)",
+    "option2": "Keeps rooms naturally cooler so air conditioners run less",
+    "option3": "Saves ~90% of the energy washing machines spend heating water",
+    "option4": "Prevents plastic bags from blowing into rivers and oceans",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Coal power plant': releases high levels of carbon dioxide and air pollutants (non-renewable)."
+  },
+  {
+    "question": "What is 'graywater' in eco-friendly homes?",
+    "option1": "Gently used water from bathroom sinks, showers, and laundry that can be filtered and reused to water landscape plants or flush toilets",
+    "option2": "Ocean saltwater",
+    "option3": "Muddy river floodwater",
+    "option4": "Water mixed with toxic paint",
+    "ans": 1,
+    "definition": "Reusing graywater lets homes get two helpful jobs out of the very same drop of fresh water!"
+  },
+  {
+    "question": "How is 'Smart power strip' best classified in environmental science?",
+    "option1": "Helpful soil decomposer",
+    "option2": "Contaminated paper (keep grease out of recycling)",
+    "option3": "Electricity-saving device",
+    "option4": "Endlessly recyclable metal",
+    "ans": 3,
+    "definition": "'Smart power strip' is a electricity-saving device: eliminates sneaky 'vampire' standby electricity waste."
+  },
+  {
+    "question": "How is 'Cold-water laundry wash' best classified in environmental science?",
+    "option1": "Backyard compost exclusion",
+    "option2": "Habitat-conservation structure",
+    "option3": "Home energy-saving habit",
+    "option4": "Reusable textile donation",
+    "ans": 3,
+    "definition": "'Cold-water laundry wash' is a home energy-saving habit: saves ~90% of the energy washing machines spend heating water."
+  },
+  {
+    "question": "How does 'crop rotation' help farmers protect soil without overusing chemical fertilizers?",
+    "option1": "Spinning tractors in circles",
+    "option2": "Moving soil to another country",
+    "option3": "Watering crops with soda",
+    "option4": "Planting different crops each season (like beans after corn) naturally puts nitrogen nutrients back into the ground",
+    "ans": 4,
+    "definition": "Healthy soil holds more water, resists erosion, and grows nutritious food year after year!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Thin plastic grocery bag'?",
+    "option1": "Mix air with steady spray to cut water volume",
+    "option2": "Reuse at home or return to a grocery store film-plastic bin",
+    "option3": "Rinse jar and lid, then place in glass recycling (or reuse for storage)",
+    "option4": "Digest damp veggie scraps inside a worm compost bin",
+    "ans": 2,
+    "definition": "Key role or handling for 'Thin plastic grocery bag': reuse at home or return to a grocery store film-plastic bin."
+  },
+  {
+    "question": "What is 'overfishing' in Earth's oceans?",
+    "option1": "Fishing from wooden docks",
+    "option2": "Releasing caught fish safely",
+    "option3": "Catching fish faster than young fish can grow up and reproduce to replace them",
+    "option4": "Counting fish underwater",
+    "ans": 3,
+    "definition": "Smart fishing quotas, marine protected areas, and avoiding endangered fish keep ocean food webs healthy!"
+  },
+  {
+    "question": "Why are wetlands, marshes, and swamps super valuable instead of 'wastelands'?",
+    "option1": "They freeze hurricanes solid",
+    "option2": "They turn saltwater into gasoline",
+    "option3": "They grow gold nuggets",
+    "option4": "They act like giant sponges preventing floods, naturally filter polluted water, and shelter wildlife",
+    "ans": 4,
+    "definition": "Draining wetlands removes natural flood protection and bird nurseries—saving wetlands protects whole towns!"
+  },
+  {
+    "question": "What should families do with leftover house paint, motor oil, or garden pesticides instead of pouring them down sinks or curbs?",
+    "option1": "Mix them into birdbaths",
+    "option2": "Dump them in storm drains",
+    "option3": "Take them to a local Household Hazardous Waste collection center",
+    "option4": "Pour them into backyard compost",
+    "ans": 3,
+    "definition": "Hazardous chemicals can poison water treatment plants, creeks, and soil—special drop-off days dispose of them safely!"
+  },
+  {
+    "question": "Why does 'nuclear energy' NOT release carbon dioxide while running—even though it has other challenges?",
+    "option1": "It splits uranium atoms inside reactors rather than burning fossil fuels, though radioactive waste must be stored safely for centuries",
+    "option2": "It runs on solar panels underwater",
+    "option3": "It uses windmills underground",
+    "option4": "It burns frozen oxygen",
+    "ans": 1,
+    "definition": "Scientists debate how best to balance low-carbon power sources like solar, wind, hydro, geothermal, and nuclear safely."
+  },
+  {
+    "question": "What does 'Reuse' mean in everyday life?",
+    "option1": "Melting glass in a furnace",
+    "option2": "Burying plastic in soil",
+    "option3": "Using an item again for the same or a new purpose instead of throwing it away",
+    "option4": "Buying brand-new single-use cups daily",
+    "ans": 3,
+    "definition": "Refilling a sturdy water bottle, passing down outgrown clothes, or turning jars into pencil holders are great ways to reuse!"
+  },
+  {
+    "question": "What is 'compostable' plastic compared to regular plastic—and why can it still be tricky?",
+    "option1": "Plant-based compostable cups often need super-hot commercial composting facilities to break down and shouldn't go in regular recycling bins",
+    "option2": "It feeds garden birds",
+    "option3": "It dissolves instantly in cold tap water",
+    "option4": "It turns into aluminum foil",
+    "ans": 1,
+    "definition": "Mixing bioplastics into regular plastic recycling can ruin batches—always check local bin rules!"
+  },
+  {
+    "question": "Which way of getting to school creates the LEAST air pollution per person?",
+    "option1": "Flying a private jet",
+    "option2": "Riding a speedboat on roads",
+    "option3": "Idling a large truck",
+    "option4": "Walking, biking, or taking a bus/carpool instead of riding alone in a car",
+    "ans": 4,
+    "definition": "Walking and biking produce zero tailpipe exhaust and keep your body healthy too!"
+  },
+  {
+    "question": "What does the '4th R'—REPAIR—encourage kids and families to do before replacing broken items?",
+    "option1": "Buy three extra copies",
+    "option2": "Paint trash cans",
+    "option3": "Throw broken things in rivers",
+    "option4": "Fix torn clothes, broken toys, or loose bike parts so they last much longer",
+    "ans": 4,
+    "definition": "Fixing what's broken keeps usable materials out of landfills and teaches awesome hands-on skills!"
+  },
+  {
+    "question": "What is 'vampire power' (standby power) in your home?",
+    "option1": "Static shock from wool socks",
+    "option2": "Electricity made by bats at night",
+    "option3": "Electricity quietly drained by chargers, TVs, and game consoles plugged in even when turned 'off'",
+    "option4": "Lightning hitting roof antennas",
+    "ans": 3,
+    "definition": "Unplugging unused chargers or flipping off a power strip stops vampire appliances from sipping electricity all day!"
+  },
+  {
+    "question": "Why does eating more plant-based meals (like beans, lentils, veggies, and grains) help shrink your carbon footprint?",
+    "option1": "Vegetables grow without Earth",
+    "option2": "Growing plants directly for food usually uses far less land, water, and greenhouse-gas emissions than raising livestock",
+    "option3": "Cows eat solar panels",
+    "option4": "Beans absorb plastic bottles",
+    "ans": 2,
+    "definition": "Even choosing 'Meatless Mondays' once a week saves surprising amounts of water and carbon emissions!"
+  },
+  {
+    "question": "What does 'biodegradable' mean?",
+    "option1": "Able to be broken down naturally by living bacteria, fungi, and other decomposers",
+    "option2": "Glowing brightly at night",
+    "option3": "Made out of solid steel",
+    "option4": "Impossible to ever melt or rot",
+    "ans": 1,
+    "definition": "An apple core biodegrades in weeks, whereas a plastic bottle can linger for hundreds of years!"
+  },
+  {
+    "question": "How is 'Thin plastic grocery bag' best classified in environmental science?",
+    "option1": "Special store drop-off film plastic",
+    "option2": "Vital inland ecosystem",
+    "option3": "Compostable 'green' food scrap",
+    "option4": "Electronic waste (e-waste)",
+    "ans": 1,
+    "definition": "'Thin plastic grocery bag' is a special store drop-off film plastic: keeps stretchy plastic from jamming curbside sorting rollers."
+  },
+  {
+    "question": "Why should unused medications NEVER be flushed down toilets or sinks?",
+    "option1": "Toilets clog with vitamins",
+    "option2": "Water treatment plants cannot filter out all medicines, which can end up harming fish and frogs in rivers",
+    "option3": "Fish get superpowers",
+    "option4": "Pipes turn into gold",
+    "ans": 2,
+    "definition": "Pharmacies and police stations often have safe medicine take-back boxes!"
+  },
+  {
+    "question": "Why does 'Outgrown winter coat' matter for protecting the planet?",
+    "option1": "Releases high levels of carbon dioxide and air pollutants (non-renewable)",
+    "option2": "Extends clothing lifespan and saves water used to make new fabric",
+    "option3": "Provides free garden water and cuts muddy stormwater runoff",
+    "option4": "True reuse loop saving even more energy than melting glass",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Outgrown winter coat': extends clothing lifespan and saves water used to make new fabric."
+  },
+  {
+    "question": "Which kind of shopping habit cuts down on 'fast fashion' textile waste?",
+    "option1": "Buying fewer, durable clothes, mending tears, swapping with friends, and shopping secondhand",
+    "option2": "Washing clothes in motor oil",
+    "option3": "Throwing clean socks in rivers",
+    "option4": "Buying a brand-new cheap shirt every week and tossing it",
+    "ans": 1,
+    "definition": "Making a single cotton T-shirt takes thousands of liters of water—so wearing and sharing clothes longer saves huge resources!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Apple core and banana peel'?",
+    "option1": "Replace old glowing filament bulbs in lamps",
+    "option2": "Place in a compost bin or yard-waste organics cart",
+    "option3": "Refill daily with tap or filtered water",
+    "option4": "Reuse at home or return to a grocery store film-plastic bin",
+    "ans": 2,
+    "definition": "Key role or handling for 'Apple core and banana peel': place in a compost bin or yard-waste organics cart."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Glass milk bottle deposit'?",
+    "option1": "Print or write on both front and back of every page",
+    "option2": "Wash everyday clothes in cold water instead of hot",
+    "option3": "Pedal human-powered two wheels for short trips",
+    "option4": "Return empty bottles to stores to be washed and refilled",
+    "ans": 4,
+    "definition": "Key role or handling for 'Glass milk bottle deposit': return empty bottles to stores to be washed and refilled."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Reusable cloth tote bag'?",
+    "option1": "Reuse at home or return to a grocery store film-plastic bin",
+    "option2": "Bring along on grocery and library trips",
+    "option3": "Drop at a dedicated battery recycling collection box",
+    "option4": "Print or write on both front and back of every page",
+    "ans": 2,
+    "definition": "Key role or handling for 'Reusable cloth tote bag': bring along on grocery and library trips."
+  },
+  {
+    "question": "Why is using a reusable cloth shopping bag better than taking new plastic bags every trip?",
+    "option1": "One sturdy cloth bag can replace hundreds of flimsy single-use plastic bags over its life",
+    "option2": "Cloth bags grow bigger in rain",
+    "option3": "Cloth bags hold infinite weight",
+    "option4": "Plastic bags cannot hold apples",
+    "ans": 1,
+    "definition": "Keeping reusable totes handy in a backpack or car trunk cuts down on stray plastic litter!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Dry autumn leaves and twigs'?",
+    "option1": "Layer into a compost pile or use as garden mulch",
+    "option2": "Grow local nectar blooms without chemical bug sprays",
+    "option3": "Keep out of backyard compost bins (place in municipal organics or trash)",
+    "option4": "Place in a compost bin or yard-waste organics cart",
+    "ans": 1,
+    "definition": "Key role or handling for 'Dry autumn leaves and twigs': layer into a compost pile or use as garden mulch."
+  },
+  {
+    "question": "Why does 'Overpass wildlife bridge' matter for protecting the planet?",
+    "option1": "Keeps rooms naturally cooler so air conditioners run less",
+    "option2": "Recovers valuable gold/copper and keeps toxic lead out of landfills",
+    "option3": "Reconnects broken habitats and prevents road collisions",
+    "option4": "Protects towns from flooding and shelters frogs and herons",
+    "ans": 3,
+    "definition": "Key environmental impact of 'Overpass wildlife bridge': reconnects broken habitats and prevents road collisions."
+  },
+  {
+    "question": "Why is it important NOT to plant trees over healthy natural prairies, wetlands, or savannas?",
+    "option1": "Trees cannot grow near grass",
+    "option2": "Grasslands and wetlands already store huge carbon underground and support special wildlife that need open sun—not dense shade",
+    "option3": "Prairies hold zero animals",
+    "option4": "Grasslands catch fire from trees",
+    "ans": 2,
+    "definition": "Healthy nature needs diverse ecosystems: forests, prairies, wetlands, coral reefs, and deserts each have vital roles!"
+  },
+  {
+    "question": "What is 'rainwater harvesting'?",
+    "option1": "Chasing rainclouds in airplanes",
+    "option2": "Pumping ocean water onto crops",
+    "option3": "Freezing hailstones in freezers",
+    "option4": "Collecting rainwater off roofs in barrels or tanks to water gardens later",
+    "ans": 4,
+    "definition": "A rain barrel under a downspout gives plants chemical-free rainwater while reducing muddy stormwater runoff!"
+  },
+  {
+    "question": "Why does 'Reusable stainless water bottle' matter for protecting the planet?",
+    "option1": "Finite fossil fuel that still adds greenhouse gases to the air",
+    "option2": "Prevents battery chemicals from leaking and stops trash-truck fires",
+    "option3": "Easily pulled out by magnets and remelted with 60-75% energy savings",
+    "option4": "Replaces hundreds of throwaway single-use plastic bottles",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Reusable stainless water bottle': replaces hundreds of throwaway single-use plastic bottles."
+  },
+  {
+    "question": "What is 'geothermal' heating when used in green buildings?",
+    "option1": "Opening all windows in blizzards",
+    "option2": "Pumping water through underground pipes where Earth's steady mild temperature warms or cools the building",
+    "option3": "Burning logs in every room",
+    "option4": "Using giant magnifying glasses",
+    "ans": 2,
+    "definition": "Just a few meters underground, Earth stays around a steady temperature year-round, making geothermal heat pumps super efficient!"
+  },
+  {
+    "question": "What is 'passive solar design' in eco-friendly architecture?",
+    "option1": "Putting solar panels in dark basements",
+    "option2": "Building houses with zero windows",
+    "option3": "Painting houses pitch black",
+    "option4": "Facing big windows toward winter sun and adding roof overhangs to shade hot summer sun naturally without extra machines",
+    "ans": 4,
+    "definition": "Ancient cliff dwellings and modern green homes both use clever sun angles to stay comfortable naturally!"
+  },
+  {
+    "question": "What does the 'Energy Star' blue label on a refrigerator, washing machine, or TV mean?",
+    "option1": "It glows bright blue in the dark",
+    "option2": "It is made for astronauts only",
+    "option3": "The appliance runs on starlight",
+    "option4": "The appliance meets strict efficiency standards and uses less electricity or water",
+    "ans": 4,
+    "definition": "Choosing energy-efficient appliances saves electricity bills and reduces power-plant emissions for years!"
+  },
+  {
+    "question": "Why does 'Cold-water laundry wash' matter for protecting the planet?",
+    "option1": "Saves ~90% of the energy washing machines spend heating water",
+    "option2": "Prevents plastic bags from blowing into rivers and oceans",
+    "option3": "Cuts classroom and office paper consumption roughly in half",
+    "option4": "Shelters baby reef fish and locks away 'blue carbon'",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Cold-water laundry wash': saves ~90% of the energy washing machines spend heating water."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Low-flow showerhead'?",
+    "option1": "Collect roof runoff during rainstorms",
+    "option2": "Place in a compost bin or yard-waste organics cart",
+    "option3": "Guide deer, bears, and small animals safely above busy highways",
+    "option4": "Mix air with steady spray to cut water volume",
+    "ans": 4,
+    "definition": "Key role or handling for 'Low-flow showerhead': mix air with steady spray to cut water volume."
+  },
+  {
+    "question": "What is 'leachate' that modern lined landfills work hard to collect and treat?",
+    "option1": "Polluted rainwater that trickles through buried garbage and picks up dissolved chemicals",
+    "option2": "Freshly squeezed orange juice",
+    "option3": "Clean mountain spring water",
+    "option4": "Dew drops on grass",
+    "ans": 1,
+    "definition": "Protective clay and thick plastic liners catch leachate so it doesn't contaminate underground drinking wells!"
+  },
+  {
+    "question": "Why does 'Old smartphone or tablet' matter for protecting the planet?",
+    "option1": "Recovers valuable gold/copper and keeps toxic lead out of landfills",
+    "option2": "Finite fossil fuel that still adds greenhouse gases to the air",
+    "option3": "Reconnects broken habitats and prevents road collisions",
+    "option4": "True reuse loop saving even more energy than melting glass",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Old smartphone or tablet': recovers valuable gold/copper and keeps toxic lead out of landfills."
+  },
+  {
+    "question": "How is 'Reusable stainless water bottle' best classified in environmental science?",
+    "option1": "Non-renewable fossil fuel",
+    "option2": "Waste-reducing reusable item",
+    "option3": "Renewable solar technology",
+    "option4": "Habitat-conservation structure",
+    "ans": 2,
+    "definition": "'Reusable stainless water bottle' is a waste-reducing reusable item: replaces hundreds of throwaway single-use plastic bottles."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Steel soup can'?",
+    "option1": "Rinse safely and put in metal recycling",
+    "option2": "Release slow drops right next to plant roots",
+    "option3": "Donate to a charity shop or pass to a younger friend",
+    "option4": "Convert sunlight directly into electric current",
+    "ans": 1,
+    "definition": "Key role or handling for 'Steel soup can': rinse safely and put in metal recycling."
+  },
+  {
+    "question": "Why are 'rechargeable batteries' much better for the planet than disposable alkaline batteries?",
+    "option1": "Rechargeable batteries run on water",
+    "option2": "One rechargeable battery can replace hundreds of single-use batteries over its lifetime before being recycled",
+    "option3": "Disposable batteries explode on touch",
+    "option4": "Rechargeables never hold electricity",
+    "ans": 2,
+    "definition": "Using rechargeable batteries in game controllers and flashlights cuts toxic battery waste dramatically!"
+  },
+  {
+    "question": "What are the three main 'fossil fuels' formed over millions of years from ancient buried organisms?",
+    "option1": "Coal, oil (petroleum), and natural gas",
+    "option2": "Water, oxygen, and soil",
+    "option3": "Solar, wind, and hydro",
+    "option4": "Granite, marble, and slate",
+    "ans": 1,
+    "definition": "Fossil fuels are non-renewable because Earth takes millions of years to make them, and burning them releases extra carbon dioxide."
+  },
+  {
+    "question": "Why are 'cardboard egg cartons' usually more eco-friendly than foam (polystyrene) egg cartons?",
+    "option1": "Cardboard cartons float in space",
+    "option2": "Foam cartons are made of oak bark",
+    "option3": "Pulp cardboard cartons are made from recycled paper and can be recycled or composted again, while foam rarely recycles",
+    "option4": "Foam cartons break every egg",
+    "ans": 3,
+    "definition": "Checking packaging choices at the grocery store is an easy way kids can help reduce stubborn foam trash!"
+  },
+  {
+    "question": "Why does 'Apple core and banana peel' matter for protecting the planet?",
+    "option1": "Replaces hundreds of throwaway single-use plastic bottles",
+    "option2": "Shelters baby reef fish and locks away 'blue carbon'",
+    "option3": "Breaks down into rich humus instead of making landfill methane",
+    "option4": "Adds essential carbon 'browns' to balance moist kitchen scraps",
+    "ans": 3,
+    "definition": "Key environmental impact of 'Apple core and banana peel': breaks down into rich humus instead of making landfill methane."
+  },
+  {
+    "question": "Why does 'Dead AA or button batteries' matter for protecting the planet?",
+    "option1": "Saves gallons of clean heated water every single shower",
+    "option2": "Keeps stretchy plastic from jamming curbside sorting rollers",
+    "option3": "Replaces hundreds of throwaway single-use plastic bottles",
+    "option4": "Prevents battery chemicals from leaking and stops trash-truck fires",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Dead AA or button batteries': prevents battery chemicals from leaking and stops trash-truck fires."
+  },
+  {
+    "question": "Why does 'Drip irrigation hose' matter for protecting the planet?",
+    "option1": "Protects towns from flooding and shelters frogs and herons",
+    "option2": "Easily pulled out by magnets and remelted with 60-75% energy savings",
+    "option3": "Cuts water lost to wind and evaporation compared to sprinklers",
+    "option4": "Provides steady 24/7 renewable heat and electricity",
+    "ans": 3,
+    "definition": "Key environmental impact of 'Drip irrigation hose': cuts water lost to wind and evaporation compared to sprinklers."
+  },
+  {
+    "question": "Why does 'Leftover meat & dairy bones' matter for protecting the planet?",
+    "option1": "Feeds native bees, butterflies, and songbirds with minimal watering",
+    "option2": "Creates zero air pollution while boosting fitness",
+    "option3": "Saves gallons of clean heated water every single shower",
+    "option4": "Prevents bad odors and stops rats or raccoons digging in yard piles",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Leftover meat & dairy bones': prevents bad odors and stops rats or raccoons digging in yard piles."
+  },
+  {
+    "question": "Why does 'Steel soup can' matter for protecting the planet?",
+    "option1": "Produces zero-emission electricity for coastal cities",
+    "option2": "Easily pulled out by magnets and remelted with 60-75% energy savings",
+    "option3": "Keeps stretchy plastic from jamming curbside sorting rollers",
+    "option4": "Releases high levels of carbon dioxide and air pollutants (non-renewable)",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Steel soup can': easily pulled out by magnets and remelted with 60-75% energy savings."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Shade tree on sunny side'?",
+    "option1": "Block blazing summer sun from hitting windows and roofs",
+    "option2": "Rinse safely and put in metal recycling",
+    "option3": "Layer into a compost pile or use as garden mulch",
+    "option4": "Burn underground fossil methane gas for heat or electricity",
+    "ans": 1,
+    "definition": "Key role or handling for 'Shade tree on sunny side': block blazing summer sun from hitting windows and roofs."
+  },
+  {
+    "question": "How is 'Low-flow showerhead' best classified in environmental science?",
+    "option1": "Smart garden watering method",
+    "option2": "Reusable textile donation",
+    "option3": "Water-conservation fixture",
+    "option4": "Electronic waste (e-waste)",
+    "ans": 3,
+    "definition": "'Low-flow showerhead' is a water-conservation fixture: saves gallons of clean heated water every single shower."
+  },
+  {
+    "question": "What is 'upcycling'?",
+    "option1": "Turning old or unwanted items into something creative and even more useful or valuable",
+    "option2": "Burning cardboard boxes",
+    "option3": "Crushing cans into tiny specks",
+    "option4": "Throwing broken toys in the yard",
+    "ans": 1,
+    "definition": "Making a colorful birdhouse from a milk carton or a tote bag from an old T-shirt is fun upcycling!"
+  },
+  {
+    "question": "Why does 'Offshore wind turbine' matter for protecting the planet?",
+    "option1": "Cuts classroom and office paper consumption roughly in half",
+    "option2": "Saves trees, water, and landfill space while turning into new boxes",
+    "option3": "Reduces traffic congestion and city smog per passenger",
+    "option4": "Produces zero-emission electricity for coastal cities",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Offshore wind turbine': produces zero-emission electricity for coastal cities."
+  },
+  {
+    "question": "How is 'Glass milk bottle deposit' best classified in environmental science?",
+    "option1": "Endlessly recyclable glass",
+    "option2": "Compostable 'green' food scrap",
+    "option3": "Refill-and-reuse system",
+    "option4": "Home energy-saving habit",
+    "ans": 3,
+    "definition": "'Glass milk bottle deposit' is a refill-and-reuse system: true reuse loop saving even more energy than melting glass."
+  },
+  {
+    "question": "What happens when people release unwanted pet goldfish or red-eared slider turtles into local ponds?",
+    "option1": "They can become invasive species—crowding out native frogs and fish and spreading diseases",
+    "option2": "They turn into friendly dolphins",
+    "option3": "They clean up all plastic trash",
+    "option4": "They fly south for winter",
+    "ans": 1,
+    "definition": "Never release pets into the wild—rehome them responsibly through shelters or friends!"
+  },
+  {
+    "question": "Why should used household batteries NEVER be thrown in regular trash or curbside bins?",
+    "option1": "They hatch into metal beetles",
+    "option2": "They float away like balloons",
+    "option3": "They can leak harmful chemicals or spark fires inside garbage trucks",
+    "option4": "They turn garbage into ice",
+    "ans": 3,
+    "definition": "Drop dead batteries at designated battery recycling boxes in libraries, schools, or hardware stores!"
+  },
+  {
+    "question": "What is 'plastic pellet' (nurdle) pollution near oceans?",
+    "option1": "Fish eggs floating ashore",
+    "option2": "Frozen hailstones",
+    "option3": "Tiny lentil-sized plastic beads spilled during shipping that wash onto beaches and get eaten by seabirds and fish",
+    "option4": "Tiny pebbles from volcanoes",
+    "ans": 3,
+    "definition": "Tightening factory spill rules keeps billions of tiny plastic nurdles out of rivers and beaches!"
+  },
+  {
+    "question": "What is 'xeriscaping' in dry, sunny regions like Arizona or deserts?",
+    "option1": "Landscaping yards with drought-tough native plants (like cactus, agave, and sage) that need very little watering",
+    "option2": "Painting dead grass bright green",
+    "option3": "Flooding yards with sprinklers daily",
+    "option4": "Covering yards in plastic turf only",
+    "ans": 1,
+    "definition": "Xeriscaping saves massive amounts of outdoor drinking water while still looking colorful and inviting butterflies!"
+  },
+  {
+    "question": "Why are 'mangrove swamps' and 'kelp forests' heroes against climate change?",
+    "option1": "They grow rapidly and store huge amounts of carbon underwater while shielding coasts from storms",
+    "option2": "They blow cold wind from poles",
+    "option3": "They burn fossil fuels",
+    "option4": "They turn clouds into snow",
+    "ans": 1,
+    "definition": "Protecting coastal blue-carbon habitats helps both wildlife and coastal towns!"
+  },
+  {
+    "question": "What is 'biomass energy'?",
+    "option1": "Burning coal from deep mines",
+    "option2": "Catching ocean tides",
+    "option3": "Renewable energy made from organic plant and animal materials like wood chips, crop stalks, or biogas from manure",
+    "option4": "Splitting uranium atoms",
+    "ans": 3,
+    "definition": "When sourced responsibly from leftover farm waste or fast-regrowing scraps, biomass replaces fossil fuels!"
+  },
+  {
+    "question": "What is 'tidal energy'?",
+    "option1": "Sunlight hitting rooftop panels",
+    "option2": "Wind blowing across deserts",
+    "option3": "Burning natural gas",
+    "option4": "Renewable electricity generated by predictable rising and falling ocean tides spinning underwater turbines",
+    "ans": 4,
+    "definition": "Unlike weather-dependent wind, ocean tides follow the Moon like clockwork every single day!"
+  },
+  {
+    "question": "Why is the Amazon rainforest often nicknamed the 'lungs of the Earth' (or a vital carbon sink)?",
+    "option1": "It freezes clouds into snow",
+    "option2": "It blows wind across Europe",
+    "option3": "Its billions of trees absorb vast amounts of carbon dioxide and release oxygen while recycling moisture",
+    "option4": "It breathes air with giant gills",
+    "ans": 3,
+    "definition": "Tropical rainforests also hold astonishing biodiversity—millions of insect, bird, plant, and mammal species!"
+  },
+  {
+    "question": "What happens when people 'compost in place' by leaving shredded autumn leaves right on their lawn or garden beds?",
+    "option1": "Grass dies overnight",
+    "option2": "Leaves naturally feed soil worms, protect roots in winter, and return nutrients without plastic leaf bags!",
+    "option3": "Leaves turn into solid ice",
+    "option4": "Lawnmowers explode",
+    "ans": 2,
+    "definition": "'Leave the leaves' also shelters overwintering butterfly pupae, bumblebee queens, and firefly larvae!"
+  },
+  {
+    "question": "What is 'smog'?",
+    "option1": "Thick morning ocean fog",
+    "option2": "Hazy air pollution formed when sunlight reacts with vehicle exhaust, factory smoke, and dust",
+    "option3": "Steam rising off hot tea",
+    "option4": "Fluffy white cumulus clouds",
+    "ans": 2,
+    "definition": "Cleaner electric vehicles, public transit, and factory filters help clear smog from busy city skies."
+  },
+  {
+    "question": "Why should families keep refrigerator doors closed instead of standing with the door wide open deciding on a snack?",
+    "option1": "Magnets fall off the door",
+    "option2": "Fridges explode if open 10 seconds",
+    "option3": "Cold air spills out every second, forcing the fridge motor to burn extra electricity cooling back down",
+    "option4": "Food disappears if light hits it",
+    "ans": 3,
+    "definition": "Decide what you want quickly—that small habit saves real energy day after day!"
+  },
+  {
+    "question": "Why does 'Natural gas' matter for protecting the planet?",
+    "option1": "Produces zero-emission electricity for coastal cities",
+    "option2": "Produces dark, nutrient-packed castings that help gardens thrive",
+    "option3": "Prevents plastic bags from blowing into rivers and oceans",
+    "option4": "Finite fossil fuel that still adds greenhouse gases to the air",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Natural gas': finite fossil fuel that still adds greenhouse gases to the air."
+  },
+  {
+    "question": "What does 'organic waste' mean?",
+    "option1": "Broken smartphones and TVs",
+    "option2": "Aluminum soda cans",
+    "option3": "Glass jam jars",
+    "option4": "Waste made from once-living plants or animals—like apple cores, grass clippings, and paper—that can rot naturally",
+    "ans": 4,
+    "definition": "Keeping organic food waste out of landfills and composting it turns trash into treasure for gardens!"
+  },
+  {
+    "question": "What is an 'invasive species'?",
+    "option1": "Any predator with sharp fangs",
+    "option2": "An animal sleeping in winter",
+    "option3": "A non-native plant or animal brought to a new place where it spreads fast and harms local ecosystems",
+    "option4": "A bird flying south for autumn",
+    "ans": 3,
+    "definition": "Without natural predators in a new habitat, invasive species like lionfish or kudzu vine can crowd out native wildlife."
+  },
+  {
+    "question": "Why does 'Glass milk bottle deposit' matter for protecting the planet?",
+    "option1": "True reuse loop saving even more energy than melting glass",
+    "option2": "Produces zero-emission electricity for coastal cities",
+    "option3": "Saves gallons of clean heated water every single shower",
+    "option4": "Provides steady 24/7 renewable heat and electricity",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Glass milk bottle deposit': true reuse loop saving even more energy than melting glass."
+  },
+  {
+    "question": "When is the best time of day to water outdoor gardens or lawns so less water evaporates?",
+    "option1": "During a heavy thunderstorm",
+    "option2": "Never—plants don't need water",
+    "option3": "Early morning or evening when the Sun is low",
+    "option4": "High noon in blazing heat",
+    "ans": 3,
+    "definition": "Watering in cool morning hours lets moisture soak down to plant roots before midday heat evaporates it."
+  },
+  {
+    "question": "Why does 'Greasy cheese-soaked pizza box' matter for protecting the planet?",
+    "option1": "Saves about 95% of the energy needed to make aluminum from new ore",
+    "option2": "Prevents bad odors and stops rats or raccoons digging in yard piles",
+    "option3": "Saves trees, water, and landfill space while turning into new boxes",
+    "option4": "Prevents food oil from spoiling clean recycled paper pulp",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Greasy cheese-soaked pizza box': prevents food oil from spoiling clean recycled paper pulp."
+  },
+  {
+    "question": "Why does 'Low-flow showerhead' matter for protecting the planet?",
+    "option1": "Saves gallons of clean heated water every single shower",
+    "option2": "Protects towns from flooding and shelters frogs and herons",
+    "option3": "Recovers valuable gold/copper and keeps toxic lead out of landfills",
+    "option4": "Reduces traffic congestion and city smog per passenger",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Low-flow showerhead': saves gallons of clean heated water every single shower."
+  },
+  {
+    "question": "What causes 'algal blooms' (thick green mats of algae) that choke fish in lakes and coastal bays?",
+    "option1": "Fish swimming too fast",
+    "option2": "Too much fertilizer and soap runoff washing into water and overfeeding algae",
+    "option3": "Frogs painting ponds green",
+    "option4": "Cold snow falling in winter",
+    "ans": 2,
+    "definition": "When huge algae mats die and decay, bacteria use up dissolved oxygen in the water, creating underwater 'dead zones' for fish."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Aluminum soda can'?",
+    "option1": "Pedal human-powered two wheels for short trips",
+    "option2": "Rinse and place in curbside metal recycling",
+    "option3": "Take to an certified e-waste drop-off or trade-in program",
+    "option4": "Drop at a dedicated battery recycling collection box",
+    "ans": 2,
+    "definition": "Key role or handling for 'Aluminum soda can': rinse and place in curbside metal recycling."
+  },
+  {
+    "question": "What is 'air quality index' (AQI) that weather apps show alongside temperature?",
+    "option1": "A daily color-coded score telling how clean or polluted the outdoor air is to breathe",
+    "option2": "How loud thunder sounds",
+    "option3": "How deep ocean tides rise",
+    "option4": "How windy kites will fly",
+    "ans": 1,
+    "definition": "On high-AQI smoky or smoggy days, kids and elders protect their lungs by playing indoors!"
+  },
+  {
+    "question": "What do the little numbers 1 to 7 inside the chasing-arrows triangle on plastic containers tell recyclers?",
+    "option1": "The type of plastic resin the container is made from",
+    "option2": "How many days until it melts",
+    "option3": "How many times it was recycled before",
+    "option4": "How many dollars it costs",
+    "ans": 1,
+    "definition": "Resin codes identify plastics like #1 PET (water bottles) and #2 HDPE (milk jugs) so facilities know which types they accept."
+  },
+  {
+    "question": "Why does wasting less food help the environment—not just your wallet?",
+    "option1": "Farmers only grow food on weekends",
+    "option2": "Refrigerators stop working when full",
+    "option3": "Growing, refrigerating, and shipping food takes huge water, land, and energy; throwing it away wastes all of that too",
+    "option4": "Leftover food turns into concrete",
+    "ans": 3,
+    "definition": "Taking only what you can eat and freezing or composting leftovers makes a big difference for Earth!"
+  },
+  {
+    "question": "How do recycling facilities quickly separate steel 'tin' food cans from aluminum cans on conveyor belts?",
+    "option1": "By tasting each can",
+    "option2": "With magnifying glasses",
+    "option3": "By dropping them into swimming pools",
+    "option4": "With giant overhead magnets that pull steel cans up",
+    "ans": 4,
+    "definition": "Steel is magnetic while aluminum is not, so huge magnets effortlessly pluck steel cans away!"
+  },
+  {
+    "question": "What is 'acidification' of lakes and streams caused by air pollution—and how can clean energy stop it?",
+    "option1": "Fish squeezing lemons in rivers",
+    "option2": "Volcanoes freezing lakes",
+    "option3": "Coal and fuel emissions form acid rain that harms aquatic insects and fish; switching to wind and solar stops the pollution at the source",
+    "option4": "Beavers building sour dams",
+    "ans": 3,
+    "definition": "Clean-air laws and scrubbers since the 1990s helped many northeastern lakes recover their brook trout!"
+  },
+  {
+    "question": "When is World Environment Day celebrated globally each year?",
+    "option1": "June 5",
+    "option2": "March 15",
+    "option3": "February 14",
+    "option4": "December 25",
+    "ans": 1,
+    "definition": "Led by the United Nations since 1973, World Environment Day on June 5 highlights global action to protect nature."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Drip irrigation hose'?",
+    "option1": "Keep out of backyard compost bins (place in municipal organics or trash)",
+    "option2": "Release slow drops right next to plant roots",
+    "option3": "Guide deer, bears, and small animals safely above busy highways",
+    "option4": "Burn underground fossil methane gas for heat or electricity",
+    "ans": 2,
+    "definition": "Key role or handling for 'Drip irrigation hose': release slow drops right next to plant roots."
+  },
+  {
+    "question": "Why does 'Bicycle commute' matter for protecting the planet?",
+    "option1": "Adds essential carbon 'browns' to balance moist kitchen scraps",
+    "option2": "Extends clothing lifespan and saves water used to make new fabric",
+    "option3": "Creates zero air pollution while boosting fitness",
+    "option4": "Can be melted and remade endlessly without losing glass quality",
+    "ans": 3,
+    "definition": "Key environmental impact of 'Bicycle commute': creates zero air pollution while boosting fitness."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Clear glass jam jar'?",
+    "option1": "Rinse jar and lid, then place in glass recycling (or reuse for storage)",
+    "option2": "Drop at a dedicated battery recycling collection box",
+    "option3": "Channel flowing river water through spinning turbines",
+    "option4": "Bring along on grocery and library trips",
+    "ans": 1,
+    "definition": "Key role or handling for 'Clear glass jam jar': rinse jar and lid, then place in glass recycling (or reuse for storage)."
+  },
+  {
+    "question": "How is 'Steel soup can' best classified in environmental science?",
+    "option1": "Electricity-saving device",
+    "option2": "Hazardous recyclable waste",
+    "option3": "Smart garden watering method",
+    "option4": "Magnetic recyclable metal",
+    "ans": 4,
+    "definition": "'Steel soup can' is a magnetic recyclable metal: easily pulled out by magnets and remelted with 60-75% energy savings."
+  },
+  {
+    "question": "What is 'light pollution' and how does it hurt wildlife?",
+    "option1": "Sunlight shining at noon",
+    "option2": "Rainbows after storms",
+    "option3": "Glow-in-the-dark stickers indoors",
+    "option4": "Excessive bright outdoor lights at night that confuse migrating birds, fireflies, and baby sea turtles",
+    "ans": 4,
+    "definition": "Pointing outdoor lights downward and turning off unneeded lights helps sea turtle hatchlings crawl toward the ocean instead of busy roads!"
+  },
+  {
+    "question": "How is 'Coal power plant' best classified in environmental science?",
+    "option1": "Backyard compost exclusion",
+    "option2": "Home energy-saving habit",
+    "option3": "Non-renewable fossil fuel",
+    "option4": "Water-conservation fixture",
+    "ans": 3,
+    "definition": "'Coal power plant' is a non-renewable fossil fuel: releases high levels of carbon dioxide and air pollutants (non-renewable)."
+  },
+  {
+    "question": "How can kids help protect pollinators like bees and butterflies right at school or home?",
+    "option1": "Skip harsh chemical bug sprays, plant native blooming flowers, and leave a shallow dish of pebble water",
+    "option2": "Pave the whole yard with concrete",
+    "option3": "Squash every buzzing bug in sight",
+    "option4": "Pull up every dandelion and clover",
+    "ans": 1,
+    "definition": "Even a tiny window box of native flowers creates a helpful refueling station for thirsty bees!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Dead AA or button batteries'?",
+    "option1": "Block blazing summer sun from hitting windows and roofs",
+    "option2": "Print or write on both front and back of every page",
+    "option3": "Drop at a dedicated battery recycling collection box",
+    "option4": "Rinse and place in curbside metal recycling",
+    "ans": 3,
+    "definition": "Key role or handling for 'Dead AA or button batteries': drop at a dedicated battery recycling collection box."
+  },
+  {
+    "question": "What is the easiest habit in the bathroom to save gallons of clean water every single day?",
+    "option1": "Turning off the faucet while brushing your teeth or lathering hands",
+    "option2": "Flushing extra tissues",
+    "option3": "Using hotter water",
+    "option4": "Leaving the tap running so it stays warm",
+    "ans": 1,
+    "definition": "A running tap wastes several gallons of clean drinking water every minute!"
+  },
+  {
+    "question": "Which common kitchen scraps should you LEAVE OUT of a backyard home compost bin?",
+    "option1": "Apple cores and banana peels",
+    "option2": "Meat, bones, dairy, and oily foods (which attract pests and smell bad)",
+    "option3": "Crushed eggshells and coffee grounds",
+    "option4": "Dry autumn leaves",
+    "ans": 2,
+    "definition": "Stick to plant-based fruit/veggie scraps, yard trimmings, and coffee grounds so your backyard compost stays sweet-smelling and pest-free!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Clean cardboard box'?",
+    "option1": "Block blazing summer sun from hitting windows and roofs",
+    "option2": "Mix air with steady spray to cut water volume",
+    "option3": "Tear off clean lid to recycle and compost/trash the greasy bottom",
+    "option4": "Flatten flat and place in paper/cardboard recycling",
+    "ans": 4,
+    "definition": "Key role or handling for 'Clean cardboard box': flatten flat and place in paper/cardboard recycling."
+  },
+  {
+    "question": "What does the 'three-chasing-arrows' recycling symbol remind us—and why must we still check local rules?",
+    "option1": "It means throw items on grass",
+    "option2": "It means a material or loop relates to recycling, yet every city's recycling plant accepts slightly different plastics and items",
+    "option3": "It guarantees every plastic goes in any bin",
+    "option4": "It stands for three winds",
+    "ans": 2,
+    "definition": "Checking your town's recycling guide prevents contamination and keeps recycling streams super clean!"
+  },
+  {
+    "question": "What happens to garbage sent to a 'waste-to-energy' incinerator instead of a landfill?",
+    "option1": "Trash turns into cold ice",
+    "option2": "Trash turns back into fresh trees",
+    "option3": "Trash rockets to Mars",
+    "option4": "Trash is burned at super-high heat in filtered furnaces to make steam electricity, though leftover ash still needs safe disposal",
+    "ans": 4,
+    "definition": "Even with waste-to-energy plants, reducing, reusing, and recycling save far more energy and resources!"
+  },
+  {
+    "question": "How is 'Dead AA or button batteries' best classified in environmental science?",
+    "option1": "Backyard compost exclusion",
+    "option2": "Hazardous recyclable waste",
+    "option3": "Energy-saving home device",
+    "option4": "Vital inland ecosystem",
+    "ans": 2,
+    "definition": "'Dead AA or button batteries' is a hazardous recyclable waste: prevents battery chemicals from leaking and stops trash-truck fires."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Old smartphone or tablet'?",
+    "option1": "Rinse safely and put in metal recycling",
+    "option2": "Drop at a dedicated battery recycling collection box",
+    "option3": "Release slow drops right next to plant roots",
+    "option4": "Take to an certified e-waste drop-off or trade-in program",
+    "ans": 4,
+    "definition": "Key role or handling for 'Old smartphone or tablet': take to an certified e-waste drop-off or trade-in program."
+  },
+  {
+    "question": "Why do 'peatlands' (mossy bog wetlands) matter so much for Earth's climate even though they cover only ~3% of land?",
+    "option1": "They reflect 100% of sunlight",
+    "option2": "They freeze the entire Atlantic Ocean",
+    "option3": "They grow oil wells",
+    "option4": "Waterlogged peat soils hold roughly twice as much carbon as all the world's forests combined!",
+    "ans": 4,
+    "definition": "Keeping peat bogs wet and undisturbed prevents centuries of stored carbon from escaping into the air."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Cold-water laundry wash'?",
+    "option1": "Place in a compost bin or yard-waste organics cart",
+    "option2": "Rinse safely and put in metal recycling",
+    "option3": "Channel flowing river water through spinning turbines",
+    "option4": "Wash everyday clothes in cold water instead of hot",
+    "ans": 4,
+    "definition": "Key role or handling for 'Cold-water laundry wash': wash everyday clothes in cold water instead of hot."
+  },
+  {
+    "question": "How is 'Old smartphone or tablet' best classified in environmental science?",
+    "option1": "Contaminated paper (keep grease out of recycling)",
+    "option2": "Vital inland ecosystem",
+    "option3": "Electronic waste (e-waste)",
+    "option4": "Energy-saving home device",
+    "ans": 3,
+    "definition": "'Old smartphone or tablet' is a electronic waste (e-waste): recovers valuable gold/copper and keeps toxic lead out of landfills."
+  },
+  {
+    "question": "How is 'Outgrown winter coat' best classified in environmental science?",
+    "option1": "Hazardous recyclable waste",
+    "option2": "Water-conservation tool",
+    "option3": "Eco-friendly transit",
+    "option4": "Reusable textile donation",
+    "ans": 4,
+    "definition": "'Outgrown winter coat' is a reusable textile donation: extends clothing lifespan and saves water used to make new fabric."
+  },
+  {
+    "question": "How do 'green roofs' covered in living sedum plants and soil help big city buildings?",
+    "option1": "They soak up heavy rainstorms, cool scorching roofs, save air-conditioning energy, and welcome city bees and butterflies",
+    "option2": "They glow green in the dark",
+    "option3": "They turn rain into snow",
+    "option4": "They make skyscrapers taller than mountains",
+    "ans": 1,
+    "definition": "Green roofs turn flat gray concrete rooftops into living sky gardens!"
+  },
+  {
+    "question": "In composting, what are 'greens' vs 'browns'?",
+    "option1": "'Greens' are moist nitrogen-rich veggie scraps and grass; 'browns' are dry carbon-rich leaves and twigs",
+    "option2": "They are two flavors of fertilizer pills",
+    "option3": "'Greens' are plastic bottles; 'browns' are chocolate bars",
+    "option4": "'Greens' are painted rocks; 'browns' are copper wires",
+    "ans": 1,
+    "definition": "A healthy compost pile balances nitrogen-rich greens (fruit scraps, coffee grounds) with carbon-rich browns (dry autumn leaves, shredded cardboard)."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Hydroelectric dam'?",
+    "option1": "Soak up heavy storm floods like a sponge and trap pollutants",
+    "option2": "Channel flowing river water through spinning turbines",
+    "option3": "Replace old glowing filament bulbs in lamps",
+    "option4": "Return empty bottles to stores to be washed and refilled",
+    "ans": 2,
+    "definition": "Key role or handling for 'Hydroelectric dam': channel flowing river water through spinning turbines."
+  },
+  {
+    "question": "What happens to old cotton clothes or outgrown shoes you donate instead of trashing?",
+    "option1": "They get thrown into volcanoes",
+    "option2": "Someone else can wear them, or textile recyclers turn worn fibers into insulation and cleaning rags",
+    "option3": "They turn into metal cans",
+    "option4": "They dissolve in one rainstorm",
+    "ans": 2,
+    "definition": "Passing along outgrown jackets, toys, and books keeps useful goods in circulation!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Overpass wildlife bridge'?",
+    "option1": "Release slow drops right next to plant roots",
+    "option2": "Guide deer, bears, and small animals safely above busy highways",
+    "option3": "Print or write on both front and back of every page",
+    "option4": "Mix air with steady spray to cut water volume",
+    "ans": 2,
+    "definition": "Key role or handling for 'Overpass wildlife bridge': guide deer, bears, and small animals safely above busy highways."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Bicycle commute'?",
+    "option1": "Grow local nectar blooms without chemical bug sprays",
+    "option2": "Pedal human-powered two wheels for short trips",
+    "option3": "Layer into a compost pile or use as garden mulch",
+    "option4": "Place in a compost bin or yard-waste organics cart",
+    "ans": 2,
+    "definition": "Key role or handling for 'Bicycle commute': pedal human-powered two wheels for short trips."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Freshwater wetland marsh'?",
+    "option1": "Wash everyday clothes in cold water instead of hot",
+    "option2": "Mix air with steady spray to cut water volume",
+    "option3": "Soak up heavy storm floods like a sponge and trap pollutants",
+    "option4": "Rinse and place in curbside metal recycling",
+    "ans": 3,
+    "definition": "Key role or handling for 'Freshwater wetland marsh': soak up heavy storm floods like a sponge and trap pollutants."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Solar photovoltaic panel'?",
+    "option1": "Filter salty shoreline mud and buffer storm waves",
+    "option2": "Print or write on both front and back of every page",
+    "option3": "Take to an certified e-waste drop-off or trade-in program",
+    "option4": "Convert sunlight directly into electric current",
+    "ans": 4,
+    "definition": "Key role or handling for 'Solar photovoltaic panel': convert sunlight directly into electric current."
+  },
+  {
+    "question": "What is 'vermicomposting'?",
+    "option1": "Spraying leaves with vinegar",
+    "option2": "Burying aluminum cans",
+    "option3": "Using special worms (like red wigglers) in a bin to turn kitchen scraps into rich worm castings",
+    "option4": "Composting inside volcanoes",
+    "ans": 3,
+    "definition": "Red wiggler worms happily munch veggie scraps indoors or outdoors and leave behind super-rich natural fertilizer!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Native wildflower garden'?",
+    "option1": "Grow local nectar blooms without chemical bug sprays",
+    "option2": "Wash everyday clothes in cold water instead of hot",
+    "option3": "Place in a compost bin or yard-waste organics cart",
+    "option4": "Digest damp veggie scraps inside a worm compost bin",
+    "ans": 1,
+    "definition": "Key role or handling for 'Native wildflower garden': grow local nectar blooms without chemical bug sprays."
+  },
+  {
+    "question": "Which gas do healthy trees and ocean phytoplankton absorb from the air while making food?",
+    "option1": "Carbon dioxide",
+    "option2": "Carbon monoxide",
+    "option3": "Methane",
+    "option4": "Sulfur dioxide",
+    "ans": 1,
+    "definition": "Through photosynthesis, plants pull carbon dioxide out of the sky and release fresh oxygen!"
+  },
+  {
+    "question": "What is the 'greenhouse effect' on Earth?",
+    "option1": "Trees turning bright green in spring",
+    "option2": "Gases in the atmosphere trapping some of the Sun's heat to keep our planet warm",
+    "option3": "Ocean waves reflecting moonlight",
+    "option4": "Growing vegetables inside plastic glasshouses only",
+    "ans": 2,
+    "definition": "A natural greenhouse effect makes Earth livable, but extra CO2 and methane from human activities trap too much heat and warm our climate!"
+  },
+  {
+    "question": "Why are 'reusable food wraps' made of cotton coated in beeswax or plant wax a smart swap for plastic cling wrap?",
+    "option1": "They turn into honeybees",
+    "option2": "They melt into plastic soup",
+    "option3": "They keep sandwiches invisible",
+    "option4": "You can wash them in cool water and reuse them for months to wrap sandwiches and bowls",
+    "ans": 4,
+    "definition": "Beeswax wraps also break down naturally at the end of their life!"
+  },
+  {
+    "question": "What simple outdoor habit helps prevent polluted stormwater runoff in cities?",
+    "option1": "Spraying extra lawn fertilizer before storms",
+    "option2": "Washing cars over storm drains daily",
+    "option3": "Picking up pet waste and never dumping oil, paint, or soap into street storm drains",
+    "option4": "Throwing wrappers down grates",
+    "ans": 3,
+    "definition": "Street storm drains usually flow straight into local creeks and rivers without passing through a water treatment plant!"
+  },
+  {
+    "question": "Why does 'Earthworm (red wiggler)' matter for protecting the planet?",
+    "option1": "Breaks down into rich humus instead of making landfill methane",
+    "option2": "Reconnects broken habitats and prevents road collisions",
+    "option3": "Protects towns from flooding and shelters frogs and herons",
+    "option4": "Produces dark, nutrient-packed castings that help gardens thrive",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Earthworm (red wiggler)': produces dark, nutrient-packed castings that help gardens thrive."
+  },
+  {
+    "question": "Why does 'Native wildflower garden' matter for protecting the planet?",
+    "option1": "Can be melted and remade endlessly without losing glass quality",
+    "option2": "Feeds native bees, butterflies, and songbirds with minimal watering",
+    "option3": "Shelters baby reef fish and locks away 'blue carbon'",
+    "option4": "Easily pulled out by magnets and remelted with 60-75% energy savings",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Native wildflower garden': feeds native bees, butterflies, and songbirds with minimal watering."
+  },
+  {
+    "question": "Why does 'Thin plastic grocery bag' matter for protecting the planet?",
+    "option1": "Produces dark, nutrient-packed castings that help gardens thrive",
+    "option2": "Cuts water lost to wind and evaporation compared to sprinklers",
+    "option3": "Keeps stretchy plastic from jamming curbside sorting rollers",
+    "option4": "Protects towns from flooding and shelters frogs and herons",
+    "ans": 3,
+    "definition": "Key environmental impact of 'Thin plastic grocery bag': keeps stretchy plastic from jamming curbside sorting rollers."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Offshore wind turbine'?",
+    "option1": "Take to an certified e-waste drop-off or trade-in program",
+    "option2": "Filter salty shoreline mud and buffer storm waves",
+    "option3": "Capture steady ocean breezes with spinning rotor blades",
+    "option4": "Flatten flat and place in paper/cardboard recycling",
+    "ans": 3,
+    "definition": "Key role or handling for 'Offshore wind turbine': capture steady ocean breezes with spinning rotor blades."
+  },
+  {
+    "question": "What is a 'landfill'?",
+    "option1": "A river delta full of fish",
+    "option2": "A specially engineered site where trash is buried under layers of dirt and liners",
+    "option3": "A factory that makes glass bottles",
+    "option4": "A mountain created by volcanoes",
+    "ans": 2,
+    "definition": "Modern landfills line the bottom with thick plastic and clay to keep dirty liquid (leachate) from polluting groundwater."
+  },
+  {
+    "question": "What is your 'carbon footprint'?",
+    "option1": "A muddy shoe print left in coal",
+    "option2": "The total amount of greenhouse gases released by your daily activities like travel, electricity, and food",
+    "option3": "A charcoal drawing on paper",
+    "option4": "A fossil footprint of a dinosaur",
+    "ans": 2,
+    "definition": "Walking, biking, saving electricity, wasting less food, and recycling all shrink your carbon footprint!"
+  },
+  {
+    "question": "How many times can glass bottles and jars be recycled without losing quality?",
+    "option1": "Three times maximum",
+    "option2": "Only once",
+    "option3": "Endlessly (over and over forever)",
+    "option4": "Never—glass cannot be recycled",
+    "ans": 3,
+    "definition": "Made from melted sand, clean glass can be crushed into 'cullet' and remelted into brand-new bottles indefinitely!"
+  },
+  {
+    "question": "Why does 'Dry autumn leaves and twigs' matter for protecting the planet?",
+    "option1": "Prevents battery chemicals from leaking and stops trash-truck fires",
+    "option2": "Adds essential carbon 'browns' to balance moist kitchen scraps",
+    "option3": "Replaces hundreds of throwaway single-use plastic bottles",
+    "option4": "Prevents bad odors and stops rats or raccoons digging in yard piles",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Dry autumn leaves and twigs': adds essential carbon 'browns' to balance moist kitchen scraps."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Public electric bus'?",
+    "option1": "Print or write on both front and back of every page",
+    "option2": "Rinse safely and put in metal recycling",
+    "option3": "Carry dozens of riders on one zero-tailpipe-emission vehicle",
+    "option4": "Mix air with steady spray to cut water volume",
+    "ans": 3,
+    "definition": "Key role or handling for 'Public electric bus': carry dozens of riders on one zero-tailpipe-emission vehicle."
+  },
+  {
+    "question": "How is 'Native wildflower garden' best classified in environmental science?",
+    "option1": "Waste-reducing reusable item",
+    "option2": "Contaminated paper (keep grease out of recycling)",
+    "option3": "Smart garden watering method",
+    "option4": "Pollinator-friendly habitat",
+    "ans": 4,
+    "definition": "'Native wildflower garden' is a pollinator-friendly habitat: feeds native bees, butterflies, and songbirds with minimal watering."
+  },
+  {
+    "question": "How is 'Clean cardboard box' best classified in environmental science?",
+    "option1": "Endlessly recyclable metal",
+    "option2": "Helpful soil decomposer",
+    "option3": "Recyclable paper fiber",
+    "option4": "Natural home cooling aid",
+    "ans": 3,
+    "definition": "'Clean cardboard box' is a recyclable paper fiber: saves trees, water, and landfill space while turning into new boxes."
+  },
+  {
+    "question": "How is 'LED light bulb' best classified in environmental science?",
+    "option1": "Energy-saving home device",
+    "option2": "Zero-emission transport",
+    "option3": "Magnetic recyclable metal",
+    "option4": "Backyard compost exclusion",
+    "ans": 1,
+    "definition": "'LED light bulb' is a energy-saving home device: uses ~75-85% less electricity and lasts years longer."
+  },
+  {
+    "question": "How do giant modern wind turbines generate electricity?",
+    "option1": "They blow air to cool down Earth",
+    "option2": "They burn diesel fuel",
+    "option3": "Moving wind spins huge blades connected to a generator inside the tower",
+    "option4": "Solar panels inside blades catch moonlight",
+    "ans": 3,
+    "definition": "Wind farms on breezy hills and offshore oceans turn natural wind power into clean electricity for thousands of homes."
+  },
+  {
+    "question": "What is a 'watershed'?",
+    "option1": "A cloud filled with hail",
+    "option2": "A pipe inside a kitchen sink",
+    "option3": "All the land area where rain and melting snow drain downhill into the same river, lake, or bay",
+    "option4": "A wooden shack holding buckets",
+    "ans": 3,
+    "definition": "Everyone lives in a watershed—so keeping yard chemicals and litter off streets protects shared rivers downstream!"
+  },
+  {
+    "question": "Why should you keep both sides of notebook paper in mind before grabbing a fresh sheet?",
+    "option1": "Using the front and back of paper cuts paper waste in half and saves trees and water",
+    "option2": "Trees hate blue ink",
+    "option3": "Paper only recycles if written once",
+    "option4": "The back side is invisible",
+    "ans": 1,
+    "definition": "Printing double-sided and reusing scratch paper are super simple classroom eco-habits!"
+  },
+  {
+    "question": "How do 'repair cafes' or fixing a torn backpack zipper help the environment?",
+    "option1": "Repairing extends an item's life so fewer new goods have to be manufactured and shipped",
+    "option2": "It forces stores to close forever",
+    "option3": "Fixing zippers creates new plastic oil",
+    "option4": "Repairing melts old backpacks into glass",
+    "ans": 1,
+    "definition": "Mending clothes, gluing broken toys, and swapping bike tires fight 'throwaway' culture!"
+  },
+  {
+    "question": "How is 'Clear glass jam jar' best classified in environmental science?",
+    "option1": "Water-conservation fixture",
+    "option2": "Water-conservation tool",
+    "option3": "Smart garden watering method",
+    "option4": "Endlessly recyclable glass",
+    "ans": 4,
+    "definition": "'Clear glass jam jar' is a endlessly recyclable glass: can be melted and remade endlessly without losing glass quality."
+  },
+  {
+    "question": "What are 'renewable energy' sources?",
+    "option1": "Energy sources like sunlight, wind, and flowing water that naturally replenish quickly and won't run out",
+    "option2": "Coal and oil that take millions of years to form",
+    "option3": "Single-use batteries",
+    "option4": "Burning plastic trash",
+    "ans": 1,
+    "definition": "Renewable energy powers homes cleanly with far less air pollution than burning fossil fuels."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Outgrown winter coat'?",
+    "option1": "Donate to a charity shop or pass to a younger friend",
+    "option2": "Keep out of backyard compost bins (place in municipal organics or trash)",
+    "option3": "Convert sunlight directly into electric current",
+    "option4": "Take to an certified e-waste drop-off or trade-in program",
+    "ans": 1,
+    "definition": "Key role or handling for 'Outgrown winter coat': donate to a charity shop or pass to a younger friend."
+  },
+  {
+    "question": "What is 'drip irrigation' on farms and in gardens?",
+    "option1": "Watering only rocks",
+    "option2": "Flooding whole highways",
+    "option3": "Delivering slow drops of water directly to plant roots through tiny tubing instead of spraying water into hot air",
+    "option4": "Spraying water high into wind",
+    "ans": 3,
+    "definition": "Drip irrigation cuts evaporation waste by up to half compared to overhead sprinklers!"
+  },
+  {
+    "question": "How is 'Reusable cloth tote bag' best classified in environmental science?",
+    "option1": "Waste-reducing reusable item",
+    "option2": "Smart garden watering method",
+    "option3": "Endlessly recyclable glass",
+    "option4": "Compostable 'green' food scrap",
+    "ans": 1,
+    "definition": "'Reusable cloth tote bag' is a waste-reducing reusable item: prevents plastic bags from blowing into rivers and oceans."
+  },
+  {
+    "question": "Why is recycling aluminum soda cans one of the biggest energy-savers in recycling?",
+    "option1": "Aluminum cans grow on oak trees",
+    "option2": "Making a can from recycled aluminum uses about 95% less energy than making one from new ore",
+    "option3": "Recycled cans turn into gold",
+    "option4": "New cans require zero electricity",
+    "ans": 2,
+    "definition": "Mining bauxite ore takes huge electricity, while melting used aluminum cans uses just 5% of that energy—and aluminum recycles endlessly!"
+  },
+  {
+    "question": "How is 'Bicycle commute' best classified in environmental science?",
+    "option1": "Zero-emission transport",
+    "option2": "Waste-reducing reusable item",
+    "option3": "Contaminated paper (keep grease out of recycling)",
+    "option4": "Recyclable paper fiber",
+    "ans": 1,
+    "definition": "'Bicycle commute' is a zero-emission transport: creates zero air pollution while boosting fitness."
+  },
+  {
+    "question": "How is 'Public electric bus' best classified in environmental science?",
+    "option1": "Electricity-saving device",
+    "option2": "Eco-friendly transit",
+    "option3": "Renewable water technology",
+    "option4": "Backyard compost exclusion",
+    "ans": 2,
+    "definition": "'Public electric bus' is a eco-friendly transit: reduces traffic congestion and city smog per passenger."
+  },
+  {
+    "question": "Why is turning down the car engine instead of 'idling' while waiting in a pickup line good for kids?",
+    "option1": "Idling pumps exhaust fumes right where kids breathe and wastes fuel without going anywhere",
+    "option2": "Engines freeze while moving",
+    "option3": "Idling makes tires explode",
+    "option4": "Turning off engines charges batteries from clouds",
+    "ans": 1,
+    "definition": "Turning off the engine if parked for more than a minute keeps school air cleaner for everyone!"
+  },
+  {
+    "question": "What is a 'circular economy'?",
+    "option1": "Making all cans perfectly round",
+    "option2": "A smart system designed so products are repaired, reused, shared, and recycled continuously with minimal waste",
+    "option3": "Throwing trash in round landfills",
+    "option4": "Driving delivery trucks in circles",
+    "ans": 2,
+    "definition": "Instead of 'take, make, throw away,' a circular economy mimics nature where nothing goes to waste!"
+  },
+  {
+    "question": "What simple step should you take before putting empty yogurt tubs or peanut butter jars into the recycling bin?",
+    "option1": "Empty and give them a quick rinse so food doesn't spoil clean paper",
+    "option2": "Fill them with rocks",
+    "option3": "Peel them into tiny confetti",
+    "option4": "Freeze them solid",
+    "ans": 1,
+    "definition": "Food leftovers can contaminate whole bales of recyclable paper and cardboard at the sorting plant."
+  },
+  {
+    "question": "Why do many cities build dedicated bike lanes and electric buses?",
+    "option1": "To ban walking completely",
+    "option2": "To make roads narrower for airplanes",
+    "option3": "To help people travel safely while cutting traffic jams and tailpipe greenhouse emissions",
+    "option4": "Because cars cannot drive on asphalt",
+    "ans": 3,
+    "definition": "One full bus can take dozens of single-person cars off the road!"
+  },
+  {
+    "question": "How is 'Apple core and banana peel' best classified in environmental science?",
+    "option1": "Compostable 'green' food scrap",
+    "option2": "Vital coastal ecosystem",
+    "option3": "Renewable Earth-heat technology",
+    "option4": "Compostable 'brown' yard material",
+    "ans": 1,
+    "definition": "'Apple core and banana peel' is a compostable 'green' food scrap: breaks down into rich humus instead of making landfill methane."
+  },
+  {
+    "question": "How is 'Natural gas' best classified in environmental science?",
+    "option1": "Renewable solar technology",
+    "option2": "Non-renewable fossil fuel",
+    "option3": "Zero-emission transport",
+    "option4": "Water-conservation fixture",
+    "ans": 2,
+    "definition": "'Natural gas' is a non-renewable fossil fuel: finite fossil fuel that still adds greenhouse gases to the air."
+  },
+  {
+    "question": "What is 'oil spill' pollution especially dangerous for seabirds and sea otters?",
+    "option1": "Sticky crude oil mats feathers and fur so animals lose waterproofing and freeze—or swallow poison trying to clean themselves",
+    "option2": "Oil makes sharks fly",
+    "option3": "Oil makes ocean water taste sweet",
+    "option4": "Oil turns fish into rocks",
+    "ans": 1,
+    "definition": "Cleaning oiled wildlife takes patient washing with gentle dish soap and stopping tanker leaks altogether!"
+  },
+  {
+    "question": "Why does 'paper recycling' have a limit (around 5 to 7 cycles) unlike glass or aluminum?",
+    "option1": "Trees only allow 5 cycles",
+    "option2": "Each time paper is mashed into pulp, wood fibers get a bit shorter until they become too short for strong new sheets",
+    "option3": "Paper catches fire on the 8th try",
+    "option4": "Ink turns paper into metal",
+    "ans": 2,
+    "definition": "Even short recycled fibers get one final useful life inside egg cartons, cardboard boxes, or compost!"
+  },
+  {
+    "question": "What is 'afforestation'?",
+    "option1": "Planting a brand-new forest on land that has NOT been forested for a long time (while reforestation replants a cleared forest)",
+    "option2": "Building wooden skyscrapers",
+    "option3": "Cutting down rain forests",
+    "option4": "Burning dead grass",
+    "ans": 1,
+    "definition": "Smart tree-planting projects match native trees to local grasslands or forests carefully without harming natural prairies!"
+  },
+  {
+    "question": "Why does 'Solar photovoltaic panel' matter for protecting the planet?",
+    "option1": "Generates clean renewable electricity without burning fossil fuels",
+    "option2": "Provides free garden water and cuts muddy stormwater runoff",
+    "option3": "Eliminates sneaky 'vampire' standby electricity waste",
+    "option4": "Saves ~90% of the energy washing machines spend heating water",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Solar photovoltaic panel': generates clean renewable electricity without burning fossil fuels."
+  },
+  {
+    "question": "How is 'Rain barrel under downspout' best classified in environmental science?",
+    "option1": "Vital inland ecosystem",
+    "option2": "Reusable textile donation",
+    "option3": "Waste-reducing reusable item",
+    "option4": "Water-conservation tool",
+    "ans": 4,
+    "definition": "'Rain barrel under downspout' is a water-conservation tool: provides free garden water and cuts muddy stormwater runoff."
+  },
+  {
+    "question": "How do 'community gardens' help city neighborhoods?",
+    "option1": "They block sidewalks",
+    "option2": "They pave parks with concrete",
+    "option3": "They burn fallen leaves",
+    "option4": "Neighbors grow fresh veggies together, compost scraps, cool hot streets, and give bees green flower patches",
+    "ans": 4,
+    "definition": "Urban gardens turn empty lots into thriving green spaces for people and pollinators!"
+  },
+  {
+    "question": "How is 'Greasy cheese-soaked pizza box' best classified in environmental science?",
+    "option1": "Vital coastal ecosystem",
+    "option2": "Contaminated paper (keep grease out of recycling)",
+    "option3": "Renewable wind technology",
+    "option4": "Helpful soil decomposer",
+    "ans": 2,
+    "definition": "'Greasy cheese-soaked pizza box' is a contaminated paper (keep grease out of recycling): prevents food oil from spoiling clean recycled paper pulp."
+  },
+  {
+    "question": "Why is drinking tap water (or filtered tap water) from a reusable bottle greener than buying single-use plastic bottles?",
+    "option1": "Reusable bottles freeze water automatically",
+    "option2": "It avoids making, shipping, and throwing away mountains of plastic bottles",
+    "option3": "Bottled water has zero hydrogen",
+    "option4": "Plastic bottles cannot hold cold water",
+    "ans": 2,
+    "definition": "Every single-use bottle skipped saves oil, factory energy, and litter!"
+  },
+  {
+    "question": "How is 'Double-sided printing' best classified in environmental science?",
+    "option1": "Helpful soil decomposer",
+    "option2": "Compostable 'green' food scrap",
+    "option3": "Electronic waste (e-waste)",
+    "option4": "Paper-saving habit",
+    "ans": 4,
+    "definition": "'Double-sided printing' is a paper-saving habit: cuts classroom and office paper consumption roughly in half."
+  },
+  {
+    "question": "What is 'soil erosion' a big problem for BOTH farms and nearby streams?",
+    "option1": "Farms float away into oceans",
+    "option2": "Fish eat topsoil for breakfast",
+    "option3": "Farms lose rich fertile topsoil while washed-away mud clouds streams and smothers fish eggs and insect habitats",
+    "option4": "Mud turns rivers into diamonds",
+    "ans": 3,
+    "definition": "Cover crops, buffer strips of grass beside creeks, and no-till farming keep precious soil right where crops need it!"
+  },
+  {
+    "question": "How is 'Shade tree on sunny side' best classified in environmental science?",
+    "option1": "Smart garden watering method",
+    "option2": "Habitat-conservation structure",
+    "option3": "Helpful soil decomposer",
+    "option4": "Natural home cooling aid",
+    "ans": 4,
+    "definition": "'Shade tree on sunny side' is a natural home cooling aid: keeps rooms naturally cooler so air conditioners run less."
+  },
+  {
+    "question": "What is 'hydroelectric power'?",
+    "option1": "Boiling ocean salt in pots",
+    "option2": "Burning hydrogen balloons",
+    "option3": "Using steam from car radiators",
+    "option4": "Using rushing river water or water falling through dams to spin electric turbines",
+    "ans": 4,
+    "definition": "Water flowing downhill pushes turbine blades, generating steady renewable electricity."
+  },
+  {
+    "question": "How is 'Aluminum soda can' best classified in environmental science?",
+    "option1": "Endlessly recyclable metal",
+    "option2": "Renewable Earth-heat technology",
+    "option3": "Endlessly recyclable glass",
+    "option4": "Waste-reducing reusable item",
+    "ans": 1,
+    "definition": "'Aluminum soda can' is a endlessly recyclable metal: saves about 95% of the energy needed to make aluminum from new ore."
+  },
+  {
+    "question": "Why is 'glass' heavy to ship even though it recycles endlessly—and how can recycling locally help?",
+    "option1": "Glass grows heavier every year",
+    "option2": "Crushing and remelting glass near where it's collected saves long-haul truck fuel",
+    "option3": "Glass turns into lead",
+    "option4": "Glass melts in delivery trucks",
+    "ans": 2,
+    "definition": "Local bottle deposit return programs make glass washing and refilling super green!"
+  },
+  {
+    "question": "What do we call planting new trees to restore a forest that was cut down or burned?",
+    "option1": "Incineration",
+    "option2": "Reforestation",
+    "option3": "Erosion",
+    "option4": "Deforestation",
+    "ans": 2,
+    "definition": "Reforestation projects bring back wildlife habitats, shade streams, and pull carbon dioxide out of the air."
+  },
+  {
+    "question": "Which type of light bulb saves the most electricity and lasts many times longer than old glowing bulbs?",
+    "option1": "Wax candle",
+    "option2": "LED bulb",
+    "option3": "Incandescent filament bulb",
+    "option4": "Kerosene lantern",
+    "ans": 2,
+    "definition": "LED bulbs use up to 75-85% less energy than old incandescent bulbs because they make bright light without wasting energy as heat!"
+  },
+  {
+    "question": "How is 'Dry autumn leaves and twigs' best classified in environmental science?",
+    "option1": "Non-renewable fossil fuel",
+    "option2": "Special store drop-off film plastic",
+    "option3": "Natural home cooling aid",
+    "option4": "Compostable 'brown' yard material",
+    "ans": 4,
+    "definition": "'Dry autumn leaves and twigs' is a compostable 'brown' yard material: adds essential carbon 'browns' to balance moist kitchen scraps."
+  },
+  {
+    "question": "Why does 'Clear glass jam jar' matter for protecting the planet?",
+    "option1": "Reduces traffic congestion and city smog per passenger",
+    "option2": "Can be melted and remade endlessly without losing glass quality",
+    "option3": "Feeds native bees, butterflies, and songbirds with minimal watering",
+    "option4": "Prevents plastic bags from blowing into rivers and oceans",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Clear glass jam jar': can be melted and remade endlessly without losing glass quality."
+  },
+  {
+    "question": "Which gas released when burning coal, oil, and gasoline is the main driver of human-caused climate warming?",
+    "option1": "Helium",
+    "option2": "Oxygen",
+    "option3": "Carbon dioxide (CO2)",
+    "option4": "Argon",
+    "ans": 3,
+    "definition": "Trees and oceans absorb some CO2, but burning huge amounts of fossil fuels adds carbon dioxide faster than nature can soak it up."
+  },
+  {
+    "question": "What is a 'bottle deposit' (or container return) law used in several states and countries?",
+    "option1": "Paying taxes on reusable mugs",
+    "option2": "Burying bottles underground",
+    "option3": "Paying a small extra 5- or 10-cent deposit that you get right back when returning empty cans and bottles for recycling",
+    "option4": "Throwing cans into lakes",
+    "ans": 3,
+    "definition": "Places with bottle deposit laws achieve much higher recycling rates and far less roadside litter!"
+  },
+  {
+    "question": "How is 'Hydroelectric dam' best classified in environmental science?",
+    "option1": "Renewable water technology",
+    "option2": "Energy-saving home device",
+    "option3": "Smart garden watering method",
+    "option4": "Special store drop-off film plastic",
+    "ans": 1,
+    "definition": "'Hydroelectric dam' is a renewable water technology: generates reliable renewable power without smoke."
+  },
+  {
+    "question": "When is Earth Day celebrated around the world every year?",
+    "option1": "October 31",
+    "option2": "July 4",
+    "option3": "January 1",
+    "option4": "April 22",
+    "ans": 4,
+    "definition": "First celebrated on April 22, 1970, Earth Day inspires millions of kids and adults to plant trees, clean parks, and care for our planet!"
+  },
+  {
+    "question": "What causes 'acid rain'?",
+    "option1": "Sour lemons falling from planes",
+    "option2": "Ocean salt blowing into rain",
+    "option3": "Pollutant gases (sulfur dioxide and nitrogen oxides) from burning coal and fuel mixing with water vapor in clouds",
+    "option4": "Bees spilling nectar in clouds",
+    "ans": 3,
+    "definition": "Acid rain can harm forest soils, fish in lakes, and stone statues; power-plant scrubbers help prevent it!"
+  },
+  {
+    "question": "How do 'clean-up days' along beaches, rivers, and schoolyards help wildlife beyond making parks prettier?",
+    "option1": "Seagulls prefer empty plastic parks",
+    "option2": "Trash turns into sand faster in bags",
+    "option3": "Litter blocks earthquakes",
+    "option4": "Removing plastic wrappers, fishing line, and bottle caps prevents birds, turtles, and pets from swallowing or tangling in trash",
+    "ans": 4,
+    "definition": "Even picking up ten pieces of litter during a family walk makes your neighborhood watershed cleaner!"
+  },
+  {
+    "question": "How is 'Solar photovoltaic panel' best classified in environmental science?",
+    "option1": "Smart garden watering method",
+    "option2": "Recyclable paper fiber",
+    "option3": "Renewable solar technology",
+    "option4": "Renewable water technology",
+    "ans": 3,
+    "definition": "'Solar photovoltaic panel' is a renewable solar technology: generates clean renewable electricity without burning fossil fuels."
+  },
+  {
+    "question": "What is 'carbon sink'?",
+    "option1": "A black pencil sharpener",
+    "option2": "A coal-burning smokestack",
+    "option3": "Anything natural (like a forest, soil, peat bog, or ocean) that absorbs more carbon dioxide from the air than it releases",
+    "option4": "A kitchen sink made of charcoal",
+    "ans": 3,
+    "definition": "Protecting existing old-growth forests and peatlands keeps massive carbon sinks locked safely out of the sky!"
+  },
+  {
+    "question": "What is 'greenwashing'?",
+    "option1": "Washing green vegetables in a sink",
+    "option2": "Using rainwater on lawns",
+    "option3": "Painting trash cans green for Earth Day",
+    "option4": "When a company makes misleading claims to sound more eco-friendly than its product really is",
+    "ans": 4,
+    "definition": "Smart young eco-shoppers look past leafy labels and check real facts like refillability, durability, and real recycling symbols!"
+  },
+  {
+    "question": "How is 'Offshore wind turbine' best classified in environmental science?",
+    "option1": "Zero-emission transport",
+    "option2": "Renewable wind technology",
+    "option3": "Natural home cooling aid",
+    "option4": "Electronic waste (e-waste)",
+    "ans": 2,
+    "definition": "'Offshore wind turbine' is a renewable wind technology: produces zero-emission electricity for coastal cities."
+  },
+  {
+    "question": "What is 'wishcycling'?",
+    "option1": "Riding a bicycle uphill",
+    "option2": "Wishing for rain on Earth Day",
+    "option3": "Tossing non-recyclable items into the recycling bin hoping they might get recycled",
+    "option4": "Donating old bikes to friends",
+    "ans": 3,
+    "definition": "Wishcycling things like garden hoses, diapers, or tangled cords slows down workers and can send whole loads to the landfill!"
+  },
+  {
+    "question": "What is 'agroforestry'?",
+    "option1": "Chopping down all trees for corn",
+    "option2": "Planting concrete parking lots",
+    "option3": "Smart farming that grows food crops or pastures right alongside helpful shade and fruit trees",
+    "option4": "Growing fish inside trees",
+    "ans": 3,
+    "definition": "Trees in agroforestry shelter birds, block wind erosion, enrich soil, and store extra carbon!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Reusable stainless water bottle'?",
+    "option1": "Block blazing summer sun from hitting windows and roofs",
+    "option2": "Bring along on grocery and library trips",
+    "option3": "Refill daily with tap or filtered water",
+    "option4": "Rinse jar and lid, then place in glass recycling (or reuse for storage)",
+    "ans": 3,
+    "definition": "Key role or handling for 'Reusable stainless water bottle': refill daily with tap or filtered water."
+  },
+  {
+    "question": "Why does 'Aluminum soda can' matter for protecting the planet?",
+    "option1": "Creates zero air pollution while boosting fitness",
+    "option2": "Keeps stretchy plastic from jamming curbside sorting rollers",
+    "option3": "Saves about 95% of the energy needed to make aluminum from new ore",
+    "option4": "Prevents plastic bags from blowing into rivers and oceans",
+    "ans": 3,
+    "definition": "Key environmental impact of 'Aluminum soda can': saves about 95% of the energy needed to make aluminum from new ore."
+  },
+  {
+    "question": "Why does 'Reusable cloth tote bag' matter for protecting the planet?",
+    "option1": "Prevents food oil from spoiling clean recycled paper pulp",
+    "option2": "Finite fossil fuel that still adds greenhouse gases to the air",
+    "option3": "Prevents plastic bags from blowing into rivers and oceans",
+    "option4": "Saves ~90% of the energy washing machines spend heating water",
+    "ans": 3,
+    "definition": "Key environmental impact of 'Reusable cloth tote bag': prevents plastic bags from blowing into rivers and oceans."
+  },
+  {
+    "question": "Why does 'Geothermal power plant' matter for protecting the planet?",
+    "option1": "Saves gallons of clean heated water every single shower",
+    "option2": "Provides steady 24/7 renewable heat and electricity",
+    "option3": "Breaks down into rich humus instead of making landfill methane",
+    "option4": "Can be melted and remade endlessly without losing glass quality",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Geothermal power plant': provides steady 24/7 renewable heat and electricity."
+  },
+  {
+    "question": "Why is 'turning off the classroom projector, smartboard, and lights' when leaving for lunch or recess helpful?",
+    "option1": "Light switches rust if left on",
+    "option2": "Small electricity savings across dozens of classrooms every day add up to huge energy and emission reductions all school year",
+    "option3": "Electricity leaks onto desks",
+    "option4": "Projectors melt in empty rooms",
+    "ans": 2,
+    "definition": "Many schools even form student 'Green Teams' to remind classmates to power down, compost, and recycle right!"
+  },
+  {
+    "question": "How is 'Freshwater wetland marsh' best classified in environmental science?",
+    "option1": "Hazardous recyclable waste",
+    "option2": "Vital inland ecosystem",
+    "option3": "Endlessly recyclable metal",
+    "option4": "Renewable water technology",
+    "ans": 2,
+    "definition": "'Freshwater wetland marsh' is a vital inland ecosystem: protects towns from flooding and shelters frogs and herons."
+  },
+  {
+    "question": "Why does 'buying local, in-season food' (like apples from a nearby orchard in autumn) help the environment?",
+    "option1": "Imported food has no vitamins",
+    "option2": "Local apples grow without sunlight",
+    "option3": "Food travels much shorter distances with less truck or plane fuel and less refrigeration waste",
+    "option4": "Local farms use zero soil",
+    "ans": 3,
+    "definition": "Farmers' markets also cut down on heavy plastic shipping packaging!"
+  },
+  {
+    "question": "Why shouldn't greasy, cheese-stained pizza boxes go into regular paper recycling bins?",
+    "option1": "Grease makes recycling trucks slide",
+    "option2": "Cardboard melts in sunlight",
+    "option3": "Pizza boxes are made of metal",
+    "option4": "Oil and food grease soak into paper fibers and ruin the whole batch of recycled paper pulp",
+    "ans": 4,
+    "definition": "Tear off any clean top lid to recycle, and compost or trash the greasy bottom half!"
+  },
+  {
+    "question": "Why are 'wetlands' called 'nature's kidneys'?",
+    "option1": "They grow kidney beans only",
+    "option2": "They taste like ocean salt",
+    "option3": "They pump blood like hearts",
+    "option4": "Slow-moving marsh plants and microbes naturally filter mud, excess fertilizer, and pollutants out of water",
+    "ans": 4,
+    "definition": "Clean water flowing out of marshes helps keep downstream rivers and drinking reservoirs safe!"
+  },
+  {
+    "question": "Why does 'Public electric bus' matter for protecting the planet?",
+    "option1": "Produces zero-emission electricity for coastal cities",
+    "option2": "Keeps stretchy plastic from jamming curbside sorting rollers",
+    "option3": "Shelters baby reef fish and locks away 'blue carbon'",
+    "option4": "Reduces traffic congestion and city smog per passenger",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Public electric bus': reduces traffic congestion and city smog per passenger."
+  },
+  {
+    "question": "How is 'Overpass wildlife bridge' best classified in environmental science?",
+    "option1": "Habitat-conservation structure",
+    "option2": "Renewable Earth-heat technology",
+    "option3": "Refill-and-reuse system",
+    "option4": "Renewable wind technology",
+    "ans": 1,
+    "definition": "'Overpass wildlife bridge' is a habitat-conservation structure: reconnects broken habitats and prevents road collisions."
+  },
+  {
+    "question": "What does the 'ozone layer' high in Earth's stratosphere protect living things from?",
+    "option1": "Falling meteorites",
+    "option2": "Ocean tides",
+    "option3": "Loud thunderclaps",
+    "option4": "Harmful ultraviolet (UV) rays from the Sun",
+    "ans": 4,
+    "definition": "After countries worldwide banned ozone-harming CFC spray chemicals in the 1987 Montreal Protocol, the ozone layer began healing!"
+  },
+  {
+    "question": "What is 'energy efficiency' vs 'energy conservation'?",
+    "option1": "Efficiency means running faster; conservation means sleeping",
+    "option2": "Efficiency uses smarter technology (like an LED bulb) to do the same job with less energy; conservation changes habits (like turning lights off)",
+    "option3": "They apply only to bicycles",
+    "option4": "Both mean buying bigger motors",
+    "ans": 2,
+    "definition": "Pairing efficient appliances with smart everyday habits doubles our energy savings!"
+  },
+  {
+    "question": "Why is fixing a slowly dripping faucet actually important for saving water?",
+    "option1": "Dripping water turns rusty overnight",
+    "option2": "A steady drip wastes hundreds or thousands of gallons of water over a year",
+    "option3": "Drips attract lightning indoors",
+    "option4": "Faucets shrink if they drip",
+    "ans": 2,
+    "definition": "Even one drip per second adds up to over 3,000 gallons wasted in a single year!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Greasy cheese-soaked pizza box'?",
+    "option1": "Take to an certified e-waste drop-off or trade-in program",
+    "option2": "Tap underground volcanic steam and hot water",
+    "option3": "Tear off clean lid to recycle and compost/trash the greasy bottom",
+    "option4": "Digest damp veggie scraps inside a worm compost bin",
+    "ans": 3,
+    "definition": "Key role or handling for 'Greasy cheese-soaked pizza box': tear off clean lid to recycle and compost/trash the greasy bottom."
+  },
+  {
+    "question": "What is 'microfiber pollution' coming from washing synthetic fleece or polyester clothes?",
+    "option1": "Tiny invisible plastic threads shed in the washing machine and flow into rivers and oceans",
+    "option2": "Cotton shirts shrinking",
+    "option3": "Giant sweaters clogging pipes",
+    "option4": "Wool turning into metal",
+    "ans": 1,
+    "definition": "Washing synthetic clothes less often, using cold gentle cycles, and installing lint filters cut plastic microfiber shedding!"
+  },
+  {
+    "question": "What simple promise does celebrating Earth Day every day—not just April 22—stand for?",
+    "option1": "Using twice as much electricity",
+    "option2": "Never going outside in parks",
+    "option3": "Flying to another planet soon",
+    "option4": "Making small, caring choices with water, energy, trash, and wildlife all year long to protect our one home planet",
+    "ans": 4,
+    "definition": "Every kid's daily choices—turning off taps, picking up litter, biking, and recycling—add up to a healthier Earth!"
+  },
+  {
+    "question": "Why should you run a dishwasher or washing machine ONLY when it has a full load?",
+    "option1": "Empty machines make extra soap",
+    "option2": "Half loads break the door",
+    "option3": "Full loads use zero water",
+    "option4": "Each cycle uses nearly the same water and electricity whether half-empty or full, so full loads waste far less",
+    "ans": 4,
+    "definition": "Waiting for a full load saves both clean water and power-plant energy!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Rain barrel under downspout'?",
+    "option1": "Collect roof runoff during rainstorms",
+    "option2": "Mix air with steady spray to cut water volume",
+    "option3": "Drop at a dedicated battery recycling collection box",
+    "option4": "Place in a compost bin or yard-waste organics cart",
+    "ans": 1,
+    "definition": "Key role or handling for 'Rain barrel under downspout': collect roof runoff during rainstorms."
+  },
+  {
+    "question": "What is the key role or proper handling of 'LED light bulb'?",
+    "option1": "Drop at a dedicated battery recycling collection box",
+    "option2": "Replace old glowing filament bulbs in lamps",
+    "option3": "Carry dozens of riders on one zero-tailpipe-emission vehicle",
+    "option4": "Capture steady ocean breezes with spinning rotor blades",
+    "ans": 2,
+    "definition": "Key role or handling for 'LED light bulb': replace old glowing filament bulbs in lamps."
+  },
+  {
+    "question": "Why does 'Smart power strip' matter for protecting the planet?",
+    "option1": "Eliminates sneaky 'vampire' standby electricity waste",
+    "option2": "Produces zero-emission electricity for coastal cities",
+    "option3": "Cuts water lost to wind and evaporation compared to sprinklers",
+    "option4": "Prevents plastic bags from blowing into rivers and oceans",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Smart power strip': eliminates sneaky 'vampire' standby electricity waste."
+  },
+  {
+    "question": "Why is 'buying items with minimal packaging' (like loose apples instead of apples sealed in plastic trays) an example of REDUCE?",
+    "option1": "Stores throw loose apples away",
+    "option2": "You avoid creating packaging trash in the first place instead of having to recycle or bury it later",
+    "option3": "Apples taste sweeter without air",
+    "option4": "Plastic trays cost zero oil",
+    "ans": 2,
+    "definition": "Reducing packaging at the store is one of the easiest everyday eco-wins!"
+  },
+  {
+    "question": "What is 'noise pollution' in oceans and cities?",
+    "option1": "Loud human-made sounds from traffic, construction, or ship sonar that stress animals and block their calls",
+    "option2": "Crickets chirping at dusk",
+    "option3": "Leaves rustling in wind",
+    "option4": "Birds singing in spring",
+    "ans": 1,
+    "definition": "Quiet shipping speeds help whales hear each other across miles of ocean!"
+  },
+  {
+    "question": "Why do farmers and nature lovers plant native wildflowers along garden edges?",
+    "option1": "To feed native bees, butterflies, and hummingbirds that pollinate crops and wild plants",
+    "option2": "To keep rain away from soil",
+    "option3": "To turn grass bright purple",
+    "option4": "To scare away earthworms",
+    "ans": 1,
+    "definition": "Native plants need less watering and give pollinators the exact nectar and pollen they evolved alongside!"
+  },
+  {
+    "question": "Which everyday habit saves BOTH electricity AND water at the same time?",
+    "option1": "Boiling water on the stove all night",
+    "option2": "Running the dishwasher for one spoon",
+    "option3": "Taking shorter warm showers and washing full loads of laundry in cold water",
+    "option4": "Leaving bedroom lights on in the bath",
+    "ans": 3,
+    "definition": "Heating water takes lots of energy—so shorter showers and cold-water laundry save water and energy together!"
+  },
+  {
+    "question": "About how much of ALL the water on Earth is fresh water (not salty ocean water)?",
+    "option1": "About 97%",
+    "option2": "About 75%",
+    "option3": "About 50%",
+    "option4": "Only about 3%",
+    "ans": 4,
+    "definition": "97% of Earth's water is salty ocean water, and most of the 3% fresh water is locked in ice caps—leaving less than 1% easily accessible!"
+  },
+  {
+    "question": "What is 'biodiversity'?",
+    "option1": "Having only one kind of crop everywhere",
+    "option2": "Building tall skyscrapers",
+    "option3": "Counting rocks on a beach",
+    "option4": "The rich variety of all living plants, animals, fungi, and microbes in an ecosystem or on Earth",
+    "ans": 4,
+    "definition": "High biodiversity makes ecosystems stronger and healthier—like a team where every member plays an important job!"
+  },
+  {
+    "question": "What is 'sustainable' living or farming?",
+    "option1": "Living only underwater",
+    "option2": "Never planting anything again",
+    "option3": "Meeting our needs today in a way that leaves healthy resources, soil, and clean water for future generations",
+    "option4": "Using up every resource as fast as possible",
+    "ans": 3,
+    "definition": "Sustainability balances using nature wisely while giving forests, fish, and soils time to renew!"
+  },
+  {
+    "question": "Why does 'Mangrove coastal forest' matter for protecting the planet?",
+    "option1": "Shelters baby reef fish and locks away 'blue carbon'",
+    "option2": "Prevents bad odors and stops rats or raccoons digging in yard piles",
+    "option3": "Produces dark, nutrient-packed castings that help gardens thrive",
+    "option4": "Provides steady 24/7 renewable heat and electricity",
+    "ans": 1,
+    "definition": "Key environmental impact of 'Mangrove coastal forest': shelters baby reef fish and locks away 'blue carbon'."
+  },
+  {
+    "question": "Why is 'leaving some fallen leaves' in a corner of the yard great for fireflies and butterflies?",
+    "option1": "Worms turn leaves into metal",
+    "option2": "Fireflies eat plastic trash bags",
+    "option3": "Many butterfly chrysalises and firefly larvae spend winter tucked safely under cozy fallen leaves",
+    "option4": "Leaves hide underground dinosaurs",
+    "ans": 3,
+    "definition": "Raking leaves straight off paths onto flower beds protects next summer's pollinators!"
+  },
+  {
+    "question": "Why is 'mulching' wood chips or dry leaves around garden plants helpful for water conservation?",
+    "option1": "Mulch keeps rain from reaching roots",
+    "option2": "Mulch shades soil to lock in moisture, stops weeds, and breaks down into rich compost",
+    "option3": "Mulch turns plants into plastic",
+    "option4": "Mulch boils groundwater",
+    "ans": 2,
+    "definition": "A layer of natural bark mulch keeps roots cool and cuts garden watering needs dramatically!"
+  },
+  {
+    "question": "What happens when paper is recycled at a paper mill?",
+    "option1": "Old paper is soaked in gasoline",
+    "option2": "Old paper is shredded, mixed with water into mushy pulp, cleaned of ink, and pressed into fresh sheets",
+    "option3": "Old paper is painted white",
+    "option4": "Old paper is burned into ash and glued",
+    "ans": 2,
+    "definition": "Recycling one ton of paper saves thousands of gallons of water and dozens of mature trees!"
+  },
+  {
+    "question": "Why is 'clean drinking water' considered one of Earth's most precious limited resources?",
+    "option1": "People drink only glacier ice",
+    "option2": "Oceans are shrinking into sand",
+    "option3": "Rain stops forever every decade",
+    "option4": "Less than 1% of Earth's total water is unfrozen, accessible fresh water shared by billions of people, farms, and wild ecosystems",
+    "ans": 4,
+    "definition": "Saving water, preventing pollution, and protecting watersheds ensure clean water stays plentiful for everyone!"
+  },
+  {
+    "question": "What is the key role or proper handling of 'Smart power strip'?",
+    "option1": "Pedal human-powered two wheels for short trips",
+    "option2": "Release slow drops right next to plant roots",
+    "option3": "Filter salty shoreline mud and buffer storm waves",
+    "option4": "Cut power completely to idle TVs, speakers, and chargers",
+    "ans": 4,
+    "definition": "Key role or handling for 'Smart power strip': cut power completely to idle tvs, speakers, and chargers."
+  },
+  {
+    "question": "What does 'FSC-certified' wood or paper on notebooks and pencils tell shoppers?",
+    "option1": "The paper or wood came from responsibly managed forests where trees are replanted and wildlife is protected",
+    "option2": "The notebook contains zero trees",
+    "option3": "The paper was flown on spaceships",
+    "option4": "The pencils were carved from marble",
+    "ans": 1,
+    "definition": "Looking for recycled-content or FSC logos helps protect ancient forests!"
+  },
+  {
+    "question": "What is 'polystyrene foam' (often called Styrofoam) especially bad for in nature?",
+    "option1": "It sinks straight into Earth's core",
+    "option2": "It turns dirt into gold",
+    "option3": "It dissolves into clean sugar",
+    "option4": "It breaks into lightweight static-cling crumbs that blow into waterways, never biodegrade, and look like food to fish and birds",
+    "ans": 4,
+    "definition": "Avoiding foam takeout cups and packing peanuts keeps pesky plastic crumbs out of parks and beaches!"
+  },
+  {
+    "question": "What is a 'marine protected area' (like an underwater national park)?",
+    "option1": "An oil tanker lane",
+    "option2": "A swimming pool with lifeguards",
+    "option3": "A desert sand park",
+    "option4": "An ocean zone where fishing, drilling, and dumping are limited so coral reefs, kelp forests, and fish populations can recover",
+    "ans": 4,
+    "definition": "Protected ocean parks help fish grow bigger and spill healthy populations out into nearby waters too!"
+  },
+  {
+    "question": "Why does 'Freshwater wetland marsh' matter for protecting the planet?",
+    "option1": "Saves about 95% of the energy needed to make aluminum from new ore",
+    "option2": "Keeps rooms naturally cooler so air conditioners run less",
+    "option3": "Prevents food oil from spoiling clean recycled paper pulp",
+    "option4": "Protects towns from flooding and shelters frogs and herons",
+    "ans": 4,
+    "definition": "Key environmental impact of 'Freshwater wetland marsh': protects towns from flooding and shelters frogs and herons."
+  },
+  {
+    "question": "How is 'Geothermal power plant' best classified in environmental science?",
+    "option1": "Backyard compost exclusion",
+    "option2": "Vital inland ecosystem",
+    "option3": "Energy-saving home device",
+    "option4": "Renewable Earth-heat technology",
+    "ans": 4,
+    "definition": "'Geothermal power plant' is a renewable earth-heat technology: provides steady 24/7 renewable heat and electricity."
+  },
+  {
+    "question": "What is the key role or proper handling of 'Leftover meat & dairy bones'?",
+    "option1": "Return empty bottles to stores to be washed and refilled",
+    "option2": "Wash everyday clothes in cold water instead of hot",
+    "option3": "Keep out of backyard compost bins (place in municipal organics or trash)",
+    "option4": "Collect roof runoff during rainstorms",
+    "ans": 3,
+    "definition": "Key role or handling for 'Leftover meat & dairy bones': keep out of backyard compost bins (place in municipal organics or trash)."
+  },
+  {
+    "question": "Which of the Three Rs—Reduce, Reuse, or Recycle—helps the planet the MOST when done first?",
+    "option1": "Recycle",
+    "option2": "Reduce (using less in the first place)",
+    "option3": "Burn",
+    "option4": "Throw away",
+    "ans": 2,
+    "definition": "Preventing waste before it's even made saves the most energy, water, and raw materials—no sorting or factory melting needed!"
+  },
+  {
+    "question": "Why does 'Double-sided printing' matter for protecting the planet?",
+    "option1": "Saves gallons of clean heated water every single shower",
+    "option2": "Cuts classroom and office paper consumption roughly in half",
+    "option3": "Protects towns from flooding and shelters frogs and herons",
+    "option4": "Finite fossil fuel that still adds greenhouse gases to the air",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Double-sided printing': cuts classroom and office paper consumption roughly in half."
+  },
+  {
+    "question": "What is 'deforestation'?",
+    "option1": "Clearing or cutting down large areas of forest for farms, timber, or cities without replanting",
+    "option2": "Raking fallen autumn leaves",
+    "option3": "Planting baby oak saplings in parks",
+    "option4": "Trimming backyard rosebushes",
+    "ans": 1,
+    "definition": "Forests absorb carbon dioxide, anchor topsoil, and shelter over half of land wildlife—so protecting and replanting them is vital!"
+  },
+  {
+    "question": "Why should plastic six-pack rings (if any are still used) be snipped before tossing, or avoided altogether?",
+    "option1": "Snipped rings turn into fertilizer",
+    "option2": "Fish eat cut rings safely",
+    "option3": "Plastic rings attract lightning",
+    "option4": "Uncut plastic rings can get tangled around birds, turtles, and marine animals",
+    "ans": 4,
+    "definition": "Even better: choose cardboard carriers or reusable cans/bottles with zero plastic rings!"
+  },
+  {
+    "question": "How do some modern landfills capture 'landfill gas' (methane) instead of letting it pollute the sky?",
+    "option1": "They pump methane into swimming pools",
+    "option2": "Pipes buried in the trash collect rising methane and burn it cleanly to generate electricity",
+    "option3": "They paint trash white",
+    "option4": "They freeze methane into snow",
+    "ans": 2,
+    "definition": "Capturing landfill methane turns a potent greenhouse gas into useful energy—while composting food keeps methane from forming at all!"
+  },
+  {
+    "question": "What is 'urban heat island effect' and how do city trees fight it?",
+    "option1": "Cities float on volcanic magma",
+    "option2": "Dark asphalt roads and roofs trap summer heat making cities hotter; leafy street trees give cool shade and release cooling moisture",
+    "option3": "Streetlights heat oceans",
+    "option4": "Trees freeze sidewalks into ice",
+    "ans": 2,
+    "definition": "Planting shade trees and light-colored 'cool roofs' keeps city neighborhoods safer and lowers air-conditioning energy!"
+  },
+  {
+    "question": "What is the #1 biggest threat pushing many wild animals toward becoming endangered today?",
+    "option1": "Habitat loss (shrinking or broken-up wild homes)",
+    "option2": "Too many rainbows",
+    "option3": "Animals forgetting how to swim",
+    "option4": "Winter snow being too cold",
+    "ans": 1,
+    "definition": "As forests, wetlands, and prairies are paved or cleared, animals lose places to find food, shelter, and raise babies."
+  },
+  {
+    "question": "Why does 'Rain barrel under downspout' matter for protecting the planet?",
+    "option1": "Saves about 95% of the energy needed to make aluminum from new ore",
+    "option2": "Provides free garden water and cuts muddy stormwater runoff",
+    "option3": "Breaks down into rich humus instead of making landfill methane",
+    "option4": "Saves trees, water, and landfill space while turning into new boxes",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Rain barrel under downspout': provides free garden water and cuts muddy stormwater runoff."
+  },
+  {
+    "question": "Which renewable energy uses photovoltaic panels on roofs or in sunny deserts to turn sunlight straight into electricity?",
+    "option1": "Tidal energy",
+    "option2": "Solar energy",
+    "option3": "Coal energy",
+    "option4": "Geothermal energy",
+    "ans": 2,
+    "definition": "Solar panels convert sunshine directly into clean electric current with no moving parts or smoke!"
+  },
+  {
+    "question": "How do 'riparian buffer strips'—rows of native trees and shrubs planted along riverbanks—protect clean water?",
+    "option1": "They freeze fish solid",
+    "option2": "They turn streams into highways",
+    "option3": "They dam rivers dry",
+    "option4": "Their roots lock riverbanks in place while catching muddy fertilizer runoff before it reaches the stream",
+    "ans": 4,
+    "definition": "Shady riverbank trees also keep stream water cool and oxygen-rich for trout and salmon!"
+  },
+  {
+    "question": "Why does 'Shade tree on sunny side' matter for protecting the planet?",
+    "option1": "Produces dark, nutrient-packed castings that help gardens thrive",
+    "option2": "Keeps rooms naturally cooler so air conditioners run less",
+    "option3": "Creates zero air pollution while boosting fitness",
+    "option4": "True reuse loop saving even more energy than melting glass",
+    "ans": 2,
+    "definition": "Key environmental impact of 'Shade tree on sunny side': keeps rooms naturally cooler so air conditioners run less."
+  }
+]
