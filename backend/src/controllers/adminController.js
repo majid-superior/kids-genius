@@ -51,6 +51,7 @@ export const getAdminAnalytics = async (_req, res, next) => {
       mauVisitorGroups,
       allTimeVisitorGroups,
       allTimeVisitsAgg,
+      recentVisitorsRaw,
       leaderboardData,
     ] = await Promise.all([
       prisma.user.count({ where: { role: "USER" } }),
@@ -119,6 +120,13 @@ export const getAdminAnalytics = async (_req, res, next) => {
       }),
       prisma.dailyVisitor.aggregate({
         _sum: { pageViews: true },
+      }),
+      prisma.dailyVisitor.findMany({
+        orderBy: { lastSeenAt: "desc" },
+        take: 30,
+        include: {
+          user: { select: { name: true, email: true } },
+        },
       }),
       buildLeaderboard(),
     ]);
@@ -302,6 +310,24 @@ export const getAdminAnalytics = async (_req, res, next) => {
       createdAt: item.createdAt,
     }));
 
+    const recentVisitors = recentVisitorsRaw.map((row) => {
+      const cleanId = String(row.visitorId || "").replace(/[^a-zA-Z0-9]/g, "");
+      const visitorTag = cleanId ? cleanId.slice(-6).toUpperCase() : "GUEST";
+      return {
+        id: row.id,
+        visitDate: row.visitDate,
+        visitorTag,
+        isGuest: !row.userEmail,
+        userName: row.user?.name || row.userEmail || `Guest #${visitorTag}`,
+        userEmail: row.userEmail,
+        pageViews: row.pageViews || 0,
+        quizzesDone: row.quizzesDone || 0,
+        lastPath: row.lastPath || "/",
+        firstSeenAt: row.firstSeenAt,
+        lastSeenAt: row.lastSeenAt,
+      };
+    });
+
     const wau = wauVisitorSet.size;
     const mau = mauVisitorGroups.length;
     const totalUniqueVisitors = allTimeVisitorGroups.length;
@@ -342,6 +368,7 @@ export const getAdminAnalytics = async (_req, res, next) => {
         dailyActivity,
         scoreDistribution,
         recentAttempts,
+        recentVisitors,
       },
     });
   } catch (error) {

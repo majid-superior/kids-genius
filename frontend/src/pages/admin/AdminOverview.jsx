@@ -6,6 +6,7 @@ const AdminOverview = () => {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [visitorFilter, setVisitorFilter] = useState("all");
 
   const loadAnalytics = useCallback(async (signal) => {
     setLoading(true);
@@ -65,6 +66,14 @@ const AdminOverview = () => {
   const dailyActivity = data?.dailyActivity || [];
   const scoreDistribution = data?.scoreDistribution || [];
   const recentAttempts = data?.recentAttempts || [];
+  const recentVisitors = data?.recentVisitors || [];
+  const visitorAnalyticsAvailable = kpis.todayDAU !== undefined;
+
+  const filteredVisitors = recentVisitors.filter((v) => {
+    if (visitorFilter === "registered") return !v.isGuest;
+    if (visitorFilter === "guest") return v.isGuest;
+    return true;
+  });
 
   const maxDailyMetric = Math.max(
     1,
@@ -77,11 +86,46 @@ const AdminOverview = () => {
 
   return (
     <div className="space-y-6">
+      {/* Outdated Backend Warning */}
+      {!visitorAnalyticsAvailable && (
+        <div
+          role="alert"
+          className="rounded-2xl bg-amber-50 border-2 border-amber-400 p-4 text-amber-950"
+        >
+          <p className="font-bold text-base">
+            ⚠️ Visitor &amp; Guest Analytics API is not deployed on the backend
+            server yet
+          </p>
+          <p className="text-sm mt-1">
+            The frontend is ready, but the connected API server is still running
+            an older build without <code>/api/analytics/visit</code> and the{" "}
+            <code>DailyVisitor</code> database migration. Redeploy the backend
+            service on Railway so all registered and guest visits are recorded
+            and displayed here.
+          </p>
+        </div>
+      )}
+
       {/* Live Visitor & DAU KPI Cards */}
       <section aria-label="Visitor and active user metrics">
-        <h2 className="text-lg font-bold text-gray-800 mb-3">
-          📈 Visitor &amp; Active User Analytics (UTC)
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <h2 className="text-lg font-bold text-gray-800">
+              📈 Visitor &amp; Active User Analytics (UTC)
+            </h2>
+            <p className="text-xs text-gray-600">
+              Monitors all registered users and anonymous guest visitors across
+              the site (Admin account &amp; <code>/admin</code> pages excluded).
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => loadAnalytics()}
+            className="px-4 py-1.5 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-800 text-sm font-bold cursor-pointer"
+          >
+            🔄 Refresh
+          </button>
+        </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
           <div className="bg-white rounded-2xl shadow border-2 border-emerald-200 p-4">
             <p className="text-sm font-semibold text-gray-500">
@@ -202,6 +246,143 @@ const AdminOverview = () => {
             </p>
           </div>
         </div>
+      </section>
+
+      {/* All Site Visitors Monitor (Signed-In & Guest) */}
+      <section className="bg-white rounded-2xl shadow border border-gray-200 p-6">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+          <div>
+            <h2
+              id="admin-visitors-heading"
+              className="text-xl font-bold text-gray-900"
+            >
+              👀 Recent Site Visitors ({filteredVisitors.length})
+            </h2>
+            <p className="text-sm text-gray-600">
+              All recent learner traffic — both registered accounts and
+              unregistered guest visitors.
+            </p>
+          </div>
+          <div
+            role="group"
+            aria-label="Filter visitors by account type"
+            className="inline-flex rounded-xl bg-gray-100 p-1 self-start sm:self-auto"
+          >
+            {[
+              { id: "all", label: `All (${recentVisitors.length})` },
+              {
+                id: "registered",
+                label: `Signed-In (${recentVisitors.filter((v) => !v.isGuest).length})`,
+              },
+              {
+                id: "guest",
+                label: `Guests (${recentVisitors.filter((v) => v.isGuest).length})`,
+              },
+            ].map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                aria-pressed={visitorFilter === tab.id}
+                onClick={() => setVisitorFilter(tab.id)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                  visitorFilter === tab.id
+                    ? "bg-white text-gray-900 shadow-sm"
+                    : "text-gray-600 hover:text-gray-900"
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {filteredVisitors.length === 0 ? (
+          <p className="text-gray-600 py-8 text-center text-sm">
+            {visitorAnalyticsAvailable
+              ? "No matching site visits recorded yet. Open the app in a Guest/Incognito browser or sign in as a User to see live traffic appear here."
+              : "Waiting for backend deployment to start collecting site visitor data."}
+          </p>
+        ) : (
+          <div
+            tabIndex={0}
+            role="region"
+            aria-labelledby="admin-visitors-heading"
+            className="overflow-x-auto"
+          >
+            <table className="w-full text-left border-collapse">
+              <thead>
+                <tr className="border-b-2 border-gray-200 text-sm text-gray-700">
+                  <th scope="col" className="py-2.5 px-3 font-bold">
+                    Visitor
+                  </th>
+                  <th scope="col" className="py-2.5 px-3 font-bold">
+                    Type
+                  </th>
+                  <th scope="col" className="py-2.5 px-3 font-bold">
+                    Date (UTC)
+                  </th>
+                  <th scope="col" className="py-2.5 px-3 font-bold">
+                    Page Views
+                  </th>
+                  <th scope="col" className="py-2.5 px-3 font-bold">
+                    Quizzes
+                  </th>
+                  <th scope="col" className="py-2.5 px-3 font-bold">
+                    Last Page
+                  </th>
+                  <th scope="col" className="py-2.5 px-3 font-bold">
+                    Last Seen
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {filteredVisitors.map((v) => (
+                  <tr
+                    key={v.id}
+                    className="border-b border-gray-100 hover:bg-gray-50 text-sm"
+                  >
+                    <td className="py-3 px-3">
+                      <p className="font-bold text-gray-900">{v.userName}</p>
+                      <p className="text-xs text-gray-500">
+                        {v.isGuest
+                          ? `Anonymous browser · ID #${v.visitorTag}`
+                          : v.userEmail}
+                      </p>
+                    </td>
+                    <td className="py-3 px-3">
+                      <span
+                        className={`inline-block text-xs font-bold px-2.5 py-0.5 rounded-full ${
+                          v.isGuest
+                            ? "bg-amber-100 text-amber-900"
+                            : "bg-emerald-100 text-emerald-900"
+                        }`}
+                      >
+                        {v.isGuest ? "Guest" : "Signed-In"}
+                      </span>
+                    </td>
+                    <td className="py-3 px-3 font-mono text-xs text-gray-700">
+                      {v.visitDate}
+                    </td>
+                    <td className="py-3 px-3 font-bold text-blue-700">
+                      {v.pageViews}
+                    </td>
+                    <td className="py-3 px-3 font-semibold text-gray-800">
+                      {v.quizzesDone}
+                    </td>
+                    <td className="py-3 px-3">
+                      <code className="text-xs bg-gray-100 text-gray-800 px-2 py-0.5 rounded">
+                        {v.lastPath || "/"}
+                      </code>
+                    </td>
+                    <td className="py-3 px-3 text-xs text-gray-600">
+                      {new Date(v.lastSeenAt).toLocaleString()}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
       </section>
 
       {/* Analytics Row: 7-Day DAU + Quiz Activity & Score Distribution */}

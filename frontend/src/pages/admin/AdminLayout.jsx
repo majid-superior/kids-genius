@@ -27,11 +27,11 @@ const AdminLayout = () => {
               {user?.email})
             </p>
           </div>
-          <div className="bg-white/15 rounded-2xl px-4 py-3 text-sm text-blue-50 max-w-xs">
+          {/* <div className="bg-white/15 rounded-2xl px-4 py-3 text-sm text-blue-50 max-w-xs">
             Soft-Delete Policy Active: Users, Topics, and Questions are toggled{" "}
             <strong className="text-white">Active / Deactive</strong>—nothing is
             permanently deleted.
-          </div>
+          </div> */}
         </div>
 
         <nav

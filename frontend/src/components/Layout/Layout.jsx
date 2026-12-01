@@ -3,21 +3,31 @@ import { Outlet, useLocation } from "react-router-dom";
 import Navigation from "../Navigation/Navigation";
 import Logo from "../Logo/Logo";
 import { trackVisitApi } from "../../services/api";
+import { useAuth } from "../../context/authContextStore";
 
 const Layout = () => {
   const location = useLocation();
-  const lastTrackedPathRef = useRef("");
+  const { user, loading: authLoading } = useAuth();
+  const lastTrackedKeyRef = useRef("");
 
   useEffect(() => {
+    if (authLoading) return;
+    if (user?.role === "ADMIN") return;
+
     const path = location.pathname || "/";
     if (path === "/admin" || path.startsWith("/admin/")) return;
-    if (lastTrackedPathRef.current === path) return;
-    lastTrackedPathRef.current = path;
+
+    const trackingKey = `${path}::${user?.email || "guest"}`;
+    if (lastTrackedKeyRef.current === trackingKey) return;
+    lastTrackedKeyRef.current = trackingKey;
 
     trackVisitApi({ path }).catch(() => {
-      // Non-blocking background visit tracking
+      // Allow retry if a transient network/cold-start error occurred
+      if (lastTrackedKeyRef.current === trackingKey) {
+        lastTrackedKeyRef.current = "";
+      }
     });
-  }, [location.pathname]);
+  }, [location.pathname, user?.email, user?.role, authLoading]);
 
   return (
     <div>

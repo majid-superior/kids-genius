@@ -404,15 +404,38 @@ export const syncGuestProgress = async (req, res, next) => {
     }
 
     // 3. Link anonymous DailyVisitor rows for this browser to the user account
-    await prisma.dailyVisitor.updateMany({
-      where: {
-        visitorId,
-        userEmail: null,
-      },
-      data: {
-        userEmail: req.user.email,
-      },
-    });
+    //    and ensure today's signed-in DailyVisitor row exists
+    const todayKey = getUtcDateKey();
+    await Promise.all([
+      prisma.dailyVisitor.updateMany({
+        where: {
+          visitorId,
+          userEmail: null,
+        },
+        data: {
+          userEmail: req.user.email,
+        },
+      }),
+      prisma.dailyVisitor.upsert({
+        where: {
+          visitDate_visitorId: {
+            visitDate: todayKey,
+            visitorId,
+          },
+        },
+        create: {
+          visitDate: todayKey,
+          visitorId,
+          userEmail: req.user.email,
+          pageViews: 1,
+          quizzesDone: 0,
+          lastPath: "/dashboard",
+        },
+        update: {
+          userEmail: req.user.email,
+        },
+      }),
+    ]);
 
     // 4. Recompute leaderboard rank
     const { entries, byEmail } = await buildLeaderboard();
