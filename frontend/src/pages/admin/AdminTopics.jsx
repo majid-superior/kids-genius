@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
+import { ArrowPathIcon, PlusIcon } from "@heroicons/react/24/solid";
 import {
   fetchAdminCategories,
   createAdminCategory,
@@ -109,7 +110,9 @@ const AdminTopics = () => {
       setBanner({
         type: "success",
         text: `Topic "${topic.name}" is now ${
-          updated.isActive ? "Active (visible to learners)" : "Deactivated (hidden from quizzes)"
+          updated.isActive
+            ? "Active (visible to learners)"
+            : "Deactivated (hidden from quizzes)"
         }.`,
       });
     } catch (err) {
@@ -121,13 +124,13 @@ const AdminTopics = () => {
   };
 
   return (
-    <section className="bg-white rounded-2xl shadow border border-gray-200 p-6 space-y-5">
+    <section className="kg-clay-card p-6 space-y-5">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-gray-900">
+          <h2 className="font-display text-2xl font-black text-slate-900">
             Quiz Topics ({topics.length})
           </h2>
-          <p className="text-sm text-gray-600">
+          <p className="text-sm text-slate-600">
             Add or update quiz categories. Deleting works strictly as{" "}
             <strong>Active / Deactive</strong> so historical data is never lost.
           </p>
@@ -136,19 +139,20 @@ const AdminTopics = () => {
         <button
           type="button"
           onClick={openAddModal}
-          className="px-5 py-3 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-black font-bold text-base shadow cursor-pointer"
+          className="kg-btn-cta min-h-12 px-5 py-2.5 text-base shrink-0"
         >
-          + Add Quiz Topic
+          <PlusIcon className="h-5 w-5" aria-hidden="true" />
+          <span>Add Quiz Topic</span>
         </button>
       </div>
 
       {banner.text && (
         <div
           role="status"
-          className={`rounded-xl px-4 py-3 font-semibold border ${
+          className={`rounded-xl px-4 py-3 font-bold border-2 ${
             banner.type === "success"
-              ? "bg-green-50 border-green-300 text-green-800"
-              : "bg-red-50 border-red-300 text-red-700"
+              ? "bg-emerald-50 border-emerald-300 text-emerald-900"
+              : "bg-rose-50 border-rose-300 text-rose-800"
           }`}
         >
           {banner.text}
@@ -158,19 +162,20 @@ const AdminTopics = () => {
       {loading ? (
         <div className="py-12 flex flex-col items-center">
           <progress aria-label="Loading topics" className="loading-spinner mb-3" />
-          <p className="text-lg font-semibold text-gray-700">
+          <p className="font-display text-lg font-bold text-slate-700">
             Loading quiz topics...
           </p>
         </div>
       ) : error ? (
         <div className="py-8 text-center">
-          <p className="text-red-600 font-bold text-lg mb-3">{error}</p>
+          <p className="text-rose-700 font-bold text-lg mb-4">{error}</p>
           <button
             type="button"
             onClick={() => loadTopics()}
-            className="px-6 py-2.5 rounded-xl bg-yellow-400 text-black font-bold cursor-pointer"
+            className="kg-btn-cta min-h-11 px-6 py-2.5 text-base"
           >
-            Try Again
+            <ArrowPathIcon className="h-4 w-4" aria-hidden="true" />
+            <span>Try Again</span>
           </button>
         </div>
       ) : (
@@ -180,37 +185,40 @@ const AdminTopics = () => {
               key={topic.id}
               className={`rounded-2xl border-2 p-5 flex flex-col justify-between transition ${
                 topic.isActive
-                  ? "border-blue-200 bg-blue-50/40"
-                  : "border-gray-300 bg-gray-100 opacity-85"
+                  ? "border-indigo-200 bg-[#F8FAFF]"
+                  : "border-slate-300 bg-slate-100 opacity-85"
               }`}
             >
               <div>
                 <div className="flex items-start justify-between gap-2 mb-2">
                   <div className="flex items-center gap-3">
-                    <span className="text-4xl" aria-hidden="true">
+                    <span
+                      aria-hidden="true"
+                      className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-white border border-indigo-100 text-3xl shadow-xs"
+                    >
                       {topic.icon || "📚"}
                     </span>
                     <div>
-                      <h3 className="text-xl font-bold text-gray-900">
+                      <h3 className="font-display text-xl font-extrabold text-slate-900">
                         {topic.name}
                       </h3>
-                      <p className="text-xs font-mono text-gray-500">
+                      <p className="text-xs font-mono text-slate-500">
                         /{topic.slug}
                       </p>
                     </div>
                   </div>
                   <span
-                    className={`text-xs font-bold px-2.5 py-1 rounded-full ${
+                    className={`text-xs font-extrabold px-2.5 py-1 rounded-full border ${
                       topic.isActive
-                        ? "bg-green-100 text-green-800"
-                        : "bg-red-100 text-red-800"
+                        ? "bg-emerald-50 text-emerald-800 border-emerald-200"
+                        : "bg-rose-50 text-rose-800 border-rose-200"
                     }`}
                   >
                     {topic.isActive ? "Active" : "Deactivated"}
                   </span>
                 </div>
 
-                <div className="flex justify-between text-sm text-gray-700 mt-4 pt-3 border-t border-gray-200">
+                <div className="flex justify-between text-sm text-slate-700 mt-4 pt-3 border-t border-indigo-100">
                   <span>
                     Questions: <strong>{topic.activeQuestions}</strong>/
                     {topic.totalQuestions} active
@@ -225,17 +233,17 @@ const AdminTopics = () => {
                 <button
                   type="button"
                   onClick={() => openEditModal(topic)}
-                  className="flex-1 py-2 px-3 rounded-xl bg-white hover:bg-gray-50 border border-gray-300 text-gray-900 font-semibold text-sm cursor-pointer"
+                  className="flex-1 py-2 px-3 rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 text-slate-900 font-bold text-sm transition cursor-pointer"
                 >
                   Edit Topic
                 </button>
                 <button
                   type="button"
                   onClick={() => handleToggleStatus(topic)}
-                  className={`flex-1 py-2 px-3 rounded-xl font-semibold text-sm cursor-pointer ${
+                  className={`flex-1 py-2 px-3 rounded-xl font-bold text-sm transition cursor-pointer ${
                     topic.isActive
-                      ? "bg-red-100 hover:bg-red-200 text-red-800"
-                      : "bg-green-600 hover:bg-green-700 text-white"
+                      ? "bg-rose-100 hover:bg-rose-200 text-rose-800"
+                      : "bg-emerald-600 hover:bg-emerald-700 text-white"
                   }`}
                 >
                   {topic.isActive ? "Deactivate" : "Activate"}
@@ -255,9 +263,9 @@ const AdminTopics = () => {
           <div>
             <label
               htmlFor="topic-name"
-              className="block text-sm font-semibold text-gray-800 mb-1"
+              className="block font-display text-sm font-extrabold text-slate-800 mb-1"
             >
-              Topic Name <span aria-hidden="true">*</span>
+              Topic Name <span className="text-rose-600" aria-hidden="true">*</span>
             </label>
             <input
               id="topic-name"
@@ -270,18 +278,18 @@ const AdminTopics = () => {
               placeholder="e.g., Space & Planets"
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="form-control w-full rounded-xl border-2 border-gray-400 px-3.5 py-2.5 text-gray-900"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 text-slate-900"
             />
           </div>
 
           <div>
             <label
               htmlFor="topic-slug"
-              className="block text-sm font-semibold text-gray-800 mb-0.5"
+              className="block font-display text-sm font-extrabold text-slate-800 mb-0.5"
             >
               URL Slug (optional)
             </label>
-            <span className="block text-xs text-gray-500 mb-1">
+            <span className="block text-xs text-slate-500 mb-1">
               Leave blank to generate automatically from the topic name.
             </span>
             <input
@@ -292,14 +300,14 @@ const AdminTopics = () => {
               placeholder="e.g., space-planets"
               value={slug}
               onChange={(e) => setSlug(e.target.value)}
-              className="form-control w-full rounded-xl border-2 border-gray-300 px-3.5 py-2.5 text-gray-900"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 text-slate-900"
             />
           </div>
 
           <div>
             <label
               htmlFor="topic-icon"
-              className="block text-sm font-semibold text-gray-800 mb-1"
+              className="block font-display text-sm font-extrabold text-slate-800 mb-1"
             >
               Topic Emoji / Icon
             </label>
@@ -309,10 +317,10 @@ const AdminTopics = () => {
                   key={em}
                   type="button"
                   onClick={() => setIcon(em)}
-                  className={`text-2xl p-1.5 rounded-lg border cursor-pointer ${
+                  className={`text-2xl p-1.5 rounded-xl border-2 transition cursor-pointer ${
                     icon === em
-                      ? "border-blue-600 bg-blue-50"
-                      : "border-gray-200 hover:bg-gray-100"
+                      ? "border-indigo-600 bg-indigo-50"
+                      : "border-slate-200 hover:bg-slate-100"
                   }`}
                 >
                   {em}
@@ -326,7 +334,7 @@ const AdminTopics = () => {
               maxLength={8}
               value={icon}
               onChange={(e) => setIcon(e.target.value)}
-              className="form-control w-28 rounded-xl border-2 border-gray-400 px-3 py-2 text-2xl text-center"
+              className="form-control w-28 rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3 py-2 text-2xl text-center"
             />
           </div>
 
@@ -334,14 +342,14 @@ const AdminTopics = () => {
             <button
               type="button"
               onClick={() => setModalOpen(false)}
-              className="px-4 py-2.5 rounded-xl bg-gray-200 hover:bg-gray-300 text-gray-900 font-semibold cursor-pointer"
+              className="kg-btn-soft min-h-11 px-4 py-2 text-sm"
             >
               Cancel
             </button>
             <button
               type="submit"
               disabled={saving}
-              className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold cursor-pointer"
+              className="kg-btn-primary min-h-11 px-5 py-2 text-sm"
             >
               {saving
                 ? "Saving..."

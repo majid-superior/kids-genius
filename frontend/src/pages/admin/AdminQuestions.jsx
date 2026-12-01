@@ -1,5 +1,13 @@
 import { useState, useEffect, useCallback } from "react";
 import {
+  ArrowPathIcon,
+  CheckCircleIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
+  FunnelIcon,
+  PlusIcon,
+} from "@heroicons/react/24/solid";
+import {
   fetchAdminCategories,
   fetchAdminQuestions,
   createAdminQuestion,
@@ -179,13 +187,13 @@ const AdminQuestions = () => {
   };
 
   return (
-    <section className="bg-white rounded-2xl shadow border border-gray-200 p-6 space-y-5">
+    <section className="kg-clay-card p-6 space-y-5">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-gray-900">
+          <h2 className="font-display text-2xl font-black text-slate-900">
             Question Bank ({questionsData.total})
           </h2>
-          <p className="text-sm text-gray-600">
+          <p className="text-sm text-slate-600">
             Add new questions, edit existing ones, or toggle{" "}
             <strong>Active / Deactive</strong> status.
           </p>
@@ -194,9 +202,10 @@ const AdminQuestions = () => {
         <button
           type="button"
           onClick={openAddModal}
-          className="px-5 py-3 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-black font-bold text-base shadow cursor-pointer"
+          className="kg-btn-cta min-h-12 px-5 py-2.5 text-base shrink-0"
         >
-          + Add Question
+          <PlusIcon className="h-5 w-5" aria-hidden="true" />
+          <span>Add Question</span>
         </button>
       </div>
 
@@ -204,7 +213,7 @@ const AdminQuestions = () => {
       <search>
         <form
           onSubmit={handleSearchSubmit}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 bg-gray-50 p-3.5 rounded-xl border border-gray-200"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 bg-[#F8FAFF] p-4 rounded-2xl border-2 border-indigo-100"
         >
           <div>
             <label htmlFor="admin-q-search" className="visually-hidden">
@@ -217,7 +226,7 @@ const AdminQuestions = () => {
               placeholder="Search questions or options..."
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
-              className="form-control w-full rounded-xl border border-gray-300 bg-white px-3.5 py-2"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-white px-3.5 py-2"
             />
           </div>
 
@@ -233,7 +242,7 @@ const AdminQuestions = () => {
                 setCategoryFilter(e.target.value);
                 setPage(1);
               }}
-              className="form-control w-full rounded-xl border border-gray-300 bg-white px-3.5 py-2"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-white px-3.5 py-2"
             >
               <option value="all">All Topics</option>
               {categories.map((cat) => (
@@ -256,7 +265,7 @@ const AdminQuestions = () => {
                 setStatusFilter(e.target.value);
                 setPage(1);
               }}
-              className="form-control w-full rounded-xl border border-gray-300 bg-white px-3.5 py-2"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-white px-3.5 py-2"
             >
               <option value="all">All Statuses</option>
               <option value="active">Active Only</option>
@@ -266,9 +275,10 @@ const AdminQuestions = () => {
 
           <button
             type="submit"
-            className="py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold cursor-pointer"
+            className="kg-btn-primary min-h-12 px-4 py-2 text-sm"
           >
-            Filter Questions
+            <FunnelIcon className="h-4 w-4" aria-hidden="true" />
+            <span>Filter Questions</span>
           </button>
         </form>
       </search>
@@ -276,10 +286,10 @@ const AdminQuestions = () => {
       {banner.text && (
         <div
           role="status"
-          className={`rounded-xl px-4 py-3 font-semibold border ${
+          className={`rounded-xl px-4 py-3 font-bold border-2 ${
             banner.type === "success"
-              ? "bg-green-50 border-green-300 text-green-800"
-              : "bg-red-50 border-red-300 text-red-700"
+              ? "bg-emerald-50 border-emerald-300 text-emerald-900"
+              : "bg-rose-50 border-rose-300 text-rose-800"
           }`}
         >
           {banner.text}
@@ -292,23 +302,24 @@ const AdminQuestions = () => {
             aria-label="Loading questions"
             className="loading-spinner mb-3"
           />
-          <p className="text-lg font-semibold text-gray-700">
+          <p className="font-display text-lg font-bold text-slate-700">
             Loading questions...
           </p>
         </div>
       ) : error ? (
         <div className="py-8 text-center">
-          <p className="text-red-600 font-bold text-lg mb-3">{error}</p>
+          <p className="text-rose-700 font-bold text-lg mb-4">{error}</p>
           <button
             type="button"
             onClick={() => loadQuestions()}
-            className="px-6 py-2.5 rounded-xl bg-yellow-400 text-black font-bold cursor-pointer"
+            className="kg-btn-cta min-h-11 px-6 py-2.5 text-base"
           >
-            Try Again
+            <ArrowPathIcon className="h-4 w-4" aria-hidden="true" />
+            <span>Try Again</span>
           </button>
         </div>
       ) : questionsData.items.length === 0 ? (
-        <p className="py-10 text-center text-gray-600 text-lg">
+        <p className="py-10 text-center text-slate-600 text-lg">
           No questions found for this filter.
         </p>
       ) : (
@@ -316,25 +327,26 @@ const AdminQuestions = () => {
           {questionsData.items.map((q) => (
             <article
               key={q.id}
-              className={`rounded-2xl border p-4 sm:p-5 space-y-3 ${
+              className={`rounded-2xl border-2 p-4 sm:p-5 space-y-3 ${
                 q.isActive
-                  ? "border-gray-200 bg-white"
-                  : "border-gray-300 bg-gray-100 opacity-85"
+                  ? "border-indigo-100 bg-white"
+                  : "border-slate-300 bg-slate-100 opacity-85"
               }`}
             >
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-xs font-mono font-bold bg-gray-200 text-gray-800 px-2.5 py-1 rounded-full">
+                  <span className="text-xs font-mono font-bold bg-slate-200 text-slate-800 px-2.5 py-1 rounded-full">
                     #{q.id}
                   </span>
-                  <span className="text-xs font-bold bg-blue-100 text-blue-900 px-3 py-1 rounded-full">
-                    {q.category?.icon || "📚"} {q.category?.name}
+                  <span className="text-xs font-extrabold bg-indigo-50 border border-indigo-200 text-indigo-900 px-3 py-1 rounded-full">
+                    <span aria-hidden="true">{q.category?.icon || "📚"}</span>{" "}
+                    {q.category?.name}
                   </span>
                   <span
-                    className={`text-xs font-bold px-2.5 py-1 rounded-full ${
+                    className={`text-xs font-extrabold px-2.5 py-1 rounded-full border ${
                       q.isActive
-                        ? "bg-green-100 text-green-800"
-                        : "bg-red-100 text-red-800"
+                        ? "bg-emerald-50 text-emerald-800 border-emerald-200"
+                        : "bg-rose-50 text-rose-800 border-rose-200"
                     }`}
                   >
                     {q.isActive ? "Active" : "Deactivated"}
@@ -345,17 +357,17 @@ const AdminQuestions = () => {
                   <button
                     type="button"
                     onClick={() => openEditModal(q)}
-                    className="px-3.5 py-1.5 rounded-lg bg-gray-100 hover:bg-gray-200 border border-gray-300 text-gray-900 text-sm font-semibold cursor-pointer"
+                    className="px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slate-900 text-xs font-bold transition cursor-pointer"
                   >
                     Edit
                   </button>
                   <button
                     type="button"
                     onClick={() => handleToggleStatus(q)}
-                    className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold cursor-pointer ${
+                    className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
                       q.isActive
-                        ? "bg-red-100 hover:bg-red-200 text-red-800"
-                        : "bg-green-600 hover:bg-green-700 text-white"
+                        ? "bg-rose-100 hover:bg-rose-200 text-rose-800"
+                        : "bg-emerald-600 hover:bg-emerald-700 text-white"
                     }`}
                   >
                     {q.isActive ? "Deactivate" : "Activate"}
@@ -363,7 +375,9 @@ const AdminQuestions = () => {
                 </div>
               </div>
 
-              <h3 className="text-lg font-bold text-gray-900">{q.question}</h3>
+              <h3 className="font-display text-lg font-extrabold text-slate-900">
+                {q.question}
+              </h3>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
                 {[1, 2, 3, 4].map((num) => {
@@ -371,36 +385,46 @@ const AdminQuestions = () => {
                   return (
                     <div
                       key={num}
-                      className={`rounded-xl px-3 py-2 border ${
+                      className={`rounded-xl px-3.5 py-2 border-2 flex items-center justify-between gap-2 ${
                         isCorrect
-                          ? "border-green-500 bg-green-50 font-bold text-green-900"
-                          : "border-gray-200 bg-gray-50 text-gray-700"
+                          ? "border-emerald-400 bg-emerald-50 font-bold text-emerald-950"
+                          : "border-slate-200 bg-[#F8FAFF] text-slate-700"
                       }`}
                     >
-                      {num}. {q[`option${num}`]} {isCorrect ? "✅" : ""}
+                      <span>
+                        {num}. {q[`option${num}`]}
+                      </span>
+                      {isCorrect && (
+                        <CheckCircleIcon
+                          className="h-5 w-5 text-emerald-600 shrink-0"
+                          aria-hidden="true"
+                        />
+                      )}
                     </div>
                   );
                 })}
               </div>
 
-              <p className="text-sm text-gray-600 bg-blue-50/60 rounded-xl px-3.5 py-2">
-                <strong>Explanation:</strong> {q.definition}
+              <p className="text-sm text-slate-700 bg-indigo-50/60 border border-indigo-100 rounded-xl px-3.5 py-2.5">
+                <strong className="text-indigo-950">Explanation:</strong>{" "}
+                {q.definition}
               </p>
             </article>
           ))}
 
           {/* Pagination */}
           {questionsData.totalPages > 1 && (
-            <div className="flex items-center justify-between pt-3 border-t border-gray-200">
+            <div className="flex items-center justify-between pt-4 border-t-2 border-indigo-50">
               <button
                 type="button"
                 disabled={page <= 1}
                 onClick={() => setPage((p) => Math.max(1, p - 1))}
-                className="px-4 py-2 rounded-xl border border-gray-300 disabled:opacity-50 font-semibold cursor-pointer"
+                className="kg-btn-soft min-h-11 px-4 py-2 text-sm"
               >
-                ← Previous
+                <ChevronLeftIcon className="h-4 w-4" aria-hidden="true" />
+                <span>Previous</span>
               </button>
-              <span className="text-sm font-semibold text-gray-700">
+              <span className="text-sm font-bold text-slate-700">
                 Page {questionsData.page} of {questionsData.totalPages}
               </span>
               <button
@@ -409,9 +433,10 @@ const AdminQuestions = () => {
                 onClick={() =>
                   setPage((p) => Math.min(questionsData.totalPages, p + 1))
                 }
-                className="px-4 py-2 rounded-xl border border-gray-300 disabled:opacity-50 font-semibold cursor-pointer"
+                className="kg-btn-soft min-h-11 px-4 py-2 text-sm"
               >
-                Next →
+                <span>Next</span>
+                <ChevronRightIcon className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
           )}
@@ -422,16 +447,18 @@ const AdminQuestions = () => {
       <ModalDialog
         open={modalOpen}
         onClose={() => setModalOpen(false)}
-        title={editingQuestion ? "Update Quiz Question" : "Add New Quiz Question"}
+        title={
+          editingQuestion ? "Update Quiz Question" : "Add New Quiz Question"
+        }
         maxWidthClass="max-w-2xl"
       >
         <form onSubmit={handleSave} className="space-y-4">
           <div>
             <label
               htmlFor="q-topic"
-              className="block text-sm font-semibold text-gray-800 mb-1"
+              className="block font-display text-sm font-extrabold text-slate-800 mb-1"
             >
-              Quiz Topic <span aria-hidden="true">*</span>
+              Quiz Topic <span className="text-rose-600" aria-hidden="true">*</span>
             </label>
             <select
               id="q-topic"
@@ -441,7 +468,7 @@ const AdminQuestions = () => {
               onChange={(e) =>
                 setFormState((s) => ({ ...s, categoryId: e.target.value }))
               }
-              className="form-control w-full rounded-xl border-2 border-gray-400 bg-white px-3.5 py-2.5 text-gray-900"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-white px-3.5 py-2.5 text-slate-900"
             >
               <option value="" disabled>
                 Select a topic...
@@ -457,9 +484,10 @@ const AdminQuestions = () => {
           <div>
             <label
               htmlFor="q-text"
-              className="block text-sm font-semibold text-gray-800 mb-1"
+              className="block font-display text-sm font-extrabold text-slate-800 mb-1"
             >
-              Question Text <span aria-hidden="true">*</span>
+              Question Text{" "}
+              <span className="text-rose-600" aria-hidden="true">*</span>
             </label>
             <textarea
               id="q-text"
@@ -472,7 +500,7 @@ const AdminQuestions = () => {
               onChange={(e) =>
                 setFormState((s) => ({ ...s, question: e.target.value }))
               }
-              className="form-control w-full rounded-xl border-2 border-gray-400 px-3.5 py-2.5 text-gray-900"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 text-slate-900"
             />
           </div>
 
@@ -481,9 +509,10 @@ const AdminQuestions = () => {
               <div key={num}>
                 <label
                   htmlFor={`q-opt-${num}`}
-                  className="block text-sm font-semibold text-gray-800 mb-1"
+                  className="block font-display text-sm font-extrabold text-slate-800 mb-1"
                 >
-                  Option {num} <span aria-hidden="true">*</span>
+                  Option {num}{" "}
+                  <span className="text-rose-600" aria-hidden="true">*</span>
                 </label>
                 <input
                   id={`q-opt-${num}`}
@@ -497,15 +526,16 @@ const AdminQuestions = () => {
                       [`option${num}`]: e.target.value,
                     }))
                   }
-                  className="form-control w-full rounded-xl border-2 border-gray-400 px-3.5 py-2 text-gray-900"
+                  className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2 text-slate-900"
                 />
               </div>
             ))}
           </div>
 
-          <fieldset className="rounded-xl border border-gray-300 p-3.5">
-            <legend className="px-2 text-sm font-bold text-gray-800">
-              Correct Option <span aria-hidden="true">*</span>
+          <fieldset className="rounded-xl border-2 border-indigo-100 bg-[#F8FAFF] p-3.5">
+            <legend className="px-2 font-display text-sm font-extrabold text-slate-800">
+              Correct Option{" "}
+              <span className="text-rose-600" aria-hidden="true">*</span>
             </legend>
             <div className="flex flex-wrap gap-5 pt-1">
               {[1, 2, 3, 4].map((num) => (
@@ -517,11 +547,11 @@ const AdminQuestions = () => {
                     value={num}
                     checked={Number(formState.ans) === num}
                     onChange={() => setFormState((s) => ({ ...s, ans: num }))}
-                    className="h-5 w-5 accent-blue-600 cursor-pointer"
+                    className="h-5 w-5 accent-indigo-600 cursor-pointer"
                   />
                   <label
                     htmlFor={`q-ans-${num}`}
-                    className="font-semibold text-gray-800 cursor-pointer"
+                    className="font-bold text-slate-800 cursor-pointer"
                   >
                     Option {num}
                   </label>
@@ -533,9 +563,10 @@ const AdminQuestions = () => {
           <div>
             <label
               htmlFor="q-definition"
-              className="block text-sm font-semibold text-gray-800 mb-1"
+              className="block font-display text-sm font-extrabold text-slate-800 mb-1"
             >
-              Kid-Friendly Explanation <span aria-hidden="true">*</span>
+              Kid-Friendly Explanation{" "}
+              <span className="text-rose-600" aria-hidden="true">*</span>
             </label>
             <textarea
               id="q-definition"
@@ -548,7 +579,7 @@ const AdminQuestions = () => {
               onChange={(e) =>
                 setFormState((s) => ({ ...s, definition: e.target.value }))
               }
-              className="form-control w-full rounded-xl border-2 border-gray-400 px-3.5 py-2.5 text-gray-900"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 text-slate-900"
             />
           </div>
 
@@ -556,14 +587,14 @@ const AdminQuestions = () => {
             <button
               type="button"
               onClick={() => setModalOpen(false)}
-              className="px-4 py-2.5 rounded-xl bg-gray-200 hover:bg-gray-300 text-gray-900 font-semibold cursor-pointer"
+              className="kg-btn-soft min-h-11 px-4 py-2 text-sm"
             >
               Cancel
             </button>
             <button
               type="submit"
               disabled={saving}
-              className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold cursor-pointer"
+              className="kg-btn-primary min-h-11 px-5 py-2 text-sm"
             >
               {saving
                 ? "Saving..."

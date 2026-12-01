@@ -1,6 +1,27 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { Link } from "react-router-dom";
 import {
+  ArrowPathIcon,
+  ArrowRightIcon,
+  ArrowUturnLeftIcon,
+  CheckCircleIcon,
+  ChevronRightIcon,
+  ExclamationTriangleIcon,
+  LightBulbIcon,
+  MagnifyingGlassIcon,
+  PauseCircleIcon,
+  PlayIcon,
+  ShareIcon,
+  SparklesIcon,
+  Squares2X2Icon,
+  StarIcon,
+  TrashIcon,
+  TrophyIcon,
+  XCircleIcon,
+  XMarkIcon,
+} from "@heroicons/react/24/solid";
+import { StarIcon as StarOutlineIcon } from "@heroicons/react/24/outline";
+import {
   fetchCategories,
   fetchQuestions,
   recordQuizAttempt,
@@ -25,6 +46,83 @@ const ALL_TOPICS = {
   icon: "🎲",
 };
 
+const TOPIC_CARD_THEMES = [
+  {
+    card: "bg-sky-50/90 hover:bg-sky-100/90 border-sky-200 hover:border-sky-400",
+    pill: "bg-white/90 text-sky-900 border-sky-200",
+    arrow: "text-sky-600",
+  },
+  {
+    card: "bg-violet-50/90 hover:bg-violet-100/90 border-violet-200 hover:border-violet-400",
+    pill: "bg-white/90 text-violet-900 border-violet-200",
+    arrow: "text-violet-600",
+  },
+  {
+    card: "bg-emerald-50/90 hover:bg-emerald-100/90 border-emerald-200 hover:border-emerald-400",
+    pill: "bg-white/90 text-emerald-900 border-emerald-200",
+    arrow: "text-emerald-600",
+  },
+  {
+    card: "bg-pink-50/90 hover:bg-pink-100/90 border-pink-200 hover:border-pink-400",
+    pill: "bg-white/90 text-pink-900 border-pink-200",
+    arrow: "text-pink-600",
+  },
+  {
+    card: "bg-orange-50/90 hover:bg-orange-100/90 border-orange-200 hover:border-orange-400",
+    pill: "bg-white/90 text-orange-900 border-orange-200",
+    arrow: "text-orange-600",
+  },
+  {
+    card: "bg-teal-50/90 hover:bg-teal-100/90 border-teal-200 hover:border-teal-400",
+    pill: "bg-white/90 text-teal-900 border-teal-200",
+    arrow: "text-teal-600",
+  },
+];
+
+const OPTION_BADGE_STYLES = [
+  "bg-sky-100 text-sky-900 border-sky-300",
+  "bg-violet-100 text-violet-900 border-violet-300",
+  "bg-amber-100 text-amber-950 border-amber-300",
+  "bg-pink-100 text-pink-900 border-pink-300",
+];
+
+function getResultTier(pct) {
+  if (pct === 100) {
+    return {
+      title: "Genius Champion!",
+      subtitle: "Perfect score! You answered every single question right!",
+      stars: 3,
+      ringColor: "#10B981",
+      badgeClass: "bg-emerald-100 text-emerald-900 border-emerald-300",
+    };
+  }
+  if (pct >= 80) {
+    return {
+      title: "Quiz Superstar!",
+      subtitle: "Brilliant work—you really know your stuff!",
+      stars: 3,
+      ringColor: "#4F46E5",
+      badgeClass: "bg-indigo-100 text-indigo-900 border-indigo-300",
+    };
+  }
+  if (pct >= 50) {
+    return {
+      title: "Awesome Effort!",
+      subtitle: "You're learning fast—check the fun facts below to boost your score!",
+      stars: 2,
+      ringColor: "#F59E0B",
+      badgeClass: "bg-amber-100 text-amber-950 border-amber-300",
+    };
+  }
+  return {
+    title: "Great Practice!",
+    subtitle: "Every quiz makes your brain stronger—read the tips and try again!",
+    stars: 1,
+    ringColor: "#EC4899",
+    badgeClass: "bg-pink-100 text-pink-900 border-pink-300",
+  };
+}
+
 const Quiz = () => {
   const { user } = useAuth();
 
@@ -40,6 +138,7 @@ const Quiz = () => {
   const [questionsError, setQuestionsError] = useState("");
 
   const [currentQuestion, setCurrentQuestion] = useState(0);
+  const [selectedOption, setSelectedOption] = useState(null); // 1..4 once user picks
   const [score, setScore] = useState(0);
   const [wrongAnswers, setWrongAnswers] = useState([]);
 
@@ -55,6 +154,7 @@ const Quiz = () => {
 
   const quizAbortRef = useRef(null);
   const startedAtRef = useRef(null);
+  const nextBtnRef = useRef(null);
 
   const guestStats = getGuestStats(guestAttempts);
 
@@ -123,6 +223,7 @@ const Quiz = () => {
     setQuestionsError("");
     setQuizQuestions([]);
     setCurrentQuestion(0);
+    setSelectedOption(null);
     setScore(0);
     setWrongAnswers([]);
     setSavedRankInfo(null);
@@ -152,6 +253,7 @@ const Quiz = () => {
     setSelectedCategory(resumableSession.selectedCategory || ALL_TOPICS);
     setQuizQuestions(resumableSession.quizQuestions || []);
     setCurrentQuestion(resumableSession.currentQuestion || 0);
+    setSelectedOption(null);
     setScore(resumableSession.score || 0);
     setWrongAnswers(resumableSession.wrongAnswers || []);
     setQuestionsError("");
@@ -177,15 +279,24 @@ const Quiz = () => {
     quizAbortRef.current?.abort();
     clearActiveQuizSession();
     setResumableSession(null);
+    setSelectedOption(null);
     setStage("select");
     setQuestionsError("");
   };
 
-  const handleAnswer = (selected) => {
-    const active = quizQuestions[currentQuestion];
-    if (!active) return;
+  const handleSelectOption = useCallback(
+    (optionNum) => {
+      if (selectedOption !== null) return;
+      setSelectedOption(optionNum);
+    },
+    [selectedOption]
+  );
 
-    const isCorrect = selected === active.ans;
+  const handleAdvanceQuestion = useCallback(() => {
+    const active = quizQuestions[currentQuestion];
+    if (!active || selectedOption === null) return;
+
+    const isCorrect = selectedOption === active.ans;
     const nextScore = isCorrect ? score + 1 : score;
 
     if (isCorrect) {
@@ -195,7 +306,7 @@ const Quiz = () => {
         ...prev,
         {
           question: active.question,
-          yourAnswer: active[`option${selected}`],
+          yourAnswer: active[`option${selectedOption}`],
           correctAnswer: active[`option${active.ans}`],
           explanation: active.definition,
         },
@@ -203,6 +314,8 @@ const Quiz = () => {
     }
 
     const next = currentQuestion + 1;
+    setSelectedOption(null);
+
     if (next < quizQuestions.length) {
       setCurrentQuestion(next);
     } else {
@@ -258,7 +371,52 @@ const Quiz = () => {
           });
       }
     }
-  };
+  }, [
+    currentQuestion,
+    quizQuestions,
+    score,
+    selectedCategory,
+    selectedOption,
+    user,
+  ]);
+
+  // Focus "Next Question" smoothly after feedback appears & support keyboard 1-4 / Enter
+  useEffect(() => {
+    if (stage !== "playing" || questionsLoading || questionsError || quizQuestions.length === 0) {
+      return;
+    }
+
+    if (selectedOption !== null) {
+      nextBtnRef.current?.focus({ preventScroll: true });
+    }
+
+    const active = quizQuestions[currentQuestion];
+    const onKeyDown = (e) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (selectedOption === null) {
+        const num = Number(e.key);
+        if (num >= 1 && num <= 4 && active?.[`option${num}`]) {
+          e.preventDefault();
+          handleSelectOption(num);
+        }
+      } else if (e.key === "Enter" || e.key === "ArrowRight") {
+        e.preventDefault();
+        handleAdvanceQuestion();
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [
+    stage,
+    questionsLoading,
+    questionsError,
+    quizQuestions,
+    currentQuestion,
+    selectedOption,
+    handleSelectOption,
+    handleAdvanceQuestion,
+  ]);
 
   const totalQuestionsCount = categories.reduce(
     (sum, cat) => sum + (cat.questionCount || 0),
@@ -277,80 +435,103 @@ const Quiz = () => {
   // 1. CATEGORY SELECTION VIEW
   if (stage === "select") {
     return (
-      <div className="flex justify-center px-4 pt-10 pb-24">
-        <div className="w-full max-w-5xl bg-white shadow-lg rounded-2xl p-6 xl:p-10 text-center">
-          <h1 className="text-3xl xl:text-6xl font-bold text-gray-900 mb-3">
-            Choose Your Quiz Topic 🎯
-          </h1>
-          <p className="text-xl xl:text-3xl text-gray-600 mb-8">
-            Pick a topic below to play a fun 10-question round!
-          </p>
+      <div className="px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div className="max-w-6xl mx-auto space-y-6">
+          {/* Page Header */}
+          <section className="rounded-[2rem] bg-linear-to-br from-indigo-600 via-blue-600 to-violet-700 text-white p-7 sm:p-10 shadow-xl kg-hero-pattern border-2 border-indigo-400/40 text-center">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 border border-white/25 px-4 py-1.5 text-xs sm:text-sm font-bold text-yellow-200 mb-3">
+              <SparklesIcon className="h-4 w-4 text-yellow-300" aria-hidden="true" />
+              <span>10 Randomized Questions Per Round</span>
+            </span>
+            <h1 className="font-display text-3xl sm:text-5xl font-black tracking-tight mb-2.5">
+              Choose Your Quiz Adventure
+            </h1>
+            <p className="text-base sm:text-xl text-indigo-100 max-w-2xl mx-auto">
+              Pick a favorite subject below—or mix everything together in{" "}
+              <strong className="text-yellow-300">All Topics</strong>!
+            </p>
+          </section>
 
+          {/* Resumable Session Banner */}
           {resumableSession && (
             <section
               aria-label="Unfinished quiz round"
-              className="mb-8 rounded-2xl bg-amber-50 border-2 border-amber-400 p-5 text-left flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"
+              className="rounded-3xl bg-amber-50 border-2 border-amber-300 p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"
             >
-              <div>
-                <h2 className="text-xl xl:text-2xl font-bold text-gray-900">
-                  ⏸️ Unfinished Round:{" "}
-                  {resumableSession.selectedCategory?.icon || "📚"}{" "}
-                  {resumableSession.selectedCategory?.name || "Quiz"}
-                </h2>
-                <p className="text-lg text-gray-700 mt-1">
-                  You were on Question{" "}
-                  <strong>{resumableSession.currentQuestion + 1}</strong> of{" "}
-                  <strong>{resumableSession.quizQuestions.length}</strong>{" "}
-                  (Current score: <strong>{resumableSession.score}</strong>).
-                </p>
+              <div className="flex items-start gap-3.5">
+                <div className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-amber-200/80 text-amber-900">
+                  <PauseCircleIcon className="h-7 w-7" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="font-display text-xl sm:text-2xl font-extrabold text-slate-900">
+                    Unfinished Round:{" "}
+                    <span aria-hidden="true">
+                      {resumableSession.selectedCategory?.icon || "📚"}
+                    </span>{" "}
+                    {resumableSession.selectedCategory?.name || "Quiz"}
+                  </h2>
+                  <p className="text-base text-slate-700 mt-0.5">
+                    Question{" "}
+                    <strong>{resumableSession.currentQuestion + 1}</strong> of{" "}
+                    <strong>{resumableSession.quizQuestions.length}</strong> ·
+                    Current score: <strong>{resumableSession.score}</strong>
+                  </p>
+                </div>
               </div>
               <div className="flex flex-wrap gap-3 shrink-0">
                 <button
                   type="button"
                   onClick={handleResumeSession}
-                  className="px-6 py-3 rounded-xl bg-green-600 hover:bg-green-700 text-white text-lg font-bold shadow transition cursor-pointer"
+                  className="kg-btn-success min-h-12 px-5 py-2.5 text-base"
                 >
-                  ▶ Resume Quiz
+                  <PlayIcon className="h-5 w-5" aria-hidden="true" />
+                  <span>Resume Quiz</span>
                 </button>
                 <button
                   type="button"
                   onClick={handleDiscardResumeSession}
-                  className="px-5 py-3 rounded-xl bg-white hover:bg-gray-100 border border-gray-300 text-gray-800 text-lg font-semibold transition cursor-pointer"
+                  className="kg-btn-soft min-h-12 px-4 py-2.5 text-base"
                 >
-                  Discard
+                  <TrashIcon className="h-4 w-4 text-slate-500" aria-hidden="true" />
+                  <span>Discard</span>
                 </button>
               </div>
             </section>
           )}
 
+          {/* Guest Progress Summary */}
           {!user && guestStats.quizzesPlayed > 0 && (
             <section
               aria-labelledby="guest-progress-heading"
-              className="mb-8 rounded-2xl bg-indigo-50 border-2 border-indigo-200 p-5 sm:p-6 text-left space-y-4"
+              className="kg-clay-card p-5 sm:p-6 bg-linear-to-br from-indigo-50/80 to-white space-y-4"
             >
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div>
+                  <div className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-indigo-700 mb-1">
+                    <StarIcon className="h-4 w-4 text-amber-500" aria-hidden="true" />
+                    <span>Saved Locally on This Device</span>
+                  </div>
                   <h2
                     id="guest-progress-heading"
-                    className="text-2xl font-bold text-indigo-950"
+                    className="font-display text-2xl font-extrabold text-slate-900"
                   >
-                    🌟 Your Guest Progress (This Device)
+                    Your Guest Progress
                   </h2>
-                  <p className="text-base sm:text-lg text-gray-700 mt-0.5">
-                    Create a free account or sign in anytime to transfer these
-                    rounds to your permanent Dashboard &amp; Leaderboard!
+                  <p className="text-sm sm:text-base text-slate-600 mt-0.5">
+                    Register or sign in anytime to transfer these rounds to your
+                    permanent Dashboard &amp; Leaderboard!
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2.5 shrink-0">
                   <Link
                     to="/register"
-                    className="px-5 py-2.5 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-black font-bold text-base sm:text-lg shadow transition"
+                    className="kg-btn-cta min-h-12 px-5 py-2.5 text-base"
                   >
                     Save Forever (Register)
                   </Link>
                   <Link
                     to="/login"
-                    className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base sm:text-lg shadow transition"
+                    className="kg-btn-primary min-h-12 px-5 py-2.5 text-base"
                   >
                     Sign In
                   </Link>
@@ -358,63 +539,63 @@ const Quiz = () => {
               </div>
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                <div className="bg-white rounded-xl p-3 border border-indigo-100">
-                  <p className="text-xs font-semibold text-gray-500 uppercase">
+                <div className="bg-white rounded-2xl p-3.5 border-2 border-indigo-100">
+                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wide">
                     Quizzes Played
                   </p>
-                  <p className="text-2xl font-extrabold text-gray-900 mt-0.5">
+                  <p className="font-display text-2xl font-black text-slate-900 mt-0.5">
                     {guestStats.quizzesPlayed}
                   </p>
                 </div>
-                <div className="bg-white rounded-xl p-3 border border-indigo-100">
-                  <p className="text-xs font-semibold text-gray-500 uppercase">
+                <div className="bg-white rounded-2xl p-3.5 border-2 border-indigo-100">
+                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wide">
                     Total Points
                   </p>
-                  <p className="text-2xl font-extrabold text-blue-700 mt-0.5">
+                  <p className="font-display text-2xl font-black text-indigo-700 mt-0.5">
                     {guestStats.totalScore} / {guestStats.totalQuestions}
                   </p>
                 </div>
-                <div className="bg-white rounded-xl p-3 border border-indigo-100">
-                  <p className="text-xs font-semibold text-gray-500 uppercase">
+                <div className="bg-white rounded-2xl p-3.5 border-2 border-indigo-100">
+                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wide">
                     Best Score
                   </p>
-                  <p className="text-2xl font-extrabold text-green-700 mt-0.5">
+                  <p className="font-display text-2xl font-black text-emerald-700 mt-0.5">
                     {guestStats.bestScore} pts
                   </p>
                 </div>
-                <div className="bg-white rounded-xl p-3 border border-indigo-100">
-                  <p className="text-xs font-semibold text-gray-500 uppercase">
+                <div className="bg-white rounded-2xl p-3.5 border-2 border-indigo-100">
+                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wide">
                     Avg Accuracy
                   </p>
-                  <p className="text-2xl font-extrabold text-indigo-700 mt-0.5">
+                  <p className="font-display text-2xl font-black text-violet-700 mt-0.5">
                     {guestStats.avgPercentage}%
                   </p>
                 </div>
               </div>
 
-              <details className="bg-white rounded-xl border border-indigo-200 px-4 py-3">
-                <summary className="font-bold text-indigo-900 text-lg cursor-pointer">
+              <details className="bg-white rounded-2xl border-2 border-indigo-100 px-4 py-3">
+                <summary className="font-display font-extrabold text-indigo-900 text-base cursor-pointer">
                   View Recent Guest Rounds ({guestAttempts.length})
                 </summary>
-                <div className="mt-3 space-y-2 border-t border-gray-100 pt-3">
-                  <ul className="divide-y divide-gray-100">
+                <div className="mt-3 space-y-2 border-t border-slate-100 pt-3">
+                  <ul className="divide-y divide-slate-100">
                     {guestAttempts.slice(0, 10).map((item) => (
                       <li
                         key={item.localId}
-                        className="py-2 flex flex-wrap items-center justify-between gap-2 text-base"
+                        className="py-2.5 flex flex-wrap items-center justify-between gap-2 text-sm sm:text-base"
                       >
-                        <span className="font-semibold text-gray-900">
+                        <span className="font-bold text-slate-900">
                           <span aria-hidden="true" className="mr-1.5">
                             {item.topicIcon || "📚"}
                           </span>
                           {item.topicName}
                         </span>
-                        <span className="text-gray-700">
+                        <span className="text-slate-700">
                           <strong>
                             {item.score}/{item.totalQuestions}
                           </strong>{" "}
                           ({item.percentage}%) ·{" "}
-                          <span className="text-sm text-gray-500">
+                          <span className="text-xs text-slate-500">
                             {new Date(item.createdAt).toLocaleDateString()}
                           </span>
                         </span>
@@ -425,9 +606,10 @@ const Quiz = () => {
                     <button
                       type="button"
                       onClick={handleClearGuestHistory}
-                      className="text-sm font-semibold text-red-700 hover:underline cursor-pointer"
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-rose-700 hover:underline cursor-pointer"
                     >
-                      Clear Local Guest History
+                      <TrashIcon className="h-4 w-4" aria-hidden="true" />
+                      <span>Clear Local Guest History</span>
                     </button>
                   </div>
                 </div>
@@ -435,118 +617,186 @@ const Quiz = () => {
             </section>
           )}
 
-          {categoriesLoading && (
-            <div className="py-12 flex flex-col items-center justify-center gap-4">
-              <progress
-                aria-label="Loading quiz topics"
-                className="loading-spinner"
-              />
-              <p className="text-2xl xl:text-3xl font-semibold text-gray-700">
-                Loading quiz topics...
-              </p>
-            </div>
-          )}
+          {/* Main Topic Picker Surface */}
+          <section className="kg-clay-card p-6 sm:p-8">
+            {categoriesLoading && (
+              <div className="py-14 flex flex-col items-center justify-center gap-4 text-center">
+                <progress
+                  aria-label="Loading quiz topics"
+                  className="loading-spinner"
+                />
+                <p className="font-display text-2xl font-extrabold text-slate-800">
+                  Loading quiz topics...
+                </p>
+                <p className="text-sm text-slate-500">
+                  Shuffling fresh questions for you!
+                </p>
+              </div>
+            )}
 
-          {!categoriesLoading && categoriesError && (
-            <div className="py-10 px-4 bg-red-50 border-2 border-red-300 rounded-2xl max-w-2xl mx-auto">
-              <p className="text-2xl xl:text-3xl font-bold text-red-600 mb-2">
-                Oops! Couldn&apos;t load topics right now.
-              </p>
-              <p className="text-lg xl:text-xl text-gray-700 mb-6">
-                {categoriesError}
-              </p>
-              <button
-                type="button"
-                onClick={() => loadCategories()}
-                className="bg-yellow-400 hover:bg-yellow-300 text-black text-xl xl:text-2xl font-semibold px-8 py-4 rounded-2xl shadow-md transition cursor-pointer"
-              >
-                Try Again
-              </button>
-            </div>
-          )}
-
-          {!categoriesLoading && !categoriesError && (
-            <div className="space-y-6">
-              {categories.length > 6 && (
-                <div className="max-w-xl mx-auto">
-                  <label htmlFor="quiz-topic-search" className="visually-hidden">
-                    Search quiz topics
-                  </label>
-                  <div className="relative">
-                    <input
-                      id="quiz-topic-search"
-                      type="search"
-                      value={topicSearch}
-                      onChange={(e) => setTopicSearch(e.target.value)}
-                      placeholder={`Search ${categories.length} topics (e.g. Space, Math, Dinosaurs)...`}
-                      className="form-control w-full rounded-2xl border-2 border-blue-300 bg-blue-50/40 px-5 py-3.5 text-lg xl:text-xl text-gray-900 placeholder:text-gray-500 focus:bg-white"
-                    />
-                  </div>
-                  <p className="text-sm text-gray-600 mt-2">
-                    Showing <strong>{filteredCategories.length}</strong> of{" "}
-                    <strong>{categories.length}</strong> topics (
-                    {totalQuestionsCount.toLocaleString()} total questions)
-                  </p>
+            {!categoriesLoading && categoriesError && (
+              <div className="py-10 px-6 bg-rose-50 border-2 border-rose-200 rounded-3xl max-w-xl mx-auto text-center">
+                <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 mb-4">
+                  <ExclamationTriangleIcon className="h-8 w-8" aria-hidden="true" />
                 </div>
-              )}
+                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-rose-800 mb-2">
+                  Oops! Couldn&apos;t load topics right now.
+                </h2>
+                <p className="text-base text-slate-700 mb-6">
+                  {categoriesError}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => loadCategories()}
+                  className="kg-btn-cta min-h-13 px-8 py-3.5 text-lg"
+                >
+                  <ArrowPathIcon className="h-5 w-5" aria-hidden="true" />
+                  <span>Try Again</span>
+                </button>
+              </div>
+            )}
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5 xl:gap-6">
+            {!categoriesLoading && !categoriesError && (
+              <div className="space-y-6">
+                {/* Search Bar */}
+                {categories.length > 6 && (
+                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                    <div className="relative flex-1 max-w-xl">
+                      <label htmlFor="quiz-topic-search" className="visually-hidden">
+                        Search quiz topics
+                      </label>
+                      <MagnifyingGlassIcon
+                        className="h-5 w-5 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
+                        aria-hidden="true"
+                      />
+                      <input
+                        id="quiz-topic-search"
+                        type="search"
+                        value={topicSearch}
+                        onChange={(e) => setTopicSearch(e.target.value)}
+                        placeholder={`Search ${categories.length} topics (e.g. Science, Math, Animals)...`}
+                        className="form-control w-full rounded-2xl border-2 border-indigo-200 bg-[#F8FAFF] focus:bg-white pl-12 pr-11 py-3 text-base sm:text-lg text-slate-900 placeholder:text-slate-400"
+                      />
+                      {topicSearch && (
+                        <button
+                          type="button"
+                          aria-label="Clear topic search"
+                          onClick={() => setTopicSearch("")}
+                          className="absolute right-3 top-1/2 -translate-y-1/2 p-1.5 rounded-lg text-slate-500 hover:bg-slate-200 cursor-pointer"
+                        >
+                          <XMarkIcon className="h-5 w-5" aria-hidden="true" />
+                        </button>
+                      )}
+                    </div>
+
+                    <p className="text-sm font-bold text-slate-600">
+                      Showing{" "}
+                      <span className="text-indigo-700">
+                        {filteredCategories.length}
+                      </span>{" "}
+                      of {categories.length} topics ·{" "}
+                      {totalQuestionsCount.toLocaleString()} questions
+                    </p>
+                  </div>
+                )}
+
+                {/* Featured All Topics Card */}
                 {!trimmedTopicSearch && (
                   <button
                     type="button"
                     onClick={() => startQuiz(ALL_TOPICS)}
-                    className="flex flex-col items-center justify-center p-6 bg-yellow-100 hover:bg-yellow-200 border-2 border-yellow-400 rounded-2xl shadow-md hover:shadow-lg transition cursor-pointer"
+                    className="group w-full rounded-3xl bg-linear-to-r from-amber-100 via-yellow-100 to-orange-100 hover:from-amber-200 hover:to-orange-200/90 border-2 border-amber-400 p-6 sm:p-7 text-left shadow-sm hover:shadow-md transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 cursor-pointer"
                   >
-                    <span className="text-5xl mb-3" aria-hidden="true">
-                      {ALL_TOPICS.icon}
-                    </span>
-                    <span className="text-2xl xl:text-3xl font-bold text-gray-900">
-                      {ALL_TOPICS.name}
-                    </span>
-                    <span className="text-lg text-gray-700 mt-1">
-                      {totalQuestionsCount > 0
-                        ? `${totalQuestionsCount.toLocaleString()} Questions`
-                        : "Mixed Quiz"}
+                    <div className="flex items-center gap-4">
+                      <span
+                        aria-hidden="true"
+                        className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white border-2 border-amber-300 text-4xl shadow-xs"
+                      >
+                        {ALL_TOPICS.icon}
+                      </span>
+                      <div>
+                        <span className="inline-block rounded-full bg-amber-400/80 text-slate-950 text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 mb-1">
+                          Popular Mix
+                        </span>
+                        <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900">
+                          {ALL_TOPICS.name} Adventure
+                        </h2>
+                        <p className="text-sm sm:text-base font-medium text-slate-700">
+                          {totalQuestionsCount > 0
+                            ? `Random surprise mix from all ${totalQuestionsCount.toLocaleString()} questions!`
+                            : "A surprise mix from every quiz topic!"}
+                        </p>
+                      </div>
+                    </div>
+                    <span className="kg-btn-cta px-6 py-3 text-base shrink-0 self-start sm:self-center">
+                      <PlayIcon className="h-5 w-5" aria-hidden="true" />
+                      <span>Play Mix</span>
                     </span>
                   </button>
                 )}
 
-                {filteredCategories.map((cat) => (
-                  <button
-                    key={cat.id}
-                    type="button"
-                    onClick={() => startQuiz(cat)}
-                    className="flex flex-col items-center justify-center p-6 bg-blue-50 hover:bg-blue-100 border-2 border-blue-300 rounded-2xl shadow-md hover:shadow-lg transition cursor-pointer"
-                  >
-                    <span className="text-5xl mb-3" aria-hidden="true">
-                      {cat.icon || "📚"}
-                    </span>
-                    <span className="text-2xl xl:text-3xl font-bold text-gray-900">
-                      {cat.name}
-                    </span>
-                    <span className="text-lg text-gray-600 mt-1">
-                      {(cat.questionCount ?? 0).toLocaleString()} Questions
-                    </span>
-                  </button>
-                ))}
-              </div>
+                {/* Topic Cards Grid */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+                  {filteredCategories.map((cat, idx) => {
+                    const theme =
+                      TOPIC_CARD_THEMES[idx % TOPIC_CARD_THEMES.length];
+                    return (
+                      <button
+                        key={cat.id}
+                        type="button"
+                        onClick={() => startQuiz(cat)}
+                        className={`group rounded-3xl border-2 p-5 sm:p-6 text-left shadow-xs hover:shadow-md hover:-translate-y-0.5 transition flex flex-col justify-between gap-4 cursor-pointer ${theme.card}`}
+                      >
+                        <div className="flex items-start justify-between gap-3">
+                          <span
+                            aria-hidden="true"
+                            className="inline-flex h-15 w-15 items-center justify-center rounded-2xl bg-white border border-white/80 text-4xl shadow-xs"
+                          >
+                            {cat.icon || "📚"}
+                          </span>
+                          <span
+                            className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-extrabold ${theme.pill}`}
+                          >
+                            {(cat.questionCount ?? 0).toLocaleString()} Qs
+                          </span>
+                        </div>
 
-              {filteredCategories.length === 0 && (
-                <div className="py-8 text-center">
-                  <p className="text-xl text-gray-700 mb-3">
-                    No quiz topics found matching &ldquo;{topicSearch}&rdquo;.
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => setTopicSearch("")}
-                    className="px-5 py-2.5 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-black font-bold text-lg cursor-pointer"
-                  >
-                    Show All {categories.length} Topics
-                  </button>
+                        <div className="flex items-end justify-between gap-2">
+                          <div>
+                            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-slate-900 leading-tight">
+                              {cat.name}
+                            </h3>
+                            <p className="text-xs font-bold text-slate-600 mt-1">
+                              Tap to start 10-question round
+                            </p>
+                          </div>
+                          <ChevronRightIcon
+                            className={`h-6 w-6 shrink-0 transition-transform group-hover:translate-x-1 ${theme.arrow}`}
+                            aria-hidden="true"
+                          />
+                        </div>
+                      </button>
+                    );
+                  })}
                 </div>
-              )}
-            </div>
-          )}
+
+                {filteredCategories.length === 0 && (
+                  <div className="py-10 text-center space-y-3">
+                    <p className="font-display text-xl font-bold text-slate-700">
+                      No quiz topics found matching &ldquo;{topicSearch}&rdquo;.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setTopicSearch("")}
+                      className="kg-btn-cta px-6 py-3 text-base"
+                    >
+                      Show All {categories.length} Topics
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
+          </section>
         </div>
       </div>
     );
@@ -556,15 +806,22 @@ const Quiz = () => {
   if (stage === "playing") {
     if (questionsLoading) {
       return (
-        <div className="flex justify-center px-4 pt-14 pb-24">
-          <div className="flex flex-col items-center text-center w-full max-w-2xl bg-white shadow-lg rounded-2xl p-8">
+        <div className="flex-1 flex items-center justify-center px-4 py-14">
+          <div className="kg-clay-card flex flex-col items-center text-center w-full max-w-xl p-10">
             <progress
               aria-label="Loading your quiz"
-              className="loading-spinner mb-4"
+              className="loading-spinner mb-5"
             />
-            <h2 className="text-2xl xl:text-4xl font-bold text-gray-800">
+            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900">
               Loading your quiz...
             </h2>
+            <p className="text-base text-slate-600 mt-1.5">
+              Picking 10 awesome{" "}
+              <strong className="text-indigo-700">
+                {selectedCategory.name}
+              </strong>{" "}
+              questions!
+            </p>
           </div>
         </div>
       );
@@ -572,28 +829,31 @@ const Quiz = () => {
 
     if (questionsError) {
       return (
-        <div className="flex justify-center px-4 pt-14 pb-24">
-          <div className="w-full max-w-2xl bg-white border-2 border-red-300 shadow-lg rounded-2xl p-8 text-center">
-            <h2 className="text-2xl xl:text-4xl font-bold text-red-600 mb-3">
+        <div className="flex-1 flex items-center justify-center px-4 py-14">
+          <div className="kg-clay-card w-full max-w-xl border-rose-200 p-8 text-center">
+            <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 mb-4">
+              <ExclamationTriangleIcon className="h-8 w-8" aria-hidden="true" />
+            </div>
+            <h2 className="font-display text-2xl sm:text-3xl font-black text-rose-700 mb-2">
               Oops! Couldn&apos;t load questions right now.
             </h2>
-            <p className="text-lg xl:text-xl text-gray-700 mb-6">
-              {questionsError}
-            </p>
-            <div className="flex flex-wrap justify-center gap-4">
+            <p className="text-base text-slate-600 mb-7">{questionsError}</p>
+            <div className="flex flex-wrap justify-center gap-3">
               <button
                 type="button"
                 onClick={() => startQuiz(selectedCategory)}
-                className="bg-yellow-400 hover:bg-yellow-300 text-black text-xl xl:text-2xl font-semibold px-8 py-4 rounded-2xl shadow-md transition cursor-pointer"
+                className="kg-btn-cta min-h-13 px-7 py-3 text-lg"
               >
-                Try Again
+                <ArrowPathIcon className="h-5 w-5" aria-hidden="true" />
+                <span>Try Again</span>
               </button>
               <button
                 type="button"
                 onClick={handleBackToTopics}
-                className="bg-gray-200 hover:bg-gray-300 text-gray-900 text-xl xl:text-2xl font-semibold px-8 py-4 rounded-2xl transition cursor-pointer"
+                className="kg-btn-soft min-h-13 px-7 py-3 text-lg"
               >
-                Choose Topic
+                <Squares2X2Icon className="h-5 w-5" aria-hidden="true" />
+                <span>Choose Topic</span>
               </button>
             </div>
           </div>
@@ -603,17 +863,21 @@ const Quiz = () => {
 
     if (quizQuestions.length === 0) {
       return (
-        <div className="flex justify-center px-4 pt-14 pb-24">
-          <div className="w-full max-w-2xl bg-white shadow-lg rounded-2xl p-8 text-center">
-            <h2 className="text-2xl xl:text-4xl font-bold text-gray-800 mb-4">
+        <div className="flex-1 flex items-center justify-center px-4 py-14">
+          <div className="kg-clay-card w-full max-w-xl p-8 text-center">
+            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900 mb-3">
               No active questions found for {selectedCategory.name} right now!
             </h2>
+            <p className="text-slate-600 mb-6">
+              Try another fun topic from our quiz library.
+            </p>
             <button
               type="button"
               onClick={handleBackToTopics}
-              className="bg-yellow-400 hover:bg-yellow-300 text-black text-xl xl:text-2xl font-semibold px-8 py-4 rounded-2xl shadow-md transition cursor-pointer"
+              className="kg-btn-cta min-h-13 px-7 py-3 text-lg"
             >
-              Choose Another Topic
+              <Squares2X2Icon className="h-5 w-5" aria-hidden="true" />
+              <span>Choose Another Topic</span>
             </button>
           </div>
         </div>
@@ -621,184 +885,462 @@ const Quiz = () => {
     }
 
     const activeQuestion = quizQuestions[currentQuestion];
-    const progressPercent = Math.round(
-      ((currentQuestion + 1) / quizQuestions.length) * 100
-    );
+    const hasAnswered = selectedOption !== null;
+    const isCorrectSelection =
+      hasAnswered && selectedOption === activeQuestion?.ans;
+    const liveScore = isCorrectSelection ? score + 1 : score;
+    const isLastQuestion = currentQuestion + 1 >= quizQuestions.length;
 
     return (
-      <div className="flex justify-center px-4 pt-10 pb-24">
-        <div className="flex flex-col text-center bg-white shadow-lg rounded-2xl p-6 xl:p-8 w-full max-w-3xl">
-          <div className="flex items-center justify-between gap-2 mb-4">
-            <span className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 font-semibold px-4 py-1.5 rounded-full text-lg">
-              <span aria-hidden="true">{selectedCategory.icon || "📚"}</span>
-              {selectedCategory.name}
-            </span>
+      <div className="px-4 sm:px-6 py-8 sm:py-10">
+        <div className="max-w-3xl mx-auto space-y-5">
+          {/* Top Quiz HUD */}
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <button
               type="button"
               onClick={handleBackToTopics}
-              className="text-lg text-blue-700 hover:underline font-medium cursor-pointer"
+              className="kg-btn-soft min-h-11 px-4 py-2 text-sm"
             >
-              Change Topic
+              <ArrowUturnLeftIcon className="h-4 w-4" aria-hidden="true" />
+              <span>Topics</span>
             </button>
+
+            <span className="inline-flex items-center gap-2 rounded-full bg-white border-2 border-indigo-200 px-4 py-1.5 font-display text-sm sm:text-base font-extrabold text-indigo-950 shadow-xs">
+              <span aria-hidden="true">{selectedCategory.icon || "📚"}</span>
+              <span>{selectedCategory.name}</span>
+            </span>
+
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 border-2 border-amber-300 px-4 py-1.5 font-display text-sm sm:text-base font-black text-amber-950 shadow-xs">
+              <StarIcon className="h-5 w-5 text-amber-500" aria-hidden="true" />
+              <span>Score: {liveScore}</span>
+            </span>
           </div>
 
-          <h2 className="text-2xl xl:text-4xl font-bold mb-3">
-            Question {currentQuestion + 1} of {quizQuestions.length}
-          </h2>
-
-          <div
-            className="w-full bg-gray-200 rounded-full h-3 mb-6 overflow-hidden"
-            aria-hidden="true"
-          >
+          {/* Segmented Progress Bar */}
+          <div className="bg-white rounded-2xl border-2 border-indigo-100 p-4 shadow-xs">
+            <div className="flex items-center justify-between text-sm font-bold text-slate-600 mb-2">
+              <span>
+                Question{" "}
+                <strong className="text-indigo-700">
+                  {currentQuestion + 1}
+                </strong>{" "}
+                of {quizQuestions.length}
+              </span>
+              <span>
+                {Math.round(
+                  ((currentQuestion + (hasAnswered ? 1 : 0)) /
+                    quizQuestions.length) *
+                    100
+                )}
+                % complete
+              </span>
+            </div>
             <div
-              className="bg-blue-500 h-full transition-all duration-300"
-              style={{ width: `${progressPercent}%` }}
-            />
+              className="grid gap-1.5"
+              style={{
+                gridTemplateColumns: `repeat(${quizQuestions.length}, minmax(0, 1fr))`,
+              }}
+              aria-hidden="true"
+            >
+              {quizQuestions.map((q, idx) => {
+                let segClass = "bg-slate-200";
+                if (idx < currentQuestion) {
+                  segClass = "bg-indigo-500";
+                } else if (idx === currentQuestion) {
+                  segClass = hasAnswered
+                    ? isCorrectSelection
+                      ? "bg-emerald-500"
+                      : "bg-rose-400"
+                    : "bg-amber-400";
+                }
+                return (
+                  <span
+                    key={q.id ?? idx}
+                    className={`h-2.5 rounded-full transition-colors duration-200 ${segClass}`}
+                  />
+                );
+              })}
+            </div>
           </div>
 
-          <p className="text-2xl xl:text-4xl font-medium text-gray-900 mb-8">
-            {activeQuestion?.question}
-          </p>
+          {/* Question & Options Clay Card */}
+          <section className="kg-clay-card p-6 sm:p-8 space-y-6">
+            <h1 className="font-display text-2xl sm:text-3xl font-black text-slate-900 leading-snug text-center">
+              {activeQuestion?.question}
+            </h1>
 
-          <div className="grid gap-4 xl:gap-5">
-            {[
-              activeQuestion?.option1,
-              activeQuestion?.option2,
-              activeQuestion?.option3,
-              activeQuestion?.option4,
-            ].map(
-              (option, index) =>
-                option && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+              {[
+                activeQuestion?.option1,
+                activeQuestion?.option2,
+                activeQuestion?.option3,
+                activeQuestion?.option4,
+              ].map((option, index) => {
+                if (!option) return null;
+                const optionNum = index + 1;
+                const letter = String.fromCharCode(65 + index);
+                const isSelected = selectedOption === optionNum;
+                const isRightOption = activeQuestion?.ans === optionNum;
+
+                let btnClass =
+                  "bg-white hover:bg-indigo-50/70 border-indigo-200 hover:border-indigo-400 text-slate-900 shadow-[0_4px_0_#C7D2FE] hover:-translate-y-0.5 active:translate-y-0.5";
+
+                if (hasAnswered) {
+                  if (isRightOption) {
+                    btnClass =
+                      "bg-emerald-50 border-emerald-500 text-emerald-950 shadow-[0_4px_0_#10B981]";
+                  } else if (isSelected) {
+                    btnClass =
+                      "bg-rose-50 border-rose-400 text-rose-950 shadow-[0_4px_0_#FB7185]";
+                  } else {
+                    btnClass =
+                      "bg-slate-50 border-slate-200 text-slate-400 opacity-75";
+                  }
+                }
+
+                return (
                   <button
-                    key={index}
+                    key={optionNum}
                     type="button"
-                    onClick={() => handleAnswer(index + 1)}
-                    className="w-full px-5 py-3.5 bg-blue-500 text-white text-2xl xl:text-4xl rounded-xl hover:bg-blue-600 transition cursor-pointer"
+                    disabled={hasAnswered}
+                    onClick={() => handleSelectOption(optionNum)}
+                    className={`w-full min-h-16 px-4 py-4 rounded-2xl border-2 text-left flex items-center justify-between gap-3 transition duration-150 ${
+                      hasAnswered ? "cursor-default" : "cursor-pointer"
+                    } ${btnClass}`}
                   >
-                    {option}
+                    <span className="flex items-center gap-3 min-w-0">
+                      <span
+                        aria-hidden="true"
+                        className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border-2 font-display text-base font-black ${
+                          hasAnswered && isRightOption
+                            ? "bg-emerald-500 text-white border-emerald-600"
+                            : hasAnswered && isSelected
+                              ? "bg-rose-500 text-white border-rose-600"
+                              : OPTION_BADGE_STYLES[index]
+                        }`}
+                      >
+                        {letter}
+                      </span>
+                      <span className="font-display text-lg sm:text-xl font-extrabold leading-snug break-words">
+                        {option}
+                      </span>
+                    </span>
+
+                    {hasAnswered && isRightOption && (
+                      <CheckCircleIcon
+                        className="h-7 w-7 text-emerald-600 shrink-0"
+                        aria-hidden="true"
+                      />
+                    )}
+                    {hasAnswered && isSelected && !isRightOption && (
+                      <XCircleIcon
+                        className="h-7 w-7 text-rose-600 shrink-0"
+                        aria-hidden="true"
+                      />
+                    )}
                   </button>
-                )
+                );
+              })}
+            </div>
+
+            {/* Instant Feedback & Explanation Callout */}
+            {hasAnswered ? (
+              <div
+                role="status"
+                aria-live="polite"
+                className={`rounded-2xl border-2 p-5 space-y-4 ${
+                  isCorrectSelection
+                    ? "bg-emerald-50 border-emerald-300"
+                    : "bg-amber-50 border-amber-300"
+                }`}
+              >
+                <div className="flex items-start gap-3">
+                  {isCorrectSelection ? (
+                    <CheckCircleIcon
+                      className="h-7 w-7 text-emerald-600 shrink-0 mt-0.5"
+                      aria-hidden="true"
+                    />
+                  ) : (
+                    <LightBulbIcon
+                      className="h-7 w-7 text-amber-600 shrink-0 mt-0.5"
+                      aria-hidden="true"
+                    />
+                  )}
+                  <div className="space-y-1">
+                    <p
+                      className={`font-display text-xl font-black ${
+                        isCorrectSelection
+                          ? "text-emerald-900"
+                          : "text-amber-950"
+                      }`}
+                    >
+                      {isCorrectSelection
+                        ? "Awesome! That's correct!"
+                        : `Good try! The correct answer is "${activeQuestion[`option${activeQuestion.ans}`]}".`}
+                    </p>
+                    {activeQuestion?.definition && (
+                      <p className="text-base text-slate-700 leading-relaxed">
+                        {activeQuestion.definition}
+                      </p>
+                    )}
+                  </div>
+                </div>
+
+                <div className="flex justify-end">
+                  <button
+                    ref={nextBtnRef}
+                    type="button"
+                    onClick={handleAdvanceQuestion}
+                    className="kg-btn-cta w-full sm:w-auto min-h-13 px-7 py-3 text-lg"
+                  >
+                    <span>
+                      {isLastQuestion ? "See My Results" : "Next Question"}
+                    </span>
+                    <ArrowRightIcon className="h-5 w-5" aria-hidden="true" />
+                  </button>
+                </div>
+              </div>
+            ) : (
+              <p className="text-center text-xs sm:text-sm font-semibold text-slate-500">
+                Tip: Tap an answer card or press keys 1–4 on your keyboard.
+              </p>
             )}
-          </div>
+          </section>
         </div>
       </div>
     );
   }
 
   // 3. RESULTS VIEW
-  const pct =
-    quizQuestions.length > 0
-      ? Math.round((score / quizQuestions.length) * 100)
-      : 0;
+  const totalQ = quizQuestions.length;
+  const pct = totalQ > 0 ? Math.round((score / totalQ) * 100) : 0;
+  const missedCount = Math.max(0, totalQ - score);
+  const tier = getResultTier(pct);
 
   return (
-    <div className="flex justify-center px-4 pt-10 pb-24">
-      <div className="flex flex-col text-center bg-white shadow-lg rounded-2xl p-6 xl:p-10 w-full max-w-5xl">
-        <div className="mb-3">
-          <span className="inline-flex items-center gap-2 bg-blue-100 text-blue-900 font-semibold px-4 py-1.5 rounded-full text-lg">
-            <span aria-hidden="true">{selectedCategory.icon || "📚"}</span>
-            {selectedCategory.name}
-          </span>
-        </div>
-
-        <h2 className="text-3xl xl:text-6xl font-bold mb-3">
-          Quiz Completed 🎉
-        </h2>
-
-        <p className="text-2xl xl:text-4xl mb-4">
-          Your Score: <span className="font-bold">{score}</span> /{" "}
-          {quizQuestions.length} ({pct}%)
-        </p>
-
-        {user ? (
-          <div
-            role="status"
-            className="mb-6 mx-auto max-w-xl rounded-xl bg-green-50 border border-green-300 px-5 py-3 text-green-900 font-semibold text-lg"
-          >
-            {savingScore
-              ? "Saving your score to your dashboard..."
-              : savedRankInfo?.rank
-                ? `🏆 Saved to your Quiz History! Your Leaderboard Rank: #${savedRankInfo.rank} of ${savedRankInfo.totalRankedPlayers}`
-                : "✅ Saved to your Quiz Participation History!"}
-          </div>
-        ) : (
-          <div
-            role="status"
-            className="mb-6 mx-auto max-w-2xl rounded-xl bg-blue-50 border border-blue-200 px-5 py-4 text-gray-800 text-lg space-y-1.5"
-          >
-            {guestSavedBanner && (
-              <p className="font-bold text-green-800">
-                ✅ Saved to Guest Progress on this device! (
-                {guestStats.quizzesPlayed} quiz
-                {guestStats.quizzesPlayed === 1 ? "" : "zes"} played · Best:{" "}
-                {guestStats.bestScore} pts · Avg: {guestStats.avgPercentage}%)
-              </p>
-            )}
-            <p>
-              Want to save your {guestStats.quizzesPlayed || ""} round
-              {guestStats.quizzesPlayed === 1 ? "" : "s"} forever and climb the
-              Leaderboard?{" "}
-              <Link
-                to="/register"
-                className="text-blue-700 font-bold hover:underline"
-              >
-                Register Free
-              </Link>{" "}
-              or{" "}
-              <Link
-                to="/login"
-                className="text-blue-700 font-bold hover:underline"
-              >
-                Sign In
-              </Link>{" "}
-              — your guest scores sync automatically!
-            </p>
-          </div>
-        )}
-
-        {wrongAnswers.length === 0 ? (
-          <p className="text-2xl xl:text-4xl mb-10 text-green-600 font-bold">
-            Perfect! You got all answers correct! 🎉
-          </p>
-        ) : (
-          <div className="mb-10 text-left">
-            <h3
-              id="wrong-answers-heading"
-              className="text-2xl xl:text-4xl font-bold mb-4 text-red-600 text-center"
+    <div className="px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div className="max-w-5xl mx-auto space-y-6">
+        {/* Celebration Hero Card */}
+        <section className="kg-clay-card p-6 sm:p-10 text-center space-y-6">
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            <span className="inline-flex items-center gap-2 rounded-full bg-indigo-50 border border-indigo-200 px-4 py-1.5 font-display text-sm font-extrabold text-indigo-900">
+              <span aria-hidden="true">{selectedCategory.icon || "📚"}</span>
+              <span>{selectedCategory.name}</span>
+            </span>
+            <span
+              className={`inline-flex items-center gap-1 rounded-full border px-3.5 py-1.5 font-display text-sm font-extrabold ${tier.badgeClass}`}
             >
-              Questions You Got Wrong:
-            </h3>
+              <TrophyIcon className="h-4 w-4" aria-hidden="true" />
+              <span>{tier.title}</span>
+            </span>
+          </div>
+
+          {/* 3-Star Display */}
+          <div
+            className="flex items-center justify-center gap-2"
+            aria-label={`${tier.stars} out of 3 stars`}
+          >
+            {[1, 2, 3].map((starIdx) =>
+              starIdx <= tier.stars ? (
+                <StarIcon
+                  key={starIdx}
+                  className={`text-amber-400 drop-shadow-xs ${
+                    starIdx === 2 ? "h-12 w-12 -mt-2" : "h-9 w-9"
+                  }`}
+                  aria-hidden="true"
+                />
+              ) : (
+                <StarOutlineIcon
+                  key={starIdx}
+                  className={`text-slate-300 ${
+                    starIdx === 2 ? "h-12 w-12 -mt-2" : "h-9 w-9"
+                  }`}
+                  aria-hidden="true"
+                />
+              )
+            )}
+          </div>
+
+          {/* Conic Score Ring + Title */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-10">
+            <div
+              className="relative h-36 w-36 rounded-full flex items-center justify-center shadow-md shrink-0"
+              style={{
+                background: `conic-gradient(${tier.ringColor} ${pct * 3.6}deg, #E2E8F0 0deg)`,
+              }}
+            >
+              <div className="h-28 w-28 rounded-full bg-white flex flex-col items-center justify-center shadow-inner">
+                <span className="font-display text-3xl font-black text-slate-900">
+                  {pct}%
+                </span>
+                <span className="text-xs font-bold text-slate-500">
+                  {score} / {totalQ}
+                </span>
+              </div>
+            </div>
+
+            <div className="text-center sm:text-left max-w-md space-y-2">
+              <h1 className="font-display text-3xl sm:text-4xl font-black text-slate-900">
+                {tier.title}
+              </h1>
+              <p className="text-base sm:text-lg text-slate-600">
+                {tier.subtitle}
+              </p>
+
+              <div className="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-2">
+                <span className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 border border-emerald-200 px-3 py-1.5 text-sm font-bold text-emerald-800">
+                  <CheckCircleIcon className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+                  <span>{score} Correct</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-xl bg-rose-50 border border-rose-200 px-3 py-1.5 text-sm font-bold text-rose-800">
+                  <XCircleIcon className="h-4 w-4 text-rose-600" aria-hidden="true" />
+                  <span>{missedCount} Missed</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          {/* Save Status Banner */}
+          {user ? (
+            <div
+              role="status"
+              className="mx-auto max-w-2xl rounded-2xl bg-emerald-50 border-2 border-emerald-200 px-5 py-3.5 text-emerald-950 font-bold text-base flex items-center justify-center gap-2"
+            >
+              <TrophyIcon className="h-5 w-5 text-emerald-600 shrink-0" aria-hidden="true" />
+              <span>
+                {savingScore
+                  ? "Saving your score to your dashboard..."
+                  : savedRankInfo?.rank
+                    ? `Saved! Your Leaderboard Rank is #${savedRankInfo.rank} of ${savedRankInfo.totalRankedPlayers}.`
+                    : "Saved to your Quiz Participation History!"}
+              </span>
+            </div>
+          ) : (
+            <div
+              role="status"
+              className="mx-auto max-w-2xl rounded-2xl bg-indigo-50 border-2 border-indigo-200 px-5 py-4 text-slate-800 text-sm sm:text-base space-y-1.5"
+            >
+              {guestSavedBanner && (
+                <p className="font-bold text-emerald-800 flex items-center justify-center gap-1.5">
+                  <CheckCircleIcon className="h-5 w-5 text-emerald-600 shrink-0" aria-hidden="true" />
+                  <span>
+                    Saved to Guest Progress on this device! (
+                    {guestStats.quizzesPlayed} quiz
+                    {guestStats.quizzesPlayed === 1 ? "" : "zes"} · Best:{" "}
+                    {guestStats.bestScore} pts · Avg: {guestStats.avgPercentage}
+                    %)
+                  </span>
+                </p>
+              )}
+              <p>
+                Want to save your rounds forever and climb the Leaderboard?{" "}
+                <Link
+                  to="/register"
+                  className="text-indigo-700 font-extrabold hover:underline"
+                >
+                  Register Free
+                </Link>{" "}
+                or{" "}
+                <Link
+                  to="/login"
+                  className="text-indigo-700 font-extrabold hover:underline"
+                >
+                  Sign In
+                </Link>{" "}
+                — your guest scores sync automatically!
+              </p>
+            </div>
+          )}
+
+          {/* Action Buttons */}
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
+            <button
+              type="button"
+              onClick={() => startQuiz(selectedCategory)}
+              className="kg-btn-success min-h-13 px-6 py-3 text-lg"
+            >
+              <ArrowPathIcon className="h-5 w-5" aria-hidden="true" />
+              <span>Play Again</span>
+            </button>
+            <button
+              type="button"
+              onClick={handleBackToTopics}
+              className="kg-btn-cta min-h-13 px-6 py-3 text-lg"
+            >
+              <Squares2X2Icon className="h-5 w-5" aria-hidden="true" />
+              <span>Choose Topic</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setShareOpen(true)}
+              className="kg-btn-primary min-h-13 px-6 py-3 text-lg"
+            >
+              <ShareIcon className="h-5 w-5" aria-hidden="true" />
+              <span>Share Result</span>
+            </button>
+            {user && (
+              <Link
+                to={user.role === "ADMIN" ? "/admin" : "/dashboard"}
+                className="kg-btn-soft min-h-13 px-6 py-3 text-lg"
+              >
+                <TrophyIcon className="h-5 w-5 text-indigo-600" aria-hidden="true" />
+                <span>My Dashboard</span>
+              </Link>
+            )}
+          </div>
+        </section>
+
+        {/* Wrong Answers Review */}
+        {wrongAnswers.length > 0 && (
+          <section className="kg-clay-card p-6 sm:p-8 space-y-4">
+            <div className="flex items-center gap-2.5">
+              <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+                <LightBulbIcon className="h-6 w-6" aria-hidden="true" />
+              </div>
+              <div>
+                <h2
+                  id="wrong-answers-heading"
+                  className="font-display text-2xl font-black text-slate-900"
+                >
+                  Review &amp; Learn ({wrongAnswers.length})
+                </h2>
+                <p className="text-sm text-slate-600">
+                  Check the explanations below to master these questions next
+                  time!
+                </p>
+              </div>
+            </div>
 
             <div
               tabIndex={0}
               role="region"
               aria-labelledby="wrong-answers-heading"
-              className="wrong-answers-table-wrapper rounded-xl border border-gray-200 p-1"
+              className="wrong-answers-table-wrapper rounded-2xl border-2 border-indigo-100"
             >
               <table className="wrong-answers-table bg-white">
                 <thead>
-                  <tr className="bg-gray-100">
+                  <tr className="bg-[#F8FAFF] text-slate-700 text-sm uppercase tracking-wider">
                     <th
                       scope="col"
-                      className="py-3 px-4 border-b text-xl xl:text-2xl text-left font-bold text-gray-800"
+                      className="py-3.5 px-4 border-b-2 border-indigo-100 text-left font-extrabold"
                     >
                       Question
                     </th>
                     <th
                       scope="col"
-                      className="py-3 px-4 border-b text-xl xl:text-2xl text-left font-bold text-gray-800"
+                      className="py-3.5 px-4 border-b-2 border-indigo-100 text-left font-extrabold"
                     >
                       Your Answer
                     </th>
                     <th
                       scope="col"
-                      className="py-3 px-4 border-b text-xl xl:text-2xl text-left font-bold text-gray-800"
+                      className="py-3.5 px-4 border-b-2 border-indigo-100 text-left font-extrabold"
                     >
                       Correct Answer
                     </th>
                     <th
                       scope="col"
-                      className="py-3 px-4 border-b text-xl xl:text-2xl text-left font-bold text-gray-800"
+                      className="py-3.5 px-4 border-b-2 border-indigo-100 text-left font-extrabold"
                     >
                       Explanation
                     </th>
@@ -806,20 +1348,27 @@ const Quiz = () => {
                 </thead>
                 <tbody>
                   {wrongAnswers.map((item, index) => (
-                    <tr key={index} className="border-b border-gray-200">
+                    <tr
+                      key={index}
+                      className="border-b border-slate-100 hover:bg-indigo-50/30"
+                    >
                       <th
                         scope="row"
-                        className="py-3 px-4 text-xl text-gray-900 font-semibold text-left align-top"
+                        className="py-3.5 px-4 text-base text-slate-900 font-bold text-left align-top"
                       >
                         {item.question}
                       </th>
-                      <td className="py-3 px-4 text-xl text-red-600 font-medium align-top">
-                        {item.yourAnswer}
+                      <td className="py-3.5 px-4 text-base align-top">
+                        <span className="inline-block rounded-lg bg-rose-50 border border-rose-200 px-2.5 py-1 text-rose-700 font-bold">
+                          {item.yourAnswer}
+                        </span>
                       </td>
-                      <td className="py-3 px-4 text-xl text-green-600 font-medium align-top">
-                        {item.correctAnswer}
+                      <td className="py-3.5 px-4 text-base align-top">
+                        <span className="inline-block rounded-lg bg-emerald-50 border border-emerald-200 px-2.5 py-1 text-emerald-800 font-bold">
+                          {item.correctAnswer}
+                        </span>
                       </td>
-                      <td className="py-3 px-4 text-lg xl:text-xl text-gray-800 align-top">
+                      <td className="py-3.5 px-4 text-base text-slate-700 leading-relaxed align-top">
                         {item.explanation}
                       </td>
                     </tr>
@@ -827,40 +1376,8 @@ const Quiz = () => {
                 </tbody>
               </table>
             </div>
-          </div>
+          </section>
         )}
-
-        <div className="flex flex-wrap justify-center gap-4 mb-4">
-          <button
-            type="button"
-            onClick={() => setShareOpen(true)}
-            className="px-7 py-4 bg-indigo-600 text-white text-xl xl:text-2xl font-semibold rounded-2xl hover:bg-indigo-700 shadow-md transition cursor-pointer"
-          >
-            📣 Share Result
-          </button>
-          <button
-            type="button"
-            onClick={() => startQuiz(selectedCategory)}
-            className="px-7 py-4 bg-green-500 text-white text-xl xl:text-2xl font-semibold rounded-2xl hover:bg-green-600 shadow-md transition cursor-pointer"
-          >
-            Restart Quiz
-          </button>
-          <button
-            type="button"
-            onClick={handleBackToTopics}
-            className="px-7 py-4 bg-yellow-400 text-black text-xl xl:text-2xl font-semibold rounded-2xl hover:bg-yellow-300 shadow-md transition cursor-pointer"
-          >
-            Choose Topic
-          </button>
-          {user && (
-            <Link
-              to={user.role === "ADMIN" ? "/admin" : "/dashboard"}
-              className="px-7 py-4 bg-blue-100 text-blue-900 text-xl xl:text-2xl font-semibold rounded-2xl hover:bg-blue-200 transition"
-            >
-              My Dashboard
-            </Link>
-          )}
-        </div>
       </div>
 
       <ShareResultModal
@@ -868,8 +1385,10 @@ const Quiz = () => {
         onClose={() => setShareOpen(false)}
         shareData={{
           headline: `${selectedCategory.icon || "📚"} ${selectedCategory.name} Quiz`,
-          text: `🎉 I scored ${score}/${quizQuestions.length} (${pct}%) in ${selectedCategory.name} on Kids Genius!${
-            savedRankInfo?.rank ? ` I'm ranked #${savedRankInfo.rank} on the Leaderboard!` : ""
+          text: `🎉 I scored ${score}/${totalQ} (${pct}%) in ${selectedCategory.name} on Kids Genius!${
+            savedRankInfo?.rank
+              ? ` I'm ranked #${savedRankInfo.rank} on the Leaderboard!`
+              : ""
           } Think you can beat my score?`,
         }}
       />

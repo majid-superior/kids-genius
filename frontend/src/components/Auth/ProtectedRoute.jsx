@@ -7,14 +7,17 @@ const ProtectedRoute = ({ allowedRole, children }) => {
 
   if (loading) {
     return (
-      <div className="flex justify-center px-4 pt-16 pb-24">
-        <div className="flex flex-col items-center bg-white shadow-lg rounded-2xl p-8 max-w-md w-full text-center">
+      <div className="flex-1 flex items-center justify-center px-4 py-16">
+        <div className="kg-clay-card flex flex-col items-center p-10 max-w-md w-full text-center">
           <progress
             aria-label="Checking your session"
-            className="loading-spinner mb-4"
+            className="loading-spinner mb-5"
           />
-          <p className="text-xl font-semibold text-gray-700">
+          <p className="font-display text-2xl font-extrabold text-slate-900">
             Loading your account...
+          </p>
+          <p className="text-sm text-slate-600 mt-1">
+            Getting your dashboard ready!
           </p>
         </div>
       </div>
