@@ -1,6 +1,5 @@
 import { useState } from "react";
 import {
-  ChatBubbleLeftRightIcon,
   LightBulbIcon,
   PaperAirplaneIcon,
   ShieldCheckIcon,
@@ -38,11 +37,7 @@ const Contact = () => {
     <div className="px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       <div className="max-w-6xl mx-auto space-y-8">
         {/* Header Banner */}
-        <section className="rounded-[2rem] bg-linear-to-br from-indigo-600 via-blue-600 to-violet-700 text-white p-8 sm:p-12 shadow-xl kg-hero-pattern border-2 border-indigo-400/40 text-center">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 border border-white/25 px-4 py-1.5 text-sm font-bold text-yellow-200 mb-4">
-            <ChatBubbleLeftRightIcon className="h-4 w-4 text-yellow-300" aria-hidden="true" />
-            <span>We&apos;d Love to Hear From You</span>
-          </span>
+        <section className="rounded-[2rem] bg-indigo-600 text-white p-8 sm:p-12 shadow-xl border-2 border-indigo-500 text-center">
           <h1 className="font-display text-4xl sm:text-5xl font-black tracking-tight mb-3">
             Get in Touch
           </h1>

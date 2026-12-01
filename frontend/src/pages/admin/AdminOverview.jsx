@@ -523,7 +523,7 @@ const AdminOverview = () => {
                 </div>
                 <div className="w-full bg-indigo-50 rounded-full h-3 overflow-hidden border border-indigo-100">
                   <div
-                    className="bg-linear-to-r from-indigo-500 to-blue-600 h-full rounded-full"
+                    className="bg-indigo-600 h-full rounded-full"
                     style={{
                       width: `${Math.max(bucket.count > 0 ? 4 : 0, bucket.share)}%`,
                     }}

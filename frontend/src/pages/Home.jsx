@@ -1,14 +1,12 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  AcademicCapIcon,
   ArrowRightIcon,
   BoltIcon,
   CheckCircleIcon,
   LightBulbIcon,
   PlayIcon,
   ShieldCheckIcon,
-  SparklesIcon,
   TrophyIcon,
   XCircleIcon,
 } from "@heroicons/react/24/solid";
@@ -93,15 +91,10 @@ const Home = () => {
     <div className="flex flex-col">
       {/* Hero Section */}
       <section className="px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 pb-8">
-        <div className="max-w-7xl mx-auto rounded-[2rem] bg-linear-to-br from-indigo-600 via-blue-600 to-violet-700 text-white shadow-[0_24px_50px_-18px_rgba(79,70,229,0.45)] overflow-hidden relative kg-hero-pattern border-2 border-indigo-400/40">
+        <div className="max-w-7xl mx-auto rounded-[2rem] bg-indigo-600 text-white shadow-[0_24px_50px_-18px_rgba(79,70,229,0.45)] overflow-hidden relative border-2 border-indigo-500">
           <div className="relative z-10 px-6 py-10 sm:px-10 sm:py-14 lg:px-14 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
             {/* Hero Copy */}
             <div className="lg:col-span-7 text-center lg:text-left">
-              <span className="inline-flex items-center gap-2 rounded-full bg-white/15 border border-white/25 px-4 py-1.5 text-sm font-bold text-yellow-200 backdrop-blur-xs mb-5">
-                <SparklesIcon className="h-4 w-4 text-yellow-300" aria-hidden="true" />
-                <span>Ages 6–12 · 100% Free &amp; Ad-Free</span>
-              </span>
-
               <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.08] tracking-tight mb-5">
                 Turn Everyday Curiosity Into{" "}
                 <span className="text-yellow-300">Genius Superpowers!</span>
@@ -147,15 +140,9 @@ const Home = () => {
             {/* Interactive Mini Quiz Preview Card */}
             <div className="lg:col-span-5">
               <div className="rounded-3xl bg-white text-slate-900 p-6 sm:p-7 shadow-2xl border-2 border-indigo-100">
-                <div className="flex items-center justify-between gap-2 mb-4">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 border border-indigo-200 px-3 py-1 text-xs font-extrabold text-indigo-800">
-                    <AcademicCapIcon className="h-4 w-4 text-indigo-600" aria-hidden="true" />
-                    <span>Try a Quick Question</span>
-                  </span>
-                  <span className="text-xs font-bold text-slate-500">
-                    {DEMO_QUESTION.topic}
-                  </span>
-                </div>
+                <p className="text-sm font-bold text-indigo-700 mb-2">
+                  {DEMO_QUESTION.topic}
+                </p>
 
                 <p className="font-display text-lg sm:text-xl font-extrabold text-slate-900 leading-snug mb-4">
                   {DEMO_QUESTION.question}
@@ -289,9 +276,6 @@ const Home = () => {
       <section className="px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="inline-block rounded-full bg-indigo-100 text-indigo-800 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider mb-3">
-              Designed for Young Learners
-            </span>
             <h2 className="font-display text-3xl sm:text-4xl font-black text-slate-900 mb-3">
               Why Kids &amp; Parents Love Kids Genius
             </h2>
@@ -364,7 +348,7 @@ const Home = () => {
 
       {/* Bottom Callout Banner */}
       <section className="px-4 sm:px-6 lg:px-8 pt-6 pb-14">
-        <div className="max-w-7xl mx-auto rounded-3xl bg-linear-to-r from-amber-100 via-yellow-50 to-sky-100 border-2 border-amber-300 p-7 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6 shadow-md">
+        <div className="max-w-7xl mx-auto rounded-3xl bg-amber-100 border-2 border-amber-300 p-7 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6 shadow-md">
           <div className="max-w-2xl">
             <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900 mb-2">
               Ready to test your knowledge?

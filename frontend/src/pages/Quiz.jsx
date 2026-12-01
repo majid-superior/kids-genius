@@ -12,7 +12,6 @@ import {
   PauseCircleIcon,
   PlayIcon,
   ShareIcon,
-  SparklesIcon,
   Squares2X2Icon,
   StarIcon,
   TrashIcon,
@@ -438,11 +437,7 @@ const Quiz = () => {
       <div className="px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
         <div className="max-w-6xl mx-auto space-y-6">
           {/* Page Header */}
-          <section className="rounded-[2rem] bg-linear-to-br from-indigo-600 via-blue-600 to-violet-700 text-white p-7 sm:p-10 shadow-xl kg-hero-pattern border-2 border-indigo-400/40 text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 border border-white/25 px-4 py-1.5 text-xs sm:text-sm font-bold text-yellow-200 mb-3">
-              <SparklesIcon className="h-4 w-4 text-yellow-300" aria-hidden="true" />
-              <span>10 Randomized Questions Per Round</span>
-            </span>
+          <section className="rounded-[2rem] bg-indigo-600 text-white p-7 sm:p-10 shadow-xl border-2 border-indigo-500 text-center">
             <h1 className="font-display text-3xl sm:text-5xl font-black tracking-tight mb-2.5">
               Choose Your Quiz Adventure
             </h1>
@@ -503,14 +498,10 @@ const Quiz = () => {
           {!user && guestStats.quizzesPlayed > 0 && (
             <section
               aria-labelledby="guest-progress-heading"
-              className="kg-clay-card p-5 sm:p-6 bg-linear-to-br from-indigo-50/80 to-white space-y-4"
+              className="kg-clay-card p-5 sm:p-6 bg-indigo-50 space-y-4"
             >
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div>
-                  <div className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-indigo-700 mb-1">
-                    <StarIcon className="h-4 w-4 text-amber-500" aria-hidden="true" />
-                    <span>Saved Locally on This Device</span>
-                  </div>
                   <h2
                     id="guest-progress-heading"
                     className="font-display text-2xl font-extrabold text-slate-900"
@@ -705,7 +696,7 @@ const Quiz = () => {
                   <button
                     type="button"
                     onClick={() => startQuiz(ALL_TOPICS)}
-                    className="group w-full rounded-3xl bg-linear-to-r from-amber-100 via-yellow-100 to-orange-100 hover:from-amber-200 hover:to-orange-200/90 border-2 border-amber-400 p-6 sm:p-7 text-left shadow-sm hover:shadow-md transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 cursor-pointer"
+                    className="group w-full rounded-3xl bg-amber-100 hover:bg-amber-200 border-2 border-amber-400 p-6 sm:p-7 text-left shadow-sm hover:shadow-md transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 cursor-pointer"
                   >
                     <div className="flex items-center gap-4">
                       <span
@@ -715,9 +706,6 @@ const Quiz = () => {
                         {ALL_TOPICS.icon}
                       </span>
                       <div>
-                        <span className="inline-block rounded-full bg-amber-400/80 text-slate-950 text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 mb-1">
-                          Popular Mix
-                        </span>
                         <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900">
                           {ALL_TOPICS.name} Adventure
                         </h2>
@@ -1127,12 +1115,6 @@ const Quiz = () => {
               <span aria-hidden="true">{selectedCategory.icon || "📚"}</span>
               <span>{selectedCategory.name}</span>
             </span>
-            <span
-              className={`inline-flex items-center gap-1 rounded-full border px-3.5 py-1.5 font-display text-sm font-extrabold ${tier.badgeClass}`}
-            >
-              <TrophyIcon className="h-4 w-4" aria-hidden="true" />
-              <span>{tier.title}</span>
-            </span>
           </div>
 
           {/* 3-Star Display */}
@@ -1161,15 +1143,35 @@ const Quiz = () => {
             )}
           </div>
 
-          {/* Conic Score Ring + Title */}
+          {/* Solid SVG Score Ring + Title */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-10">
-            <div
-              className="relative h-36 w-36 rounded-full flex items-center justify-center shadow-md shrink-0"
-              style={{
-                background: `conic-gradient(${tier.ringColor} ${pct * 3.6}deg, #E2E8F0 0deg)`,
-              }}
-            >
-              <div className="h-28 w-28 rounded-full bg-white flex flex-col items-center justify-center shadow-inner">
+            <div className="relative h-36 w-36 flex items-center justify-center shrink-0">
+              <svg
+                className="h-36 w-36 -rotate-90"
+                viewBox="0 0 120 120"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="60"
+                  cy="60"
+                  r="50"
+                  fill="#FFFFFF"
+                  stroke="#E2E8F0"
+                  strokeWidth="12"
+                />
+                <circle
+                  cx="60"
+                  cy="60"
+                  r="50"
+                  fill="none"
+                  stroke={tier.ringColor}
+                  strokeWidth="12"
+                  strokeLinecap="round"
+                  strokeDasharray={2 * Math.PI * 50}
+                  strokeDashoffset={2 * Math.PI * 50 * (1 - pct / 100)}
+                />
+              </svg>
+              <div className="absolute inset-0 flex flex-col items-center justify-center">
                 <span className="font-display text-3xl font-black text-slate-900">
                   {pct}%
                 </span>

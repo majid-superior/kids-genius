@@ -9,7 +9,9 @@
   - Chunky, friendly rounded geometry (`rounded-2xl` / `rounded-3xl`, 16–24px radii)
   - Soft layered clay shadows + crisp 2px pastel borders
   - Tactile 3D push buttons with subtle bottom lip & 150–200ms smooth press feedback (no layout shift)
-- **Secondary Style:** **Accessible & Ethical**
+- **Secondary Style:** **Accessible & Ethical + Flat Solid Colors**
+  - Strictly **solid colors** everywhere (never use CSS/Tailwind gradients on hero banners, cards, buttons, bars, or text)
+  - Clean, direct headings — **no decorative eyebrow/pill badges** above headings
   - Minimum 4.5:1 contrast for body text (7:1+ target for primary ink)
   - Visible 3px keyboard focus rings (`:focus-visible`)
   - Minimum 48×48px tap targets for children aged 6–12

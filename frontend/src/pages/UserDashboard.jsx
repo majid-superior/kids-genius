@@ -16,7 +16,6 @@ import {
   PlayIcon,
   PuzzlePieceIcon,
   ShareIcon,
-  SparklesIcon,
   TrophyIcon,
 } from "@heroicons/react/24/solid";
 import {
@@ -234,7 +233,7 @@ const UserDashboard = () => {
         )}
 
         {/* Welcome & Rank Banner */}
-        <section className="rounded-[2rem] bg-linear-to-br from-indigo-600 via-blue-600 to-violet-700 text-white p-6 sm:p-8 shadow-xl kg-hero-pattern border-2 border-indigo-400/40">
+        <section className="rounded-[2rem] bg-indigo-600 text-white p-6 sm:p-8 shadow-xl border-2 border-indigo-500">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
             <div className="flex items-center gap-4">
               <div
@@ -244,11 +243,7 @@ const UserDashboard = () => {
                 {getInitials(profile?.name)}
               </div>
               <div>
-                <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-3 py-0.5 text-xs font-extrabold uppercase tracking-wider text-yellow-200">
-                  <SparklesIcon className="h-3.5 w-3.5 text-yellow-300" aria-hidden="true" />
-                  <span>Learner Dashboard</span>
-                </span>
-                <h1 className="font-display text-3xl sm:text-4xl font-black mt-1">
+                <h1 className="font-display text-3xl sm:text-4xl font-black">
                   Hello, {profile?.name}!
                 </h1>
                 <p className="text-indigo-100 text-sm sm:text-base">

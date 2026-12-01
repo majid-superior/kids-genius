@@ -2,7 +2,6 @@ import { NavLink, Outlet } from "react-router-dom";
 import {
   ChartBarIcon,
   QuestionMarkCircleIcon,
-  ShieldCheckIcon,
   TagIcon,
   UsersIcon,
 } from "@heroicons/react/24/solid";
@@ -31,13 +30,9 @@ const AdminLayout = () => {
   return (
     <div className="px-4 sm:px-6 lg:px-8 py-7">
       <div className="max-w-7xl mx-auto space-y-6">
-        <section className="rounded-[2rem] bg-linear-to-br from-slate-900 via-indigo-900 to-blue-900 text-white p-6 sm:p-8 shadow-xl kg-hero-pattern border-2 border-indigo-400/30">
+        <section className="rounded-[2rem] bg-slate-900 text-white p-6 sm:p-8 shadow-xl border-2 border-slate-800">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
-              <span className="inline-flex items-center gap-1.5 bg-yellow-400 text-slate-950 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2.5">
-                <ShieldCheckIcon className="h-4 w-4" aria-hidden="true" />
-                <span>Administrator Portal</span>
-              </span>
               <h1 className="font-display text-2xl sm:text-4xl font-black tracking-tight">
                 Kids Genius Control Center
               </h1>

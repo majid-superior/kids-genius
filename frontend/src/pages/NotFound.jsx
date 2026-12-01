@@ -6,7 +6,7 @@ const NotFound = () => {
     <section className="flex-1 flex items-center justify-center px-4 py-14 sm:py-20">
       <div className="kg-clay-card max-w-xl w-full p-8 sm:p-12 text-center">
         <div className="inline-flex items-center justify-center rounded-3xl bg-indigo-50 border-2 border-indigo-200 px-6 py-3 mb-6">
-          <span className="font-display text-6xl sm:text-7xl font-black bg-linear-to-r from-indigo-600 via-blue-600 to-pink-500 bg-clip-text text-transparent">
+          <span className="font-display text-6xl sm:text-7xl font-black text-indigo-600">
             404
           </span>
         </div>

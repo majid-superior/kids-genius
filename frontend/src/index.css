@@ -210,28 +210,6 @@
   cursor: not-allowed;
 }
 
-/* Subtle playful dot-grid hero texture via ::before so Tailwind v4 background gradients stay intact */
-.kg-hero-pattern {
-  position: relative;
-  isolation: isolate;
-}
-
-.kg-hero-pattern::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  z-index: 0;
-  background-image: radial-gradient(rgb(255 255 255 / 0.18) 1.5px, transparent 1.5px);
-  background-size: 24px 24px;
-}
-
-.kg-hero-pattern > * {
-  position: relative;
-  z-index: 1;
-}
-
 /* Indeterminate <progress> loading spinner */
 @property --arc-start {
   syntax: "<angle>";

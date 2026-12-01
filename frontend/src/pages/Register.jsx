@@ -57,12 +57,6 @@ const Register = () => {
           <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-100 border-2 border-amber-300 text-amber-800 mb-3">
             <UserPlusIcon className="h-7 w-7" aria-hidden="true" />
           </div>
-          <div>
-            <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800 text-xs font-extrabold uppercase tracking-wider px-3 py-1 mb-2.5">
-              <SparklesIcon className="h-3.5 w-3.5 text-indigo-600" aria-hidden="true" />
-              <span>Free Learner Account</span>
-            </span>
-          </div>
           <h1
             id="signup-heading"
             className="font-display text-3xl sm:text-4xl font-black text-slate-900 mb-1.5"

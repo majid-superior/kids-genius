@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { Link, Outlet, useLocation } from "react-router-dom";
-import { ShieldCheckIcon, SparklesIcon } from "@heroicons/react/24/solid";
+import { SparklesIcon } from "@heroicons/react/24/solid";
 import Navigation from "../Navigation/Navigation";
 import Logo from "../Logo/Logo";
 import { trackVisitApi } from "../../services/api";
@@ -56,17 +56,11 @@ const Layout = () => {
       <footer className="mt-auto bg-white border-t-2 border-indigo-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-            <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
-              <img
-                src="/logo.png"
-                alt="Kids Genius"
-                className="h-8 w-auto object-contain self-start sm:self-auto"
-              />
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 text-xs font-bold text-emerald-800 self-start sm:self-auto">
-                <ShieldCheckIcon className="h-4 w-4 text-emerald-600" aria-hidden="true" />
-                Kid-Safe · Ad-Free Learning (Ages 6–12)
-              </span>
-            </div>
+            <img
+              src="/logo.png"
+              alt="Kids Genius"
+              className="h-8 w-auto object-contain self-start md:self-auto"
+            />
 
             <nav aria-label="Footer" className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-bold text-slate-600">
               <Link to="/" className="hover:text-indigo-700 transition">

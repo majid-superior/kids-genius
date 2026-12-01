@@ -4,7 +4,6 @@ import {
   ClipboardDocumentIcon,
   DevicePhoneMobileIcon,
   ShareIcon,
-  SparklesIcon,
 } from "@heroicons/react/24/outline";
 import ModalDialog from "../Modal/ModalDialog";
 
@@ -56,11 +55,7 @@ const ShareResultModal = ({ open, onClose, shareData }) => {
   return (
     <ModalDialog open={open} onClose={onClose} title="Share Your Achievement">
       <div className="space-y-5">
-        <div className="rounded-2xl bg-linear-to-br from-indigo-600 via-blue-600 to-violet-600 p-6 text-white text-center shadow-lg kg-hero-pattern">
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-bold uppercase tracking-wider mb-2">
-            <SparklesIcon className="h-4 w-4 text-yellow-300" aria-hidden="true" />
-            <span>Score Card</span>
-          </div>
+        <div className="rounded-2xl bg-indigo-600 p-6 text-white text-center shadow-lg">
           <p className="font-display text-lg font-extrabold text-indigo-100 mb-1">
             {headline}
           </p>
