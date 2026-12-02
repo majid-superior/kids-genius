@@ -280,7 +280,7 @@ const AdminOverview = () => {
             <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
               Question Bank
             </p>
-            <p className="font-display text-3xl font-black text-slate-900 mt-1">
+            <p className="font-display text-2xl font-black text-slate-900 mt-1 tracking-tight leading-none">
               {kpis.activeQuestions ?? 0}/{kpis.totalQuestions ?? 0}
             </p>
             <p className="text-xs font-medium text-slate-600 mt-1">

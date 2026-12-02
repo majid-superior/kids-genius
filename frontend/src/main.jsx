@@ -11,6 +11,7 @@ import Quiz from "./pages/Quiz";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import UserDashboard from "./pages/UserDashboard";
+import Leaderboard from "./pages/Leaderboard";
 import AdminLayout from "./pages/admin/AdminLayout";
 import AdminOverview from "./pages/admin/AdminOverview";
 import AdminUsers from "./pages/admin/AdminUsers";
@@ -31,6 +32,7 @@ const router = createBrowserRouter([
       { path: "quiz", element: <Quiz /> },
       { path: "login", element: <Login /> },
       { path: "register", element: <Register /> },
+      { path: "leaderboard", element: <Leaderboard /> },
       {
         path: "dashboard",
         element: (

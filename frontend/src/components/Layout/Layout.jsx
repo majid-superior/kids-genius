@@ -69,6 +69,9 @@ const Layout = () => {
               <Link to="/quiz" className="hover:text-indigo-700 transition">
                 Quizzes
               </Link>
+              <Link to="/leaderboard" className="hover:text-indigo-700 transition">
+                Leaderboard
+              </Link>
               <Link to="/about" className="hover:text-indigo-700 transition">
                 About
               </Link>

@@ -12,12 +12,14 @@ import {
   InformationCircleIcon,
   ChatBubbleLeftRightIcon,
   ChartBarSquareIcon,
+  TrophyIcon,
 } from "@heroicons/react/24/outline";
 import { useAuth } from "../../context/authContextStore";
 
 const BASE_NAV_ITEMS = [
   { to: "/", label: "Home", end: true, icon: HomeIcon },
   { to: "/quiz", label: "Quizzes", end: false, icon: PuzzlePieceIcon },
+  { to: "/leaderboard", label: "Leaderboard", end: false, icon: TrophyIcon },
   { to: "/about", label: "About", end: false, icon: InformationCircleIcon },
   { to: "/contact", label: "Contact", end: false, icon: ChatBubbleLeftRightIcon },
 ];

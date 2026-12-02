@@ -149,6 +149,11 @@ export async function fetchUserDashboard({ signal } = {}) {
   return request("/user/dashboard", { auth: true, signal });
 }
 
+// Public Leaderboard API (no auth required)
+export async function fetchPublicLeaderboard({ signal } = {}) {
+  return request("/leaderboard", { signal });
+}
+
 export async function recordQuizAttempt({
   categorySlug,
   score,
