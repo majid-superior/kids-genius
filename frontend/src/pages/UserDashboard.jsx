@@ -157,13 +157,13 @@ const UserDashboard = () => {
 
   if (loading) {
     return (
-      <div className="flex-1 flex items-center justify-center px-4 py-16">
-        <div className="kg-clay-card flex flex-col items-center p-10 max-w-md w-full text-center">
+      <div className="flex-1 flex items-center justify-center px-3 py-10">
+        <div className="kg-clay-card flex flex-col items-center p-6 sm:p-10 max-w-md w-full text-center">
           <progress
             aria-label="Loading your dashboard"
-            className="loading-spinner mb-5"
+            className="loading-spinner mb-4"
           />
-          <p className="font-display text-2xl font-extrabold text-slate-900">
+          <p className="font-display text-xl sm:text-2xl font-extrabold text-slate-900">
             Loading your dashboard...
           </p>
         </div>
@@ -173,19 +173,19 @@ const UserDashboard = () => {
 
   if (error) {
     return (
-      <div className="flex-1 flex items-center justify-center px-4 py-14">
-        <div className="kg-clay-card w-full max-w-xl border-rose-200 p-8 text-center">
-          <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 mb-4">
-            <ExclamationTriangleIcon className="h-8 w-8" aria-hidden="true" />
+      <div className="flex-1 flex items-center justify-center px-3 py-10">
+        <div className="kg-clay-card w-full max-w-xl border-rose-200 p-5 sm:p-8 text-center">
+          <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-rose-100 text-rose-600 mb-3">
+            <ExclamationTriangleIcon className="h-7 w-7" aria-hidden="true" />
           </div>
-          <h1 className="font-display text-2xl sm:text-3xl font-black text-rose-700 mb-2">
+          <h1 className="font-display text-xl sm:text-3xl font-black text-rose-700 mb-1.5">
             Oops! Couldn&apos;t load your dashboard.
           </h1>
-          <p className="text-base text-slate-600 mb-6">{error}</p>
+          <p className="text-sm sm:text-base text-slate-600 mb-5">{error}</p>
           <button
             type="button"
             onClick={() => loadDashboard()}
-            className="kg-btn-cta min-h-13 px-8 py-3 text-lg"
+            className="kg-btn-cta min-h-11 px-6 py-2.5 text-base"
           >
             <ArrowPathIcon className="h-5 w-5" aria-hidden="true" />
             <span>Try Again</span>
@@ -201,21 +201,21 @@ const UserDashboard = () => {
   const leaderboard = dashboard?.leaderboard || [];
 
   const tabs = [
-    { id: "history", label: "My Quiz History", icon: ClockIcon },
-    { id: "leaderboard", label: "Leaderboard", icon: TrophyIcon },
-    { id: "profile", label: "Profile & Password", icon: Cog6ToothIcon },
+    { id: "history", label: "History", fullLabel: "My Quiz History", icon: ClockIcon },
+    { id: "leaderboard", label: "Ranks", fullLabel: "Leaderboard", icon: TrophyIcon },
+    { id: "profile", label: "Profile", fullLabel: "Profile & Password", icon: Cog6ToothIcon },
   ];
 
   return (
-    <div className="px-4 sm:px-6 lg:px-8 py-8">
-      <div className="max-w-6xl mx-auto space-y-6">
+    <div className="px-2.5 sm:px-5 lg:px-8 py-3 sm:py-6">
+      <div className="max-w-6xl mx-auto space-y-3.5 sm:space-y-5">
         {syncedCountBanner > 0 && (
           <div
             role="status"
-            className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-emerald-50 border-2 border-emerald-300 px-5 py-4 text-emerald-950 shadow-xs"
+            className="flex flex-wrap items-center justify-between gap-2.5 rounded-xl sm:rounded-2xl bg-emerald-50 border-2 border-emerald-300 px-3.5 py-2.5 sm:px-5 sm:py-3.5 text-emerald-950 shadow-xs"
           >
-            <p className="font-display text-base sm:text-lg font-extrabold flex items-center gap-2">
-              <CheckCircleIcon className="h-6 w-6 text-emerald-600 shrink-0" aria-hidden="true" />
+            <p className="font-display text-xs sm:text-base font-extrabold flex items-center gap-2">
+              <CheckCircleIcon className="h-5 w-5 text-emerald-600 shrink-0" aria-hidden="true" />
               <span>
                 Awesome! We synced {syncedCountBanner} guest quiz round
                 {syncedCountBanner === 1 ? "" : "s"} from this device to your
@@ -225,7 +225,7 @@ const UserDashboard = () => {
             <button
               type="button"
               onClick={() => setSyncedCountBanner(0)}
-              className="kg-btn-success min-h-10 px-4 py-1.5 text-sm"
+              className="kg-btn-success min-h-9 px-3.5 py-1 text-xs sm:text-sm whitespace-nowrap"
             >
               Got it
             </button>
@@ -233,31 +233,31 @@ const UserDashboard = () => {
         )}
 
         {/* Welcome & Rank Banner */}
-        <section className="rounded-[2rem] bg-indigo-600 text-white p-6 sm:p-8 shadow-xl border-2 border-indigo-500">
-          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
-            <div className="flex items-center gap-4">
+        <section className="rounded-2xl sm:rounded-[2rem] bg-indigo-600 text-white p-4 sm:p-7 shadow-xl border-2 border-indigo-500">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 sm:gap-5">
+            <div className="flex items-center gap-3 sm:gap-4 min-w-0">
               <div
                 aria-hidden="true"
-                className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-yellow-400 text-slate-950 font-display text-2xl font-black shadow-md border-2 border-yellow-200"
+                className="inline-flex h-11 w-11 sm:h-15 sm:w-15 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-yellow-400 text-slate-950 font-display text-lg sm:text-2xl font-black shadow-md border-2 border-yellow-200"
               >
                 {getInitials(profile?.name)}
               </div>
-              <div>
-                <h1 className="font-display text-3xl sm:text-4xl font-black">
+              <div className="min-w-0">
+                <h1 className="font-display text-xl sm:text-3xl lg:text-4xl font-black truncate">
                   Hello, {profile?.name}!
                 </h1>
-                <p className="text-indigo-100 text-sm sm:text-base">
+                <p className="text-indigo-100 text-xs sm:text-base truncate">
                   {profile?.email}
                 </p>
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-2 sm:gap-3">
               <Link
                 to="/quiz"
-                className="kg-btn-cta min-h-13 px-6 py-3 text-base sm:text-lg"
+                className="kg-btn-cta min-h-10 sm:min-h-12 px-4 sm:px-6 py-2 sm:py-2.5 text-sm sm:text-base whitespace-nowrap"
               >
-                <PlayIcon className="h-5 w-5" aria-hidden="true" />
+                <PlayIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
                 <span>Play New Quiz</span>
               </Link>
               {stats.quizzesPlayed > 0 && (
@@ -273,66 +273,66 @@ const UserDashboard = () => {
                       } quizzes (${stats.avgPercentage}% accuracy)! Come challenge me!`,
                     })
                   }
-                  className="inline-flex items-center justify-center gap-2 min-h-13 px-5 py-3 rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-white/30 text-white font-display font-extrabold text-base sm:text-lg transition cursor-pointer"
+                  className="inline-flex items-center justify-center gap-1.5 sm:gap-2 min-h-10 sm:min-h-12 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl sm:rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-white/30 text-white font-display font-extrabold text-sm sm:text-base transition cursor-pointer whitespace-nowrap"
                 >
-                  <ShareIcon className="h-5 w-5" aria-hidden="true" />
-                  <span>Share My Rank</span>
+                  <ShareIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
+                  <span>Share Rank</span>
                 </button>
               )}
             </div>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 mt-7">
-            <div className="rounded-2xl bg-white/15 backdrop-blur-xs border border-white/20 p-4">
-              <div className="flex items-center justify-between text-indigo-100 text-xs sm:text-sm font-bold">
-                <span>Leaderboard Rank</span>
-                <TrophyIcon className="h-5 w-5 text-yellow-300" aria-hidden="true" />
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3.5 mt-4 sm:mt-6">
+            <div className="rounded-xl sm:rounded-2xl bg-white/15 backdrop-blur-xs border border-white/20 p-2.5 sm:p-4">
+              <div className="flex items-center justify-between text-indigo-100 text-[11px] sm:text-sm font-bold">
+                <span>Rank</span>
+                <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 text-yellow-300 shrink-0" aria-hidden="true" />
               </div>
-              <p className="font-display text-2xl sm:text-3xl font-black mt-1.5">
+              <p className="font-display text-xl sm:text-3xl font-black mt-1">
                 {stats.rank ? `#${stats.rank}` : "Unranked"}
               </p>
-              <p className="text-xs text-indigo-100/90 mt-0.5">
+              <p className="text-[11px] sm:text-xs text-indigo-100/90 mt-0.5 truncate">
                 {stats.rank
-                  ? `Out of ${stats.totalRankedPlayers} active player(s)`
+                  ? `of ${stats.totalRankedPlayers} player(s)`
                   : "Finish 1 quiz to rank!"}
               </p>
             </div>
 
-            <div className="rounded-2xl bg-white/15 backdrop-blur-xs border border-white/20 p-4">
-              <div className="flex items-center justify-between text-indigo-100 text-xs sm:text-sm font-bold">
-                <span>Quizzes Played</span>
-                <PuzzlePieceIcon className="h-5 w-5 text-sky-200" aria-hidden="true" />
+            <div className="rounded-xl sm:rounded-2xl bg-white/15 backdrop-blur-xs border border-white/20 p-2.5 sm:p-4">
+              <div className="flex items-center justify-between text-indigo-100 text-[11px] sm:text-sm font-bold">
+                <span>Quizzes</span>
+                <PuzzlePieceIcon className="h-4 w-4 sm:h-5 sm:w-5 text-sky-200 shrink-0" aria-hidden="true" />
               </div>
-              <p className="font-display text-2xl sm:text-3xl font-black mt-1.5">
+              <p className="font-display text-xl sm:text-3xl font-black mt-1">
                 {stats.quizzesPlayed || 0}
               </p>
-              <p className="text-xs text-indigo-100/90 mt-0.5">
-                Best round: {stats.bestScore || 0} pts
+              <p className="text-[11px] sm:text-xs text-indigo-100/90 mt-0.5 truncate">
+                Best: {stats.bestScore || 0} pts
               </p>
             </div>
 
-            <div className="rounded-2xl bg-white/15 backdrop-blur-xs border border-white/20 p-4">
-              <div className="flex items-center justify-between text-indigo-100 text-xs sm:text-sm font-bold">
-                <span>Total Points</span>
-                <BoltIcon className="h-5 w-5 text-amber-300" aria-hidden="true" />
+            <div className="rounded-xl sm:rounded-2xl bg-white/15 backdrop-blur-xs border border-white/20 p-2.5 sm:p-4">
+              <div className="flex items-center justify-between text-indigo-100 text-[11px] sm:text-sm font-bold">
+                <span>Points</span>
+                <BoltIcon className="h-4 w-4 sm:h-5 sm:w-5 text-amber-300 shrink-0" aria-hidden="true" />
               </div>
-              <p className="font-display text-2xl sm:text-3xl font-black mt-1.5">
+              <p className="font-display text-xl sm:text-3xl font-black mt-1">
                 {stats.totalScore || 0}
               </p>
-              <p className="text-xs text-indigo-100/90 mt-0.5">
-                Out of {stats.totalQuestions || 0} questions
+              <p className="text-[11px] sm:text-xs text-indigo-100/90 mt-0.5 truncate">
+                of {stats.totalQuestions || 0} Qs
               </p>
             </div>
 
-            <div className="rounded-2xl bg-white/15 backdrop-blur-xs border border-white/20 p-4">
-              <div className="flex items-center justify-between text-indigo-100 text-xs sm:text-sm font-bold">
-                <span>Average Accuracy</span>
-                <ChartBarIcon className="h-5 w-5 text-emerald-300" aria-hidden="true" />
+            <div className="rounded-xl sm:rounded-2xl bg-white/15 backdrop-blur-xs border border-white/20 p-2.5 sm:p-4">
+              <div className="flex items-center justify-between text-indigo-100 text-[11px] sm:text-sm font-bold">
+                <span>Accuracy</span>
+                <ChartBarIcon className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-300 shrink-0" aria-hidden="true" />
               </div>
-              <p className="font-display text-2xl sm:text-3xl font-black mt-1.5">
+              <p className="font-display text-xl sm:text-3xl font-black mt-1">
                 {stats.avgPercentage || 0}%
               </p>
-              <p className="text-xs text-indigo-100/90 mt-0.5">All-time average</p>
+              <p className="text-[11px] sm:text-xs text-indigo-100/90 mt-0.5 truncate">All-time avg</p>
             </div>
           </div>
         </section>
@@ -341,7 +341,7 @@ const UserDashboard = () => {
         <div
           role="tablist"
           aria-label="Dashboard sections"
-          className="flex flex-wrap gap-2 bg-white p-2 rounded-2xl shadow-xs border-2 border-indigo-100"
+          className="grid grid-cols-3 gap-1.5 sm:gap-2 bg-white p-1.5 sm:p-2 rounded-xl sm:rounded-2xl shadow-xs border-2 border-indigo-100"
         >
           {tabs.map((tab) => {
             const Icon = tab.icon;
@@ -353,14 +353,15 @@ const UserDashboard = () => {
                 role="tab"
                 aria-selected={isSelected}
                 onClick={() => setActiveTab(tab.id)}
-                className={`flex-1 min-w-44 min-h-12 py-2.5 px-4 rounded-xl font-display text-base font-extrabold inline-flex items-center justify-center gap-2 transition cursor-pointer ${
+                className={`min-h-10 sm:min-h-11 py-2 px-2 sm:px-4 rounded-lg sm:rounded-xl font-display text-xs sm:text-base font-extrabold inline-flex items-center justify-center gap-1.5 sm:gap-2 transition cursor-pointer whitespace-nowrap ${
                   isSelected
                     ? "bg-indigo-600 text-white shadow-sm"
                     : "text-slate-700 hover:bg-indigo-50 hover:text-indigo-900"
                 }`}
               >
-                <Icon className="h-5 w-5" aria-hidden="true" />
-                <span>{tab.label}</span>
+                <Icon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
+                <span className="sm:hidden">{tab.label}</span>
+                <span className="hidden sm:inline">{tab.fullLabel}</span>
               </button>
             );
           })}
@@ -368,26 +369,26 @@ const UserDashboard = () => {
 
         {/* TAB 1: QUIZ PARTICIPATION HISTORY */}
         {activeTab === "history" && (
-          <section className="kg-clay-card p-6 sm:p-7">
+          <section className="kg-clay-card p-3 sm:p-6">
             <h2
               id="user-history-heading"
-              className="font-display text-2xl font-black text-slate-900 mb-5"
+              className="font-display text-lg sm:text-2xl font-black text-slate-900 mb-3 sm:mb-4"
             >
               Quiz Participation History
             </h2>
 
             {history.length === 0 ? (
-              <div className="text-center py-12 px-4 rounded-2xl bg-[#F8FAFF] border-2 border-dashed border-indigo-200">
-                <p className="font-display text-2xl font-extrabold text-slate-800 mb-2">
+              <div className="text-center py-8 px-4 rounded-xl sm:rounded-2xl bg-[#F8FAFF] border-2 border-dashed border-indigo-200">
+                <p className="font-display text-lg sm:text-2xl font-extrabold text-slate-800 mb-1.5">
                   No completed quizzes yet!
                 </p>
-                <p className="text-slate-600 mb-6">
+                <p className="text-xs sm:text-base text-slate-600 mb-5">
                   Finish your first 10-question round to start building your
                   learning streak.
                 </p>
                 <Link
                   to="/quiz"
-                  className="kg-btn-cta min-h-13 px-8 py-3.5 text-lg"
+                  className="kg-btn-cta min-h-11 px-6 py-2.5 text-sm sm:text-base"
                 >
                   <PlayIcon className="h-5 w-5" aria-hidden="true" />
                   <span>Start Your First Quiz</span>
@@ -402,25 +403,25 @@ const UserDashboard = () => {
               >
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="border-b-2 border-indigo-100 text-slate-600 text-xs uppercase tracking-wider">
-                      <th scope="col" className="py-3 px-4 font-extrabold">
+                    <tr className="border-b-2 border-indigo-100 text-slate-600 text-[11px] sm:text-xs uppercase tracking-wider">
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold">
                         Topic
                       </th>
-                      <th scope="col" className="py-3 px-4 font-extrabold">
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
                         Score
                       </th>
-                      <th scope="col" className="py-3 px-4 font-extrabold">
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
                         Accuracy
                       </th>
-                      <th scope="col" className="py-3 px-4 font-extrabold">
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
                         Time
                       </th>
-                      <th scope="col" className="py-3 px-4 font-extrabold">
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
                         Date Played
                       </th>
                       <th
                         scope="col"
-                        className="py-3 px-4 font-extrabold text-right"
+                        className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold text-right whitespace-nowrap"
                       >
                         Share
                       </th>
@@ -430,20 +431,20 @@ const UserDashboard = () => {
                     {history.map((item) => (
                       <tr
                         key={item.id}
-                        className="border-b border-slate-100 hover:bg-indigo-50/40 transition-colors"
+                        className="border-b border-slate-100 hover:bg-indigo-50/40 transition-colors text-xs sm:text-sm"
                       >
-                        <td className="py-3.5 px-4 font-display font-extrabold text-slate-900 text-base">
-                          <span aria-hidden="true" className="mr-2">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 font-display font-extrabold text-slate-900">
+                          <span aria-hidden="true" className="mr-1.5">
                             {item.topicIcon || "📚"}
                           </span>
                           {item.topicName}
                         </td>
-                        <td className="py-3.5 px-4 font-display font-black text-slate-900 text-base">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 font-display font-black text-slate-900 whitespace-nowrap">
                           {item.score} / {item.totalQuestions}
                         </td>
-                        <td className="py-3.5 px-4">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 whitespace-nowrap">
                           <span
-                            className={`inline-block px-3 py-1 rounded-full text-xs font-extrabold border ${
+                            className={`inline-block px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-extrabold border ${
                               item.percentage >= 80
                                 ? "bg-emerald-50 text-emerald-800 border-emerald-200"
                                 : item.percentage >= 50
@@ -454,25 +455,26 @@ const UserDashboard = () => {
                             {item.percentage}%
                           </span>
                         </td>
-                        <td className="py-3.5 px-4 text-slate-600 font-medium text-sm">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 text-slate-600 font-medium whitespace-nowrap">
                           {formatDurationSec(item.durationSec)}
                         </td>
-                        <td className="py-3.5 px-4 text-slate-500 text-sm">
-                          {new Date(item.createdAt).toLocaleString()}
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 text-slate-500 whitespace-nowrap">
+                          {new Date(item.createdAt).toLocaleDateString()}
                         </td>
-                        <td className="py-3.5 px-4 text-right">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 text-right whitespace-nowrap">
                           <button
                             type="button"
+                            aria-label={`Share ${item.topicName} result`}
                             onClick={() =>
                               setSharePayload({
                                 headline: `${item.topicIcon || "📚"} ${item.topicName} Quiz Result`,
                                 text: `🎉 I scored ${item.score}/${item.totalQuestions} (${item.percentage}%) in ${item.topicName} on Kids Genius! Can you beat my score?`,
                               })
                             }
-                            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition cursor-pointer"
+                            className="inline-flex items-center gap-1 px-2 py-1.5 sm:px-3 sm:py-1.5 rounded-lg sm:rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition cursor-pointer"
                           >
-                            <ShareIcon className="h-3.5 w-3.5" aria-hidden="true" />
-                            <span>Share</span>
+                            <ShareIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                            <span className="hidden sm:inline">Share</span>
                           </button>
                         </td>
                       </tr>
@@ -486,26 +488,26 @@ const UserDashboard = () => {
 
         {/* TAB 2: LEADERBOARD */}
         {activeTab === "leaderboard" && (
-          <section className="kg-clay-card p-6 sm:p-7">
-            <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
-              <div className="flex items-center gap-2.5">
-                <TrophyIcon className="h-7 w-7 text-amber-500" aria-hidden="true" />
+          <section className="kg-clay-card p-3 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3 sm:mb-4">
+              <div className="flex items-center gap-2">
+                <TrophyIcon className="h-5 w-5 sm:h-6 sm:w-6 text-amber-500 shrink-0" aria-hidden="true" />
                 <h2
                   id="user-leaderboard-heading"
-                  className="font-display text-2xl font-black text-slate-900"
+                  className="font-display text-lg sm:text-2xl font-black text-slate-900"
                 >
                   Kids Genius Leaderboard
                 </h2>
               </div>
               {stats.rank && (
-                <span className="inline-flex items-center gap-1.5 bg-amber-100 border-2 border-amber-300 text-slate-900 font-display font-extrabold text-sm px-4 py-1.5 rounded-full">
-                  Your Current Rank: #{stats.rank}
+                <span className="inline-flex items-center gap-1.5 bg-amber-100 border-2 border-amber-300 text-slate-900 font-display font-extrabold text-xs sm:text-sm px-3 py-1 rounded-full">
+                  Your Rank: #{stats.rank}
                 </span>
               )}
             </div>
 
             {leaderboard.length === 0 ? (
-              <p className="text-lg text-slate-600 py-10 text-center">
+              <p className="text-sm sm:text-lg text-slate-600 py-8 text-center">
                 No scores on the leaderboard yet—be the first #1 champion!
               </p>
             ) : (
@@ -517,21 +519,21 @@ const UserDashboard = () => {
               >
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="border-b-2 border-indigo-100 text-slate-600 text-xs uppercase tracking-wider">
-                      <th scope="col" className="py-3 px-4 font-extrabold">
+                    <tr className="border-b-2 border-indigo-100 text-slate-600 text-[11px] sm:text-xs uppercase tracking-wider">
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
                         Rank
                       </th>
-                      <th scope="col" className="py-3 px-4 font-extrabold">
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold">
                         Player
                       </th>
-                      <th scope="col" className="py-3 px-4 font-extrabold">
-                        Total Points
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
+                        Points
                       </th>
-                      <th scope="col" className="py-3 px-4 font-extrabold">
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
                         Quizzes
                       </th>
-                      <th scope="col" className="py-3 px-4 font-extrabold">
-                        Avg Accuracy
+                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
+                        Accuracy
                       </th>
                     </tr>
                   </thead>
@@ -539,36 +541,36 @@ const UserDashboard = () => {
                     {leaderboard.map((row) => (
                       <tr
                         key={row.rank}
-                        className={`border-b border-slate-100 transition-colors ${
+                        className={`border-b border-slate-100 transition-colors text-xs sm:text-sm ${
                           row.isCurrentUser
                             ? "bg-amber-50/90 font-bold"
                             : "hover:bg-indigo-50/35"
                         }`}
                       >
-                        <td className="py-3.5 px-4">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 whitespace-nowrap">
                           <span
-                            className={`inline-flex items-center justify-center min-w-11 px-2.5 py-1 rounded-full border font-display text-sm font-black ${getRankBadgeStyle(
+                            className={`inline-flex items-center justify-center min-w-9 sm:min-w-11 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border font-display text-xs sm:text-sm font-black ${getRankBadgeStyle(
                               row.rank
                             )}`}
                           >
                             #{row.rank}
                           </span>
                         </td>
-                        <td className="py-3.5 px-4 font-display text-base font-extrabold text-slate-900">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 font-display text-xs sm:text-base font-extrabold text-slate-900">
                           {row.name}
                           {row.isCurrentUser && (
-                            <span className="ml-2 text-xs bg-indigo-600 text-white px-2.5 py-0.5 rounded-full font-bold">
+                            <span className="ml-1.5 text-[10px] sm:text-xs bg-indigo-600 text-white px-2 py-0.5 rounded-full font-bold">
                               You
                             </span>
                           )}
                         </td>
-                        <td className="py-3.5 px-4 font-display text-base font-black text-indigo-700">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 font-display text-xs sm:text-base font-black text-indigo-700 whitespace-nowrap">
                           {row.totalScore} pts
                         </td>
-                        <td className="py-3.5 px-4 text-slate-700 font-semibold">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 text-slate-700 font-semibold whitespace-nowrap">
                           {row.quizzesPlayed}
                         </td>
-                        <td className="py-3.5 px-4 text-slate-800 font-bold">
+                        <td className="py-2 px-2 sm:py-3 sm:px-4 text-slate-800 font-bold whitespace-nowrap">
                           {row.avgPercentage}%
                         </td>
                       </tr>
@@ -582,12 +584,12 @@ const UserDashboard = () => {
 
         {/* TAB 3: PROFILE & PASSWORD SETTINGS */}
         {activeTab === "profile" && (
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3.5 sm:gap-5">
             {/* Update Display Name + Immutable Email */}
-            <section className="kg-clay-card p-6 sm:p-7">
+            <section className="kg-clay-card p-4 sm:p-6">
               <h2
                 id="profile-form-heading"
-                className="font-display text-2xl font-black text-slate-900 mb-4"
+                className="font-display text-lg sm:text-2xl font-black text-slate-900 mb-3 sm:mb-4"
               >
                 Profile Details
               </h2>
@@ -595,7 +597,7 @@ const UserDashboard = () => {
               {profileStatus.text && (
                 <div
                   role="status"
-                  className={`mb-4 rounded-xl px-4 py-3 font-bold border-2 ${
+                  className={`mb-3.5 rounded-xl px-3.5 py-2.5 text-sm font-bold border-2 ${
                     profileStatus.type === "success"
                       ? "bg-emerald-50 border-emerald-300 text-emerald-900"
                       : "bg-rose-50 border-rose-300 text-rose-800"
@@ -609,22 +611,22 @@ const UserDashboard = () => {
                 aria-labelledby="profile-form-heading"
                 method="post"
                 onSubmit={handleProfileSave}
-                className="space-y-5"
+                className="space-y-3.5 sm:space-y-4"
               >
                 <div>
                   <label
                     htmlFor="profile-email-locked"
-                    className="flex items-center gap-1.5 font-display text-base font-extrabold text-slate-800 mb-0.5"
+                    className="flex items-center gap-1.5 font-display text-sm sm:text-base font-extrabold text-slate-800 mb-0.5"
                   >
                     <span>Email Address (Primary Key)</span>
                     <LockClosedIcon
-                      className="h-4 w-4 text-slate-500"
+                      className="h-4 w-4 text-slate-500 shrink-0"
                       aria-hidden="true"
                     />
                   </label>
                   <span
                     id="profile-email-note"
-                    className="block text-xs text-slate-500 mb-1.5"
+                    className="block text-xs text-slate-500 mb-1"
                   >
                     Your email is unique and permanent—it cannot be changed.
                   </span>
@@ -635,14 +637,14 @@ const UserDashboard = () => {
                     readOnly
                     aria-describedby="profile-email-note"
                     value={profile?.email || ""}
-                    className="form-control w-full rounded-xl border-2 border-slate-200 bg-slate-100 px-4 py-3 text-base text-slate-600 cursor-not-allowed"
+                    className="form-control w-full rounded-xl border-2 border-slate-200 bg-slate-100 px-3.5 py-2.5 text-base text-slate-600 cursor-not-allowed"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="profile-name"
-                    className="block font-display text-base font-extrabold text-slate-800 mb-1.5"
+                    className="block font-display text-sm sm:text-base font-extrabold text-slate-800 mb-1"
                   >
                     Full Name <span className="text-rose-600" aria-hidden="true">*</span>
                   </label>
@@ -656,7 +658,7 @@ const UserDashboard = () => {
                     required
                     value={nameInput}
                     onChange={(e) => setNameInput(e.target.value)}
-                    className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-4 py-3 text-base text-slate-900"
+                    className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 text-base text-slate-900"
                   />
                   <div className="field-error-msg">
                     Name must be between 2 and 80 characters.
@@ -666,7 +668,7 @@ const UserDashboard = () => {
                 <button
                   type="submit"
                   disabled={profileSaving}
-                  className="kg-btn-primary min-h-12 px-6 py-3 text-base"
+                  className="kg-btn-primary min-h-10 sm:min-h-11 px-5 py-2.5 text-sm sm:text-base"
                 >
                   {profileSaving ? "Saving..." : "Save Profile Name"}
                 </button>
@@ -674,10 +676,10 @@ const UserDashboard = () => {
             </section>
 
             {/* Change Password */}
-            <section className="kg-clay-card p-6 sm:p-7">
+            <section className="kg-clay-card p-4 sm:p-6">
               <h2
                 id="password-form-heading"
-                className="font-display text-2xl font-black text-slate-900 mb-4"
+                className="font-display text-lg sm:text-2xl font-black text-slate-900 mb-3 sm:mb-4"
               >
                 Change Password
               </h2>
@@ -685,7 +687,7 @@ const UserDashboard = () => {
               {pwStatus.text && (
                 <div
                   role="status"
-                  className={`mb-4 rounded-xl px-4 py-3 font-bold border-2 ${
+                  className={`mb-3.5 rounded-xl px-3.5 py-2.5 text-sm font-bold border-2 ${
                     pwStatus.type === "success"
                       ? "bg-emerald-50 border-emerald-300 text-emerald-900"
                       : "bg-rose-50 border-rose-300 text-rose-800"
@@ -699,12 +701,12 @@ const UserDashboard = () => {
                 aria-labelledby="password-form-heading"
                 method="post"
                 onSubmit={handlePasswordChange}
-                className="space-y-5"
+                className="space-y-3.5 sm:space-y-4"
               >
                 <div>
                   <label
                     htmlFor="current-password"
-                    className="block font-display text-base font-extrabold text-slate-800 mb-1.5"
+                    className="block font-display text-sm sm:text-base font-extrabold text-slate-800 mb-1"
                   >
                     Current Password{" "}
                     <span className="text-rose-600" aria-hidden="true">*</span>
@@ -718,7 +720,7 @@ const UserDashboard = () => {
                       required
                       value={currentPassword}
                       onChange={(e) => setCurrentPassword(e.target.value)}
-                      className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-4 py-3 pr-12 text-base text-slate-900"
+                      className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 pr-12 text-base text-slate-900"
                     />
                     <button
                       type="button"
@@ -727,7 +729,7 @@ const UserDashboard = () => {
                         showPasswords ? "Hide passwords" : "Show passwords"
                       }
                       onClick={() => setShowPasswords((p) => !p)}
-                      className="absolute right-2 inline-flex items-center justify-center min-h-10 min-w-10 rounded-lg text-slate-600 hover:bg-slate-200/70 cursor-pointer"
+                      className="absolute right-1.5 inline-flex items-center justify-center h-9 w-9 rounded-lg text-slate-600 hover:bg-slate-200/70 cursor-pointer"
                     >
                       {showPasswords ? (
                         <EyeSlashIcon className="h-5 w-5" aria-hidden="true" />
@@ -744,14 +746,14 @@ const UserDashboard = () => {
                 <div>
                   <label
                     htmlFor="new-password"
-                    className="block font-display text-base font-extrabold text-slate-800 mb-0.5"
+                    className="block font-display text-sm sm:text-base font-extrabold text-slate-800 mb-0.5"
                   >
                     New Password{" "}
                     <span className="text-rose-600" aria-hidden="true">*</span>
                   </label>
                   <span
                     id="new-pw-hint"
-                    className="block text-xs text-slate-500 mb-1.5"
+                    className="block text-xs text-slate-500 mb-1"
                   >
                     At least 6 characters long.
                   </span>
@@ -766,7 +768,7 @@ const UserDashboard = () => {
                     required
                     value={newPassword}
                     onChange={(e) => setNewPassword(e.target.value)}
-                    className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-4 py-3 text-base text-slate-900"
+                    className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 text-base text-slate-900"
                   />
                   <div className="field-error-msg">
                     New password must be at least 6 characters.
@@ -776,7 +778,7 @@ const UserDashboard = () => {
                 <button
                   type="submit"
                   disabled={pwSaving}
-                  className="kg-btn-cta min-h-12 px-6 py-3 text-base"
+                  className="kg-btn-cta min-h-10 sm:min-h-11 px-5 py-2.5 text-sm sm:text-base"
                 >
                   {pwSaving ? "Updating..." : "Update Password"}
                 </button>

@@ -434,14 +434,14 @@ const Quiz = () => {
   // 1. CATEGORY SELECTION VIEW
   if (stage === "select") {
     return (
-      <div className="px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-        <div className="max-w-6xl mx-auto space-y-6">
+      <div className="px-2.5 sm:px-5 lg:px-8 py-3 sm:py-6 lg:py-8">
+        <div className="max-w-6xl mx-auto space-y-3 sm:space-y-5">
           {/* Page Header */}
-          <section className="rounded-[2rem] bg-indigo-600 text-white p-7 sm:p-10 shadow-xl border-2 border-indigo-500 text-center">
-            <h1 className="font-display text-3xl sm:text-5xl font-black tracking-tight mb-2.5">
+          <section className="rounded-2xl sm:rounded-[2rem] bg-indigo-600 text-white p-4 sm:p-7 lg:p-9 shadow-xl border-2 border-indigo-500 text-center">
+            <h1 className="font-display text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight mb-1 sm:mb-2">
               Choose Your Quiz Adventure
             </h1>
-            <p className="text-base sm:text-xl text-indigo-100 max-w-2xl mx-auto">
+            <p className="text-xs sm:text-base lg:text-lg text-indigo-100 max-w-2xl mx-auto">
               Pick a favorite subject below—or mix everything together in{" "}
               <strong className="text-yellow-300">All Topics</strong>!
             </p>
@@ -451,43 +451,43 @@ const Quiz = () => {
           {resumableSession && (
             <section
               aria-label="Unfinished quiz round"
-              className="rounded-3xl bg-amber-50 border-2 border-amber-300 p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"
+              className="rounded-2xl sm:rounded-3xl bg-amber-50 border-2 border-amber-300 p-3.5 sm:p-5 shadow-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
             >
-              <div className="flex items-start gap-3.5">
-                <div className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-amber-200/80 text-amber-900">
-                  <PauseCircleIcon className="h-7 w-7" aria-hidden="true" />
+              <div className="flex items-start gap-2.5 sm:gap-3.5">
+                <div className="inline-flex h-10 w-10 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-amber-200/80 text-amber-900">
+                  <PauseCircleIcon className="h-6 w-6 sm:h-7 sm:w-7" aria-hidden="true" />
                 </div>
-                <div>
-                  <h2 className="font-display text-xl sm:text-2xl font-extrabold text-slate-900">
+                <div className="min-w-0">
+                  <h2 className="font-display text-base sm:text-xl font-extrabold text-slate-900">
                     Unfinished Round:{" "}
                     <span aria-hidden="true">
                       {resumableSession.selectedCategory?.icon || "📚"}
                     </span>{" "}
                     {resumableSession.selectedCategory?.name || "Quiz"}
                   </h2>
-                  <p className="text-base text-slate-700 mt-0.5">
+                  <p className="text-xs sm:text-sm text-slate-700 mt-0.5">
                     Question{" "}
                     <strong>{resumableSession.currentQuestion + 1}</strong> of{" "}
                     <strong>{resumableSession.quizQuestions.length}</strong> ·
-                    Current score: <strong>{resumableSession.score}</strong>
+                    Score: <strong>{resumableSession.score}</strong>
                   </p>
                 </div>
               </div>
-              <div className="flex flex-wrap gap-3 shrink-0">
+              <div className="flex flex-wrap gap-2 shrink-0">
                 <button
                   type="button"
                   onClick={handleResumeSession}
-                  className="kg-btn-success min-h-12 px-5 py-2.5 text-base"
+                  className="kg-btn-success min-h-10 sm:min-h-11 px-3.5 sm:px-5 py-2 text-xs sm:text-sm whitespace-nowrap"
                 >
-                  <PlayIcon className="h-5 w-5" aria-hidden="true" />
+                  <PlayIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>Resume Quiz</span>
                 </button>
                 <button
                   type="button"
                   onClick={handleDiscardResumeSession}
-                  className="kg-btn-soft min-h-12 px-4 py-2.5 text-base"
+                  className="kg-btn-soft min-h-10 sm:min-h-11 px-3 sm:px-4 py-2 text-xs sm:text-sm whitespace-nowrap"
                 >
-                  <TrashIcon className="h-4 w-4 text-slate-500" aria-hidden="true" />
+                  <TrashIcon className="h-4 w-4 text-slate-500 shrink-0" aria-hidden="true" />
                   <span>Discard</span>
                 </button>
               </div>
@@ -498,82 +498,82 @@ const Quiz = () => {
           {!user && guestStats.quizzesPlayed > 0 && (
             <section
               aria-labelledby="guest-progress-heading"
-              className="kg-clay-card p-5 sm:p-6 bg-indigo-50 space-y-4"
+              className="kg-clay-card p-3.5 sm:p-5 bg-indigo-50 space-y-3"
             >
-              <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+              <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 sm:gap-4">
                 <div>
                   <h2
                     id="guest-progress-heading"
-                    className="font-display text-2xl font-extrabold text-slate-900"
+                    className="font-display text-lg sm:text-2xl font-extrabold text-slate-900"
                   >
                     Your Guest Progress
                   </h2>
-                  <p className="text-sm sm:text-base text-slate-600 mt-0.5">
+                  <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
                     Register or sign in anytime to transfer these rounds to your
                     permanent Dashboard &amp; Leaderboard!
                   </p>
                 </div>
-                <div className="flex flex-wrap gap-2.5 shrink-0">
+                <div className="flex flex-wrap gap-2 shrink-0">
                   <Link
                     to="/register"
-                    className="kg-btn-cta min-h-12 px-5 py-2.5 text-base"
+                    className="kg-btn-cta min-h-10 sm:min-h-11 px-3.5 sm:px-5 py-2 text-xs sm:text-sm whitespace-nowrap"
                   >
                     Save Forever (Register)
                   </Link>
                   <Link
                     to="/login"
-                    className="kg-btn-primary min-h-12 px-5 py-2.5 text-base"
+                    className="kg-btn-primary min-h-10 sm:min-h-11 px-3.5 sm:px-5 py-2 text-xs sm:text-sm whitespace-nowrap"
                   >
                     Sign In
                   </Link>
                 </div>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                <div className="bg-white rounded-2xl p-3.5 border-2 border-indigo-100">
-                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wide">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
+                <div className="bg-white rounded-xl sm:rounded-2xl p-2.5 sm:p-3.5 border-2 border-indigo-100">
+                  <p className="text-[11px] sm:text-xs font-bold text-slate-500 uppercase tracking-wide">
                     Quizzes Played
                   </p>
-                  <p className="font-display text-2xl font-black text-slate-900 mt-0.5">
+                  <p className="font-display text-lg sm:text-2xl font-black text-slate-900 mt-0.5">
                     {guestStats.quizzesPlayed}
                   </p>
                 </div>
-                <div className="bg-white rounded-2xl p-3.5 border-2 border-indigo-100">
-                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wide">
+                <div className="bg-white rounded-xl sm:rounded-2xl p-2.5 sm:p-3.5 border-2 border-indigo-100">
+                  <p className="text-[11px] sm:text-xs font-bold text-slate-500 uppercase tracking-wide">
                     Total Points
                   </p>
-                  <p className="font-display text-2xl font-black text-indigo-700 mt-0.5">
+                  <p className="font-display text-lg sm:text-2xl font-black text-indigo-700 mt-0.5">
                     {guestStats.totalScore} / {guestStats.totalQuestions}
                   </p>
                 </div>
-                <div className="bg-white rounded-2xl p-3.5 border-2 border-indigo-100">
-                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wide">
+                <div className="bg-white rounded-xl sm:rounded-2xl p-2.5 sm:p-3.5 border-2 border-indigo-100">
+                  <p className="text-[11px] sm:text-xs font-bold text-slate-500 uppercase tracking-wide">
                     Best Score
                   </p>
-                  <p className="font-display text-2xl font-black text-emerald-700 mt-0.5">
+                  <p className="font-display text-lg sm:text-2xl font-black text-emerald-700 mt-0.5">
                     {guestStats.bestScore} pts
                   </p>
                 </div>
-                <div className="bg-white rounded-2xl p-3.5 border-2 border-indigo-100">
-                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wide">
+                <div className="bg-white rounded-xl sm:rounded-2xl p-2.5 sm:p-3.5 border-2 border-indigo-100">
+                  <p className="text-[11px] sm:text-xs font-bold text-slate-500 uppercase tracking-wide">
                     Avg Accuracy
                   </p>
-                  <p className="font-display text-2xl font-black text-violet-700 mt-0.5">
+                  <p className="font-display text-lg sm:text-2xl font-black text-violet-700 mt-0.5">
                     {guestStats.avgPercentage}%
                   </p>
                 </div>
               </div>
 
-              <details className="bg-white rounded-2xl border-2 border-indigo-100 px-4 py-3">
-                <summary className="font-display font-extrabold text-indigo-900 text-base cursor-pointer">
+              <details className="bg-white rounded-xl sm:rounded-2xl border-2 border-indigo-100 px-3 py-2 sm:px-4 sm:py-3">
+                <summary className="font-display font-extrabold text-indigo-900 text-sm sm:text-base cursor-pointer">
                   View Recent Guest Rounds ({guestAttempts.length})
                 </summary>
-                <div className="mt-3 space-y-2 border-t border-slate-100 pt-3">
+                <div className="mt-2.5 space-y-2 border-t border-slate-100 pt-2.5">
                   <ul className="divide-y divide-slate-100">
                     {guestAttempts.slice(0, 10).map((item) => (
                       <li
                         key={item.localId}
-                        className="py-2.5 flex flex-wrap items-center justify-between gap-2 text-sm sm:text-base"
+                        className="py-2 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm"
                       >
                         <span className="font-bold text-slate-900">
                           <span aria-hidden="true" className="mr-1.5">
@@ -593,11 +593,11 @@ const Quiz = () => {
                       </li>
                     ))}
                   </ul>
-                  <div className="pt-2 flex justify-end">
+                  <div className="pt-1.5 flex justify-end">
                     <button
                       type="button"
                       onClick={handleClearGuestHistory}
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-rose-700 hover:underline cursor-pointer"
+                      className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-rose-700 hover:underline cursor-pointer"
                     >
                       <TrashIcon className="h-4 w-4" aria-hidden="true" />
                       <span>Clear Local Guest History</span>
@@ -609,37 +609,37 @@ const Quiz = () => {
           )}
 
           {/* Main Topic Picker Surface */}
-          <section className="kg-clay-card p-6 sm:p-8">
+          <section className="kg-clay-card p-3 sm:p-6 lg:p-7">
             {categoriesLoading && (
-              <div className="py-14 flex flex-col items-center justify-center gap-4 text-center">
+              <div className="py-10 flex flex-col items-center justify-center gap-3 text-center">
                 <progress
                   aria-label="Loading quiz topics"
                   className="loading-spinner"
                 />
-                <p className="font-display text-2xl font-extrabold text-slate-800">
+                <p className="font-display text-xl font-extrabold text-slate-800">
                   Loading quiz topics...
                 </p>
-                <p className="text-sm text-slate-500">
+                <p className="text-xs sm:text-sm text-slate-500">
                   Shuffling fresh questions for you!
                 </p>
               </div>
             )}
 
             {!categoriesLoading && categoriesError && (
-              <div className="py-10 px-6 bg-rose-50 border-2 border-rose-200 rounded-3xl max-w-xl mx-auto text-center">
-                <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 mb-4">
-                  <ExclamationTriangleIcon className="h-8 w-8" aria-hidden="true" />
+              <div className="py-8 px-4 sm:px-6 bg-rose-50 border-2 border-rose-200 rounded-2xl sm:rounded-3xl max-w-xl mx-auto text-center">
+                <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-rose-100 text-rose-600 mb-3">
+                  <ExclamationTriangleIcon className="h-7 w-7" aria-hidden="true" />
                 </div>
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-rose-800 mb-2">
+                <h2 className="font-display text-xl sm:text-2xl font-extrabold text-rose-800 mb-1.5">
                   Oops! Couldn&apos;t load topics right now.
                 </h2>
-                <p className="text-base text-slate-700 mb-6">
+                <p className="text-sm sm:text-base text-slate-700 mb-5">
                   {categoriesError}
                 </p>
                 <button
                   type="button"
                   onClick={() => loadCategories()}
-                  className="kg-btn-cta min-h-13 px-8 py-3.5 text-lg"
+                  className="kg-btn-cta min-h-11 px-6 py-2.5 text-base"
                 >
                   <ArrowPathIcon className="h-5 w-5" aria-hidden="true" />
                   <span>Try Again</span>
@@ -648,16 +648,16 @@ const Quiz = () => {
             )}
 
             {!categoriesLoading && !categoriesError && (
-              <div className="space-y-6">
+              <div className="space-y-3 sm:space-y-5">
                 {/* Search Bar */}
                 {categories.length > 6 && (
-                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-3">
                     <div className="relative flex-1 max-w-xl">
                       <label htmlFor="quiz-topic-search" className="visually-hidden">
                         Search quiz topics
                       </label>
                       <MagnifyingGlassIcon
-                        className="h-5 w-5 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
+                        className="h-4 w-4 sm:h-5 sm:w-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                         aria-hidden="true"
                       />
                       <input
@@ -665,28 +665,28 @@ const Quiz = () => {
                         type="search"
                         value={topicSearch}
                         onChange={(e) => setTopicSearch(e.target.value)}
-                        placeholder={`Search ${categories.length} topics (e.g. Science, Math, Animals)...`}
-                        className="form-control w-full rounded-2xl border-2 border-indigo-200 bg-[#F8FAFF] focus:bg-white pl-12 pr-11 py-3 text-base sm:text-lg text-slate-900 placeholder:text-slate-400"
+                        placeholder={`Search ${categories.length} topics (Science, Math, Animals)...`}
+                        className="form-control w-full rounded-xl sm:rounded-2xl border-2 border-indigo-200 bg-[#F8FAFF] focus:bg-white pl-10 sm:pl-11 pr-10 py-2 text-sm sm:text-base text-slate-900 placeholder:text-slate-400"
                       />
                       {topicSearch && (
                         <button
                           type="button"
                           aria-label="Clear topic search"
                           onClick={() => setTopicSearch("")}
-                          className="absolute right-3 top-1/2 -translate-y-1/2 p-1.5 rounded-lg text-slate-500 hover:bg-slate-200 cursor-pointer"
+                          className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-500 hover:bg-slate-200 cursor-pointer"
                         >
-                          <XMarkIcon className="h-5 w-5" aria-hidden="true" />
+                          <XMarkIcon className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
                         </button>
                       )}
                     </div>
 
-                    <p className="text-sm font-bold text-slate-600">
+                    <p className="text-xs sm:text-sm font-bold text-slate-600">
                       Showing{" "}
                       <span className="text-indigo-700">
                         {filteredCategories.length}
                       </span>{" "}
                       of {categories.length} topics ·{" "}
-                      {totalQuestionsCount.toLocaleString()} questions
+                      {totalQuestionsCount.toLocaleString()} Qs
                     </p>
                   </div>
                 )}
@@ -696,35 +696,35 @@ const Quiz = () => {
                   <button
                     type="button"
                     onClick={() => startQuiz(ALL_TOPICS)}
-                    className="group w-full rounded-3xl bg-amber-100 hover:bg-amber-200 border-2 border-amber-400 p-6 sm:p-7 text-left shadow-sm hover:shadow-md transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 cursor-pointer"
+                    className="group w-full rounded-2xl sm:rounded-3xl bg-amber-100 hover:bg-amber-200 border-2 border-amber-400 p-3 sm:p-5 text-left shadow-sm hover:shadow-md transition flex items-center justify-between gap-3 cursor-pointer"
                   >
-                    <div className="flex items-center gap-4">
+                    <div className="flex items-center gap-3 sm:gap-4 min-w-0">
                       <span
                         aria-hidden="true"
-                        className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white border-2 border-amber-300 text-4xl shadow-xs"
+                        className="inline-flex h-11 w-11 sm:h-14 sm:w-14 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-white border-2 border-amber-300 text-2xl sm:text-3xl shadow-xs"
                       >
                         {ALL_TOPICS.icon}
                       </span>
-                      <div>
-                        <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900">
+                      <div className="min-w-0">
+                        <h2 className="font-display text-base sm:text-2xl font-black text-slate-900 truncate">
                           {ALL_TOPICS.name} Adventure
                         </h2>
-                        <p className="text-sm sm:text-base font-medium text-slate-700">
+                        <p className="text-xs sm:text-sm font-medium text-slate-700 line-clamp-1 sm:line-clamp-none">
                           {totalQuestionsCount > 0
                             ? `Random surprise mix from all ${totalQuestionsCount.toLocaleString()} questions!`
                             : "A surprise mix from every quiz topic!"}
                         </p>
                       </div>
                     </div>
-                    <span className="kg-btn-cta px-6 py-3 text-base shrink-0 self-start sm:self-center">
-                      <PlayIcon className="h-5 w-5" aria-hidden="true" />
+                    <span className="kg-btn-cta px-3 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-base shrink-0 whitespace-nowrap">
+                      <PlayIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
                       <span>Play Mix</span>
                     </span>
                   </button>
                 )}
 
-                {/* Topic Cards Grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+                {/* Topic Cards Grid (2 columns on mobile for dense browsing) */}
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-3.5 lg:gap-4">
                   {filteredCategories.map((cat, idx) => {
                     const theme =
                       TOPIC_CARD_THEMES[idx % TOPIC_CARD_THEMES.length];
@@ -733,33 +733,33 @@ const Quiz = () => {
                         key={cat.id}
                         type="button"
                         onClick={() => startQuiz(cat)}
-                        className={`group rounded-3xl border-2 p-5 sm:p-6 text-left shadow-xs hover:shadow-md hover:-translate-y-0.5 transition flex flex-col justify-between gap-4 cursor-pointer ${theme.card}`}
+                        className={`group rounded-2xl sm:rounded-3xl border-2 p-2.5 sm:p-4 lg:p-5 text-left shadow-xs hover:shadow-md hover:-translate-y-0.5 transition flex flex-col justify-between gap-2 sm:gap-3.5 cursor-pointer ${theme.card}`}
                       >
-                        <div className="flex items-start justify-between gap-3">
+                        <div className="flex items-start justify-between gap-1.5 sm:gap-2">
                           <span
                             aria-hidden="true"
-                            className="inline-flex h-15 w-15 items-center justify-center rounded-2xl bg-white border border-white/80 text-4xl shadow-xs"
+                            className="inline-flex h-10 w-10 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-white border border-white/80 text-2xl sm:text-3xl shadow-xs"
                           >
                             {cat.icon || "📚"}
                           </span>
                           <span
-                            className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-extrabold ${theme.pill}`}
+                            className={`inline-flex items-center rounded-full border px-2 py-0.5 sm:px-2.5 sm:py-1 text-[10px] sm:text-xs font-extrabold whitespace-nowrap ${theme.pill}`}
                           >
                             {(cat.questionCount ?? 0).toLocaleString()} Qs
                           </span>
                         </div>
 
-                        <div className="flex items-end justify-between gap-2">
-                          <div>
-                            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-slate-900 leading-tight">
+                        <div className="flex items-end justify-between gap-1.5">
+                          <div className="min-w-0">
+                            <h3 className="font-display text-sm sm:text-lg lg:text-xl font-extrabold text-slate-900 leading-tight line-clamp-2">
                               {cat.name}
                             </h3>
-                            <p className="text-xs font-bold text-slate-600 mt-1">
+                            <p className="hidden sm:block text-xs font-bold text-slate-600 mt-1">
                               Tap to start 10-question round
                             </p>
                           </div>
                           <ChevronRightIcon
-                            className={`h-6 w-6 shrink-0 transition-transform group-hover:translate-x-1 ${theme.arrow}`}
+                            className={`h-4 w-4 sm:h-5 sm:w-5 shrink-0 transition-transform group-hover:translate-x-1 ${theme.arrow}`}
                             aria-hidden="true"
                           />
                         </div>
@@ -769,14 +769,14 @@ const Quiz = () => {
                 </div>
 
                 {filteredCategories.length === 0 && (
-                  <div className="py-10 text-center space-y-3">
-                    <p className="font-display text-xl font-bold text-slate-700">
+                  <div className="py-8 text-center space-y-2.5">
+                    <p className="font-display text-lg font-bold text-slate-700">
                       No quiz topics found matching &ldquo;{topicSearch}&rdquo;.
                     </p>
                     <button
                       type="button"
                       onClick={() => setTopicSearch("")}
-                      className="kg-btn-cta px-6 py-3 text-base"
+                      className="kg-btn-cta px-5 py-2.5 text-sm sm:text-base"
                     >
                       Show All {categories.length} Topics
                     </button>
@@ -794,16 +794,16 @@ const Quiz = () => {
   if (stage === "playing") {
     if (questionsLoading) {
       return (
-        <div className="flex-1 flex items-center justify-center px-4 py-14">
-          <div className="kg-clay-card flex flex-col items-center text-center w-full max-w-xl p-10">
+        <div className="flex-1 flex items-center justify-center px-3 py-8 sm:py-12">
+          <div className="kg-clay-card flex flex-col items-center text-center w-full max-w-xl p-6 sm:p-10">
             <progress
               aria-label="Loading your quiz"
-              className="loading-spinner mb-5"
+              className="loading-spinner mb-4"
             />
-            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900">
+            <h2 className="font-display text-xl sm:text-3xl font-black text-slate-900">
               Loading your quiz...
             </h2>
-            <p className="text-base text-slate-600 mt-1.5">
+            <p className="text-sm sm:text-base text-slate-600 mt-1">
               Picking 10 awesome{" "}
               <strong className="text-indigo-700">
                 {selectedCategory.name}
@@ -817,20 +817,20 @@ const Quiz = () => {
 
     if (questionsError) {
       return (
-        <div className="flex-1 flex items-center justify-center px-4 py-14">
-          <div className="kg-clay-card w-full max-w-xl border-rose-200 p-8 text-center">
-            <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 mb-4">
-              <ExclamationTriangleIcon className="h-8 w-8" aria-hidden="true" />
+        <div className="flex-1 flex items-center justify-center px-3 py-8 sm:py-12">
+          <div className="kg-clay-card w-full max-w-xl border-rose-200 p-5 sm:p-8 text-center">
+            <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-rose-100 text-rose-600 mb-3">
+              <ExclamationTriangleIcon className="h-7 w-7" aria-hidden="true" />
             </div>
-            <h2 className="font-display text-2xl sm:text-3xl font-black text-rose-700 mb-2">
+            <h2 className="font-display text-xl sm:text-3xl font-black text-rose-700 mb-1.5">
               Oops! Couldn&apos;t load questions right now.
             </h2>
-            <p className="text-base text-slate-600 mb-7">{questionsError}</p>
-            <div className="flex flex-wrap justify-center gap-3">
+            <p className="text-sm sm:text-base text-slate-600 mb-5">{questionsError}</p>
+            <div className="flex flex-wrap justify-center gap-2.5">
               <button
                 type="button"
                 onClick={() => startQuiz(selectedCategory)}
-                className="kg-btn-cta min-h-13 px-7 py-3 text-lg"
+                className="kg-btn-cta min-h-11 px-5 py-2.5 text-sm sm:text-base"
               >
                 <ArrowPathIcon className="h-5 w-5" aria-hidden="true" />
                 <span>Try Again</span>
@@ -838,7 +838,7 @@ const Quiz = () => {
               <button
                 type="button"
                 onClick={handleBackToTopics}
-                className="kg-btn-soft min-h-13 px-7 py-3 text-lg"
+                className="kg-btn-soft min-h-11 px-5 py-2.5 text-sm sm:text-base"
               >
                 <Squares2X2Icon className="h-5 w-5" aria-hidden="true" />
                 <span>Choose Topic</span>
@@ -851,18 +851,18 @@ const Quiz = () => {
 
     if (quizQuestions.length === 0) {
       return (
-        <div className="flex-1 flex items-center justify-center px-4 py-14">
-          <div className="kg-clay-card w-full max-w-xl p-8 text-center">
-            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900 mb-3">
+        <div className="flex-1 flex items-center justify-center px-3 py-8 sm:py-12">
+          <div className="kg-clay-card w-full max-w-xl p-5 sm:p-8 text-center">
+            <h2 className="font-display text-xl sm:text-3xl font-black text-slate-900 mb-2">
               No active questions found for {selectedCategory.name} right now!
             </h2>
-            <p className="text-slate-600 mb-6">
+            <p className="text-sm sm:text-base text-slate-600 mb-5">
               Try another fun topic from our quiz library.
             </p>
             <button
               type="button"
               onClick={handleBackToTopics}
-              className="kg-btn-cta min-h-13 px-7 py-3 text-lg"
+              className="kg-btn-cta min-h-11 px-6 py-2.5 text-base"
             >
               <Squares2X2Icon className="h-5 w-5" aria-hidden="true" />
               <span>Choose Another Topic</span>
@@ -880,33 +880,33 @@ const Quiz = () => {
     const isLastQuestion = currentQuestion + 1 >= quizQuestions.length;
 
     return (
-      <div className="px-4 sm:px-6 py-8 sm:py-10">
-        <div className="max-w-3xl mx-auto space-y-5">
+      <div className="px-2.5 sm:px-5 py-3 sm:py-6 lg:py-8">
+        <div className="max-w-3xl mx-auto space-y-2.5 sm:space-y-4">
           {/* Top Quiz HUD */}
-          <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-1.5 sm:gap-3">
             <button
               type="button"
               onClick={handleBackToTopics}
-              className="kg-btn-soft min-h-11 px-4 py-2 text-sm"
+              className="kg-btn-soft min-h-9 sm:min-h-10 px-2.5 sm:px-3.5 py-1.5 text-xs sm:text-sm whitespace-nowrap shrink-0"
             >
-              <ArrowUturnLeftIcon className="h-4 w-4" aria-hidden="true" />
+              <ArrowUturnLeftIcon className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" aria-hidden="true" />
               <span>Topics</span>
             </button>
 
-            <span className="inline-flex items-center gap-2 rounded-full bg-white border-2 border-indigo-200 px-4 py-1.5 font-display text-sm sm:text-base font-extrabold text-indigo-950 shadow-xs">
-              <span aria-hidden="true">{selectedCategory.icon || "📚"}</span>
-              <span>{selectedCategory.name}</span>
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white border-2 border-indigo-200 px-2.5 sm:px-4 py-1 font-display text-xs sm:text-sm font-extrabold text-indigo-950 shadow-xs min-w-0">
+              <span aria-hidden="true" className="shrink-0">{selectedCategory.icon || "📚"}</span>
+              <span className="truncate">{selectedCategory.name}</span>
             </span>
 
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 border-2 border-amber-300 px-4 py-1.5 font-display text-sm sm:text-base font-black text-amber-950 shadow-xs">
-              <StarIcon className="h-5 w-5 text-amber-500" aria-hidden="true" />
+            <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 border-2 border-amber-300 px-2.5 sm:px-4 py-1 font-display text-xs sm:text-sm font-black text-amber-950 shadow-xs whitespace-nowrap shrink-0">
+              <StarIcon className="h-4 w-4 sm:h-5 sm:w-5 text-amber-500 shrink-0" aria-hidden="true" />
               <span>Score: {liveScore}</span>
             </span>
           </div>
 
           {/* Segmented Progress Bar */}
-          <div className="bg-white rounded-2xl border-2 border-indigo-100 p-4 shadow-xs">
-            <div className="flex items-center justify-between text-sm font-bold text-slate-600 mb-2">
+          <div className="bg-white rounded-xl sm:rounded-2xl border-2 border-indigo-100 p-2.5 sm:p-3.5 shadow-xs">
+            <div className="flex items-center justify-between text-xs sm:text-sm font-bold text-slate-600 mb-1.5">
               <span>
                 Question{" "}
                 <strong className="text-indigo-700">
@@ -924,7 +924,7 @@ const Quiz = () => {
               </span>
             </div>
             <div
-              className="grid gap-1.5"
+              className="grid gap-1 sm:gap-1.5"
               style={{
                 gridTemplateColumns: `repeat(${quizQuestions.length}, minmax(0, 1fr))`,
               }}
@@ -944,7 +944,7 @@ const Quiz = () => {
                 return (
                   <span
                     key={q.id ?? idx}
-                    className={`h-2.5 rounded-full transition-colors duration-200 ${segClass}`}
+                    className={`h-2 sm:h-2.5 rounded-full transition-colors duration-200 ${segClass}`}
                   />
                 );
               })}
@@ -952,12 +952,12 @@ const Quiz = () => {
           </div>
 
           {/* Question & Options Clay Card */}
-          <section className="kg-clay-card p-6 sm:p-8 space-y-6">
-            <h1 className="font-display text-2xl sm:text-3xl font-black text-slate-900 leading-snug text-center">
+          <section className="kg-clay-card p-3.5 sm:p-6 lg:p-7 space-y-3.5 sm:space-y-5">
+            <h1 className="font-display text-lg sm:text-2xl lg:text-3xl font-black text-slate-900 leading-snug text-center">
               {activeQuestion?.question}
             </h1>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3.5">
               {[
                 activeQuestion?.option1,
                 activeQuestion?.option2,
@@ -971,15 +971,15 @@ const Quiz = () => {
                 const isRightOption = activeQuestion?.ans === optionNum;
 
                 let btnClass =
-                  "bg-white hover:bg-indigo-50/70 border-indigo-200 hover:border-indigo-400 text-slate-900 shadow-[0_4px_0_#C7D2FE] hover:-translate-y-0.5 active:translate-y-0.5";
+                  "bg-white hover:bg-indigo-50/70 border-indigo-200 hover:border-indigo-400 text-slate-900 shadow-[0_3px_0_#C7D2FE] hover:-translate-y-0.5 active:translate-y-0.5";
 
                 if (hasAnswered) {
                   if (isRightOption) {
                     btnClass =
-                      "bg-emerald-50 border-emerald-500 text-emerald-950 shadow-[0_4px_0_#10B981]";
+                      "bg-emerald-50 border-emerald-500 text-emerald-950 shadow-[0_3px_0_#10B981]";
                   } else if (isSelected) {
                     btnClass =
-                      "bg-rose-50 border-rose-400 text-rose-950 shadow-[0_4px_0_#FB7185]";
+                      "bg-rose-50 border-rose-400 text-rose-950 shadow-[0_3px_0_#FB7185]";
                   } else {
                     btnClass =
                       "bg-slate-50 border-slate-200 text-slate-400 opacity-75";
@@ -992,14 +992,14 @@ const Quiz = () => {
                     type="button"
                     disabled={hasAnswered}
                     onClick={() => handleSelectOption(optionNum)}
-                    className={`w-full min-h-16 px-4 py-4 rounded-2xl border-2 text-left flex items-center justify-between gap-3 transition duration-150 ${
+                    className={`w-full min-h-12 sm:min-h-15 px-3 py-2.5 sm:px-4 sm:py-3.5 rounded-xl sm:rounded-2xl border-2 text-left flex items-center justify-between gap-2.5 transition duration-150 ${
                       hasAnswered ? "cursor-default" : "cursor-pointer"
                     } ${btnClass}`}
                   >
-                    <span className="flex items-center gap-3 min-w-0">
+                    <span className="flex items-center gap-2.5 sm:gap-3 min-w-0">
                       <span
                         aria-hidden="true"
-                        className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border-2 font-display text-base font-black ${
+                        className={`inline-flex h-7 w-7 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-lg sm:rounded-xl border-2 font-display text-xs sm:text-base font-black ${
                           hasAnswered && isRightOption
                             ? "bg-emerald-500 text-white border-emerald-600"
                             : hasAnswered && isSelected
@@ -1009,20 +1009,20 @@ const Quiz = () => {
                       >
                         {letter}
                       </span>
-                      <span className="font-display text-lg sm:text-xl font-extrabold leading-snug break-words">
+                      <span className="font-display text-sm sm:text-lg lg:text-xl font-extrabold leading-snug break-words">
                         {option}
                       </span>
                     </span>
 
                     {hasAnswered && isRightOption && (
                       <CheckCircleIcon
-                        className="h-7 w-7 text-emerald-600 shrink-0"
+                        className="h-5 w-5 sm:h-7 sm:w-7 text-emerald-600 shrink-0"
                         aria-hidden="true"
                       />
                     )}
                     {hasAnswered && isSelected && !isRightOption && (
                       <XCircleIcon
-                        className="h-7 w-7 text-rose-600 shrink-0"
+                        className="h-5 w-5 sm:h-7 sm:w-7 text-rose-600 shrink-0"
                         aria-hidden="true"
                       />
                     )}
@@ -1036,27 +1036,27 @@ const Quiz = () => {
               <div
                 role="status"
                 aria-live="polite"
-                className={`rounded-2xl border-2 p-5 space-y-4 ${
+                className={`rounded-xl sm:rounded-2xl border-2 p-3 sm:p-4 space-y-2.5 sm:space-y-3.5 ${
                   isCorrectSelection
                     ? "bg-emerald-50 border-emerald-300"
                     : "bg-amber-50 border-amber-300"
                 }`}
               >
-                <div className="flex items-start gap-3">
+                <div className="flex items-start gap-2.5">
                   {isCorrectSelection ? (
                     <CheckCircleIcon
-                      className="h-7 w-7 text-emerald-600 shrink-0 mt-0.5"
+                      className="h-5 w-5 sm:h-6 sm:w-6 text-emerald-600 shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                   ) : (
                     <LightBulbIcon
-                      className="h-7 w-7 text-amber-600 shrink-0 mt-0.5"
+                      className="h-5 w-5 sm:h-6 sm:w-6 text-amber-600 shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                   )}
-                  <div className="space-y-1">
+                  <div className="space-y-0.5">
                     <p
-                      className={`font-display text-xl font-black ${
+                      className={`font-display text-base sm:text-xl font-black ${
                         isCorrectSelection
                           ? "text-emerald-900"
                           : "text-amber-950"
@@ -1067,7 +1067,7 @@ const Quiz = () => {
                         : `Good try! The correct answer is "${activeQuestion[`option${activeQuestion.ans}`]}".`}
                     </p>
                     {activeQuestion?.definition && (
-                      <p className="text-base text-slate-700 leading-relaxed">
+                      <p className="text-xs sm:text-base text-slate-700 leading-relaxed">
                         {activeQuestion.definition}
                       </p>
                     )}
@@ -1079,17 +1079,17 @@ const Quiz = () => {
                     ref={nextBtnRef}
                     type="button"
                     onClick={handleAdvanceQuestion}
-                    className="kg-btn-cta w-full sm:w-auto min-h-13 px-7 py-3 text-lg"
+                    className="kg-btn-cta w-full sm:w-auto min-h-11 sm:min-h-12 px-5 sm:px-7 py-2.5 text-sm sm:text-lg"
                   >
                     <span>
                       {isLastQuestion ? "See My Results" : "Next Question"}
                     </span>
-                    <ArrowRightIcon className="h-5 w-5" aria-hidden="true" />
+                    <ArrowRightIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
                   </button>
                 </div>
               </div>
             ) : (
-              <p className="text-center text-xs sm:text-sm font-semibold text-slate-500">
+              <p className="text-center text-xs font-semibold text-slate-500">
                 Tip: Tap an answer card or press keys 1–4 on your keyboard.
               </p>
             )}
@@ -1106,12 +1106,12 @@ const Quiz = () => {
   const tier = getResultTier(pct);
 
   return (
-    <div className="px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-      <div className="max-w-5xl mx-auto space-y-6">
+    <div className="px-2.5 sm:px-5 lg:px-8 py-3 sm:py-6 lg:py-8">
+      <div className="max-w-5xl mx-auto space-y-3.5 sm:space-y-5">
         {/* Celebration Hero Card */}
-        <section className="kg-clay-card p-6 sm:p-10 text-center space-y-6">
+        <section className="kg-clay-card p-4 sm:p-8 text-center space-y-3.5 sm:space-y-5">
           <div className="flex flex-wrap items-center justify-center gap-2">
-            <span className="inline-flex items-center gap-2 rounded-full bg-indigo-50 border border-indigo-200 px-4 py-1.5 font-display text-sm font-extrabold text-indigo-900">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 border border-indigo-200 px-3 py-1 font-display text-xs sm:text-sm font-extrabold text-indigo-900">
               <span aria-hidden="true">{selectedCategory.icon || "📚"}</span>
               <span>{selectedCategory.name}</span>
             </span>
@@ -1119,7 +1119,7 @@ const Quiz = () => {
 
           {/* 3-Star Display */}
           <div
-            className="flex items-center justify-center gap-2"
+            className="flex items-center justify-center gap-1.5 sm:gap-2"
             aria-label={`${tier.stars} out of 3 stars`}
           >
             {[1, 2, 3].map((starIdx) =>
@@ -1127,7 +1127,7 @@ const Quiz = () => {
                 <StarIcon
                   key={starIdx}
                   className={`text-amber-400 drop-shadow-xs ${
-                    starIdx === 2 ? "h-12 w-12 -mt-2" : "h-9 w-9"
+                    starIdx === 2 ? "h-9 w-9 sm:h-11 sm:w-11 -mt-1.5" : "h-7 w-7 sm:h-9 sm:w-9"
                   }`}
                   aria-hidden="true"
                 />
@@ -1135,7 +1135,7 @@ const Quiz = () => {
                 <StarOutlineIcon
                   key={starIdx}
                   className={`text-slate-300 ${
-                    starIdx === 2 ? "h-12 w-12 -mt-2" : "h-9 w-9"
+                    starIdx === 2 ? "h-9 w-9 sm:h-11 sm:w-11 -mt-1.5" : "h-7 w-7 sm:h-9 sm:w-9"
                   }`}
                   aria-hidden="true"
                 />
@@ -1144,10 +1144,10 @@ const Quiz = () => {
           </div>
 
           {/* Solid SVG Score Ring + Title */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-10">
-            <div className="relative h-36 w-36 flex items-center justify-center shrink-0">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8">
+            <div className="relative h-24 w-24 sm:h-32 sm:w-32 flex items-center justify-center shrink-0">
               <svg
-                className="h-36 w-36 -rotate-90"
+                className="h-24 w-24 sm:h-32 sm:w-32 -rotate-90"
                 viewBox="0 0 120 120"
                 aria-hidden="true"
               >
@@ -1172,29 +1172,29 @@ const Quiz = () => {
                 />
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
-                <span className="font-display text-3xl font-black text-slate-900">
+                <span className="font-display text-2xl sm:text-3xl font-black text-slate-900">
                   {pct}%
                 </span>
-                <span className="text-xs font-bold text-slate-500">
+                <span className="text-[11px] sm:text-xs font-bold text-slate-500">
                   {score} / {totalQ}
                 </span>
               </div>
             </div>
 
-            <div className="text-center sm:text-left max-w-md space-y-2">
-              <h1 className="font-display text-3xl sm:text-4xl font-black text-slate-900">
+            <div className="text-center sm:text-left max-w-md space-y-1.5">
+              <h1 className="font-display text-2xl sm:text-4xl font-black text-slate-900">
                 {tier.title}
               </h1>
-              <p className="text-base sm:text-lg text-slate-600">
+              <p className="text-sm sm:text-base lg:text-lg text-slate-600">
                 {tier.subtitle}
               </p>
 
-              <div className="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-2">
-                <span className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 border border-emerald-200 px-3 py-1.5 text-sm font-bold text-emerald-800">
+              <div className="flex flex-wrap justify-center sm:justify-start gap-2 pt-1">
+                <span className="inline-flex items-center gap-1 rounded-xl bg-emerald-50 border border-emerald-200 px-2.5 py-1 text-xs sm:text-sm font-bold text-emerald-800">
                   <CheckCircleIcon className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                   <span>{score} Correct</span>
                 </span>
-                <span className="inline-flex items-center gap-1.5 rounded-xl bg-rose-50 border border-rose-200 px-3 py-1.5 text-sm font-bold text-rose-800">
+                <span className="inline-flex items-center gap-1 rounded-xl bg-rose-50 border border-rose-200 px-2.5 py-1 text-xs sm:text-sm font-bold text-rose-800">
                   <XCircleIcon className="h-4 w-4 text-rose-600" aria-hidden="true" />
                   <span>{missedCount} Missed</span>
                 </span>
@@ -1206,9 +1206,9 @@ const Quiz = () => {
           {user ? (
             <div
               role="status"
-              className="mx-auto max-w-2xl rounded-2xl bg-emerald-50 border-2 border-emerald-200 px-5 py-3.5 text-emerald-950 font-bold text-base flex items-center justify-center gap-2"
+              className="mx-auto max-w-2xl rounded-xl sm:rounded-2xl bg-emerald-50 border-2 border-emerald-200 px-3.5 py-2.5 sm:px-5 sm:py-3 text-emerald-950 font-bold text-xs sm:text-base flex items-center justify-center gap-2"
             >
-              <TrophyIcon className="h-5 w-5 text-emerald-600 shrink-0" aria-hidden="true" />
+              <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-600 shrink-0" aria-hidden="true" />
               <span>
                 {savingScore
                   ? "Saving your score to your dashboard..."
@@ -1220,11 +1220,11 @@ const Quiz = () => {
           ) : (
             <div
               role="status"
-              className="mx-auto max-w-2xl rounded-2xl bg-indigo-50 border-2 border-indigo-200 px-5 py-4 text-slate-800 text-sm sm:text-base space-y-1.5"
+              className="mx-auto max-w-2xl rounded-xl sm:rounded-2xl bg-indigo-50 border-2 border-indigo-200 px-3.5 py-3 sm:px-5 sm:py-3.5 text-slate-800 text-xs sm:text-base space-y-1"
             >
               {guestSavedBanner && (
                 <p className="font-bold text-emerald-800 flex items-center justify-center gap-1.5">
-                  <CheckCircleIcon className="h-5 w-5 text-emerald-600 shrink-0" aria-hidden="true" />
+                  <CheckCircleIcon className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-600 shrink-0" aria-hidden="true" />
                   <span>
                     Saved to Guest Progress on this device! (
                     {guestStats.quizzesPlayed} quiz
@@ -1255,37 +1255,37 @@ const Quiz = () => {
           )}
 
           {/* Action Buttons */}
-          <div className="flex flex-wrap justify-center gap-3 pt-2">
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-2 sm:gap-3 pt-1">
             <button
               type="button"
               onClick={() => startQuiz(selectedCategory)}
-              className="kg-btn-success min-h-13 px-6 py-3 text-lg"
+              className="kg-btn-success min-h-10 sm:min-h-12 px-3 sm:px-5 py-2 text-xs sm:text-base whitespace-nowrap"
             >
-              <ArrowPathIcon className="h-5 w-5" aria-hidden="true" />
+              <ArrowPathIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
               <span>Play Again</span>
             </button>
             <button
               type="button"
               onClick={handleBackToTopics}
-              className="kg-btn-cta min-h-13 px-6 py-3 text-lg"
+              className="kg-btn-cta min-h-10 sm:min-h-12 px-3 sm:px-5 py-2 text-xs sm:text-base whitespace-nowrap"
             >
-              <Squares2X2Icon className="h-5 w-5" aria-hidden="true" />
+              <Squares2X2Icon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
               <span>Choose Topic</span>
             </button>
             <button
               type="button"
               onClick={() => setShareOpen(true)}
-              className="kg-btn-primary min-h-13 px-6 py-3 text-lg"
+              className="kg-btn-primary min-h-10 sm:min-h-12 px-3 sm:px-5 py-2 text-xs sm:text-base whitespace-nowrap"
             >
-              <ShareIcon className="h-5 w-5" aria-hidden="true" />
+              <ShareIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
               <span>Share Result</span>
             </button>
             {user && (
               <Link
                 to={user.role === "ADMIN" ? "/admin" : "/dashboard"}
-                className="kg-btn-soft min-h-13 px-6 py-3 text-lg"
+                className="kg-btn-soft min-h-10 sm:min-h-12 px-3 sm:px-5 py-2 text-xs sm:text-base whitespace-nowrap"
               >
-                <TrophyIcon className="h-5 w-5 text-indigo-600" aria-hidden="true" />
+                <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 text-indigo-600 shrink-0" aria-hidden="true" />
                 <span>My Dashboard</span>
               </Link>
             )}
@@ -1294,19 +1294,19 @@ const Quiz = () => {
 
         {/* Wrong Answers Review */}
         {wrongAnswers.length > 0 && (
-          <section className="kg-clay-card p-6 sm:p-8 space-y-4">
+          <section className="kg-clay-card p-3.5 sm:p-6 space-y-3">
             <div className="flex items-center gap-2.5">
-              <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
-                <LightBulbIcon className="h-6 w-6" aria-hidden="true" />
+              <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+                <LightBulbIcon className="h-5 w-5" aria-hidden="true" />
               </div>
               <div>
                 <h2
                   id="wrong-answers-heading"
-                  className="font-display text-2xl font-black text-slate-900"
+                  className="font-display text-lg sm:text-2xl font-black text-slate-900"
                 >
                   Review &amp; Learn ({wrongAnswers.length})
                 </h2>
-                <p className="text-sm text-slate-600">
+                <p className="text-xs sm:text-sm text-slate-600">
                   Check the explanations below to master these questions next
                   time!
                 </p>
@@ -1317,32 +1317,32 @@ const Quiz = () => {
               tabIndex={0}
               role="region"
               aria-labelledby="wrong-answers-heading"
-              className="wrong-answers-table-wrapper rounded-2xl border-2 border-indigo-100"
+              className="wrong-answers-table-wrapper rounded-xl sm:rounded-2xl border-2 border-indigo-100"
             >
               <table className="wrong-answers-table bg-white">
                 <thead>
-                  <tr className="bg-[#F8FAFF] text-slate-700 text-sm uppercase tracking-wider">
+                  <tr className="bg-[#F8FAFF] text-slate-700 text-xs sm:text-sm uppercase tracking-wider">
                     <th
                       scope="col"
-                      className="py-3.5 px-4 border-b-2 border-indigo-100 text-left font-extrabold"
+                      className="py-2.5 px-3 sm:py-3 sm:px-4 border-b-2 border-indigo-100 text-left font-extrabold"
                     >
                       Question
                     </th>
                     <th
                       scope="col"
-                      className="py-3.5 px-4 border-b-2 border-indigo-100 text-left font-extrabold"
+                      className="py-2.5 px-3 sm:py-3 sm:px-4 border-b-2 border-indigo-100 text-left font-extrabold"
                     >
                       Your Answer
                     </th>
                     <th
                       scope="col"
-                      className="py-3.5 px-4 border-b-2 border-indigo-100 text-left font-extrabold"
+                      className="py-2.5 px-3 sm:py-3 sm:px-4 border-b-2 border-indigo-100 text-left font-extrabold"
                     >
                       Correct Answer
                     </th>
                     <th
                       scope="col"
-                      className="py-3.5 px-4 border-b-2 border-indigo-100 text-left font-extrabold"
+                      className="py-2.5 px-3 sm:py-3 sm:px-4 border-b-2 border-indigo-100 text-left font-extrabold"
                     >
                       Explanation
                     </th>
@@ -1356,21 +1356,21 @@ const Quiz = () => {
                     >
                       <th
                         scope="row"
-                        className="py-3.5 px-4 text-base text-slate-900 font-bold text-left align-top"
+                        className="py-2.5 px-3 sm:py-3 sm:px-4 text-sm sm:text-base text-slate-900 font-bold text-left align-top"
                       >
                         {item.question}
                       </th>
-                      <td className="py-3.5 px-4 text-base align-top">
-                        <span className="inline-block rounded-lg bg-rose-50 border border-rose-200 px-2.5 py-1 text-rose-700 font-bold">
+                      <td className="py-2 px-3 sm:py-3 sm:px-4 text-xs sm:text-sm align-top">
+                        <span className="inline-block rounded-lg bg-rose-50 border border-rose-200 px-2 py-0.5 text-rose-700 font-bold">
                           {item.yourAnswer}
                         </span>
                       </td>
-                      <td className="py-3.5 px-4 text-base align-top">
-                        <span className="inline-block rounded-lg bg-emerald-50 border border-emerald-200 px-2.5 py-1 text-emerald-800 font-bold">
+                      <td className="py-2 px-3 sm:py-3 sm:px-4 text-xs sm:text-sm align-top">
+                        <span className="inline-block rounded-lg bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-emerald-800 font-bold">
                           {item.correctAnswer}
                         </span>
                       </td>
-                      <td className="py-3.5 px-4 text-base text-slate-700 leading-relaxed align-top">
+                      <td className="py-2 px-3 sm:py-3 sm:px-4 text-xs sm:text-sm text-slate-700 leading-relaxed align-top">
                         {item.explanation}
                       </td>
                     </tr>

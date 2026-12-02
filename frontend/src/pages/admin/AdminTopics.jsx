@@ -124,13 +124,13 @@ const AdminTopics = () => {
   };
 
   return (
-    <section className="kg-clay-card p-6 space-y-5">
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+    <section className="kg-clay-card p-3 sm:p-5 space-y-3.5 sm:space-y-5">
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 sm:gap-4">
         <div>
-          <h2 className="font-display text-2xl font-black text-slate-900">
+          <h2 className="font-display text-lg sm:text-2xl font-black text-slate-900">
             Quiz Topics ({topics.length})
           </h2>
-          <p className="text-sm text-slate-600">
+          <p className="text-xs sm:text-sm text-slate-600">
             Add or update quiz categories. Deleting works strictly as{" "}
             <strong>Active / Deactive</strong> so historical data is never lost.
           </p>
@@ -139,9 +139,9 @@ const AdminTopics = () => {
         <button
           type="button"
           onClick={openAddModal}
-          className="kg-btn-cta min-h-12 px-5 py-2.5 text-base shrink-0"
+          className="kg-btn-cta min-h-10 sm:min-h-11 px-4 py-2 text-xs sm:text-sm shrink-0 self-start sm:self-auto whitespace-nowrap"
         >
-          <PlusIcon className="h-5 w-5" aria-hidden="true" />
+          <PlusIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
           <span>Add Quiz Topic</span>
         </button>
       </div>
@@ -149,7 +149,7 @@ const AdminTopics = () => {
       {banner.text && (
         <div
           role="status"
-          className={`rounded-xl px-4 py-3 font-bold border-2 ${
+          className={`rounded-xl px-3.5 py-2.5 text-sm font-bold border-2 ${
             banner.type === "success"
               ? "bg-emerald-50 border-emerald-300 text-emerald-900"
               : "bg-rose-50 border-rose-300 text-rose-800"
@@ -160,55 +160,55 @@ const AdminTopics = () => {
       )}
 
       {loading ? (
-        <div className="py-12 flex flex-col items-center">
+        <div className="py-8 flex flex-col items-center">
           <progress aria-label="Loading topics" className="loading-spinner mb-3" />
-          <p className="font-display text-lg font-bold text-slate-700">
+          <p className="font-display text-base sm:text-lg font-bold text-slate-700">
             Loading quiz topics...
           </p>
         </div>
       ) : error ? (
-        <div className="py-8 text-center">
-          <p className="text-rose-700 font-bold text-lg mb-4">{error}</p>
+        <div className="py-6 text-center">
+          <p className="text-rose-700 font-bold text-base sm:text-lg mb-3">{error}</p>
           <button
             type="button"
             onClick={() => loadTopics()}
-            className="kg-btn-cta min-h-11 px-6 py-2.5 text-base"
+            className="kg-btn-cta min-h-10 px-5 py-2 text-sm sm:text-base"
           >
             <ArrowPathIcon className="h-4 w-4" aria-hidden="true" />
             <span>Try Again</span>
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2.5 sm:gap-4">
           {topics.map((topic) => (
             <div
               key={topic.id}
-              className={`rounded-2xl border-2 p-5 flex flex-col justify-between transition ${
+              className={`rounded-xl sm:rounded-2xl border-2 p-3.5 sm:p-4 flex flex-col justify-between transition ${
                 topic.isActive
                   ? "border-indigo-200 bg-[#F8FAFF]"
                   : "border-slate-300 bg-slate-100 opacity-85"
               }`}
             >
               <div>
-                <div className="flex items-start justify-between gap-2 mb-2">
-                  <div className="flex items-center gap-3">
+                <div className="flex items-start justify-between gap-2 mb-1.5">
+                  <div className="flex items-center gap-2.5 min-w-0">
                     <span
                       aria-hidden="true"
-                      className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-white border border-indigo-100 text-3xl shadow-xs"
+                      className="inline-flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-xl bg-white border border-indigo-100 text-2xl shadow-xs"
                     >
                       {topic.icon || "📚"}
                     </span>
-                    <div>
-                      <h3 className="font-display text-xl font-extrabold text-slate-900">
+                    <div className="min-w-0">
+                      <h3 className="font-display text-base sm:text-lg font-extrabold text-slate-900 truncate">
                         {topic.name}
                       </h3>
-                      <p className="text-xs font-mono text-slate-500">
+                      <p className="text-[11px] sm:text-xs font-mono text-slate-500 truncate">
                         /{topic.slug}
                       </p>
                     </div>
                   </div>
                   <span
-                    className={`text-xs font-extrabold px-2.5 py-1 rounded-full border ${
+                    className={`text-[11px] font-extrabold px-2 py-0.5 rounded-full border shrink-0 ${
                       topic.isActive
                         ? "bg-emerald-50 text-emerald-800 border-emerald-200"
                         : "bg-rose-50 text-rose-800 border-rose-200"
@@ -218,10 +218,10 @@ const AdminTopics = () => {
                   </span>
                 </div>
 
-                <div className="flex justify-between text-sm text-slate-700 mt-4 pt-3 border-t border-indigo-100">
+                <div className="flex justify-between text-xs sm:text-sm text-slate-700 mt-2.5 pt-2.5 border-t border-indigo-100">
                   <span>
                     Questions: <strong>{topic.activeQuestions}</strong>/
-                    {topic.totalQuestions} active
+                    {topic.totalQuestions}
                   </span>
                   <span>
                     Plays: <strong>{topic.attemptsCount}</strong>
@@ -229,18 +229,18 @@ const AdminTopics = () => {
                 </div>
               </div>
 
-              <div className="flex gap-2 mt-4">
+              <div className="flex gap-2 mt-3">
                 <button
                   type="button"
                   onClick={() => openEditModal(topic)}
-                  className="flex-1 py-2 px-3 rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 text-slate-900 font-bold text-sm transition cursor-pointer"
+                  className="flex-1 py-1.5 px-2.5 rounded-lg sm:rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 text-slate-900 font-bold text-xs sm:text-sm transition cursor-pointer"
                 >
                   Edit Topic
                 </button>
                 <button
                   type="button"
                   onClick={() => handleToggleStatus(topic)}
-                  className={`flex-1 py-2 px-3 rounded-xl font-bold text-sm transition cursor-pointer ${
+                  className={`flex-1 py-1.5 px-2.5 rounded-lg sm:rounded-xl font-bold text-xs sm:text-sm transition cursor-pointer ${
                     topic.isActive
                       ? "bg-rose-100 hover:bg-rose-200 text-rose-800"
                       : "bg-emerald-600 hover:bg-emerald-700 text-white"

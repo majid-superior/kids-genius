@@ -90,48 +90,48 @@ const Home = () => {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 pb-8">
-        <div className="max-w-7xl mx-auto rounded-[2rem] bg-indigo-600 text-white shadow-[0_24px_50px_-18px_rgba(79,70,229,0.45)] overflow-hidden relative border-2 border-indigo-500">
-          <div className="relative z-10 px-6 py-10 sm:px-10 sm:py-14 lg:px-14 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+      <section className="px-2.5 sm:px-5 lg:px-8 pt-3 sm:pt-6 lg:pt-8 pb-4 sm:pb-6">
+        <div className="max-w-7xl mx-auto rounded-2xl sm:rounded-[2rem] bg-indigo-600 text-white shadow-[0_24px_50px_-18px_rgba(79,70,229,0.45)] overflow-hidden relative border-2 border-indigo-500">
+          <div className="relative z-10 px-4 py-5 sm:px-8 sm:py-10 lg:px-12 lg:py-14 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-8 items-center">
             {/* Hero Copy */}
             <div className="lg:col-span-7 text-center lg:text-left">
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.08] tracking-tight mb-5">
+              <h1 className="font-display text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-black leading-[1.1] tracking-tight mb-2.5 sm:mb-4">
                 Turn Everyday Curiosity Into{" "}
                 <span className="text-yellow-300">Genius Superpowers!</span>
               </h1>
 
-              <p className="text-lg sm:text-xl text-indigo-100 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+              <p className="text-sm sm:text-lg lg:text-xl text-indigo-100 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-4 sm:mb-7">
                 Play bright, joyful 10-question quizzes across Science, Animals,
                 Math, Geography, and more—with instant explanations that make
                 learning feel like a game.
               </p>
 
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <div className="grid grid-cols-2 sm:flex sm:flex-row items-center justify-center lg:justify-start gap-2.5 sm:gap-4">
                 <Link
                   to="/quiz"
-                  className="kg-btn-cta w-full sm:w-auto min-h-14 px-8 py-4 text-xl"
+                  className="kg-btn-cta w-full sm:w-auto min-h-11 sm:min-h-13 px-3.5 sm:px-7 py-2.5 sm:py-3.5 text-sm sm:text-lg lg:text-xl whitespace-nowrap"
                 >
-                  <PlayIcon className="h-6 w-6" aria-hidden="true" />
-                  <span>Start Quiz Now</span>
+                  <PlayIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
+                  <span>Start Quiz</span>
                 </Link>
 
                 {user ? (
                   <Link
                     to={user.role === "ADMIN" ? "/admin" : "/dashboard"}
-                    className="inline-flex items-center justify-center gap-2 w-full sm:w-auto min-h-14 px-7 py-4 rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-white/30 text-white font-display font-extrabold text-lg transition"
+                    className="inline-flex items-center justify-center gap-1.5 sm:gap-2 w-full sm:w-auto min-h-11 sm:min-h-13 px-3 sm:px-6 py-2.5 sm:py-3.5 rounded-xl sm:rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-white/30 text-white font-display font-extrabold text-sm sm:text-lg transition whitespace-nowrap"
                   >
-                    <TrophyIcon className="h-5 w-5 text-yellow-300" aria-hidden="true" />
+                    <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 text-yellow-300 shrink-0" aria-hidden="true" />
                     <span>
-                      {user.role === "ADMIN" ? "Open Admin Portal" : "My Dashboard"}
+                      {user.role === "ADMIN" ? "Admin Portal" : "Dashboard"}
                     </span>
                   </Link>
                 ) : (
                   <Link
                     to="/register"
-                    className="inline-flex items-center justify-center gap-2 w-full sm:w-auto min-h-14 px-7 py-4 rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-white/30 text-white font-display font-extrabold text-lg transition"
+                    className="inline-flex items-center justify-center gap-1.5 sm:gap-2 w-full sm:w-auto min-h-11 sm:min-h-13 px-3 sm:px-6 py-2.5 sm:py-3.5 rounded-xl sm:rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-white/30 text-white font-display font-extrabold text-sm sm:text-lg transition whitespace-nowrap"
                   >
-                    <span>Save Scores Free</span>
-                    <ArrowRightIcon className="h-5 w-5" aria-hidden="true" />
+                    <span>Save Scores</span>
+                    <ArrowRightIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
                   </Link>
                 )}
               </div>
@@ -139,16 +139,16 @@ const Home = () => {
 
             {/* Interactive Mini Quiz Preview Card */}
             <div className="lg:col-span-5">
-              <div className="rounded-3xl bg-white text-slate-900 p-6 sm:p-7 shadow-2xl border-2 border-indigo-100">
-                <p className="text-sm font-bold text-indigo-700 mb-2">
+              <div className="rounded-2xl sm:rounded-3xl bg-white text-slate-900 p-3.5 sm:p-6 shadow-2xl border-2 border-indigo-100">
+                <p className="text-xs sm:text-sm font-bold text-indigo-700 mb-1 sm:mb-1.5">
                   {DEMO_QUESTION.topic}
                 </p>
 
-                <p className="font-display text-lg sm:text-xl font-extrabold text-slate-900 leading-snug mb-4">
+                <p className="font-display text-base sm:text-xl font-extrabold text-slate-900 leading-snug mb-3 sm:mb-4">
                   {DEMO_QUESTION.question}
                 </p>
 
-                <div className="grid grid-cols-2 gap-2.5">
+                <div className="grid grid-cols-2 gap-2 sm:gap-2.5">
                   {DEMO_QUESTION.options.map((option, idx) => {
                     const isSelected = demoChoice === idx;
                     const isAnswer = idx === DEMO_QUESTION.correctIndex;
@@ -172,23 +172,23 @@ const Home = () => {
                         key={option}
                         type="button"
                         onClick={() => setDemoChoice(idx)}
-                        className={`min-h-12 px-3.5 py-2.5 rounded-xl border-2 font-display font-extrabold text-base text-left flex items-center justify-between gap-2 transition cursor-pointer ${optionStyle}`}
+                        className={`min-h-10 sm:min-h-12 px-2.5 sm:px-3.5 py-2 rounded-xl border-2 font-display font-extrabold text-sm sm:text-base text-left flex items-center justify-between gap-1.5 transition cursor-pointer ${optionStyle}`}
                       >
-                        <span>
-                          <span className="inline-block w-5 text-xs font-black opacity-65">
+                        <span className="truncate">
+                          <span className="inline-block w-4 sm:w-5 text-xs font-black opacity-65">
                             {String.fromCharCode(65 + idx)}.
                           </span>
                           {option}
                         </span>
                         {demoChoice !== null && isAnswer && (
                           <CheckCircleIcon
-                            className="h-5 w-5 text-emerald-600 shrink-0"
+                            className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-600 shrink-0"
                             aria-hidden="true"
                           />
                         )}
                         {demoChoice !== null && isSelected && !isAnswer && (
                           <XCircleIcon
-                            className="h-5 w-5 text-rose-600 shrink-0"
+                            className="h-4 w-4 sm:h-5 sm:w-5 text-rose-600 shrink-0"
                             aria-hidden="true"
                           />
                         )}
@@ -200,7 +200,7 @@ const Home = () => {
                 {demoChoice !== null ? (
                   <div
                     role="status"
-                    className={`mt-4 rounded-2xl p-3.5 border text-sm font-medium ${
+                    className={`mt-3 sm:mt-4 rounded-xl sm:rounded-2xl p-3 border text-xs sm:text-sm font-medium ${
                       isDemoCorrect
                         ? "bg-emerald-50 border-emerald-200 text-emerald-950"
                         : "bg-amber-50 border-amber-200 text-amber-950"
@@ -212,7 +212,7 @@ const Home = () => {
                         : "Nice try! The answer is Saturn."}
                     </p>
                     <p className="text-slate-700">{DEMO_QUESTION.fact}</p>
-                    <div className="mt-2.5 flex items-center justify-between gap-2">
+                    <div className="mt-2 flex items-center justify-between gap-2">
                       <button
                         type="button"
                         onClick={() => setDemoChoice(null)}
@@ -230,7 +230,7 @@ const Home = () => {
                     </div>
                   </div>
                 ) : (
-                  <p className="mt-4 text-xs font-semibold text-slate-500 text-center">
+                  <p className="mt-2.5 sm:mt-3.5 text-xs font-semibold text-slate-500 text-center">
                     Tap an answer above to preview instant feedback!
                   </p>
                 )}
@@ -241,28 +241,28 @@ const Home = () => {
       </section>
 
       {/* Topic Discovery Strip */}
-      <section className="px-4 sm:px-6 lg:px-8 py-6">
+      <section className="px-2.5 sm:px-5 lg:px-8 py-3 sm:py-5">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-            <h2 className="font-display text-xl sm:text-2xl font-extrabold text-slate-900">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5 sm:mb-4">
+            <h2 className="font-display text-lg sm:text-2xl font-extrabold text-slate-900">
               Explore Fun Quiz Topics
             </h2>
             <Link
               to="/quiz"
-              className="inline-flex items-center gap-1.5 text-sm font-bold text-indigo-700 hover:text-indigo-900 transition"
+              className="inline-flex items-center gap-1 text-xs sm:text-sm font-bold text-indigo-700 hover:text-indigo-900 transition"
             >
               <span>Browse all topics</span>
-              <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
+              <ArrowRightIcon className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
             </Link>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-3">
             {TOPIC_SHOWCASE.map((topic) => (
               <Link
                 key={topic.name}
                 to="/quiz"
-                className={`flex items-center gap-3 rounded-2xl border-2 px-4 py-3.5 font-display font-extrabold text-base shadow-xs hover:-translate-y-0.5 hover:shadow-md transition ${topic.tint}`}
+                className={`flex items-center gap-2 sm:gap-2.5 rounded-xl sm:rounded-2xl border-2 px-2.5 py-2 sm:px-3.5 sm:py-3 font-display font-extrabold text-xs sm:text-sm lg:text-base shadow-xs hover:-translate-y-0.5 hover:shadow-md transition ${topic.tint}`}
               >
-                <span className="text-2xl shrink-0" aria-hidden="true">
+                <span className="text-lg sm:text-2xl shrink-0" aria-hidden="true">
                   {topic.icon}
                 </span>
                 <span className="truncate">{topic.name}</span>
@@ -273,37 +273,39 @@ const Home = () => {
       </section>
 
       {/* Why Kids & Parents Love Kids Genius */}
-      <section className="px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+      <section className="px-2.5 sm:px-5 lg:px-8 py-5 sm:py-10 lg:py-12">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <h2 className="font-display text-3xl sm:text-4xl font-black text-slate-900 mb-3">
+          <div className="text-center max-w-2xl mx-auto mb-4 sm:mb-8">
+            <h2 className="font-display text-xl sm:text-3xl lg:text-4xl font-black text-slate-900 mb-1.5 sm:mb-2.5">
               Why Kids &amp; Parents Love Kids Genius
             </h2>
-            <p className="text-base sm:text-lg text-slate-600">
+            <p className="text-sm sm:text-base lg:text-lg text-slate-600">
               Every detail—from chunky buttons to cheerful explanations—is crafted
               to build real confidence.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 lg:gap-5">
             {FEATURES.map((feature) => {
               const Icon = feature.icon;
               return (
                 <article
                   key={feature.title}
-                  className="kg-clay-card p-6 flex flex-col items-start hover:-translate-y-1 transition-transform duration-200"
+                  className="kg-clay-card p-3.5 sm:p-5 lg:p-6 flex flex-row sm:flex-col items-start gap-3 sm:gap-0 hover:-translate-y-1 transition-transform duration-200"
                 >
                   <div
-                    className={`inline-flex h-13 w-13 items-center justify-center rounded-2xl border-2 mb-5 ${feature.iconBg}`}
+                    className={`inline-flex h-10 w-10 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl border-2 sm:mb-4 ${feature.iconBg}`}
                   >
-                    <Icon className="h-7 w-7" aria-hidden="true" />
+                    <Icon className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
                   </div>
-                  <h3 className="font-display text-xl font-extrabold text-slate-900 mb-2">
-                    {feature.title}
-                  </h3>
-                  <p className="text-base text-slate-600 leading-relaxed">
-                    {feature.description}
-                  </p>
+                  <div className="min-w-0">
+                    <h3 className="font-display text-base sm:text-lg lg:text-xl font-extrabold text-slate-900 mb-1 sm:mb-2 leading-snug">
+                      {feature.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm lg:text-base text-slate-600 leading-relaxed">
+                      {feature.description}
+                    </p>
+                  </div>
                 </article>
               );
             })}
@@ -312,34 +314,36 @@ const Home = () => {
       </section>
 
       {/* How It Works */}
-      <section className="px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-        <div className="max-w-7xl mx-auto kg-clay-card p-6 sm:p-10 bg-white">
-          <div className="text-center max-w-xl mx-auto mb-8">
-            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900">
+      <section className="px-2.5 sm:px-5 lg:px-8 py-4 sm:py-8 lg:py-10">
+        <div className="max-w-7xl mx-auto kg-clay-card p-4 sm:p-8 lg:p-10 bg-white">
+          <div className="text-center max-w-xl mx-auto mb-4 sm:mb-7">
+            <h2 className="font-display text-xl sm:text-3xl font-black text-slate-900">
               How a Quiz Round Works
             </h2>
-            <p className="text-slate-600 mt-1.5 text-base sm:text-lg">
+            <p className="text-slate-600 mt-1 text-sm sm:text-base lg:text-lg">
               Ready to play in under 5 seconds—no signup required!
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 sm:gap-5">
             {STEPS.map((item) => (
               <div
                 key={item.step}
-                className="rounded-2xl bg-[#F8FAFF] border-2 border-indigo-100 p-6 flex flex-col items-center text-center"
+                className="rounded-xl sm:rounded-2xl bg-[#F8FAFF] border-2 border-indigo-100 p-3.5 sm:p-5 flex flex-row md:flex-col items-start md:items-center text-left md:text-center gap-3 md:gap-0"
               >
                 <span
-                  className={`inline-flex h-12 w-12 items-center justify-center rounded-2xl font-display text-xl font-black shadow-sm mb-4 ${item.badge}`}
+                  className={`inline-flex h-9 w-9 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl font-display text-base sm:text-xl font-black shadow-sm md:mb-3.5 ${item.badge}`}
                 >
                   {item.step}
                 </span>
-                <h3 className="font-display text-xl font-extrabold text-slate-900 mb-2">
-                  {item.title}
-                </h3>
-                <p className="text-slate-600 text-base leading-relaxed">
-                  {item.description}
-                </p>
+                <div className="min-w-0">
+                  <h3 className="font-display text-base sm:text-lg lg:text-xl font-extrabold text-slate-900 mb-0.5 sm:mb-1.5">
+                    {item.title}
+                  </h3>
+                  <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed">
+                    {item.description}
+                  </p>
+                </div>
               </div>
             ))}
           </div>
@@ -347,22 +351,22 @@ const Home = () => {
       </section>
 
       {/* Bottom Callout Banner */}
-      <section className="px-4 sm:px-6 lg:px-8 pt-6 pb-14">
-        <div className="max-w-7xl mx-auto rounded-3xl bg-amber-100 border-2 border-amber-300 p-7 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6 shadow-md">
+      <section className="px-2.5 sm:px-5 lg:px-8 pt-3 sm:pt-5 pb-6 sm:pb-12">
+        <div className="max-w-7xl mx-auto rounded-2xl sm:rounded-3xl bg-amber-100 border-2 border-amber-300 p-4 sm:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-3.5 sm:gap-6 shadow-md">
           <div className="max-w-2xl">
-            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900 mb-2">
+            <h2 className="font-display text-xl sm:text-3xl font-black text-slate-900 mb-1 sm:mb-2">
               Ready to test your knowledge?
             </h2>
-            <p className="text-base sm:text-lg text-slate-700">
+            <p className="text-sm sm:text-base lg:text-lg text-slate-700">
               Jump straight into a 10-question adventure now. Your guest progress
               is saved automatically on this device!
             </p>
           </div>
           <Link
             to="/quiz"
-            className="kg-btn-cta min-h-14 px-8 py-4 text-lg sm:text-xl shrink-0"
+            className="kg-btn-cta w-full sm:w-auto min-h-11 sm:min-h-13 px-5 sm:px-7 py-2.5 sm:py-3.5 text-base sm:text-lg lg:text-xl shrink-0 whitespace-nowrap"
           >
-            <PlayIcon className="h-6 w-6" aria-hidden="true" />
+            <PlayIcon className="h-5 w-5 sm:h-6 sm:w-6 shrink-0" aria-hidden="true" />
             <span>Start a Quiz Round</span>
           </Link>
         </div>

@@ -64,12 +64,12 @@ const ModalDialog = ({
       onClose={handleNativeClose}
       onPointerDown={handlePointerDown}
       onPointerUp={handlePointerUp}
-      className={`m-auto w-[calc(100%-2rem)] ${maxWidthClass} rounded-3xl bg-white p-0 text-left shadow-2xl border-2 border-indigo-200 overflow-hidden`}
+      className={`m-auto w-[calc(100%-1rem)] sm:w-[calc(100%-2rem)] ${maxWidthClass} rounded-2xl sm:rounded-3xl bg-white p-0 text-left shadow-2xl border-2 border-indigo-200 overflow-hidden`}
     >
-      <div className="flex items-center justify-between gap-4 border-b-2 border-indigo-50 bg-[#F8FAFF] px-6 py-4">
+      <div className="flex items-center justify-between gap-3 border-b-2 border-indigo-50 bg-[#F8FAFF] px-4 py-3 sm:px-6 sm:py-4">
         <h2
           id={titleId}
-          className="font-display text-xl sm:text-2xl font-extrabold text-slate-900"
+          className="font-display text-lg sm:text-2xl font-extrabold text-slate-900"
         >
           {title}
         </h2>
@@ -77,12 +77,12 @@ const ModalDialog = ({
           type="button"
           aria-label="Close dialog"
           onClick={() => dialogRef.current?.close()}
-          className="inline-flex items-center justify-center min-h-11 min-w-11 rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition cursor-pointer"
+          className="inline-flex shrink-0 items-center justify-center h-9 w-9 sm:h-10 sm:w-10 rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition cursor-pointer"
         >
-          <XMarkIcon className="h-6 w-6" aria-hidden="true" />
+          <XMarkIcon className="h-5 w-5" aria-hidden="true" />
         </button>
       </div>
-      <div className="p-6 max-h-[80vh] overflow-y-auto">
+      <div className="p-4 sm:p-6 max-h-[85vh] overflow-y-auto">
         {open ? children : null}
       </div>
     </dialog>

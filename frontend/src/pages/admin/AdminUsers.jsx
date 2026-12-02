@@ -143,25 +143,25 @@ const AdminUsers = () => {
   };
 
   return (
-    <section className="kg-clay-card p-6 space-y-5">
-      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <section className="kg-clay-card p-3 sm:p-5 space-y-3.5 sm:space-y-5">
+      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
         <div>
           <h2
             id="admin-users-heading"
-            className="font-display text-2xl font-black text-slate-900"
+            className="font-display text-lg sm:text-2xl font-black text-slate-900"
           >
             Registered Users ({users.length})
           </h2>
-          <p className="text-sm text-slate-600">
+          <p className="text-xs sm:text-sm text-slate-600">
             Manage user names, reset passwords, or toggle Active / Deactive
             access.
           </p>
         </div>
 
-        <search>
+        <search className="w-full md:w-auto">
           <form
             onSubmit={handleSearchSubmit}
-            className="flex flex-wrap items-center gap-2"
+            className="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-2"
           >
             <label htmlFor="admin-user-search" className="visually-hidden">
               Search users by name or email
@@ -174,29 +174,31 @@ const AdminUsers = () => {
               placeholder="Search name or email..."
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
-              className="form-control rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2 text-base"
+              className="form-control w-full sm:w-auto rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3 py-1.5 text-sm sm:text-base"
             />
-            <label htmlFor="admin-user-status" className="visually-hidden">
-              Filter by status
-            </label>
-            <select
-              id="admin-user-status"
-              name="status"
-              value={statusFilter}
-              onChange={(e) => setStatusFilter(e.target.value)}
-              className="form-control rounded-xl border-2 border-slate-300 bg-white px-3.5 py-2 text-base"
-            >
-              <option value="all">All Statuses</option>
-              <option value="active">Active Only</option>
-              <option value="inactive">Deactivated Only</option>
-            </select>
-            <button
-              type="submit"
-              className="kg-btn-primary min-h-12 px-4 py-2 text-sm"
-            >
-              <MagnifyingGlassIcon className="h-4 w-4" aria-hidden="true" />
-              <span>Search</span>
-            </button>
+            <div className="flex gap-2">
+              <label htmlFor="admin-user-status" className="visually-hidden">
+                Filter by status
+              </label>
+              <select
+                id="admin-user-status"
+                name="status"
+                value={statusFilter}
+                onChange={(e) => setStatusFilter(e.target.value)}
+                className="form-control flex-1 sm:flex-none rounded-xl border-2 border-slate-300 bg-white px-3 py-1.5 text-sm sm:text-base"
+              >
+                <option value="all">All Statuses</option>
+                <option value="active">Active Only</option>
+                <option value="inactive">Deactivated Only</option>
+              </select>
+              <button
+                type="submit"
+                className="kg-btn-primary min-h-10 sm:min-h-11 px-3.5 py-1.5 text-xs sm:text-sm whitespace-nowrap shrink-0"
+              >
+                <MagnifyingGlassIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span>Search</span>
+              </button>
+            </div>
           </form>
         </search>
       </div>
@@ -204,7 +206,7 @@ const AdminUsers = () => {
       {banner.text && (
         <div
           role="status"
-          className={`rounded-xl px-4 py-3 font-bold border-2 ${
+          className={`rounded-xl px-3.5 py-2.5 text-sm font-bold border-2 ${
             banner.type === "success"
               ? "bg-emerald-50 border-emerald-300 text-emerald-900"
               : "bg-rose-50 border-rose-300 text-rose-800"
@@ -215,26 +217,26 @@ const AdminUsers = () => {
       )}
 
       {loading ? (
-        <div className="py-12 flex flex-col items-center">
+        <div className="py-8 flex flex-col items-center">
           <progress aria-label="Loading users" className="loading-spinner mb-3" />
-          <p className="font-display text-lg font-bold text-slate-700">
+          <p className="font-display text-base sm:text-lg font-bold text-slate-700">
             Loading users...
           </p>
         </div>
       ) : error ? (
-        <div className="py-8 text-center">
-          <p className="text-rose-700 font-bold text-lg mb-4">{error}</p>
+        <div className="py-6 text-center">
+          <p className="text-rose-700 font-bold text-base sm:text-lg mb-3">{error}</p>
           <button
             type="button"
             onClick={() => loadUsers()}
-            className="kg-btn-cta min-h-11 px-6 py-2.5 text-base"
+            className="kg-btn-cta min-h-10 px-5 py-2 text-sm sm:text-base"
           >
             <ArrowPathIcon className="h-4 w-4" aria-hidden="true" />
             <span>Try Again</span>
           </button>
         </div>
       ) : users.length === 0 ? (
-        <p className="py-10 text-center text-slate-600 text-lg">
+        <p className="py-8 text-center text-slate-600 text-sm sm:text-base">
           No users match your current filter.
         </p>
       ) : (
@@ -246,26 +248,26 @@ const AdminUsers = () => {
         >
           <table className="w-full text-left border-collapse">
             <thead>
-              <tr className="border-b-2 border-indigo-100 text-xs uppercase tracking-wider text-slate-600">
-                <th scope="col" className="py-3 px-3 font-extrabold">
+              <tr className="border-b-2 border-indigo-100 text-[11px] sm:text-xs uppercase tracking-wider text-slate-600">
+                <th scope="col" className="py-2 px-2 sm:py-3 sm:px-3 font-extrabold">
                   Name &amp; Email (PK)
                 </th>
-                <th scope="col" className="py-3 px-3 font-extrabold">
+                <th scope="col" className="py-2 px-2 sm:py-3 sm:px-3 font-extrabold whitespace-nowrap">
                   Role
                 </th>
-                <th scope="col" className="py-3 px-3 font-extrabold">
+                <th scope="col" className="py-2 px-2 sm:py-3 sm:px-3 font-extrabold whitespace-nowrap">
                   Status
                 </th>
-                <th scope="col" className="py-3 px-3 font-extrabold">
+                <th scope="col" className="py-2 px-2 sm:py-3 sm:px-3 font-extrabold whitespace-nowrap">
                   Quiz Stats
                 </th>
-                <th scope="col" className="py-3 px-3 font-extrabold">
+                <th scope="col" className="py-2 px-2 sm:py-3 sm:px-3 font-extrabold whitespace-nowrap">
                   Last Active
                 </th>
-                <th scope="col" className="py-3 px-3 font-extrabold">
+                <th scope="col" className="py-2 px-2 sm:py-3 sm:px-3 font-extrabold whitespace-nowrap">
                   Joined
                 </th>
-                <th scope="col" className="py-3 px-3 font-extrabold text-right">
+                <th scope="col" className="py-2 px-2 sm:py-3 sm:px-3 font-extrabold text-right whitespace-nowrap">
                   Actions
                 </th>
               </tr>
@@ -276,17 +278,17 @@ const AdminUsers = () => {
                 return (
                   <tr
                     key={u.email}
-                    className="border-b border-slate-100 hover:bg-indigo-50/35"
+                    className="border-b border-slate-100 hover:bg-indigo-50/35 text-xs sm:text-sm"
                   >
-                    <td className="py-3.5 px-3">
-                      <p className="font-bold text-slate-900 text-base">
+                    <td className="py-2 px-2 sm:py-3 sm:px-3">
+                      <p className="font-bold text-slate-900">
                         {u.name}
                       </p>
-                      <p className="text-sm text-slate-500">{u.email}</p>
+                      <p className="text-[11px] sm:text-xs text-slate-500">{u.email}</p>
                     </td>
-                    <td className="py-3.5 px-3">
+                    <td className="py-2 px-2 sm:py-3 sm:px-3 whitespace-nowrap">
                       <span
-                        className={`inline-block text-xs font-extrabold px-2.5 py-1 rounded-full border ${
+                        className={`inline-block text-[11px] sm:text-xs font-extrabold px-2 py-0.5 rounded-full border ${
                           u.role === "ADMIN"
                             ? "bg-violet-50 text-violet-900 border-violet-200"
                             : "bg-indigo-50 text-indigo-900 border-indigo-200"
@@ -295,9 +297,9 @@ const AdminUsers = () => {
                         {u.role}
                       </span>
                     </td>
-                    <td className="py-3.5 px-3">
+                    <td className="py-2 px-2 sm:py-3 sm:px-3 whitespace-nowrap">
                       <span
-                        className={`inline-block text-xs font-extrabold px-2.5 py-1 rounded-full border ${
+                        className={`inline-block text-[11px] sm:text-xs font-extrabold px-2 py-0.5 rounded-full border ${
                           u.isActive
                             ? "bg-emerald-50 text-emerald-800 border-emerald-200"
                             : "bg-rose-50 text-rose-800 border-rose-200"
@@ -306,29 +308,29 @@ const AdminUsers = () => {
                         {u.isActive ? "Active" : "Deactivated"}
                       </span>
                     </td>
-                    <td className="py-3.5 px-3 text-sm text-slate-700">
+                    <td className="py-2 px-2 sm:py-3 sm:px-3 text-slate-700 whitespace-nowrap">
                       <strong>{u.quizzesPlayed}</strong> plays ·{" "}
                       <strong>{u.totalScore}</strong> pts ({u.avgPercentage}%)
                     </td>
-                    <td className="py-3.5 px-3 text-sm text-slate-600">
+                    <td className="py-2 px-2 sm:py-3 sm:px-3 text-slate-600 whitespace-nowrap">
                       {u.lastLoginAt
                         ? new Date(u.lastLoginAt).toLocaleDateString()
                         : "Never"}
                     </td>
-                    <td className="py-3.5 px-3 text-sm text-slate-600">
+                    <td className="py-2 px-2 sm:py-3 sm:px-3 text-slate-600 whitespace-nowrap">
                       {new Date(u.createdAt).toLocaleDateString()}
                     </td>
-                    <td className="py-3.5 px-3 text-right">
-                      <div className="inline-flex flex-wrap justify-end gap-2">
+                    <td className="py-2 px-2 sm:py-3 sm:px-3 text-right whitespace-nowrap">
+                      <div className="inline-flex flex-nowrap justify-end gap-1.5">
                         <button
                           type="button"
                           onClick={() => {
                             setEditingUser(u);
                             setEditName(u.name);
                           }}
-                          className="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-900 text-xs font-bold transition cursor-pointer"
+                          className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-900 text-xs font-bold transition cursor-pointer whitespace-nowrap"
                         >
-                          Edit Name
+                          Edit
                         </button>
                         <button
                           type="button"
@@ -337,15 +339,15 @@ const AdminUsers = () => {
                             setNewPassword("");
                             setShowPw(false);
                           }}
-                          className="px-3 py-1.5 rounded-lg bg-amber-200 hover:bg-amber-300 text-slate-950 text-xs font-bold transition cursor-pointer"
+                          className="px-2.5 py-1 rounded-lg bg-amber-200 hover:bg-amber-300 text-slate-950 text-xs font-bold transition cursor-pointer whitespace-nowrap"
                         >
-                          Reset Password
+                          Reset PW
                         </button>
                         {!isSoleAdmin && (
                           <button
                             type="button"
                             onClick={() => handleToggleStatus(u)}
-                            className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                            className={`px-2.5 py-1 rounded-lg text-xs font-bold transition cursor-pointer whitespace-nowrap ${
                               u.isActive
                                 ? "bg-rose-100 hover:bg-rose-200 text-rose-800"
                                 : "bg-emerald-600 hover:bg-emerald-700 text-white"

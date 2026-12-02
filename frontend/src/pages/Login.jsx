@@ -53,19 +53,19 @@ const Login = () => {
   };
 
   return (
-    <div className="flex-1 flex items-center justify-center px-4 py-10 sm:py-14">
-      <div className="kg-clay-card w-full max-w-lg p-6 sm:p-9">
-        <div className="text-center mb-7">
-          <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-100 border-2 border-indigo-200 text-indigo-700 mb-4">
-            <LockClosedIcon className="h-7 w-7" aria-hidden="true" />
+    <div className="flex-1 flex items-center justify-center px-2.5 sm:px-4 py-4 sm:py-10">
+      <div className="kg-clay-card w-full max-w-lg p-4 sm:p-8">
+        <div className="text-center mb-4 sm:mb-6">
+          <div className="inline-flex h-11 w-11 sm:h-13 sm:w-13 items-center justify-center rounded-xl sm:rounded-2xl bg-indigo-100 border-2 border-indigo-200 text-indigo-700 mb-2.5 sm:mb-3.5">
+            <LockClosedIcon className="h-6 w-6 sm:h-7 sm:w-7" aria-hidden="true" />
           </div>
           <h1
             id="signin-heading"
-            className="font-display text-3xl sm:text-4xl font-black text-slate-900 mb-1.5"
+            className="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 mb-1"
           >
             Welcome Back!
           </h1>
-          <p className="text-base sm:text-lg text-slate-600">
+          <p className="text-sm sm:text-base text-slate-600">
             Sign in to view your quiz history, leaderboard rank, and progress.
           </p>
         </div>
@@ -73,10 +73,10 @@ const Login = () => {
         {errorMsg && (
           <div
             role="alert"
-            className="mb-5 rounded-2xl bg-rose-50 border-2 border-rose-300 px-4 py-3 text-rose-800 font-bold flex items-start gap-2.5"
+            className="mb-4 rounded-xl sm:rounded-2xl bg-rose-50 border-2 border-rose-300 px-3.5 py-2.5 text-sm sm:text-base text-rose-800 font-bold flex items-start gap-2"
           >
             <ExclamationCircleIcon
-              className="h-6 w-6 text-rose-600 shrink-0 mt-0.5"
+              className="h-5 w-5 text-rose-600 shrink-0 mt-0.5"
               aria-hidden="true"
             />
             <span>{errorMsg}</span>
@@ -87,12 +87,12 @@ const Login = () => {
           aria-labelledby="signin-heading"
           method="post"
           onSubmit={handleSubmit}
-          className="space-y-5"
+          className="space-y-3.5 sm:space-y-4"
         >
           <div>
             <label
               htmlFor="login-email"
-              className="block font-display text-base font-extrabold text-slate-800 mb-1.5"
+              className="block font-display text-sm sm:text-base font-extrabold text-slate-800 mb-1"
             >
               Email Address <span className="text-rose-600" aria-hidden="true">*</span>
             </label>
@@ -110,7 +110,7 @@ const Login = () => {
                 setEmail(e.target.value);
                 if (errorMsg) setErrorMsg("");
               }}
-              className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-4 py-3 text-base sm:text-lg text-slate-900"
+              className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 text-base text-slate-900"
             />
             <div className="field-error-msg">
               Enter a valid email address (for example, you@example.com).
@@ -120,7 +120,7 @@ const Login = () => {
           <div>
             <label
               htmlFor="login-password"
-              className="block font-display text-base font-extrabold text-slate-800 mb-1.5"
+              className="block font-display text-sm sm:text-base font-extrabold text-slate-800 mb-1"
             >
               Password <span className="text-rose-600" aria-hidden="true">*</span>
             </label>
@@ -138,7 +138,7 @@ const Login = () => {
                   setPassword(e.target.value);
                   if (errorMsg) setErrorMsg("");
                 }}
-                className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-4 py-3 pr-14 text-base sm:text-lg text-slate-900"
+                className="form-control w-full rounded-xl border-2 border-slate-300 bg-[#F8FAFF] focus:bg-white px-3.5 py-2.5 pr-12 text-base text-slate-900"
               />
               <button
                 type="button"
@@ -146,7 +146,7 @@ const Login = () => {
                 aria-label={showPassword ? "Hide password" : "Show password"}
                 aria-describedby="login-pw-warning"
                 onClick={() => setShowPassword((prev) => !prev)}
-                className="absolute right-2 inline-flex items-center justify-center min-h-10 min-w-10 rounded-lg text-slate-600 hover:bg-slate-200/70 hover:text-slate-900 transition cursor-pointer"
+                className="absolute right-1.5 inline-flex items-center justify-center h-9 w-9 rounded-lg text-slate-600 hover:bg-slate-200/70 hover:text-slate-900 transition cursor-pointer"
               >
                 {showPassword ? (
                   <EyeSlashIcon className="h-5 w-5" aria-hidden="true" />
@@ -164,15 +164,15 @@ const Login = () => {
           <button
             type="submit"
             disabled={submitting}
-            className="kg-btn-cta w-full min-h-14 px-6 py-3.5 text-xl"
+            className="kg-btn-cta w-full min-h-11 sm:min-h-13 px-5 py-2.5 sm:py-3 text-base sm:text-lg"
           >
-            <SparklesIcon className="h-5 w-5" aria-hidden="true" />
+            <SparklesIcon className="h-5 w-5 shrink-0" aria-hidden="true" />
             <span>{submitting ? "Signing In..." : "Sign In"}</span>
           </button>
         </form>
 
-        <div className="mt-7 pt-5 border-t-2 border-indigo-50 text-center">
-          <p className="text-base text-slate-600">
+        <div className="mt-5 pt-4 border-t-2 border-indigo-50 text-center">
+          <p className="text-sm sm:text-base text-slate-600">
             Don&apos;t have an account yet?{" "}
             <Link
               to="/register"

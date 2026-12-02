@@ -41,7 +41,7 @@ const Layout = () => {
 
       {/* Sticky Clay-Clean Header */}
       <header className="sticky top-0 z-30 bg-white/92 backdrop-blur-md border-b-2 border-indigo-100/90 shadow-[0_4px_16px_-6px_rgba(37,99,235,0.12)]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 xl:px-8 h-14 sm:h-16 lg:h-[4.25rem] flex items-center justify-between gap-2 sm:gap-3">
           <Logo />
           <Navigation />
         </div>
@@ -54,15 +54,15 @@ const Layout = () => {
 
       {/* Friendly Non-Overlapping Footer */}
       <footer className="mt-auto bg-white border-t-2 border-indigo-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-6">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 sm:gap-5">
             <img
               src="/logo.png"
               alt="Kids Genius"
-              className="h-8 w-auto object-contain self-start md:self-auto"
+              className="h-6 sm:h-7 w-auto object-contain self-start md:self-auto"
             />
 
-            <nav aria-label="Footer" className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-bold text-slate-600">
+            <nav aria-label="Footer" className="flex flex-wrap items-center gap-x-4 sm:gap-x-6 gap-y-1.5 text-xs sm:text-sm font-bold text-slate-600">
               <Link to="/" className="hover:text-indigo-700 transition">
                 Home
               </Link>
@@ -87,14 +87,14 @@ const Layout = () => {
                 </Link>
               ) : (
                 <Link to="/register" className="inline-flex items-center gap-1 text-indigo-700 hover:text-indigo-900 transition">
-                  <SparklesIcon className="h-4 w-4" aria-hidden="true" />
+                  <SparklesIcon className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
                   Create Free Account
                 </Link>
               )}
             </nav>
           </div>
 
-          <div className="mt-6 pt-5 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-sm text-slate-500">
+          <div className="mt-3 pt-3 sm:mt-5 sm:pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-2 text-xs sm:text-sm text-slate-500">
             <p>© {new Date().getFullYear()} Kids Genius. All rights reserved.</p>
             <p>Built to spark curiosity, confidence, and joyful discovery.</p>
           </div>
