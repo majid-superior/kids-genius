@@ -135,7 +135,7 @@ jobs:
         env:
           RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
           RAILWAY_SERVICE: ${{ vars.RAILWAY_SERVICE || 'kids-genius-api' }}
-        run: railway up ./backend --path-as-root --ci --service "$RAILWAY_SERVICE"
+        run: railway up --ci --service "$RAILWAY_SERVICE"
 
       - name: Verify backend health endpoint
         env:
