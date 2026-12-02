@@ -9,7 +9,6 @@ import {
 } from "@heroicons/react/24/solid";
 import { fetchPublicLeaderboard } from "../services/api";
 import ShareResultModal from "../components/Share/ShareResultModal";
-import { useAuth } from "../context/authContextStore";
 
 function getInitials(name = "") {
   const parts = name.trim().split(/\s+/).filter(Boolean);
@@ -33,7 +32,6 @@ function getRankEmoji(rank) {
 }
 
 const Leaderboard = () => {
-  const { user } = useAuth();
   const [leaderboard, setLeaderboard] = useState([]);
   const [totalPlayers, setTotalPlayers] = useState(0);
   const [loading, setLoading] = useState(true);

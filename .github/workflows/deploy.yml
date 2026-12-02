@@ -1,0 +1,210 @@
+name: CI & Auto Deploy (Frontend + Backend)
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      deploy_backend:
+        description: "Deploy backend to Railway"
+        type: boolean
+        default: true
+      deploy_frontend:
+        description: "Deploy frontend to Netlify"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  backend-ci:
+    name: Backend CI (Validate & Prisma)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install backend dependencies
+        run: npm ci
+
+      - name: Validate Prisma schema
+        env:
+          DATABASE_URL: postgresql://ci:ci@localhost:5432/kids_genius?schema=public
+        run: npx prisma validate
+
+      - name: Generate Prisma client
+        run: npm run build
+
+      - name: Syntax-check backend JavaScript files
+        run: find src prisma -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+
+  frontend-ci:
+    name: Frontend CI (Lint & Build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        run: npm ci
+
+      - name: Lint frontend
+        run: npm run lint
+
+      - name: Build frontend for production
+        env:
+          VITE_API_URL: ${{ vars.VITE_API_URL || secrets.VITE_API_URL || 'https://kids-genius-api-production.up.railway.app/api' }}
+        run: npm run build
+
+      - name: Verify SPA redirects file in dist
+        run: test -f dist/_redirects
+
+      - name: Upload built frontend artifact
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-dist
+          path: frontend/dist
+          if-no-files-found: error
+          retention-days: 1
+
+  deploy-backend:
+    name: Deploy Backend (Railway)
+    runs-on: ubuntu-latest
+    needs: [backend-ci, frontend-ci]
+    if: >-
+      (github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'workflow_dispatch' && inputs.deploy_backend)
+    environment:
+      name: production-backend
+      url: ${{ vars.BACKEND_URL || 'https://kids-genius-api-production.up.railway.app' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Railway secret is configured
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+        run: |
+          if [ -z "$RAILWAY_TOKEN" ]; then
+            echo "::error::Missing RAILWAY_TOKEN secret. Add a Railway Project Token under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Railway CLI
+        run: npm install -g @railway/cli
+
+      - name: Deploy backend to Railway
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_SERVICE: ${{ vars.RAILWAY_SERVICE || 'kids-genius-api' }}
+        run: railway up ./backend --path-as-root --ci --service "$RAILWAY_SERVICE"
+
+      - name: Verify backend health endpoint
+        env:
+          BACKEND_URL: ${{ vars.BACKEND_URL || 'https://kids-genius-api-production.up.railway.app' }}
+        run: |
+          URL="${BACKEND_URL%/}/api/health"
+          echo "Checking $URL ..."
+          for i in $(seq 1 12); do
+            if curl -fsS "$URL"; then
+              echo ""
+              echo "Backend is healthy!"
+              exit 0
+            fi
+            echo "Attempt $i/12 failed; waiting 5s..."
+            sleep 5
+          done
+          echo "::error::Backend health check failed at $URL"
+          exit 1
+
+  deploy-frontend:
+    name: Deploy Frontend (Netlify)
+    runs-on: ubuntu-latest
+    needs: [backend-ci, frontend-ci]
+    if: >-
+      (github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'workflow_dispatch' && inputs.deploy_frontend)
+    environment:
+      name: production-frontend
+      url: ${{ vars.FRONTEND_URL || 'https://kids-genius-majid-superior.netlify.app' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Netlify secrets are configured
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ] || [ -z "$NETLIFY_SITE_ID" ]; then
+            echo "::error::Missing NETLIFY_AUTH_TOKEN or NETLIFY_SITE_ID secret. Add both under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Download built frontend artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: frontend-dist
+          path: frontend/dist
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Deploy frontend to Netlify
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          npx --yes netlify-cli deploy \
+            --prod \
+            --no-build \
+            --dir="${{ github.workspace }}/frontend/dist" \
+            --message="Deploy ${GITHUB_SHA::7} from ${GITHUB_REF_NAME}"
+
+      - name: Verify frontend is reachable
+        env:
+          FRONTEND_URL: ${{ vars.FRONTEND_URL || 'https://kids-genius-majid-superior.netlify.app' }}
+        run: |
+          echo "Checking $FRONTEND_URL ..."
+          curl -fsSI "$FRONTEND_URL" | head -n 5
