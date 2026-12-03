@@ -775,7 +775,11 @@ export const submitFacebookShareProof = async (req, res, next) => {
     }
 
     const now = new Date();
+    const isSameRejectedUrl =
+      participant.shareStatus === "REJECTED" &&
+      participant.fbPostUrl === validation.normalizedUrl;
     const shouldAutoVerify =
+      !isSameRejectedUrl &&
       event.fbVerificationMode === "AUTO_REFERRAL" &&
       participant.referralClicks >= 1;
 
@@ -1251,6 +1255,27 @@ export const updateAdminEvent = async (req, res, next) => {
         shareImage: { select: SHARE_IMAGE_META_SELECT },
       },
     });
+
+    if (
+      validated.data.requireFacebookShare &&
+      validated.data.fbVerificationMode === "AUTO_REFERRAL"
+    ) {
+      await prisma.eventParticipant.updateMany({
+        where: {
+          eventId: id,
+          shareStatus: "PENDING_REVIEW",
+          fbPostUrl: { not: null },
+          referralClicks: { gte: 1 },
+        },
+        data: {
+          shareStatus: "VERIFIED",
+          shareVerifiedAt: new Date(),
+          shareVerifiedBy: "AUTO_REFERRAL",
+          shareReviewNote:
+            "Automatically verified via Facebook post URL and referral link visit.",
+        },
+      });
+    }
 
     return res.status(200).json({
       success: true,

@@ -70,47 +70,6 @@ export function buildFacebookEventShareTargetUrl(
   }`;
 }
 
-export function buildEventShareCaption({
-  title = "",
-  description = "",
-  shareUrl = "",
-  reward1st = "",
-  reward2nd = "",
-  reward3rd = "",
-  categoryName = "",
-}) {
-  const parts = [];
-  parts.push(`🏆 ${title || "Kids Genius Live Quiz Event"} — Join & Win!`);
-
-  if (categoryName) {
-    parts.push(`📚 Topic: ${categoryName}`);
-  }
-
-  const rewards = [
-    reward1st ? `🥇 1st: ${reward1st}` : "",
-    reward2nd ? `🥈 2nd: ${reward2nd}` : "",
-    reward3rd ? `🥉 3rd: ${reward3rd}` : "",
-  ].filter(Boolean);
-  if (rewards.length > 0) {
-    parts.push(`🎁 Prizes: ${rewards.join(", ")}`);
-  }
-
-  const cleanDesc = String(description || "")
-    .replace(/\s+/g, " ")
-    .trim();
-  if (cleanDesc) {
-    const shortDesc =
-      cleanDesc.length > 120 ? `${cleanDesc.slice(0, 117)}...` : cleanDesc;
-    parts.push(shortDesc);
-  }
-
-  if (shareUrl) {
-    parts.push(`👉 Play & Compete Here: ${shareUrl}`);
-  }
-
-  return parts.join(" | ");
-}
-
 export function buildFacebookSharerUrl({
   slug,
   shareCode = "",

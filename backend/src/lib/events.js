@@ -70,13 +70,17 @@ export function validateFacebookPostUrl(rawUrl) {
     return { valid: false, message: "Facebook post URL is too long." };
   }
 
+  const withProtocol = /^https?:\/\//i.test(trimmed)
+    ? trimmed
+    : `https://${trimmed}`;
+
   let parsed;
   try {
-    parsed = new URL(trimmed);
+    parsed = new URL(withProtocol);
   } catch {
     return {
       valid: false,
-      message: "Please enter a valid URL starting with https://www.facebook.com/...",
+      message: "Please enter a valid Facebook post link (e.g., https://www.facebook.com/share/p/...).",
     };
   }
 
@@ -86,15 +90,25 @@ export function validateFacebookPostUrl(rawUrl) {
 
   const host = parsed.hostname.toLowerCase();
   if (!ALLOWED_FB_HOSTS.has(host)) {
+    if (
+      parsed.pathname.includes("/events/") ||
+      host.includes("kids-genius")
+    ) {
+      return {
+        valid: false,
+        message:
+          "That is the Kids Genius event link. Please paste the link to your Facebook post instead (on your Facebook post, tap Share → Copy link).",
+      };
+    }
     return {
       valid: false,
       message:
-        "Link must be a Facebook URL (facebook.com, m.facebook.com, or fb.watch).",
+        "Link must be a Facebook post URL (facebook.com, m.facebook.com, or fb.watch).",
     };
   }
 
   const path = parsed.pathname.replace(/\/+$/, "");
-  if (!path || path === "" || path === "/sharer/sharer.php") {
+  if (!path || path === "" || path === "/sharer/sharer.php" || path === "/sharer.php") {
     return {
       valid: false,
       message:

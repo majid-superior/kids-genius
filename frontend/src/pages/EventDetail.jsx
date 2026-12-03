@@ -27,7 +27,6 @@ import {
 } from "../services/api";
 import { useAuth } from "../context/authContextStore";
 import {
-  buildEventShareCaption,
   buildEventShareUrl,
   buildFacebookEventShareTargetUrl,
   buildFacebookSharerUrl,
@@ -60,23 +59,28 @@ const EventDetail = () => {
   const [copiedTarget, setCopiedTarget] = useState("");
 
   const trackedRefKey = useRef("");
+  const verificationSectionRef = useRef(null);
 
   const loadDetail = useCallback(
-    async (signal) => {
+    async ({ signal, silent = false } = {}) => {
       if (!slug) return;
-      setLoading(true);
-      setError("");
+      if (!silent) {
+        setLoading(true);
+        setError("");
+      }
       try {
         const res = await fetchPublicEventDetail(slug, { signal });
         setDetail(res);
         if (res?.myParticipation?.fbPostUrl) {
-          setFbPostUrl(res.myParticipation.fbPostUrl);
+          setFbPostUrl((prev) => prev || res.myParticipation.fbPostUrl);
         }
       } catch (err) {
         if (err.name === "AbortError") return;
-        setError(err.message || "Could not load this event.");
+        if (!silent) {
+          setError(err.message || "Could not load this event.");
+        }
       } finally {
-        if (!signal?.aborted) setLoading(false);
+        if (!silent && !signal?.aborted) setLoading(false);
       }
     },
     [slug]
@@ -84,7 +88,7 @@ const EventDetail = () => {
 
   useEffect(() => {
     const controller = new AbortController();
-    loadDetail(controller.signal);
+    loadDetail({ signal: controller.signal });
     return () => controller.abort();
   }, [loadDetail]);
 
@@ -104,6 +108,21 @@ const EventDetail = () => {
     return () => window.clearInterval(timer);
   }, []);
 
+  // Auto-poll while share verification is pending in AUTO_REFERRAL mode
+  const isPendingAutoVerify =
+    detail?.myParticipation?.shareStatus === "PENDING_REVIEW" &&
+    detail?.event?.fbVerificationMode === "AUTO_REFERRAL";
+
+  useEffect(() => {
+    if (!isPendingAutoVerify) return undefined;
+    const pollTimer = window.setInterval(() => {
+      if (document.visibilityState === "visible") {
+        loadDetail({ silent: true });
+      }
+    }, 10000);
+    return () => window.clearInterval(pollTimer);
+  }, [isPendingAutoVerify, loadDetail]);
+
   const handleCopy = async (text, targetKey) => {
     try {
       await navigator.clipboard.writeText(text);
@@ -114,17 +133,32 @@ const EventDetail = () => {
     }
   };
 
+  const handlePastePostUrl = async () => {
+    if (!navigator.clipboard?.readText) return;
+    try {
+      const clipText = (await navigator.clipboard.readText()).trim();
+      if (clipText) {
+        setFbPostUrl(clipText);
+      }
+    } catch {
+      // Browser requires manual Ctrl+V / long-press Paste
+    }
+  };
+
   const handleJoinEvent = async () => {
     if (!slug) return;
     setJoining(true);
     setActionBanner({ type: "", text: "" });
     try {
       await joinEventApi(slug);
+      const shareRequired = detail?.event?.requireFacebookShare !== false;
       setActionBanner({
         type: "success",
-        text: "You're registered for this event! Complete the Facebook share verification below to unlock Top 3 rewards.",
+        text: shareRequired
+          ? "You're registered! Click Share on Facebook below, post it, and submit your Facebook post link to verify."
+          : "You're registered for this event! Play quizzes during the event window to compete for Top 3 rewards.",
       });
-      await loadDetail();
+      await loadDetail({ silent: true });
     } catch (err) {
       setActionBanner({
         type: "error",
@@ -135,58 +169,100 @@ const EventDetail = () => {
     }
   };
 
-  const buildCaptionForShare = (shareCode = "") => {
-    const ev = detail?.event;
-    if (!ev) return "";
-    const targetUrl = buildFacebookEventShareTargetUrl(
-      ev.slug,
-      shareCode,
-      ev.shareImageVersion
-    );
-    return buildEventShareCaption({
-      title: ev.title,
-      description: ev.description,
-      shareUrl: targetUrl,
-      reward1st: ev.reward1st,
-      reward2nd: ev.reward2nd,
-      reward3rd: ev.reward3rd,
-      categoryName: ev.category?.name || "",
-    });
-  };
-
-  const handleShareOnFacebook = (shareCode = "") => {
+  const handleShareOnFacebook = async (shareCode = "") => {
     const ev = detail?.event;
     if (!ev) return;
 
-    const caption = buildCaptionForShare(shareCode);
+    const eventEnded = ev.phase === "ENDED";
+    const canAutoJoinAndShare =
+      Boolean(user) &&
+      user.role === "USER" &&
+      !detail?.myParticipation?.shareCode &&
+      !shareCode &&
+      !eventEnded;
+
+    if (canAutoJoinAndShare) {
+      // Open popup synchronously on user gesture so popup blockers never block it,
+      // then register the learner so their personal ?ref=CODE is guaranteed in the FB post.
+      const popup = window.open("", "_blank", "width=680,height=640");
+      if (popup && !popup.closed) {
+        try {
+          popup.document.title = "Preparing Facebook Share...";
+          popup.document.body.innerHTML =
+            "<p style='font-family:system-ui,sans-serif;padding:24px;text-align:center;color:#334155;'>Preparing your personal event share card for Facebook...</p>";
+        } catch {
+          // Ignore cross-window document write issues
+        }
+      }
+
+      setJoining(true);
+      setActionBanner({ type: "", text: "" });
+      try {
+        const joinRes = await joinEventApi(ev.slug);
+        const generatedCode = joinRes?.participant?.shareCode || "";
+        const fbUrl = buildFacebookSharerUrl({
+          slug: ev.slug,
+          shareCode: generatedCode,
+          shareImageVersion: ev.shareImageVersion,
+        });
+
+        if (popup && !popup.closed) {
+          popup.opener = null;
+          popup.location.replace(fbUrl);
+        } else {
+          window.open(fbUrl, "_blank", "noopener,noreferrer,width=680,height=640");
+        }
+
+        recordEventFbShareClickApi(ev.slug).catch(() => {});
+        await loadDetail({ silent: true });
+        setActionBanner({
+          type: "success",
+          text: "Joined & opened Facebook with your personal tracking link! Click Post on Facebook, then submit your Facebook post link in Step 2 below.",
+        });
+        setTimeout(() => {
+          verificationSectionRef.current?.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest",
+          });
+        }, 250);
+      } catch (err) {
+        if (popup && !popup.closed) {
+          popup.close();
+        }
+        setActionBanner({
+          type: "error",
+          text: err.message || "Could not join and share this event.",
+        });
+      } finally {
+        setJoining(false);
+      }
+      return;
+    }
+
+    const effectiveShareCode =
+      shareCode || detail?.myParticipation?.shareCode || "";
     const fbUrl = buildFacebookSharerUrl({
       slug: ev.slug,
-      shareCode,
+      shareCode: effectiveShareCode,
       shareImageVersion: ev.shareImageVersion,
     });
 
-    // Open Facebook synchronously on user click so popup blockers never block it
     window.open(fbUrl, "_blank", "noopener,noreferrer,width=680,height=640");
 
-    // Copy single-line caption and notify user so they can paste it in Facebook (Meta blocks pre-filling post text)
-    if (navigator.clipboard?.writeText && caption) {
-      navigator.clipboard
-        .writeText(caption)
-        .then(() => {
-          setCopiedTarget("fb-caption");
-          setActionBanner({
-            type: "success",
-            text: "Caption copied! Paste (Ctrl+V) it into your Facebook post.",
-          });
-          setTimeout(() => setCopiedTarget(""), 4000);
-        })
-        .catch(() => {});
-    }
-
     if (user && detail?.myParticipation) {
+      setActionBanner({
+        type: "success",
+        text: "Facebook opened with your personal event card! Just click Post on Facebook, then submit your Facebook post link in Step 2 below to verify.",
+      });
       recordEventFbShareClickApi(ev.slug)
-        .then(() => loadDetail())
+        .then(() => loadDetail({ silent: true }))
         .catch(() => {});
+      setTimeout(() => {
+        verificationSectionRef.current?.scrollIntoView({
+          behavior: "smooth",
+          block: "nearest",
+        });
+      }, 200);
     }
   };
 
@@ -201,9 +277,9 @@ const EventDetail = () => {
         type: "success",
         text:
           res?.message ||
-          "Facebook share link submitted for verification!",
+          "Facebook post link submitted for verification!",
       });
-      await loadDetail();
+      await loadDetail({ silent: true });
     } catch (err) {
       setActionBanner({
         type: "error",
@@ -274,19 +350,10 @@ const EventDetail = () => {
     ? getCountdownParts(isLive ? ev.endDate : ev.startDate, nowMs)
     : null;
 
-  const useOgShareLink = ev.hasShareImage && !isLocalApiEnvironment();
+  const useOgShareLink = !isLocalApiEnvironment();
   const publicShareUrl = useOgShareLink
     ? buildFacebookEventShareTargetUrl(ev.slug, "", ev.shareImageVersion)
     : buildEventShareUrl(ev.slug);
-  const personalShareUrl = myPart
-    ? useOgShareLink
-      ? buildFacebookEventShareTargetUrl(
-          ev.slug,
-          myPart.shareCode,
-          ev.shareImageVersion
-        )
-      : buildEventShareUrl(ev.slug, myPart.shareCode)
-    : publicShareUrl;
   const eventShareImageUrl = ev.hasShareImage
     ? getEventShareImageUrl(ev.slug, ev.shareImageVersion)
     : "";
@@ -387,57 +454,123 @@ const EventDetail = () => {
             )}
           </div>
 
-          {/* Public Event Share Link Bar */}
-          <div className="rounded-xl sm:rounded-2xl bg-white/12 border border-white/20 p-3 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-            <div className="min-w-0">
-              <p className="text-[11px] font-extrabold uppercase tracking-wide text-indigo-100">
-                Event Share Link
-              </p>
-              <p className="text-xs sm:text-sm font-mono font-bold text-white truncate">
-                {publicShareUrl}
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-2 shrink-0">
-              <button
-                type="button"
-                onClick={() => handleCopy(publicShareUrl, "public")}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white text-indigo-900 hover:bg-indigo-50 font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
-              >
-                <ClipboardDocumentIcon className="h-4 w-4" aria-hidden="true" />
-                <span>
-                  {copiedTarget === "public" ? "Copied!" : "Copy Event Link"}
-                </span>
-              </button>
-              <button
-                type="button"
-                onClick={() =>
-                  handleCopy(
-                    buildCaptionForShare(myPart?.shareCode || ""),
-                    "caption-hero"
-                  )
-                }
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-500/40 hover:bg-indigo-500/60 text-white border border-white/30 font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
-              >
-                <ClipboardDocumentIcon className="h-4 w-4" aria-hidden="true" />
-                <span>
-                  {copiedTarget === "caption-hero"
-                    ? "Caption Copied!"
-                    : "Copy Caption"}
-                </span>
-              </button>
-              <button
-                type="button"
-                onClick={() => handleShareOnFacebook(myPart?.shareCode || "")}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white border border-blue-400 font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
-              >
-                <ShareIcon className="h-4 w-4" aria-hidden="true" />
-                <span>
-                  {copiedTarget === "fb-caption"
-                    ? "Caption Copied — Paste in FB!"
-                    : "Share on Facebook"}
-                </span>
-              </button>
-            </div>
+          {/* One-Click Facebook Share Bar (No Copy/Paste Required) */}
+          <div className="rounded-xl sm:rounded-2xl bg-white/12 border border-white/20 p-3 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            {!user && !isEnded ? (
+              <>
+                <div className="min-w-0">
+                  <p className="text-[11px] font-extrabold uppercase tracking-wide text-yellow-300">
+                    Sign In to Join &amp; Share
+                  </p>
+                  <p className="text-xs sm:text-sm font-semibold text-indigo-100">
+                    Sign in first so clicking Share on Facebook automatically attaches your personal verification link — no copy/paste needed!
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-2 shrink-0">
+                  <Link
+                    to="/login"
+                    className="kg-btn-cta min-h-10 px-4 py-2 text-xs sm:text-sm"
+                  >
+                    <span>Sign In to Share</span>
+                  </Link>
+                  <button
+                    type="button"
+                    onClick={() => handleShareOnFacebook("")}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white border border-blue-400 font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
+                  >
+                    <ShareIcon className="h-4 w-4" aria-hidden="true" />
+                    <span>Share Event</span>
+                  </button>
+                </div>
+              </>
+            ) : user?.role === "USER" && !isEnded ? (
+              <>
+                <div className="min-w-0">
+                  <p className="text-[11px] font-extrabold uppercase tracking-wide text-yellow-300 flex flex-wrap items-center gap-2">
+                    <span>
+                      {myPart?.shareCode
+                        ? "One-Click Facebook Share Ready"
+                        : "Join & Share in One Click"}
+                    </span>
+                    {myPart?.shareCode && (
+                      <span className="bg-yellow-300 text-slate-950 px-2 py-0.5 rounded-full text-[10px] font-black">
+                        Code: {myPart.shareCode}
+                      </span>
+                    )}
+                  </p>
+                  <p className="text-xs sm:text-sm font-semibold text-indigo-100">
+                    {myPart?.shareCode
+                      ? "Your event banner, prizes, and personal tracking link are attached automatically — just click Share on Facebook, post, and submit your Facebook post link below!"
+                      : "Click below to join and open Facebook with your personal tracking link attached automatically — no copy/paste needed!"}
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-2 shrink-0">
+                  <button
+                    type="button"
+                    disabled={joining}
+                    onClick={() =>
+                      handleShareOnFacebook(myPart?.shareCode || "")
+                    }
+                    className="inline-flex items-center gap-2 min-h-10 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white border border-blue-400 font-display font-extrabold text-xs sm:text-sm shadow-sm cursor-pointer transition disabled:opacity-60"
+                  >
+                    <ShareIcon className="h-4 w-4" aria-hidden="true" />
+                    <span>
+                      {joining
+                        ? "Preparing..."
+                        : myPart?.shareCode
+                          ? "Share on Facebook"
+                          : "Join & Share on Facebook"}
+                    </span>
+                    <ArrowTopRightOnSquareIcon
+                      className="h-3.5 w-3.5"
+                      aria-hidden="true"
+                    />
+                  </button>
+                </div>
+              </>
+            ) : (
+              <>
+                <div className="min-w-0">
+                  <p className="text-[11px] font-extrabold uppercase tracking-wide text-indigo-100">
+                    Share This Event on Facebook
+                  </p>
+                  <p className="text-xs sm:text-sm font-mono font-bold text-white truncate">
+                    {publicShareUrl}
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => handleShareOnFacebook("")}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white border border-blue-400 font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
+                  >
+                    <ShareIcon className="h-4 w-4" aria-hidden="true" />
+                    <span>Share on Facebook</span>
+                    <ArrowTopRightOnSquareIcon
+                      className="h-3.5 w-3.5"
+                      aria-hidden="true"
+                    />
+                  </button>
+                  {user?.role === "ADMIN" && (
+                    <button
+                      type="button"
+                      onClick={() => handleCopy(publicShareUrl, "admin-link")}
+                      className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white text-indigo-900 hover:bg-indigo-50 font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
+                    >
+                      <ClipboardDocumentIcon
+                        className="h-4 w-4"
+                        aria-hidden="true"
+                      />
+                      <span>
+                        {copiedTarget === "admin-link"
+                          ? "Copied!"
+                          : "Copy Promo Link"}
+                      </span>
+                    </button>
+                  )}
+                </div>
+              </>
+            )}
           </div>
         </section>
 
@@ -688,7 +821,10 @@ const EventDetail = () => {
 
                 {/* Mandatory Facebook Share & Verification Box */}
                 {ev.requireFacebookShare && (
-                  <div className="rounded-2xl border-2 border-blue-200 bg-blue-50/60 p-4 sm:p-5 space-y-4">
+                  <div
+                    ref={verificationSectionRef}
+                    className="rounded-2xl border-2 border-blue-200 bg-blue-50/60 p-4 sm:p-5 space-y-4"
+                  >
                     <div className="flex flex-wrap items-start justify-between gap-2">
                       <div>
                         <h3 className="font-display text-base sm:text-lg font-black text-slate-900 flex items-center gap-2">
@@ -699,9 +835,10 @@ const EventDetail = () => {
                           <span>Facebook Share Verification (Required to Win)</span>
                         </h3>
                         <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
-                          Share your unique event link on Facebook with your
-                          verification tag, then paste your Facebook post link
-                          below.
+                          Just click <strong>Share on Facebook</strong> (no
+                          copy-pasting needed — your event poster &amp; personal
+                          tracking link are attached automatically), then submit
+                          your Facebook post link below!
                         </p>
                       </div>
 
@@ -742,11 +879,16 @@ const EventDetail = () => {
                       </div>
                     ) : (
                       <div className="space-y-4">
-                        {/* Step 1: Share personal link on Facebook */}
-                        <div className="rounded-xl bg-white border-2 border-blue-100 p-3.5 space-y-2.5">
-                          <p className="font-display text-sm font-black text-slate-900">
-                            Step 1: Share Your Personal Event Link on Facebook
-                          </p>
+                        {/* Step 1: One-click Share on Facebook (no copy/paste needed) */}
+                        <div className="rounded-xl bg-white border-2 border-blue-100 p-3.5 space-y-3">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <p className="font-display text-sm font-black text-slate-900">
+                              Step 1: Click Share on Facebook &amp; Post
+                            </p>
+                            <span className="text-[11px] font-extrabold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                              Auto-Attaches Link &amp; Code ({myPart.shareCode})
+                            </span>
+                          </div>
                           {eventShareImageUrl && (
                             <div className="rounded-xl overflow-hidden border border-blue-200 bg-slate-50 flex flex-col sm:flex-row items-stretch">
                               <div className="w-full sm:w-56 bg-slate-100 flex items-center justify-center shrink-0">
@@ -758,111 +900,54 @@ const EventDetail = () => {
                               </div>
                               <div className="p-2.5 flex flex-col justify-center min-w-0">
                                 <span className="text-[10px] font-extrabold uppercase tracking-wider text-blue-700">
-                                  Facebook Share Picture
+                                  Auto-Attached Facebook Post Card
                                 </span>
                                 <p className="font-display text-xs sm:text-sm font-black text-slate-900 truncate">
                                   {ev.title}
                                 </p>
-                                <p className="text-[11px] text-slate-600 line-clamp-2">
-                                  This event picture is attached automatically when you click Share on Facebook.
+                                <p className="text-[11px] text-slate-600">
+                                  Your event picture, Top 3 prizes, and personal tracking link (<strong>?ref={myPart.shareCode}</strong>) are attached automatically — no copy/paste needed, just click Post on Facebook!
                                 </p>
                               </div>
                             </div>
                           )}
-                          <div className="flex flex-col sm:flex-row sm:items-center gap-2">
-                            <code className="flex-1 text-xs bg-slate-100 border border-slate-200 rounded-lg px-3 py-2 text-indigo-900 font-bold break-all">
-                              {personalShareUrl}
-                            </code>
-                            <button
-                              type="button"
-                              onClick={() =>
-                                handleCopy(personalShareUrl, "personal")
-                              }
-                              className="kg-btn-soft min-h-9 px-3 py-1.5 text-xs shrink-0"
-                            >
-                              <ClipboardDocumentIcon
-                                className="h-4 w-4"
-                                aria-hidden="true"
-                              />
-                              <span>
-                                {copiedTarget === "personal"
-                                  ? "Copied!"
-                                  : "Copy Link"}
-                              </span>
-                            </button>
-                          </div>
 
-                          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
-                            <span>
-                              Your personal share code:{" "}
-                              <strong className="text-blue-800 bg-blue-50 px-2 py-0.5 rounded border border-blue-200">
-                                {myPart.shareCode}
-                              </strong>
-                            </span>
-                            <span>
-                              Referral visits tracked:{" "}
+                          <div className="flex flex-wrap items-center justify-between gap-2.5">
+                            <div className="flex flex-wrap items-center gap-2.5">
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  handleShareOnFacebook(myPart.shareCode)
+                                }
+                                className="inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-display font-extrabold text-sm shadow-sm cursor-pointer transition"
+                              >
+                                <ShareIcon className="h-4 w-4" aria-hidden="true" />
+                                <span>Share on Facebook</span>
+                                <ArrowTopRightOnSquareIcon
+                                  className="h-4 w-4"
+                                  aria-hidden="true"
+                                />
+                              </button>
+                              {myPart.fbShareClickedAt && (
+                                <span className="text-xs font-bold text-emerald-700 inline-flex items-center gap-1">
+                                  <CheckCircleIcon
+                                    className="h-4 w-4"
+                                    aria-hidden="true"
+                                  />
+                                  Facebook Share Opened
+                                </span>
+                              )}
+                            </div>
+                            <span className="text-xs text-slate-600 font-semibold">
+                              Friend clicks tracked:{" "}
                               <strong className="text-indigo-700">
                                 {myPart.referralClicks}
                               </strong>
                             </span>
                           </div>
-
-                          <div className="pt-1 flex flex-wrap items-center gap-2">
-                            <button
-                              type="button"
-                              onClick={() =>
-                                handleShareOnFacebook(myPart.shareCode)
-                              }
-                              className="inline-flex items-center justify-center gap-2 min-h-10 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-display font-extrabold text-xs sm:text-sm shadow-sm cursor-pointer transition"
-                            >
-                              <ShareIcon className="h-4 w-4" aria-hidden="true" />
-                              <span>Share on Facebook</span>
-                              <ArrowTopRightOnSquareIcon
-                                className="h-4 w-4"
-                                aria-hidden="true"
-                              />
-                            </button>
-                            <button
-                              type="button"
-                              onClick={() =>
-                                handleCopy(
-                                  buildCaptionForShare(myPart.shareCode),
-                                  "caption-step"
-                                )
-                              }
-                              className="kg-btn-soft min-h-10 px-3.5 py-2 text-xs sm:text-sm"
-                            >
-                              <ClipboardDocumentIcon
-                                className="h-4 w-4"
-                                aria-hidden="true"
-                              />
-                              <span>
-                                {copiedTarget === "caption-step"
-                                  ? "Caption Copied!"
-                                  : "Copy Caption"}
-                              </span>
-                            </button>
-                            {copiedTarget === "fb-caption" ? (
-                              <span className="text-xs font-bold text-emerald-700 inline-flex items-center gap-1">
-                                <CheckCircleIcon
-                                  className="h-4 w-4"
-                                  aria-hidden="true"
-                                />
-                                Caption copied — paste (Ctrl+V) in Facebook!
-                              </span>
-                            ) : myPart.fbShareClickedAt ? (
-                              <span className="text-xs font-bold text-emerald-700 inline-flex items-center gap-1">
-                                <CheckCircleIcon
-                                  className="h-4 w-4"
-                                  aria-hidden="true"
-                                />
-                                Share button opened
-                              </span>
-                            ) : null}
-                          </div>
                         </div>
 
-                        {/* Step 2: Submit Facebook Post Link */}
+                        {/* Step 2: Submit Shared Facebook Post Link */}
                         <form
                           onSubmit={handleSubmitShareProof}
                           className="rounded-xl bg-white border-2 border-blue-100 p-3.5 space-y-2.5"
@@ -871,24 +956,40 @@ const EventDetail = () => {
                             htmlFor="fb-post-url-input"
                             className="font-display text-sm font-black text-slate-900 block"
                           >
-                            Step 2: Paste Your Public Facebook Post Link to
-                            Verify
+                            Step 2: Submit Your Shared Facebook Post Link
                           </label>
                           <p className="text-xs text-slate-600">
                             {ev.fbVerificationMode === "AUTO_REFERRAL"
-                              ? "Paste your Facebook post URL below. Your entry auto-verifies as soon as 1 friend opens your shared link (or when an admin approves it)."
-                              : "After posting publicly on Facebook, copy the post's link and submit it below. Our admin will inspect and verify it quickly."}
+                              ? "After posting publicly on Facebook, tap Share → Copy link on your Facebook post and submit it here. It auto-approves as soon as 1 friend opens your Facebook post!"
+                              : "After posting publicly on Facebook, tap Share → Copy link on your Facebook post and submit it here for quick verification."}
                           </p>
                           <div className="flex flex-col sm:flex-row gap-2">
-                            <input
-                              id="fb-post-url-input"
-                              type="url"
-                              required
-                              value={fbPostUrl}
-                              onChange={(e) => setFbPostUrl(e.target.value)}
-                              placeholder="https://www.facebook.com/yourname/posts/..."
-                              className="form-control flex-1 rounded-xl border-2 border-blue-200 px-3 py-2 text-sm"
-                            />
+                            <div className="relative flex-1 flex items-center">
+                              <input
+                                id="fb-post-url-input"
+                                type="text"
+                                inputMode="url"
+                                required
+                                value={fbPostUrl}
+                                onChange={(e) => setFbPostUrl(e.target.value)}
+                                placeholder="https://www.facebook.com/share/p/..."
+                                className="form-control w-full rounded-xl border-2 border-blue-200 pl-3 pr-20 py-2 text-sm"
+                              />
+                              {typeof navigator !== "undefined" &&
+                                navigator.clipboard?.readText && (
+                                  <button
+                                    type="button"
+                                    onClick={handlePastePostUrl}
+                                    className="absolute right-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-display font-extrabold cursor-pointer transition"
+                                  >
+                                    <ClipboardDocumentIcon
+                                      className="h-3.5 w-3.5"
+                                      aria-hidden="true"
+                                    />
+                                    <span>Paste</span>
+                                  </button>
+                                )}
+                            </div>
                             <button
                               type="submit"
                               disabled={submittingProof}
@@ -900,13 +1001,29 @@ const EventDetail = () => {
                               />
                               <span>
                                 {submittingProof
-                                  ? "Submitting..."
+                                  ? "Verifying..."
                                   : myPart.shareStatus === "PENDING_REVIEW"
                                     ? "Update Post Link"
-                                    : "Submit for Verification"}
+                                    : "Verify Share"}
                               </span>
                             </button>
                           </div>
+                          {myPart.shareStatus === "PENDING_REVIEW" &&
+                            ev.fbVerificationMode === "AUTO_REFERRAL" && (
+                              <div className="rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-xs text-amber-950 font-semibold">
+                                <span>
+                                  Post link saved! Auto-checking for 1 friend click on your Facebook post (clicks tracked: {myPart.referralClicks}).
+                                </span>
+                                <button
+                                  type="button"
+                                  onClick={() => loadDetail({ silent: true })}
+                                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-amber-300 text-amber-900 hover:bg-amber-100 font-display font-extrabold cursor-pointer"
+                                >
+                                  <ArrowPathIcon className="h-3.5 w-3.5" aria-hidden="true" />
+                                  <span>Check Status</span>
+                                </button>
+                              </div>
+                            )}
                         </form>
                       </div>
                     )}
@@ -935,7 +1052,7 @@ const EventDetail = () => {
             </div>
             <button
               type="button"
-              onClick={() => loadDetail()}
+              onClick={() => loadDetail({ silent: true })}
               className="kg-btn-soft min-h-9 px-3 py-1.5 text-xs"
             >
               <ArrowPathIcon className="h-4 w-4" aria-hidden="true" />

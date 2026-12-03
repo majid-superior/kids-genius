@@ -14,6 +14,7 @@ import {
   createAdminQuestion,
   updateAdminQuestion,
   setQuestionStatusByAdmin,
+  resetDatabaseByAdmin,
 } from "../controllers/adminController.js";
 import {
   getAdminSettings,
@@ -68,5 +69,8 @@ router.patch("/events/:id/status", setAdminEventStatus);
 router.patch("/events/:id/participants/:participantId/share", reviewParticipantShare);
 router.post("/events/:id/finalize", finalizeAdminEventWinners);
 router.patch("/events/:id/winners/:winnerId/award", toggleWinnerRewardAwarded);
+
+// Database reset & re-seed (protected by "DB RESET" confirmation)
+router.post("/database/reset", resetDatabaseByAdmin);
 
 export default router;

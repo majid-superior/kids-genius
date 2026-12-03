@@ -3,9 +3,9 @@ import { Link } from "react-router-dom";
 import {
   ArrowPathIcon,
   ArrowRightIcon,
+  ArrowTopRightOnSquareIcon,
   CalendarDaysIcon,
   CheckCircleIcon,
-  ClipboardDocumentIcon,
   ClockIcon,
   GiftIcon,
   PlayIcon,
@@ -14,10 +14,12 @@ import {
   TrophyIcon,
   UsersIcon,
 } from "@heroicons/react/24/solid";
-import { fetchPublicEvents } from "../services/api";
 import {
-  buildEventShareUrl,
-  buildFacebookEventShareTargetUrl,
+  fetchPublicEvents,
+  recordEventFbShareClickApi,
+} from "../services/api";
+import {
+  buildFacebookSharerUrl,
   formatEventDateTime,
   getCountdownParts,
   getEventShareImageUrl,
@@ -59,7 +61,6 @@ const Events = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [nowMs, setNowMs] = useState(() => Date.now());
-  const [copiedSlug, setCopiedSlug] = useState("");
 
   const loadEvents = useCallback(async (signal) => {
     setLoading(true);
@@ -86,16 +87,16 @@ const Events = () => {
     return () => window.clearInterval(timer);
   }, []);
 
-  const handleCopyLink = async (ev) => {
-    const url = ev.hasShareImage
-      ? buildFacebookEventShareTargetUrl(ev.slug, "", ev.shareImageVersion)
-      : buildEventShareUrl(ev.slug);
-    try {
-      await navigator.clipboard.writeText(url);
-      setCopiedSlug(ev.slug);
-      setTimeout(() => setCopiedSlug(""), 2200);
-    } catch {
-      // Clipboard blocked
+  const handleShareEventOnFacebook = (ev) => {
+    const shareCode = ev.myParticipation?.shareCode || "";
+    const fbUrl = buildFacebookSharerUrl({
+      slug: ev.slug,
+      shareCode,
+      shareImageVersion: ev.shareImageVersion,
+    });
+    window.open(fbUrl, "_blank", "noopener,noreferrer,width=680,height=640");
+    if (shareCode) {
+      recordEventFbShareClickApi(ev.slug).catch(() => {});
     }
   };
 
@@ -270,19 +271,21 @@ const Events = () => {
           </p>
         )}
 
-        <div className="flex flex-wrap items-center justify-between gap-2.5 pt-1">
-          <button
-            type="button"
-            onClick={() => handleCopyLink(ev)}
-            className="kg-btn-soft min-h-10 px-3.5 py-2 text-xs sm:text-sm"
-          >
-            <ClipboardDocumentIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span>
-              {copiedSlug === ev.slug
-                ? "Event Link Copied!"
-                : "Copy Share Link"}
-            </span>
-          </button>
+        <div className="flex flex-wrap items-center justify-end gap-2.5 pt-1">
+          {myPart?.shareCode && (
+            <button
+              type="button"
+              onClick={() => handleShareEventOnFacebook(ev)}
+              className="inline-flex items-center gap-1.5 min-h-10 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
+            >
+              <ShareIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>Share on Facebook</span>
+              <ArrowTopRightOnSquareIcon
+                className="h-3.5 w-3.5 shrink-0"
+                aria-hidden="true"
+              />
+            </button>
+          )}
 
           <Link
             to={`/events/${ev.slug}`}

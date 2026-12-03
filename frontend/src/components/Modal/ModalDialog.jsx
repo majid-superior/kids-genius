@@ -6,6 +6,7 @@ const ModalDialog = ({
   onClose,
   title,
   maxWidthClass = "max-w-lg",
+  preventClose = false,
   children,
 }) => {
   const dialogRef = useRef(null);
@@ -35,17 +36,25 @@ const ModalDialog = ({
 
   const handlePointerDown = (e) => {
     const dialog = dialogRef.current;
-    if (!dialog || "closedBy" in HTMLDialogElement.prototype) return;
+    if (preventClose || !dialog || "closedBy" in HTMLDialogElement.prototype)
+      return;
     pressedOutsideRef.current = isOutside(e, dialog);
   };
 
   const handlePointerUp = (e) => {
     const dialog = dialogRef.current;
-    if (!dialog || "closedBy" in HTMLDialogElement.prototype) return;
+    if (preventClose || !dialog || "closedBy" in HTMLDialogElement.prototype)
+      return;
     if (pressedOutsideRef.current && isOutside(e, dialog)) {
       dialog.close();
     }
     pressedOutsideRef.current = false;
+  };
+
+  const handleCancel = (e) => {
+    if (preventClose) {
+      e.preventDefault();
+    }
   };
 
   const handleNativeClose = () => {
@@ -60,7 +69,8 @@ const ModalDialog = ({
     <dialog
       ref={dialogRef}
       aria-labelledby={titleId}
-      {...{ closedby: "any" }}
+      {...{ closedby: preventClose ? "none" : "any" }}
+      onCancel={handleCancel}
       onClose={handleNativeClose}
       onPointerDown={handlePointerDown}
       onPointerUp={handlePointerUp}
@@ -76,8 +86,11 @@ const ModalDialog = ({
         <button
           type="button"
           aria-label="Close dialog"
-          onClick={() => dialogRef.current?.close()}
-          className="inline-flex shrink-0 items-center justify-center h-9 w-9 sm:h-10 sm:w-10 rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition cursor-pointer"
+          disabled={preventClose}
+          onClick={() => {
+            if (!preventClose) dialogRef.current?.close();
+          }}
+          className="inline-flex shrink-0 items-center justify-center h-9 w-9 sm:h-10 sm:w-10 rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
         >
           <XMarkIcon className="h-5 w-5" aria-hidden="true" />
         </button>

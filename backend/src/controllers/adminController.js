@@ -2,10 +2,17 @@ import prisma from "../lib/prisma.js";
 import {
   hashPassword,
   normalizeEmail,
+  signToken,
   SOLE_ADMIN_EMAIL,
 } from "../lib/auth.js";
 import { buildLeaderboard } from "../lib/leaderboard.js";
 import { getUtcDateKey } from "../lib/visitor.js";
+import {
+  DB_RESET_CONFIRMATION,
+  resetAndSeedDatabase,
+} from "../lib/databaseReset.js";
+
+let isDatabaseResetInProgress = false;
 
 function slugify(value) {
   return String(value || "")
@@ -1059,5 +1066,47 @@ export const setQuestionStatusByAdmin = async (req, res, next) => {
     });
   } catch (error) {
     return next(error);
+  }
+};
+
+// 5. FULL DATABASE RESET & RE-SEED (PROTECTED BY "DB RESET" CONFIRMATION)
+export const resetDatabaseByAdmin = async (req, res, next) => {
+  const confirmation =
+    typeof req.body?.confirmation === "string" ? req.body.confirmation : "";
+
+  if (confirmation !== DB_RESET_CONFIRMATION) {
+    return res.status(400).json({
+      success: false,
+      message: `Confirmation text must match "${DB_RESET_CONFIRMATION}" exactly.`,
+    });
+  }
+
+  if (isDatabaseResetInProgress) {
+    return res.status(409).json({
+      success: false,
+      message: "A database reset is already in progress. Please wait.",
+    });
+  }
+
+  isDatabaseResetInProgress = true;
+  try {
+    const summary = await resetAndSeedDatabase(prisma);
+    const token = signToken({
+      email: summary.admin.email,
+      role: summary.admin.role,
+    });
+
+    return res.status(200).json({
+      success: true,
+      data: {
+        message: `Database reset complete. Re-seeded Admin (${summary.admin.email}), ${summary.categoriesSeeded} categories, and ${summary.questionsSeeded} questions.`,
+        token,
+        ...summary,
+      },
+    });
+  } catch (error) {
+    return next(error);
+  } finally {
+    isDatabaseResetInProgress = false;
   }
 };

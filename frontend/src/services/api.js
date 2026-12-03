@@ -504,3 +504,11 @@ export async function setAdminEventWinnerAwarded(
     body: { rewardAwarded },
   });
 }
+
+export async function resetAdminDatabase(confirmation) {
+  return request("/admin/database/reset", {
+    method: "POST",
+    auth: true,
+    body: { confirmation },
+  });
+}
