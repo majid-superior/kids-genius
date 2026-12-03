@@ -26,10 +26,10 @@ import {
   trackEventShareVisitApi,
 } from "../services/api";
 import { useAuth } from "../context/authContextStore";
-import EventFacebookShareModal from "../components/Events/EventFacebookShareModal";
 import {
   buildEventShareUrl,
   buildFacebookEventShareTargetUrl,
+  buildFacebookSharerUrl,
   formatEventDateTime,
   getCountdownParts,
   getEventShareImageUrl,
@@ -57,8 +57,6 @@ const EventDetail = () => {
   const [submittingProof, setSubmittingProof] = useState(false);
   const [actionBanner, setActionBanner] = useState({ type: "", text: "" });
   const [copiedTarget, setCopiedTarget] = useState("");
-  const [shareModalOpen, setShareModalOpen] = useState(false);
-  const [shareModalCode, setShareModalCode] = useState("");
 
   const trackedRefKey = useRef("");
 
@@ -139,13 +137,19 @@ const EventDetail = () => {
   const handleShareOnFacebook = (shareCode = "") => {
     const ev = detail?.event;
     if (!ev) return;
-    setShareModalCode(shareCode || "");
-    setShareModalOpen(true);
-  };
+    const fbUrl = buildFacebookSharerUrl({
+      slug: ev.slug,
+      title: ev.title,
+      description: ev.description,
+      shareCode,
+      reward1st: ev.reward1st,
+      reward2nd: ev.reward2nd,
+      reward3rd: ev.reward3rd,
+      categoryName: ev.category?.name || "",
+      shareImageVersion: ev.shareImageVersion,
+    });
+    window.open(fbUrl, "_blank", "noopener,noreferrer,width=680,height=640");
 
-  const handleFacebookShareOpened = () => {
-    const ev = detail?.event;
-    if (!ev) return;
     if (user && detail?.myParticipation) {
       recordEventFbShareClickApi(ev.slug)
         .then(() => loadDetail())
@@ -758,7 +762,7 @@ const EventDetail = () => {
                               className="inline-flex items-center justify-center gap-2 min-h-10 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-display font-extrabold text-xs sm:text-sm shadow-sm cursor-pointer transition"
                             >
                               <ShareIcon className="h-4 w-4" aria-hidden="true" />
-                              <span>Share on Facebook Now</span>
+                              <span>Share on Facebook</span>
                               <ArrowTopRightOnSquareIcon
                                 className="h-4 w-4"
                                 aria-hidden="true"
@@ -950,14 +954,6 @@ const EventDetail = () => {
           )}
         </section>
       </div>
-
-      <EventFacebookShareModal
-        open={shareModalOpen}
-        onClose={() => setShareModalOpen(false)}
-        event={ev}
-        shareCode={shareModalCode || myPart?.shareCode || ""}
-        onFacebookOpened={handleFacebookShareOpened}
-      />
     </div>
   );
 };
