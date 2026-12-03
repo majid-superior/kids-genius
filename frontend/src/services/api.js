@@ -382,3 +382,121 @@ export async function updateAdminSettings({
     },
   });
 }
+
+// Public & User Event APIs
+export async function fetchEventBanner({ signal } = {}) {
+  return request("/events/banner", { signal });
+}
+
+export async function fetchPublicEvents({ signal } = {}) {
+  return request("/events", { optionalAuth: true, signal });
+}
+
+export async function fetchPublicEventDetail(slug, { signal } = {}) {
+  return request(`/events/${encodeURIComponent(slug)}`, {
+    optionalAuth: true,
+    signal,
+  });
+}
+
+export async function trackEventShareVisitApi(slug, shareCode) {
+  return request(`/events/${encodeURIComponent(slug)}/track-share-visit`, {
+    method: "POST",
+    optionalAuth: true,
+    priority: "low",
+    body: {
+      shareCode,
+      visitorId: getOrCreateVisitorId(),
+      referer: typeof document !== "undefined" ? document.referrer || "" : "",
+    },
+  });
+}
+
+export async function joinEventApi(slug) {
+  return request(`/events/${encodeURIComponent(slug)}/join`, {
+    method: "POST",
+    auth: true,
+  });
+}
+
+export async function recordEventFbShareClickApi(slug) {
+  return request(`/events/${encodeURIComponent(slug)}/fb-share-click`, {
+    method: "POST",
+    auth: true,
+  });
+}
+
+export async function submitEventShareProofApi(slug, { fbPostUrl }) {
+  return request(`/events/${encodeURIComponent(slug)}/verify-share`, {
+    method: "POST",
+    auth: true,
+    body: { fbPostUrl },
+  });
+}
+
+// Admin Event APIs
+export async function fetchAdminEvents({ signal } = {}) {
+  return request("/admin/events", { auth: true, signal });
+}
+
+export async function createAdminEvent(payload) {
+  return request("/admin/events", {
+    method: "POST",
+    auth: true,
+    body: payload,
+  });
+}
+
+export async function updateAdminEvent(id, payload) {
+  return request(`/admin/events/${id}`, {
+    method: "PUT",
+    auth: true,
+    body: payload,
+  });
+}
+
+export async function setAdminEventStatus(id, isActive) {
+  return request(`/admin/events/${id}/status`, {
+    method: "PATCH",
+    auth: true,
+    body: { isActive },
+  });
+}
+
+export async function fetchAdminEventDetail(id, { signal } = {}) {
+  return request(`/admin/events/${id}`, { auth: true, signal });
+}
+
+export async function reviewAdminEventParticipantShare(
+  eventId,
+  participantId,
+  { status, note }
+) {
+  return request(
+    `/admin/events/${eventId}/participants/${participantId}/share`,
+    {
+      method: "PATCH",
+      auth: true,
+      body: { status, note },
+    }
+  );
+}
+
+export async function finalizeAdminEventWinners(eventId) {
+  return request(`/admin/events/${eventId}/finalize`, {
+    method: "POST",
+    auth: true,
+  });
+}
+
+export async function setAdminEventWinnerAwarded(
+  eventId,
+  winnerId,
+  rewardAwarded
+) {
+  return request(`/admin/events/${eventId}/winners/${winnerId}/award`, {
+    method: "PATCH",
+    auth: true,
+    body: { rewardAwarded },
+  });
+}

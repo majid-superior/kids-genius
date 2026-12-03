@@ -11,6 +11,7 @@ import {
   XCircleIcon,
 } from "@heroicons/react/24/solid";
 import { useAuth } from "../context/authContextStore";
+import HomeEventBanner from "../components/Events/HomeEventBanner";
 
 const DEMO_QUESTION = {
   topic: "Space & Planets",
@@ -89,6 +90,9 @@ const Home = () => {
 
   return (
     <div className="flex flex-col">
+      {/* Live / Upcoming Event Announcement Banner */}
+      <HomeEventBanner />
+
       {/* Hero Section */}
       <section className="px-2.5 sm:px-5 lg:px-8 pt-3 sm:pt-6 lg:pt-8 pb-4 sm:pb-6">
         <div className="max-w-7xl mx-auto rounded-2xl sm:rounded-[2rem] bg-indigo-600 text-white shadow-[0_24px_50px_-18px_rgba(79,70,229,0.45)] overflow-hidden relative border-2 border-indigo-500">

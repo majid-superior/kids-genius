@@ -9,13 +9,13 @@
     "start": "node src/index.js",
     "db:deploy": "node prisma/deploy.js",
     "db:generate": "prisma generate",
-    "db:migrate": "prisma migrate dev",
     "db:push": "prisma db push",
+    "db:reset": "node prisma/reset.js",
     "db:seed": "node prisma/seed.js",
     "db:studio": "prisma studio"
   },
   "prisma": {
-    "seed": "node prisma/seed.js"
+    "seed": "node prisma/seed.js --current"
   },
   "engines": {
     "node": ">=20.0.0"

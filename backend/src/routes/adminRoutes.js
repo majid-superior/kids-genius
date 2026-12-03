@@ -19,6 +19,16 @@ import {
   getAdminSettings,
   updateAdminSettings,
 } from "../controllers/settingsController.js";
+import {
+  listAdminEvents,
+  createAdminEvent,
+  updateAdminEvent,
+  setAdminEventStatus,
+  getAdminEventDetail,
+  reviewParticipantShare,
+  finalizeAdminEventWinners,
+  toggleWinnerRewardAwarded,
+} from "../controllers/eventController.js";
 
 const router = Router();
 
@@ -48,5 +58,15 @@ router.patch("/questions/:id/status", setQuestionStatusByAdmin);
 // Quiz settings management
 router.get("/settings", getAdminSettings);
 router.put("/settings", updateAdminSettings);
+
+// Events, rewards & Facebook share verification management
+router.get("/events", listAdminEvents);
+router.post("/events", createAdminEvent);
+router.get("/events/:id", getAdminEventDetail);
+router.put("/events/:id", updateAdminEvent);
+router.patch("/events/:id/status", setAdminEventStatus);
+router.patch("/events/:id/participants/:participantId/share", reviewParticipantShare);
+router.post("/events/:id/finalize", finalizeAdminEventWinners);
+router.patch("/events/:id/winners/:winnerId/award", toggleWinnerRewardAwarded);
 
 export default router;

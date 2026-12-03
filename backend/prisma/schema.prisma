@@ -120,3 +120,89 @@ model AppSetting {
   createdAt              DateTime @default(now())
   updatedAt              DateTime @updatedAt
 }
+
+model Event {
+  id                   Int                   @id @default(autoincrement())
+  title                String
+  slug                 String                @unique
+  description          String
+  startDate            DateTime
+  endDate              DateTime
+  categoryId           Int?
+  category             Category?             @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  rankingMode          String                @default("points")
+  minQuizzes           Int                   @default(1)
+  reward1st            String
+  reward2nd            String
+  reward3rd            String
+  requireFacebookShare Boolean               @default(true)
+  fbVerificationMode   EventVerificationMode @default(ADMIN_REVIEW)
+  isActive             Boolean               @default(true)
+  winnersFinalizedAt   DateTime?
+  createdAt            DateTime              @default(now())
+  updatedAt            DateTime              @updatedAt
+  participants         EventParticipant[]
+  winners              EventWinner[]
+
+  @@index([isActive, startDate, endDate])
+  @@index([endDate])
+  @@index([categoryId])
+}
+
+model EventParticipant {
+  id               Int               @id @default(autoincrement())
+  eventId          Int
+  event            Event             @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  userEmail        String
+  user             User              @relation(fields: [userEmail], references: [email], onDelete: Restrict)
+  shareCode        String            @unique
+  fbShareClickedAt DateTime?
+  fbPostUrl        String?
+  fbSubmittedAt    DateTime?
+  shareStatus      EventShareStatus  @default(NOT_SUBMITTED)
+  shareReviewNote  String?
+  shareVerifiedAt  DateTime?
+  shareVerifiedBy  String?
+  referralClicks   Int               @default(0)
+  joinedAt         DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  shareVisits      EventShareVisit[]
+
+  @@unique([eventId, userEmail])
+  @@index([eventId, shareStatus])
+  @@index([userEmail])
+}
+
+model EventShareVisit {
+  id            Int              @id @default(autoincrement())
+  participantId Int
+  participant   EventParticipant @relation(fields: [participantId], references: [id], onDelete: Cascade)
+  visitorKey    String
+  referer       String?
+  createdAt     DateTime         @default(now())
+
+  @@unique([participantId, visitorKey])
+  @@index([participantId])
+}
+
+model EventWinner {
+  id             Int      @id @default(autoincrement())
+  eventId        Int
+  event          Event    @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  rank           Int
+  userEmail      String
+  user           User     @relation(fields: [userEmail], references: [email], onDelete: Restrict)
+  userName       String
+  reward         String
+  totalScore     Int      @default(0)
+  totalQuestions Int      @default(0)
+  avgPercentage  Float    @default(0)
+  quizzesPlayed  Int      @default(0)
+  rewardAwarded  Boolean  @default(false)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@unique([eventId, rank])
+  @@unique([eventId, userEmail])
+  @@index([eventId])
+}

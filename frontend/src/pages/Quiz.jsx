@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import {
   ArrowPathIcon,
   ArrowRightIcon,
@@ -131,6 +131,10 @@ function getResultTier(pct) {
 
 const Quiz = () => {
   const { user } = useAuth();
+  const [searchParams] = useSearchParams();
+  const activeEventSlug = (searchParams.get("event") || "").trim();
+  const requestedCategorySlug = (searchParams.get("category") || "").trim().toLowerCase();
+  const autoStartedEventRef = useRef(false);
 
   const [stage, setStage] = useState("select"); // "select" | "playing" | "result"
   const [categories, setCategories] = useState([]);
@@ -282,6 +286,19 @@ const Quiz = () => {
       }
     }
   }, [loadQuizSettings]);
+
+  // Auto-launch quiz topic when arriving from an Event's "Play Event Quiz" button
+  useEffect(() => {
+    if (!activeEventSlug || categoriesLoading || autoStartedEventRef.current) {
+      return;
+    }
+    autoStartedEventRef.current = true;
+    const matchedCategory =
+      requestedCategorySlug && requestedCategorySlug !== "all"
+        ? categories.find((c) => c.slug === requestedCategorySlug)
+        : null;
+    startQuiz(matchedCategory || ALL_TOPICS);
+  }, [activeEventSlug, requestedCategorySlug, categoriesLoading, categories, startQuiz]);
 
   const handleResumeSession = () => {
     if (!resumableSession) return;
@@ -1423,6 +1440,15 @@ const Quiz = () => {
               >
                 <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 text-indigo-600 shrink-0" aria-hidden="true" />
                 <span>My Dashboard</span>
+              </Link>
+            )}
+            {activeEventSlug && (
+              <Link
+                to={`/events/${encodeURIComponent(activeEventSlug)}`}
+                className="kg-btn-cta min-h-10 sm:min-h-12 px-3 sm:px-5 py-2 text-xs sm:text-base whitespace-nowrap"
+              >
+                <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" aria-hidden="true" />
+                <span>View Event Rank</span>
               </Link>
             )}
           </div>

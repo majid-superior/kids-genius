@@ -1,0 +1,10 @@
+{
+  "name": "kids-genius",
+  "private": true,
+  "scripts": {
+    "db:reset": "npm --prefix backend run db:reset",
+    "db:seed": "npm --prefix backend run db:seed",
+    "db:push": "npm --prefix backend run db:push",
+    "db:studio": "npm --prefix backend run db:studio"
+  }
+}

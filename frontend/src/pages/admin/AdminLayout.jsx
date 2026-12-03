@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from "react-router-dom";
 import {
+  CalendarDaysIcon,
   ChartBarIcon,
   Cog6ToothIcon,
   QuestionMarkCircleIcon,
@@ -24,6 +25,13 @@ const ADMIN_TABS = [
     shortLabel: "Questions",
     end: false,
     icon: QuestionMarkCircleIcon,
+  },
+  {
+    to: "/admin/events",
+    label: "Events & Rewards",
+    shortLabel: "Events",
+    end: false,
+    icon: CalendarDaysIcon,
   },
   {
     to: "/admin/settings",

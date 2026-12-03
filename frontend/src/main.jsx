@@ -12,11 +12,14 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import UserDashboard from "./pages/UserDashboard";
 import Leaderboard from "./pages/Leaderboard";
+import Events from "./pages/Events";
+import EventDetail from "./pages/EventDetail";
 import AdminLayout from "./pages/admin/AdminLayout";
 import AdminOverview from "./pages/admin/AdminOverview";
 import AdminUsers from "./pages/admin/AdminUsers";
 import AdminTopics from "./pages/admin/AdminTopics";
 import AdminQuestions from "./pages/admin/AdminQuestions";
+import AdminEvents from "./pages/admin/AdminEvents";
 import AdminSettings from "./pages/admin/AdminSettings";
 import NotFound from "./pages/NotFound";
 import "./index.css";
@@ -34,6 +37,8 @@ const router = createBrowserRouter([
       { path: "login", element: <Login /> },
       { path: "register", element: <Register /> },
       { path: "leaderboard", element: <Leaderboard /> },
+      { path: "events", element: <Events /> },
+      { path: "events/:slug", element: <EventDetail /> },
       {
         path: "dashboard",
         element: (
@@ -54,6 +59,7 @@ const router = createBrowserRouter([
           { path: "users", element: <AdminUsers /> },
           { path: "topics", element: <AdminTopics /> },
           { path: "questions", element: <AdminQuestions /> },
+          { path: "events", element: <AdminEvents /> },
           { path: "settings", element: <AdminSettings /> },
         ],
       },

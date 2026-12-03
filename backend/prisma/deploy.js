@@ -1,21 +1,7 @@
 import { execSync } from "node:child_process";
 
-try {
-  execSync("npx prisma migrate deploy", { stdio: "inherit" });
-} catch (err) {
-  const details = `${err?.message || ""} ${err?.stderr || ""}`;
-  if (details.includes("20261127000000_init")) {
-    console.log(
-      "Resolving previously failed 20261127000000_init migration attempt and retrying..."
-    );
-    execSync("npx prisma migrate resolve --rolled-back 20261127000000_init", {
-      stdio: "inherit",
-    });
-    execSync("npx prisma migrate deploy", { stdio: "inherit" });
-  } else {
-    console.error("Prisma migrate deploy failed:", err?.message || err);
-    process.exit(1);
-  }
-}
+console.log("Syncing finalized Prisma schema to database...");
+execSync("npx prisma db push --skip-generate", { stdio: "inherit" });
 
-execSync("node prisma/seed.js", { stdio: "inherit" });
+console.log("Ensuring admin user, categories, and questions are seeded...");
+execSync("node prisma/seed.js --current", { stdio: "inherit" });
