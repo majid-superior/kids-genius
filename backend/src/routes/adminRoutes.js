@@ -15,6 +15,10 @@ import {
   updateAdminQuestion,
   setQuestionStatusByAdmin,
 } from "../controllers/adminController.js";
+import {
+  getAdminSettings,
+  updateAdminSettings,
+} from "../controllers/settingsController.js";
 
 const router = Router();
 
@@ -40,5 +44,9 @@ router.get("/questions", listAdminQuestions);
 router.post("/questions", createAdminQuestion);
 router.put("/questions/:id", updateAdminQuestion);
 router.patch("/questions/:id/status", setQuestionStatusByAdmin);
+
+// Quiz settings management
+router.get("/settings", getAdminSettings);
+router.put("/settings", updateAdminSettings);
 
 export default router;

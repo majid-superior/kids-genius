@@ -524,3 +524,18 @@ dialog::backdrop {
   overflow: hidden;
   overscroll-behavior: contain;
 }
+
+@keyframes kg-auto-next-shrink {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+.kg-auto-next-bar {
+  animation-name: kg-auto-next-shrink;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}

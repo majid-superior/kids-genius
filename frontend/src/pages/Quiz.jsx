@@ -6,6 +6,7 @@ import {
   ArrowUturnLeftIcon,
   CheckCircleIcon,
   ChevronRightIcon,
+  ClockIcon,
   ExclamationTriangleIcon,
   LightBulbIcon,
   MagnifyingGlassIcon,
@@ -23,6 +24,7 @@ import { StarIcon as StarOutlineIcon } from "@heroicons/react/24/outline";
 import {
   fetchCategories,
   fetchQuestions,
+  fetchQuizSettings,
   recordQuizAttempt,
   recordGuestQuizAttemptApi,
 } from "../services/api";
@@ -43,6 +45,11 @@ const ALL_TOPICS = {
   slug: "all",
   name: "All Topics",
   icon: "🎲",
+};
+
+const DEFAULT_QUIZ_SETTINGS = {
+  autoNextEnabled: true,
+  autoNextDelaySec: 3,
 };
 
 const TOPIC_CARD_THEMES = [
@@ -140,6 +147,8 @@ const Quiz = () => {
   const [selectedOption, setSelectedOption] = useState(null); // 1..4 once user picks
   const [score, setScore] = useState(0);
   const [wrongAnswers, setWrongAnswers] = useState([]);
+  const [quizSettings, setQuizSettings] = useState(DEFAULT_QUIZ_SETTINGS);
+  const [autoNextRemaining, setAutoNextRemaining] = useState(null);
 
   const [savedRankInfo, setSavedRankInfo] = useState(null);
   const [savingScore, setSavingScore] = useState(false);
@@ -154,6 +163,7 @@ const Quiz = () => {
   const quizAbortRef = useRef(null);
   const startedAtRef = useRef(null);
   const nextBtnRef = useRef(null);
+  const advanceQuestionRef = useRef(null);
 
   const guestStats = getGuestStats(guestAttempts);
 
@@ -175,14 +185,37 @@ const Quiz = () => {
     }
   }, []);
 
+  const loadQuizSettings = useCallback(async (signal) => {
+    try {
+      const data = await fetchQuizSettings({ signal });
+      if (data && typeof data === "object") {
+        setQuizSettings({
+          autoNextEnabled:
+            typeof data.autoNextEnabled === "boolean"
+              ? data.autoNextEnabled
+              : DEFAULT_QUIZ_SETTINGS.autoNextEnabled,
+          autoNextDelaySec:
+            Number.isInteger(data.autoNextDelaySec) &&
+            data.autoNextDelaySec >= 1 &&
+            data.autoNextDelaySec <= 30
+              ? data.autoNextDelaySec
+              : DEFAULT_QUIZ_SETTINGS.autoNextDelaySec,
+        });
+      }
+    } catch {
+      // Keep default/last known quiz settings if unavailable
+    }
+  }, []);
+
   useEffect(() => {
     const controller = new AbortController();
     loadCategories(controller.signal);
+    loadQuizSettings(controller.signal);
     return () => {
       controller.abort();
       quizAbortRef.current?.abort();
     };
-  }, [loadCategories]);
+  }, [loadCategories, loadQuizSettings]);
 
   useEffect(() => {
     if (
@@ -223,9 +256,12 @@ const Quiz = () => {
     setQuizQuestions([]);
     setCurrentQuestion(0);
     setSelectedOption(null);
+    setAutoNextRemaining(null);
     setScore(0);
     setWrongAnswers([]);
     setSavedRankInfo(null);
+
+    loadQuizSettings(controller.signal);
 
     try {
       const questions = await fetchQuestions({
@@ -245,14 +281,16 @@ const Quiz = () => {
         setQuestionsLoading(false);
       }
     }
-  }, []);
+  }, [loadQuizSettings]);
 
   const handleResumeSession = () => {
     if (!resumableSession) return;
+    loadQuizSettings();
     setSelectedCategory(resumableSession.selectedCategory || ALL_TOPICS);
     setQuizQuestions(resumableSession.quizQuestions || []);
     setCurrentQuestion(resumableSession.currentQuestion || 0);
     setSelectedOption(null);
+    setAutoNextRemaining(null);
     setScore(resumableSession.score || 0);
     setWrongAnswers(resumableSession.wrongAnswers || []);
     setQuestionsError("");
@@ -279,6 +317,7 @@ const Quiz = () => {
     clearActiveQuizSession();
     setResumableSession(null);
     setSelectedOption(null);
+    setAutoNextRemaining(null);
     setStage("select");
     setQuestionsError("");
   };
@@ -287,8 +326,15 @@ const Quiz = () => {
     (optionNum) => {
       if (selectedOption !== null) return;
       setSelectedOption(optionNum);
+      if (quizSettings.autoNextEnabled) {
+        setAutoNextRemaining(
+          Math.max(1, Number(quizSettings.autoNextDelaySec) || 3)
+        );
+      } else {
+        setAutoNextRemaining(null);
+      }
     },
-    [selectedOption]
+    [selectedOption, quizSettings.autoNextEnabled, quizSettings.autoNextDelaySec]
   );
 
   const handleAdvanceQuestion = useCallback(() => {
@@ -314,6 +360,7 @@ const Quiz = () => {
 
     const next = currentQuestion + 1;
     setSelectedOption(null);
+    setAutoNextRemaining(null);
 
     if (next < quizQuestions.length) {
       setCurrentQuestion(next);
@@ -377,6 +424,52 @@ const Quiz = () => {
     selectedCategory,
     selectedOption,
     user,
+  ]);
+
+  // Keep latest handleAdvanceQuestion in a ref for the auto-next timer
+  useEffect(() => {
+    advanceQuestionRef.current = handleAdvanceQuestion;
+  }, [handleAdvanceQuestion]);
+
+  // Auto-advance to the next question after the configured delay
+  useEffect(() => {
+    if (
+      stage !== "playing" ||
+      questionsLoading ||
+      questionsError ||
+      quizQuestions.length === 0 ||
+      selectedOption === null ||
+      !quizSettings.autoNextEnabled
+    ) {
+      return;
+    }
+
+    const delaySec = Math.max(1, Number(quizSettings.autoNextDelaySec) || 3);
+    const deadline = Date.now() + delaySec * 1000;
+
+    const intervalId = window.setInterval(() => {
+      const remaining = Math.max(1, Math.ceil((deadline - Date.now()) / 1000));
+      setAutoNextRemaining(remaining);
+    }, 150);
+
+    const timeoutId = window.setTimeout(() => {
+      window.clearInterval(intervalId);
+      advanceQuestionRef.current?.();
+    }, delaySec * 1000);
+
+    return () => {
+      window.clearTimeout(timeoutId);
+      window.clearInterval(intervalId);
+    };
+  }, [
+    stage,
+    questionsLoading,
+    questionsError,
+    quizQuestions.length,
+    currentQuestion,
+    selectedOption,
+    quizSettings.autoNextEnabled,
+    quizSettings.autoNextDelaySec,
   ]);
 
   // Focus "Next Question" smoothly after feedback appears & support keyboard 1-4 / Enter
@@ -1074,7 +1167,48 @@ const Quiz = () => {
                   </div>
                 </div>
 
-                <div className="flex justify-end">
+                {quizSettings.autoNextEnabled && (
+                  <div
+                    className={`h-1.5 w-full rounded-full overflow-hidden ${
+                      isCorrectSelection
+                        ? "bg-emerald-200/80"
+                        : "bg-amber-200/80"
+                    }`}
+                    aria-hidden="true"
+                  >
+                    <div
+                      key={`${currentQuestion}-${selectedOption}`}
+                      className={`h-full rounded-full kg-auto-next-bar ${
+                        isCorrectSelection ? "bg-emerald-500" : "bg-amber-500"
+                      }`}
+                      style={{
+                        animationDuration: `${Math.max(1, Number(quizSettings.autoNextDelaySec) || 3)}s`,
+                      }}
+                    />
+                  </div>
+                )}
+
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+                  {quizSettings.autoNextEnabled ? (
+                    <p className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-slate-700">
+                      <ClockIcon
+                        className={`h-4 w-4 shrink-0 ${
+                          isCorrectSelection
+                            ? "text-emerald-600"
+                            : "text-amber-600"
+                        }`}
+                        aria-hidden="true"
+                      />
+                      <span>
+                        {isLastQuestion
+                          ? `Showing results in ${autoNextRemaining ?? quizSettings.autoNextDelaySec}s...`
+                          : `Next question in ${autoNextRemaining ?? quizSettings.autoNextDelaySec}s...`}
+                      </span>
+                    </p>
+                  ) : (
+                    <span className="hidden sm:inline" />
+                  )}
+
                   <button
                     ref={nextBtnRef}
                     type="button"
@@ -1214,7 +1348,9 @@ const Quiz = () => {
                   ? "Saving your score to your dashboard..."
                   : savedRankInfo?.rank
                     ? `Saved! Your Leaderboard Rank is #${savedRankInfo.rank} of ${savedRankInfo.totalRankedPlayers}.`
-                    : "Saved to your Quiz Participation History!"}
+                    : savedRankInfo?.quizzesNeeded > 0
+                      ? `Saved! Complete ${savedRankInfo.quizzesNeeded} more quiz${savedRankInfo.quizzesNeeded === 1 ? "" : "zes"} to qualify for the Accuracy Leaderboard!`
+                      : "Saved to your Quiz Participation History!"}
               </span>
             </div>
           ) : (

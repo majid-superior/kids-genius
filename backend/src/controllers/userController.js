@@ -7,7 +7,7 @@ export const getUserDashboard = async (req, res, next) => {
   try {
     const email = req.user.email;
 
-    const [history, { entries, byEmail }] = await Promise.all([
+    const [history, leaderboardData] = await Promise.all([
       prisma.quizAttempt.findMany({
         where: { userEmail: email },
         orderBy: { createdAt: "desc" },
@@ -16,12 +16,22 @@ export const getUserDashboard = async (req, res, next) => {
       buildLeaderboard(),
     ]);
 
+    const {
+      entries,
+      byEmail,
+      mode: leaderboardMode,
+      defaultMode: leaderboardDefaultMode,
+      minQuizzes: leaderboardMinQuizzes,
+      qualifiedCount,
+    } = leaderboardData;
+
     const rankedSelf = byEmail.get(email);
     let quizzesPlayed = 0;
     let totalScore = 0;
     let totalQuestions = 0;
     let bestScore = 0;
     let avgPercentage = 0;
+    let geniusRating = 0;
 
     if (rankedSelf) {
       quizzesPlayed = rankedSelf.quizzesPlayed;
@@ -29,6 +39,7 @@ export const getUserDashboard = async (req, res, next) => {
       totalQuestions = rankedSelf.totalQuestions;
       bestScore = rankedSelf.bestScore;
       avgPercentage = rankedSelf.avgPercentage;
+      geniusRating = rankedSelf.geniusRating;
     } else if (history.length > 0) {
       const agg = await prisma.quizAttempt.aggregate({
         where: { userEmail: email },
@@ -41,17 +52,23 @@ export const getUserDashboard = async (req, res, next) => {
       totalScore = agg._sum.score || 0;
       totalQuestions = agg._sum.totalQuestions || 0;
       bestScore = agg._max.score || 0;
-      avgPercentage = Math.round((agg._avg.percentage || 0) * 10) / 10;
+      avgPercentage =
+        totalQuestions > 0
+          ? Math.round((totalScore / totalQuestions) * 1000) / 10
+          : Math.round((agg._avg.percentage || 0) * 10) / 10;
     }
 
     const publicLeaderboard = entries.slice(0, 20).map((item) => ({
       rank: item.rank,
+      qualified: item.qualified,
+      quizzesNeeded: item.quizzesNeeded,
       name: item.name,
       isCurrentUser: item.email === email,
       quizzesPlayed: item.quizzesPlayed,
       totalScore: item.totalScore,
       totalQuestions: item.totalQuestions,
       avgPercentage: item.avgPercentage,
+      geniusRating: item.geniusRating,
       bestScore: item.bestScore,
     }));
 
@@ -61,15 +78,29 @@ export const getUserDashboard = async (req, res, next) => {
         profile: req.user,
         stats: {
           rank: rankedSelf ? rankedSelf.rank : null,
-          totalRankedPlayers: entries.length,
+          qualified: rankedSelf ? rankedSelf.qualified : false,
+          quizzesNeeded: rankedSelf ? rankedSelf.quizzesNeeded : 0,
+          totalRankedPlayers: qualifiedCount,
+          totalPlayers: entries.length,
+          leaderboardMode,
+          leaderboardDefaultMode,
+          leaderboardMinQuizzes,
           quizzesPlayed,
           totalScore,
           totalQuestions,
           avgPercentage,
+          geniusRating,
           bestScore,
         },
         history,
         leaderboard: publicLeaderboard,
+        leaderboardMeta: {
+          mode: leaderboardMode,
+          defaultMode: leaderboardDefaultMode,
+          minQuizzes: leaderboardMinQuizzes,
+          qualifiedCount,
+          totalPlayers: entries.length,
+        },
       },
     });
   } catch (error) {
@@ -170,7 +201,7 @@ export const recordQuizAttempt = async (req, res, next) => {
         : Promise.resolve(null),
     ]);
 
-    const { entries, byEmail } = await buildLeaderboard();
+    const { byEmail, qualifiedCount, mode, minQuizzes } = await buildLeaderboard();
     const selfRank = byEmail.get(req.user.email);
 
     return res.status(201).json({
@@ -178,7 +209,11 @@ export const recordQuizAttempt = async (req, res, next) => {
       data: {
         attempt,
         rank: selfRank ? selfRank.rank : null,
-        totalRankedPlayers: entries.length,
+        qualified: selfRank ? selfRank.qualified : false,
+        quizzesNeeded: selfRank ? selfRank.quizzesNeeded : 0,
+        leaderboardMode: mode,
+        leaderboardMinQuizzes: minQuizzes,
+        totalRankedPlayers: qualifiedCount,
       },
     });
   } catch (error) {
@@ -438,7 +473,7 @@ export const syncGuestProgress = async (req, res, next) => {
     ]);
 
     // 4. Recompute leaderboard rank
-    const { entries, byEmail } = await buildLeaderboard();
+    const { byEmail, qualifiedCount } = await buildLeaderboard();
     const selfRank = byEmail.get(req.user.email);
 
     return res.status(200).json({
@@ -446,7 +481,9 @@ export const syncGuestProgress = async (req, res, next) => {
       data: {
         syncedCount,
         rank: selfRank ? selfRank.rank : null,
-        totalRankedPlayers: entries.length,
+        qualified: selfRank ? selfRank.qualified : false,
+        quizzesNeeded: selfRank ? selfRank.quizzesNeeded : 0,
+        totalRankedPlayers: qualifiedCount,
       },
     });
   } catch (error) {

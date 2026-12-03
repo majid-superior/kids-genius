@@ -373,6 +373,13 @@ export const getAdminAnalytics = async (_req, res, next) => {
           totalPageViews,
         },
         leaderboard: leaderboardData.entries.slice(0, 25),
+        leaderboardMeta: {
+          mode: leaderboardData.mode,
+          defaultMode: leaderboardData.defaultMode,
+          minQuizzes: leaderboardData.minQuizzes,
+          qualifiedCount: leaderboardData.qualifiedCount,
+          totalPlayers: leaderboardData.totalPlayers,
+        },
         topicPerformance,
         dailyActivity,
         scoreDistribution,

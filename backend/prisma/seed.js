@@ -33,6 +33,21 @@ async function main() {
   });
   console.log(`Ensured sole Admin account: ${SOLE_ADMIN_EMAIL}`);
 
+  await prisma.appSetting.upsert({
+    where: { id: 1 },
+    update: {},
+    create: {
+      id: 1,
+      autoNextEnabled: true,
+      autoNextDelaySec: 3,
+      leaderboardRankingMode: "accuracy",
+      leaderboardMinQuizzes: 3,
+    },
+  });
+  console.log(
+    "Ensured default quiz settings (autoNextEnabled=true, autoNextDelaySec=3, leaderboardRankingMode=accuracy, leaderboardMinQuizzes=3)."
+  );
+
   console.log(`Seeding ${categoriesData.length} categories...`);
   const categoryMap = new Map();
 

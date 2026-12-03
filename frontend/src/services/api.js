@@ -109,6 +109,10 @@ export async function fetchCategories({ signal } = {}) {
   return request("/categories", { signal });
 }
 
+export async function fetchQuizSettings({ signal } = {}) {
+  return request("/settings", { signal });
+}
+
 export async function fetchQuestions({
   category = "all",
   limit = 10,
@@ -149,9 +153,15 @@ export async function fetchUserDashboard({ signal } = {}) {
   return request("/user/dashboard", { auth: true, signal });
 }
 
-// Public Leaderboard API (no auth required)
-export async function fetchPublicLeaderboard({ signal } = {}) {
-  return request("/leaderboard", { signal });
+// Public Leaderboard API (no auth required; optionalAuth highlights "You" if signed in)
+export async function fetchPublicLeaderboard({ mode, signal } = {}) {
+  const params = new URLSearchParams();
+  if (mode) params.set("mode", mode);
+  const query = params.toString();
+  return request(`/leaderboard${query ? `?${query}` : ""}`, {
+    optionalAuth: true,
+    signal,
+  });
 }
 
 export async function recordQuizAttempt({
@@ -348,5 +358,27 @@ export async function setAdminQuestionStatus(id, isActive) {
     method: "PATCH",
     auth: true,
     body: { isActive },
+  });
+}
+
+export async function fetchAdminSettings({ signal } = {}) {
+  return request("/admin/settings", { auth: true, signal });
+}
+
+export async function updateAdminSettings({
+  autoNextEnabled,
+  autoNextDelaySec,
+  leaderboardRankingMode,
+  leaderboardMinQuizzes,
+}) {
+  return request("/admin/settings", {
+    method: "PUT",
+    auth: true,
+    body: {
+      autoNextEnabled,
+      autoNextDelaySec,
+      leaderboardRankingMode,
+      leaderboardMinQuizzes,
+    },
   });
 }

@@ -17,6 +17,7 @@ import AdminOverview from "./pages/admin/AdminOverview";
 import AdminUsers from "./pages/admin/AdminUsers";
 import AdminTopics from "./pages/admin/AdminTopics";
 import AdminQuestions from "./pages/admin/AdminQuestions";
+import AdminSettings from "./pages/admin/AdminSettings";
 import NotFound from "./pages/NotFound";
 import "./index.css";
 
@@ -53,6 +54,7 @@ const router = createBrowserRouter([
           { path: "users", element: <AdminUsers /> },
           { path: "topics", element: <AdminTopics /> },
           { path: "questions", element: <AdminQuestions /> },
+          { path: "settings", element: <AdminSettings /> },
         ],
       },
       { path: "*", element: <NotFound /> },

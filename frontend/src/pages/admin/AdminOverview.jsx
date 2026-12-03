@@ -79,6 +79,7 @@ const AdminOverview = () => {
 
   const kpis = data?.kpis || {};
   const leaderboard = data?.leaderboard || [];
+  const leaderboardMeta = data?.leaderboardMeta || {};
   const topicPerformance = data?.topicPerformance || [];
   const dailyActivity = data?.dailyActivity || [];
   const scoreDistribution = data?.scoreDistribution || [];
@@ -595,13 +596,25 @@ const AdminOverview = () => {
       {/* User Scores Leaderboard & Recent Activity */}
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-3.5 sm:gap-5">
         <section className="xl:col-span-2 kg-clay-card p-3 sm:p-5">
-          <h2
-            id="admin-leaderboard-heading"
-            className="font-display text-base sm:text-xl font-black text-slate-900 flex items-center gap-1.5 sm:gap-2 mb-3"
-          >
-            <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 text-amber-500 shrink-0" aria-hidden="true" />
-            <span>User Scores Leaderboard</span>
-          </h2>
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h2
+              id="admin-leaderboard-heading"
+              className="font-display text-base sm:text-xl font-black text-slate-900 flex items-center gap-1.5 sm:gap-2"
+            >
+              <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 text-amber-500 shrink-0" aria-hidden="true" />
+              <span>User Scores Leaderboard</span>
+            </h2>
+            {leaderboardMeta.mode && (
+              <span className="inline-flex items-center rounded-full bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 text-[11px] font-extrabold text-indigo-800">
+                Mode:{" "}
+                {leaderboardMeta.mode === "accuracy"
+                  ? `Accuracy (${leaderboardMeta.minQuizzes ?? 3}+ quizzes)`
+                  : leaderboardMeta.mode === "rating"
+                    ? "Smart Rating"
+                    : "Total Points"}
+              </span>
+            )}
+          </div>
           {leaderboard.length === 0 ? (
             <p className="text-slate-600 py-6 text-center text-xs sm:text-sm">
               No quiz attempts recorded by registered users yet.
@@ -643,7 +656,13 @@ const AdminOverview = () => {
                       className="border-b border-slate-100 hover:bg-indigo-50/35 text-xs sm:text-sm"
                     >
                       <td className="py-2 px-2 sm:py-2.5 sm:px-3 font-display font-black text-slate-900 whitespace-nowrap">
-                        #{row.rank}
+                        {row.rank ? (
+                          `#${row.rank}`
+                        ) : (
+                          <span className="text-[11px] font-bold text-slate-500">
+                            +{row.quizzesNeeded} Qz
+                          </span>
+                        )}
                       </td>
                       <td className="py-2 px-2 sm:py-2.5 sm:px-3">
                         <p className="font-bold text-slate-900">{row.name}</p>

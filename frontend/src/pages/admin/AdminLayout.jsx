@@ -1,6 +1,7 @@
 import { NavLink, Outlet } from "react-router-dom";
 import {
   ChartBarIcon,
+  Cog6ToothIcon,
   QuestionMarkCircleIcon,
   TagIcon,
   UsersIcon,
@@ -23,6 +24,13 @@ const ADMIN_TABS = [
     shortLabel: "Questions",
     end: false,
     icon: QuestionMarkCircleIcon,
+  },
+  {
+    to: "/admin/settings",
+    label: "Quiz Settings",
+    shortLabel: "Settings",
+    end: false,
+    icon: Cog6ToothIcon,
   },
 ];
 

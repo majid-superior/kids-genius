@@ -16,10 +16,12 @@ import {
   PlayIcon,
   PuzzlePieceIcon,
   ShareIcon,
+  SparklesIcon,
   TrophyIcon,
 } from "@heroicons/react/24/solid";
 import {
   fetchUserDashboard,
+  fetchPublicLeaderboard,
   updateUserProfile,
   changeUserPassword,
 } from "../services/api";
@@ -48,11 +50,22 @@ function getRankBadgeStyle(rank) {
   return "bg-indigo-50 text-indigo-900 border-indigo-200";
 }
 
+const LEADERBOARD_MODE_TABS = [
+  { id: "accuracy", label: "Best Accuracy", shortLabel: "Accuracy", icon: ChartBarIcon },
+  { id: "rating", label: "Smart Rating", shortLabel: "Rating", icon: SparklesIcon },
+  { id: "points", label: "Most Points", shortLabel: "Points", icon: BoltIcon },
+];
+
 const UserDashboard = () => {
   const { user, updateLocalUser } = useAuth();
 
   const [activeTab, setActiveTab] = useState("history"); // "history" | "leaderboard" | "profile"
   const [dashboard, setDashboard] = useState(null);
+  const [leaderboardRows, setLeaderboardRows] = useState([]);
+  const [leaderboardMode, setLeaderboardMode] = useState("accuracy");
+  const [leaderboardDefaultMode, setLeaderboardDefaultMode] = useState("accuracy");
+  const [leaderboardMinQuizzes, setLeaderboardMinQuizzes] = useState(3);
+  const [leaderboardSwitching, setLeaderboardSwitching] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
@@ -80,6 +93,22 @@ const UserDashboard = () => {
     try {
       const data = await fetchUserDashboard({ signal });
       setDashboard(data);
+      setLeaderboardRows(data?.leaderboard || []);
+      setLeaderboardMode(
+        data?.leaderboardMeta?.mode ||
+          data?.stats?.leaderboardMode ||
+          "accuracy"
+      );
+      setLeaderboardDefaultMode(
+        data?.leaderboardMeta?.defaultMode ||
+          data?.stats?.leaderboardDefaultMode ||
+          "accuracy"
+      );
+      setLeaderboardMinQuizzes(
+        data?.leaderboardMeta?.minQuizzes ??
+          data?.stats?.leaderboardMinQuizzes ??
+          3
+      );
       if (data?.profile?.name) {
         setNameInput(data.profile.name);
       }
@@ -155,6 +184,23 @@ const UserDashboard = () => {
     }
   };
 
+  const handleSwitchLeaderboardMode = async (nextMode) => {
+    if (nextMode === leaderboardMode && !leaderboardSwitching) return;
+    setLeaderboardMode(nextMode);
+    setLeaderboardSwitching(true);
+    try {
+      const data = await fetchPublicLeaderboard({ mode: nextMode });
+      setLeaderboardRows((data?.leaderboard || []).slice(0, 20));
+      setLeaderboardMode(data?.mode || nextMode);
+      setLeaderboardDefaultMode(data?.defaultMode || leaderboardDefaultMode);
+      setLeaderboardMinQuizzes(data?.minQuizzes ?? leaderboardMinQuizzes);
+    } catch {
+      // Keep existing list on transient error
+    } finally {
+      setLeaderboardSwitching(false);
+    }
+  };
+
   if (loading) {
     return (
       <div className="flex-1 flex items-center justify-center px-3 py-10">
@@ -198,7 +244,7 @@ const UserDashboard = () => {
   const profile = dashboard?.profile || user;
   const stats = dashboard?.stats || {};
   const history = dashboard?.history || [];
-  const leaderboard = dashboard?.leaderboard || [];
+  const leaderboard = leaderboardRows;
 
   const tabs = [
     { id: "history", label: "History", fullLabel: "My Quiz History", icon: ClockIcon },
@@ -289,12 +335,18 @@ const UserDashboard = () => {
                 <TrophyIcon className="h-4 w-4 sm:h-5 sm:w-5 text-yellow-300 shrink-0" aria-hidden="true" />
               </div>
               <p className="font-display text-xl sm:text-3xl font-black mt-1">
-                {stats.rank ? `#${stats.rank}` : "Unranked"}
+                {stats.rank
+                  ? `#${stats.rank}`
+                  : stats.quizzesPlayed > 0 && stats.quizzesNeeded > 0
+                    ? "Qualifying"
+                    : "Unranked"}
               </p>
               <p className="text-[11px] sm:text-xs text-indigo-100/90 mt-0.5 truncate">
                 {stats.rank
-                  ? `of ${stats.totalRankedPlayers} player(s)`
-                  : "Finish 1 quiz to rank!"}
+                  ? `of ${stats.totalRankedPlayers} ranked player(s)`
+                  : stats.quizzesPlayed > 0 && stats.quizzesNeeded > 0
+                    ? `Play ${stats.quizzesNeeded} more quiz${stats.quizzesNeeded === 1 ? "" : "zes"} to rank`
+                    : "Finish 1 quiz to rank!"}
               </p>
             </div>
 
@@ -488,8 +540,8 @@ const UserDashboard = () => {
 
         {/* TAB 2: LEADERBOARD */}
         {activeTab === "leaderboard" && (
-          <section className="kg-clay-card p-3 sm:p-6">
-            <div className="flex flex-wrap items-center justify-between gap-2 mb-3 sm:mb-4">
+          <section className="kg-clay-card p-3 sm:p-6 space-y-3 sm:space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2">
                 <TrophyIcon className="h-5 w-5 sm:h-6 sm:w-6 text-amber-500 shrink-0" aria-hidden="true" />
                 <h2
@@ -499,12 +551,64 @@ const UserDashboard = () => {
                   Kids Genius Leaderboard
                 </h2>
               </div>
-              {stats.rank && (
+              {stats.rank ? (
                 <span className="inline-flex items-center gap-1.5 bg-amber-100 border-2 border-amber-300 text-slate-900 font-display font-extrabold text-xs sm:text-sm px-3 py-1 rounded-full">
                   Your Rank: #{stats.rank}
                 </span>
-              )}
+              ) : stats.quizzesNeeded > 0 ? (
+                <span className="inline-flex items-center gap-1.5 bg-indigo-50 border-2 border-indigo-200 text-indigo-900 font-display font-extrabold text-xs sm:text-sm px-3 py-1 rounded-full">
+                  +{stats.quizzesNeeded} quiz{stats.quizzesNeeded === 1 ? "" : "zes"} to qualify
+                </span>
+              ) : null}
             </div>
+
+            <div
+              role="tablist"
+              aria-label="Dashboard leaderboard ranking mode"
+              className="grid grid-cols-3 gap-1.5 bg-[#F8FAFF] p-1 rounded-xl border border-indigo-100"
+            >
+              {LEADERBOARD_MODE_TABS.map((modeTab) => {
+                const ModeIcon = modeTab.icon;
+                const isSelected = leaderboardMode === modeTab.id;
+                const isOfficial = leaderboardDefaultMode === modeTab.id;
+                return (
+                  <button
+                    key={modeTab.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isSelected}
+                    onClick={() => handleSwitchLeaderboardMode(modeTab.id)}
+                    className={`min-h-9 py-1.5 px-2 sm:px-3 rounded-lg font-display text-xs sm:text-sm font-extrabold inline-flex items-center justify-center gap-1.5 transition cursor-pointer whitespace-nowrap ${
+                      isSelected
+                        ? "bg-indigo-600 text-white shadow-xs"
+                        : "text-slate-700 hover:bg-indigo-100/70"
+                    }`}
+                  >
+                    <ModeIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                    <span className="sm:hidden">{modeTab.shortLabel}</span>
+                    <span className="hidden sm:inline">{modeTab.label}</span>
+                    {isOfficial && (
+                      <span
+                        className={`hidden md:inline-block text-[10px] uppercase px-1.5 py-0.5 rounded-full font-extrabold ${
+                          isSelected
+                            ? "bg-yellow-300 text-slate-950"
+                            : "bg-indigo-100 text-indigo-800"
+                        }`}
+                      >
+                        Official
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
+            {leaderboardMode === "accuracy" && leaderboardMinQuizzes > 1 && (
+              <p className="text-xs text-slate-600">
+                Ranked by overall accuracy · minimum{" "}
+                <strong>{leaderboardMinQuizzes} quizzes</strong> required to qualify.
+              </p>
+            )}
 
             {leaderboard.length === 0 ? (
               <p className="text-sm sm:text-lg text-slate-600 py-8 text-center">
@@ -515,7 +619,9 @@ const UserDashboard = () => {
                 tabIndex={0}
                 role="region"
                 aria-labelledby="user-leaderboard-heading"
-                className="overflow-x-auto"
+                className={`overflow-x-auto transition-opacity ${
+                  leaderboardSwitching ? "opacity-60" : "opacity-100"
+                }`}
               >
                 <table className="w-full text-left border-collapse">
                   <thead>
@@ -526,35 +632,58 @@ const UserDashboard = () => {
                       <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold">
                         Player
                       </th>
-                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
+                      {leaderboardMode === "rating" && (
+                        <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap text-indigo-700">
+                          Rating
+                        </th>
+                      )}
+                      <th
+                        scope="col"
+                        className={`py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap ${
+                          leaderboardMode === "accuracy" ? "text-emerald-700" : ""
+                        }`}
+                      >
+                        Accuracy
+                      </th>
+                      <th
+                        scope="col"
+                        className={`py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap ${
+                          leaderboardMode === "points" ? "text-indigo-700" : ""
+                        }`}
+                      >
                         Points
                       </th>
                       <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
                         Quizzes
                       </th>
-                      <th scope="col" className="py-2 px-2 sm:py-3 sm:px-4 font-extrabold whitespace-nowrap">
-                        Accuracy
-                      </th>
                     </tr>
                   </thead>
                   <tbody>
-                    {leaderboard.map((row) => (
+                    {leaderboard.map((row, idx) => (
                       <tr
-                        key={row.rank}
+                        key={row.rank ? `rank-${row.rank}` : `qualifying-${row.name}-${idx}`}
                         className={`border-b border-slate-100 transition-colors text-xs sm:text-sm ${
                           row.isCurrentUser
                             ? "bg-amber-50/90 font-bold"
-                            : "hover:bg-indigo-50/35"
+                            : row.qualified === false
+                              ? "bg-slate-50/60 text-slate-500"
+                              : "hover:bg-indigo-50/35"
                         }`}
                       >
                         <td className="py-2 px-2 sm:py-3 sm:px-4 whitespace-nowrap">
-                          <span
-                            className={`inline-flex items-center justify-center min-w-9 sm:min-w-11 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border font-display text-xs sm:text-sm font-black ${getRankBadgeStyle(
-                              row.rank
-                            )}`}
-                          >
-                            #{row.rank}
-                          </span>
+                          {row.rank ? (
+                            <span
+                              className={`inline-flex items-center justify-center min-w-9 sm:min-w-11 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border font-display text-xs sm:text-sm font-black ${getRankBadgeStyle(
+                                row.rank
+                              )}`}
+                            >
+                              #{row.rank}
+                            </span>
+                          ) : (
+                            <span className="inline-flex items-center px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border border-slate-300 bg-slate-100 text-slate-600 text-[10px] sm:text-xs font-extrabold">
+                              +{row.quizzesNeeded} quiz{row.quizzesNeeded === 1 ? "" : "zes"}
+                            </span>
+                          )}
                         </td>
                         <td className="py-2 px-2 sm:py-3 sm:px-4 font-display text-xs sm:text-base font-extrabold text-slate-900">
                           {row.name}
@@ -564,14 +693,31 @@ const UserDashboard = () => {
                             </span>
                           )}
                         </td>
-                        <td className="py-2 px-2 sm:py-3 sm:px-4 font-display text-xs sm:text-base font-black text-indigo-700 whitespace-nowrap">
+                        {leaderboardMode === "rating" && (
+                          <td className="py-2 px-2 sm:py-3 sm:px-4 font-display text-xs sm:text-base font-black text-indigo-700 whitespace-nowrap">
+                            {row.geniusRating}
+                          </td>
+                        )}
+                        <td
+                          className={`py-2 px-2 sm:py-3 sm:px-4 whitespace-nowrap ${
+                            leaderboardMode === "accuracy"
+                              ? "font-display text-xs sm:text-base font-black text-emerald-700"
+                              : "text-slate-800 font-bold"
+                          }`}
+                        >
+                          {row.avgPercentage}%
+                        </td>
+                        <td
+                          className={`py-2 px-2 sm:py-3 sm:px-4 whitespace-nowrap ${
+                            leaderboardMode === "points"
+                              ? "font-display text-xs sm:text-base font-black text-indigo-700"
+                              : "text-slate-800 font-bold"
+                          }`}
+                        >
                           {row.totalScore} pts
                         </td>
                         <td className="py-2 px-2 sm:py-3 sm:px-4 text-slate-700 font-semibold whitespace-nowrap">
                           {row.quizzesPlayed}
-                        </td>
-                        <td className="py-2 px-2 sm:py-3 sm:px-4 text-slate-800 font-bold whitespace-nowrap">
-                          {row.avgPercentage}%
                         </td>
                       </tr>
                     ))}

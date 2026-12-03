@@ -95,3 +95,13 @@ model DailyVisitor {
   @@index([visitorId])
   @@index([userEmail, visitDate])
 }
+
+model AppSetting {
+  id                     Int      @id @default(1)
+  autoNextEnabled        Boolean  @default(true)
+  autoNextDelaySec       Int      @default(3)
+  leaderboardRankingMode String   @default("accuracy")
+  leaderboardMinQuizzes  Int      @default(3)
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+}
