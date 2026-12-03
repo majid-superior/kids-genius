@@ -762,9 +762,9 @@ const AdminEvents = () => {
                               </p>
                               <p className="text-xs text-slate-500">{p.email}</p>
                               <p className="text-[11px] text-slate-500 mt-0.5">
-                                Code:{" "}
+                                Share Code:{" "}
                                 <code className="bg-slate-100 px-1.5 py-0.5 rounded font-bold text-indigo-800">
-                                  #KidsGenius_{p.shareCode}
+                                  {p.shareCode}
                                 </code>
                               </p>
                             </td>
@@ -912,7 +912,7 @@ const AdminEvents = () => {
                   rows={3}
                   value={reviewNote}
                   onChange={(e) => setReviewNote(e.target.value)}
-                  placeholder="e.g., Post is private or missing the event link and #KidsGenius verification tag."
+                  placeholder="e.g., Post is private or missing the event share link."
                   className="form-control w-full rounded-xl border-2 border-indigo-200 px-3 py-2 text-sm"
                 />
               </div>

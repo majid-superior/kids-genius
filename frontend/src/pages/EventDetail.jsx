@@ -135,45 +135,52 @@ const EventDetail = () => {
     }
   };
 
-  const handleShareOnFacebook = (shareCode = "") => {
+  const buildCaptionForShare = (shareCode = "") => {
     const ev = detail?.event;
-    if (!ev) return;
-
+    if (!ev) return "";
     const targetUrl = buildFacebookEventShareTargetUrl(
       ev.slug,
       shareCode,
       ev.shareImageVersion
     );
-    const caption = buildEventShareCaption({
+    return buildEventShareCaption({
       title: ev.title,
       description: ev.description,
       shareUrl: targetUrl,
-      shareCode,
       reward1st: ev.reward1st,
       reward2nd: ev.reward2nd,
       reward3rd: ev.reward3rd,
       categoryName: ev.category?.name || "",
     });
+  };
 
+  const handleShareOnFacebook = (shareCode = "") => {
+    const ev = detail?.event;
+    if (!ev) return;
+
+    const caption = buildCaptionForShare(shareCode);
     const fbUrl = buildFacebookSharerUrl({
       slug: ev.slug,
-      title: ev.title,
-      description: ev.description,
       shareCode,
-      reward1st: ev.reward1st,
-      reward2nd: ev.reward2nd,
-      reward3rd: ev.reward3rd,
-      categoryName: ev.category?.name || "",
       shareImageVersion: ev.shareImageVersion,
-      customQuote: caption,
     });
 
     // Open Facebook synchronously on user click so popup blockers never block it
     window.open(fbUrl, "_blank", "noopener,noreferrer,width=680,height=640");
 
-    // Silently copy full multi-line caption as an optional convenience (since Meta blocks auto-typing multi-line text)
-    if (navigator.clipboard?.writeText) {
-      navigator.clipboard.writeText(caption).catch(() => {});
+    // Copy single-line caption and notify user so they can paste it in Facebook (Meta blocks pre-filling post text)
+    if (navigator.clipboard?.writeText && caption) {
+      navigator.clipboard
+        .writeText(caption)
+        .then(() => {
+          setCopiedTarget("fb-caption");
+          setActionBanner({
+            type: "success",
+            text: "Caption copied! Paste (Ctrl+V) it into your Facebook post.",
+          });
+          setTimeout(() => setCopiedTarget(""), 4000);
+        })
+        .catch(() => {});
     }
 
     if (user && detail?.myParticipation) {
@@ -403,11 +410,32 @@ const EventDetail = () => {
               </button>
               <button
                 type="button"
+                onClick={() =>
+                  handleCopy(
+                    buildCaptionForShare(myPart?.shareCode || ""),
+                    "caption-hero"
+                  )
+                }
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-500/40 hover:bg-indigo-500/60 text-white border border-white/30 font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
+              >
+                <ClipboardDocumentIcon className="h-4 w-4" aria-hidden="true" />
+                <span>
+                  {copiedTarget === "caption-hero"
+                    ? "Caption Copied!"
+                    : "Copy Caption"}
+                </span>
+              </button>
+              <button
+                type="button"
                 onClick={() => handleShareOnFacebook(myPart?.shareCode || "")}
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white border border-blue-400 font-display font-extrabold text-xs sm:text-sm cursor-pointer transition"
               >
                 <ShareIcon className="h-4 w-4" aria-hidden="true" />
-                <span>Share on Facebook</span>
+                <span>
+                  {copiedTarget === "fb-caption"
+                    ? "Caption Copied — Paste in FB!"
+                    : "Share on Facebook"}
+                </span>
               </button>
             </div>
           </div>
@@ -766,9 +794,9 @@ const EventDetail = () => {
 
                           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
                             <span>
-                              Include your verification tag in your post:{" "}
+                              Your personal share code:{" "}
                               <strong className="text-blue-800 bg-blue-50 px-2 py-0.5 rounded border border-blue-200">
-                                #KidsGenius_{myPart.shareCode}
+                                {myPart.shareCode}
                               </strong>
                             </span>
                             <span>
@@ -794,7 +822,35 @@ const EventDetail = () => {
                                 aria-hidden="true"
                               />
                             </button>
-                            {myPart.fbShareClickedAt && (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                handleCopy(
+                                  buildCaptionForShare(myPart.shareCode),
+                                  "caption-step"
+                                )
+                              }
+                              className="kg-btn-soft min-h-10 px-3.5 py-2 text-xs sm:text-sm"
+                            >
+                              <ClipboardDocumentIcon
+                                className="h-4 w-4"
+                                aria-hidden="true"
+                              />
+                              <span>
+                                {copiedTarget === "caption-step"
+                                  ? "Caption Copied!"
+                                  : "Copy Caption"}
+                              </span>
+                            </button>
+                            {copiedTarget === "fb-caption" ? (
+                              <span className="text-xs font-bold text-emerald-700 inline-flex items-center gap-1">
+                                <CheckCircleIcon
+                                  className="h-4 w-4"
+                                  aria-hidden="true"
+                                />
+                                Caption copied — paste (Ctrl+V) in Facebook!
+                              </span>
+                            ) : myPart.fbShareClickedAt ? (
                               <span className="text-xs font-bold text-emerald-700 inline-flex items-center gap-1">
                                 <CheckCircleIcon
                                   className="h-4 w-4"
@@ -802,7 +858,7 @@ const EventDetail = () => {
                                 />
                                 Share button opened
                               </span>
-                            )}
+                            ) : null}
                           </div>
                         </div>
 

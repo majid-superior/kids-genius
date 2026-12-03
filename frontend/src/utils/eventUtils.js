@@ -74,81 +74,55 @@ export function buildEventShareCaption({
   title = "",
   description = "",
   shareUrl = "",
-  shareCode = "",
   reward1st = "",
   reward2nd = "",
   reward3rd = "",
   categoryName = "",
 }) {
-  const lines = [];
-  lines.push(`🏆 ${title || "Kids Genius Live Quiz Event"} — Join & Win!`);
+  const parts = [];
+  parts.push(`🏆 ${title || "Kids Genius Live Quiz Event"} — Join & Win!`);
 
   if (categoryName) {
-    lines.push(`📚 Topic: ${categoryName}`);
+    parts.push(`📚 Topic: ${categoryName}`);
   }
 
-  const cleanDesc = String(description || "").trim();
+  const rewards = [
+    reward1st ? `🥇 1st: ${reward1st}` : "",
+    reward2nd ? `🥈 2nd: ${reward2nd}` : "",
+    reward3rd ? `🥉 3rd: ${reward3rd}` : "",
+  ].filter(Boolean);
+  if (rewards.length > 0) {
+    parts.push(`🎁 Prizes: ${rewards.join(", ")}`);
+  }
+
+  const cleanDesc = String(description || "")
+    .replace(/\s+/g, " ")
+    .trim();
   if (cleanDesc) {
     const shortDesc =
-      cleanDesc.length > 160 ? `${cleanDesc.slice(0, 157)}...` : cleanDesc;
-    lines.push("", shortDesc);
-  }
-
-  const rewardLines = [];
-  if (reward1st) rewardLines.push(`🥇 1st Prize: ${reward1st}`);
-  if (reward2nd) rewardLines.push(`🥈 2nd Prize: ${reward2nd}`);
-  if (reward3rd) rewardLines.push(`🥉 3rd Prize: ${reward3rd}`);
-  if (rewardLines.length > 0) {
-    lines.push("", "🎁 Top 3 Winner Rewards:", ...rewardLines);
+      cleanDesc.length > 120 ? `${cleanDesc.slice(0, 117)}...` : cleanDesc;
+    parts.push(shortDesc);
   }
 
   if (shareUrl) {
-    lines.push("", `👉 Play & Compete Here: ${shareUrl}`);
+    parts.push(`👉 Play & Compete Here: ${shareUrl}`);
   }
 
-  const tags = ["#KidsGenius", "#KidsGeniusQuiz"];
-  if (shareCode) {
-    tags.push(`#KidsGenius_${shareCode}`);
-  }
-  lines.push("", tags.join(" "));
-
-  return lines.join("\n");
+  return parts.join(" | ");
 }
 
 export function buildFacebookSharerUrl({
   slug,
-  title,
-  description = "",
   shareCode = "",
-  reward1st = "",
-  reward2nd = "",
-  reward3rd = "",
-  categoryName = "",
   shareImageVersion = null,
-  customQuote = "",
 }) {
   const url = buildFacebookEventShareTargetUrl(
     slug,
     shareCode,
     shareImageVersion
   );
-  const quote =
-    customQuote ||
-    buildEventShareCaption({
-      title,
-      description,
-      shareUrl: url,
-      shareCode,
-      reward1st,
-      reward2nd,
-      reward3rd,
-      categoryName,
-    });
-  const hashtag = shareCode ? `#KidsGenius_${shareCode}` : "#KidsGenius";
   const params = new URLSearchParams();
   params.set("u", url);
-  params.set("hashtag", hashtag);
-  params.set("quote", quote);
   return `https://www.facebook.com/sharer/sharer.php?${params.toString()}`;
 }
 
