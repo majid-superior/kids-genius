@@ -17,8 +17,10 @@ import {
 import { fetchPublicEvents } from "../services/api";
 import {
   buildEventShareUrl,
+  buildFacebookEventShareTargetUrl,
   formatEventDateTime,
   getCountdownParts,
+  getEventShareImageUrl,
   getPhaseBadgeMeta,
   getRankingModeLabel,
   getShareStatusMeta,
@@ -84,11 +86,13 @@ const Events = () => {
     return () => window.clearInterval(timer);
   }, []);
 
-  const handleCopyLink = async (slug) => {
-    const url = buildEventShareUrl(slug);
+  const handleCopyLink = async (ev) => {
+    const url = ev.hasShareImage
+      ? buildFacebookEventShareTargetUrl(ev.slug, "", ev.shareImageVersion)
+      : buildEventShareUrl(ev.slug);
     try {
       await navigator.clipboard.writeText(url);
-      setCopiedSlug(slug);
+      setCopiedSlug(ev.slug);
       setTimeout(() => setCopiedSlug(""), 2200);
     } catch {
       // Clipboard blocked
@@ -155,6 +159,16 @@ const Events = () => {
           isLive ? "border-emerald-300 bg-white" : "bg-white"
         }`}
       >
+        {ev.hasShareImage && (
+          <div className="rounded-xl sm:rounded-2xl overflow-hidden border-2 border-indigo-100 bg-slate-100/80">
+            <img
+              src={getEventShareImageUrl(ev.slug, ev.shareImageVersion)}
+              alt={ev.title}
+              className="w-full h-auto max-h-[420px] object-contain mx-auto block"
+            />
+          </div>
+        )}
+
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="space-y-1.5">
             <div className="flex flex-wrap items-center gap-2">
@@ -259,7 +273,7 @@ const Events = () => {
         <div className="flex flex-wrap items-center justify-between gap-2.5 pt-1">
           <button
             type="button"
-            onClick={() => handleCopyLink(ev.slug)}
+            onClick={() => handleCopyLink(ev)}
             className="kg-btn-soft min-h-10 px-3.5 py-2 text-xs sm:text-sm"
           >
             <ClipboardDocumentIcon className="h-4 w-4 shrink-0" aria-hidden="true" />

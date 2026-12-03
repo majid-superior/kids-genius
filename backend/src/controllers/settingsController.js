@@ -4,6 +4,8 @@ import {
   LEADERBOARD_RANKING_MODES,
   MIN_AUTO_NEXT_DELAY_SEC,
   MAX_AUTO_NEXT_DELAY_SEC,
+  MIN_QUESTION_TIME_LIMIT_SEC,
+  MAX_QUESTION_TIME_LIMIT_SEC,
   MIN_LEADERBOARD_QUIZZES,
   MAX_LEADERBOARD_QUIZZES,
   formatQuizSettings,
@@ -40,6 +42,8 @@ export const updateAdminSettings = async (req, res, next) => {
 
     const rawEnabled = req.body?.autoNextEnabled;
     const rawDelay = req.body?.autoNextDelaySec;
+    const rawTimerEnabled = req.body?.questionTimerEnabled;
+    const rawTimeLimit = req.body?.questionTimeLimitSec;
     const rawRankingMode = req.body?.leaderboardRankingMode;
     const rawMinQuizzes = req.body?.leaderboardMinQuizzes;
 
@@ -67,6 +71,34 @@ export const updateAdminSettings = async (req, res, next) => {
         });
       }
       autoNextDelaySec = parsed;
+    }
+
+    if (rawTimerEnabled !== undefined && typeof rawTimerEnabled !== "boolean") {
+      return res.status(400).json({
+        success: false,
+        message: "questionTimerEnabled must be a boolean (true or false).",
+      });
+    }
+
+    const questionTimerEnabled =
+      rawTimerEnabled !== undefined
+        ? rawTimerEnabled
+        : current.questionTimerEnabled;
+
+    let questionTimeLimitSec = current.questionTimeLimitSec;
+    if (rawTimeLimit !== undefined) {
+      const parsedLimit = Number(rawTimeLimit);
+      if (
+        !Number.isInteger(parsedLimit) ||
+        parsedLimit < MIN_QUESTION_TIME_LIMIT_SEC ||
+        parsedLimit > MAX_QUESTION_TIME_LIMIT_SEC
+      ) {
+        return res.status(400).json({
+          success: false,
+          message: `Question time limit must be a whole number between ${MIN_QUESTION_TIME_LIMIT_SEC} and ${MAX_QUESTION_TIME_LIMIT_SEC} seconds.`,
+        });
+      }
+      questionTimeLimitSec = parsedLimit;
     }
 
     let leaderboardRankingMode = current.leaderboardRankingMode;
@@ -102,6 +134,8 @@ export const updateAdminSettings = async (req, res, next) => {
       update: {
         autoNextEnabled,
         autoNextDelaySec,
+        questionTimerEnabled,
+        questionTimeLimitSec,
         leaderboardRankingMode,
         leaderboardMinQuizzes,
       },
@@ -111,6 +145,10 @@ export const updateAdminSettings = async (req, res, next) => {
           autoNextEnabled ?? DEFAULT_QUIZ_SETTINGS.autoNextEnabled,
         autoNextDelaySec:
           autoNextDelaySec ?? DEFAULT_QUIZ_SETTINGS.autoNextDelaySec,
+        questionTimerEnabled:
+          questionTimerEnabled ?? DEFAULT_QUIZ_SETTINGS.questionTimerEnabled,
+        questionTimeLimitSec:
+          questionTimeLimitSec ?? DEFAULT_QUIZ_SETTINGS.questionTimeLimitSec,
         leaderboardRankingMode:
           leaderboardRankingMode ??
           DEFAULT_QUIZ_SETTINGS.leaderboardRankingMode,

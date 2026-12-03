@@ -368,6 +368,8 @@ export async function fetchAdminSettings({ signal } = {}) {
 export async function updateAdminSettings({
   autoNextEnabled,
   autoNextDelaySec,
+  questionTimerEnabled,
+  questionTimeLimitSec,
   leaderboardRankingMode,
   leaderboardMinQuizzes,
 }) {
@@ -377,6 +379,8 @@ export async function updateAdminSettings({
     body: {
       autoNextEnabled,
       autoNextDelaySec,
+      questionTimerEnabled,
+      questionTimeLimitSec,
       leaderboardRankingMode,
       leaderboardMinQuizzes,
     },

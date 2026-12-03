@@ -26,14 +26,17 @@ import {
   trackEventShareVisitApi,
 } from "../services/api";
 import { useAuth } from "../context/authContextStore";
+import EventFacebookShareModal from "../components/Events/EventFacebookShareModal";
 import {
   buildEventShareUrl,
-  buildFacebookSharerUrl,
+  buildFacebookEventShareTargetUrl,
   formatEventDateTime,
   getCountdownParts,
+  getEventShareImageUrl,
   getPhaseBadgeMeta,
   getRankingModeLabel,
   getShareStatusMeta,
+  isLocalApiEnvironment,
 } from "../utils/eventUtils";
 
 const MEDALS = { 1: "🥇", 2: "🥈", 3: "🥉" };
@@ -54,6 +57,8 @@ const EventDetail = () => {
   const [submittingProof, setSubmittingProof] = useState(false);
   const [actionBanner, setActionBanner] = useState({ type: "", text: "" });
   const [copiedTarget, setCopiedTarget] = useState("");
+  const [shareModalOpen, setShareModalOpen] = useState(false);
+  const [shareModalCode, setShareModalCode] = useState("");
 
   const trackedRefKey = useRef("");
 
@@ -134,14 +139,13 @@ const EventDetail = () => {
   const handleShareOnFacebook = (shareCode = "") => {
     const ev = detail?.event;
     if (!ev) return;
-    const fbUrl = buildFacebookSharerUrl({
-      slug: ev.slug,
-      title: ev.title,
-      shareCode,
-      reward1st: ev.reward1st,
-    });
-    window.open(fbUrl, "_blank", "noopener,noreferrer,width=640,height=600");
+    setShareModalCode(shareCode || "");
+    setShareModalOpen(true);
+  };
 
+  const handleFacebookShareOpened = () => {
+    const ev = detail?.event;
+    if (!ev) return;
     if (user && detail?.myParticipation) {
       recordEventFbShareClickApi(ev.slug)
         .then(() => loadDetail())
@@ -233,10 +237,22 @@ const EventDetail = () => {
     ? getCountdownParts(isLive ? ev.endDate : ev.startDate, nowMs)
     : null;
 
-  const publicShareUrl = buildEventShareUrl(ev.slug);
+  const useOgShareLink = ev.hasShareImage && !isLocalApiEnvironment();
+  const publicShareUrl = useOgShareLink
+    ? buildFacebookEventShareTargetUrl(ev.slug, "", ev.shareImageVersion)
+    : buildEventShareUrl(ev.slug);
   const personalShareUrl = myPart
-    ? buildEventShareUrl(ev.slug, myPart.shareCode)
+    ? useOgShareLink
+      ? buildFacebookEventShareTargetUrl(
+          ev.slug,
+          myPart.shareCode,
+          ev.shareImageVersion
+        )
+      : buildEventShareUrl(ev.slug, myPart.shareCode)
     : publicShareUrl;
+  const eventShareImageUrl = ev.hasShareImage
+    ? getEventShareImageUrl(ev.slug, ev.shareImageVersion)
+    : "";
   const quizPlayUrl = ev.category
     ? `/quiz?event=${encodeURIComponent(ev.slug)}&category=${encodeURIComponent(ev.category.slug)}`
     : `/quiz?event=${encodeURIComponent(ev.slug)}`;
@@ -263,6 +279,16 @@ const EventDetail = () => {
 
         {/* Hero Banner Card */}
         <section className="rounded-2xl sm:rounded-[2rem] bg-indigo-600 text-white p-4 sm:p-7 lg:p-9 shadow-xl border-2 border-indigo-500 space-y-5">
+          {eventShareImageUrl && (
+            <div className="rounded-xl sm:rounded-2xl overflow-hidden border-2 border-white/25 bg-indigo-950/25 shadow-md">
+              <img
+                src={eventShareImageUrl}
+                alt={ev.title}
+                className="w-full h-auto max-h-[520px] object-contain mx-auto block"
+              />
+            </div>
+          )}
+
           <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
             <div className="space-y-2.5 max-w-3xl">
               <div className="flex flex-wrap items-center gap-2">
@@ -663,6 +689,28 @@ const EventDetail = () => {
                           <p className="font-display text-sm font-black text-slate-900">
                             Step 1: Share Your Personal Event Link on Facebook
                           </p>
+                          {eventShareImageUrl && (
+                            <div className="rounded-xl overflow-hidden border border-blue-200 bg-slate-50 flex flex-col sm:flex-row items-stretch">
+                              <div className="w-full sm:w-56 bg-slate-100 flex items-center justify-center shrink-0">
+                                <img
+                                  src={eventShareImageUrl}
+                                  alt={`${ev.title} Facebook preview`}
+                                  className="w-full h-auto max-h-40 object-contain block"
+                                />
+                              </div>
+                              <div className="p-2.5 flex flex-col justify-center min-w-0">
+                                <span className="text-[10px] font-extrabold uppercase tracking-wider text-blue-700">
+                                  Facebook Share Picture
+                                </span>
+                                <p className="font-display text-xs sm:text-sm font-black text-slate-900 truncate">
+                                  {ev.title}
+                                </p>
+                                <p className="text-[11px] text-slate-600 line-clamp-2">
+                                  This event picture is attached automatically when you click Share on Facebook.
+                                </p>
+                              </div>
+                            </div>
+                          )}
                           <div className="flex flex-col sm:flex-row sm:items-center gap-2">
                             <code className="flex-1 text-xs bg-slate-100 border border-slate-200 rounded-lg px-3 py-2 text-indigo-900 font-bold break-all">
                               {personalShareUrl}
@@ -902,6 +950,14 @@ const EventDetail = () => {
           )}
         </section>
       </div>
+
+      <EventFacebookShareModal
+        open={shareModalOpen}
+        onClose={() => setShareModalOpen(false)}
+        event={ev}
+        shareCode={shareModalCode || myPart?.shareCode || ""}
+        onFacebookOpened={handleFacebookShareOpened}
+      />
     </div>
   );
 };

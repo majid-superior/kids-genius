@@ -15,6 +15,204 @@ import {
   validateFacebookPostUrl,
 } from "../lib/events.js";
 
+const MAX_SHARE_IMAGE_BYTES = 3 * 1024 * 1024; // 3 MB
+
+const SHARE_IMAGE_META_SELECT = {
+  id: true,
+  mimeType: true,
+  fileName: true,
+  updatedAt: true,
+};
+
+function hasValidImageMagicBytes(buffer, mimeType) {
+  if (!Buffer.isBuffer(buffer) || buffer.length < 12) return false;
+  if (mimeType === "image/png") {
+    return (
+      buffer[0] === 0x89 &&
+      buffer[1] === 0x50 &&
+      buffer[2] === 0x4e &&
+      buffer[3] === 0x47
+    );
+  }
+  if (mimeType === "image/jpeg") {
+    return buffer[0] === 0xff && buffer[1] === 0xd8 && buffer[2] === 0xff;
+  }
+  if (mimeType === "image/gif") {
+    return (
+      buffer[0] === 0x47 &&
+      buffer[1] === 0x49 &&
+      buffer[2] === 0x46 &&
+      buffer[3] === 0x38
+    );
+  }
+  if (mimeType === "image/webp") {
+    return (
+      buffer.subarray(0, 4).toString("ascii") === "RIFF" &&
+      buffer.subarray(8, 12).toString("ascii") === "WEBP"
+    );
+  }
+  return false;
+}
+
+function parseEventShareImageInput(rawImage) {
+  if (rawImage === undefined || rawImage === null) {
+    return { provided: false, data: null };
+  }
+  if (typeof rawImage !== "object") {
+    return { error: "Invalid event picture format." };
+  }
+
+  const dataUrl = String(rawImage.dataUrl || "").trim();
+  const match = dataUrl.match(
+    /^data:(image\/(?:jpeg|jpg|png|webp|gif));base64,([A-Za-z0-9+/=\s]+)$/
+  );
+  if (!match) {
+    return {
+      error: "Event picture must be a valid JPG, PNG, WebP, or GIF image.",
+    };
+  }
+
+  const mimeType = match[1] === "image/jpg" ? "image/jpeg" : match[1];
+  const base64Clean = match[2].replace(/\s+/g, "");
+  const buffer = Buffer.from(base64Clean, "base64");
+
+  if (buffer.length < 32) {
+    return { error: "Uploaded event picture is empty or corrupted." };
+  }
+  if (buffer.length > MAX_SHARE_IMAGE_BYTES) {
+    return { error: "Event picture must be 3 MB or smaller." };
+  }
+  if (!hasValidImageMagicBytes(buffer, mimeType)) {
+    return {
+      error: "Uploaded file content does not match a valid JPG, PNG, WebP, or GIF image.",
+    };
+  }
+
+  const rawFileName = String(rawImage.fileName || "")
+    .trim()
+    .replace(/[^\w.\-\s()]/g, "")
+    .slice(0, 120);
+
+  return {
+    provided: true,
+    data: {
+      data: buffer,
+      mimeType,
+      fileName: rawFileName || `event-image.${mimeType.split("/")[1]}`,
+    },
+  };
+}
+
+function getImageDimensions(buffer, mimeType) {
+  if (!Buffer.isBuffer(buffer) || buffer.length < 24) return null;
+  try {
+    if (mimeType === "image/png" && buffer.length >= 24) {
+      const width = buffer.readUInt32BE(16);
+      const height = buffer.readUInt32BE(20);
+      if (width > 0 && height > 0) return { width, height };
+    }
+    if (mimeType === "image/gif" && buffer.length >= 10) {
+      const width = buffer.readUInt16LE(6);
+      const height = buffer.readUInt16LE(8);
+      if (width > 0 && height > 0) return { width, height };
+    }
+    if (mimeType === "image/jpeg") {
+      let offset = 2;
+      while (offset + 9 < buffer.length) {
+        if (buffer[offset] !== 0xff) break;
+        const marker = buffer[offset + 1];
+        if (
+          marker === 0xc0 ||
+          marker === 0xc1 ||
+          marker === 0xc2 ||
+          marker === 0xc3
+        ) {
+          const height = buffer.readUInt16BE(offset + 5);
+          const width = buffer.readUInt16BE(offset + 7);
+          if (width > 0 && height > 0) return { width, height };
+          break;
+        }
+        if (marker === 0xd8 || marker === 0xd9 || marker === 0x01) {
+          offset += 2;
+          continue;
+        }
+        const segLen = buffer.readUInt16BE(offset + 2);
+        if (segLen < 2) break;
+        offset += 2 + segLen;
+      }
+    }
+    if (mimeType === "image/webp" && buffer.length >= 30) {
+      const chunk = buffer.subarray(12, 16).toString("ascii");
+      if (chunk === "VP8X" && buffer.length >= 30) {
+        const width = 1 + buffer.readUIntLE(24, 3);
+        const height = 1 + buffer.readUIntLE(27, 3);
+        if (width > 0 && height > 0) return { width, height };
+      } else if (chunk === "VP8 " && buffer.length >= 30) {
+        const width = buffer.readUInt16LE(26) & 0x3fff;
+        const height = buffer.readUInt16LE(28) & 0x3fff;
+        if (width > 0 && height > 0) return { width, height };
+      } else if (chunk === "VP8L" && buffer.length >= 25) {
+        const bits = buffer.readUInt32LE(21);
+        const width = (bits & 0x3fff) + 1;
+        const height = ((bits >> 14) & 0x3fff) + 1;
+        if (width > 0 && height > 0) return { width, height };
+      }
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function escapeHtml(value = "") {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function getBackendBaseUrl(req) {
+  const forwardedProto = String(req.headers["x-forwarded-proto"] || "")
+    .split(",")[0]
+    .trim();
+  const proto = forwardedProto || req.protocol || "http";
+  const host = String(req.headers["x-forwarded-host"] || req.get("host") || "")
+    .split(",")[0]
+    .trim();
+  return `${proto}://${host}`;
+}
+
+function resolveFrontendBaseUrl(req) {
+  const explicit = String(process.env.FRONTEND_URL || "")
+    .trim()
+    .replace(/\/+$/, "");
+  if (explicit) return explicit;
+
+  const origins = String(process.env.CORS_ORIGIN || "")
+    .split(",")
+    .map((o) => o.trim().replace(/\/+$/, ""))
+    .filter(Boolean);
+
+  const reqHost = String(req.headers["x-forwarded-host"] || req.get("host") || "")
+    .toLowerCase();
+  const isLocalRequest =
+    reqHost.includes("localhost") || reqHost.includes("127.0.0.1");
+
+  if (isLocalRequest) {
+    const localOrigin = origins.find(
+      (o) => o.includes("localhost") || o.includes("127.0.0.1")
+    );
+    return localOrigin || "http://localhost:5173";
+  }
+
+  const publicOrigin = origins.find(
+    (o) => !o.includes("localhost") && !o.includes("127.0.0.1")
+  );
+  return publicOrigin || origins[0] || "https://kids-genius-majid-superior.netlify.app";
+}
+
 function getOptionalUser(req) {
   const authHeader = req.headers.authorization || "";
   if (!authHeader.startsWith("Bearer ")) return null;
@@ -136,6 +334,12 @@ async function parseAndValidateEventInput(body, { excludeEventId = null } = {}) 
     };
   }
 
+  const parsedShareImage = parseEventShareImageInput(body?.shareImage);
+  if (parsedShareImage.error) {
+    return { error: parsedShareImage.error };
+  }
+  const removeShareImage = Boolean(body?.removeShareImage);
+
   return {
     data: {
       title,
@@ -152,6 +356,8 @@ async function parseAndValidateEventInput(body, { excludeEventId = null } = {}) 
       requireFacebookShare,
       fbVerificationMode,
     },
+    shareImage: parsedShareImage.provided ? parsedShareImage.data : null,
+    removeShareImage,
   };
 }
 
@@ -166,6 +372,7 @@ export const getEventBanner = async (_req, res, next) => {
       where: { isActive: true },
       include: {
         category: { select: { id: true, name: true, slug: true, icon: true } },
+        shareImage: { select: SHARE_IMAGE_META_SELECT },
         winners: { orderBy: { rank: "asc" } },
         _count: { select: { participants: true } },
       },
@@ -219,6 +426,7 @@ export const getPublicEventsHub = async (req, res, next) => {
       where: { isActive: true },
       include: {
         category: { select: { id: true, name: true, slug: true, icon: true } },
+        shareImage: { select: SHARE_IMAGE_META_SELECT },
         winners: { orderBy: { rank: "asc" } },
         _count: { select: { participants: true } },
       },
@@ -302,6 +510,7 @@ export const getPublicEventBySlug = async (req, res, next) => {
       where: { slug },
       include: {
         category: { select: { id: true, name: true, slug: true, icon: true } },
+        shareImage: { select: SHARE_IMAGE_META_SELECT },
         winners: { orderBy: { rank: "asc" } },
         _count: { select: { participants: true } },
       },
@@ -707,6 +916,168 @@ export const trackEventShareVisit = async (req, res, next) => {
   }
 };
 
+export const getEventShareImage = async (req, res, next) => {
+  try {
+    const slug = String(req.params.slug || "")
+      .trim()
+      .toLowerCase();
+
+    const event = await prisma.event.findUnique({
+      where: { slug },
+      select: {
+        shareImage: {
+          select: {
+            data: true,
+            mimeType: true,
+            updatedAt: true,
+          },
+        },
+      },
+    });
+
+    if (!event?.shareImage?.data) {
+      return res.status(404).json({
+        success: false,
+        message: "Event picture not found.",
+      });
+    }
+
+    const imageBuffer = Buffer.from(event.shareImage.data);
+    res.setHeader("Content-Type", event.shareImage.mimeType);
+    res.setHeader("Content-Length", String(imageBuffer.length));
+    res.setHeader("Cache-Control", "public, max-age=86400");
+    res.setHeader("Cross-Origin-Resource-Policy", "cross-origin");
+    return res.status(200).send(imageBuffer);
+  } catch (error) {
+    return next(error);
+  }
+};
+
+export const getEventSharePage = async (req, res, next) => {
+  try {
+    const slug = String(req.params.slug || "")
+      .trim()
+      .toLowerCase();
+    const rawRef = String(req.query?.ref || "")
+      .trim()
+      .toUpperCase()
+      .replace(/[^A-Z0-9_-]/g, "")
+      .slice(0, 32);
+
+    const event = await prisma.event.findUnique({
+      where: { slug },
+      include: {
+        shareImage: {
+          select: {
+            data: true,
+            mimeType: true,
+            fileName: true,
+            updatedAt: true,
+          },
+        },
+      },
+    });
+
+    const frontendBase = resolveFrontendBaseUrl(req);
+    const backendBase = getBackendBaseUrl(req);
+
+    if (!event || !event.isActive) {
+      return res.redirect(302, `${frontendBase}/events`);
+    }
+
+    const frontendEventUrl = `${frontendBase}/events/${encodeURIComponent(event.slug)}${
+      rawRef ? `?ref=${encodeURIComponent(rawRef)}` : ""
+    }`;
+
+    const shareVersion = event.shareImage?.updatedAt
+      ? new Date(event.shareImage.updatedAt).getTime()
+      : null;
+
+    const selfParams = new URLSearchParams();
+    if (rawRef) selfParams.set("ref", rawRef);
+    if (shareVersion) selfParams.set("v", String(shareVersion));
+    const selfQuery = selfParams.toString();
+    const selfShareUrl = `${backendBase}/api/events/${encodeURIComponent(
+      event.slug
+    )}/share${selfQuery ? `?${selfQuery}` : ""}`;
+
+    const ogImageUrl = event.shareImage
+      ? `${backendBase}/api/events/${encodeURIComponent(
+          event.slug
+        )}/image?v=${shareVersion}`
+      : `${frontendBase}/logo.png`;
+
+    const ogImageMime = event.shareImage?.mimeType || "image/png";
+    const imageDims = event.shareImage?.data
+      ? getImageDimensions(Buffer.from(event.shareImage.data), ogImageMime)
+      : null;
+    const prizeParts = [
+      event.reward1st ? `1st: ${event.reward1st}` : "",
+      event.reward2nd ? `2nd: ${event.reward2nd}` : "",
+      event.reward3rd ? `3rd: ${event.reward3rd}` : "",
+    ].filter(Boolean);
+    const prizeSnippet =
+      prizeParts.length > 0 ? ` Prizes — ${prizeParts.join(" | ")}.` : "";
+    const tagSnippet = rawRef ? ` #KidsGenius #KidsGenius-${rawRef}` : " #KidsGenius";
+    const ogDescription = `${event.description.slice(0, 150)}${
+      event.description.length > 150 ? "..." : ""
+    }${prizeSnippet}${tagSnippet}`;
+
+    const safeTitle = escapeHtml(`${event.title} — Kids Genius Quiz Event`);
+    const safeDesc = escapeHtml(ogDescription);
+    const safeOgUrl = escapeHtml(selfShareUrl);
+    const safeOgImage = escapeHtml(ogImageUrl);
+    const safeMime = escapeHtml(ogImageMime);
+    const safeFrontendUrl = escapeHtml(frontendEventUrl);
+    const safeFrontendJsUrl = JSON.stringify(frontendEventUrl).replace(
+      /</g,
+      "\\u003c"
+    );
+    const imageDimensionMeta = imageDims
+      ? `\n    <meta property="og:image:width" content="${imageDims.width}" />\n    <meta property="og:image:height" content="${imageDims.height}" />`
+      : "";
+
+    const html = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>${safeTitle}</title>
+    <meta name="description" content="${safeDesc}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Kids Genius" />
+    <meta property="og:title" content="${safeTitle}" />
+    <meta property="og:description" content="${safeDesc}" />
+    <meta property="og:url" content="${safeOgUrl}" />
+    <meta property="og:image" content="${safeOgImage}" />
+    <meta property="og:image:secure_url" content="${safeOgImage}" />
+    <meta property="og:image:type" content="${safeMime}" />${imageDimensionMeta}
+    <meta property="og:image:alt" content="${escapeHtml(event.title)}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${safeTitle}" />
+    <meta name="twitter:description" content="${safeDesc}" />
+    <meta name="twitter:image" content="${safeOgImage}" />
+    <link rel="canonical" href="${safeFrontendUrl}" />
+  </head>
+  <body style="font-family:system-ui,-apple-system,sans-serif;background:#f4f7ff;color:#0f172a;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px;text-align:center;">
+    <main style="max-width:520px;background:#ffffff;border:2px solid #dce6ff;border-radius:20px;padding:24px;box-shadow:0 10px 24px -10px rgba(37,99,235,0.16);">
+      <h1 style="margin:0 0 8px;font-size:22px;">${escapeHtml(event.title)}</h1>
+      <p style="margin:0 0 16px;color:#475569;font-size:15px;">Opening event on Kids Genius...</p>
+      <a href="${safeFrontendUrl}" style="display:inline-block;padding:10px 20px;border-radius:12px;background:#4f46e5;color:#ffffff;font-weight:700;text-decoration:none;">Continue to Event</a>
+    </main>
+    <script>window.location.replace(${safeFrontendJsUrl});</script>
+  </body>
+</html>`;
+
+    res.setHeader("Content-Type", "text/html; charset=utf-8");
+    res.setHeader("Cache-Control", "public, max-age=300");
+    return res.status(200).send(html);
+  } catch (error) {
+    return next(error);
+  }
+};
+
 // ============================================================
 // ADMIN ENDPOINTS
 // ============================================================
@@ -717,6 +1088,7 @@ export const listAdminEvents = async (_req, res, next) => {
     const events = await prisma.event.findMany({
       include: {
         category: { select: { id: true, name: true, slug: true, icon: true } },
+        shareImage: { select: SHARE_IMAGE_META_SELECT },
         winners: { orderBy: { rank: "asc" } },
         participants: {
           select: {
@@ -755,6 +1127,11 @@ export const listAdminEvents = async (_req, res, next) => {
         fbVerificationMode: event.fbVerificationMode,
         isActive: event.isActive,
         winnersFinalizedAt: event.winnersFinalizedAt,
+        hasShareImage: Boolean(event.shareImage),
+        shareImageName: event.shareImage?.fileName || null,
+        shareImageVersion: event.shareImage?.updatedAt
+          ? new Date(event.shareImage.updatedAt).getTime()
+          : null,
         participantCount: event.participants.length,
         pendingShareCount,
         verifiedShareCount,
@@ -787,15 +1164,30 @@ export const createAdminEvent = async (req, res, next) => {
       data: {
         ...validated.data,
         isActive: true,
+        ...(validated.shareImage
+          ? {
+              shareImage: {
+                create: validated.shareImage,
+              },
+            }
+          : {}),
       },
       include: {
         category: { select: { id: true, name: true, slug: true, icon: true } },
+        shareImage: { select: SHARE_IMAGE_META_SELECT },
       },
     });
 
     return res.status(201).json({
       success: true,
-      data: created,
+      data: {
+        ...created,
+        hasShareImage: Boolean(created.shareImage),
+        shareImageName: created.shareImage?.fileName || null,
+        shareImageVersion: created.shareImage?.updatedAt
+          ? new Date(created.shareImage.updatedAt).getTime()
+          : null,
+      },
     });
   } catch (error) {
     return next(error);
@@ -812,7 +1204,10 @@ export const updateAdminEvent = async (req, res, next) => {
       });
     }
 
-    const existing = await prisma.event.findUnique({ where: { id } });
+    const existing = await prisma.event.findUnique({
+      where: { id },
+      include: { shareImage: { select: { id: true } } },
+    });
     if (!existing) {
       return res.status(404).json({
         success: false,
@@ -830,17 +1225,40 @@ export const updateAdminEvent = async (req, res, next) => {
       });
     }
 
+    let shareImageMutation;
+    if (validated.shareImage) {
+      shareImageMutation = {
+        upsert: {
+          create: validated.shareImage,
+          update: validated.shareImage,
+        },
+      };
+    } else if (validated.removeShareImage && existing.shareImage) {
+      shareImageMutation = { delete: true };
+    }
+
     const updated = await prisma.event.update({
       where: { id },
-      data: validated.data,
+      data: {
+        ...validated.data,
+        ...(shareImageMutation ? { shareImage: shareImageMutation } : {}),
+      },
       include: {
         category: { select: { id: true, name: true, slug: true, icon: true } },
+        shareImage: { select: SHARE_IMAGE_META_SELECT },
       },
     });
 
     return res.status(200).json({
       success: true,
-      data: updated,
+      data: {
+        ...updated,
+        hasShareImage: Boolean(updated.shareImage),
+        shareImageName: updated.shareImage?.fileName || null,
+        shareImageVersion: updated.shareImage?.updatedAt
+          ? new Date(updated.shareImage.updatedAt).getTime()
+          : null,
+      },
     });
   } catch (error) {
     return next(error);
@@ -892,6 +1310,7 @@ export const getAdminEventDetail = async (req, res, next) => {
       where: { id },
       include: {
         category: { select: { id: true, name: true, slug: true, icon: true } },
+        shareImage: { select: SHARE_IMAGE_META_SELECT },
         winners: { orderBy: { rank: "asc" } },
       },
     });
@@ -911,6 +1330,11 @@ export const getAdminEventDetail = async (req, res, next) => {
       data: {
         event: {
           ...event,
+          hasShareImage: Boolean(event.shareImage),
+          shareImageName: event.shareImage?.fileName || null,
+          shareImageVersion: event.shareImage?.updatedAt
+            ? new Date(event.shareImage.updatedAt).getTime()
+            : null,
           phase: getEventPhase(event),
           eligibleCount,
           participantCount: totalParticipants,

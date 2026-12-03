@@ -1,18 +1,21 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowLeftIcon,
   ArrowPathIcon,
   ArrowTopRightOnSquareIcon,
+  ArrowUpTrayIcon,
   CalendarDaysIcon,
   CheckBadgeIcon,
   CheckCircleIcon,
   ClipboardDocumentIcon,
   GiftIcon,
   PencilSquareIcon,
+  PhotoIcon,
   PlusIcon,
   ShareIcon,
   SparklesIcon,
+  TrashIcon,
   TrophyIcon,
   UsersIcon,
   XCircleIcon,
@@ -31,10 +34,14 @@ import {
 import ModalDialog from "../../components/Modal/ModalDialog";
 import {
   buildEventShareUrl,
+  buildFacebookEventShareTargetUrl,
   formatEventDateTime,
+  getEventShareImageUrl,
   getPhaseBadgeMeta,
   getRankingModeLabel,
   getShareStatusMeta,
+  getSiteOrigin,
+  prepareEventImageFile,
   slugifyText,
   toDateTimeLocalValue,
 } from "../../utils/eventUtils";
@@ -58,6 +65,10 @@ function createInitialForm() {
     reward3rd: "Bronze Genius Medal + 3rd Place Prize",
     requireFacebookShare: true,
     fbVerificationMode: "ADMIN_REVIEW",
+    shareImageDataUrl: "",
+    shareImageFileName: "",
+    existingShareImageUrl: "",
+    removeShareImage: false,
   };
 }
 
@@ -77,6 +88,9 @@ const AdminEvents = () => {
   const [editingEvent, setEditingEvent] = useState(null);
   const [form, setForm] = useState(() => createInitialForm());
   const [savingForm, setSavingForm] = useState(false);
+  const [formError, setFormError] = useState("");
+  const [processingImage, setProcessingImage] = useState(false);
+  const imageInputRef = useRef(null);
 
   // Detail View (Participants, FB Share Verification, Winners)
   const [selectedEventId, setSelectedEventId] = useState(null);
@@ -138,11 +152,13 @@ const AdminEvents = () => {
     return () => controller.abort();
   }, [selectedEventId, loadEventDetail]);
 
-  const handleCopyShareLink = async (slug) => {
-    const url = buildEventShareUrl(slug);
+  const handleCopyShareLink = async (ev) => {
+    const url = ev.hasShareImage
+      ? buildFacebookEventShareTargetUrl(ev.slug, "", ev.shareImageVersion)
+      : buildEventShareUrl(ev.slug);
     try {
       await navigator.clipboard.writeText(url);
-      setCopiedSlug(slug);
+      setCopiedSlug(ev.slug);
       setTimeout(() => setCopiedSlug(""), 2200);
     } catch {
       setBanner({ type: "error", text: `Share link: ${url}` });
@@ -152,11 +168,15 @@ const AdminEvents = () => {
   const openCreateModal = () => {
     setEditingEvent(null);
     setForm(createInitialForm());
+    setFormError("");
+    if (imageInputRef.current) imageInputRef.current.value = "";
     setModalOpen(true);
   };
 
   const openEditModal = (ev) => {
     setEditingEvent(ev);
+    setFormError("");
+    if (imageInputRef.current) imageInputRef.current.value = "";
     setForm({
       title: ev.title || "",
       slug: ev.slug || "",
@@ -175,13 +195,52 @@ const AdminEvents = () => {
           ? ev.requireFacebookShare
           : true,
       fbVerificationMode: ev.fbVerificationMode || "ADMIN_REVIEW",
+      shareImageDataUrl: "",
+      shareImageFileName: ev.shareImageName || "",
+      existingShareImageUrl: ev.hasShareImage
+        ? getEventShareImageUrl(ev.slug, ev.shareImageVersion)
+        : "",
+      removeShareImage: false,
     });
     setModalOpen(true);
+  };
+
+  const handleEventPictureChange = async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setProcessingImage(true);
+    setFormError("");
+    try {
+      const prepared = await prepareEventImageFile(file);
+      setForm((prev) => ({
+        ...prev,
+        shareImageDataUrl: prepared.dataUrl,
+        shareImageFileName: prepared.fileName,
+        removeShareImage: false,
+      }));
+    } catch (err) {
+      setFormError(err.message || "Could not process the selected picture.");
+      if (imageInputRef.current) imageInputRef.current.value = "";
+    } finally {
+      setProcessingImage(false);
+    }
+  };
+
+  const handleRemoveEventPicture = () => {
+    setForm((prev) => ({
+      ...prev,
+      shareImageDataUrl: "",
+      shareImageFileName: "",
+      removeShareImage: Boolean(prev.existingShareImageUrl),
+    }));
+    setFormError("");
+    if (imageInputRef.current) imageInputRef.current.value = "";
   };
 
   const handleSubmitForm = async (e) => {
     e.preventDefault();
     setSavingForm(true);
+    setFormError("");
     setBanner({ type: "", text: "" });
     try {
       const payload = {
@@ -200,6 +259,15 @@ const AdminEvents = () => {
         fbVerificationMode: form.fbVerificationMode,
       };
 
+      if (form.shareImageDataUrl) {
+        payload.shareImage = {
+          dataUrl: form.shareImageDataUrl,
+          fileName: form.shareImageFileName,
+        };
+      } else if (form.removeShareImage) {
+        payload.removeShareImage = true;
+      }
+
       if (editingEvent) {
         await updateAdminEvent(editingEvent.id, payload);
         setBanner({ type: "success", text: `Updated event "${payload.title}".` });
@@ -213,9 +281,11 @@ const AdminEvents = () => {
         await loadEventDetail(selectedEventId);
       }
     } catch (err) {
+      const msg = err.message || "Could not save event.";
+      setFormError(msg);
       setBanner({
         type: "error",
-        text: err.message || "Could not save event.",
+        text: msg,
       });
     } finally {
       setSavingForm(false);
@@ -359,7 +429,7 @@ const AdminEvents = () => {
             <div className="flex flex-wrap items-center gap-2">
               <button
                 type="button"
-                onClick={() => handleCopyShareLink(ev.slug)}
+                onClick={() => handleCopyShareLink(ev)}
                 className="kg-btn-soft min-h-9 px-3 py-1.5 text-xs sm:text-sm"
               >
                 <ClipboardDocumentIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -454,6 +524,16 @@ const AdminEvents = () => {
                     {formatEventDateTime(ev.endDate)}
                   </p>
                 </div>
+
+                {ev.hasShareImage && (
+                  <div className="shrink-0">
+                    <img
+                      src={getEventShareImageUrl(ev.slug, ev.shareImageVersion)}
+                      alt={`${ev.title} Facebook share picture`}
+                      className="max-h-24 w-auto max-w-52 object-contain rounded-xl border-2 border-indigo-200 shadow-xs bg-slate-100"
+                    />
+                  </div>
+                )}
 
                 <div className="flex flex-wrap gap-2 text-xs font-bold">
                   <div className="rounded-xl bg-white border border-indigo-100 px-3 py-2 text-center">
@@ -863,6 +943,11 @@ const AdminEvents = () => {
   }
 
   function renderEventFormModal() {
+    const activePreviewUrl =
+      form.shareImageDataUrl ||
+      (!form.removeShareImage ? form.existingShareImageUrl : "");
+    const previewDomain = getSiteOrigin().replace(/^https?:\/\//, "");
+
     return (
       <ModalDialog
         open={modalOpen}
@@ -871,6 +956,14 @@ const AdminEvents = () => {
         maxWidthClass="max-w-2xl"
       >
         <form onSubmit={handleSubmitForm} className="space-y-4">
+          {formError && (
+            <div
+              role="alert"
+              className="rounded-xl bg-rose-50 border-2 border-rose-300 px-3.5 py-2 text-xs sm:text-sm font-bold text-rose-800"
+            >
+              {formError}
+            </div>
+          )}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
             <div>
               <label
@@ -949,6 +1042,103 @@ const AdminEvents = () => {
               placeholder="Explain how kids can compete, play quizzes during the event window, share on Facebook, and win top 3 rewards!"
               className="form-control w-full rounded-xl border-2 border-indigo-200 px-3 py-2 text-sm"
             />
+          </div>
+
+          {/* Event Picture Upload (Used for Facebook Link Share) */}
+          <div className="rounded-xl border-2 border-indigo-200 bg-[#F8FAFF] p-3.5 space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <label
+                  htmlFor="event-share-image-input"
+                  className="font-display text-xs sm:text-sm font-black text-slate-900 flex items-center gap-1.5"
+                >
+                  <PhotoIcon className="h-4 w-4 text-indigo-600" aria-hidden="true" />
+                  <span>Event Picture (Facebook Share Preview)</span>
+                </label>
+                <p className="text-[11px] sm:text-xs text-slate-600 mt-0.5">
+                  Shown automatically as the preview image when learners click{" "}
+                  <strong>Share on Facebook</strong>. Recommended: 1200 × 630 px
+                  (JPG, PNG, WebP, or GIF, max 3 MB).
+                </p>
+              </div>
+            </div>
+
+            <input
+              ref={imageInputRef}
+              id="event-share-image-input"
+              type="file"
+              accept="image/jpeg,image/png,image/webp,image/gif"
+              onChange={handleEventPictureChange}
+              className="sr-only"
+            />
+
+            {activePreviewUrl ? (
+              <div className="space-y-2.5">
+                {/* Facebook Link Card Preview */}
+                <div className="rounded-xl overflow-hidden border-2 border-blue-200 bg-white shadow-xs">
+                  <div className="w-full bg-slate-100 overflow-hidden flex items-center justify-center">
+                    <img
+                      src={activePreviewUrl}
+                      alt="Event Facebook share preview"
+                      className="w-full h-auto max-h-64 object-contain mx-auto block"
+                    />
+                  </div>
+                  <div className="px-3 py-2 bg-slate-50 border-t border-slate-200">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500 truncate">
+                      {previewDomain} · Facebook Link Preview
+                    </p>
+                    <p className="font-display text-xs sm:text-sm font-black text-slate-900 truncate">
+                      {form.title.trim() || "Your Event Title"} — Kids Genius Quiz Event
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-xs font-semibold text-slate-600 truncate max-w-xs">
+                    {form.shareImageFileName || "Uploaded event picture"}
+                  </span>
+                  <div className="flex flex-wrap gap-2">
+                    <button
+                      type="button"
+                      disabled={processingImage}
+                      onClick={() => imageInputRef.current?.click()}
+                      className="kg-btn-soft min-h-8 px-3 py-1 text-xs"
+                    >
+                      <ArrowUpTrayIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <span>{processingImage ? "Processing..." : "Change Picture"}</span>
+                    </button>
+                    <button
+                      type="button"
+                      disabled={processingImage}
+                      onClick={handleRemoveEventPicture}
+                      className="inline-flex items-center gap-1 min-h-8 px-3 py-1 rounded-xl border-2 border-rose-200 bg-rose-50 hover:bg-rose-100 text-rose-700 font-display text-xs font-extrabold cursor-pointer transition"
+                    >
+                      <TrashIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <span>Remove</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <button
+                type="button"
+                disabled={processingImage}
+                onClick={() => imageInputRef.current?.click()}
+                className="w-full rounded-xl border-2 border-dashed border-indigo-300 bg-white hover:bg-indigo-50/70 px-4 py-5 text-center transition cursor-pointer flex flex-col items-center justify-center gap-1.5"
+              >
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-100 text-indigo-700">
+                  <ArrowUpTrayIcon className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <span className="font-display text-sm font-extrabold text-indigo-900">
+                  {processingImage
+                    ? "Processing picture..."
+                    : "Click to Upload Event Picture"}
+                </span>
+                <span className="text-[11px] font-semibold text-slate-500">
+                  JPG, PNG, WebP, or GIF · Ideal size 1200 × 630 px for Facebook
+                </span>
+              </button>
+            )}
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -1377,6 +1567,16 @@ const AdminEvents = () => {
                 }`}
               >
                 <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
+                  {ev.hasShareImage && (
+                    <div className="shrink-0 lg:w-52">
+                      <img
+                        src={getEventShareImageUrl(ev.slug, ev.shareImageVersion)}
+                        alt={`${ev.title} picture`}
+                        className="w-full h-auto max-h-40 lg:max-h-32 object-contain rounded-xl border-2 border-indigo-100 bg-slate-100 block"
+                      />
+                    </div>
+                  )}
+
                   <div className="space-y-2 min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
                       <span
@@ -1460,7 +1660,7 @@ const AdminEvents = () => {
                     <div className="flex flex-wrap gap-1.5">
                       <button
                         type="button"
-                        onClick={() => handleCopyShareLink(ev.slug)}
+                        onClick={() => handleCopyShareLink(ev)}
                         className="kg-btn-soft min-h-9 px-3 py-1.5 text-xs"
                       >
                         <ClipboardDocumentIcon

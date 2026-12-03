@@ -320,6 +320,10 @@ export async function resolveEventWinners(event) {
 
 export function formatPublicEventSummary(event, extra = {}) {
   const phase = getEventPhase(event);
+  const shareImageMeta = event.shareImage || null;
+  const shareImageVersion = shareImageMeta?.updatedAt
+    ? new Date(shareImageMeta.updatedAt).getTime()
+    : null;
   return {
     id: event.id,
     title: event.title,
@@ -336,6 +340,9 @@ export function formatPublicEventSummary(event, extra = {}) {
     requireFacebookShare: event.requireFacebookShare,
     fbVerificationMode: event.fbVerificationMode,
     winnersFinalizedAt: event.winnersFinalizedAt,
+    hasShareImage: Boolean(shareImageMeta),
+    shareImageName: shareImageMeta?.fileName || null,
+    shareImageVersion,
     category: event.category
       ? {
           id: event.category.id,

@@ -12,6 +12,7 @@ import {
 import { fetchAdminSettings, updateAdminSettings } from "../../services/api";
 
 const DELAY_PRESETS = [1, 2, 3, 5, 8, 10];
+const QUESTION_TIME_LIMIT_PRESETS = [10, 15, 20, 30, 45, 60];
 const MIN_QUIZZES_PRESETS = [1, 3, 5, 10];
 
 const RANKING_MODE_OPTIONS = [
@@ -44,6 +45,8 @@ const RANKING_MODE_OPTIONS = [
 const DEFAULT_SETTINGS = {
   autoNextEnabled: true,
   autoNextDelaySec: 3,
+  questionTimerEnabled: true,
+  questionTimeLimitSec: 30,
   leaderboardRankingMode: "accuracy",
   leaderboardMinQuizzes: 3,
 };
@@ -54,6 +57,12 @@ const AdminSettings = () => {
   );
   const [autoNextDelaySec, setAutoNextDelaySec] = useState(
     DEFAULT_SETTINGS.autoNextDelaySec
+  );
+  const [questionTimerEnabled, setQuestionTimerEnabled] = useState(
+    DEFAULT_SETTINGS.questionTimerEnabled
+  );
+  const [questionTimeLimitSec, setQuestionTimeLimitSec] = useState(
+    DEFAULT_SETTINGS.questionTimeLimitSec
   );
   const [leaderboardRankingMode, setLeaderboardRankingMode] = useState(
     DEFAULT_SETTINGS.leaderboardRankingMode
@@ -85,6 +94,16 @@ const AdminSettings = () => {
         data.autoNextDelaySec <= 30
           ? data.autoNextDelaySec
           : DEFAULT_SETTINGS.autoNextDelaySec;
+      const timerEnabled =
+        typeof data?.questionTimerEnabled === "boolean"
+          ? data.questionTimerEnabled
+          : DEFAULT_SETTINGS.questionTimerEnabled;
+      const timeLimit =
+        Number.isInteger(data?.questionTimeLimitSec) &&
+        data.questionTimeLimitSec >= 5 &&
+        data.questionTimeLimitSec <= 180
+          ? data.questionTimeLimitSec
+          : DEFAULT_SETTINGS.questionTimeLimitSec;
       const mode = ["accuracy", "rating", "points"].includes(
         data?.leaderboardRankingMode
       )
@@ -99,11 +118,15 @@ const AdminSettings = () => {
 
       setAutoNextEnabled(enabled);
       setAutoNextDelaySec(delay);
+      setQuestionTimerEnabled(timerEnabled);
+      setQuestionTimeLimitSec(timeLimit);
       setLeaderboardRankingMode(mode);
       setLeaderboardMinQuizzes(minQuizzes);
       setSavedSnapshot({
         autoNextEnabled: enabled,
         autoNextDelaySec: delay,
+        questionTimerEnabled: timerEnabled,
+        questionTimeLimitSec: timeLimit,
         leaderboardRankingMode: mode,
         leaderboardMinQuizzes: minQuizzes,
       });
@@ -126,21 +149,37 @@ const AdminSettings = () => {
   const isDelayValid =
     Number.isInteger(parsedDelay) && parsedDelay >= 1 && parsedDelay <= 30;
 
+  const parsedQuestionTimeLimit = Number(questionTimeLimitSec);
+  const isQuestionTimeLimitValid =
+    Number.isInteger(parsedQuestionTimeLimit) &&
+    parsedQuestionTimeLimit >= 5 &&
+    parsedQuestionTimeLimit <= 180;
+
   const parsedMinQuizzes = Number(leaderboardMinQuizzes);
   const isMinQuizzesValid =
     Number.isInteger(parsedMinQuizzes) &&
     parsedMinQuizzes >= 1 &&
     parsedMinQuizzes <= 50;
 
-  const isFormValid = isDelayValid && isMinQuizzesValid;
+  const isFormValid =
+    isDelayValid && isQuestionTimeLimitValid && isMinQuizzesValid;
   const hasUnsavedChanges =
     autoNextEnabled !== savedSnapshot.autoNextEnabled ||
     parsedDelay !== savedSnapshot.autoNextDelaySec ||
+    questionTimerEnabled !== savedSnapshot.questionTimerEnabled ||
+    parsedQuestionTimeLimit !== savedSnapshot.questionTimeLimitSec ||
     leaderboardRankingMode !== savedSnapshot.leaderboardRankingMode ||
     parsedMinQuizzes !== savedSnapshot.leaderboardMinQuizzes;
 
   const handleSave = async (e) => {
     e.preventDefault();
+    if (!isQuestionTimeLimitValid) {
+      setBanner({
+        type: "error",
+        text: "Question time limit must be a whole number between 5 and 180 seconds.",
+      });
+      return;
+    }
     if (!isDelayValid) {
       setBanner({
         type: "error",
@@ -162,17 +201,23 @@ const AdminSettings = () => {
       const updated = await updateAdminSettings({
         autoNextEnabled,
         autoNextDelaySec: parsedDelay,
+        questionTimerEnabled,
+        questionTimeLimitSec: parsedQuestionTimeLimit,
         leaderboardRankingMode,
         leaderboardMinQuizzes: parsedMinQuizzes,
       });
 
       setAutoNextEnabled(updated.autoNextEnabled);
       setAutoNextDelaySec(updated.autoNextDelaySec);
+      setQuestionTimerEnabled(updated.questionTimerEnabled);
+      setQuestionTimeLimitSec(updated.questionTimeLimitSec);
       setLeaderboardRankingMode(updated.leaderboardRankingMode);
       setLeaderboardMinQuizzes(updated.leaderboardMinQuizzes);
       setSavedSnapshot({
         autoNextEnabled: updated.autoNextEnabled,
         autoNextDelaySec: updated.autoNextDelaySec,
+        questionTimerEnabled: updated.questionTimerEnabled,
+        questionTimeLimitSec: updated.questionTimeLimitSec,
         leaderboardRankingMode: updated.leaderboardRankingMode,
         leaderboardMinQuizzes: updated.leaderboardMinQuizzes,
       });
@@ -187,7 +232,11 @@ const AdminSettings = () => {
 
       setBanner({
         type: "success",
-        text: `Settings saved! Auto-next: ${
+        text: `Settings saved! Question Timer: ${
+          updated.questionTimerEnabled
+            ? `ON (${updated.questionTimeLimitSec}s)`
+            : "OFF"
+        } · Auto-next: ${
           updated.autoNextEnabled
             ? `ON (${updated.autoNextDelaySec}s)`
             : "OFF (Manual)"
@@ -206,6 +255,8 @@ const AdminSettings = () => {
   const handleResetDefaults = () => {
     setAutoNextEnabled(DEFAULT_SETTINGS.autoNextEnabled);
     setAutoNextDelaySec(DEFAULT_SETTINGS.autoNextDelaySec);
+    setQuestionTimerEnabled(DEFAULT_SETTINGS.questionTimerEnabled);
+    setQuestionTimeLimitSec(DEFAULT_SETTINGS.questionTimeLimitSec);
     setLeaderboardRankingMode(DEFAULT_SETTINGS.leaderboardRankingMode);
     setLeaderboardMinQuizzes(DEFAULT_SETTINGS.leaderboardMinQuizzes);
     setBanner({ type: "", text: "" });
@@ -223,8 +274,8 @@ const AdminSettings = () => {
               Quiz &amp; Leaderboard Settings
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
-              Configure auto-advance timing after each answer and choose how the
-              official Kids Genius Leaderboard ranks players.
+              Configure per-question time limits, auto-advance timing after each
+              answer, and how the official Kids Genius Leaderboard ranks players.
             </p>
           </div>
         </div>
@@ -278,8 +329,166 @@ const AdminSettings = () => {
         </div>
       ) : (
         <form onSubmit={handleSave} className="space-y-5 sm:space-y-6">
-          {/* SECTION 1: QUIZ PLAYBACK */}
+          {/* SECTION 1: QUESTION TIME LIMIT */}
           <div className="space-y-3.5">
+            <h3 className="font-display text-base sm:text-lg font-black text-slate-900 flex items-center gap-2">
+              <ClockIcon className="h-5 w-5 text-rose-500 shrink-0" aria-hidden="true" />
+              <span>Question Time Limit</span>
+            </h3>
+
+            {/* Question Timer Toggle Card */}
+            <div className="rounded-xl sm:rounded-2xl border-2 border-indigo-100 bg-[#F8FAFF] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div className="space-y-1">
+                <div className="flex flex-wrap items-center gap-2">
+                  <h4 className="font-display text-base sm:text-lg font-extrabold text-slate-900">
+                    Per-Question Countdown Timer
+                  </h4>
+                  <span
+                    className={`text-[11px] font-extrabold px-2.5 py-0.5 rounded-full border ${
+                      questionTimerEnabled
+                        ? "bg-emerald-50 text-emerald-800 border-emerald-200"
+                        : "bg-slate-100 text-slate-700 border-slate-300"
+                    }`}
+                  >
+                    {questionTimerEnabled ? "Enabled" : "No Time Limit"}
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-slate-600 max-w-2xl">
+                  When enabled, each question has a countdown timer. If time runs
+                  out before an answer is chosen, the question is marked wrong and
+                  the quiz automatically moves to the next question.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                role="switch"
+                aria-checked={questionTimerEnabled}
+                aria-label="Toggle per-question countdown timer"
+                onClick={() => {
+                  setQuestionTimerEnabled((prev) => !prev);
+                  setBanner({ type: "", text: "" });
+                }}
+                className={`relative inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 transition-colors cursor-pointer ${
+                  questionTimerEnabled
+                    ? "bg-emerald-500 border-emerald-600"
+                    : "bg-slate-300 border-slate-400"
+                }`}
+              >
+                <span
+                  className={`inline-block h-6 w-6 rounded-full bg-white shadow-sm transform transition-transform ${
+                    questionTimerEnabled ? "translate-x-6" : "translate-x-0.5"
+                  }`}
+                />
+              </button>
+            </div>
+
+            {/* Question Time Limit Duration Card */}
+            <div
+              className={`rounded-xl sm:rounded-2xl border-2 p-4 sm:p-5 space-y-4 transition ${
+                questionTimerEnabled
+                  ? "border-indigo-100 bg-white"
+                  : "border-slate-200 bg-slate-50 opacity-75"
+              }`}
+            >
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                <div className="flex items-start gap-2.5">
+                  <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-rose-100 text-rose-700">
+                    <ClockIcon className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <div>
+                    <label
+                      htmlFor="question-time-limit-input"
+                      className="font-display text-base sm:text-lg font-extrabold text-slate-900 block"
+                    >
+                      Time Limit per Question (Seconds)
+                    </label>
+                    <p className="text-xs sm:text-sm text-slate-600">
+                      Choose how many seconds learners have to answer each
+                      question before it times out as wrong (5–180 seconds).
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2 self-start sm:self-center">
+                  <input
+                    id="question-time-limit-input"
+                    type="number"
+                    min={5}
+                    max={180}
+                    step={1}
+                    disabled={!questionTimerEnabled}
+                    value={questionTimeLimitSec}
+                    onChange={(e) => {
+                      const val = e.target.value;
+                      setQuestionTimeLimitSec(val === "" ? "" : Number(val));
+                      setBanner({ type: "", text: "" });
+                    }}
+                    className="form-control w-24 rounded-xl border-2 border-indigo-200 bg-[#F8FAFF] focus:bg-white px-3 py-1.5 text-center font-display text-lg font-black text-indigo-900 disabled:bg-slate-100 disabled:text-slate-400"
+                  />
+                  <span className="text-sm font-bold text-slate-600">sec</span>
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <input
+                  type="range"
+                  aria-label="Question time limit slider"
+                  min={5}
+                  max={180}
+                  step={1}
+                  disabled={!questionTimerEnabled}
+                  value={
+                    isQuestionTimeLimitValid
+                      ? parsedQuestionTimeLimit
+                      : DEFAULT_SETTINGS.questionTimeLimitSec
+                  }
+                  onChange={(e) => {
+                    setQuestionTimeLimitSec(Number(e.target.value));
+                    setBanner({ type: "", text: "" });
+                  }}
+                  className="w-full accent-indigo-600 cursor-pointer disabled:cursor-not-allowed"
+                />
+                <div className="flex justify-between text-[11px] font-bold text-slate-400">
+                  <span>5s (Blitz)</span>
+                  <span>30s (Default)</span>
+                  <span>60s (1 min)</span>
+                  <span>180s (Max)</span>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2 pt-1">
+                <span className="text-xs font-extrabold uppercase tracking-wide text-slate-500 mr-1">
+                  Quick presets:
+                </span>
+                {QUESTION_TIME_LIMIT_PRESETS.map((sec) => {
+                  const isSelected =
+                    isQuestionTimeLimitValid && parsedQuestionTimeLimit === sec;
+                  return (
+                    <button
+                      key={sec}
+                      type="button"
+                      disabled={!questionTimerEnabled}
+                      onClick={() => {
+                        setQuestionTimeLimitSec(sec);
+                        setBanner({ type: "", text: "" });
+                      }}
+                      className={`px-3 py-1.5 rounded-lg border-2 font-display text-xs sm:text-sm font-extrabold transition cursor-pointer disabled:cursor-not-allowed ${
+                        isSelected
+                          ? "bg-indigo-600 border-indigo-700 text-white shadow-xs"
+                          : "bg-white hover:bg-indigo-50 border-indigo-200 text-slate-800"
+                      }`}
+                    >
+                      {sec}s{sec === 30 ? " (Default)" : ""}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+
+          {/* SECTION 2: QUIZ AUTO-ADVANCE */}
+          <div className="space-y-3.5 pt-2 border-t-2 border-indigo-100">
             <h3 className="font-display text-base sm:text-lg font-black text-slate-900 flex items-center gap-2">
               <ClockIcon className="h-5 w-5 text-indigo-600 shrink-0" aria-hidden="true" />
               <span>Quiz Auto-Advance</span>
@@ -588,6 +797,12 @@ const AdminSettings = () => {
             <div className="text-xs sm:text-sm text-emerald-950 space-y-1">
               <p className="font-display font-extrabold text-sm sm:text-base">
                 Active Learner Experience Preview
+              </p>
+              <p>
+                <strong>Question Timer:</strong>{" "}
+                {questionTimerEnabled
+                  ? `${isQuestionTimeLimitValid ? parsedQuestionTimeLimit : "—"} seconds per question; unanswered questions are marked wrong and automatically advance.`
+                  : "Disabled (no time limit per question)."}
               </p>
               <p>
                 <strong>Quiz Playback:</strong>{" "}

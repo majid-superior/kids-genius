@@ -115,6 +115,8 @@ model AppSetting {
   id                     Int      @id @default(1)
   autoNextEnabled        Boolean  @default(true)
   autoNextDelaySec       Int      @default(3)
+  questionTimerEnabled   Boolean  @default(true)
+  questionTimeLimitSec   Int      @default(30)
   leaderboardRankingMode String   @default("accuracy")
   leaderboardMinQuizzes  Int      @default(3)
   createdAt              DateTime @default(now())
@@ -141,12 +143,23 @@ model Event {
   winnersFinalizedAt   DateTime?
   createdAt            DateTime              @default(now())
   updatedAt            DateTime              @updatedAt
+  shareImage           EventShareImage?
   participants         EventParticipant[]
   winners              EventWinner[]
 
   @@index([isActive, startDate, endDate])
   @@index([endDate])
   @@index([categoryId])
+}
+
+model EventShareImage {
+  id        Int      @id @default(autoincrement())
+  eventId   Int      @unique
+  event     Event    @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  data      Bytes
+  mimeType  String
+  fileName  String?
+  updatedAt DateTime @updatedAt
 }
 
 model EventParticipant {

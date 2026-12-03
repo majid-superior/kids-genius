@@ -50,6 +50,8 @@ const ALL_TOPICS = {
 const DEFAULT_QUIZ_SETTINGS = {
   autoNextEnabled: true,
   autoNextDelaySec: 3,
+  questionTimerEnabled: true,
+  questionTimeLimitSec: 30,
 };
 
 const TOPIC_CARD_THEMES = [
@@ -153,6 +155,8 @@ const Quiz = () => {
   const [wrongAnswers, setWrongAnswers] = useState([]);
   const [quizSettings, setQuizSettings] = useState(DEFAULT_QUIZ_SETTINGS);
   const [autoNextRemaining, setAutoNextRemaining] = useState(null);
+  const [questionTimeRemaining, setQuestionTimeRemaining] = useState(null);
+  const [timeoutNotice, setTimeoutNotice] = useState("");
 
   const [savedRankInfo, setSavedRankInfo] = useState(null);
   const [savingScore, setSavingScore] = useState(false);
@@ -168,6 +172,7 @@ const Quiz = () => {
   const startedAtRef = useRef(null);
   const nextBtnRef = useRef(null);
   const advanceQuestionRef = useRef(null);
+  const questionTimeoutRef = useRef(null);
 
   const guestStats = getGuestStats(guestAttempts);
 
@@ -204,6 +209,16 @@ const Quiz = () => {
             data.autoNextDelaySec <= 30
               ? data.autoNextDelaySec
               : DEFAULT_QUIZ_SETTINGS.autoNextDelaySec,
+          questionTimerEnabled:
+            typeof data.questionTimerEnabled === "boolean"
+              ? data.questionTimerEnabled
+              : DEFAULT_QUIZ_SETTINGS.questionTimerEnabled,
+          questionTimeLimitSec:
+            Number.isInteger(data.questionTimeLimitSec) &&
+            data.questionTimeLimitSec >= 5 &&
+            data.questionTimeLimitSec <= 180
+              ? data.questionTimeLimitSec
+              : DEFAULT_QUIZ_SETTINGS.questionTimeLimitSec,
         });
       }
     } catch {
@@ -261,18 +276,21 @@ const Quiz = () => {
     setCurrentQuestion(0);
     setSelectedOption(null);
     setAutoNextRemaining(null);
+    setQuestionTimeRemaining(null);
+    setTimeoutNotice("");
     setScore(0);
     setWrongAnswers([]);
     setSavedRankInfo(null);
 
-    loadQuizSettings(controller.signal);
-
     try {
-      const questions = await fetchQuestions({
-        category: categoryObj.slug,
-        limit: 10,
-        signal: controller.signal,
-      });
+      const [questions] = await Promise.all([
+        fetchQuestions({
+          category: categoryObj.slug,
+          limit: 10,
+          signal: controller.signal,
+        }),
+        loadQuizSettings(controller.signal),
+      ]);
       setQuizQuestions(Array.isArray(questions) ? questions : []);
       startedAtRef.current = Date.now();
     } catch (err) {
@@ -308,6 +326,8 @@ const Quiz = () => {
     setCurrentQuestion(resumableSession.currentQuestion || 0);
     setSelectedOption(null);
     setAutoNextRemaining(null);
+    setQuestionTimeRemaining(null);
+    setTimeoutNotice("");
     setScore(resumableSession.score || 0);
     setWrongAnswers(resumableSession.wrongAnswers || []);
     setQuestionsError("");
@@ -335,13 +355,74 @@ const Quiz = () => {
     setResumableSession(null);
     setSelectedOption(null);
     setAutoNextRemaining(null);
+    setQuestionTimeRemaining(null);
+    setTimeoutNotice("");
     setStage("select");
     setQuestionsError("");
   };
 
+  const finishQuiz = useCallback(
+    (finalScore) => {
+      clearActiveQuizSession();
+      setResumableSession(null);
+      setTimeoutNotice("");
+      setStage("result");
+      const elapsedSec = startedAtRef.current
+        ? Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000))
+        : null;
+
+      if (user) {
+        setSavingScore(true);
+        recordQuizAttempt({
+          categorySlug: selectedCategory.slug,
+          score: finalScore,
+          totalQuestions: quizQuestions.length,
+          durationSec: elapsedSec,
+        })
+          .then((res) => {
+            setSavedRankInfo(res);
+          })
+          .catch(() => {
+            // Non-blocking if network drops after quiz completion
+          })
+          .finally(() => {
+            setSavingScore(false);
+          });
+      } else {
+        const localEntry = addGuestAttempt({
+          categorySlug: selectedCategory.slug,
+          topicName: selectedCategory.name,
+          topicIcon: selectedCategory.icon || "📚",
+          score: finalScore,
+          totalQuestions: quizQuestions.length,
+          durationSec: elapsedSec,
+          serverSaved: false,
+        });
+        setGuestAttempts(getGuestAttempts());
+        setGuestSavedBanner(true);
+
+        recordGuestQuizAttemptApi({
+          categorySlug: selectedCategory.slug,
+          score: finalScore,
+          totalQuestions: quizQuestions.length,
+          durationSec: elapsedSec,
+        })
+          .then(() => {
+            markGuestAttemptServerSaved(localEntry.localId);
+            setGuestAttempts(getGuestAttempts());
+          })
+          .catch(() => {
+            // Kept locally so it still syncs when the guest creates an account
+          });
+      }
+    },
+    [quizQuestions.length, selectedCategory, user]
+  );
+
   const handleSelectOption = useCallback(
     (optionNum) => {
       if (selectedOption !== null) return;
+      setTimeoutNotice("");
       setSelectedOption(optionNum);
       if (quizSettings.autoNextEnabled) {
         setAutoNextRemaining(
@@ -378,75 +459,112 @@ const Quiz = () => {
     const next = currentQuestion + 1;
     setSelectedOption(null);
     setAutoNextRemaining(null);
+    setQuestionTimeRemaining(null);
 
     if (next < quizQuestions.length) {
       setCurrentQuestion(next);
     } else {
-      clearActiveQuizSession();
-      setResumableSession(null);
-      setStage("result");
-      const elapsedSec = startedAtRef.current
-        ? Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000))
-        : null;
-
-      if (user) {
-        setSavingScore(true);
-        recordQuizAttempt({
-          categorySlug: selectedCategory.slug,
-          score: nextScore,
-          totalQuestions: quizQuestions.length,
-          durationSec: elapsedSec,
-        })
-          .then((res) => {
-            setSavedRankInfo(res);
-          })
-          .catch(() => {
-            // Non-blocking if network drops after quiz completion
-          })
-          .finally(() => {
-            setSavingScore(false);
-          });
-      } else {
-        const localEntry = addGuestAttempt({
-          categorySlug: selectedCategory.slug,
-          topicName: selectedCategory.name,
-          topicIcon: selectedCategory.icon || "📚",
-          score: nextScore,
-          totalQuestions: quizQuestions.length,
-          durationSec: elapsedSec,
-          serverSaved: false,
-        });
-        setGuestAttempts(getGuestAttempts());
-        setGuestSavedBanner(true);
-
-        recordGuestQuizAttemptApi({
-          categorySlug: selectedCategory.slug,
-          score: nextScore,
-          totalQuestions: quizQuestions.length,
-          durationSec: elapsedSec,
-        })
-          .then(() => {
-            markGuestAttemptServerSaved(localEntry.localId);
-            setGuestAttempts(getGuestAttempts());
-          })
-          .catch(() => {
-            // Kept locally so it still syncs when the guest creates an account
-          });
-      }
+      finishQuiz(nextScore);
     }
   }, [
     currentQuestion,
+    finishQuiz,
     quizQuestions,
     score,
-    selectedCategory,
     selectedOption,
-    user,
   ]);
 
-  // Keep latest handleAdvanceQuestion in a ref for the auto-next timer
+  const handleQuestionTimeout = useCallback(() => {
+    const active = quizQuestions[currentQuestion];
+    if (!active || selectedOption !== null) return;
+
+    setWrongAnswers((prev) => [
+      ...prev,
+      {
+        question: active.question,
+        yourAnswer: "Time's up (No answer)",
+        correctAnswer: active[`option${active.ans}`],
+        explanation: active.definition,
+        timedOut: true,
+      },
+    ]);
+
+    const next = currentQuestion + 1;
+    setSelectedOption(null);
+    setAutoNextRemaining(null);
+    setQuestionTimeRemaining(null);
+
+    if (next < quizQuestions.length) {
+      setTimeoutNotice(
+        `Time's up on Question ${currentQuestion + 1}! Marked wrong — moved to Question ${next + 1}.`
+      );
+      setCurrentQuestion(next);
+    } else {
+      finishQuiz(score);
+    }
+  }, [currentQuestion, finishQuiz, quizQuestions, score, selectedOption]);
+
+  // Keep latest handlers in refs for timers
   useEffect(() => {
     advanceQuestionRef.current = handleAdvanceQuestion;
   }, [handleAdvanceQuestion]);
+
+  useEffect(() => {
+    questionTimeoutRef.current = handleQuestionTimeout;
+  }, [handleQuestionTimeout]);
+
+  // Auto-dismiss timeout notice after a brief moment
+  useEffect(() => {
+    if (!timeoutNotice) return;
+    const id = window.setTimeout(() => setTimeoutNotice(""), 3000);
+    return () => window.clearTimeout(id);
+  }, [timeoutNotice]);
+
+  // Per-question countdown timer (marks unanswered question wrong and advances on expiry)
+  useEffect(() => {
+    if (
+      stage !== "playing" ||
+      questionsLoading ||
+      questionsError ||
+      quizQuestions.length === 0 ||
+      selectedOption !== null ||
+      !quizSettings.questionTimerEnabled
+    ) {
+      return;
+    }
+
+    const limitSec = Math.max(
+      5,
+      Number(quizSettings.questionTimeLimitSec) || 30
+    );
+    const deadline = Date.now() + limitSec * 1000;
+    setQuestionTimeRemaining(limitSec);
+
+    const intervalId = window.setInterval(() => {
+      const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      setQuestionTimeRemaining(remaining);
+    }, 150);
+
+    const timeoutId = window.setTimeout(() => {
+      window.clearInterval(intervalId);
+      setQuestionTimeRemaining(0);
+      questionTimeoutRef.current?.();
+    }, limitSec * 1000);
+
+    return () => {
+      window.clearTimeout(timeoutId);
+      window.clearInterval(intervalId);
+    };
+  }, [
+    stage,
+    questionsLoading,
+    questionsError,
+    quizQuestions.length,
+    currentQuestion,
+    selectedOption,
+    quizSettings.questionTimerEnabled,
+    quizSettings.questionTimeLimitSec,
+  ]);
 
   // Auto-advance to the next question after the configured delay
   useEffect(() => {
@@ -988,6 +1106,18 @@ const Quiz = () => {
       hasAnswered && selectedOption === activeQuestion?.ans;
     const liveScore = isCorrectSelection ? score + 1 : score;
     const isLastQuestion = currentQuestion + 1 >= quizQuestions.length;
+    const questionLimitSec = Math.max(
+      5,
+      Number(quizSettings.questionTimeLimitSec) || 30
+    );
+    const displayTimeLeft = questionTimeRemaining ?? questionLimitSec;
+    const timerPct = Math.max(
+      0,
+      Math.min(100, (displayTimeLeft / questionLimitSec) * 100)
+    );
+    const isTimerUrgent = !hasAnswered && displayTimeLeft <= 5;
+    const isTimerWarning =
+      !hasAnswered && displayTimeLeft > 5 && displayTimeLeft <= 10;
 
     return (
       <div className="px-2.5 sm:px-5 py-3 sm:py-6 lg:py-8">
@@ -1016,7 +1146,7 @@ const Quiz = () => {
 
           {/* Segmented Progress Bar */}
           <div className="bg-white rounded-xl sm:rounded-2xl border-2 border-indigo-100 p-2.5 sm:p-3.5 shadow-xs">
-            <div className="flex items-center justify-between text-xs sm:text-sm font-bold text-slate-600 mb-1.5">
+            <div className="flex items-center justify-between gap-2 text-xs sm:text-sm font-bold text-slate-600 mb-1.5">
               <span>
                 Question{" "}
                 <strong className="text-indigo-700">
@@ -1024,6 +1154,23 @@ const Quiz = () => {
                 </strong>{" "}
                 of {quizQuestions.length}
               </span>
+
+              {quizSettings.questionTimerEnabled && (
+                <span
+                  aria-label={`${displayTimeLeft} seconds remaining`}
+                  className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 font-display text-xs sm:text-sm font-black transition-colors ${
+                    isTimerUrgent
+                      ? "bg-rose-50 border-rose-400 text-rose-700 animate-pulse"
+                      : isTimerWarning
+                        ? "bg-amber-50 border-amber-300 text-amber-800"
+                        : "bg-indigo-50 border-indigo-200 text-indigo-800"
+                  }`}
+                >
+                  <ClockIcon className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" aria-hidden="true" />
+                  <span className="tabular-nums">{displayTimeLeft}s</span>
+                </span>
+              )}
+
               <span>
                 {Math.round(
                   ((currentQuestion + (hasAnswered ? 1 : 0)) /
@@ -1061,8 +1208,37 @@ const Quiz = () => {
             </div>
           </div>
 
+          {/* Timeout Notice Banner */}
+          {timeoutNotice && (
+            <div
+              role="alert"
+              className="rounded-xl sm:rounded-2xl bg-rose-50 border-2 border-rose-300 px-3.5 py-2 text-xs sm:text-sm font-extrabold text-rose-800 flex items-center justify-center gap-2 shadow-xs"
+            >
+              <ClockIcon className="h-4 w-4 sm:h-5 sm:w-5 text-rose-600 shrink-0" aria-hidden="true" />
+              <span>{timeoutNotice}</span>
+            </div>
+          )}
+
           {/* Question & Options Clay Card */}
           <section className="kg-clay-card p-3.5 sm:p-6 lg:p-7 space-y-3.5 sm:space-y-5">
+            {quizSettings.questionTimerEnabled && (
+              <div
+                className="h-1.5 sm:h-2 w-full rounded-full bg-slate-100 overflow-hidden"
+                aria-hidden="true"
+              >
+                <div
+                  className={`h-full rounded-full transition-[width,background-color] duration-300 ease-linear ${
+                    isTimerUrgent
+                      ? "bg-rose-500"
+                      : isTimerWarning
+                        ? "bg-amber-500"
+                        : "bg-indigo-500"
+                  }`}
+                  style={{ width: `${timerPct}%` }}
+                />
+              </div>
+            )}
+
             <h1 className="font-display text-lg sm:text-2xl lg:text-3xl font-black text-slate-900 leading-snug text-center">
               {activeQuestion?.question}
             </h1>
@@ -1523,8 +1699,11 @@ const Quiz = () => {
                         {item.question}
                       </th>
                       <td className="py-2 px-3 sm:py-3 sm:px-4 text-xs sm:text-sm align-top">
-                        <span className="inline-block rounded-lg bg-rose-50 border border-rose-200 px-2 py-0.5 text-rose-700 font-bold">
-                          {item.yourAnswer}
+                        <span className="inline-flex items-center gap-1 rounded-lg bg-rose-50 border border-rose-200 px-2 py-0.5 text-rose-700 font-bold">
+                          {item.timedOut && (
+                            <ClockIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                          )}
+                          <span>{item.yourAnswer}</span>
                         </span>
                       </td>
                       <td className="py-2 px-3 sm:py-3 sm:px-4 text-xs sm:text-sm align-top">

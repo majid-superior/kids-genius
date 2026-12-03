@@ -2,6 +2,8 @@ import { Router } from "express";
 import { requireAuth } from "../middleware/authMiddleware.js";
 import {
   getEventBanner,
+  getEventShareImage,
+  getEventSharePage,
   getPublicEventsHub,
   getPublicEventBySlug,
   joinEvent,
@@ -15,6 +17,8 @@ const router = Router();
 // Public & optional-auth endpoints
 router.get("/banner", getEventBanner);
 router.get("/", getPublicEventsHub);
+router.get("/:slug/image", getEventShareImage);
+router.get("/:slug/share", getEventSharePage);
 router.get("/:slug", getPublicEventBySlug);
 router.post("/:slug/track-share-visit", trackEventShareVisit);
 
