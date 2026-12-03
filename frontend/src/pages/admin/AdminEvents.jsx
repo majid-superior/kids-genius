@@ -764,7 +764,7 @@ const AdminEvents = () => {
                               <p className="text-[11px] text-slate-500 mt-0.5">
                                 Code:{" "}
                                 <code className="bg-slate-100 px-1.5 py-0.5 rounded font-bold text-indigo-800">
-                                  #KidsGenius-{p.shareCode}
+                                  #KidsGenius_{p.shareCode}
                                 </code>
                               </p>
                             </td>

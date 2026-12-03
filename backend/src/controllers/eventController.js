@@ -1019,14 +1019,17 @@ export const getEventSharePage = async (req, res, next) => {
     const prizeSnippet =
       prizeParts.length > 0 ? `Top 3 Rewards — ${prizeParts.join(" · ")}. ` : "";
     const tagSnippet = rawRef
-      ? `#KidsGenius #KidsGenius-${rawRef}`
+      ? `#KidsGenius #KidsGenius_${rawRef}`
       : "#KidsGenius #KidsGeniusQuiz";
     const shortDesc = `${event.description.slice(0, 110)}${
       event.description.length > 110 ? "..." : ""
     }`;
     const ogDescription = `${prizeSnippet}${shortDesc} ${tagSnippet}`;
 
-    const safeTitle = escapeHtml(`${event.title} — Kids Genius Quiz Event`);
+    const ogTitleText = event.reward1st
+      ? `${event.title} — Win ${event.reward1st}! | Kids Genius`
+      : `${event.title} — Kids Genius Quiz Event`;
+    const safeTitle = escapeHtml(ogTitleText);
     const safeDesc = escapeHtml(ogDescription);
     const safeOgUrl = escapeHtml(selfShareUrl);
     const safeOgImage = escapeHtml(ogImageUrl);

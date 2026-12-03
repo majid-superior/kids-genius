@@ -27,6 +27,7 @@ import {
 } from "../services/api";
 import { useAuth } from "../context/authContextStore";
 import {
+  buildEventShareCaption,
   buildEventShareUrl,
   buildFacebookEventShareTargetUrl,
   buildFacebookSharerUrl,
@@ -137,6 +138,23 @@ const EventDetail = () => {
   const handleShareOnFacebook = (shareCode = "") => {
     const ev = detail?.event;
     if (!ev) return;
+
+    const targetUrl = buildFacebookEventShareTargetUrl(
+      ev.slug,
+      shareCode,
+      ev.shareImageVersion
+    );
+    const caption = buildEventShareCaption({
+      title: ev.title,
+      description: ev.description,
+      shareUrl: targetUrl,
+      shareCode,
+      reward1st: ev.reward1st,
+      reward2nd: ev.reward2nd,
+      reward3rd: ev.reward3rd,
+      categoryName: ev.category?.name || "",
+    });
+
     const fbUrl = buildFacebookSharerUrl({
       slug: ev.slug,
       title: ev.title,
@@ -147,8 +165,16 @@ const EventDetail = () => {
       reward3rd: ev.reward3rd,
       categoryName: ev.category?.name || "",
       shareImageVersion: ev.shareImageVersion,
+      customQuote: caption,
     });
+
+    // Open Facebook synchronously on user click so popup blockers never block it
     window.open(fbUrl, "_blank", "noopener,noreferrer,width=680,height=640");
+
+    // Silently copy full multi-line caption as an optional convenience (since Meta blocks auto-typing multi-line text)
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(caption).catch(() => {});
+    }
 
     if (user && detail?.myParticipation) {
       recordEventFbShareClickApi(ev.slug)
@@ -742,7 +768,7 @@ const EventDetail = () => {
                             <span>
                               Include your verification tag in your post:{" "}
                               <strong className="text-blue-800 bg-blue-50 px-2 py-0.5 rounded border border-blue-200">
-                                #KidsGenius-{myPart.shareCode}
+                                #KidsGenius_{myPart.shareCode}
                               </strong>
                             </span>
                             <span>

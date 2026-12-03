@@ -108,7 +108,7 @@ export function buildEventShareCaption({
 
   const tags = ["#KidsGenius", "#KidsGeniusQuiz"];
   if (shareCode) {
-    tags.push(`#KidsGenius-${shareCode}`);
+    tags.push(`#KidsGenius_${shareCode}`);
   }
   lines.push("", tags.join(" "));
 
@@ -144,9 +144,10 @@ export function buildFacebookSharerUrl({
       reward3rd,
       categoryName,
     });
+  const hashtag = shareCode ? `#KidsGenius_${shareCode}` : "#KidsGenius";
   const params = new URLSearchParams();
   params.set("u", url);
-  params.set("hashtag", "#KidsGenius");
+  params.set("hashtag", hashtag);
   params.set("quote", quote);
   return `https://www.facebook.com/sharer/sharer.php?${params.toString()}`;
 }
